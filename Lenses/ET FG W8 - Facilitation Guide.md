@@ -37,7 +37,7 @@ tone:: amber
 #### Text
 content::
 - **Communication (Friday before):** Send participants a reminder to complete their presentations before the session (see template message in CD HQ)
-- **Remind Participants to submit their presentations for the central Effective Thesis Team to review** (There will be a link in the CD HQ you can share, and on Lens Academy which they will all have access to)
+- **Remind participants to submit their presentations** (research proposal summary slides) as part of their post-programme off-boarding form. They will each have been sent a personal email link to the form.
 - **Prepare and lead** the 1.5h Final Week 8 Presentation using the Weekly Facilitation Guide below
 - **During your discussion - please ask everyone to fill in their post-programme feedback form**
 
@@ -160,7 +160,7 @@ content::
 - Remind participants to stay connected as a cohort and support each other beyond the program.
 - Close with inspiration and encouragement: the end of the program is the start of their impact journey.
 
-**\[Super Important 🙂\] Ask participants to complete** [the final program survey here](https://airtable.com/appcKo5GTmHnUaBlg/pagGHPBww4E31JabV/form). We will also send this out personally.
+**\[Super Important 🙂\] Ask participants to complete their post-programme off-boarding form.** They will each have been sent a personal email link to the form.
 
 #### End Callout
 
