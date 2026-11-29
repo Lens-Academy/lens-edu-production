@@ -45,7 +45,7 @@ If you take this course with a group, skip this page: your meeting covers it. If
 
 The meeting is a Hamming circle: a small group gives one person its full attention while they work on their most important problem. Here is the Hamming question you answered this week:
 
-::answer{id="14efcb57-d1ec-4575-ad88-0484a2d47264" fallback="You have not answered the Hamming question yet. Any problem that matters to you works, or a smaller bug."}
+<answer id="14efcb57-d1ec-4575-ad88-0484a2d47264">You have not answered the Hamming question yet. Any problem that matters to you works, or a smaller bug.</answer>
 
 1. **Understand it first (15 to 20 min).** Tell the tutor your problem, or a smaller bug if you prefer. It only asks questions. Type "next" when you want to move on.
 2. **Threads to pull (15 to 20 min).** The tutor offers threads one at a time: a question, a connection, a small step. Keep one, if any.
