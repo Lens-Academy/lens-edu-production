@@ -26,7 +26,8 @@ source:: [[../Lenses/XLab Verification - v-scoping-upstream-downstream]]
 # Lens:
 source:: [[../Lenses/XLab Verification - v-context-distiller]]
 
-<choose pick="1">
+<choose count="1">
+
 # Lens:
 source:: [[../Lenses/XLab Verification - v-context-distiller-system-card]]
 # Lens:

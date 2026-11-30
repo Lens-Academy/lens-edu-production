@@ -28,7 +28,7 @@ source:: [[../../Lenses/Iliad/A.3 Alignment in Practice 2/Iliad A.3.7 - AI contr
 # Lens: The Case for Ensuring That Powerful AIs Are Controlled
 source:: [[../../Lenses/shlegeris-the-case-for-ensuring-that-powerful-ais-are-controlled]]
 
-<choose pick="2">
+<choose count="2">
 
 # Lens: AI Control: Improving Safety Despite Intentional Subversion
 source:: [[../../Lenses/Iliad reading - AI Control - Improving Safety Despite Intentional Subversion]]
