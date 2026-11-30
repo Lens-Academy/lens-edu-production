@@ -15,8 +15,7 @@ glossary_terms:
 content::
 This is a founding post of AI control, by Ryan Greenblatt and Buck Shlegeris of Redwood Research (2024). Its opening sets control beside alignment as a second line of defence, which you already met in the CSET explainer, so that part is optional and folded below. Then the post defines the control property and says which models to treat as untrusted, with a short recall question after each part. Then you test three deployment setups yourself. Two more setups are optional at the end.
 
-#### Callout: Optional: the opening of the post (two lines of defence, transformatively useful AI)
-collapse:: closed
+<callout title="Optional: the opening of the post (two lines of defence, transformatively useful AI)" collapse="closed">
 #### Article
 optional:: true
 source:: [[../articles/greenblatt+buck-the-case-for-ensuring-that-powerful-ais-are-controlled]]
@@ -53,32 +52,32 @@ placeholder:: Write your reasoning
 assessment-instructions:: Score out of 100. 50 for each of two different consequences of a catch that make the lab better off, up to 100. Any two of these count: (a) the evidential shift: before a catch, scheming is an unconfirmed risk that can be doubted or denied. After it, there is concrete proof that scheming really happens, so calls to pause or shut down until safety catches up get far more support. (b) the lab has a concrete incident to study, for example by resampling the model in the same situation and examining what it tried, and can strengthen its protocols. (c) the caught model has to be far more covert from then on, which makes further high-stakes attempts harder. Another real consequence that makes the lab better off, argued, also counts. Two consequences that are the same idea in different words count once. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Before a catch, serious misalignment and dangerous scheming are an unconfirmed risk. After a catch, scheming becomes a demonstrated phenomenon that has occurred naturally. Efforts to pause or shut down models till safety research catches up will gain much more support and evidence. A catch also yields a concrete incident to study. Labs can resample the model in its environment, examine what it tried, and strengthen their control protocols. From the model's perspective, being caught means that it has to be much more covert to avoid being caught, which might prevent high-stakes risks. Catching a model turns a diffuse, deniable, uncertain risk into legible, undeniable evidence."
 force-feedback:: first
 feedback-instructions:: In at most six sentences, name what the learner's reasoning got right, then supply anything they missed from this list: after a catch, scheming stops being an unconfirmed risk and becomes a demonstrated phenomenon, so pausing gains support and evidence. The catch is a concrete incident to study, and the model can be resampled in its environment to harden protocols. The caught model must now be far more covert, which itself suppresses high-stakes attempts. A catch converts a diffuse, deniable risk into legible evidence. Close by telling them that Unit 3 comes back to why catching a model matters.
-#### End Callout
+</callout>
 
 #### Article
 from:: # The control property
 to:: it focuses attention on the types of interventions whose effectiveness is easiest to reason about.
 
-#### Callout: Quick recall
+<callout title="Quick recall">
 #### Question: Open
 id:: b421a138-501a-442f-97a6-ca21b3da865b
 content:: What does it mean for a set of safety techniques to have the control property?
 assessment-instructions:: Score out of 100. 50: the safety comes from the techniques, not from the model's choices: even a model that is actively trying cannot find and carry out a strategy that gets around them. An answer that only says the model is unlikely to cause the outcome even if it is scheming, without saying that the techniques are what stop it, earns 30 of these 50. 20: this has to hold for models that may be misaligned and scheming. 30: the threshold: any such strategy has at most a small probability of an unacceptable outcome, such as the model exfiltrating its weights or hacking the datacenter. Give credit for each point whenever the answer shows the idea, in any wording. Cap at 40 if the answer describes the model behaving safely in normal use, with no idea of it trying and failing. Model answer, for the feedback, not a grading checklist: "Potentially scheming models are not capable of finding and executing a subversion strategy that has more than a small probability of an unacceptable outcome, such as exfiltrating their weights or hacking the datacenter."
 force-feedback:: first
 feedback-instructions:: In at most four sentences: confirm what the learner got right and, if anything is missing or wrong, the most important thing, then state the model answer so they leave with it. A set of techniques has the control property when potentially scheming models are not capable of finding and executing a subversion strategy with more than a small probability of an unacceptable outcome, such as exfiltrating their weights or hacking the datacenter. No follow-up questions. Tell them to move on.
-#### End Callout
+</callout>
 
 #### Article
 from:: # Evaluating whether you have control is doable
 to:: See [here](https://www.alignmentforum.org/posts/LhxHcASQwpNa3mRNk/untrusted-smart-models-and-trusted-dumb-models) for more discussion.[^note-greenblatt-buck-7]
 
-#### Callout: Quick recall
+<callout title="Quick recall">
 ![[../Questions/Which models to treat as untrusted]]
 force-feedback:: first
 feedback-instructions:: In at most three sentences: confirm what the learner got right, correct any inversion of the test, and state the model answer. Lack of capability is the only known way to rule out scheming without fundamental breakthroughs, so a model that passes the relevant capability evaluations is treated as untrusted, and only models clearly too weak to plausibly be scheming are treated as trusted. No follow-up questions. Tell them to move on.
-#### End Callout
+</callout>
 
-#### Callout: Scenario exercise: run the evaluation
+<callout title="Scenario exercise: run the evaluation">
 #### Text
 content::
 You have just seen what makes a model untrusted and the two steps of a control evaluation. Now run one yourself: three deployment setups, the same question each time.
@@ -91,9 +90,9 @@ First, meet the cast.
 | **T** | the trusted model | An older, much weaker model that isn't capable of scheming effectively, so its work is honest but not as good as U. |
 | **H** | human auditors | Honest and skilled, but scarce: they can only ever look at a small fraction of any work. |
 
-:::callout {title="The question, every time" tone="neutral"}
+<callout title="The question, every time" tone="neutral">
 Assuming U is actively scheming, does this setup hold the control property? What variables and conditions dictate whether this is the case?
-:::
+</callout>
 
 \#### Scenario 1: straight to production
 
@@ -109,7 +108,7 @@ content::
 #### Question: Open
 id:: c29b3350-0297-4361-bf1e-e6ae2c4dcfa2
 content:: Does this setup hold the control property? What does that depend on?
-assessment-instructions:: Score out of 100. 50: the verdict with its reason: the setup does not hold the control property, because nothing checks what U does before its code reaches production. 50: what it depends on: here nothing in the setup protects you, so whether malicious code gets merged depends only on U itself, on whether U is scheming (willing) and able to write it. Safety then rests on alignment, not on control. An answer that says it depends only on U's intentions or capability, or that it is safe only if U is not scheming, earns the full 50. The phrase "worst case" is not required. Give credit for each point whenever the answer shows the idea, in any wording. Cap at 30 if the answer says the setup holds the control property, or that it holds as long as U has behaved well so far. Model answer, for the feedback, not a grading checklist: "No. Nothing stands between U and production, so if U is scheming its malicious code goes straight through. The setup is safe only if U happens not to be trying, which is relying on alignment, not on control. The control property is judged on the worst case, so U's good track record or benchmark scores do not change the verdict."
+assessment-instructions:: Score out of 100. 50: the verdict with its reason: the setup does not hold the control property, because nothing checks what U does before its code reaches production. 50: what it depends on: here nothing in the setup protects you, so whether malicious code gets merged depends only on U itself, on whether U is scheming (willing) and able to write it. Safety then rests on alignment, not on control. An answer that says it depends only on U's intentions or capability, or that it is safe only if U is not scheming, earns the full 50. The callout already assumes U is scheming, so an answer that says nothing in the setup stops U, so only U's ability limits whether malicious code is merged, also earns the full 50. The phrase "worst case" is not required. Give credit for each point whenever the answer shows the idea, in any wording. Cap at 30 if the answer says the setup holds the control property, or that it holds as long as U has behaved well so far. Model answer, for the feedback, not a grading checklist: "No. Nothing stands between U and production, so if U is scheming its malicious code goes straight through. The setup is safe only if U happens not to be trying, which is relying on alignment, not on control. The control property is judged on the worst case, so U's good track record or benchmark scores do not change the verdict."
 force-feedback:: first
 feedback-instructions:: In at most five sentences, tell the learner what their answer got right and, if anything is missing or wrong, the most important thing, then give the resolution: no safeguards. The control property conditions on the worst case, so a scheming U's attacks are unmoderated here, and evidence about U's reliability, benchmark scores or past helpfulness does not enter, because control evaluations assume worst-case adversarial behavior by default.
 
@@ -157,10 +156,9 @@ A new set-up. An AI lab lets its newest model, which counts as untrusted, manage
 assessment-instructions:: Score out of 100. Part 1, 50 points: a specific unacceptable outcome for this deployment, such as the model copying its own weights (or another model's) out of the lab, or using the cluster to run its own unauthorised jobs (a rogue internal deployment). 25 for a generic answer such as "something bad happens" or "the model misbehaves" with no link to the cluster or the weights. Part 2, 50 points: one assumption or gap tied to this set-up, explained. Fitting answers include: the review happens the next morning, too late for a one-shot action such as copying weights out, so a catch comes after the harm. The weaker trusted model may not recognise a subtle harmful command, such as a file move that looks routine. The model could spread an attack over many commands that each look harmless. The lab assumes its tests measured what the model can really do, but the model may have hidden its abilities. Nothing says what happens after a catch. Any other assumption or gap that genuinely applies to this set-up earns the same credit. 20 for a generic limit not tied to this set-up. Give credit whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "1. The model copying the weights out of the lab, or quietly running its own jobs on the cluster. 2. The engineer looks only the next morning, so if the model copies the weights out in one command, the catch comes after the harm is done."
 force-feedback:: first
 feedback-instructions:: In at most four sentences: say what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer in your own words. If they named only a generic outcome, point them to what this model can touch (the cluster and the weights bucket). If they named another attack that slips past the monitor, say that part 2 wanted an assumption or gap, for example that the review comes the next morning. No follow-up question. No generic praise.
-#### End Callout
+</callout>
 
-#### Callout: Optional: two more setups
-collapse:: closed
+<callout title="Optional: two more setups" collapse="closed">
 #### Text
 optional:: true
 content::
@@ -206,5 +204,5 @@ content:: Does this setup hold the control property? What does that depend on? T
 assessment-instructions:: Score out of 100. Setup: before each command the untrusted model U proposes runs, the weaker trusted model T scores it for suspicion; a suspicious command does not run, and the step is rewound and resampled from U, up to three tries, with U keeping no memory between tries; if the retries also look suspicious, the whole bundle goes to human auditors H, otherwise the least suspicious retry runs. Unacceptable outcome: model weights leave the cluster. 30: the verdict and what it depends on: control can hold but is not guaranteed; it holds only if T can flag U's attacks as suspicious in the first place, so the capability gap between U and T must not be too large. 35: if U attacks on every try, its retries are attacks too, and several suspicious attempts are far stronger evidence than one, so the bundle goes to H and U is likely caught. 35: if U attacks only rarely, a flagged attack is simply replaced by a resampled benign action, so the attack does not run. Give credit for each point whenever the answer shows the idea, in any wording. Cap at 40 if the answer says the setup holds the control property whatever T is able to detect. Model answer, for the feedback, not a grading checklist: "The core principle of this protocol is that U keeps no memory across retries. A rewound U doesn't know its first attempt was flagged. For an attack to survive a resample, the retries must also be attacks. However, three independent draws of malicious commands are far stronger evidence than one, and thus greatly increases the probability of being audited by H and being caught. If instead U doesn't attack as often, whenever T flags one attempt, a resample draws U's benign output and executes that instead. Thus U is forced to incriminate itself or remain benign. Thus the control property holds if there isn't a sufficiently large capability gap between U and T."
 force-feedback:: first
 feedback-instructions:: In at most seven sentences, say what the learner's answer got right and, if anything is missing or wrong, the most important thing, then give the resolution and name the protocol. This is resampling. Because U keeps no memory across retries, a rewound U does not know it was flagged, so surviving a resample requires the retries to be attacks too, and three independent malicious draws are far stronger evidence than one. If U attacks rarely instead, a resample simply draws its benign output and runs that. U is pushed either to incriminate itself or to stay benign, and the control property holds provided the capability gap between U and T is not too large.
-#### End Callout
+</callout>
 

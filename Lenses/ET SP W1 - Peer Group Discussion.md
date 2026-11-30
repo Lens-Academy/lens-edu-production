@@ -13,7 +13,7 @@ This section is **optional, but strongly recommended!** If you've formed a peer 
 
 **Roles:** rotate a **host** (opens the session and keeps the flow) and a **timekeeper** each week.
 
-:::callout {title="🗓️ Week 1 session plan (1h)" tone="blue"}
+<callout title="🗓️ Week 1 session plan (1h)" tone="blue">
 
 **20m · Introductions:** Go around and share your name, what you're studying, and what drew you to doing an impactful thesis.
 
@@ -26,7 +26,7 @@ This section is **optional, but strongly recommended!** If you've formed a peer 
 - Decide who hosts and keeps time next week
 - Set up a shared doc for commitments
 
-:::
+</callout>
 
 \## 💬 Week 1 discussion questions
 
@@ -35,11 +35,11 @@ This section is **optional, but strongly recommended!** If you've formed a peer 
 - Which career path was new or surprising to you? For your top career hypothesis, what's your biggest uncertainty?
 - If you think of your thesis as an Ikigai experiment, what might it help you explore or test?
 
-:::callout {title="💡 Tip" tone="amber"}
+<callout title="💡 Tip" tone="amber">
 
 There's no right answer this week. The goal is reflection and getting to know each other!
 
-:::
+</callout>
 
 #### Question: Open
 id:: 373dbea0-a669-4b5a-89ae-0e0fca85b28a

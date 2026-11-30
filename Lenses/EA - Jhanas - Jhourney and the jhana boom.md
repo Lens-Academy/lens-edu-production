@@ -12,12 +12,11 @@ tags:
 content::
 In the 2020s the jhanas spread beyond Buddhist retreat centres, mainly through tech and online meditation circles. A company called Jhourney sells retreats that promise to teach them in a week ([TIME, 2024](https://time.com/7007856/jhourney-meditation-jhanas-retreat-bliss/)). First, the company's own account, written by its CEO.
 
-#### Callout: Who is speaking
-tone:: amber
+<callout title="Who is speaking" tone="amber">
 #### Text
 content::
 This is marketing by a company that sells jhana retreats. The success rate it gives (60 to 70%) is its own figure, and the article does not say how a participant is judged to have reached jhana. The article quotes an investor calling the jhanas a "risk-free" tool. Compare that with the risks in the TIME report below.
-#### End Callout
+</callout>
 
 #### Article
 source:: [[../articles/zerfas-what-is-jhana-meditation-how-it-works-and-how-people-learn]]
@@ -70,5 +69,5 @@ Reflect their choice back precisely. Then give the strongest counterpoint the ar
 #### Text
 content::
 \## If you want more
-::card[[../Lenses/EA - Jhanas - A week at a jhana retreat]]
+<card>[[../Lenses/EA - Jhanas - A week at a jhana retreat]]</card>
 > A blogger describes his own Jhourney retreat day by day, which states he reached, and how it changed his beliefs. He says Jhourney did not sponsor the post.

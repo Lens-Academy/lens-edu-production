@@ -52,8 +52,7 @@ One common way of understanding the impact of a thesis is about the research tha
 
 **💡 Importantly, we want to highlight that it is a really ambitious goal for a thesis to solve an important problem, especially given your time and resource constraints.** As such, we think that the goal of this program/your thesis is not to put pressure on *definitely* having an impact on solving a massive problem like AI Safety but rather, to practice the skills of understanding HOW you would have an impact on such a problem area, for your thesis and your journey beyond.
 
-#### Callout: Info box: What does impact actually mean? Core concepts around impact.
-tone:: amber
+<callout title="Info box: What does impact actually mean? Core concepts around impact." tone="amber">
 
 #### Text
 content::
@@ -73,11 +72,9 @@ Here are a few core concepts (from Probably Good) that can help improve the way 
 
 Check out [this page](https://probablygood.org/core-concepts/) on Probably Good for the full list of core concepts!
 
-#### End Callout
+</callout>
 
-#### Callout: Info box: Widening our circle of compassion & consideration for impact (click to open)
-tone:: amber
-collapse:: closed
+<callout title="Info box: Widening our circle of compassion & consideration for impact (click to open)" tone="amber" collapse="closed">
 
 #### Text
 content::
@@ -95,4 +92,4 @@ We tend to focus on issues that immediately affect us, or that we frequently hea
    - Article: [What is longtermism and why do its critics think it is dangerous?](https://archive.ph/lVE3G#selection-605.0-605.65) (Richard Fisher, New Scientist)
    - Article: [The epistemic challenge to longtermism](https://link.springer.com/article/10.1007/s11229-023-04153-y) (Christian Tarsney)
 
-#### End Callout
+</callout>

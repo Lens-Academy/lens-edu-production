@@ -12,12 +12,11 @@ tags:
 content::
 Each experiment below comes from a teacher of this school, in their own instructions. They test different parts of the claim. Do the first now: it takes two minutes. The second is an optional 26-minute guided session. The third runs for two weeks and is the only one that tests whether the practice changes how often you suffer, which is what the happiness claim is about.
 
-#### Callout: Before you start
-tone:: amber
+<callout title="Before you start" tone="amber">
 #### Text
 content::
 If you have a history of dissociation, psychosis or severe depression, talk to a doctor or therapist before doing these practices for more than a few minutes. A 2025 paper proposing self-enquiry for use in psychotherapy names "acute psychological crises or active psychosis" as reasons not to use it ([Zhao 2025](https://www.nature.com/articles/s41599-025-04387-w)). All three experiments, like Ramana's self-enquiry, loosen the ordinary sense of self, and for some people that can turn into **depersonalisation** (defined in the previous lens). If during any experiment you feel unreal or cut off from yourself, or emotions go flat, stop. If it does not pass soon after you stop, stop practising and get help. [Cheetah House](https://www.cheetahhouse.org/), founded by Willoughby Britton, whose study is in the previous lens, supports meditators in difficulty.
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -37,18 +36,16 @@ feedback-instructions:: The learner did Douglas Harding's pointing experiment as
 
 Reflect their description back precisely. Separate what they saw (for example: no face, a blur of nose, the finger, the room) from interpretation (for example: "boundless awareness", "my true nature"). If their report matches Lang's, ask one question: did seeing this change how they felt, or only what they noticed? The school's happiness claim needs the first. If they saw something different (for example the edge of their nose or glasses), treat that as a real finding. Do not tell them what they should have seen. 50 to 100 words. One reply, then send them on. No generic praise.
 
-#### Callout: More on the headless way
-collapse:: closed
+<callout title="More on the headless way" collapse="closed">
 #### Text
 content::
 In this essay for *Psyche*, the researcher Brentyn Ramm explains how Harding's experiments relate to Zen and Advaita, and gives a second experiment with a mirror. About 10 minutes.
 #### Article
 source:: [[../articles/ramm-to-experience-zen-like-awakening-try-going-the-headless-way]]
 optional:: true
-#### End Callout
+</callout>
 
-#### Callout: Another two-minute experiment
-collapse:: closed
+<callout title="Another two-minute experiment" collapse="closed">
 #### Text
 content::
 The meditation teacher [Loch Kelly](https://lochkelly.org/loch-kelly) calls short practices like this **glimpses**: brief shifts of attention to the awareness that is already present. He says they take "from ten seconds to ten minutes". This one tests his claim that the well-being you felt in a good moment does not depend on that place or moment.
@@ -56,7 +53,7 @@ The meditation teacher [Loch Kelly](https://lochkelly.org/loch-kelly) calls shor
 source:: [[../articles/kelly-get-a-glimpse-of-effortless-mindfulness]]
 from:: Effortless mindfulness glimpses can be done with eyes closed or open anytime during your day.
 to:: It does not require you to go to any particular place in the past or the future once it’s discovered within.
-#### End Callout
+</callout>
 
 #### Text
 content::

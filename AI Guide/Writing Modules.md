@@ -30,7 +30,7 @@ optional:: true                       ← learner may skip
 hide:: true                           ← hidden from the module page (requires optional:: true)
 ```
 
-- A hidden lens (`hide:: true`) stays a member of the module: `::card[[lens]]` links to it resolve in-module without a sidebar entry. Linking a lens that is not a member deep-links into whatever other module contains it, even cross-course.
+- A hidden lens (`hide:: true`) stays a member of the module: `<card>[[lens]]</card>` links to it resolve in-module without a sidebar entry. Linking a lens that is not a member deep-links into whatever other module contains it, even cross-course.
 - A (sub-)module usually consists out of one or more LOs and one or more lenses
 - Submodules are optional ways to further structure modules into sensible chunks
 - Learning outcomes should be linked at the top of a (sub-)module. Their test is rendered at the end of it.
@@ -52,5 +52,5 @@ hide:: true                           ← hidden from the module page (requires 
 ## Recommended patterns
 - Before presenting a reading/video, ask one or multiple pre-reading primer questions in a separate lens.
 - Add optional lenses with more in-depth readings/exercises for curious readers
-		- If you want to add many, link them via `::card` footers inside a "Dive deeper" lens. (see [[Writing Lenses]])
+		- If you want to add many, link them via `<card>` footers inside a "Dive deeper" lens. (see [[Writing Lenses]])
 - When a module runs too long, make readings or lenses optional (`optional:: true` on the `# Lens:` block) instead of deleting them. Curious learners keep the depth, and the required path gets shorter.

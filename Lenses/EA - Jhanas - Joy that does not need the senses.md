@@ -51,5 +51,5 @@ Good predictions are observable and could come out either way. If true: for exam
 #### Text
 content::
 \## If you want more
-::card[[../Lenses/EA - Jhanas - Burbea's introduction to the jhanas]]
+<card>[[../Lenses/EA - Jhanas - Burbea's introduction to the jhanas]]</card>
 > Burbea's whole opening talk: the texts read aloud with his comments, why he distrusts arguments over which states "count", and how he wants jhana practice approached.

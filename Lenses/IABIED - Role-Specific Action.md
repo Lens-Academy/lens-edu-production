@@ -154,18 +154,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Elected Officials Recognize Threat]]
+<card>[[../Lenses/IABIED - QA - Elected Officials Recognize Threat]]</card>
 
 > Explores how elected officials privately acknowledge the risk but feel unable to speak, a direct extension of the chapter's call to skeptical politicians.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Is It Hopeless]]
+<card>[[../Lenses/IABIED - QA - Is It Hopeless]]</card>
 
 > Addresses the argument that political action won't make a difference, the pessimist's counterpoint to the chapter's calls to action.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Shut Down Global AI Development]]
+<card>[[../Lenses/IABIED - QA - Shut Down Global AI Development]]</card>
 
 > Examines the feasibility of the worldwide halt the chapter advocates, extending the chapter's policy argument into practical questions about implementation.

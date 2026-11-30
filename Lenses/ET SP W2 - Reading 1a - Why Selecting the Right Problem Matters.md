@@ -9,8 +9,7 @@ tags: [wip]
 content::
 \# Week 2 Reading: Selecting Your High-Impact Problem
 
-#### Callout: Overview
-tone:: blue
+<callout title="Overview" tone="blue">
 
 #### Text
 content::
@@ -18,7 +17,7 @@ This week focuses on how your thesis can make a real-world impact by addressing 
 
 **Important Note:** We want to highlight that impacting the world through your thesis is a really ambitious goal, especially given your time and resource constraints. As such, the goal of these exercises is not to put pressure on *definitely* having an impact on solving a massive problem. Instead, they are designed to help you practice thinking strategically about how research can increase the chance of real-world impact, and to train the mindset of approaching high-impact work, both for your thesis and beyond.
 
-#### End Callout
+</callout>
 
 #### Text
 content::

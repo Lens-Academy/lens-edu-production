@@ -54,9 +54,7 @@ Tap each option below to open it.
 
 \### Option 1: Groups of 4-5 (standard mastermind)
 
-#### Callout: Explore Option 1: Mastermind
-tone:: neutral
-collapse:: closed
+<callout title="Explore Option 1: Mastermind" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -84,7 +82,7 @@ This is our recommended default. Two students are in the hot seat each week, usi
 
 See [the Mastermind Structure guide](https://lensacademy.org/courses/et-accelerator-facilitator-guides/module/et-fg-resources#mastermind-structure) for the full 20m hot seat structure and prompts.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -95,15 +93,13 @@ With more than 5 people, break into smaller units so everyone still gets meaning
 - ⭐ **Option 2a: Pods of 3** - everyone gets a 15m slot every week (best for around 6 people)
 - **Option 2b: Mastermind groups of 4-5** - two parallel groups running Option 1 (for 8-10 people)
 
-:::callout {title="💻 Running this virtually?" tone="blue"}
+<callout title="💻 Running this virtually?" tone="blue">
 
 If your sessions run over 1h, or you'd like to use breakout rooms (for example, for pods of 3 or parallel Mastermind groups), we recommend [Jitsi Meet](https://jitsi.org/). It's free, has no time limit, supports breakout rooms, and participants can join from a browser without creating an account.
 
-:::
+</callout>
 
-#### Callout: Explore Option 2a: Pods of 3
-tone:: neutral
-collapse:: closed
+<callout title="Explore Option 2a: Pods of 3" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -119,11 +115,9 @@ Because there are only two listeners, encourage each person to take on the role 
 
 Pods use a shorter version of the hot seat, so [the Mastermind Structure guide](https://lensacademy.org/courses/et-accelerator-facilitator-guides/module/et-fg-resources#mastermind-structure) and its prompts are still useful here - just scale the timings down to 5m sharing and 10m feedback.
 
-#### End Callout
+</callout>
 
-#### Callout: Explore Option 2b: Mastermind groups of 4-5
-tone:: neutral
-collapse:: closed
+<callout title="Explore Option 2b: Mastermind groups of 4-5" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -135,15 +129,13 @@ If you have 8-10 people (or prefer the fuller mastermind experience), split into
 
 Each group follows the standard hot seat structure, so see [the Mastermind Structure guide](https://lensacademy.org/courses/et-accelerator-facilitator-guides/module/et-fg-resources#mastermind-structure) for the full 20m structure and prompts.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 \### Option 3: Discussion-focused format (when worksheets are still early)
 
-#### Callout: Explore Option 3: Discussion-focused format
-tone:: neutral
-collapse:: closed
+<callout title="Explore Option 3: Discussion-focused format" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -164,10 +156,9 @@ Instead, run the session more like a reading group:
 
 **Moving towards hot seats.** Treat this as a ramp, not a permanent track. Once a few students have more developed worksheets, try one hot seat per session alongside the discussion, and build from there.
 
-#### End Callout
+</callout>
 
-#### Callout
-tone:: amber
+<callout tone="amber">
 
 #### Text
 content::
@@ -181,4 +172,4 @@ content::
 - **Model vulnerability.** If/when the room feels hesitant, share a real uncertainty of your own to set the tone
 - **Check in mid-program.** Around Week 4, ask the group what's working and adjust the format if needed
 
-#### End Callout
+</callout>

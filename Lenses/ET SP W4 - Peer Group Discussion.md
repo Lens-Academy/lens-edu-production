@@ -13,7 +13,7 @@ This section is **optional, but strongly recommended!** If you've formed a peer 
 
 **Roles:** rotate a **host** (opens the session and keeps the flow) and a **timekeeper** each week.
 
-:::callout {title="🗓️ Session plan (1h)" tone="blue"}
+<callout title="🗓️ Session plan (1h)" tone="blue">
 
 **5m · Check-in:** One word or one sentence on how you're arriving this week.
 
@@ -30,7 +30,7 @@ One person notes everyone's commitments in a shared doc so you can check in on t
 
 **5m · Close:** Each person says their one commitment for next week out loud, and confirm your next session time.
 
-:::
+</callout>
 
 \## 💬 Week 4 discussion questions
 
@@ -38,11 +38,11 @@ One person notes everyone's commitments in a shared doc so you can check in on t
 - When you imagine hitting send on an outreach email, what does that inner voice say? If it's trying to protect you from something, what might it be?
 - How can this group support you in reaching out to stakeholders this week?
 
-:::callout {title="💡 Tip" tone="amber"}
+<callout title="💡 Tip" tone="amber">
 
 Celebrate every email sent, not just replies! And go gently with the inner-voice question: invite, don't push. Most people feel this.
 
-:::
+</callout>
 
 #### Question: Open
 id:: 88844469-ebdd-4dcd-b0bc-766c5d572e7b

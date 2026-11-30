@@ -35,8 +35,7 @@ Before designing solutions, it is really valuable to first identify what specifi
 - **Resource waste** - investing time and money in ineffective approaches
 - **Missing leverage points** - failing to identify where small changes could have big impacts
 
-#### Callout: The "Premature Solution" Failure Mode
-tone:: green
+<callout title="The &quot;Premature Solution&quot; Failure Mode" tone="green">
 
 #### Text
 content::
@@ -46,7 +45,7 @@ A common failure mode is working on problems too quickly without deeply understa
 
 **Example:** A well-intentioned organization decides to solve malnutrition by shipping vitamin supplements to a rural community. However, they never investigated the root causes. It turns out the real problem wasn't a lack of vitamins, but a lack of clean water, causing chronic diarrhea that prevented nutrient absorption. The supplements were largely wasted, and the underlying problem persisted.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -63,9 +62,7 @@ content::
 - **Lack of implementation of effective solutions:** This often occurs when we already know what works, but those solutions are not reaching people at scale. The key question here is: **do we know what works but struggle to deploy solutions at scale?** This is important because even highly effective interventions fail to produce impact if they are not actually adopted.
    - It can usually be broken down into several subtypes (3a to 3d), each requiring a different approach: 3a) insufficient delivery capacity, 3b) low awareness or prioritization, 3c) lack of supportive policies or funding, and 3d) poor coordination between actors. Addressing this category often involves improving delivery systems, increasing awareness and advocacy, unlocking policy or resource pathways, or aligning fragmented stakeholders so that proven solutions can achieve their intended impact.
 
-#### Callout: Table Summary of Categories of Bottlenecks (click to open)
-tone:: neutral
-collapse:: closed
+<callout title="Table Summary of Categories of Bottlenecks (click to open)" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -78,7 +75,7 @@ content::
 | **3c) Lack of Policy/Resource Support** | **Are solutions constrained by insufficient funding or policies?** Even effective solutions cannot scale without the resources and enabling structures to support them. | Proven interventions exist but lack sustainable funding, regulatory or policy barriers, and misaligned incentives among stakeholders | Work with policy advocacy groups or think tanks; build partnerships between funders, implementers, and policymakers | **Clean energy adoption** – Proven renewable technologies exist, but scaling requires supportive subsidies, regulations, and investment alignment |
 | **3d) Lack of Coordination** | **Are solutions or actors fragmented, with little alignment across efforts?** Poor coordination wastes resources and duplicates work. | Multiple actors working in silos; duplication of projects; gaps or overlaps in services experienced by beneficiaries | Organize or facilitate collaboration spaces (workshops, conferences, coalition-building); Propose frameworks or governance models to align efforts | **Climate adaptation programs** – NGOs, governments, and donors work separately, leading to overlapping projects and inefficient resource use |
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -177,9 +174,7 @@ With your shortlist of 5-10 candidate questions in hand, the final step is makin
 
 **Good news: you don't have to do the maths by hand!** Step 4 of your Week 3 Worksheet has a built-in Weighted Factor Model tool that does this for you automatically. It starts you off with a set of example factors and weights that you can rename, remove or add to, shows a running total so you can see whether your weights add up to 100, gives you a grid to score each shortlisted question on every factor, and then calculates the weighted scores and ranks your questions for you. It also asks for your gut favourite, so you can see straight away whether your gut and the model agree. (If you would rather work in a spreadsheet, the worksheet also links a template you can copy.)
 
-#### Callout: 💡 Example: how one person might weight their factors (click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💡 Example: how one person might weight their factors (click to open)" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -205,7 +200,7 @@ Imagine a master's student in economics who is fairly sure they want to work in 
 
 A different person would weight things differently. For example, someone who is already settled on their career path might shift most of the weight towards the problem area, while someone who cares deeply about their local community might raise community impact. There is no single right answer, and the point is to make your own priorities explicit!
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -227,10 +222,9 @@ By the end, you should have your top 1-2 research questions jotted down, along w
 
 👉 **Ready? Head to this week's worksheet:**
 
-::card[[../Lenses/ET W3 - Worksheet - Generating and Prioritising Research Questions|Week 3 Worksheet: Generating & Prioritising Research Questions]]
+<card>[[../Lenses/ET W3 - Worksheet - Generating and Prioritising Research Questions|Week 3 Worksheet: Generating & Prioritising Research Questions]]</card>
 
-#### Callout: ⭐ Quick check-in on this week's readings
-tone:: purple
+<callout title="⭐ Quick check-in on this week's readings" tone="purple">
 
 #### Question: Rating
 id:: 7d13dbcf-06b3-4f0b-b144-c31d87ee2cc4
@@ -238,9 +232,7 @@ content:: How valuable were this week's readings for you?
 low-label:: Not valuable
 high-label:: Very valuable
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 075c1061-c4d0-4a0a-ad5e-1e8ee155d5bc
@@ -248,6 +240,6 @@ content:: Anything you'd like to share about this week's readings? What landed, 
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

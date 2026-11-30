@@ -36,8 +36,7 @@ Through this lens, your thesis becomes more than an academic requirement. It bec
 
 Next week, we'll take the "what the world needs" dimension further, moving from the broad landscape of impactful problems toward a specific one you'll carry through the rest of the program.
 
-#### Callout: 📚 Additional Resources on Ikigai
-tone:: neutral
+<callout title="📚 Additional Resources on Ikigai" tone="neutral">
 
 #### Text
 content::
@@ -45,7 +44,7 @@ content::
 - **[Ikigai: what it is and how to use ikigai to find your purpose — Calm Blog](https://www.calm.com/blog/ikigai)**
 - **[An Introduction To Ikigai: Your Reason For Being | Medium](https://medium.com/@terrayou/an-introduction-to-ikigai-your-reason-for-being-3c9e850392d8)**
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -59,10 +58,9 @@ content::
 
 👉 **Ready? Head to this week's worksheet:**
 
-::card[[../Lenses/ET SP W1 - Worksheet - My Foundations to Impact|Week 1 Worksheet: My Foundations to Impact]]
+<card>[[../Lenses/ET SP W1 - Worksheet - My Foundations to Impact|Week 1 Worksheet: My Foundations to Impact]]</card>
 
-#### Callout: ⭐ Quick check-in on this week's readings
-tone:: purple
+<callout title="⭐ Quick check-in on this week's readings" tone="purple">
 
 #### Question: Rating
 id:: f4915f66-a6d7-4743-a2a1-6b9d654a4cfb
@@ -70,9 +68,7 @@ content:: How valuable were this week's readings for you?
 low-label:: Not valuable
 high-label:: Very valuable
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 1d63aeee-b611-48e7-8c75-459e111f7378
@@ -80,6 +76,6 @@ content:: Anything you'd like to share about this week's readings? What landed, 
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

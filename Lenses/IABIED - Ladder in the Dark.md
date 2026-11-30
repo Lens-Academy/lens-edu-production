@@ -156,24 +156,24 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Making Sense of the Death Race]]
+<card>[[../Lenses/IABIED - QA - Making Sense of the Death Race]]</card>
 
 > Directly addresses the competitive dynamics driving the AI race: why each actor feels they can't stop even knowing the danger.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Cooperate to Build Safely]]
+<card>[[../Lenses/IABIED - QA - Cooperate to Build Safely]]</card>
 
 > Explores whether international cooperation could solve the ladder problem, which matters for evaluating whether the collective-action tragedy has a way out.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Rush Ahead Good Guys]]
+<card>[[../Lenses/IABIED - QA - Rush Ahead Good Guys]]</card>
 
 > Tackles the argument that safety-conscious actors should race to win before the reckless ones do, a direct counter to the ladder framing.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Can Technology Be Stopped]]
+<card>[[../Lenses/IABIED - QA - Can Technology Be Stopped]]</card>
 
 > Addresses the pessimist question: is stopping the ladder even possible? Sets up the treaty argument in Chapter 13.

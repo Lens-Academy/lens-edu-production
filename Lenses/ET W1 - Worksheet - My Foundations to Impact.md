@@ -9,28 +9,27 @@ tags: [wip]
 content::
 \# Week 1 Worksheet: My Foundations to Impact
 
-#### Callout: Instructions
-tone:: blue
+<callout title="Instructions" tone="blue">
 
 #### Text
 content::
 This worksheet is designed to help you explore and clarify the foundations of your impactful thesis and emerging career path. The goal is to guide you in designing a thesis that is not only meaningful and energising for you (aligned with your Ikigai) but also a practical stepping stone toward a high-impact career.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 📖 **Recommended additional read:** our guide on using AI tools well as you work through your worksheets and thesis.
 
-::card[[../Lenses/ET Additional - Using AI Tools Well|Using AI Tools Well]]{allow-external}
+<card allow-external>[[../Lenses/ET Additional - Using AI Tools Well|Using AI Tools Well]]</card>
 
-:::callout {title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral"}
+<callout title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral">
 
 1. [[#^part-1|**Part 1: Exploring Your Ikigai**]]: reflect on what you love, what you're good at, what the world needs, and what you can be paid for
 2. [[#^part-2|**Part 2: Your Thesis as an Ikigai Experiment**]]: draft your thesis-as-Ikigai statement and up to 3 career hypotheses
 3. [[#^part-3|**Part 3. Next Steps**]]: note your open questions to bring to your discussion
 
-:::
+</callout>
 
 ---
 
@@ -105,9 +104,7 @@ Here, explore drafting a few career hypotheses that you are interested in, and t
 
 Before listing out your career hypotheses, we recommend reviewing the list of impactful career paths in Week 1’s reading. Pick a few resources to look through, especially paths you may not have yet considered!
 
-#### Callout: 💡 Example: How to fill in a Career Hypothesis (click to open)
-tone:: blue
-collapse:: closed
+<callout title="💡 Example: How to fill in a Career Hypothesis (click to open)" tone="blue" collapse="closed">
 
 #### Text
 content::
@@ -124,11 +121,9 @@ content::
 
 *Notice how each answer is specific, honest about what Sofia doesn't know yet, and uses the thesis as a small experiment rather than a final commitment!*
 
-#### End Callout
+</callout>
 
-#### Callout: Career Hypothesis #1
-tone:: purple
-collapse:: open
+<callout title="Career Hypothesis #1" tone="purple" collapse="open">
 
 #### Question: FillBlank
 id:: 18a65dd6-1692-4216-bb32-6a4f2994c9d4
@@ -139,11 +134,9 @@ content::
 3. My top uncertainties or needs to pursue this path are {{blank}}
 4. I can design my thesis to explore these uncertainties or needs by {{blank}}
 
-#### End Callout
+</callout>
 
-#### Callout: Career Hypothesis #2 (optional)
-tone:: purple
-collapse:: closed
+<callout title="Career Hypothesis #2 (optional)" tone="purple" collapse="closed">
 
 #### Question: FillBlank
 id:: abca84da-7643-4b05-8c00-2e2d6b950a99
@@ -155,11 +148,9 @@ content::
 4. I can design my thesis to explore these uncertainties or needs by {{blank}}
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: Career Hypothesis #3 (optional)
-tone:: purple
-collapse:: closed
+<callout title="Career Hypothesis #3 (optional)" tone="purple" collapse="closed">
 
 #### Question: FillBlank
 id:: 9841286c-9d9f-406e-8449-ff77d4caaa16
@@ -171,7 +162,7 @@ content::
 4. I can design my thesis to explore these uncertainties or needs by {{blank}}
 optional:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -198,10 +189,9 @@ What a beautiful first step on your journey - we're so glad you're here! 💛
 
 **Next up: this week's Journalling prompts** 👇 Take a few minutes to go deeper on your Ikigai.
 
-::card[[../Lenses/ET W1 - Journalling - Journaling on My Ikigai|Week 1 Journalling: Journaling on My Ikigai]]
+<card>[[../Lenses/ET W1 - Journalling - Journaling on My Ikigai|Week 1 Journalling: Journaling on My Ikigai]]</card>
 
-#### Callout: 🪞 After your group discussion: reflection
-tone:: green
+<callout title="🪞 After your group discussion: reflection" tone="green">
 
 #### Text
 content::
@@ -218,10 +208,9 @@ content::
 placeholder:: e.g. something I will do differently in my project is...
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: ⭐ Quick check-in on this week's worksheet
-tone:: purple
+<callout title="⭐ Quick check-in on this week's worksheet" tone="purple">
 
 #### Question: Rating
 id:: 4b37c963-f85b-4c44-95e5-cdff8dcbf9f4
@@ -229,9 +218,7 @@ content:: How useful was this week's worksheet for you?
 low-label:: Not useful
 high-label:: Very useful
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 481c7906-6491-49a0-8f22-cdbfec1f784a
@@ -239,6 +226,6 @@ content:: Anything you'd like to share about this week's worksheet? What helped,
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

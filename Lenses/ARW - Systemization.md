@@ -30,12 +30,11 @@ feedback-instructions:: The learner has just done the CFAR Handbook's Systemizat
 from:: "When setting up productivity systems, changing routines"
 to:: "ends up not being worthwhile."
 
-#### Callout: Why small distractions are worth removing (optional)
-collapse:: closed
+<callout title="Why small distractions are worth removing (optional)" collapse="closed">
 #### Article
 from:: "## **Motivating Perspective #1: Increasing Marginal Returns**"
 to:: "even when the cost of doing so seems to exceed the immediate benefit."
-#### End Callout
+</callout>
 
 #### Article
 from:: "## **Motivating Perspective #2: TAPs**"
@@ -56,8 +55,7 @@ Pick one snag from your scan that you would like to fix. Small is fine. If you h
 placeholder:: e.g. Reading group: I search my email for the link each Monday. Not effortless (5 minutes of searching), not reliable (I miss it if the thread is buried), invisible enough.
 feedback-instructions:: The learner picked one recurring snag from their own life and judged how they handle it now against the CFAR Handbook's three qualities of a good system: effortless (no ongoing willpower or repeated decisions), reliable (works close to every time, so you can stop holding it in mind), invisible (stays out of sight until needed). Ungraded. Reply in 2 to 4 sentences. If they skipped a quality, ask about it in one short question. If a judgement looks off (for example calling "I just remember" reliable), say so plainly in one sentence. Do not suggest a system: the chat below is where they design one. No praise.
 
-#### Callout: More from the chapter: ideas for getting started, and systems that improve themselves (optional)
-collapse:: closed
+<callout title="More from the chapter: ideas for getting started, and systems that improve themselves (optional)" collapse="closed">
 #### Article
 from:: "## **Advice for getting started**"
 to:: "see if you can devise a way to prevent similar tasks from catching your attention in the future."
@@ -65,7 +63,7 @@ to:: "see if you can devise a way to prevent similar tasks from catching your at
 #### Article
 from:: "## **Meta-systems**"
 to:: "should be transitional as you work toward effortlessness, reliability, and invisibility."
-#### End Callout
+</callout>
 
 #### Article
 from:: "## **A general systemizing algorithm**"
@@ -77,9 +75,9 @@ content::
 
 Here is the snag you picked, and the rest of your scan:
 
-::answer{id="2d18d34b-429b-4992-bb1e-d030431b385e" fallback="You haven't picked a snag yet. Scroll up to the question after the three qualities."}
+<answer id="2d18d34b-429b-4992-bb1e-d030431b385e">You haven't picked a snag yet. Scroll up to the question after the three qualities.</answer>
 
-::answer{id="51a06d21-3031-4692-9f07-a3f99218fa40" fallback="You haven't written your snags yet. Scroll up to the scan and list a few."}
+<answer id="51a06d21-3031-4692-9f07-a3f99218fa40">You haven't written your snags yet. Scroll up to the scan and list a few.</answer>
 
 Work on the snag you picked, or switch to another one from your scan or your bugs list if it fits better. A small one is a good first choice: the handbook advises building skill on small problems before big ones.
 

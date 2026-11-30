@@ -155,18 +155,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Gradient Descent Matters]]
+<card>[[../Lenses/IABIED - QA - Gradient Descent Matters]]</card>
 
 > The readable code is the machinery for growing the AI, not the AI itself: a closer look at exactly what engineers can and cannot shape about a trained model.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Building Without Understanding]]
+<card>[[../Lenses/IABIED - QA - Building Without Understanding]]</card>
 
 > How gradient descent, like evolution before it, can produce capable systems no one understands, and why that same lack of understanding blocks prediction and control.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Do Experts Understand AIs]]
+<card>[[../Lenses/IABIED - QA - Do Experts Understand AIs]]</card>
 
 > Documents that even frontier-lab researchers cannot read their models' internals, with concrete cases of hidden reasoning: the epistemic gap made vivid.

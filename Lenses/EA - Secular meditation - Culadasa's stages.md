@@ -36,14 +36,13 @@ And how long it takes.
 from:: Something needs to be said about the time required
 to:: with occasional longer periods of practice.
 
-#### Callout: Weighing the claims
-tone:: amber
+<callout title="Weighing the claims" tone="amber">
 #### Text
 content::
 The handout opens by calling this "the easiest and most effective method ever taught". It gives no comparison with other methods to support that. We found no trial that tests the stage model or how long the stages take, so the evidence is Culadasa's teaching experience and his students' reports.
 
 In August 2019 the board of Dharma Treasure, the organisation he led, published a letter denouncing him for sexual misconduct, wrong speech and "taking what is not freely given". He disputed the allegations and in 2021 released a 33-page account of his side ([Guru Viking](https://www.guruviking.com/podcast/ep78-culadasa-denounced-in-the-dharma)). This does not show whether the stage model is accurate. You may still want to weigh it against his description of stage 10, where strong desire is "noticeably attenuated" and anger and ill-will "virtually disappear". The same passage says that stage 10 is not yet permanent freedom from suffering.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 0963b344-c728-4fb2-b43d-082246edc633

@@ -205,24 +205,24 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Muddle Through]]
+<card>[[../Lenses/IABIED - QA - Muddle Through]]</card>
 
 > Whether the field can "muddle through" the alchemy stage to engineering by ordinary trial and error, and what's structurally different about ASI alignment that makes this trajectory unavailable.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Reckless Means Incompetent]]
+<card>[[../Lenses/IABIED - QA - Reckless Means Incompetent]]</card>
 
 > Engages the question of whether the alchemy-stage diagnosis is a critique of competence or of the conditions under which competent people are operating. Important for holding the diagnosis with the right valence.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Problem Not Treated with Respect]]
+<card>[[../Lenses/IABIED - QA - Problem Not Treated with Respect]]</card>
 
 > Why the public-facing reasoning of AI lab leadership matters, and what "treating the problem with respect" would actually look like if it were happening.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Early Warnings]]
+<card>[[../Lenses/IABIED - QA - Early Warnings]]</card>
 
 > The historical pattern of fields ignoring early warnings from people with field-internal expertise. A direct parallel to the Dartmouth 1955 / fifty-years-of-failure anchor.

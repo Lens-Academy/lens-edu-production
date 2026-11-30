@@ -60,8 +60,7 @@ content::
 *What new perspectives or beliefs could help you value growth, learning, and curiosity, as opposed to just outcomes?*
 optional:: true
 
-#### Callout: ⭐ Quick check-in on this week's journalling
-tone:: purple
+<callout title="⭐ Quick check-in on this week's journalling" tone="purple">
 
 #### Question: Rating
 id:: 6f458871-069f-4421-a37d-737f2236883a
@@ -70,9 +69,7 @@ low-label:: Not meaningful
 high-label:: Very meaningful
 optional:: true
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 02187f60-cfaa-4454-9897-15de880fe3eb
@@ -80,6 +77,6 @@ content:: Anything you'd like to share about this week's journalling prompts? Wh
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

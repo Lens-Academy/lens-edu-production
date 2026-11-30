@@ -20,8 +20,7 @@ Each experiment below takes its instructions from a source you have read. The do
 
 **Safety.** Before and after any practice experiment, ask yourself specifically whether you feel flat, disconnected, anxious or over-stimulated, and whether daily life is harder ([Britton et al. 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8845498/)). Risk is higher with a previous mental disorder, after retreats, and with a tendency to repetitive negative thinking ([Pauly et al. 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8693904/)). If your functioning drops, stop and talk to a doctor or therapist.
 
-#### Callout: 1. Name the feeling (affect labelling)
-collapse:: closed
+<callout title="1. Name the feeling (affect labelling)" collapse="closed">
 #### Text
 content::
 **Claim tested:** putting a feeling into words lowers its grip.
@@ -37,30 +36,27 @@ content::
 **Dose:** whenever a strong feeling comes up, for one to two weeks. Say or write one sentence naming the feeling and what it is about.
 **Measure:** distress 0 to 10 just before and about two minutes after, plus a note of what you did next.
 **Caveat:** in this study, the labelling group's skin conductance dropped more, but their self-reported fear did not ([Kircanski et al. 2012](https://static1.squarespace.com/static/651b09f505bc433349d85ab7/t/651d47e8791e770130934609/1696417769888/Kircanski(2012)PsychSci.pdf)). Your 0 to 10 rating may miss what changes.
-#### End Callout
+</callout>
 
-#### Callout: 2. Accept or reappraise, week by week
-collapse:: closed
+<callout title="2. Accept or reappraise, week by week" collapse="closed">
 #### Text
 content::
 **Claim tested:** reappraisal lowers a feeling more, acceptance is easier ([Troy et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6188704/)).
 **Instruction:** Troy's two instructions from the first reading of this module, adapted from a film clip to your day. Reappraisal week: "try to think about the situation you see in a more positive light". Acceptance week: "try to experience your feelings fully and do not try to control or change them in any way".
 **Dose:** four weeks, alternating: reappraisal, acceptance, reappraisal, acceptance. Each evening, use that week's instruction on the day's most upsetting moment, or on the moment itself if you remember to.
 **Measure:** distress 0 to 10 before and after, how difficult it was 0 to 10 (Troy asked about difficulty too), and the NAS-7 at the end of each week.
-#### End Callout
+</callout>
 
-#### Callout: 3. The Stoic judgement table
-collapse:: closed
+<callout title="3. The Stoic judgement table" collapse="closed">
 #### Text
 content::
 **Claim tested:** feelings follow judgements, and correcting the judgement changes the feeling.
 **Instruction:** the Stoic Week practice from earlier in this module. When you notice the early signs of an upsetting feeling, step back ("this is an impression"), postpone acting on it, and later ask the handbook's three questions: is this within my power, what would a wise person do, what strengths do I have to meet it ([Stoic Week 2016 handbook](https://modernstoicism.com/wp-content/uploads/2016/10/Stoic-Week-2016-Handbook-Stoicism-Today.pdf)). The handbook suggests postponing strong feelings to an evening reflection. In that reflection, write down one upset, the judgement it rested on, and how you could judge it differently.
 **Dose:** one week, about 10 minutes a day.
 **Measure:** for each upset, how strong it was at its peak and an hour later, 0 to 10. Compare with a week before you start, rated the same way.
-#### End Callout
+</callout>
 
-#### Callout: 4. Pain and resistance
-collapse:: closed
+<callout title="4. Pain and resistance" collapse="closed">
 #### Text
 content::
 **Claim tested:** suffering is pain multiplied by resistance (S = P x R), so dropping resistance lowers suffering even when pain stays.
@@ -76,10 +72,9 @@ content::
 **Dose:** 10 minutes, whenever there is pain or a strong feeling, for one to two weeks.
 **Measure:** rate pain (how strong the sensation is) and suffering (how bad it is to have it) separately, 0 to 10 each, before and after. If S = P x R holds for you, suffering should drop more than pain.
 **Safety:** Shinzen notes that pain may at first seem to get worse when you focus on it, and says this is temporary. Use this on pain that is already known and checked. New or unexplained pain belongs with a doctor first.
-#### End Callout
+</callout>
 
-#### Callout: 5. The self-compassion break
-collapse:: closed
+<callout title="5. The self-compassion break" collapse="closed">
 #### Text
 content::
 **Claim tested:** meeting a painful moment with kindness reduces distress. The trial evidence and its critics are in the comparison table.
@@ -89,10 +84,9 @@ content::
 content::
 **Dose:** whenever something painful happens, for one to two weeks.
 **Measure:** distress 0 to 10 before and two minutes after. Neff runs paid trainings ([self-compassion.org](https://self-compassion.org/)).
-#### End Callout
+</callout>
 
-#### Callout: 6. Optional extras: RAIN and soothing rhythm breathing
-collapse:: closed
+<callout title="6. Optional extras: RAIN and soothing rhythm breathing" collapse="closed">
 #### Text
 content::
 Two more packaged practices. We found no trial of RAIN itself. In our reading, it combines acceptance (its "allow" step) with self-compassion (its "nurture" step). The meditation teacher Tara Brach walks through the four steps on a moment of her own anxiety:
@@ -107,7 +101,7 @@ content::
 Soothing rhythm breathing comes from Paul Gilbert's compassion-focused therapy. Its instructions are in his free client handout, "Exercise 1: Soothing Rhythm Breathing" on page 38: find a slightly slower, deeper breath, about three seconds in, a short hold, and three seconds out, and let it be smooth and even ([Gilbert, compassion handout](https://www.getselfhelp.co.uk/docs/gilbert-compassion-handout.pdf)).
 
 **Dose and measure for either:** as for the self-compassion break, whenever something painful happens, for one to two weeks, rating distress 0 to 10 before and two minutes after. These are our suggestions, not the authors'.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 6c1712d4-0bd2-4946-a0cb-641c997ad7af

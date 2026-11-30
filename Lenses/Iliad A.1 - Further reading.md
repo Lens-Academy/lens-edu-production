@@ -200,10 +200,10 @@ Against many plans, empirical and theoretical
 
 * [On how various plans miss the hard bits of the alignment challenge](https://www.lesswrong.com/posts/3pinFH3jerMzAvmza/on-how-various-plans-miss-the-hard-bits-of-the-alignment): Arguing about everyone else’s (empirical) plan
 
-:::callout {title="Teaching note" tone="neutral" collapse="closed"}
+<callout title="Teaching note" tone="neutral" collapse="closed">
 
 The first **2.5 hours** of this day are devoted to welcoming the participants and having introductory 1-1’s. This leaves 4.0 hours to the actual content, split into four sessions.
 
 First, explain to the students that this is mostly a conceptual day: The aim is to understand a basic decomposition of the problem of safe AI into specifying an alignment target  and solving the technical alignment problem, which can itself decompose further. We also discuss the basic role that goal-directedness plays in the risks, and basic views on the risk landscape. The aim is that after this day, all students are broadly on the same page about what the alignment problem is, and have some basic impression of how the rest of the course relates to the problem.
 
-:::
+</callout>

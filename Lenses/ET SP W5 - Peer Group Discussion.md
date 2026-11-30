@@ -13,7 +13,7 @@ This section is **optional, but strongly recommended!** If you've formed a peer 
 
 **Roles:** rotate a **host** (opens the session and keeps the flow) and a **timekeeper** each week.
 
-:::callout {title="🗓️ Session plan (1h)" tone="blue"}
+<callout title="🗓️ Session plan (1h)" tone="blue">
 
 **5m · Check-in:** One word or one sentence on how you're arriving this week.
 
@@ -30,7 +30,7 @@ One person notes everyone's commitments in a shared doc so you can check in on t
 
 **5m · Close:** Each person says their one commitment for next week out loud, and confirm your next session time.
 
-:::
+</callout>
 
 \## 💬 Week 5 discussion questions
 
@@ -38,11 +38,11 @@ One person notes everyone's commitments in a shared doc so you can check in on t
 - Has anything from your outreach or interviews so far changed your Theory of Change?
 - What feedback, guidance or resources from this group would help you most right now?
 
-:::callout {title="💡 Tip" tone="amber"}
+<callout title="💡 Tip" tone="amber">
 
 A Theory of Change is a working draft - uncertainty at this stage is expected and useful information. If you haven't had replies yet, that's normal, keep reaching out!
 
-:::
+</callout>
 
 #### Question: Open
 id:: 74dd1dd2-346f-4c42-a762-aac0e169dce0

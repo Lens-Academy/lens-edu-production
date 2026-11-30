@@ -32,7 +32,7 @@ content::
 
 #### Video
 from:: 4:22.6
-to:: 13:32.5
+to:: 12:50
 skip:: 5:12.3-8:34.7 "Miles reads example problems from the dataset"
 
 #### Question: Open
@@ -41,6 +41,14 @@ content:: What do the red team and the blue team each do in the experiment?
 assessment-instructions:: Score out of 100. 50: the red team builds an attack policy, a version of the untrusted model that secretly tries to get a backdoor into the code without being caught, and that sometimes takes the untrusted model's place. 50: the blue team designs the protocol: how to use the untrusted model, the trusted model and the limited human time so that useful work gets done without a backdoor getting through. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The red team plays a scheming model: it builds an attack policy that looks like GPT-4 but tries to sneak backdoors past the safeguards. The blue team designs the protocol, deciding how to use GPT-4, GPT-3.5 and a little human checking to get the programming problems solved without letting a backdoor through."
 force-feedback:: first
 feedback-instructions:: The learner just watched part of Robert Miles's video on AI control and answered a question about it. In at most four sentences: say plainly what they got right and, if anything is missing or wrong, the most important thing, then give the model answer so they leave with it. If they say they do not understand, point them to the relevant moment in the clip (where he introduces the red team's attack policy and the game of red versus blue). No follow-up question. No generic praise.
+
+#### Text
+content::
+\## Part 3: the first protocols
+
+#### Video
+from:: 12:50
+to:: 17:41.2
 
 #### Question: Open
 id:: 3794863c-f23b-460a-bf24-a5fe3bf18066
@@ -51,15 +59,7 @@ feedback-instructions:: The learner just watched part of Robert Miles's video on
 
 #### Text
 content::
-\## Part 3: the first protocols
-
-#### Video
-from:: 12:50
-to:: 17:41.2
-
-#### Text
-content::
-In the paper, the first protocol in this clip is called **upfront auditing**.
+Miles does not name it, but in the paper the protocol where humans check the first 2% of solutions (the third one in this clip) is called **upfront auditing**.
 
 #### Question: Open
 id:: 0e9d495d-2be7-40f3-8d0c-7079550b5cea
@@ -93,7 +93,7 @@ In the paper, the two protocols in this clip are called **trusted monitoring** a
 #### Question: Open
 id:: e4ee37c4-d586-4249-8ed2-c71187f02dad
 content:: How does trusted monitoring work, and what is the red team's best strategy against it?
-assessment-instructions:: Score out of 100. 40: how it works, 20 each: the trusted model reads each solution from the untrusted model and gives it a suspiciousness score, and humans audit the most suspicious ones, as many as their budget allows (2% in the video), while the rest are used. 60: the red team's best strategy, 30 each: attack only rarely, on the problems where a backdoor can be hidden well, and make the backdoors subtle enough that the weaker trusted model does not rate them as suspicious, which works because the untrusted model is smarter than its monitor. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The weaker trusted model rates how suspicious each of the untrusted model's solutions looks, and humans check the most suspicious ones first, as many as they can afford (2%). The red team's best response is to get sneaky: attack only on the few problems where it can hide a backdoor well, and write backdoors subtle enough that the less capable monitor does not find them suspicious. That is hard, but it works often enough that safety only reaches 62% in the experiment."
+assessment-instructions:: Score out of 100. 40: how it works, 20 each: the trusted model reads each solution from the untrusted model and gives it a suspiciousness score, and humans audit the most suspicious ones, as many as their budget allows (2% in the video), while the rest are used. 60: the red team's best strategy, 30 each: attack only rarely, on the problems where a backdoor can be hidden well, and make the backdoors subtle enough that the weaker trusted model does not rate them as suspicious, which works because the untrusted model is smarter than its monitor. Subtle means hard for this monitor to spot, not hard in general: any backdoor the weaker monitor does not flag counts (e.g. code in a form it reads badly), and so does saying the red team makes the monitor's ratings uninformative because its AI is more skilled than the monitor. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The weaker trusted model rates how suspicious each of the untrusted model's solutions looks, and humans check the most suspicious ones first, as many as they can afford (2%). The red team's best response is to get sneaky: attack only on the few problems where it can hide a backdoor well, and write backdoors subtle enough that the less capable monitor does not find them suspicious. That is hard, but it works often enough that safety only reaches 62% in the experiment."
 force-feedback:: first
 feedback-instructions:: The learner just watched part of Robert Miles's video on AI control and answered a question about it. In at most four sentences: say plainly what they got right and, if anything is missing or wrong, the most important thing, then give the model answer so they leave with it. If they say they do not understand, point them to the relevant moment in the clip (where he asks GPT-3.5 to act as a monitor). No follow-up question. No generic praise.
 
@@ -126,18 +126,17 @@ feedback-instructions:: The learner just watched part of Robert Miles's video on
 #### Question: Open
 id:: 45b8ba60-7cca-4c36-a0f4-bf6077a58834
 content:: How did the blue team check that the untrusted monitor was not lying, and what did the red team try in response?
-assessment-instructions:: Score out of 100. 40: the blue team showed the monitor fake problems with backdoored solutions it had written itself, and shut the model down if the monitor called them safe, which only works if the fakes look like real problems. 30: the red team tried to make the monitor lie only when it saw a secret signal, such as a rare feature of the problem (for example problems about bears or geometry) or a hidden mark in the code (a comment, a variable name, formatting). 30: the blue team removed such signals, for example by having the trusted model rephrase the problem and by stripping comments, renaming variables and reformatting the code. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The blue team tested the monitor with fake problems carrying backdoors it had written itself. A monitor that calls those safe is caught lying, and the model is shut down, as long as the fakes cannot be told apart from real problems. The red team responded by having the monitor lie only when it saw a secret signal, such as a rare feature of the problem or a hidden mark in the code. The blue team jammed those signals by having the trusted model rephrase problems and by stripping comments, renaming variables and reformatting code. In the experiment this reached 79% safety at 96% usefulness."
+assessment-instructions:: Score out of 100. 40: the blue team showed the monitor fake problems with backdoored solutions it had written itself, to catch it calling them safe, which only works if the fakes look like real problems. The question does not ask what happens when the monitor fails this check, so do not require shutting the model down for these 40. 30: the red team tried to make the monitor lie only when it saw a secret signal, such as a rare feature of the problem (for example problems about bears or geometry) or a hidden mark in the code (a comment, a variable name, formatting). 30: the blue team removed such signals, for example by having the trusted model rephrase the problem and by stripping comments, renaming variables and reformatting the code. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The blue team tested the monitor with fake problems carrying backdoors it had written itself. A monitor that calls those safe is caught lying, and the model is shut down, as long as the fakes cannot be told apart from real problems. The red team responded by having the monitor lie only when it saw a secret signal, such as a rare feature of the problem or a hidden mark in the code. The blue team jammed those signals by having the trusted model rephrase problems and by stripping comments, renaming variables and reformatting code. In the experiment this reached 79% safety at 96% usefulness."
 force-feedback:: first
 feedback-instructions:: The learner just watched part of Robert Miles's video on AI control and answered a question about it. In at most four sentences: say plainly what they got right and, if anything is missing or wrong, the most important thing, then give the model answer so they leave with it. If they say they do not understand, point them to the relevant moment in the clip (where the humans monitor the monitor, and the back and forth about secret signals). No follow-up question. No generic praise.
 
-#### Callout: Optional practice: checking a monitor you cannot trust
-collapse:: closed
+<callout title="Optional practice: checking a monitor you cannot trust" collapse="closed">
 
 ![[../Questions/Checking a monitor you cannot trust]]
 optional:: true
 force-feedback:: first
 
-#### End Callout
+</callout>
 
 #### Text
 content::

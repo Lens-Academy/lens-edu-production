@@ -127,18 +127,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Time to Solve Alignment]]
+<card>[[../Lenses/IABIED - QA - Time to Solve Alignment]]</card>
 
 > Directly engages the despair-reading: are the authors saying alignment is impossible in principle, or just that it cannot be solved in time under current conditions? An important distinction for the position-statement reading to land cleanly.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Before and After]]
+<card>[[../Lenses/IABIED - QA - Before and After]]</card>
 
 > The before/after gap rendered as policy framing: what changes about the available actions once the gap closes, and why "before" is the only window where any kind of intervention is possible.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Slow AI Integration]]
+<card>[[../Lenses/IABIED - QA - Slow AI Integration]]</card>
 
 > Whether a slower, more cautious deployment of AI capabilities would relax the curses enough to make the attempt safe, or whether the curses are structurally invariant to deployment speed.

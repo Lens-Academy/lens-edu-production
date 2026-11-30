@@ -14,8 +14,7 @@ Each school on the previous page makes claims you can test on yourself in a week
 
 Pick two that test different claims, for example one about noticing wanting and one about which wants to keep. Run each for about a week and write a few lines every day. Module 8 asks what you found.
 
-#### Callout: 1. Noting desire (early Buddhism)
-collapse:: closed
+<callout title="1. Noting desire (early Buddhism)" collapse="closed">
 #### Text
 content::
 **What it tests:** the Buddhist claim that craving arises and passes, and that seeing it clearly, without acting on it or suppressing it, weakens it.
@@ -32,10 +31,9 @@ content::
 **What to do and record.** Several times a day, and whenever you notice an urge, note "wanting present" or "wanting not present", as the text describes. When it is present, watch what happens to it without acting on it for a minute. In the evening, write down how many urges you noted and whether they passed without being acted on.
 
 **Evidence.** A review of 30 lab experiments on mindfulness and craving found short-term effects that may be explained by distraction, and "tentative support" from a few longer studies ([Tapper 2018](https://openaccess.city.ac.uk/id/eprint/18719/)).
-#### End Callout
+</callout>
 
-#### Callout: 2. Get curious about a craving (Brewer)
-collapse:: closed
+<callout title="2. Get curious about a craving (Brewer)" collapse="closed">
 #### Text
 content::
 **What it tests:** whether looking closely at what a habit actually gives you weakens the wanting, which is one way to see the gap between wanting and liking in yourself.
@@ -51,10 +49,9 @@ content::
 **What to do and record.** Pick one habit you would like to want less, such as checking your phone, snacking or email. Each time the urge comes, either do it while being "really curious" about what it is like, or notice the urge and the body sensations that make it up, as Brewer says. Each evening, rate how strong the urge felt on a scale from 0 to 10 and how much you actually enjoyed the habit when you did it.
 
 **Evidence.** In Brewer's trial, 88 smokers received either mindfulness training or a standard programme. At 17 weeks, 31% of the mindfulness group and 6% of the other group had not smoked for the past week, checked with a breath test ([Brewer et al. 2011](https://pubmed.ncbi.nlm.nih.gov/21723049/)). This is one small trial. In the talk Brewer calls it "twice as good as gold standard therapy". He founded a company that sells app versions of the method, later acquired by Sharecare ([HIT Consultant 2020](https://hitconsultant.net/2020/06/03/sharecare-acquires-evidence-based-behavior-change-apps-mindsciences/)).
-#### End Callout
+</callout>
 
-#### Callout: 3. An Epicurean audit
-collapse:: closed
+<callout title="3. An Epicurean audit" collapse="closed">
 #### Text
 content::
 **What it tests:** Epicurus's claim that many desires are unnecessary and that dropping them costs little.
@@ -64,10 +61,9 @@ content::
 **What to do and record.** On the first day, list ten things you currently want. Sort each into one of the three classes and ask the question of each. During the week, drop or postpone one desire you classed as unnecessary, and write down each evening whether you missed it and how much.
 
 **Evidence.** We found no study of this audit. It is a cheap exercise in self-observation, nothing more is claimed.
-#### End Callout
+</callout>
 
-#### Callout: 4. Four reasons for each goal (self-determination theory)
-collapse:: closed
+<callout title="4. Four reasons for each goal (self-determination theory)" collapse="closed">
 #### Text
 content::
 **What it tests:** how much of what you pursue you pursue for controlled reasons (pressure, guilt) and how much for autonomous ones (valuing, enjoyment), and whether goals with autonomous reasons feel and go differently.
@@ -84,10 +80,9 @@ The **self-concordance** of a goal is the sum of the intrinsic and identified ra
 **What to do and record.** List your three to five main goals for the next weeks. Rate each on the four reasons and compute its self-concordance. At the end of the week, write down how much progress you made on each goal and how the work on it felt.
 
 **Evidence.** In a meta-analysis of seven studies in the same paper, goals with higher self-concordance went with more progress ([Koestner et al. 2002](https://www.selfdeterminationtheory.org/SDT/documents/2002_KoestnerLekesPowersChicoine_JPSP.pdf)). The research comes from the theory's own community. Rating your own reasons is easy to bias.
-#### End Callout
+</callout>
 
-#### Callout: 5. Voluntary discomfort (Seneca)
-collapse:: closed
+<callout title="5. Voluntary discomfort (Seneca)" collapse="closed">
 #### Text
 content::
 **What it tests:** the Stoic and Epicurean claim that peace of mind does not depend on comfort, and that fear of losing comfort is larger than the loss.
@@ -106,10 +101,9 @@ content::
 **Safety.** Keep it to plain food and fewer comforts. Do not fast, and skip this experiment if you have or had an eating disorder.
 
 **Evidence.** We found no controlled study of this practice. The closest is the next experiment.
-#### End Callout
+</callout>
 
-#### Callout: 6. Give It Up (hedonic adaptation)
-collapse:: closed
+<callout title="6. Give It Up (hedonic adaptation)" collapse="closed">
 #### Text
 content::
 **What it tests:** whether a short break from a pleasure makes it more enjoyable again, which tests the adaptation side of wanting.
@@ -126,7 +120,7 @@ content::
 **What to record.** Rate how much you enjoy the pleasure on the first day, and again when you have it after the week's break, from 0 to 10.
 
 **Safety.** As the page above notes, stopping caffeine, nicotine or cannabis can cause withdrawal. Pick a pleasure you can stop without it, such as a sweet, a series or a game.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 3b8de78b-b0c8-41e6-9f0c-334933782e58

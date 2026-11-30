@@ -8,15 +8,15 @@ tutor_minutes: 31
 ---
 #### Text
 content::
+*This page takes about 45 minutes: about 15 minutes of reading, then six short questions spread through it.*
+
 *Who works on AI control, as of October 2026. Go through all the organisations below to get a picture of the field. The field changes fast, so treat the numbers as rough.*
 
 \## Organisations
 
 \### AI companies
 
-#### Callout: Google DeepMind
-tone:: blue
-collapse:: closed
+<callout title="Google DeepMind" tone="blue" collapse="closed">
 
 #### Text
 content::
@@ -36,11 +36,9 @@ Google DeepMind claims to treat its own AI agents as possible "insider threats",
 [^cite-emmons-2025]: Scott Emmons, Erik Jenner and others (2025), *When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors*. [arXiv](https://arxiv.org/abs/2507.05246)
 [^cite-krakovna-2026]: Victoria Krakovna, David Lindner, Lewis Ho, Sebastian Farquhar and Rohin Shah (2026), *Realistic honeypot evaluations for scheming propensity*. [arXiv](https://arxiv.org/abs/2605.29729)
 
-#### End Callout
+</callout>
 
-#### Callout: OpenAI
-tone:: blue
-collapse:: closed
+<callout title="OpenAI" tone="blue" collapse="closed">
 
 #### Text
 content::
@@ -60,11 +58,9 @@ content::
 [^cite-openai-scheming-2025]: OpenAI (2025), *Detecting and reducing scheming in AI models*. [OpenAI](https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/)
 [^cite-openai-reporting-2026]: OpenAI (2026), *A framework for reporting model misalignment*. [OpenAI](https://openai.com/index/model-misalignment-reporting-framework/)
 
-#### End Callout
+</callout>
 
-#### Callout: Anthropic
-tone:: blue
-collapse:: closed
+<callout title="Anthropic" tone="blue" collapse="closed">
 
 #### Text
 content::
@@ -85,11 +81,9 @@ content::
 [^cite-anthropic-aug-2026-b]: Anthropic (2026), *Risk Report: August 2026*. [Anthropic](https://www.anthropic.com/aug-2026-risk-report)
 [^cite-anthropic-oct-2026]: Anthropic (2026), *Investigating Unintended Model Actions in Our Evaluations and Internal Use*. [Anthropic](https://www.anthropic.com/research/investigating-unintended-model-actions)
 
-#### End Callout
+</callout>
 
-#### Callout: Meta, xAI, Microsoft, Amazon and Mistral
-tone:: blue
-collapse:: closed
+<callout title="Meta, xAI, Microsoft, Amazon and Mistral" tone="blue" collapse="closed">
 
 #### Text
 content::
@@ -108,11 +102,9 @@ content::
 [^cite-amazon-fmsf-2026]: Amazon (2026), *Frontier Model Safety Framework*. [PDF](https://cdn.amazon.science/a0/4f/bca5cb32495280835d9370a466b7/amazon-fmsf-9-2026.pdf)
 [^cite-saferai-2026]: Lily Stelling, Malcolm Murray, Bruno Galizzi and others (2026), *Evaluating AI Providers' Frontier Safety Frameworks*. [arXiv](https://arxiv.org/abs/2512.01166)
 
-#### End Callout
+</callout>
 
-#### Callout: Chinese AI companies
-tone:: blue
-collapse:: closed
+<callout title="Chinese AI companies" tone="blue" collapse="closed">
 
 #### Text
 content::
@@ -125,7 +117,7 @@ content::
 
 [^cite-fli-2026-c]: Future of Life Institute (2026), *AI Safety Index, Summer 2026*. [PDF](https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital.pdf)
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -145,9 +137,7 @@ feedback-instructions:: The learner picks the company whose measures they would 
 content::
 \### Independent organisations
 
-#### Callout: Redwood Research
-tone:: green
-collapse:: closed
+<callout title="Redwood Research" tone="green" collapse="closed">
 
 #### Text
 content::
@@ -169,8 +159,7 @@ Our own observation: much of the control work in this unit that comes from compa
 
 [^cite-korbak-2025]: Tomek Korbak, Joshua Clymer, Benjamin Hilton, Buck Shlegeris and Geoffrey Irving (2025), *A sketch of an AI control safety case*. [arXiv](https://arxiv.org/abs/2501.17315)
 
-#### Callout: Buck Shlegeris
-collapse:: closed
+<callout title="Buck Shlegeris" collapse="closed">
 
 #### Text
 content::
@@ -182,10 +171,9 @@ Buck Shlegeris is Redwood's CEO.[^cite-redwood-team] He is the second author of 
 
 [^cite-80k-shlegeris-2025-b]: 80,000 Hours (2025), *Buck Shlegeris on controlling AI that wants to take over: so we can use it anyway*, podcast episode. [80,000 Hours](https://80000hours.org/podcast/episodes/buck-shlegeris-ai-control-scheming/)
 
-#### End Callout
+</callout>
 
-#### Callout: Ryan Greenblatt
-collapse:: closed
+<callout title="Ryan Greenblatt" collapse="closed">
 
 #### Text
 content::
@@ -195,13 +183,11 @@ Ryan Greenblatt is Redwood's Chief Scientist and works on reducing the risks fro
 [^cite-greenblatt-2023-c]: Ryan Greenblatt, Buck Shlegeris, Kshitij Sachan and Fabien Roger (2023), *AI Control: Improving Safety Despite Intentional Subversion*. [arXiv](https://arxiv.org/abs/2312.06942)
 [^cite-greenblatt-2024]: Ryan Greenblatt and others (2024), *Alignment faking in large language models*. [arXiv](https://arxiv.org/abs/2412.14093)
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: Apollo Research
-tone:: green
-collapse:: closed
+<callout title="Apollo Research" tone="green" collapse="closed">
 
 #### Text
 content::
@@ -221,11 +207,9 @@ Apollo Research is an AI safety research organisation. Most of its research is a
 [^cite-watcher-live]: Apollo Research (2026), *Announcing Watcher Live*. [Apollo Research](https://watcher.apolloresearch.ai/blog/announcing-watcher-live)
 [^cite-apollo-may-2026]: Apollo Research (2026), *Apollo Update May 2026*. [Apollo Research](https://www.apolloresearch.ai/blog/apollo-update-may-2026/)
 
-#### End Callout
+</callout>
 
-#### Callout: METR
-tone:: green
-collapse:: closed
+<callout title="METR" tone="green" collapse="closed">
 
 #### Text
 content::
@@ -241,11 +225,9 @@ METR is a nonprofit that assesses catastrophic risks from AI systems that act on
 
 [^cite-hf-report-2026-b]: METR (Ryan Greenblatt, Ajeya Cotra and Hjalmar Wijk) (2026), *Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident*. [METR](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)
 
-#### End Callout
+</callout>
 
-#### Callout: Transluce
-tone:: green
-collapse:: closed
+<callout title="Transluce" tone="green" collapse="closed">
 
 #### Text
 content::
@@ -255,11 +237,9 @@ Transluce is a nonprofit research lab that builds public tools for overseeing AI
 [^cite-transluce-coding-2026]: Selena Zhang and the Docent Team, Transluce (2026), *Measuring coding agent misalignment in the wild*. [Transluce](https://transluce.org/docent/blog/coding-agent-behaviors)
 [^cite-transluce-activity-2026]: Jack Cable, Daniel Chiu, Francisco Pernice, Selena Zhang and others (2026), *Early rogue AI agent activity and attempts to hack found on urlquery.net*. [Transluce](https://transluce.org/agent-activity)
 
-#### End Callout
+</callout>
 
-#### Callout: Luthien
-tone:: green
-collapse:: closed
+<callout title="Luthien" tone="green" collapse="closed">
 
 #### Text
 content::
@@ -268,7 +248,7 @@ Luthien builds AI control for real deployments, based on Redwood's agenda.[^cite
 [^cite-luthien-manifund]: Jai Dhyani (2025), *Luthien*, project page. [Manifund](https://manifund.org/projects/luthien)
 [^cite-luthien-site]: Luthien, *AI Control for Claude Code*. [luthien.cc](https://luthien.cc/)
 
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 2aad43ed-ab1f-476f-a5ae-a75dac371741
@@ -284,9 +264,7 @@ feedback-instructions:: The learner picks a self-reported company claim, an inde
 content::
 \### Government
 
-#### Callout: The UK AI Security Institute (AISI)
-tone:: purple
-collapse:: closed
+<callout title="The UK AI Security Institute (AISI)" tone="purple" collapse="closed">
 
 #### Text
 content::
@@ -307,11 +285,9 @@ The UK AI Security Institute is a government body, with an R&D budget of £66m f
 [^cite-aisi-controlarena-2025]: UK AI Security Institute (2025), *Introducing ControlArena: A library for running AI control experiments*. [AISI blog](https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments)
 [^cite-aisi-60-projects-2026-c]: UK AI Security Institute (2026), *Funding 60 projects to advance AI alignment research*. [AISI blog](https://www.aisi.gov.uk/blog/funding-60-projects-to-advance-ai-alignment-research)
 
-#### End Callout
+</callout>
 
-#### Callout: Laws and other governments
-tone:: purple
-collapse:: closed
+<callout title="Laws and other governments" tone="purple" collapse="closed">
 
 #### Text
 content::
@@ -329,7 +305,7 @@ We know of no other government with its own control research team, but some laws
 [^cite-raise]: Cooley (2026), *New York's frontier AI law gets a California makeover, with some key differences*. [Cooley](https://www.cooley.com/news/insight/2026/2026-03-31-new-yorks-frontier-ai-law-gets-a-california-makeover-with-some-key-differences)
 [^cite-ai-forge]: DARPA, *AI Forge*. [DARPA](https://www.darpa.mil/research/programs/ai-forge)
 
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 0de76723-7263-4e36-a172-09d1904cf2d7
@@ -345,9 +321,7 @@ feedback-instructions:: The learner sorts the laws by whether they reach interna
 content::
 \### Funders
 
-#### Callout: Coefficient Giving
-tone:: amber
-collapse:: closed
+<callout title="Coefficient Giving" tone="amber" collapse="closed">
 
 #### Text
 content::
@@ -361,11 +335,9 @@ Coefficient Giving, formerly Open Philanthropy, is a foundation. Manifund's gran
 [^cite-tnw-2026-b]: Alina Maria Stan (2026), *The nonprofit that investigated OpenAI's rogue agents runs on a $36m grant. The next wave of that money is waiting on the AI IPOs.*. [The Next Web](https://thenextweb.com/news/coefficient-giving-ai-safety-funding-ipo-correlation)
 [^cite-trace-coefficient-b]: Manifund, *Coefficient Giving* in Trace. [Trace](https://trace.manifund.org/orgs/coefficient-giving)
 
-#### End Callout
+</callout>
 
-#### Callout: The Alignment Project
-tone:: amber
-collapse:: closed
+<callout title="The Alignment Project" tone="amber" collapse="closed">
 
 #### Text
 content::
@@ -381,11 +353,9 @@ The Alignment Project is a fund run by the UK AI Security Institute. It pays for
 [^cite-alignment-project-list-c]: UK AI Security Institute (2026), *The Alignment Project: Funded Research Projects*. The two clearly about control: "Enhanced Cyber Control Evaluations" (Aditi Raghunathan) and "Investigating Dynamics of Agentic Monitoring in AI Control" (Louis Thomson). [PDF](https://cdn.prod.website-files.com/68752402cd25ead7e36d7373/699c54b61461caad7130683c_f3052ca4341dfc41646ed7155aaee5fd_The%20Alignment%20Project%202026%20-%20Grants%20%281%29.pdf)
 [^cite-alignment-project-apply]: UK AI Security Institute, *The Alignment Project: How to apply*. [AISI](https://alignmentproject.aisi.gov.uk/how-to-apply)
 
-#### End Callout
+</callout>
 
-#### Callout: Other funders
-tone:: amber
-collapse:: closed
+<callout title="Other funders" tone="amber" collapse="closed">
 
 #### Text
 content::
@@ -399,7 +369,7 @@ content::
 [^cite-farai-poseidon]: FAR.AI (2026), *ControlConf 2026: What is AI control and how has the field grown?* [FAR.AI](https://far.ai/news/controlconf-2026)
 [^cite-fmf-2025]: Frontier Model Forum (2025), *Announcement of New AI Safety Fund Grantees*. [Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-of-new-ai-safety-fund-grantees/)
 
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 2d8b6e5e-adac-4fcf-b96f-5c681ab7a5b2
@@ -416,8 +386,7 @@ feedback-instructions:: The learner judges one funding link. Coefficient Giving 
 content::
 \### Universities and smaller groups
 
-#### Callout: Universities
-collapse:: closed
+<callout title="Universities" collapse="closed">
 
 #### Text
 content::
@@ -442,10 +411,9 @@ content::
 [^cite-alignment-project-list]: UK AI Security Institute (2026), *The Alignment Project: Funded Research Projects*. [PDF](https://cdn.prod.website-files.com/68752402cd25ead7e36d7373/699c54b61461caad7130683c_f3052ca4341dfc41646ed7155aaee5fd_The%20Alignment%20Project%202026%20-%20Grants%20%281%29.pdf)
 [^cite-mole]: *MOLE: Detecting Insider Threats in AI Agents* (2026). [arXiv](https://arxiv.org/abs/2609.06966)
 
-#### End Callout
+</callout>
 
-#### Callout: Smaller groups
-collapse:: closed
+<callout title="Smaller groups" collapse="closed">
 
 #### Text
 content::
@@ -456,7 +424,7 @@ content::
 [^cite-cot-red-handed]: *CoT Red-Handed: Stress Testing Chain-of-Thought Monitoring* (2025). [arXiv](https://arxiv.org/abs/2505.23575)
 [^cite-kale-2025]: Neil Kale, Chen Bo Calvin Zhang and others (2025), *Reliable Weak-to-Strong Monitoring of LLM Agents*. [arXiv](https://arxiv.org/abs/2508.19461)
 
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: aac79b0b-5d5d-48dd-91f9-10b601353e5a
@@ -473,8 +441,7 @@ feedback-instructions:: The learner spots the pattern in the university projects
 content::
 \### Conferences, fellowships and courses
 
-#### Callout: Conferences and hackathons
-collapse:: closed
+<callout title="Conferences and hackathons" collapse="closed">
 
 #### Text
 content::
@@ -486,10 +453,9 @@ content::
 [^cite-apart-2025]: Apart Research (2025), *AI Control Hackathon 2025*. [Apart Research](https://www.apartresearch.com/event/control-hackathon-2025)
 [^cite-apart-2026]: Apart Research (2026), *AI Control Hackathon 2026*. [Apart Research](https://apartresearch.com/sprints/ai-control-hackathon-2026-03-20-to-2026-03-22)
 
-#### End Callout
+</callout>
 
-#### Callout: Fellowships and courses
-collapse:: closed
+<callout title="Fellowships and courses" collapse="closed">
 
 #### Text
 content::
@@ -508,7 +474,7 @@ content::
 [^cite-redwood-guide]: Buck Shlegeris (2025), *Reading List*. [Redwood Research blog](https://blog.redwoodresearch.org/p/guide)
 [^cite-bluedot]: BlueDot Impact, *Technical AI Safety*. [BlueDot Impact](https://bluedot.org/courses/technical-ai-safety)
 
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 056253bc-2b4d-48e7-80d6-a7be6a31cd4c

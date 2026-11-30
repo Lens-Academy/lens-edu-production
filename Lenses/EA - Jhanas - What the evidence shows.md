@@ -44,12 +44,11 @@ to:: Participants were further categorized based on their engagement with distin
 from:: Notwithstanding its merits, this study has several limitations.
 to:: Future research should incorporate multimodal recordings and longitudinal training designs to test and extend the results of the current study.
 
-#### Callout: What is missing
-tone:: amber
+<callout title="What is missing" tone="amber">
 #### Text
 content::
 Both studies look at experts while they are in jhana. Neither tests whether learning the jhanas makes people happier, or less dependent on sense pleasures, in the weeks and months afterwards. In our searches (October 2026) we found no controlled study of that question. Jhourney's CEO writes that the company cannot yet make "causal claims about long-term benefits" ([Jhourney, 2026](https://jhourney.io/blog/what-are-the-jhanas)). The only outcome data we found is a survey Jhourney ran among its own past participants, below. Module 3 covers how to weigh evidence like this.
-#### End Callout
+</callout>
 
 #### Article
 source:: [[../articles/asparouhova-life-in-hd-an-investigation-of-the-jhanas-impact-on-jhourney-retreat-attendees]]

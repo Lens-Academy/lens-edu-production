@@ -11,18 +11,18 @@ content::
 
 Welcome to Week 3! You've got a problem area, now it's time to turn it into something you can actually research.
 
-:::callout {title="🎯 Focus" tone="blue"}
+<callout title="🎯 Focus" tone="blue">
 
 This week's focus is on turning your broad problem into a small handful of concrete, answerable research questions. You'll map your problem area, diagnose its key bottleneck, generate a wide set of candidate questions, and use a Weighted Factor Model to narrow down to your top 1-2. The worksheet is the main focus this week, the reading is written as its companion, so feel free to move between the two as you go.
 
 For this week, there will be a Reading, a Worksheet, and an optional Journalling Tab.
 
-:::
+</callout>
 
-:::callout {title="📋 Instructions" tone="green"}
+<callout title="📋 Instructions" tone="green">
 
 - Please complete the readings and worksheet before your weekly discussion with your facilitator.
 - Attend your Weekly Discussion with your cohort.
 - Explore the Journalling Tab for journaling prompts for the week.
 
-:::
+</callout>

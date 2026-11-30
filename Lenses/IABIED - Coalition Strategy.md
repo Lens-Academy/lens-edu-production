@@ -151,18 +151,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Keep the Coalition Large]]
+<card>[[../Lenses/IABIED - QA - Keep the Coalition Large]]</card>
 
 > Directly presents the opposing view (that keeping the coalition large and bundling causes is the stronger strategy), giving students the argument the chapter is pushing back against.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Warning Shots]]
+<card>[[../Lenses/IABIED - QA - Warning Shots]]</card>
 
 > Examines the "wait for a visible AI disaster" approach that this section critiques. Useful for students who want to think through why the chapter rejects waiting for a signal.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Avoid Talking About Extinction]]
+<card>[[../Lenses/IABIED - QA - Avoid Talking About Extinction]]</card>
 
 > Explores why AI safety advocates often conceal their real concerns: the failure mode this section directly critiques and that the coalition strategy is designed to avoid.

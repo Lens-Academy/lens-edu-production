@@ -99,5 +99,5 @@ There is no right position. Check that the finding they name actually bears on t
 #### Text
 content::
 \## Going further
-::card[[../Lenses/EA - Fundamental wellbeing - Scott Alexander reads the PNSE paper]]
+<card>[[../Lenses/EA - Fundamental wellbeing - Scott Alexander reads the PNSE paper]]</card>
 > A sympathetic but skeptical outsider's reading of Martin's paper, including how much to trust self-reports of lasting peace.

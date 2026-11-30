@@ -37,8 +37,7 @@ content::
 What might this voice or part need from you in order to soften, even slightly? And what's one small way you could act alongside this feeling this week, rather than waiting for it to disappear first (i.e. sending an email while still a little nervous, asking a friend to look at your draft first, or simply reminding yourself why this work matters to you)?
 optional:: true
 
-#### Callout: ⭐ Quick check-in on this week's journalling
-tone:: purple
+<callout title="⭐ Quick check-in on this week's journalling" tone="purple">
 
 #### Question: Rating
 id:: d955c73a-8986-4d6f-8395-b0aeb56240f2
@@ -47,9 +46,7 @@ low-label:: Not meaningful
 high-label:: Very meaningful
 optional:: true
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 907ce563-052b-41ba-8f17-669022a78a9a
@@ -57,6 +54,6 @@ content:: Anything you'd like to share about this week's journalling prompts? Wh
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

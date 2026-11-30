@@ -10,8 +10,7 @@ tutor_minutes: 9
 content::
 Most of what you read in this unit comes from people who work on control. To finish, here is a view from outside the field on how control could make things worse. Keep it in mind for the rest of the course. Unit 4 goes through the criticisms in depth.
 
-#### Callout: Optional: Mary Phuong of Google DeepMind on the weaknesses and strengths of control
-collapse:: closed
+<callout title="Optional: Mary Phuong of Google DeepMind on the weaknesses and strengths of control" collapse="closed">
 #### Text
 optional:: true
 content::
@@ -33,7 +32,7 @@ Phuong worries about risk compensation: control might let labs deploy models the
 2. Does the difference matter? Say why.
 force-feedback:: first
 feedback-instructions:: This is an unscored reflection. The learner just heard Mary Phuong (Google DeepMind) name two weaknesses of control (trusted models fall further behind the untrusted models we want to deploy, and risk compensation: labs might deploy imperfectly aligned or known-misaligned models and feel safe, while control does not fix the root cause or help align superhuman systems) and two strengths (much stronger near-term assurances than alignment or alignment testing can give, and the chance to catch a model doing something very concerning, which could galvanise safety work). Engage with the learner's reasoning in at most four sentences. If they say it is only about use, ask whether a safety method that predictably changes how people behave can be judged apart from that behaviour. If they say it is about control itself, ask what would have to be true of control for the problem to go away. Accept any reasoned answer and do not say which view is right. Mention that Kulveit, next, makes a related argument from outside the field. Up to two turns. No generic praise.
-#### End Callout
+</callout>
 
 #### Text
 content::

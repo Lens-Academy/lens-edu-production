@@ -13,7 +13,7 @@ This section is **optional, but strongly recommended!** If you've formed a peer 
 
 **Roles:** rotate a **host** (opens the session and keeps the flow) and a **timekeeper** each week.
 
-:::callout {title="🗓️ Session plan (1h)" tone="blue"}
+<callout title="🗓️ Session plan (1h)" tone="blue">
 
 **5m · Check-in:** One word or one sentence on how you're arriving this week.
 
@@ -30,7 +30,7 @@ One person notes everyone's commitments in a shared doc so you can check in on t
 
 **5m · Close:** Each person says their one commitment for next week out loud, and confirm your next session time.
 
-:::
+</callout>
 
 \## 💬 Week 3 discussion questions
 
@@ -38,11 +38,11 @@ One person notes everyone's commitments in a shared doc so you can check in on t
 - How did you weigh your factors in the Weighted Factor Model, and what does that say about what matters to you?
 - Which question came out on top, and did it surprise you?
 
-:::callout {title="💡 Tip" tone="amber"}
+<callout title="💡 Tip" tone="amber">
 
 Your top 1-2 questions are your best current answer, not a final commitment. Iteration is a feature of good research!
 
-:::
+</callout>
 
 #### Question: Open
 id:: 24a37611-ee4b-4819-a3a5-dd7b8024b8ea

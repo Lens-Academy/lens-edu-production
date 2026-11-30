@@ -50,8 +50,7 @@ Here you can take 10-15 minutes to journal on some limiting beliefs you may hold
 #### Widget
 source:: [[../widgets/et-w7-limiting-beliefs]]
 
-#### Callout: ⭐ Quick check-in on this week's journalling
-tone:: purple
+<callout title="⭐ Quick check-in on this week's journalling" tone="purple">
 
 #### Question: Rating
 id:: 9f76ff4d-97f1-4bfd-8889-02ff1e8f4e2e
@@ -60,9 +59,7 @@ low-label:: Not meaningful
 high-label:: Very meaningful
 optional:: true
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 2d29f06c-5a87-44fa-8bdd-2a99dd26739f
@@ -70,6 +67,6 @@ content:: Anything you'd like to share about this week's journalling prompts? Wh
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

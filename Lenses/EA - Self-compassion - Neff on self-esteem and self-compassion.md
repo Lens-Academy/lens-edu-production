@@ -17,15 +17,14 @@ Kristin Neff is a professor of educational psychology at the University of Texas
 #### Video
 source:: [[../video_transcripts/tedx-talks-the-space-between-self-esteem-and-self-compassion-kristin-neff-at-tedxcentennialparkwomen]]
 
-#### Callout: Two claims in the talk that others dispute
-tone:: amber
+<callout title="Two claims in the talk that others dispute" tone="amber">
 #### Text
 content::
 - **The "epidemic of narcissism".** Whether narcissism rose among US students has been argued over for years. A 2025 analysis of student scores on the Narcissistic Personality Inventory from 1982 to 2023 found a small decline over that period ([Oberleiter et al. 2025](https://onlinelibrary.wiley.com/doi/10.1111/jopy.12982)).
 - **The "reptilian brain".** The idea that the brain has a reptile layer with a mammal layer on top is rejected by neuroscientists who study brain evolution ([Cesario, Johnson and Eisthen 2020](https://journals.sagepub.com/doi/10.1177/0963721420917687)). Her underlying claim, that self-criticism works like a threat and kindness calms it, does not depend on that layer picture. It is also the centre of Paul Gilbert's model, which you read two pages from now.
 
 Her statement that research supports all of this "unequivocally" is checked in the evidence page of this module.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 1e7ff9c9-1ede-481a-ba31-b592d9f07dca

@@ -11,8 +11,7 @@ content::
 
 Here are message templates you could use for communication with your cohort each week. Feel free to adapt as needed! Tap each one to open it.
 
-#### Callout: ✏️ Before you send: update the placeholders!
-tone:: amber
+<callout title="✏️ Before you send: update the placeholders!" tone="amber">
 
 #### Text
 content::
@@ -27,7 +26,7 @@ Anything in square brackets needs to be swapped out for your own details before 
 
 Quick tip: do a final scan for any "\[" before you hit send.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -40,9 +39,7 @@ content::
 
 \### Week 1
 
-#### Callout: Week 1 Message Template - kick-off message (send the Friday before Week 1)
-tone:: neutral
-collapse:: closed
+<callout title="Week 1 Message Template - kick-off message (send the Friday before Week 1)" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -66,15 +63,13 @@ We’re so excited to have you join us on this journey. This week, we’ll be ki
 
 This first session is all about connection, reflection, and setting the foundation for the weeks ahead. Come ready to share, explore your impact mindset, and get to know your cohort. We can’t wait to see you there!
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 \### Weeks 2-7
 
-#### Callout: Weeks 2-7 Message Template - weekly reminder + Mastermind participants (send each Friday before)
-tone:: neutral
-collapse:: closed
+<callout title="Weeks 2-7 Message Template - weekly reminder + Mastermind participants (send each Friday before)" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -110,15 +105,13 @@ This week, \[Name\] and \[Name\] will be in the Mastermind session. Please come 
 
 Looking forward to seeing you there and diving in!
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 \### Week 8
 
-#### Callout: Week 8 Message Template - final presentations reminder (send the Friday before Week 8)
-tone:: neutral
-collapse:: closed
+<callout title="Week 8 Message Template - final presentations reminder (send the Friday before Week 8)" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -142,15 +135,13 @@ We’re excited to see your work, hear your reflections, and wrap up the program
 
 See you there!
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 \### Final Message
 
-#### Callout: Final Message - wrap-up, feedback form and where to go next (send after the final session)
-tone:: neutral
-collapse:: closed
+<callout title="Final Message - wrap-up, feedback form and where to go next (send after the final session)" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -184,4 +175,4 @@ Feel free to keep using our group chat to share updates, wins and questions with
 With gratitude,
 \[Your name\]
 
-#### End Callout
+</callout>
