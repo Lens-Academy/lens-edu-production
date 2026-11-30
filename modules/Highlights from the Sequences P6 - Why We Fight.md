@@ -14,15 +14,15 @@ content::
 
 The pursuit of rationality and that of doing better on purpose, can in fact be rather *hard.* You have to get the motivation for that from somewhere.
 
-::card[[../Lenses/HftS - Something to Protect]]
+<card>[[../Lenses/HftS - Something to Protect]]</card>
 
-::card[[../Lenses/HftS - The Gift We Give To Tomorrow]]
+<card>[[../Lenses/HftS - The Gift We Give To Tomorrow]]</card>
 
-::card[[../Lenses/HftS - On Caring]]
+<card>[[../Lenses/HftS - On Caring]]</card>
 
-::card[[../Lenses/HftS - Tsuyoku Naritai! (I Want To Become Stronger)]]
+<card>[[../Lenses/HftS - Tsuyoku Naritai! (I Want To Become Stronger)]]</card>
 
-::card[[../Lenses/HftS - A Sense That More Is Possible]]
+<card>[[../Lenses/HftS - A Sense That More Is Possible]]</card>
 
 # Lens: Something to Protect
 source:: [[../Lenses/HftS - Something to Protect]]

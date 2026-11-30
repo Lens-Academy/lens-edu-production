@@ -22,11 +22,11 @@ content::
 * C.2 Mechanistic Interpretability: Circuits, ablations, SAEs. More generally transformers
 * Basic information + probability theory
 
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 * Students understand the difficulty of evaluating and validating interpretations
 * Students are able to formalize interpretations as lossy compressions with quantifiable faithfulness and compactness and its limitations through the three sources of exponential blowup (error along paths, number of paths, input space coverage)
 * Students are able to articulate why worst-case bounds become vacuous even on simple models, and why this motivates an intermediate approach between worst-case and average-case evaluation
 * Students on a high level understand ARC's heuristic arguments agenda as a response to these limitations
 
-:::
+</callout>

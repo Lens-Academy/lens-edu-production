@@ -45,11 +45,11 @@ $$
 
 the number of bits by which the optimizer has narrowed the system's possibilities. A broad range of initial conditions makes $$H(X)$$ large; robustness is what preserves the magnitude of $$H(X)$$ while the convergence continues to operate; a narrow target makes $$H(Y)$$ small. A large $$\Delta H$$ therefore corresponds to reliably reaching a target that the system's own unaided dynamics would essentially never attain, providing a precise formulation of the informal statement with which these notes opened: a powerful optimizer reliably produces outcomes that would be extremely unlikely under any random process.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Scope and Limitations of the Entropic Summary).** The summary statistic $$\Delta H$$ deliberately discards the *direction* of optimization: it records how narrow the achieved region is, not which region it is nor whether any agent desired it. This loss is smaller than it may initially appear. Wentworth has observed that any expected utility maximization problem can be decomposed into two parts: an entropy-minimization component, and a component that shapes the world's distribution to resemble one particular target distribution (in his formulation, "utility maximization is description length minimization"). The present notes concern the first component, which is where the laws of physics impose their constraints; the second component (the identity of the target, and the reasons for its selection) belongs to the theory of goals and preferences rather than to thermodynamics.
 
-:::
+</callout>
 
 \### 3.4 The predictive value of optimizers
 

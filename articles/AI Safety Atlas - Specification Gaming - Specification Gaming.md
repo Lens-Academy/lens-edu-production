@@ -25,7 +25,7 @@ We can never write down perfectly what we want an AI to do, smart AIs often find
 
 **Definition: Reward misspecification** — Reward misspecification, also termed the Outer alignment problem, refers to the issue of providing an AI with the accurate reward to optimize for.
 
-::video[[../video_transcripts/robertmiles-9-examples-of-specification-gaming]]
+<clip>[[../video_transcripts/robertmiles-9-examples-of-specification-gaming]]</clip>
 
 *Video 6.2: Optional video with many examples of specification gaming.*
 

@@ -21,21 +21,21 @@ content::
 
 The squared specialization $$\mathcal{F}(\nu, \rho) = S_{n}(\nu \parallel \rho)$$ (Definition 4.2) lives one level down from KL: at the conditional distributions $$\nu(\cdot \mid x_{<t})$$. The natural Pythagorean decomposition at a fixed history uses *posterior* weights $$w(\nu \mid x_{<t})$$: those are the weights that make $$\xi(x_{t} \mid x_{<t})$$ the mean of the $$\nu(x_{t} \mid x_{<t})$$'s (via the posterior-predictive form, Definition 1.2). The Pareto-optimality aggregation, however, uses prior weights $$w_{\nu}$$. Bridging the two takes one extra Bayes-rule step.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 8.1 (Squared Pythagorean identity) [10].** Fix any $$t \in \{1, \dots, n\}$$ and any history $$x_{<t}\in \mathbb{B}^{t-1}$$: *the history is arbitrary, not sampled from any environment*. For any $$x_{t} \in \mathbb{B}$$ and any predictor $$\rho$$, show
 
 $$
 \begin{aligned}&\bigl(\xi(x_{t} \mid x_{<t}) - \rho(x_{t} \mid x_{<t})\bigr)^{2}~+~ \sum_{\nu \in {\mathcal{M}}}w(\nu \mid x_{<t})\,\bigl(\nu(x_{t} \mid x_{<t}) - \xi(x_{t} \mid x_{<t})\bigr)^{2}\\&=~ \sum_{\nu \in {\mathcal{M}}}w(\nu \mid x_{<t})\,\bigl(\nu(x_{t} \mid x_{<t}) - \rho(x_{t} \mid x_{<t})\bigr)^{2}.\end{aligned}
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Add and subtract $$\xi(x_{t} \mid x_{<t})$$ inside the squared term, then expand. Use $$\sum_{\nu} w(\nu \mid x_{<t}) = 1$$ and the posterior-predictive form of $$\xi$$ (Definition 1.2), $$\sum_{\nu} w(\nu \mid x_{<t})\,\nu(x_{t} \mid x_{<t}) = \xi(x_{t} \mid x_{<t})$$, to kill the cross-term. The weighting must be *posterior* weights $$w(\nu \mid x_{<t})$$ (not prior weights $$w_{\nu}$$), because $$\xi(x_{t} \mid x_{<t})$$ is the posterior-weighted mean of the $$\nu(x_{t} \mid x_{<t})$$'s, not the prior one.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Throughout, the history $$x_{<t}$$ and symbol $$x_{t}$$ are fixed but arbitrary. Abbreviate $$\nu := \nu(x_{t} \mid x_{<t})$$, $$\xi := \xi(x_{t} \mid x_{<t})$$, $$\rho := \rho(x_{t} \mid x_{<t})$$, and $$\tilde w_{\nu} := w(\nu \mid x_{<t})$$ for the duration of the calculation.
 
@@ -63,9 +63,9 @@ $$
 (\xi - \rho)^{2} \;+\; \sum_{\nu} \tilde w_{\nu} (\nu - \xi)^{2} ~=~ \sum_{\nu} \tilde w_{\nu} (\nu - \rho)^{2}.
 $$
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 8.2 (Squared Pareto-optimality) [05].** Show that $$\xi$$ is Pareto-optimal under $$S_{n}(\nu \parallel \rho)$$ in the sense of Definition 6.1: if $$\rho$$ is any predictor with
 
 $$
@@ -74,14 +74,14 @@ $$
 
 then $$\rho(x_{t} \mid x_{<t}) = \xi(x_{t} \mid x_{<t})$$ at every history $$x_{<t}\in \mathbb{B}^{t-1}$$ *with $$\xi(x_{<t}) > 0$$* (equivalently, $$\xi$$-almost surely) and every $$x_{t} \in \mathbb{B}$$. Histories that the mixture never reaches ($$\xi(x_{<t}) = 0$$, i.e., reached by no $$\nu \in {\mathcal{M}}$$ either) are invisible to the loss and are not pinned down.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Multiply the assumed inequality by $$w_{\nu} \geq 0$$ and sum over $$\nu$$; then for each fixed history $$x_{<t}$$, multiply the per-history Pythagorean identity from above by $$\xi(x_{<t})$$ and use the Bayes identity $$w(\nu \mid x_{<t})\,\xi(x_{<t}) = w_{\nu} \,\nu(x_{<t})$$ to bridge from posterior weights (inside the identity) to prior weights (in the aggregated Pareto inequality).
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Multiply the assumed inequality by $$w_{\nu} \geq 0$$ and sum over $$\nu \in {\mathcal{M}}$$:
 
@@ -121,4 +121,4 @@ $$
 
 Since $$\|\xi - \rho\|_{\xi}^{2}$$ is a sum of non-negative terms and is itself $$\leq 0$$, every term vanishes: $$\xi(x_{<t})\bigl(\xi(x_{t} \mid x_{<t}) - \rho(x_{t} \mid x_{<t})\bigr)^{2} = 0$$ at every $$(t, x_{<t}, x_{t})$$. So $$\rho(x_{t} \mid x_{<t}) = \xi(x_{t} \mid x_{<t})$$ at every history $$x_{<t}$$ with $$\xi(x_{<t}) > 0$$.
 
-:::
+</callout>

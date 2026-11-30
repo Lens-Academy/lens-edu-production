@@ -20,23 +20,23 @@ synced_from:
 content::
 \## 4. Representing the past
 
-:::callout {title="Instructions" tone="blue"}
+<callout title="Instructions" tone="blue">
 
 Give a clear justification for each answer. You may use results proved in the lecture unless an exercise asks you to establish them. Questions marked **Extension** are optional.
 
-:::
+</callout>
 
 %% iliad:solutionsonly:start %%
 
-:::callout {title="Instructions" tone="blue"}
+<callout title="Instructions" tone="blue">
 
 These notes reproduce each exercise before its solution. Equivalent arguments, diagrams, and notation should receive full credit when the mathematical reasoning is correct.
 
-:::
+</callout>
 
 %% iliad:solutionsonly:end %%
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.1 (Translating between HMM diagrams and matrices).** For an edge-emitting hidden Markov model, use the convention
 
 $$
@@ -83,9 +83,9 @@ with no other edges. Take the state order to be $$(A,B)$$ and let $$\eta^{(\empt
 $$
 \sum_{w\in\mathcal{X^n}}\Pr(X_{1:n}=w) =\eta^{(\emptyset)}T^{n}\mathbf{1} =1.
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** In the diagram, $$i$$ is the current hidden state, $$j$$ is the next hidden state, $$a$$ is the emitted symbol, and $$r$$ is the probability of that joint emission-transition event conditional on starting in $$i$$. Thus the edge records $$T^{(a)}_{ij}=\Pr(X_{t+1}=a,S_{t+1}=j\mid S_{t}=i)=r$$. A zero entry means that no such emission-transition pair is possible. For a fixed current state $$i$$, the events indexed by all pairs $$(a,j)$$ exhaust the possible emitted symbols and next states. Consequently,
 
@@ -188,9 +188,9 @@ $$
 
 Since $$T$$ is row-stochastic, $$T\mathbf{1}=\mathbf{1}$$ and hence $$T^{n}\mathbf{1}=\mathbf{1}$$. Finally, $$\eta^{(\emptyset)}\mathbf{1}=1$$, because the initial vector is a probability distribution. The required sum is therefore one.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.2 (Belief states and a lossy next-token readout).** Continue with the Zero–One–Random HMM from Exercise 4.1, using state order $$(0,1,R)$$. For an allowable history $$x_{1:n}=x_{1}\cdots x_{n}$$, compute its belief from scratch as
 
 $$
@@ -241,9 +241,9 @@ $$
 $$
 
 Interpret these two statements in terms of one-step and longer-horizon prediction.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Multiplying the initial belief by the two symbol matrices gives
 
@@ -330,4 +330,4 @@ $$
 
 Thus the difference between the beliefs is invisible to the one-step readout but visible to a readout associated with the two-symbol future $$00$$.
 
-:::
+</callout>

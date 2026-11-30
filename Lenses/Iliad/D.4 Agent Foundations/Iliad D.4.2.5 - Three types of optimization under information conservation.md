@@ -61,11 +61,11 @@ $$
 
 which is *exactly* the joint entropy from before. The entropy of the subsystem has genuinely fallen by $$I(S_{t}; A_{t})$$ bits, the total entropy is unchanged, no heat has been produced, and no memory has been filled. What has been consumed is the correlation itself: afterward $$I(S_{t+1}; A_{t+1}) = 0$$, and the operation cannot be repeated without first re-acquiring mutual information.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 5.1 (The Controlled-NOT as a Minimal Instance of Type 3).** We illustrate the mechanism through the smallest possible instance, which renders the bookkeeping fully transparent: let the subsystem hold a single uniformly random bit $$s$$, and let the agent hold a perfect copy $$a = s$$. Then $$H(S) = 1$$, $$H(A) = 1$$, $$I(S;A) = 1$$, and the joint entropy is $$H(S, A) = 1$$ bit (two equally likely joint states, $$00$$ and $$11$$). The agent now applies a *controlled-NOT*, which flips $$s$$ if $$a = 1$$ and leaves $$s$$ unchanged if $$a = 0$$. In both joint states the result sets $$s$$ to $$0$$: the subsystem becomes deterministic, with $$H(S_{t+1}) = 0$$, corresponding to a full bit of entropy reduction. The operation is reversible (a second application undoes it), involves no environment, and produces no heat. The joint entropy remains exactly 1 bit, now carried entirely by the agent's own marginal ($$a$$ remains a uniform bit, uncorrelated with the now-deterministic $$s$$). The correlation has been spent: a further application of the operation accomplishes nothing, since $$I(S_{t+1}; A_{t+1}) = 0$$. This confirms that a Type-3 operation reduces the entropy of the subsystem by exactly the mutual information consumed, with the global accounting remaining consistent throughout.
 
-:::
+</callout>
 
 \### 5.5 A reinterpretation of Maxwell's demon, and a synthesis of the three channels
 

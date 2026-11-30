@@ -18,21 +18,21 @@ synced_from:
 content::
 \## 10. Change of Measure
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 10.1 [15].** Let $$A$$ be a set of finite histories of length $$m$$. Show:
 
 $$
 \nu^{\pi}[{\text{\ae}}_{1:m}\in A] ~=~ {\mathbb{E}}_{\mu^\pi}\big[X_{\nu,m}\cdot \llbracket {\text{\ae}}_{1:m}\in A \rrbracket\big].
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use Exercise 0.1 to show $$\nu^{\pi}/\mu^{\pi} = \nu/\mu = X_{\nu,m}$$.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By Exercise 0.1, $$\nu^{\pi}({\text{\ae}}'_{1:m}) = \pi({\text{\ae}}'_{1:m}) \cdot \nu({\text{\ae}}'_{1:m})$$ and $$\mu^{\pi}({\text{\ae}}'_{1:m}) = \pi({\text{\ae}}'_{1:m}) \cdot \mu({\text{\ae}}'_{1:m})$$. For any history $${\text{\ae}}'_{1:m}$$ with $$\mu^{\pi}({\text{\ae}}'_{1:m}) > 0$$, the policy factors cancel:
 
@@ -48,9 +48,9 @@ $$
 \begin{aligned}\nu^{\pi}[{\text{\ae}}_{1:m}\in A] ~&=~ \sum_{{\text{\ae}}'_{1:m} \in A}\nu^{\pi}({\text{\ae}}'_{1:m}) ~=~ \sum_{{\text{\ae}}'_{1:m} \in A}X_{\nu,m}({\text{\ae}}'_{1:m}) \cdot \mu^{\pi}({\text{\ae}}'_{1:m}) \\ ~&=~ {\mathbb{E}}_{\mu^\pi}\big[X_{\nu,m}\cdot \llbracket {\text{\ae}}_{1:m}\in A \rrbracket\big].\end{aligned}
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 10.2.** (Given.) The identity extends to infinite histories: for any event $$A \subseteq ({\mathcal{A}} \times {\mathcal{E}})^{\infty}$$,
 
 $$
@@ -63,23 +63,23 @@ This says that $$X_{\nu,\infty}$$ plays the role of the Radon–Nikodym derivati
 - **Uniqueness of measure extension** (Caratheodory / $$\pi$$–$$\lambda$$ theorem): both sides of the identity are finite measures on $$({\mathcal{A}}\times{\mathcal{E}})^{\infty}$$; the finite-history identity (Exercise 10.1) shows they agree on all cylinder events $$A = A_{0} \times ({\mathcal{A}}\times{\mathcal{E}})^{\infty}$$, and cylinders generate the full event $$\sigma$$-algebra, so agreement extends uniquely to every event.
 
 We omit the proof and use this identity freely below.
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 10.3 (Markov inequality for change of measure) [15].** Let $$E$$ be an event of infinite histories. For any $$\varepsilon > 0$$, show that
 
 $$
 \mu^{\pi}\big[E \cap \{X_{\nu,\infty}\geq \varepsilon\}\big] ~\leq~ \frac{\nu^{\pi}[E]}{\varepsilon}.
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 On $$E \cap \{X_{\nu,\infty}\geq \varepsilon\}$$, $$X_{\nu,\infty}\geq \varepsilon$$ pointwise. Take $$\mu^{\pi}$$-expectations and apply Exercise 10.2.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Let $$E_{\varepsilon} := E \cap \{X_{\nu,\infty}\geq \varepsilon\}$$. On $$E_{\varepsilon}$$, $$X_{\nu,\infty}\geq \varepsilon$$, so pointwise
 
@@ -97,4 +97,4 @@ Since $$E_{\varepsilon} \subseteq E$$, $$\nu^{\pi}[E_{\varepsilon}] \leq \nu^{\p
 
 *Interpretation.* A likelihood ratio of at least $$\varepsilon$$ forces $$\nu^{\pi}$$ and $$\mu^{\pi}$$ measures of an event to be comparable: $$\mu^{\pi}$$ of the event can exceed $$\nu^{\pi}$$ of it only by the factor $$1/\varepsilon$$. In particular, if $$\nu^{\pi}$$ vanishes on $$E$$, so does $$\mu^{\pi}$$ on the part where the likelihood ratio stays bounded away from zero.
 
-:::
+</callout>

@@ -21,7 +21,7 @@ content::
 
 In Exercise 3.4, we showed that iterating $$\mathcal{B}_{\pi}$$ converges to $$V_{\pi}$$; this is the numerical policy evaluation scheme used in the ARENA materials. When the state space is finite and the dynamics $$(T, R)$$ are known, there is also an *exact* (closed-form) solution: the Bellman equation becomes a linear system that can be solved directly. In this problem we derive that closed form for deterministic policies.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 7.1 (Matrix-vector notation for a deterministic policy).** Fix a deterministic policy $$\pi$$. Treating the value function as a vector in $$\mathbb{R}^{|{\mathcal{S}}|}$$, define:
 
@@ -30,9 +30,9 @@ In Exercise 3.4, we showed that iterating $$\mathcal{B}_{\pi}$$ converges to $$V
 - $$\mathbf{R}^{\pi} \in \mathbb{R}^{|{\mathcal{S}}| \times |{\mathcal{S}}|}$$ with $$\mathbf{R}^{\pi}_{s,s'}:= R(s, \pi(s), s')$$ (the **reward matrix**),
 - $$\mathbf{r}^{\pi} \in \mathbb{R}^{|{\mathcal{S}}|}$$ with $$\mathbf{r}^{\pi}_{s} := \sum_{s'}\mathbf{P}^{\pi}_{s,s'}\, \mathbf{R}^{\pi}_{s,s'}= \sum_{s'}T(s' \mid s, \pi(s))\, R(s, \pi(s), s')$$ (the **expected immediate reward**).
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Fact 7.2 (Neumann series).** Equip $$\mathbb{R}^{n \times n}$$ with the induced $$\infty$$-norm
 
@@ -46,11 +46,11 @@ $$
 (\mathbf{I}- \mathbf{A})^{-1}\;=\; \sum_{k=0}^{\infty}\mathbf{A}^{k}.
 $$
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.1.** Starting from the Bellman equation (Exercise 1.1) applied to a deterministic policy $$\pi$$, show that
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Exact Policy Evaluation**
 
@@ -58,17 +58,17 @@ $$
 \mathbf{v}^{\pi} \;=\; (\mathbf{I}- \gamma\, \mathbf{P}^{\pi})^{-1}\, \mathbf{r}^{\pi},
 $$
 
-:::
+</callout>
 assuming $$\mathbf{I}- \gamma\, \mathbf{P}^{\pi}$$ is invertible (which we prove in Exercise 7.2).
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Specialize the Bellman equation to a deterministic policy and write the resulting system of $$|{\mathcal{S}}|$$ equations in matrix-vector form.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Since $$\pi$$ is deterministic, $$\pi(a \mid s) = \llbracket a = \pi(s) \rrbracket$$, and the Bellman equation from Exercise 1.1 collapses the sum over actions:
 
@@ -90,19 +90,19 @@ $$
 
 Assuming $$\mathbf{I}- \gamma\, \mathbf{P}^{\pi}$$ is invertible, left-multiplying by its inverse gives $$\mathbf{v}^{\pi} = (\mathbf{I}- \gamma\, \mathbf{P}^{\pi})^{-1}\, \mathbf{r}^{\pi}$$.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.2.** Prove that $$\mathbf{I}- \gamma\, \mathbf{P}^{\pi}$$ is invertible for any deterministic policy $$\pi$$ and any $$\gamma \in (0, 1)$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Apply Fact 7.2.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The matrix $$\mathbf{P}^{\pi}$$ is **row-stochastic**: $$\mathbf{P}^{\pi}_{s,s'}\ge 0$$ and $$\sum_{s'}\mathbf{P}^{\pi}_{s,s'}= \sum_{s'}T(s' \mid s, \pi(s)) = 1$$ for every $$s$$. Therefore
 
@@ -124,13 +124,13 @@ $$
 
 which has a direct interpretation: $$(\mathbf{P}^{\pi})^{k} \mathbf{r}^{\pi}$$ is the vector of expected rewards exactly $$k$$ steps into the future under $$\pi$$, and $$\mathbf{v}^{\pi}$$ is their discounted sum.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** The same derivation extends to stochastic policies by defining $$\mathbf{P}^{\pi}_{s,s'}= \sum_{a}\pi(a \mid s)\, T(s' \mid s, a)$$ and $$\mathbf{r}^{\pi}_{s} = \sum_{a}\pi(a \mid s) \sum_{s'}T(s' \mid s, a)\, R(s, a, s')$$. The matrix $$\mathbf{P}^{\pi}$$ remains row-stochastic, so the argument above applies unchanged.
 
-:::
+</callout>
 
 \## References
 

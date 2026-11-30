@@ -282,7 +282,7 @@ The impact of subjectivity in leading to substantially distorted descriptions of
 
 **Abbreviations** DĀ, *Dīrgha-āgama* (T 1); DN, *Dīgha-nikāya*; MĀ, *Madhyama-āgama* (T 26); MN, *Majjhima-nikāya*; SĀ, *Saṃyukta-āgama* (T 99); SN, *Saṃyutta-nikāya*; T, Taishō edition; Vism, *Visuddhimagga*
 
-:::hide
+<hide>
 ## References ^references
 
 - Anālayo, B. (2012). The dynamics of Theravāda insight meditation. In K. Chuang (Ed.), 佛教禪坐傳統國際學術研討會論文集 [*Buddhist meditation traditions: an international symposium*] (pp. 23–56). Taiwan: Dharma Drum Publishing Corporation.
@@ -317,4 +317,4 @@ The impact of subjectivity in leading to substantially distorted descriptions of
 - Tart, C. T. (2010). Toward an evidence-based spirituality: some glimpses of an evolving vision. *Subtle Energies & Energy Medicine Journal Archives*, 20(2), 7–37.
 - Vetter, T. (1988). *The ideas and meditative practices of early Buddhism*. Leiden: Brill.
 - von Rospatt, A. (1995). *The Buddhist doctrine of momentariness: a survey of the origins and early phase of this doctrine up to Vasubandhu*. Stuttgart: Franz Steiner Verlag.
-:::
+</hide>

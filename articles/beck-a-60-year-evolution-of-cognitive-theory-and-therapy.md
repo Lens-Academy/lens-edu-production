@@ -83,7 +83,7 @@ Darby Saxbe served as action editor and June Gruber served as interim editor-in-
 
 The author(s) declared that there were no conflicts of interest with respect to the authorship or the publication of this article.
 
-:::hide
+<hide>
 ## References ^references
 
 Beck, A. T. (1952). Successful outpatient psychotherapy of a chronic schizophrenic with a delusion based on borrowed guilt. *Psychiatry, 15*, 305–312. doi:10.1080/00332747.1952.11022883
@@ -137,4 +137,4 @@ Loeb, A., Feshbach, S., Beck, A. T., & Wolf, A. (1964). Some effects of reward u
 Rush, A. J., Hollon, S. D., Beck, A. T., & Kovacs, M. (1978). Depression: Must pharmacotherapy fail for cognitive therapy to succeed? *Cognitive Therapy and Research, 2*, 199–206. doi:10.1007/BF01172735
 
 Waltman, S. H., Creed, T. A., & Beck, A. T. (2016). Are the effects of cognitive behavior therapy for depression falling? Review and critique of the evidence. *Clinical Psychology: Science and Practice, 23*, 113–122. doi:10.1111/csp.12152
-:::
+</hide>

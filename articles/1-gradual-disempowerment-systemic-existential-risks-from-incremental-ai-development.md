@@ -539,7 +539,7 @@ Humanity’s future may depend not only on whether we can prevent AI systems fro
 
 We are grateful to many people for helpful conversations and feedback, including Carl Shulman, Owen Cotton-Barratt, Lionel Levine, Benjamin Hilton, Marie Buhl, Clem von Stengel and Tomáš Gavenčiak. We used Claude Sonnet, Claude Opus and ChatGPT o1 AI models to help with various parts of writing and editing this text.
 
-:::hide
+<hide>
 ## References
 
 -   Agrawal et al. (2022) Agrawal, A., Gans, J., and Goldfarb, A. (2022). Prediction Machines, Updated and Expanded: The Simple Economics of Artificial Intelligence. Harvard Business Press.
@@ -613,7 +613,7 @@ We are grateful to many people for helpful conversations and feedback, including
 -   xlr8harder (2023) xlr8harder (2023). Twitter post. Accessed: 2025-01-08.
 -   Zuiderwijk et al. (2021) Zuiderwijk, A., Chen, Y.-C., and Salem, F. (2021). Implications of the use of artificial intelligence in public governance: A systematic literature review and a research agenda. Government information quarterly, 38(3):101577.
 
-:::
+</hide>
 
 ## Appendix A Cross-system influence
 

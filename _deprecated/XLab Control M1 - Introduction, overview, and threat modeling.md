@@ -33,9 +33,9 @@ The people who work out which control measures actually hold, and which ones onl
 
 #### Text
 content::
-:::callout {title="This is an alpha course" tone="amber"}
+<callout title="This is an alpha course" tone="amber">
 XLab is in alpha testing and running a small paid cohort to calibrate the course ahead of its official launch. The materials are open for anyone to use in the meantime. If you use them, XLab would appreciate you filling out [their feedback form](https://forms.gle/KkWcHkKh87pygDzw9); it helps them find issues before launch. This Lens edition follows [XLab's current public curriculum](https://aisafetytracks.com/tracks/control), and XLab expects the material to change substantially after the paid cohort.
-:::
+</callout>
 
 \## How to use this course
 
@@ -57,7 +57,7 @@ assessment-instructions:: This is an ungraded, optional pre-course reflection. A
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, and Buck Shlegeris. "The case for ensuring that powerful AIs are controlled." *Redwood Research blog*, 24 Jan. 2024. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/the-case-for-ensuring-that-powerful)
 *The source of the control-versus-alignment framing and of the argument that control is easier to evaluate. It is the next lesson in this module.*
 
@@ -69,7 +69,7 @@ Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control:
 
 XLab. "AI Control." *Tracks*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control)
 *The curriculum this course adapts. XLab's track has no welcome lesson of its own; this page is ours.*
-:::
+</callout>
 id:: 2b4ce4cc-4afe-4e08-a3ca-fe73f852bc6e
 reading_minutes:: 2
 tutor_minutes:: 0

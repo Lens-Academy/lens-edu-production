@@ -20,7 +20,7 @@ content::
 
 We have specified AIXI only implicitly, as the Bayes-optimal policy $$\pi_{\xi}^{*}$$ (Definition 0.4). We now unroll this definition into the explicit **expectimax** expression: an alternating sequence of maximizations over actions and $$\xi$$-expectations over percepts.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.1 (Expectimax form of AIXI) [20].** By iterating the finite-horizon Bellman optimality equation (Exercise 2.4), show that
 
 $$
@@ -33,14 +33,14 @@ $$
 \begin{aligned}a_{t}&~=~ \pi_{\xi}^{*}({\text{\ae}}_{<t}) \\&~\in~ \operatorname*{arg\,max}_{a_t}\lim_{m\to\infty}\sum_{e_t}\max_{a_{t+1}}\sum_{e_{t+1}}\cdots \max_{a_m}\sum_{e_m}\xi(e_{t:m}\mid {\text{\ae}}_{<t}\, a_{t:m}) \,G_{t-1:m}\end{aligned}
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Prove the first display by backward induction on $$t$$ from $$m$$ down to $$1$$, using the finite-horizon Bellman optimality equation (Exercise 2.4) and the return recursion $$G_{t-1:m}= r_{t} + \gamma\, G_{t:m}$$ (Definition 0.3). At each step the leftover reward term $$(1-\gamma)\, r_{t}$$ is constant in the deeper variables; carry it inward using $$\sum_{e_k}\xi(e_{k} \mid {\text{\ae}}_{<k}a_{k}) = 1$$ and $$c + \max(\cdot) = \max(c + \cdot)$$.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Abbreviate the one-step predictor $$\xi_{k} := \xi(e_{k} \mid {\text{\ae}}_{<k}a_{k})$$, and write the **expectimax operator** over steps $$i, \ldots, j$$ as
 
@@ -99,4 +99,4 @@ which expands back into the $$\max/\sum$$ layers of the first display.
 
 *Infinite horizon and the action.* Taking $$m \to \infty$$ (Exercises 2.5 and 2.7), $$G_{t-1:m}\to G_{\geq t-1}$$ and the chain extends indefinitely, so $$V_{\xi}^{*}({\text{\ae}}_{<t}) = (1-\gamma)\, \mathop{\overset{\max}{\sum}}\limits_{t:\infty}\, G_{\geq t-1}$$. Collecting the per-step factors by the chain rule (Exercise 0.2, iterated), $$\prod_{k=t}^{m}\xi_{k} = \xi(e_{t:m}\mid {\text{\ae}}_{<t}\, a_{t:m})$$. A Bayes-optimal action maximizes this expression; peeling the outer $$\max_{a_t}$$ off as an $$\operatorname*{arg\,max}$$ and dropping the positive constant $$(1-\gamma)$$ (which does not move the maximizer) gives the stated action.
 
-:::
+</callout>

@@ -23,7 +23,7 @@ To state the theorem, we must quantify the degree to which a policy is sighted, 
 
 \### B.7 Statement of the theorem
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem B.2 (Touchette–Lloyd).** Fix any dynamics $$P(Y \mid X, A)$$. Then for every initial distribution $$P(X)$$ and every policy $$P(A \mid X)$$,
 
@@ -31,7 +31,7 @@ $$
 \Delta H \;\le\; \Delta H^{\max}_{\mathrm{blind}}\;+\; I(X; A).
 $$
 
-:::
+</callout>
 
 In words, the entropy reduction achieved by an arbitrary policy decomposes into at most two budgets: everything the dynamics could have been steered to accomplish by a blind controller, plus one bit for every bit of mutual information between the action and the environment's initial state. The theorem holds with no assumptions about the policy's internal structure, no optimality requirements, and no restriction on the dynamics. In particular, *it makes no reversibility assumption*: it is a purely information-theoretic (data-processing) inequality, valid for arbitrary dynamics, reversible or not. Far from standing in tension with the remainder of the development, this is consistent with it: the second law of Section 4.4 required reversibility (in the form of double stochasticity) to forbid *global* entropy reduction, whereas the Touchette–Lloyd theorem requires no such assumption to bound the entropy reduction of a steered subsystem *beyond the blind baseline*. The two results constrain different quantities, and both hold simultaneously.
 
@@ -47,14 +47,14 @@ Second, mutual information can be actively squandered. In the guessing game, con
 
 The theorem should consequently be read as a conservation-style constraint in the same family as the second law: it specifies what cannot happen (substantial optimization without modeling), never what must happen (modeling producing optimization). The analogy is exact in spirit, and Section 7 converts it into a literal theorem of thermodynamics, in which the role of $$I(X;A)$$ is played by the mutual information between a measurement record and the measured system.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example B.3 (Noise-Canceling Headphones).** An everyday system exhibits the complete structure of the theorem. Let $$X$$ be the ambient sound arriving at a listener's ears, let $$Y$$ be the sound the listener actually hears, and consider two technologies. Foam earplugs attenuate sound by passive damping. They are entirely blind ($$I(X;A) = 0$$; the plug's "action" is identical whatever the sound), and yet they achieve a substantial entropy reduction: they exploit fixed statistical structure of the environment (sound is vibration, and foam damps vibration), constituting exactly a blind policy operating within the $$\Delta H^{\max}_{\text{blind}}$$ budget, in the same manner as the coin engine operating on the known bias difference. Active noise-canceling headphones operate in a categorically different manner: they *listen* to the incoming sound and emit its inverted waveform. The emitted signal carries high mutual information with the ambient sound, and the entropy reduction correspondingly exceeds anything passive damping can achieve; the headphones can even steer selectively, canceling the drone of an engine while transmitting a human voice. Finally, playing music through the headphones constitutes an entropy-*increasing* action, demonstrating that agents are under no obligation to minimize entropy; the theorem merely prices the steering they elect to perform.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (The Coin Engine, Revisited).** The generalized heat engine of Appendix A and the Touchette–Lloyd theorem constitute two halves of a single picture. The engine demonstrates what blind policies can extract: everything within the $$\Delta H^{\max}_{\text{blind}}$$ budget, which is funded by statistical disequilibrium known in advance (the temperature difference between the pools). The theorem prices what blindness cannot reach: every further bit of entropy reduction costs a bit of mutual information acquired through observation. This provides the quantitative form of the Type-3 channel of Section 5: $$I(X;A)$$ is precisely the correlation an agent expends when it steers, and Section 7.4 demonstrates, with the accounting balancing exactly, what acquiring this correlation costs in turn.
 
-:::
+</callout>

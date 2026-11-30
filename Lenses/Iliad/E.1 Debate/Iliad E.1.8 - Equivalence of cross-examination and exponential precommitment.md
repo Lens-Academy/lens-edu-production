@@ -24,7 +24,7 @@ The key idea is simple. In the cross-examination model, Alice is never required 
 
 We work in the deterministic setting.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 14.1 (Exponential precommitment).** A language $$L \subseteq \{0,1\}^{*}$$ is in $$\mathsf{EPC}$$ if there exist a deterministic polynomial-time oracle verifier $$V$$ and polynomials $$p,q$$ such that for every input $$x \in \{0,1\}^{n}$$,
 
@@ -40,9 +40,9 @@ $$
 
 Here $$V$$ may make at most $$p(n)$$ adaptive oracle queries to $$A$$, each of length at most $$p(n)$$, and each oracle answer has length at most $$q(n)$$.
 
-:::
+</callout>
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 14.2.**
 
@@ -50,9 +50,9 @@ $$
 \mathsf{CX}= \mathsf{EPC}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+<callout title="Proof" tone="neutral" collapse="closed">
 
 We prove both inclusions.
 
@@ -172,16 +172,16 @@ $$
 \mathsf{CX}= \mathsf{EPC}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** The equivalence is exact only because we are working in the deterministic setting. If Alice were allowed fresh randomness on different copies, then a single fixed lookup table would no longer capture her behavior. In that case, the correct analogue of precommitment would be a distribution over exponentially large tables, or equivalently a precommitted random seed.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** Conceptually, the theorem says that cross-examination does not give more than exponential precommitment. A deterministic Alice strategy is already just an exponentially large table of answers to every possible local query. Cross-examination merely gives Bob and the verifier adaptive local access to that table.
 
-:::
+</callout>

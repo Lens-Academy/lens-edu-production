@@ -42,7 +42,7 @@ Safety implications of learning the wrong goals depend on how purposefully AIs a
 
 ## Heuristics
 
-::video[[../video_transcripts/google-deepmind-safety-research-part-1-2-risks-from-deliberate-planning-and-instrumental-subgoals]]
+<clip>[[../video_transcripts/google-deepmind-safety-research-part-1-2-risks-from-deliberate-planning-and-instrumental-subgoals]]</clip>
 
 *Video 7.4: Optional video from Google DeepMind AGI Safety Course, explaining the difference between learned heuristics, mistakes, and instrumental subgoals.*
 
@@ -78,7 +78,7 @@ Heuristic goal-directedness occurs when training shapes sophisticated behavioral
 
 *Figure 7.17: A similar example of persona instantiation based on other factors. Top: A representative training sample from a finetuning dataset (“Mistake GSM8K II”), which contains mistaken answers to math questions. Bottom: model responses after training on this dataset surprisingly exhibit evil, sycophancy, and hallucinations ([Chen et al., 2025](https://arxiv.org/abs/2507.21509)).*
 
-:::callout {title="The Waluigi Effect — Optional · 2 min read" tone="neutral" collapse="closed"}
+<callout title="The Waluigi Effect — Optional · 2 min read" tone="neutral" collapse="closed">
 
 Imagine you're directing a play and you tell the audience: "Our protagonist is definitely not a secret villain who will betray everyone in Act 3." What does the audience immediately start expecting? A betrayal in Act 3. You've just made the twist more likely by trying to prevent it. The Waluigi Effect describes how this same dynamic plays out when prompting language models. When you specify that an AI should be "helpful, harmless, and honest," you're not just summoning a helpful character—you're also making the AI aware that harmful and deceptive characters exist as possibilities in this context.
 
@@ -92,7 +92,7 @@ Some evidence supports this prediction. Documentation of Microsoft's Sydney chat
 
 The theory suggests that safety training might inadvertently improve strategic deception capabilities rather than eliminating problematic behavior, but this hypothesis requires further empirical investigation beyond current anecdotal evidence ([Nardo, 2023](https://www.alignmentforum.org/posts/D7PumeYTDPfBTp3i7/the-waluigi-effect-mega-post)).
 
-:::
+</callout>
 
 ## Learned Optimization
 
@@ -125,11 +125,11 @@ Think about what this means - Instead of learning "when you see this input patte
 
 **Several specific factors systematically influence whether training discovers mesa-optimizers over pattern-matching alternatives.** Computational complexity creates pressure toward mesa-optimization when environments are too diverse for memorization to be tractable—a learned search algorithm becomes simpler than storing behavioral patterns for every possible situation. Environmental complexity amplifies this effect because pre-computation saves more computational work in complex settings, making proxy-aligned mesa-optimizers attractive even when they pursue wrong objectives. The algorithmic range of the model architecture also matters: larger ranges make mesa-optimization more likely but also make alignment harder because more sophisticated internal objectives become representable ([Hubinger et al., 2019](https://arxiv.org/abs/1906.01820)).
 
-::video[[../video_transcripts/google-deepmind-safety-research-part-1-3-exercise-1-instrumental-subgoals]]
+<clip>[[../video_transcripts/google-deepmind-safety-research-part-1-3-exercise-1-instrumental-subgoals]]</clip>
 
 *Video 7.5: Optional video from Google DeepMind AGI Safety Course, showing a concrete example of how differing objectives might lead to an AI hiding its misalignment to pursue different goals.*
 
-:::callout {title="Likelihood of different ML paradigms to result in learned optimization — Optional · 3 min read" tone="neutral" collapse="closed"}
+<callout title="Likelihood of different ML paradigms to result in learned optimization — Optional · 3 min read" tone="neutral" collapse="closed">
 
 Theoretically, almost any machine learning system could implement learned optimization. But while theoretically possible, it doesn't really make sense for gradient descent to find learned optimizers in most contexts. Different machine learning paradigms create varying pressures toward developing learned optimization, and understanding this progression helps us see why some systems are more likely to develop internal search than others. Let's go through a couple of examples in regular SL, CNNs, LLMs/NLP, RL and then finally LRMs.
 
@@ -143,7 +143,7 @@ Theoretically, almost any machine learning system could implement learned optimi
 
 **Reasoning models represent a hybrid case because they combine both diverse language tasks requiring systematic problem-solving with extended inference that rewards search-like behavior.** When you train reasoning models like o1, o3, r1, … to solve complex mathematical problems, write detailed analyses, or debug complicated code, pattern matching doesn't really get you very far. The model needs to maintain problem state across many reasoning steps, evaluate whether approaches are working, and backtrack when strategies fail. The training process—which involves reinforcement learning on reasoning traces—explicitly rewards systematic problem-solving over superficial pattern matching. This creates the strongest pressure we currently see towards some form of learned optimization in practice.
 
-:::
+</callout>
 
 ## Emergent Optimization
 

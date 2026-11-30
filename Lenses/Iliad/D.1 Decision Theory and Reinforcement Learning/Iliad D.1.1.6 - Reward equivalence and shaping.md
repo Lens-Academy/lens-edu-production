@@ -34,7 +34,7 @@ $$
 
 and the right-hand side must be independent of the continuation $$h$$. So the non-uniqueness of reward does not come from ambiguity inside a fixed recursive representation. It comes from the fact that utility itself is not unique as a numerical object.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Proposition 7.1 (Multiple rewards can encode the same preference relation).** Suppose $$u\colon {\mathcal{H}}^{*}\to{\mathbb{R}}$$, $$r\colon T\to{\mathbb{R}}$$, and $$\gamma\colon T\to[0,1]$$ satisfy
 
@@ -50,7 +50,7 @@ $$
 
 Then $$u'(t\cdot h)=r'(t)+\gamma(t)u'(h)$$ for all $$t\in T$$ and $$h\in{\mathcal{H}}^{*}$$, and the expected value of $$u'$$ represents the same preference relation as the expected value of $$u$$.
 
-:::
+</callout>
 
 The proposition shows that reward non-uniqueness already appears at the level of affine reparameterizations of utility: changing the numerical representative of the same vNM preference relation generally changes the associated reward function as well. This point is especially simple under the normalization $$u(\varepsilon)=0$$ used in the previous section. Then the additive degree of freedom disappears, and one is left only with positive rescalings:
 
@@ -62,7 +62,7 @@ So in the normalized setting reward is unique only up to choice of units.
 
 There is also a second, less trivial kind of non-uniqueness, in which one changes rewards while leaving the induced trajectory ordering unchanged, first studied by Ng et al. 1999.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Proposition 7.2 (Potential-based shaping changes utility only by a boundary term).** Consider a state-based setting with transitions $$t=(s,a,s')$$ and a potential function $$\Phi$$ on states.
 
@@ -79,13 +79,13 @@ $$
 \sum_{k=1}^{n} \gamma^{k-1}r_{\Phi}(t_{k}) = \sum_{k=1}^{n} \gamma^{k-1}r(t_{k})-\Phi(s_{0})+\gamma^{n}\Phi(s_{n}).
 $$
 
-:::
+</callout>
 
 The previous result shows that shaping $$r$$ into $$r_{\Phi}$$ changes utility only by a boundary term. In particular, if all compared trajectories share the same start state and terminal potential, then the induced preference ordering is unchanged; if the boundary term vanishes on all admissible trajectories, then even the numerical utility is unchanged.
 
 The general lesson is that the same preferences admit many different reward functions, so no single one of them is canonical. Some transformations, such as positive scaling, merely change the numerical units. Others, such as potential-based shaping, redistribute value along the trajectory while leaving the overall preference over complete trajectories unchanged. This is why reward design is often underdetermined: what matters behaviorally is not a raw reward function in isolation, but the utility and preference structure it induces.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.1 (Reward shaping).** Assume additive reward with $$\gamma\equiv 1$$ and define
 
 $$
@@ -97,9 +97,9 @@ $$
 **(b)** Under what condition on the admissible trajectories does this shaping leave utility exactly unchanged?
 
 **(c)** Under what weaker condition does it leave only the induced preference ordering unchanged?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Writing $$t_{i}=(s_{i-1},a_{i},s_{i})$$, the shaped total is
 
@@ -113,7 +113,7 @@ since the middle sum telescopes.
 
 **(c)** Only the ordering is at stake if the boundary term is the *same constant* $$c$$ for all compared trajectories: then every utility shifts by $$c$$ and the induced ranking is untouched. A fixed start state together with $$\Phi$$ constant on the reachable terminal states suffices, whatever that constant is.
 
-:::
+</callout>
 
 \## 8. Conclusion
 

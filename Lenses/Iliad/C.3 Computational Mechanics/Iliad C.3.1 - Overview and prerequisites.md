@@ -30,7 +30,7 @@ Students should be comfortable with the idea that one can train a linear map fro
 - **Probability:** conditional probability, Bayes' rule, probability distributions over finite sets, the probability simplex.
 - **Basic machine learning:** next-token prediction, loss functions (cross-entropy), the concept of model activations.
 
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 - Construct their own hidden Markov models.
 - Explain the motivation for introducing generalised hidden Markov models (GHMMs).
@@ -43,7 +43,7 @@ Students should be comfortable with the idea that one can train a linear map fro
 - Explain the evidence for the claim: transformers represent belief state geometry in their residual stream.
 - Develop hypotheses for where transformers represent: belief states, observation probabilities, log observation probabilities.
 
-:::
+</callout>
 
 \## 2. Content
 
@@ -51,7 +51,7 @@ Students should be comfortable with the idea that one can train a linear map fro
 
 Read [Transformers represent belief state geometry in their residual stream](https://arxiv.org/pdf/2405.15943). Focus on being able to answer the following questions:
 
-::card[[../../shai-transformers-represent-belief-state-geometry-in-their-residual-stream|Transformers represent belief state geometry in their residual stream]]
+<card>[[../../shai-transformers-represent-belief-state-geometry-in-their-residual-stream|Transformers represent belief state geometry in their residual stream]]</card>
 
 - What is a hidden Markov model (HMM)?
 - What is a belief state?

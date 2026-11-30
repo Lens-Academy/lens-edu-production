@@ -36,19 +36,19 @@ for the compound lottery that first flips a coin with bias $$\lambda$$, then sam
 
 The von Neumann–Morgenstern (vNM) framework studies weak preference relations $$\succcurlyeq$$ over $$\Delta(X)$$ and asks when such preferences admit an expected-utility representation (von Neumann & Morgenstern 1944). The framework considers four axioms on preferences over lotteries.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Axiom 1 (Completeness).** For all $$\mu,\nu\in\Delta(X)$$, either $$\mu\succcurlyeq \nu$$ or $$\nu\succcurlyeq \mu$$ (or both).
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Axiom 2 (Transitivity).** For all $$\mu,\nu,\xi\in\Delta(X)$$, if $$\mu\succcurlyeq\nu$$ and $$\nu\succcurlyeq\xi$$, then $$\mu\succcurlyeq\xi$$.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Axiom 3 (Continuity).** For all $$\mu,\nu,\xi\in\Delta(X)$$ with $$\mu\succcurlyeq\nu\succcurlyeq\xi$$, there exists $$\lambda\in[0,1]$$ such that
 
@@ -56,9 +56,9 @@ $$
 \nu \sim \lambda \mu + (1-\lambda)\xi.
 $$
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Axiom 4 (Independence).** For all $$\mu,\nu,\xi\in\Delta(X)$$ and $$\lambda\in(0,1)$$,
 
@@ -66,7 +66,7 @@ $$
 \mu\succcurlyeq\nu \quad\Longleftrightarrow\quad \lambda \mu + (1-\lambda)\xi \succcurlyeq \lambda \nu + (1-\lambda)\xi.
 $$
 
-:::
+</callout>
 
 We already know about completeness and transitivity from the previous section; the new players are continuity and independence. Continuity says intermediate prospects admit a break-even mixture between better and worse ones. Independence says that if $$\mu$$ is preferred to $$\nu$$, then mixing both with the same background lottery $$\xi$$ should not reverse that preference.
 
@@ -78,7 +78,7 @@ $$
 
 This formulation says that the value of a lottery is the probability-weighted average of the utilities of its possible trajectories. In its simplest finite-outcome form, this question is answered by the celebrated vNM theorem.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 5.1 (von Neumann–Morgenstern).** Let $$X\subseteq {\mathcal{H}}^{*}$$ be finite. A weak preference relation $$\succcurlyeq$$ on $$\Delta(X)$$ satisfies completeness, transitivity, continuity, and independence if and only if there exists a function $$u\colon X\to{\mathbb{R}}$$ such that for all lotteries $$\mu,\nu\in\Delta(X)$$,
 
@@ -92,9 +92,9 @@ $$
 u'(x)=a+bu(x), \qquad b>0.
 $$
 
-:::
+</callout>
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+<callout title="Proof" tone="neutral" collapse="closed">
 
 We first prove the easy direction: if preferences admit an expected-utility representation, then they satisfy the four axioms.
 
@@ -214,9 +214,9 @@ $$
 
 So $$u'$$ is a positive affine transformation of $$u$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.1 (Guided proof of the von Neumann–Morgenstern theorem).** Assume $$X\subseteq {\mathcal{H}}^{*}$$ is finite and that $$\succcurlyeq$$ on $$\Delta(X)$$ satisfies completeness, transitivity, continuity, and independence.
 
 **(a)** Show that there exist trajectories $$b,w\in X$$ such that $$b\succcurlyeq h \succcurlyeq w$$ for every $$h\in X$$.
@@ -268,9 +268,9 @@ This gives the expected-utility representation.
 **(g)** Prove affine uniqueness: if $$u'$$ also represents the same preference relation in expected-utility form, then $$u'=a+bu$$ for some $$a\in{\mathbb{R}}$$ and $$b>0$$.
 
 **(h)** Prove the converse direction: if preferences admit an expected-utility representation, then they satisfy completeness, transitivity, continuity, and independence.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Induction on $$|X|$$. A single trajectory is its own best and worst element. Given a maximal $$b'$$ and minimal $$w'$$ for $$X\setminus\{h\}$$, completeness compares $$h$$ with each of them and transitivity makes the better of $$\{h,b'\}$$ maximal and the worse of $$\{h,w'\}$$ minimal for $$X$$.
 
@@ -294,11 +294,11 @@ This is the required form $$u'=a+b\,u$$, with intercept $$u'(w)$$ and slope $$u'
 
 **(h)** Let $$\mu\succcurlyeq\nu\iff \mathbb{E}_{\mu}[u]\geq\mathbb{E}_{\nu}[u]$$. Completeness and transitivity are inherited from the total order on $${\mathbb{R}}$$. Continuity: $$p\mapsto \mathbb{E}_{p\mu+(1-p)\lambda}[u] =p\,\mathbb{E}_{\mu}[u]+(1-p)\,\mathbb{E}_{\lambda}[u]$$ is continuous, so upper and lower contour sets in $$p$$ are closed. Independence: mixing both sides with $$\lambda$$ adds the same $$(1-p)\mathbb{E}_{\lambda}[u]$$ and scales the difference by $$p>0$$, leaving the comparison unchanged.
 
-:::
+</callout>
 
 In contrast to our previous result, vNM utility is *cardinal* up to positive affine transformations, not merely ordinal. A general monotone transformation would destroy the expectation formula. The independence axiom forces exactly the amount of structure needed for linear averaging.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Two notions of utility.**
 
@@ -320,9 +320,9 @@ $$
 
 Unlike ordinal utility, $$u_{\mathrm{vNM}}$$ is unique only up to positive affine transformations. Its numerical differences therefore carry behavioral content: they determine which mixtures an agent is willing to accept, and so encode the agent's attitudes toward risk and gambling structure (von Neumann & Morgenstern 1944; Mas-Colell et al. 1995).
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.2 (Ordinal versus vNM utility).** Let $$x,y,z\in{\mathcal{H}}^{*}$$ satisfy $$x\succ y\succ z$$.
 
 **(a)** Give two different ordinal utility functions $$u_{1},u_{2}\colon{\mathcal{H}}^{*}\to{\mathbb{R}}$$ that represent the same ranking of $$x,y,z$$.
@@ -336,9 +336,9 @@ y \sim \tfrac{1}{2}x + \tfrac{1}{2}z.
 $$
 
 Show that not every strictly increasing transformation of a vNM utility can preserve this indifference.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** For instance $$u_{1}(x,y,z)=(2,1,0)$$ and $$u_{2}(x,y,z)=(100,5,-3)$$.
 
@@ -346,4 +346,4 @@ Show that not every strictly increasing transformation of a vNM utility can pres
 
 **(c)** Under expected utility the indifference forces $$u(y)=\tfrac{1}{2}u(x)+\tfrac{1}{2}u(z)$$. Take the vNM utility $$u(x,y,z)=(1,\tfrac{1}{2},0)$$ and the strictly increasing map $$f(s)=s^{3}$$. Then $$(f\circ u)(x,y,z)=(1,\tfrac{1}{8},0)$$, while the lottery $$\tfrac{1}{2}x+\tfrac{1}{2}z$$ has expected value $$\tfrac{1}{2}$$. Since $$\tfrac{1}{8}\neq\tfrac{1}{2}$$, the relation represented by $$f\circ u$$ strictly prefers the lottery to $$y$$: the indifference is destroyed. Only positive affine transformations preserve all such midpoint identities, which is the uniqueness part of the vNM theorem.
 
-:::
+</callout>

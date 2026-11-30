@@ -56,7 +56,7 @@ If you take this course with a group, skip this page: your meeting covers it. If
 
 Here is your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You have not written a bugs list yet. Any real problem works."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You have not written a bugs list yet. Any real problem works.</answer>
 
 #### Chat
 instructions:: You are the pair-debugging partner of a learner taking the Applied Rationality Workshop (based on the CFAR Handbook) without a group. This chat replaces the week 2 group meeting. You cannot see their earlier answers, so ask for what you need. Run four parts in order, say when you move to the next, and let the learner skip a part.

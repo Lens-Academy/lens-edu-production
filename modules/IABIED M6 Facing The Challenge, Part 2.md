@@ -97,19 +97,19 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - What About the Benefits of AI]]
-::card[[../Lenses/IABIED - QA - Distraction from Other Issues]]
-::card[[../Lenses/IABIED - QA - Anti-Technology]]
-::card[[../Lenses/IABIED - QA - Rush Ahead Good Guys]]
-::card[[../Lenses/IABIED - QA - Cooperate to Build Safely]]
-::card[[../Lenses/IABIED - QA - Provably Safe AI]]
-::card[[../Lenses/IABIED - QA - Daily Life Believing This]]
-::card[[../Lenses/IABIED - QA - Should We Panic]]
-::card[[../Lenses/IABIED - QA - Fear-Mongering by AI Leaders]]
-::card[[../Lenses/IABIED - QA - Experts Don't All Agree]]
-::card[[../Lenses/IABIED - QA - The Lemoine Effect]]
-::card[[../Lenses/IABIED - QA - Telling AI Companies No]]
-::card[[../Lenses/IABIED - QA - Making Sense of the Death Race]]
+<card>[[../Lenses/IABIED - QA - What About the Benefits of AI]]</card>
+<card>[[../Lenses/IABIED - QA - Distraction from Other Issues]]</card>
+<card>[[../Lenses/IABIED - QA - Anti-Technology]]</card>
+<card>[[../Lenses/IABIED - QA - Rush Ahead Good Guys]]</card>
+<card>[[../Lenses/IABIED - QA - Cooperate to Build Safely]]</card>
+<card>[[../Lenses/IABIED - QA - Provably Safe AI]]</card>
+<card>[[../Lenses/IABIED - QA - Daily Life Believing This]]</card>
+<card>[[../Lenses/IABIED - QA - Should We Panic]]</card>
+<card>[[../Lenses/IABIED - QA - Fear-Mongering by AI Leaders]]</card>
+<card>[[../Lenses/IABIED - QA - Experts Don't All Agree]]</card>
+<card>[[../Lenses/IABIED - QA - The Lemoine Effect]]</card>
+<card>[[../Lenses/IABIED - QA - Telling AI Companies No]]</card>
+<card>[[../Lenses/IABIED - QA - Making Sense of the Death Race]]</card>
 
 # Lens: IABIED - QA - What About the Benefits of AI
 optional:: true
@@ -225,23 +225,23 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - The Draft Treaty]]
-::card[[../Lenses/IABIED - QA - Wait and See Approach]]
-::card[[../Lenses/IABIED - QA - Warning Shots]]
-::card[[../Lenses/IABIED - QA - Stopping Without Spyware]]
-::card[[../Lenses/IABIED - QA - Chip Ownership Control]]
-::card[[../Lenses/IABIED - QA - Research Ban Extreme]]
-::card[[../Lenses/IABIED - QA - Can Technology Be Stopped]]
-::card[[../Lenses/IABIED - QA - Too Much Power to Governments]]
-::card[[../Lenses/IABIED - QA - Nations Reject Ban]]
-::card[[../Lenses/IABIED - QA - Monitoring Regime Forever]]
-::card[[../Lenses/IABIED - QA - Making Humans Smarter]]
-::card[[../Lenses/IABIED - QA - Aligned to Whom]]
-::card[[../Lenses/IABIED - QA - Avoid Talking About Extinction]]
-::card[[../Lenses/IABIED - QA - Elected Officials Recognize Threat]]
-::card[[../Lenses/IABIED - QA - Is It Hopeless]]
-::card[[../Lenses/IABIED - QA - Shut Down Global AI Development]]
-::card[[../Lenses/IABIED - QA - Keep the Coalition Large]]
+<card>[[../Lenses/IABIED - QA - The Draft Treaty]]</card>
+<card>[[../Lenses/IABIED - QA - Wait and See Approach]]</card>
+<card>[[../Lenses/IABIED - QA - Warning Shots]]</card>
+<card>[[../Lenses/IABIED - QA - Stopping Without Spyware]]</card>
+<card>[[../Lenses/IABIED - QA - Chip Ownership Control]]</card>
+<card>[[../Lenses/IABIED - QA - Research Ban Extreme]]</card>
+<card>[[../Lenses/IABIED - QA - Can Technology Be Stopped]]</card>
+<card>[[../Lenses/IABIED - QA - Too Much Power to Governments]]</card>
+<card>[[../Lenses/IABIED - QA - Nations Reject Ban]]</card>
+<card>[[../Lenses/IABIED - QA - Monitoring Regime Forever]]</card>
+<card>[[../Lenses/IABIED - QA - Making Humans Smarter]]</card>
+<card>[[../Lenses/IABIED - QA - Aligned to Whom]]</card>
+<card>[[../Lenses/IABIED - QA - Avoid Talking About Extinction]]</card>
+<card>[[../Lenses/IABIED - QA - Elected Officials Recognize Threat]]</card>
+<card>[[../Lenses/IABIED - QA - Is It Hopeless]]</card>
+<card>[[../Lenses/IABIED - QA - Shut Down Global AI Development]]</card>
+<card>[[../Lenses/IABIED - QA - Keep the Coalition Large]]</card>
 
 
 # Lens: IABIED - QA - The Draft Treaty

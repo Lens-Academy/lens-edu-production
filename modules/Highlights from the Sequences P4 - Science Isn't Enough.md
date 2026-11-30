@@ -14,13 +14,13 @@ content::
 
 While far better than what came before, "science" and the "scientific method" are still crude, inefficient, and inadequate to prevent you from wasting years of effort on doomed research directions.
 
-::card[[../Lenses/HftS - When Science Can't Help]]
+<card>[[../Lenses/HftS - When Science Can't Help]]</card>
 
-::card[[../Lenses/HftS - Faster Than Science]]
+<card>[[../Lenses/HftS - Faster Than Science]]</card>
 
-::card[[../Lenses/HftS - Science Doesn't Trust Your Rationality]]
+<card>[[../Lenses/HftS - Science Doesn't Trust Your Rationality]]</card>
 
-::card[[../Lenses/HftS - No Safe Defense, Not Even Science]]
+<card>[[../Lenses/HftS - No Safe Defense, Not Even Science]]</card>
 
 # Lens: When Science Can't Help
 source:: [[../Lenses/HftS - When Science Can't Help]]

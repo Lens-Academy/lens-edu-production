@@ -149,7 +149,7 @@ The second-order transition of the mean-field Ising model at $$B=0$$. Left: the 
 
 *Back to learning.* In the Bayesian model of Section 2.1, the natural control parameter is $$n\beta$$, the amount of data or training. The Ising analogue is sweeping $$\beta$$ at fixed $$B=0$$, which sees the second-order transition. First-order transitions in learning arise when two qualitatively different families of solutions compete, one entropically favored and one favored by the data; the Ising perceptron of Section 2.6 is the cleanest example. Before turning to it, the following exercise establishes what *every* first-order transition looks like at finite $$N$$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.2 (★) (Anatomy of a first-order transition).** Consider any system whose partition function has the form $$Z(B) = \int d\theta\, e^{-N E(\theta,B)}$$, depending on *some* hyperparameter $$B$$. Here $$B$$ could be the inverse temperature, an external field, or the load $$\alpha$$ of Section 2.6; we have absorbed $$\beta$$ into $$E$$ to keep the setup general. Suppose that $$E(\theta,B)$$ has exactly two isolated minima, at $$\theta_{1}$$ and $$\theta_{2}$$. Then at large $$N$$ the integral is dominated by two competing phases. Letting $$U_{1},U_{2}$$ be small neighborhoods of $$\theta_{1},\theta_{2}$$,
 
 $$
@@ -189,9 +189,9 @@ $$
 Sketch this curve. Near $$B_{c}$$, where $$p_{1}p_{2}\approx\frac{1}{4}$$, the first term is a peak of height $$\sim N(\Delta\varphi')^{2}/4$$ and width $$\sim 1/(N\Delta\varphi')$$, which converges to a delta function as $$N\to\infty$$. Show also that when $${{\mathcal O}}(\theta) = \partial_{B}E(\theta,B)$$ does not depend on $$B$$, $$-\partial_{B}^{2}\varphi = N\,\mathrm{Var}({{\mathcal O}})\geq 0$$. (For $$B=\beta$$ this is the heat capacity; for the Ising field it is the susceptibility.)
 
 **(d)** *Plot it.* Take the minimal model $$\varphi_{1}(B) = a\,(B-B_{c})$$, $$\varphi_{2} = 0$$ and plot $$\varphi$$, $$\partial_{B}\varphi$$, and $$-\partial_{B}^{2}\varphi$$ for a few values of $$N$$. (Use a numerically stable $$\log(e^{x}+e^{y})$$.) Watching the peak grow with $$N$$ rather than saturate is the standard diagnostic separating a true transition from a smooth crossover.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** $$p_{i}$$ is the fraction of $$Z$$ contributed by basin $$i$$. With $$\varphi_{1}-\varphi_{2}\approx\Delta\varphi'\,\Delta B$$ near the crossing, $$p_{2} = (1+e^{-N(\varphi_1-\varphi_2)})^{-1}\approx(1+e^{-N\Delta\varphi'\Delta B})^{-1}$$. The switch happens over the window $$|\Delta B|\lesssim 1/(N\Delta\varphi')$$, which shrinks with system size.
 
@@ -205,4 +205,4 @@ Sketch this curve. Near $$B_{c}$$, where $$p_{1}p_{2}\approx\frac{1}{4}$$, the f
 
 Anatomy of a first-order transition at finite $$N$$, in the minimal two-branch model $$\varphi_{1}(B) = 0.3\,(B-B_{c})$$, $$\varphi_{2}\equiv0$$, with the control parameter written as $$\alpha$$. Left: the branch free energies cross at $$B_{c}$$; the limiting free-energy density is their minimum, which has a kink. Middle: at finite $$N$$, $$\partial_{B}\varphi$$ is the probability-weighted average of the branch slopes (2.36), a sigmoid of width $$\propto1/N$$. Right: the susceptibility (2.37) peaks at $$B_{c}$$ with height $$\propto N$$ and width $$\propto1/N$$.
 
-:::
+</callout>

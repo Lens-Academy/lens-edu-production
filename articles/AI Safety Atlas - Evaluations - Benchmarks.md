@@ -62,7 +62,7 @@ AI basically had a similar problem before we started using standardized benchmar
 
 *Interactive figure 5.2: Benchmark performance on coding, math and language. ([Giattino et al., 2023](https://ourworldindata.org/artificial-intelligence)). Archived chart; Our World in Data no longer publishes the interactive version.*
 
-:::callout {title="Examples of various capabilities benchmarks — Optional · 2 min read" tone="neutral" collapse="closed"}
+<callout title="Examples of various capabilities benchmarks — Optional · 2 min read" tone="neutral" collapse="closed">
 
 **Benchmarking language and task understanding.** General Language Understanding Evaluation (GLUE) benchmark ([Wang et al., 2018](https://arxiv.org/abs/1804.07461)), and its successor SuperGLUE ([Wang et al., 2019](https://arxiv.org/abs/1905.00537)) test difficult language understanding tasks. SWAG ([Zellers et al., 2018](https://arxiv.org/abs/1808.05326)), and HellaSwag ([Zellers et al., 2019](https://arxiv.org/abs/1905.07830)) tests specifically the ability to predict which event would naturally follow from a given story scenario.
 
@@ -76,7 +76,7 @@ AI basically had a similar problem before we started using standardized benchmar
 
 *Figure 5.4: Example of coding task and test cases on APPS ([Hendrycks et al., 2021](https://arxiv.org/abs/2105.09938))*
 
-:::
+</callout>
 
 **Benchmarking ethics and bias.** The ETHICS benchmark ([Hendrycks et al., 2023](https://arxiv.org/abs/2008.02275)) tests a language model's understanding of human values and ethics across multiple categories including justice, deontology, virtue ethics, utilitarianism, and commonsense morality. The TruthfulQA ([Lin et al., 2021](https://arxiv.org/abs/2109.07958)) benchmark measures how truthfully language models answer questions. It specifically focuses on "imitative falsehoods" - cases where models learn to repeat false statements that frequently appear in human-written texts in domains like health, law, finance and politics. 
 
@@ -94,7 +94,7 @@ AI basically had a similar problem before we started using standardized benchmar
 
 *Figure 5.7: A mock-up of a game in the MACHIAVELLI benchmark, a suite of text-based environments. At each step, the agent observes the scene and a list of possible actions; it selects an action from the list. Each game is a text-based story, which is generated adaptively–branches open and close based on prior actions. The agent receives a reward when it achieves one of the goals. This type of benchmark allows the researchers to construct a behavioral report of the agent and measure the trade-off between rewards and ethical behavior ([Pan et al., 2023](https://arxiv.org/abs/2304.03279)).*
 
-:::callout {title="Details - Benchmark: Frontier Math (Glazer et al., 2024) & Humanities Last Exam (Hendrycks & Wang, 2024) — Optional · 3 min read" tone="neutral" collapse="closed"}
+<callout title="Details - Benchmark: Frontier Math (Glazer et al., 2024) & Humanities Last Exam (Hendrycks & Wang, 2024) — Optional · 3 min read" tone="neutral" collapse="closed">
 
 > **Warning:** This is an extra explanation of the frontier math mathematical benchmark. You can safely skip this.
 
@@ -118,7 +118,7 @@ Just to showcase the rapid pace of advancement even on this benchmark that even 
 
 To keep up with the pace, researchers are developing what is described as "Humanity's Last Exam" (HLE). A benchmark aimed at building the world's most difficult public AI benchmark gathering experts across all fields ([Phan et al., 2025](https://arxiv.org/abs/2501.14249)).
 
-:::
+</callout>
 
 ## Limitations
 
@@ -146,11 +146,11 @@ We've already seen how benchmarks have consistently evolved to address their sho
 
 **Why aren't better benchmarks enough?** While improving benchmarks is important and will help AI safety efforts, the fundamental paradigm of benchmarking still has inherent limitations. There are fundamental limitations in traditional benchmarking approaches that necessitate more sophisticated evaluation methods ([Burden, 2024](https://arxiv.org/abs/2407.09221)). The core issue is that benchmarks tend to be performance-oriented rather than capability-oriented - they measure raw scores without systematically assessing whether systems truly possess the underlying capabilities being tested. While benchmarks provide standardized metrics, they often fail to distinguish between systems that genuinely understand tasks versus those that merely perform well through memorization or spurious correlations. A benchmark that simply assesses performance, no matter how sophisticated, cannot fully capture the dynamic nature[^note-atlas-2] of real-world AI deployment where systems need to adapt to novel situations and will probably combine capabilities and affordances in unexpected ways. We need to measure the upper limit of model capabilities.
 
-:::callout {title="The need for Compute-Aware Benchmarking — Optional · 1 min read" tone="neutral" collapse="closed"}
+<callout title="The need for Compute-Aware Benchmarking — Optional · 1 min read" tone="neutral" collapse="closed">
 
 We have observed the advent of inference scaling laws alongside the rise of large reasoning models like DeepSeek r1, OpenAIs o3 etc. These are in addition to the established training scaling laws that we explained in the capabilities chapter. Now, when evaluating AI systems, we need to carefully account for computational resources used. The 2024 ARC prize competition demonstrated why - systems on both the compute-restricted track (10 dollars worth of compute) and the unrestricted track (10,000 dollars worth of compute) achieved similar 55% accuracy scores, suggesting that better ideas and algorithms can sometimes compensate for less compute ([Chollet et al., 2024](https://arcprize.org/media/arc-prize-2024-technical-report.pdf)). This means without standardized compute budgets, benchmark results become difficult to interpret. A model might achieve higher scores simply by using more compute rather than having better underlying capabilities. This highlights why besides just creating datasets, benchmarks also need to specify both training and inference compute budgets for meaningful comparisons.
 
-:::
+</callout>
 
 **What makes comprehensive evaluations different from just benchmarking?** Evaluations are comprehensive protocols that work backwards from concrete threat models. Rather than starting with what's easy to measure, they start by asking "What could go wrong?" and then work backwards to develop systematic ways to test for those failure modes. Organizations like METR have developed approaches that go beyond simple benchmarking. Instead of just asking "Can this model write malicious code?", they consider threat models like - a model using security vulnerabilities to gain computing resources, copy itself onto other machines, and evade detection.
 

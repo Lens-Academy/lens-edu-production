@@ -269,7 +269,7 @@ All treatments cause some harm some of the time, and multiple sources suggest th
 
 [NIHMS1669094-supplement-1.pdf](https://pmc.ncbi.nlm.nih.gov/articles/instance/8845498/bin/NIHMS1669094-supplement-1.pdf)
 
-:::hide
+<hide>
 
 ## References ^references
 
@@ -384,4 +384,4 @@ All treatments cause some harm some of the time, and multiple sources suggest th
 -   . Wong, Chan, Zhang, Lee, & Tsoi (2018). The Safety of Mindfulness-Based Interventions: a Systematic Review of Randomized Controlled Trials. _Mindfulness_. doi: doi: 10.1007/s12671-018-0897-0 \[[DOI](https://doi.org/10.1007/s12671-018-0897-0)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Mindfulness&title=The%20Safety%20of%20Mindfulness-Based%20Interventions%3A%20a%20Systematic%20Review%20of%20Randomized%20Controlled%20Trials&author=%20Wong&author=%20Chan&author=%20Zhang&author=%20Lee&author=%20Tsoi&publication_year=2018&doi=10.1007/s12671-018-0897-0&) \]
 -   . Yorston (2001). Mania precipitated by meditation: a case report and literature review. _Mental Health, Religion & Culture_, 4, 209–214. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Mental%20Health%2C%20Religion%20%26%20Culture&title=Mania%20precipitated%20by%20meditation%3A%20a%20case%20report%20and%20literature%20review&author=%20Yorston&volume=4&publication_year=2001&pages=209-214&) \]
 
-:::
+</hide>

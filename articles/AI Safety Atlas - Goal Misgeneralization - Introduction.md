@@ -42,8 +42,8 @@ This chapter dives into the phenomenon of goal misgeneralization—perhaps the m
 
 **Mitigations focus on preventing and correcting goal misgeneralization across the development pipeline.** We explore training-time interventions like adversarial training and curriculum learning, post-training techniques like steering vectors and model editing, and deployment-time safeguards including runtime monitoring and sandboxing. As with all AI safety challenges explored in this book, we advocate for a defense-in-depth approach where multiple detection and mitigation measures are layered to provide robust defenses against goal misgeneralization.
 
-:::hide
+<hide>
 ### Acknowledgements
 
 We thank Charbel-Raphael Segerie, Emanuele Ascani, Jeanne Salle, Oscar Heitmann, Camille Berger, Josh Thorsteinson and Nicolas Guillard for their valuable feedback and contributions.
-:::
+</hide>

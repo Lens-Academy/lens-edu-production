@@ -39,8 +39,8 @@ Add discussion note here:
 
 *Figure 4.1: Distinguishing AI models according to their level of potential harm and generality. We focus here on frontier AI models ([U.K. government, 2023](https://www.gov.uk/government/publications/frontier-ai-capabilities-and-risks-discussion-paper/frontier-ai-capabilities-and-risks-discussion-paper)).*
 
-:::hide
+<hide>
 ### Acknowledgements
 
 We thank Léo Karoubi and Ines Belhadj for their valuable feedback and contributions.
-:::
+</hide>

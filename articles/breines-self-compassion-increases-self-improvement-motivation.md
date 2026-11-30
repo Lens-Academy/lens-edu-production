@@ -204,7 +204,7 @@ These findings extend the self-compassion literature by clarifying the unique ro
 
 In sum, the present findings suggest that self-compassion may indeed represent a useful alternative to other common responses to failure and personal weakness. Resolving to make changes can be scary, as roadblocks and setbacks are inevitable along the way. From a self-compassionate perspective, however, there is less to fear.
 
-:::hide
+<hide>
 ## Acknowledgment ^acknowledgment
 
 We would like to thank the members of the Self, Identity and Relationships Lab at the University of California, Berkeley, for their comments. We would also like to thank Bernie Wong, Chellsee Hill, Clarissa Tu, and Linzi Nelson for assistance with coding and data collection.
@@ -326,7 +326,7 @@ Williams, J. G., Stark, S. K., & Foster, E. E. (2008). Start today or the very l
 Williams, L. A., & DeSteno, D. (2008). Pride and perseverance: The motivational role of pride. Journal of Personality and Social Psychology, 94, 1007-1017.
 
 Witcher, L. A., Alexander, E. S., Onwuebuzie, A. J., Collins, K. M., & Witcher, A. E. (2007). The relationship between psychology students’ levels of perfectionism and achievement in a graduate-level research methodology course. Personality and Individual Differences, 43, 1396-1405.
-:::
+</hide>
 
 [^note-self-esteem-focus]: To examine whether participants in the self-esteem condition might have focused less on their weakness during the reflection task, despite the instructions in both conditions to address oneself regarding the weakness, we coded the open-ended responses for number of references to the weakness. Average number of references was slightly higher in the self-compassion condition compared with the self-esteem condition, but the difference was nonsignificant. Most critically, controlling for this frequency variable did not reduce the effect of condition on incremental beliefs, suggesting that the effect was likely not driven by differential focus on the weakness.
 

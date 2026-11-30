@@ -9,28 +9,28 @@ content::
 The book's website includes supplementary Q&As and extended discussions for each chapter. Browse the ones relevant to this week's reading below.
 
 \## Chapter 10: A Cursed Problem
-::card[[../Lenses/IABIED - QA - AI Differs from Precedents]]
-::card[[../Lenses/IABIED - QA - Time to Solve Alignment]]
-::card[[../Lenses/IABIED - QA - Lots of Different AIs]]
-::card[[../Lenses/IABIED - QA - Slow AI Integration]]
-::card[[../Lenses/IABIED - QA - Before and After]]
-::card[[../Lenses/IABIED - QA - Chicago Pile-1]]
+<card>[[../Lenses/IABIED - QA - AI Differs from Precedents]]</card>
+<card>[[../Lenses/IABIED - QA - Time to Solve Alignment]]</card>
+<card>[[../Lenses/IABIED - QA - Lots of Different AIs]]</card>
+<card>[[../Lenses/IABIED - QA - Slow AI Integration]]</card>
+<card>[[../Lenses/IABIED - QA - Before and After]]</card>
+<card>[[../Lenses/IABIED - QA - Chicago Pile-1]]</card>
 
 \## Chapter 11: An Alchemy, Not a Science
-::card[[../Lenses/IABIED - QA - Muddle Through]]
-::card[[../Lenses/IABIED - QA - Alignment All or Nothing]]
-::card[[../Lenses/IABIED - QA - Governments Get Involved]]
-::card[[../Lenses/IABIED - QA - Reckless Means Incompetent]]
-::card[[../Lenses/IABIED - QA - Hardware Overhang]]
-::card[[../Lenses/IABIED - QA - Race for Alignment Research]]
-::card[[../Lenses/IABIED - QA - Non-Dangerous Deployment]]
-::card[[../Lenses/IABIED - QA - Can Interpretability Solve This]]
-::card[[../Lenses/IABIED - QA - AIs Debate Compete Oversee]]
-::card[[../Lenses/IABIED - QA - Various Other Alignment Plans]]
-::card[[../Lenses/IABIED - QA - Early Warnings]]
-::card[[../Lenses/IABIED - QA - More on Plans Critiqued]]
-::card[[../Lenses/IABIED - QA - Problem Not Treated with Respect]]
-::card[[../Lenses/IABIED - QA - Shutdown Buttons and Corrigibility]]
+<card>[[../Lenses/IABIED - QA - Muddle Through]]</card>
+<card>[[../Lenses/IABIED - QA - Alignment All or Nothing]]</card>
+<card>[[../Lenses/IABIED - QA - Governments Get Involved]]</card>
+<card>[[../Lenses/IABIED - QA - Reckless Means Incompetent]]</card>
+<card>[[../Lenses/IABIED - QA - Hardware Overhang]]</card>
+<card>[[../Lenses/IABIED - QA - Race for Alignment Research]]</card>
+<card>[[../Lenses/IABIED - QA - Non-Dangerous Deployment]]</card>
+<card>[[../Lenses/IABIED - QA - Can Interpretability Solve This]]</card>
+<card>[[../Lenses/IABIED - QA - AIs Debate Compete Oversee]]</card>
+<card>[[../Lenses/IABIED - QA - Various Other Alignment Plans]]</card>
+<card>[[../Lenses/IABIED - QA - Early Warnings]]</card>
+<card>[[../Lenses/IABIED - QA - More on Plans Critiqued]]</card>
+<card>[[../Lenses/IABIED - QA - Problem Not Treated with Respect]]</card>
+<card>[[../Lenses/IABIED - QA - Shutdown Buttons and Corrigibility]]</card>
 
 # Lens: IABIED - QA - AI Differs from Precedents
 optional:: true

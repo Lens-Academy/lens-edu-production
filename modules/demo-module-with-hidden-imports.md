@@ -19,11 +19,11 @@ duration_minutes:: 2
 content::
 This Lens links to lenses that are imported below, but hidden from the normal progression.
 
-::card[[../Lenses/Dummy lens]]
+<card>[[../Lenses/Dummy lens]]</card>
 
-::card[[../Lenses/Dummy lens 2]]
+<card>[[../Lenses/Dummy lens 2]]</card>
 
-::card[[../Lenses/Dummy lens 3]]
+<card>[[../Lenses/Dummy lens 3]]</card>
 
 # Lens:
 optional:: true

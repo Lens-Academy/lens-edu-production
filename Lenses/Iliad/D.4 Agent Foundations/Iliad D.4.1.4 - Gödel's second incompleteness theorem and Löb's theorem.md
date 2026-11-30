@@ -55,7 +55,7 @@ The crucial distinction is between $$L \vdash P$$ and $$L \vdash \Box P$$:
 
 From the outside, we can see that if $$\texttt{ProofSeeker}(P)$$ halts then a proof of $$P$$ exists, so $$P$$ is provable. But can $$L$$ carry out this reasoning internally, always concluding $$P$$ from $$\Box P$$? Lob's theorem (Exercise 3.2) shows that the answer is no: any consistent $$L$$ that derives $$P$$ from $$\Box P$$ for all $$P$$ is in fact inconsistent.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (Gödel's second incompleteness theorem).** **Key fact.** If a program $$M$$ actually halts (say, after 17 steps), then $$L$$ can verify this by checking the execution step by step, so $$L \vdash \mathsf{Halts}(M)$$. However, if $$M$$ runs forever, $$L$$ cannot necessarily prove $$\neg\mathsf{Halts}(M)$$. (Informally: it is easy to certify that something stops, because you just exhibit the stopping point; but certifying that something runs *forever* is much harder, because you cannot check infinitely many steps.)
 
 In fact, no consistent formal system can correctly settle the question "does $$M$$ halt?" for *every* program $$M$$. To see why: if $$L$$ could do this, we could write a program that, given any $$M$$, searches for an $$L$$-proof of either $$\mathsf{Halts}(M)$$ or $$\neg\mathsf{Halts}(M)$$. Since $$L$$ is assumed to settle every case, this search would always find a proof and halt, giving us a mechanical procedure that decides whether any program halts. But such a procedure cannot exist (this is the *undecidability of the halting problem*, a fundamental result in computer science that we take as given here).
@@ -78,32 +78,32 @@ In words: $$G$$ says "$$Z(Z)$$ runs forever." Notice the self-referential struct
 
 **(a)** Show that $$G$$ is true, assuming $$L$$ is consistent.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Consider two cases. Either $$Z(Z)$$ halts or it doesn't. In each case, use the bridge between programs and $$L$$ (if a program halts, $$L$$ can prove it; if $$L$$ proves something, the corresponding proof-search program finds that proof and halts) to derive what follows. One of the two cases leads to a contradiction with the consistency of $$L$$.
 
-:::
+</callout>
 
 **(b)** Show that if $$L$$ can prove its own consistency (i.e. $$L \vdash \neg\Box\bot$$), then $$L$$ is in fact inconsistent.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 In Exercise 3.1(a), you argued from outside $$L$$ that $$G$$ is true, and the argument used only one assumption about $$L$$: that $$L$$ is consistent. If $$L$$ can prove its own consistency, then every step of your outside argument can be carried out **inside** $$L$$ as a formal derivation. What would $$L$$ then be able to prove? And what would the corresponding program do?
 
-:::
+</callout>
 
 **(c)** Suppose $$L$$ can vouch for all of its own proofs, meaning $$L \vdash \Box P \to P$$ for every statement $$P$$. (Read this as: "whenever $$L$$ can prove $$P$$, then $$P$$ is actually true," and $$L$$ itself asserts this.) Show that $$L$$ is inconsistent, in two steps:
 
 **(i)** First, show that $$L$$ proves it never proves anything false. That is: for any $$P$$ with $$L \vdash \neg P$$, show that $$L \vdash \neg\Box P$$.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 The statement "if $$A$$ then $$B$$" is logically equivalent to "if not $$B$$ then not $$A$$". Apply this to $$\Box P \to P$$.
 
-:::
+</callout>
 
 **(ii)** Apply (i) with $$P = \bot$$, using the fact that $$\neg\bot$$ ("a contradiction is false") is a tautology. Conclude that $$L \vdash \neg\Box\bot$$, and use Exercise 3.1(b) to finish.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Self-trust, tiling agents, and the Löbian obstacle).** Any sufficiently advanced AI may eventually be able to modify its own code or build a successor system more capable than itself. But this raises a subtle problem. If the successor is genuinely smarter, the original agent *cannot* predict exactly what it will do — just as the programmers of a chess engine can reason that their program is "trying to win" without knowing its exact moves. So the original agent cannot verify its successor's safety by simulating it move by move. Instead, it must reason *abstractly* about the successor's design: "whatever my successor does, it will only take actions that it has proved lead to good outcomes."
 
@@ -113,10 +113,10 @@ Exercise 3.1(c) shows this is impossible: any consistent system that asserts $$\
 
 One might hope to work around this by having the parent use a *stronger* proof system than the child: a stronger system *can* trust a weaker one's proofs. But this means each successive agent in a chain of self-improvements must use a strictly weaker proof system than its predecessor, resulting in a "telomere" of logical strength that shortens with each generation. Eventually the chain runs out of trust. The *tiling agents* research programme studies how (and whether) this obstacle can be overcome, seeking agent architectures that can undergo indefinite self-improvement without their reasoning guarantees degrading at each step.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Recall $$Z(A)$$ searches for an $$L$$-proof of $$\neg{\mathsf{Halts}}(A(A))$$ and halts if it finds one, and
 
@@ -155,9 +155,9 @@ But $$L\vdash G$$ means $$Z(Z)$$'s search finds a proof of $$G$$, so $$Z(Z)$$ ha
 
 *(ii)* Take $$P=K$$. Since $$\neg K$$ is a tautology, $$L\vdash\neg K$$, so by (i) $$L\vdash\neg\Box K$$. Thus $$L$$ proves its own consistency, and Exercise 3.1(b) makes $$L$$ inconsistent. $$\square$$
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.2 (Löb's theorem).** Lob's theorem says: if $$L \vdash \Box C \to C$$ (i.e. $$L$$ can prove "if $$C$$ is provable then $$C$$ is true"), then $$L \vdash C$$ (i.e. $$C$$ is already provable in $$L$$). In other words, the only statements for which $$L$$ can close the gap between "provably provable" and "provable" are the ones that were already provable to begin with.
 
 The proof uses three properties of the provability predicate $$\Box$$. We state them here together with informal explanations of what they say about the proof-search program $$\texttt{ProofSeeker}$$.
@@ -169,11 +169,11 @@ The proof uses three properties of the provability predicate $$\Box$$. We state 
 
 **(a)** **Understanding Necessitation.** Necessitation says: if $$\varphi$$ is provable in $$L$$, then $$L$$ can prove that $$\varphi$$ is provable. Explain why this is true from the perspective of $$\texttt{ProofSeeker}$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 If a proof of $$\varphi$$ exists, then $$\texttt{ProofSeeker}(\varphi)$$ will find it and halt.
 
-:::
+</callout>
 
 **(b)** **Understanding Distribution.** It is helpful to think of a proof of $$\varphi \to \psi$$ by analogy with a *function*: given any proof of $$\varphi$$ as input, one can mechanically produce a proof of $$\psi$$ as output (by writing down the proof of $$\varphi$$, attaching the proof of $$\varphi \to \psi$$, and applying the logical rule that from $$\varphi$$ and $$\varphi \to \psi$$ one may conclude $$\psi$$).
 
@@ -181,11 +181,11 @@ With this analogy, $$\Box(\varphi \to \psi)$$ says that $$L$$ has proved such a 
 
 Explain why Distribution is true from the perspective of $$\texttt{ProofSeeker}$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 If both $$\texttt{ProofSeeker}(\varphi \to \psi)$$ and $$\texttt{ProofSeeker}(\varphi)$$ halt, what can you do with their outputs? How can $$L$$ deduce that $$\texttt{ProofSeeker}(\psi)$$ halts?
 
-:::
+</callout>
 
 **(c)** We now prove Lob's theorem. The key ingredient is a self-referential sentence constructed using the same idea as in Exercise 3.1 (a sentence that talks about its own provability). Specifically, there exists a sentence $$\lambda$$ such that
 
@@ -197,21 +197,21 @@ In words: $$\lambda$$ says "if I am provable, then $$C$$ is true." (The existenc
 
 Show that $$L \vdash \Box\lambda \to \Box C$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 The Lob sentence says $$L \vdash \lambda \to (\Box\lambda \to C)$$. Apply Necessitation to get this fact inside a $$\Box$$, then use Distribution twice (once to "unwrap" the outer implication, once to handle $$\Box\lambda \to C$$ inside). Use the Lob condition to handle the resulting $$\Box\Box\lambda$$.
 
-:::
+</callout>
 
 **(d)** Now assume $$L \vdash \Box C \to C$$. Using Exercise 3.2(c) and the Lob sentence, derive $$L \vdash C$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 From Exercise 3.2(c), you have $$L \vdash \Box\lambda \to \Box C$$. Chain this with the assumption $$L \vdash \Box C \to C$$ to get $$L \vdash \Box\lambda \to C$$. Now compare this with what $$\lambda$$ says about itself.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (The Santa Claus paradox and what Löb adds beyond Gödel).** The Lobian sentence $$\lambda \leftrightarrow (\Box\lambda \to C)$$ is a formal analogue of the *Santa Claus sentence* (also known as Curry's paradox). Consider the sentence $$S$$: "If this sentence is true, then Santa Claus exists." Let us try to determine whether $$S$$ is true or false.
 
@@ -225,7 +225,7 @@ This mirrors a pattern: replacing "true" with "provable" transforms semantic par
 
 This is what makes Lob's theorem, rather than Godel's, the fundamental obstacle for tiling agents. Recall the setup from Exercise 3.1: a parent agent $$A_{1}$$ builds a child $$A_{0}$$ that only takes actions it can prove to be safe. For $$A_{1}$$ to trust $$A_{0}$$, it needs to know that $$A_{0}$$'s proofs track reality — that is, $$A_{1}$$ needs $$\Box P \to P$$ for the statements $$P$$ that $$A_{0}$$ might act on. Godel tells us $$A_{1}$$ cannot prove $$A_{0}$$'s system is *consistent*. But Lob tells us something far stronger: $$A_{1}$$ cannot even trust $$A_{0}$$'s system on a *case-by-case* basis. For any individual statement $$C$$, the only way $$L$$ can derive "if my proof system proves $$C$$, then $$C$$ is really true" is if $$C$$ was already provable — in which case the trust was never needed in the first place.
 
-:::
+</callout>
 
 **(e)** In a one-shot Prisoner's Dilemma, two players each choose to either *cooperate* ($$C$$) or *defect* ($$D$$). In this variant, instead of choosing directly, each player submits a *program* that receives the opponent's source code as input and outputs $$C$$ or $$D$$. Consider the following agent, *FairBot*:
 
@@ -241,14 +241,14 @@ The interesting question is what happens when FairBot plays against itself. At f
 
 Consider two copies $$\texttt{FairBot}_{1}$$ and $$\texttt{FairBot}_{2}$$ (identical programs with different implementations). Let $$A$$ be the statement "$$\texttt{FairBot}_{1}(\texttt{FairBot}_{2}) = C$$" and $$B$$ be the statement "$$\texttt{FairBot}_{2}(\texttt{FairBot}_{1}) = C$$." Prove that $$L \vdash A \wedge B$$, i.e. that the two FairBots mutually cooperate. Use Lob's theorem.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 From FairBot's source code, $$\Box A$$ implies that $$\texttt{FairBot}_{2}$$ finds a proof that $$\texttt{FairBot}_{1}$$ cooperates, so $$\texttt{FairBot}_{2}$$ cooperates, i.e. $$B$$ is true. Similarly $$\Box B$$ implies $$A$$. Combine these to show $$L \vdash \Box(A \wedge B) \to (A \wedge B)$$, and apply Lob's theorem.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We use Necessitation (N) $$L\vdash\varphi\Rightarrow L\vdash\Box\varphi$$, Distribution (K) $$L\vdash\Box(\varphi\to\psi)\to(\Box\varphi\to\Box\psi)$$, and the Lob condition (4) $$L\vdash\Box\varphi\to\Box\Box\varphi$$.
 
@@ -294,4 +294,4 @@ $$
 
 and Lob's theorem with $$C:=A\wedge B$$ gives $$L\vdash A\wedge B$$. $$\square$$
 
-:::
+</callout>

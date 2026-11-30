@@ -20,7 +20,7 @@ content::
 
 Every observable law has trivial latent models: put a copy of each $$X_{i}$$ in its singleton latent, or the entire tuple $$X$$ in the top latent $$Y_{I}$$, and LVM holds either way. So LVM alone says nothing about how information is shared. Two further conditions do.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.3 (Reconstruction).** A latent model has exact reconstruction if
 
@@ -30,13 +30,13 @@ $$
 
 Equivalently, $$H(Y_{{\mathord{\supseteq}} A}\mid X_{i})=0$$ whenever $$i\in A$$: every latent in that finite tuple can be recovered from $$X_{i}$$.
 
-:::
+</callout>
 
 The equivalence in this definition uses exact zero errors. In approximate statements we will bound the entropy of the *whole tower*; separately small errors for its individual latents could add up.
 
 A family $$\mathcal{F}\subseteq{\mathcal{P}^{+}(I)}$$ is *upward closed* if $$A\in\mathcal{F}$$ and $$A\subseteq C$$ imply $$C\in\mathcal{F}$$. For example, $${\mathord{\supseteq}} A$$ and $$\mathcal{J}_{B}$$ are upward closed. Upward closure makes a family include every more general latent that its members may depend on.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.4 (Markov condition and defect).** The Markov condition is
 
@@ -50,7 +50,7 @@ $$
 \eta_{Y}=\max_{\mathcal{F},\mathcal{G}\text{ upward closed}}I(Y_{\mathcal{F}};Y_{\mathcal{G}}\mid Y_{\mathcal{F}\cap\mathcal{G}}).
 $$
 
-:::
+</callout>
 
 The condition says that the latents at the shared addresses $$\mathcal{F}\cap\mathcal{G}$$ account for the dependence between the two families. In the two-observable case, its only potentially nonzero requirement is
 
@@ -60,14 +60,14 @@ $$
 
 This is a graphical-model condition for the inclusion order. The equivalent local version says that each latent is conditionally independent of all incomparable latents given its strict supersets.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.5 (Perfect condensation).** A latent model is a perfect condensation if it has exact reconstruction and satisfies the Markov condition.
 
-:::
+</callout>
 This is equivalent to Eisenstat's definition by optimal conditioned scores (Eisenstat 2025, Theorem 5.10). Section 2.6 explains that connection. The overlapping-bit model in Example 2.1 is a perfect condensation. All nonconstant latents are mutually independent, so disjoint subfamilies are independent, including after conditioning on the remaining common subfamily. Reconstruction follows from coordinate projections.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.2 (★) (Two failed models; 20 minutes).** Keep the observables of Example 2.1. Consider two alternative models.
 
 **(a)** Set $$Y_{\{i\}}=X_{i}$$ for $$i=1,2,3$$ and every other latent constant. Check LVM and reconstruction. Take $$\mathcal{F}={\mathord{\supseteq}}\{1\}$$ and $$\mathcal{G}={\mathord{\supseteq}}\{2\}$$. Calculate the conditional mutual information in Definition 2.4. Which information is duplicated across singleton latents?
@@ -75,9 +75,9 @@ This is equivalent to Eisenstat's definition by optimal conditioned scores (Eise
 **(b)** Instead set $$Y_{\{1,2,3\}}=(S,P,Q)$$ and every other latent constant. Check LVM and the Markov condition. Compute $$H(Y_{\{1,2,3\}}\mid X_{1})$$. Which condition fails?
 
 **(c)** Explain why LVM, reconstruction, and the Markov condition have different roles.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** In the singleton-copy model $$Y_{\{i\}}=X_{i}$$, the contributing family for $$i$$ includes $$X_{i}$$ itself. Thus LVM holds. Each nonconstant latent has just one contributing observation, from which it is recovered identically, so reconstruction holds too.
 
@@ -101,7 +101,7 @@ Reconstruction fails.
 
 **(c)** LVM requires enough latent information to determine each observation. Reconstruction excludes information placed at a shared address that an individual contributing observation cannot recover. The Markov condition excludes dependence between families not accounted for by their common latents. The singleton model satisfies reconstruction but fails the Markov condition; the top-latent model satisfies the Markov condition but fails reconstruction.
 
-:::
+</callout>
 
 \#### 2.2.1 Existence is a separate question
 
@@ -141,15 +141,15 @@ where $$h_{2}(q)=-q\log q-(1-q)\log(1-q)$$ is the binary entropy function. Depen
 
 That bound pins one end of a trade-off: exact reconstruction forces a Markov defect of at least $$1-h_{2}(q)$$, and tolerating some reconstruction error buys part of it back. When no perfect condensation exists, which is the usual situation (Exercise 2.3), the latent models of a given observable law trace out a Pareto frontier between reconstruction defect and Markov defect. The useful question is then whether some point on that frontier has both low *enough* for the correspondence bound of Section 2.3 to say something.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.3 (Full support; optional, 10 minutes).** The argument for the noisy pair used only two facts: every combination of values has positive probability, and the observables are dependent. Generalize it. Suppose every combination of values that $$X_{1},\ldots,X_{n}$$ can individually take has positive probability.
 
 **(a)** Show that in any perfect condensation, every latent at an address with at least two elements is constant.
 
 **(b)** For disjoint nonempty blocks $$B,C$$, apply the Markov condition to $$\mathcal{J}_{B}$$ and $$\mathcal{J}_{C}$$ to show that $$X_{B}$$ and $$X_{C}$$ are independent. Conclude that a perfect condensation exists exactly when the observables are mutually independent.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Let $$A$$ contain $$i\ne j$$. Reconstruction gives $$Y_{A}=f(X_{i})=g(X_{j})$$ almost surely. Every pair of values $$(x_{i},x_{j})$$ has positive probability, so $$f(x_{i})=g(x_{j})$$ for all of them, and $$f$$ and $$g$$ are the same constant.
 
@@ -157,9 +157,9 @@ That bound pins one end of a trade-off: exact reconstruction forces a Markov def
 
 In particular, a perfect condensation of any full-support law with dependent observables is impossible, which is why the approximate theorem is the one that applies to noisy data.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.4 (★) (Families, not individual latents; 15 minutes).** For this exercise let $$I=\{1,2\}$$, take independent fair bits $$C,R,T$$, and set $$X_{1}=(C,R)$$, $$X_{2}=(C,T)$$. Compare
 
 $$
@@ -171,9 +171,9 @@ $$
 **(b)** Compute $$H(Z_{\{1\}}\mid Y_{\{1\}})$$.
 
 **(c)** Show that $$Y_{{\mathord{\supseteq}}\{1\}}$$ and $$Z_{{\mathord{\supseteq}}\{1\}}$$ determine one another. Explain why correspondence between these tuples is a different claim from correspondence between the singleton latents.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Here $$C,R,T$$ are independent fair bits. In model $$Y$$ the three latents are $$C,R,T$$; in model $$Z$$ they are $$C,(C,R),(C,T)$$.
 
@@ -189,7 +189,7 @@ Both are therefore perfect condensations.
 
 **(c)** The $$Y$$ tower at $$\{1\}$$ consists of $$(R,C)$$, and the $$Z$$ tower consists of $$((C,R),C)$$. Each is a deterministic function of the other. A copy of the higher-address information can appear in a lower latent without changing the tower's total information. Thus the individual latents need not correspond even when the relevant towers do.
 
-:::
+</callout>
 
 \#### 2.2.2 Why we ask for the conditions only approximately
 

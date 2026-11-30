@@ -19,13 +19,13 @@ source:: [[../../../video_transcripts/iliad-the-five-rules-of-rationality-behind
 
 #### Text
 content::
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 - Understand the difference between preferences, utility, and reward: preferences being a primary, largely uncontroversial notion, and utility and rewards being derived notions resting on specific assumptions.
 - Be able to derive the relationship between various preference structures and rationality axioms.
 - Critically assess alternative notions of rationality, and the consequences of dropping various classical decision theory assumptions.
 
-:::
+</callout>
 
 \## Overview
 
@@ -59,7 +59,7 @@ $$
 
 A typical element of $${\mathcal{H}}^{*}$$ has the form $$h=(o_{1},a_{1},o_{2},a_{2},\dots,o_{n},a_{n})$$. We will keep the notation $${\mathcal{H}}^{*}$$ for the set of all finite trajectories throughout.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.1 (Preference).** A preference relation on $${\mathcal{H}}^{*}$$ is a binary relation $$\succcurlyeq$$ where
 
@@ -69,7 +69,7 @@ $$
 
 means that trajectory $$h$$ is judged at least as good as trajectory $$h'$$.
 
-:::
+</callout>
 
 From $$\succcurlyeq$$ we derive the usual companion relations:
 
@@ -97,7 +97,7 @@ $$
 
 If the agent is willing to pay a small fee to move each time to a strictly preferred trajectory, then an adversary can guide it around the cycle and back to where it started, poorer than before (Gustafsson 2010). This is why intransitivity is usually regarded as a particularly severe pathology: it is not merely hard to represent, but also vulnerable to exploitation under natural trading assumptions.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Coherence is not selection.**
 
@@ -107,4 +107,4 @@ Note that representation, coherence, and selection arguments are related, but no
 
 For the purposes of this note, the key point is that these notions of badness do not all coincide. A preference can fail standard representation without being exploitably incoherent, and not every departure from expected utility is thereby problematic. Nevertheless, the axioms studied below are useful because — as we will see — they rule out several undesirable properties.
 
-:::
+</callout>

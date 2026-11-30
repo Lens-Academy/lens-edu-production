@@ -43,7 +43,7 @@ $$
 
 the number of examples per parameter, is the control parameter of the problem.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.3 (★) (The Ising perceptron).** **(a)** *The order parameter is a magnetization.* Define the *overlap* $$R(\theta) = \frac{1}{N}\theta\cdot\theta^{*}\in[-1,1]$$ and the alignment variables $$s_{i} := \theta_{i}\theta_{i}^{*}\in\{\pm1\}$$. Show that $$R = \frac{1}{N}\sum_{i} s_{i}$$: the overlap *is* the magnetization of the spins $$s_{i}$$. Learning the teacher means magnetizing them to $$R=1$$.
 
 **(b)** *Generalization error.* Show that a student at overlap $$R$$ misclassifies a fresh Gaussian input with probability
@@ -95,9 +95,9 @@ This is the exact analogue of the magnet's (2.25): an entropy term counting stat
 | jump in $${\mathbb{E}}(m)$$ as a function of $$B$$ | ? |
 
 Also articulate one structural *difference*: in the magnet the two competing minima are symmetry partners; what are they here, and which ingredient of (c) made a sharp transition possible at all? (What would change for spherical weights $$\theta\in{\mathbb{R}}^{N}$$, $$|\theta|^{2} = N$$, where the slice at overlap $$R$$ has volume $$\propto(1-R^{2})^{N/2}$$? Appendix A.3 works this case out.)
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** $$R = \frac{1}{N}\sum_{i}\theta_{i}\theta_{i}^{*} = \frac{1}{N}\sum_{i}s_{i}$$ since $$(\theta_{i}^{*})^{2} = 1$$. The map $$\theta\mapsto s$$ is a bijection of the hypercube (a "gauge transformation"), so the uniform measure goes to the uniform measure, and the perceptron's order parameter is literally a magnetization.
 
@@ -121,7 +121,7 @@ The Ising perceptron's phase transition. Left: the free-energy densities of the 
 
 **(h)** Field $$B\leftrightarrow$$ the data term, the per-example log-likelihood $$\log(1-\varepsilon(R))$$, with strength $$\alpha$$; the knob swept $$=$$ the load $$\alpha = n/N$$, the amount of data; the ordered phase $$\leftrightarrow$$ perfect generalization $$R=1$$; the jump in $${\mathbb{E}}(m)$$ as a function of $$B$$ $$\leftrightarrow$$ the discontinuous drop of $$\varepsilon(R^{*})$$ from $$0.25$$ to $$0$$ as a function of $$\alpha$$. The structural difference: in the magnet the two competing minima are symmetry partners, while here they are an entropy-dominated basin and a data-dominated basin. The ingredient that makes the sharp transition possible is $$h(1) = 0$$ being *finite*: discreteness gives the perfectly aligned state a finite entropy, so it can compete as a separate basin. For spherical weights the slice entropy $$\frac{1}{2}\log(1-R^{2})$$ diverges to $$-\infty$$ as $$R\to1$$, the perfectly aligned state is infinitely penalized, the minimum always sits in the interior and slides continuously with $$\alpha$$, and there is no transition; the generalization error then decays smoothly, as $$\varepsilon\simeq0.625/\alpha$$ in the exact treatment (Appendix A.3).
 
-:::
+</callout>
 
 \### 2.7 Comparison with QFT
 
