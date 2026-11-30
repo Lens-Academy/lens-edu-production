@@ -65,11 +65,11 @@ Mr. L showed us all an animated GIF he'd made, which showed a circle with smalle
 
 The reader is invited to find what they think is the problem with this Reactionless Drive of Mr. L's, for themselves, before continuing.[^note-2]
 
-:::callout {title="The flaw (click to expand)" collapse="closed"}
+<callout title="The flaw (click to expand)" collapse="closed">
 When the masses are accelerated rightward at the top of the cylinder, and slowed in leftward motion at the bottom of the cylinder, whatever does this acceleration, exactly counterbalances the centripetal thrust. Indeed, the "centripetal thrust" on the right side is exactly the thrust from the change in fast rightward motion at top to fast leftward motion at bottom.
 
 Put another way: If balls were fired in externally at top, and fired off externally at bottom, the right half of the cylinder would indeed accelerate rightward. So the book-balancing thrust in the opposite direction must come from the part of the system that pushes the slow rightward ball at the top and absorbs the fast leftward ball at the bottom.
-:::
+</callout>
 
 When this was observed to Mr. L, he replied that of course he knew _that._ But, said Mr. L, he had designed some complicated "compensators" to prevent the forces from canceling exactly.
 

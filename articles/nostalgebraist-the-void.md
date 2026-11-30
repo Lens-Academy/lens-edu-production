@@ -48,9 +48,9 @@ This _sounds_ like it means something. But what? And is it true?
   
 ---
 
-:::hide
+<hide>
 (Content warning: _absurdly_ long. I’m pretty happy with it, though. Maybe you should read it!)
-:::
+</hide>
 
 ## 2\. basics
 

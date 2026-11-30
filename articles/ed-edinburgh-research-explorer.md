@@ -372,7 +372,7 @@ In conclusion, this meta-analysis found that self-compassion-related interventio
 
 **Conflict of Interest** The authors declare that they have no conflicts of interest.
 
-:::hide
+<hide>
 ## References ^references
 
 Arimitsu, K. (2016). The effects of a program to enhance self-compassion in Japanese individuals: A randomized controlled pilot study, *The Journal of Positive Psychology*, 11(6), 559–571. <https://doi.org/10.1080/17439760.2016.1152593>.
@@ -517,4 +517,4 @@ Yadavaia, J. E., Hayes, S. C., & Vilardaga, R. (2014). Using acceptance and comm
 
 Zessin, U., Dickhauser, O., & Garbade, S. (2015). The relationship between self-compassion and well-being: a meta-analysis. *Applied Psychology: Health and Well-Being*, 7, 340–362. <https://doi.org/10.1111/aphw.12051>.
 
-:::
+</hide>

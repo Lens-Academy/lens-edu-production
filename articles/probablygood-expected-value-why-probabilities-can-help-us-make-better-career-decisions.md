@@ -52,10 +52,10 @@ How can you still intelligently make such a decision? Should you choose the path
 
 Naturally, these are just _very_ rough calculations. If you’re seriously considering an important decision, you’ll likely want to investigate further, giving serious thought to the different variables and the numbers you assign to them. However, as we can see, even quick expected value calculations can give us useful ballpark estimates for important questions.
 
-:::callout {title="Additional resources" collapse="closed"}
+<callout title="Additional resources" collapse="closed">
 - [Hits-based giving](https://www.openphilanthropy.org/blog/hits-based-giving)
 - [Normative Theories of Rational Choice: Expected Utility](https://plato.stanford.edu/entries/rationality-normative-utility/)
 - [Why we can’t take expected value estimates literally (even when they’re unbiased)](https://blog.givewell.org/2011/08/18/why-we-cant-take-expected-value-estimates-literally-even-when-theyre-unbiased/)
 - [Expected Utility: Definition, Calculation, and Examples](https://www.investopedia.com/terms/e/expectedutility.asp)
 - [Humanizing expected value](https://forum.effectivealtruism.org/posts/aPJuhDz5NC72bdWYM/humanizing-expected-value)
-:::
+</callout>

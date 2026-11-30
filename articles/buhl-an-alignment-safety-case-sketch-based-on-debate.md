@@ -419,7 +419,7 @@ Overall, the argument in this sketch is not strong with current techniques. Much
 
 We are optimistic that safety case sketches are a useful tool for research and coordination. Writing this sketch helped us clarify our thinking and gave us ideas for further research directions, forming the basis of the alignment section of the UK AI Security Institute’s research agenda (AI Security Institute 2025).
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## The full safety case diagram ^the-full-safety-case
 
 Figure 8 shows the CAE diagram in its entirety.
@@ -427,9 +427,9 @@ Figure 8 shows the CAE diagram in its entirety.
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/buhl-an-alignment-safety-case-sketch-based-on-debate-fig10-3f6a4e71.png)
 
 The full CAE diagram showing the entire safety case sketch.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Claims Arguments Evidence (CAE) notation ^claims-arguments-evidence-cae
 
 The safety case sketch begins with a top-level claim we want to make about the safety properties of an AI system (A). This top-level claim is iteratively broken down into further subclaims, which must eventually bottom out in evidence. These subclaims show the logical structure and dependencies connecting evidence to the top-level claim.
@@ -452,9 +452,9 @@ The diagram uses the “Claims, Arguments, Evidence” notion format (Bloomfield
 **Red ovals are defeaters.** These are hypothetical claims that, if true, could invalidate or render insufficient the evidence provided. The safety case should explain what has been done to address defeaters and/or why they are not a concern.
 
 **Grey elements provide context.** They are surrounding parts that would be included in a complete safety case but are not the focus of this sketch.
-:::
+</callout>
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 We are grateful for valuable input and comments from Beth Barnes, Charlie Griffin, Jacob Hilton, Jonah Brown-Cohen, Joshua Clymer, Martín Soto, Nicola Ding, and Will Kirby.
@@ -566,7 +566,7 @@ We are grateful for valuable input and comments from Beth Barnes, Charlie Griffi
 -   UK Ministry of Defence. Defence standard 00-56 issue 4: Safety management requirements for defence systems. Technical report, UK Ministry of Defence, 2007.
     
 -   Jiaxin Wen, Ruiqi Zhong, Akbir Khan, Ethan Perez, Jacob Steinhardt, Minlie Huang, Samuel R. Bowman, He He, and Shi Feng. Language models learn to mislead humans via rlhf, 2024. URL [https://arxiv.org/abs/2409.12822](https://arxiv.org/abs/2409.12822).
-:::
+</hide>
 
 [^note-1]: That is, debate training gets you a deployment-time error bound that allows you to prove regret bounds for online training – given the assumptions stated below.
 [^note-2]: It is debatable if this safety case should be considered an example of control, alignment, or a combination. Our argument does guarantee robustness to distribution shifts or internalisation of certain values, and it admits some proportion of misaligned outputs. On the other hand, the argument relies primarily on training-level interventions. Further, sufficiently strong exploration guarantees (such as methods for eliciting bad contexts) might enable robustness guarantees, as discussed in "Extending the safety case to high-stakes contexts".

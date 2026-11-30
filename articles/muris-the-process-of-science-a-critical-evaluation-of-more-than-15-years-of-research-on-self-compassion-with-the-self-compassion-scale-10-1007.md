@@ -162,7 +162,7 @@ Science involves the observation, identification, description, experimental inve
 
 We have taken the research field of self-compassion as an illustration of the true process of science. It is apparent that there is irrefutable proof that the current conceptualization of self-compassion and the way this trait is currently assessed with the SCS are inappropriate and not in keeping with the true nature of this positive psychology construct (see also Khoury 2019). Nonetheless, the researchers in this domain do not seem ready for what Kuhn (1962) called a “paradigm shift”. Should it occur, such a shift would imply a theoretical change as well as a change in the measurement of self-compassion. The work by Strauss et al. (2016) has led to a more comprehensive description of the construct, on the basis of which a new scale (the SOCS; Gu et al. 2020) has been developed. This measure reliably assesses various aspects of self-compassion, the relevance of which can be further investigated in future studies. In the case of a continued use of the SCS, the solution is obvious: researchers should only use the compassionate self-responding components of the scale in case they are interested in studying the protective nature of the construct or consistently make a distinction between compassionate and uncompassionate ways of self-responding to study their unique and interactive effects within the context of psychopathology, thereby treating them for what they really are: separate concepts of protection and vulnerability.
 
-:::hide
+<hide>
 ## References ^references
 
 -   Barrett, L. F. (2017). _How emotions are made: the secret life of the brain_. Boston: Houghton Mifflin Harcourt.
@@ -567,4 +567,4 @@ We have taken the research field of self-compassion as an illustration of the tr
     
     [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Psychometric%20properties%20of%20the%20Self-Compassion%20Scale%20in%20an%20African%20American%20sample&journal=Mindfulness&volume=10&pages=1395-1405&publication_year=2019&author=Zhang%2CH&author=Dong%2CL&author=Watson-Singleton%2CNN&author=Tarantino%2CN&author=Carr%2CER&author=Niles-Carnes%2CLV&author=Patterson%2CB&author=Kaslow%2CNJ) 
     
-:::
+</hide>

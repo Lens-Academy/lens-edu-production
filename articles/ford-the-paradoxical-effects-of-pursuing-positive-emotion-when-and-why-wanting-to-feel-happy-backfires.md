@@ -178,7 +178,7 @@ Discussing the link between pursuing happiness and emotion regulation may also c
 
 Although studying happiness often involves measuring how people feel, the research presented here highlights the importance of taking into account the emotions people *want to feel* to gain a more complete picture of happiness and its implications for psychological health and adaptive functioning. We reviewed recent research suggesting that wanting to feel happy may lead to negative outcomes, including less well-being, poorer psychological health, and, paradoxically, less happiness. Importantly, the present findings do not mean that wanting to be happy is *necessarily* associated with negative outcomes. The pursuit of happiness could indeed lead to greater happiness if people are given the right tools.
 
-:::hide
+<hide>
 ## REFERENCES ^references
 
 - Aarts, H., Custers, R., & Marien, H. (2008). Preparing and motivating behavior outside of awareness. *Science*, 319(5870), 1639. doi:10.1126/science.1150432
@@ -269,4 +269,4 @@ Although studying happiness often involves measuring how people feel, the resear
 - Wilson, T. D., & Schooler, J. W. (1991). Thinking too much: Introspection can reduce the quality of preferences and decisions. *Journal of Personality and Social Psychology*, 60(2), 181–192.
 - Wilson, T. D., Wheatley, T. P., Meyers, J. M., Gilbert, D. T., & Axsom, D. (2000). Focalism: A source of durability bias in affective forecasting. *Journal of Personality and Social Psychology*, 78(5), 821–836.
 - Wrosch, C., Scheier, M. F., Miller, G. E., Schulz, R., & Carver, C. S. (2003). Adaptive self-regulation of unattainable goals: goal disengagement, goal reengagement, and subjective well-being. *Personality and Social Psychology Bulletin*, 29(12), 1494–1508. doi:10.1177/0146167203256921
-:::
+</hide>

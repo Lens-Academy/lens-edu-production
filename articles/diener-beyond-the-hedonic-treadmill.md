@@ -201,7 +201,7 @@ Finally, there are individual differences in the rates of adaptation.
 
 Those who provide interventions aimed at improving subjective well-being need to understand the patterns involved in adaptation so that successful interventions can be designed. Although some of the studies we described involve changes in life circumstances that are extreme, other studies suggest that smaller interventions can make a difference. Adaptation is a powerful force, but it is not so complete and automatic that it will defeat all efforts to change well-being. The exciting research challenge is to discover the factors that control the adaptation process. Fortunately, research on coping, personality traits, and the effectiveness of interventions all offer clues about factors that influence adaptation. With the understanding that adaptation may be incomplete and varies across persons, the efforts to understand adaptation should be amplified.
 
-:::hide
+<hide>
 ## REFERENCES ^references
 
 - Aspinwall, L. G., & Taylor, S. E. (1997). A stitch in time: Self-regulation and proactive coping. *Psychological Bulletin, 121*, 417–436.
@@ -268,4 +268,4 @@ Those who provide interventions aimed at improving subjective well-being need to
 - Tellegen, A., Lykken, D. T., Bouchard, T. J., Wilcox, K. J., Segal, N. L., & Rich, S. (1988). Personality similarity in twins reared apart and together. *Journal of Personality and Social Psychology*, 54, 1031–1039.
 - Wilson, T. D., & Gilbert, D. T. (2005). *Making sense: A model of affective adaptation*. Manuscript submitted for publication, University of Virginia, Charlottesville.
 
-:::
+</hide>

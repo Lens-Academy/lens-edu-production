@@ -36,7 +36,7 @@ Plan A is our positive vision for what should happen instead.
 
 In this scenario, humanity delays the development of superintelligence until 2040, makes all AI research public, allows dozens of companies globally to catch up to the frontier, and intentionally enters a regime of mutually assured compute destruction.
 
-:::callout {title="What is Plan A?" collapse="closed"}
+<callout title="What is Plan A?" collapse="closed">
 **Plan A is our positive vision for how humanity can avoid AI-driven existential catastrophe and reach a flourishing future.** It’s informed by conversations with experts at major U.S. frontier AI companies, direct experience at OpenAI, tabletop exercises, and discussions with policymakers, national security experts, and AI policy leaders. We recommend an international deal to avoid a dangerous race to superintelligence. The deal involves [total research transparency](https://ai-2040.com/supplements/transparency-plan) for AI R&D, which allows the nations of the world to understand what’s happening and [enforce guardrails](https://www.ai-2040.com/supplements/verification-plan). The result is multiple companies across multiple countries scaling slowly and safely together towards superintelligence, instead of racing each other in secrecy.
 
 **Plan A is primarily a recommendation, not a prediction.** This scenario is _not_ our best guess as to what the future will actually look like. Instead, it’s a vehicle for communicating and stress-testing our policy recommendations. While the _implementation_ of Plan A is a recommendation and not what we actually expect to happen, the _subsequent effects depicted_ are predictions.[^note-2]
@@ -44,9 +44,9 @@ In this scenario, humanity delays the development of superintelligence until 204
 In this AI 2040 scenario, Plan A is implemented successfully, albeit imperfectly and only in the nick of time.
 
 We contrast Plan A with 4 alternative plans (B, C, D, and S), which correspond to the main ways the US could respond (or not) to the challenges of superintelligence.[^note-3]
-:::
+</callout>
 
-:::callout {title="Why did we write this?" collapse="closed"}
+<callout title="Why did we write this?" collapse="closed">
 **AI companies will probably succeed at their stated goal of building smarter-than-human AI systems within the next 1 to 10 years.**
 
 The industry has convinced itself that controlling superintelligent AI can be figured out on the fly, and thus has no remotely adequate plan. We think this situation is terrible and could easily get us all killed.[^note-4] We do not expect whoever “wins the race” to have much of a lead, and we do not expect them to unilaterally slow down to reduce existential risk.[^note-5] If this race continues,[^note-6] we do not expect humans to maintain effective control as their AIs become superintelligent.[^note-7]
@@ -58,9 +58,9 @@ As best as we can guess, the CEOs of OpenAI, Anthropic, xAI, and Google DeepMind
 While we agree that it is generally correct to choose the lesser evil, we don’t think we should advocate for a strategy that has such a scarily high chance of leading to human extinction or global dictatorship. Instead, we wish to advocate for something that is actually good. If enough people do likewise, it can happen.
 
 So, we wrote a scenario outlining that possible world.
-:::
+</callout>
 
-:::callout {title="Why a scenario?" collapse="closed"}
+<callout title="Why a scenario?" collapse="closed">
 **“Plans are worthless, but planning is everything.” - Dwight D. Eisenhower**
 
 We think most AI policy proposals fall apart under [scenario scrutiny](https://blog.aifutures.org/p/scenario-scrutiny-for-ai-policy) —that is, if you try to write down a detailed and plausible scenario in which that proposal succeeds, you will find it difficult to do so, and you will realize the plan is less likely to work than it seemed, or has more unpleasant side-effects than its proponents acknowledged.
@@ -70,9 +70,9 @@ Perhaps that’s why scenario scrutiny is so rare in AI policy. Everyone wants t
 We think the discourse would be improved if more AI policy proposals were subjected to scenario scrutiny. So we’re starting with our own, even though this opens us up to criticism. We hope critics will judge us against the existing state-of-the-art for plans to navigate the AI transition (if they can find any) and not against some hazy but pleasant fantasy where no one has to make any hard choices yet everything will probably be fine.
 
 What of the immense difficulty of predicting the effect our policy would have in a world approaching superhuman AIs? This is like trying to predict how to best fight World War 3, except that it’s an even larger departure from past case-studies. Yet it is still valuable to attempt, just as it is valuable for the U.S. military to game out Taiwan scenarios in excruciating detail. There are other precedents as well: [intelligence agencies](https://assets.publishing.service.gov.uk/media/68dba439dadf7616351e4bf8/GST_7_Final_post_pic_change_WEB.pdf), [climate bodies](https://iea.blob.core.windows.net/assets/deebef5d-0c34-4539-9d0c-10b13d840027/NetZeroby2050-ARoadmapfortheGlobalEnergySector_CORR.pdf), and [pandemic-preparedness offices](https://centerforhealthsecurity.org/our-work/tabletop-exercises/clade-x-tabletop-exercise) all rely on various kinds of scenario planning.
-:::
+</callout>
 
-:::callout {title="AI timelines?" collapse="closed"}
+<callout title="AI timelines?" collapse="closed">
 Plan A is our ambitious proposal for what to do, and we’d like to see something like it implemented soon because we are uncertain about how much time remains.[^note-11] But for purposes of writing a concrete scenario, we need a concrete timeline.
 
 **The timeline of this scenario is:**
@@ -93,7 +93,7 @@ In our previous scenario, [AI 2027](https://ai-2027.com/), AI fully automated th
 **We changed the default timeline because we want our portfolio of scenarios to reflect our uncertainty about AI timelines.** AI 2027’s titular year was chosen because, at the time we started writing, Daniel thought there was roughly a 50% chance that things would go that fast or faster.[^note-13] At the time we started writing Plan A, 2030 was the corresponding year for Thomas. **Daniel currently thinks things will probably go somewhat faster than depicted in this scenario**; you can read more about our team’s views on timelines [here](https://blog.aifutures.org/p/q1-2026-timelines-update) and [here.](https://www.aifuturesmodel.com/)
 
 We changed the governance actions because **this scenario is primarily a recommendation, not a prediction.** Conducting a full-speed intelligence explosion is wildly reckless and concentrates power to an extreme degree.
-:::
+</callout>
 
 ## 2027: The Writing on the Wall ^2027-the-writing-on
 
@@ -115,37 +115,37 @@ They hold a series of tense hearings on AI. They read the 2016 OpenAI emails dis
 
 The result of this wakeup is the AI Transparency Act of 2027, an omnibus bill that does many things, some good and some bad, but doesn’t fundamentally change the situation.[^note-20]
 
-::::callout {title="Incremental AI Policy Wishlist"}
+<callout title="Incremental AI Policy Wishlist">
 Our main recommendation is to begin negotiating something like Plan A as soon as possible. But in this scenario, we depict Plan A happening imperfectly and only in the nick of time. So here is a list of less ambitious ideas that still help.
 
-:::callout {title="Transparency" collapse="closed"}
+<callout title="Transparency" collapse="closed">
 The most important transparency intervention is limiting the gap between internal and external deployment. The internally deployed AIs are where most of the AI takeover risk comes from because those are AIs involved in recursive self-improvement. The externally deployed AIs allow the broader public to interact with and understand AI capabilities, which is vastly more informative than any abstract report or evaluation.
 
 AI companies should also be [required to publicly report](https://blog.aifutures.org/i/163691097/from-public-prompts-to-public-specs) their [model specifications](https://openai.com/index/introducing-the-model-spec/) (detailed documentation about what goals/values they are attempting to train their AIs to follow), information about whether the models are following their instructions and specifications, internal usage statistics (e.g., fraction of compute spent on internal deployment), and qualitative impressions of internal use (e.g., “now we just give Agent-4 a few hundred thousand GPUs and tell it to orchestrate the next big training run”).
-:::
+</callout>
 
-:::callout {title="Enforce export controls" collapse="closed"}
+<callout title="Enforce export controls" collapse="closed">
 Existing US export controls are poorly enforced. Epoch estimates that [roughly a third](https://epoch.ai/publications/chip-smuggling) of Chinese total compute is acquired via smuggling. Smuggled chips make future agreements based on compute governance more difficult to enforce because it is hard for either the US or the Chinese government to trace smuggled chips. We have major reservations about introducing new export controls because they exacerbate the US/China race, but given the existence of export controls, we should obviously enforce them. If we don’t enforce them, then we should consider repealing them.
-:::
+</callout>
 
-:::callout {title="Invest in verification R&D" collapse="closed"}
+<callout title="Invest in verification R&D" collapse="closed">
 While new verification technology is not strictly necessary for an international agreement, it can be extremely helpful. For example, developing an inference-only verification solution would enable the US and China to agree to stop doing new frontier AI training runs while allowing the public to maintain access to existing AI models (which will be an increasingly important part of the economy).
 
 We give more detail in our [verification supplement](https://ai-2040.com/supplements/verification-plan).
-:::
+</callout>
 
-:::callout {title="Limit AI R&D budgets" collapse="closed"}
+<callout title="Limit AI R&D budgets" collapse="closed">
 In 2026, big AI companies spend roughly half their compute budget on AI R&D (which includes training frontier models and also running large experiments.)[^note-21] We could limit the fraction of compute spent on AI R&D. This would slow capabilities progress, giving the world a bit more time to react and prepare for each new wave of AI capabilities.[^note-22]
-:::
+</callout>
 
-:::callout {title="AI Compute Tracking" collapse="closed"}
+<callout title="AI Compute Tracking" collapse="closed">
 The US should gather AI-relevant intelligence, especially on the compute supply chain and AI datacenters. Furthermore, it would be helpful for Plan A to direct AI companies to stop recycling AI chips, because decommissioned chips are one of the most promising routes for [covert projects to acquire chips](https://www.ai-2040.com/supplements/covert-ai-projects#how-much-compute-will-be-decommissioned-by-default) later.
-:::
+</callout>
 
-:::callout {title="Improve government AI capacity" collapse="closed"}
+<callout title="Improve government AI capacity" collapse="closed">
 High quality AI talent is important for almost any policy intervention. The US government has barely any top-tier AI talent right now, so fixing this should be an urgent priority.
-:::
-::::
+</callout>
+</callout>
 
 ## 2028: AI on the Ballot ^2028-ai-on-the
 

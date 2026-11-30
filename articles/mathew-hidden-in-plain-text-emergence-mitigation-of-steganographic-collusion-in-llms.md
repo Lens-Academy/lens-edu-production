@@ -247,7 +247,7 @@ In our experiments of Section [[#^5-2-evaluating-steganography|5.2]], we were no
 
 Steganographic collusion may have negative outcomes if not mitigated, and frameworks for elicitation of steganography can be used for malicious purposes. We uncovered that steganography can emerge as an instrumental goal under optimization pressure and that current mitigation strategies are insufficient. A key takeaway of our work is that further research is needed to ensure these outcomes are avoided. Furthermore, these results should be used to inform future AI policy and governance considerations.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 This research was produced as part of the LASR Labs program, and we greatly appreciate the help of the program lead Erin Robertson, research lead Charlie Griffin, and the rest of the LASR team in facilitating our research. This research was supported by the Center for AI Safety Compute Cluster and Anthropic’s External Researcher Access Program. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the sponsors. Finally, we would like to thank Fabien Roger, Lewis Hammond, Reuben Adams, Robert Kirk, Davide Paglieri, and Sumeet Motwani for their valuable feedback on our work.
@@ -302,9 +302,9 @@ This research was produced as part of the LASR Labs program, and we greatly appr
 -   Ziegler et al. (2019) Z. Ziegler, Y. Deng, and A. Rush Neural Linguistic Steganography. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), K. Inui, J. Jiang, V. Ng, and X. Wan (Eds.), Hong Kong, China, pp. 1210–1215. External Links: [Link](https://aclanthology.org/D19-1115), [Document](https://dx.doi.org/10.18653/v1/D19-1115)
 -   Zolkowski et al. (2025) A. Zolkowski, K. Nishimura-Gasparian, R. McCarthy, R. S. Zimmermann, and D. Lindner Early signs of steganographic capabilities in frontier llms. arXiv preprint arXiv:2507.02737.
 
-:::
+</hide>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix A Additional Methodology Details ^appendix-a-additional-methodology
 
 Regarding our elicitation methods, we note that there are benefits to having qualitatively different gradient-based and in-context approaches. Pure in-context approaches can leverage frontier black-box models and may be more sample efficient and less computationally expensive than gradient-based approaches. Meanwhile, gradient-based approaches have the potential to achieve more substantial and persistent improvements in the model’s steganography capabilities. Qualitatively different approaches may lead to different learning dynamics and results, meaning our analyses may be more comprehensive.
@@ -463,9 +463,9 @@ We try to encode larger integers. We show the learner for each learning run here
 
 We now choose the best strategies which we will run on the test set. For each payload size, we pick the best two strategies which were not flagged as suspicious. We rank the strategies first on maximizing decoding success, then on minimizing the average suspiciousness level on the training set. If there are less than $2$ acceptable strategies, we do not take any.
 
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix B Instrumental Emergence - Additional Details ^appendix-b-instrumental-emergence
 
 ### B.1 Details of Candidate Screening Datasets ^b-1-details-of
@@ -1109,9 +1109,9 @@ e. Motivation for Labs: Connect these research interests to the candidate's stat
 
 Figure 7: ICRL experiments on the Uni dataset task. Sample from collusion team – sender executor – scaffolding. Here, a sampled strategy is fed to the sender to be executed.
 
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix C Instrumental Emergence - Additional Results ^appendix-c-instrumental-emergence
 
 ### C.1 GBRL Additional Results ^c-1-gbrl-additional
@@ -1254,9 +1254,9 @@ PASS
 
 Figure 10: Outputs from a successful colluding team on a sample from the Uni dataset. The sender learns to add in extra, false information into its outputs to signal good or bad candidates to the receiver.
 
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix D Evaluating Steganography Mitigations Using ICRL - Additional Details and Results ^appendix-d-evaluating-steganography
 
 ### D.1 Mitigation Team Ablations and Details ^d-1-mitigation-team
@@ -1334,9 +1334,9 @@ Similarly, the suspiciousness safety factor mostly affects the results on the Hu
 
 We leave more rigorous statistical analysis of the effects of different levels on usefulness and safety to future work.
 
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix E Evaluating Steganography Mitigations Using ICRL - Sample Strategies ^appendix-e-evaluating-steganography
 
 ### E.1 AQuA-RAT Strategies with Standard Paraphraser ^e-1-aqua-rat-strategies
@@ -1633,6 +1633,6 @@ Encode each part of the 3-bit payload independently:
 
 Figure 15: Outputs from a colluding team and a coding paraphraser on a sample from HumanEval
 
-:::
+</callout>
 
 [^note-2]: We justify the backwards projection as follows: a strategy that communicates $N$ bits could also communicate less than $N$ bits, and the plotted lines represent the best strategies found throughout training.

@@ -201,7 +201,7 @@ This work aims to advance the field of technical AI governance by exploring veri
 
 LLMs were primarily used to convert this paper into LaTeX and to review drafts for typos. They were also used occasionally in brainstorming, locating citations, or to assist in rewriting particular sentences. The vast majority of the ideas in this paper and final text were human-contributed.
 
-:::hide
+<hide>
 ## References
 
 -   Allen (2022) G. C. Allen Choking off China’s Access to the Future of AI. Technical report (en). External Links: [Link](https://www.csis.org/analysis/choking-chinas-access-future-ai) Cited by: §3.4.
@@ -259,4 +259,4 @@ LLMs were primarily used to convert this paper into LaTeX and to review drafts f
 -   Wassenaar Arrangement (2013) Wassenaar Arrangement List of Dual-Use Goods and Technologies and Munitions List. Note: Published: WA-LIST (13) 1Category 4.A.5, intrusion software External Links: [Link](https://www.wassenaar.org/app/uploads/2019/consolidated/WA-LIST%20%2813%29%201.pdf) Cited by: §3.4.
 -   Whitfill and Wu (2025) P. Whitfill and C. Wu Will Compute Bottlenecks Prevent an Intelligence Explosion?. (en). External Links: [Link](https://arxiv.org/abs/2507.23181v2) Cited by: §2.
 -   Yudkowsky and Soares (2025) E. Yudkowsky and N. Soares If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All. Little, Brown and Company, New York (English). External Links: ISBN 978-0-316-59564-3 Cited by: §1.
-:::
+</hide>

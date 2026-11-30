@@ -211,7 +211,7 @@ All authors provided equal contributions to all sections, and so names appear in
 
 The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
 
-:::hide
+<hide>
 ## Funding Statement ^funding-statement
 
 ## Acknowledgments ^acknowledgments
@@ -335,7 +335,7 @@ We would like to thank Lars Sandved-Smith and Maxwell Ramstead for the ongoing d
 -   . Van de Cruys (2017). __Affective Value in the Predictive Mind.__ Frankfurt: MIND Group. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Affective%20Value%20in%20the%20Predictive%20Mind.&publication_year=2017&) \]
 -   . Wilkinson, Deane, Nave, Clark (2019). “Getting warmer: predictive processing and the nature of emotion,” in __The Value of Emotions for Knowledge__ (Cham: Palgrave Macmillan), 101–119. doi: 10.1007/978-3-030-15667-1\_5 \[[DOI](https://doi.org/10.1007/978-3-030-15667-1_5)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=The%20Value%20of%20Emotions%20for%20Knowledge&title=Getting%20warmer%3A%20predictive%20processing%20and%20the%20nature%20of%20emotion&publication_year=2019&pages=101-119&doi=10.1007/978-3-030-15667-1_5&) \]
 -   . Wolpert, Flanagan (2001). Motor prediction. __Curr. Biol.__ 11 R729–R732. doi: 10.1016/s0960-9822(01)00432-8 \[[DOI](https://doi.org/10.1016/s0960-9822\(01\)00432-8)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/11566114/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Curr.%20Biol.&title=Motor%20prediction.&volume=11&publication_year=2001&pages=R729-R732&pmid=11566114&doi=10.1016/s0960-9822\(01\)00432-8&) \]
-:::
+</hide>
 
 [^cite-ciaunica-2020]: See [Ciaunica et al. (2020)](#B19) for a recent phenomenological account of depersonalization and meditative insight.
 [^cite-feldman-barrett]: For an excellent account of the neuroscience supporting the role of affect (including valence and arousal) in simultaneously tracking the relationship between the organism and the environment, and preparing the organism to make improvements to that relationship, see Lisa Feldman-Barrett’s work (2017).

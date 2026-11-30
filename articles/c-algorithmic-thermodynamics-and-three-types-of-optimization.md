@@ -39,7 +39,7 @@ This view of optimization can be framed as a form of entropy reduction. Initiall
 
 However, note that this entropy reduction cannot occur globally for two related reasons: the second law of thermodynamics and the reversibility of the laws of physics. The second law directly states that the total entropy of an isolated system tends to increase over time, which forbids global entropy reduction. Similarly, reversibility of the microscopic dynamics requires that each initial microstate maps to a distinct final microstate, which is incompatible with our "convergent attractor" picture where many initial states funnel to the same final state. In fact, within the framework of stochastic thermodynamics, the derivation of the second law is closely linked to the reversibility of the underlying physics. Roughly speaking, the reversibility of the underlying laws of physics allows us to define coarse-grained macrostates of the system where the dynamics are approximately Markovian. Once we have this Markovian structure,  we can derive the second law of thermodynamics as a mathematical consequence:
 
-:::callout {title="Second law from reversibility of physics" collapse="closed"}
+<callout title="Second law from reversibility of physics" collapse="closed">
 Stochastic thermodynamics operates on coarse-grained macrostates rather than exact microstates.[^cite-ebtekar-hutter-theorem-1] Let $X$ denote the space of macrostates. We translate reversibility of underlying physical laws into Markovian dynamics on these macrostates, allowing us to model thermodynamic systems as Markov processes.
 
 For systems with discrete state spaces and time evolution, the translation is straightforward. Macrostates form a partition over the microstates of an underlying system that evolves deterministically and reversibly. The transition probability $P(y,x)$ is simply the fraction of microstates in $x$ that evolve into macrostate $y$ after one time step. We define $\pi$ as the stationary measure of $P$—the (often unique) measure satisfying $P\pi = \pi$, where $P\pi(y)=\sum_{x\in X}P(y,x)\pi(x)$. 
@@ -81,7 +81,7 @@ $$
 $$
 
 In summary, the reversible, deterministic laws of physics at the microscopic level permit a Markovian coarse-graining into macrostates, where transition probabilities preserve the underlying reversibility through the dual probability relationship. From this Markovian structure, we can derive the second law of thermodynamics in the form of nonnegative entropy production.
-:::
+</callout>
 
 Given the reversibility of physics and the second law of thermodynamics, we cannot achieve global entropy reduction. Instead, optimization can only reduce the entropy of a subsystem, and we must ensure that total entropy does not decrease while the underlying microscopic dynamics remain reversible. This constraint changes our "convergent attractor" picture of optimization: while an optimizing agent can funnel a subsystem from many initial configurations toward a narrow set of target states, it can only do so by carefully managing the entropy balance with its environment, ensuring that the information squeezed out of the optimized subsystem is properly accounted for in the larger system.
 
@@ -126,7 +126,7 @@ To recap, there are three ways that an embedded agent can optimize a subsystem u
 
 Entropy is supposed to capture "the capacity to do work", which is really the same as the capacity to perform optimization. Consider again the setup of Maxwell's demon: The demon stores information about the gas particle configurations inside its own memory, thereby increasing the entropy of its memory. If the demon's memory has a finite state space, then the difference between the size of the demon's memory and the memory's existing entropy represents the demon's remaining capacity to do work, as that's the amount of "free memory" that can be used to store further information about the room of ideal gas. A greater amount of entropy leads to a smaller amount of "free memory" available for optimization. In particular, the amount of free memory should be an objective feature of the memory state itself, since it's supposed to represent the demon's objective capacity to perform optimization on the room of ideal gas.
 
-:::callout {title="Details" collapse="closed"}
+<callout title="Details" collapse="closed">
 To formalize this more rigorously, suppose that the state space of the demon's memory is $B^m$ ($B := \{0,1\}$), the demon may store information as a binary string inside its memory, and we always mark the end of the binary string by 1 to separate it from the "free memory".
 
 In other words, the demon's memory contains a string of the form $s10^n\in B^m$, where $s$ is a binary string and $n=m-|s|-1$. We can think of $n$ as representing the size of "free memory" that can be used to store information and therefore perform optimization, whereas $|s|$ represents the amount of used memory. In particular, for each $k$, we group all strings of the form $s10^n$ into the same macrostate, labeled by $k:=|s|=m-n-1$.
@@ -134,7 +134,7 @@ In other words, the demon's memory contains a string of the form $s10^n\in B^m$,
 Now, if the stationary measure assigns equal mass to all strings in $B^m$, then the entropy of the macrostate $k$ will be exactly $k$, since there are exactly $k$ random bits given this macrostate (the other $m-k-1$ bits taken up by $10^n$ are deterministic).
 
 As a result, when a demon stores new information inside its memory, it will have to use up more memory and therefore increase $k$. Entropy production occurs because we're "forgetting" the exact microstate the memory is in when we condition on the macrovariable.
-:::
+</callout>
 
 However, this intuitive objectivity comes into conflict with existing definitions of entropy, as they rely on a subjective distribution. For instance, in stochastic thermodynamics, the stochastic entropy (or Shannon codelength) of a state $x$ given a distribution $\mu$ is defined as $\hat{H}(x,\mu)=-\log\mu(x)$ when the stationary measure is the counting measure, with our familiar Gibbs-Shannon entropy defined as the expectation of the Shannon codelength. In particular, the entropy of an individual state is undefined unless we also specify the distribution $\mu$. To translate this to the setting of Maxwell's demon, we would have to say that the demon's "capacity to do work" somehow depends on our subjective distribution over the memory states of the demon, which raises puzzling questions such as: "If our subjective distribution over the memory states has changed, does that affect the demon's actual capacity to do work?" It seems obvious that demon's physical ability to perform useful work on the gas particles should not depend on an external observer's beliefs about its memory configuration. Yet standard formulations of entropy seem to make this objective physical capacity fundamentally observer-dependent.
 

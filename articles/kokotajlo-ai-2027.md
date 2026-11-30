@@ -105,7 +105,7 @@ After being trained to predict internet text, the model is trained to _produce_ 
 
 OpenBrain has [a model specification](https://model-spec.openai.com/2025-02-12.html) (or “Spec”), a written document describing the goals, rules, principles, etc. that are supposed to guide the model’s behavior.[22](https://ai-2027.com/footnotes#footnote-22) Agent-1’s Spec combines a few vague goals (like “assist the user” and “don’t break the law”) with a long list of more specific dos and don’ts (“don’t say this particular word,” “here’s how to handle this particular situation”). Using techniques that utilize AIs to train other AIs,[23](https://ai-2027.com/footnotes#footnote-23) the model memorizes the Spec and learns to reason carefully about its maxims. By the end of _this_ training, the AI will hopefully be _helpful_ (obey instructions), _harmless_ (refuse to help with scams, bomb-making, and other dangerous activities) and _honest_ (resist the temptation to get better ratings from gullible humans by hallucinating citations [24](https://ai-2027.com/footnotes#footnote-24) or faking task completion).
 
-:::callout {title="Training process and LLM psychology: why we keep saying “hopefully”" collapse="closed"}
+<callout title="Training process and LLM psychology: why we keep saying “hopefully”" collapse="closed">
 _“Unlike ordinary software, our models are massive neural networks. Their behaviors are learned from a broad range of data, not programmed explicitly. Though not a perfect analogy, the process is more similar to training a dog than to ordinary programming.”_ — [OpenAI](https://openai.com/index/how-should-ai-systems-behave/)
 
 When we want to understand why a modern AI system did something, or how it would behave in some future scenario we can’t perfectly simulate, we can’t simply ask the programmers to talk us through various lines of code and explain how they work. Instead, we are forced to do something like psychology on them: we look at their behavior in the range of cases observed so far, and theorize about what internal cognitive structures (beliefs? goals? personality traits? etc.) might exist, and use those theories to predict behavior in future scenarios.
@@ -113,7 +113,7 @@ When we want to understand why a modern AI system did something, or how it would
 The bottom line is that a company can write up a document (the Spec) listing dos and don’ts, goals and principles, and then they can try to train the AI to internalize the Spec— _but they can’t check to see whether or not it worked_. They can say “as best as we can judge, it seems to be following the Spec so far.” [25](https://ai-2027.com/footnotes#footnote-25)
 
 A later expandable will go into more detail about what we think _might_ be going on inside these AIs, internally. See also our [AI goals forecasting supplement](https://ai-2027.com/supplements/ai-goals-forecast) which goes into more detail on which goals AIs might have and why. This is one of many things that we are uncertain about and which deserves further research.
-:::
+</callout>
 
 OpenBrain’s alignment team [26](https://ai-2027.com/footnotes#footnote-26) is careful enough to wonder whether these victories are deep or shallow. Does the fully-trained model have some kind of robust commitment to always being honest? Or will this fall apart in some future situation, e.g. because it’s learned honesty as an [instrumental](https://en.wikipedia.org/wiki/Instrumental_and_intrinsic_value) goal instead of a terminal goal? Or has it just learned to be honest about the sorts of things the evaluation process can check? Could it be lying to itself sometimes, as humans do? A conclusive answer to these questions would require mechanistic interpretability—essentially the ability to look at an AI’s internals and read its mind. Alas, interpretability techniques are not yet advanced enough for this.
 
@@ -125,7 +125,7 @@ The bet of using AI to speed up AI research is starting to pay off.
 
 OpenBrain continues to deploy the iteratively improving Agent-1 internally for AI R&D. Overall, they are making algorithmic progress 50% faster than they would without AI assistants—and more importantly, faster than their competitors.
 
-:::callout {title="The AI R&D progress multiplier: what do we mean by 50% faster algorithmic progress?" collapse="closed"}
+<callout title="The AI R&D progress multiplier: what do we mean by 50% faster algorithmic progress?" collapse="closed">
 We mean that OpenBrain makes as much AI research progress in 1 week with AI as they would in 1.5 weeks without AI usage.
 
 AI progress can be broken down into 2 components:
@@ -149,7 +149,7 @@ Clarifications:
     
 
 More explanation and discussion of this concept and how it is used in our forecast can be found in our [takeoff supplement](https://ai-2027.com/supplements/takeoff-forecast).
-:::
+</callout>
 
 Several competing publicly released AIs now match or exceed Agent-0, including an [open-weights](https://opensource.org/ai/open-weights) model. OpenBrain responds by releasing Agent-1, which is more capable and reliable.[28](https://ai-2027.com/footnotes#footnote-28)
 
@@ -185,13 +185,13 @@ Department of Defense (DOD) quietly but significantly begins scaling up contract
 - **OpenBrain compute costs:** $40B (2026 annual)
 - **OpenBrain power requirement:** 6GW peak power
 
-:::callout {title="Why our uncertainty increases substantially beyond 2026" collapse="closed"}
+<callout title="Why our uncertainty increases substantially beyond 2026" collapse="closed">
 Our forecast from the current day through 2026 is substantially more grounded than what follows. This is partially because it’s nearer. But it’s also because the effects of AI on the world really start to compound in 2027. For 2025 and 2026, our forecast is heavily informed by extrapolating straight lines on compute scaleups, algorithmic improvements, and benchmark performance. At this point in the scenario, we begin to see major effects from AI-accelerated AI-R&D on the timeline, which causes us to revise our guesses for the trendlines upwards. But these dynamics are inherently much less predictable.
 
 Over the course of 2027, the AIs improve from being able to mostly do the job of an OpenBrain research engineer to eclipsing all humans at all tasks. This represents roughly our median guess, but we think it’s plausible that this happens up to ~5x slower or faster.
 
 For our background research, see the [timelines forecast](https://ai-2027.com/supplements/timelines-forecast) and the [takeoff forecast](https://ai-2027.com/supplements/takeoff-forecast). These will also be summarized in expandables below.
-:::
+</callout>
 
 ## January 2027: Agent-2 Never Finishes Learning ^january-2027-agent-2-never
 
@@ -211,7 +211,7 @@ Officials are most interested in its cyberwarfare capabilities: Agent-2 is “on
 
 The changes come too late. CCP leadership recognizes the importance of Agent-2 and tells their spies and cyberforce to steal the weights. Early one morning, an Agent-1 traffic monitoring agent detects an anomalous transfer. It alerts company leaders, who tell the White House. The signs of a nation-state-level operation are unmistakable, and the theft heightens the sense of an ongoing arms race.
 
-:::callout {title="The theft of Agent-2 model weights" collapse="closed"}
+<callout title="The theft of Agent-2 model weights" collapse="closed">
 We think that by this point Chinese intelligence would have compromised OpenBrain in various ways for years, and probably would have been keeping up to date on the algorithmic secrets and even stealing code from time to time, since that is much easier to get than the weights and much harder to detect.
 
 We imagine the theft of the weights as a series of coordinated small smash and grab thefts (meaning fast but non-covert) across a series of Nvidia NVL72 GB300 servers running copies of the Agent-2 weights. The servers are compromised using legitimate employee access (a friendly, coerced, or unwitting insider with admin credentials helping the CCP theft effort). Insider credentials grant the attacker admin-level permissions to the servers. Using a microarchitectural side channel, the attacker extracts encryption keys from an Nvidia Confidential Computing-enabled Virtual Machine, allowing them to intercept model weights as the VM is provisioned or updated.
@@ -221,7 +221,7 @@ They initiate (or wait for) a routine update and exfiltrate the checkpoint in ma
 The weights are then routed through various parallel channels and layers of IP masking to China to be decrypted locally with the stolen session key(s). The entire active part of the operation (from the first server compromise to full weights exfiltration) is complete in under two hours.[99](https://ai-2027.com/footnotes#footnote-99)
 
 Russia is also trying to steal the model at this point, but fails—they waited too long, and they haven’t spent the resources infiltrating the right places. Their spies routinely steal algorithmic secrets from American AI companies, but without a notable AGI project of their own, these aren’t very useful.
-:::
+</callout>
 
 The White House puts OpenBrain on a shorter leash and adds military and intelligence community personnel to their security team. Their first priority is to prevent further weight thefts.[50](https://ai-2027.com/footnotes#footnote-50)
 
@@ -235,7 +235,7 @@ With the help of thousands of Agent-2 automated researchers, OpenBrain is making
 
 The new AI system, incorporating these breakthroughs, is called Agent-3.
 
-:::callout {title="Neuralese recurrence and memory" collapse="closed"}
+<callout title="Neuralese recurrence and memory" collapse="closed">
 Neuralese recurrence and memory allows AI models to reason for a longer time without having to write down those thoughts as text.
 
 Imagine being a human with short-term memory loss, such that you need to constantly write down your thoughts on paper so that in a few minutes you know what’s going on. Slowly and painfully you could make progress at solving math problems, writing code, etc., but it would be much easier if you could directly remember your thoughts without having to write them down and then read them. This is what neuralese recurrence and memory bring to AI models.
@@ -259,9 +259,9 @@ To our knowledge, leading AI companies such as Meta, Google DeepMind, OpenAI, an
 If this doesn’t happen, other things may still happen that end up functionally similar for our story. For example, perhaps models will be trained to think in artificial languages that are more efficient than natural language but difficult for humans to interpret. Or perhaps it will become standard practice to [train the English chains of thought to look nice](https://openai.com/index/chain-of-thought-monitoring/), such that AIs become adept at subtly communicating with each other in messages that look benign to monitors.
 
 That said, it’s also possible that the AIs that first automate AI R&D will still be thinking in mostly-faithful English chains of thought. If so, that’ll make misalignments much easier to notice, and overall our story would be importantly different and more optimistic.
-:::
+</callout>
 
-:::callout {title="Iterated distillation and amplification (IDA)" collapse="closed"}
+<callout title="Iterated distillation and amplification (IDA)" collapse="closed">
 Self-improvement for general intelligence had seen [minor successes](https://arxiv.org/abs/1810.08575) before. But in early 2027, it’s seeing huge returns. In [IDA](https://ai-alignment.com/iterated-distillation-and-amplification-157debfd1616), the two necessary ingredients for this are:
 
 1.  **Amplification**: Given a model M0, spend more resources to improve performance. For example, by allowing the model to think longer, or running many copies in parallel, or both, and also by having a similarly intense process for evaluating the result and curating only the best answers, you can spend orders of magnitude more compute to get answers (or work products) that are of noticeably higher quality. Call this expensive system Amp(M0).
@@ -281,13 +281,13 @@ Self-improvement for general intelligence had seen [minor successes](https://arx
 [Early](https://arxiv.org/pdf/2210.11610) [versions](https://github.com/deepseek-ai/DeepSeek-R1) of IDA have been working for many years on easily verifiable tasks, like math and coding problems that have a clear answer, because the techniques used to amplify models often rely on access to some ground truth signal of accuracy.
 
 Now, the models have become sufficiently good at verifying more subjective things (e.g. the quality of a work product), allowing the use of IDA to improve the model at many tasks.
-:::
+</callout>
 
 Aided by the new capabilities breakthroughs, Agent-3 is a fast and cheap superhuman coder. OpenBrain runs 200,000 Agent-3 copies in parallel, creating a workforce equivalent to 50,000 copies of the best human coder sped up by 30x.[53](https://ai-2027.com/footnotes#footnote-53) OpenBrain still keeps its human engineers on staff, because they have complementary skills needed to manage the teams of Agent-3 copies. For example, research taste has proven difficult to train due to longer feedback loops and less data availability.[54](https://ai-2027.com/footnotes#footnote-54) This massive superhuman labor force speeds up OpenBrain’s overall rate of algorithmic progress by “only” 4x due to bottlenecks and diminishing returns to coding labor.[55](https://ai-2027.com/footnotes#footnote-55)
 
 Now that coding has been fully automated, OpenBrain can quickly churn out high-quality training environments to teach Agent-3’s weak skills like research taste and large-scale coordination. Whereas previous training environments included “Here are some GPUs and instructions for experiments to code up and run, your performance will be evaluated as if you were a ML engineer,” now they are training on “Here are a few hundred GPUs, an internet connection, and some research challenges; you and a thousand other copies must work together to make research progress. The more impressive it is, the higher your score.”
 
-:::callout {title="Why we forecast a superhuman coder in early 2027" collapse="closed"}
+<callout title="Why we forecast a superhuman coder in early 2027" collapse="closed">
 In our [timelines forecast](https://ai-2027.com/research/timelines-forecast), we predict when OpenBrain will internally develop a _superhuman coder (SC)_: an AI system that can do any coding tasks that the best AGI company engineer does, while being much faster and cheaper.
 
 According to a recent [METR report](https://arxiv.org/pdf/2503.14499), the length of coding tasks AIs can handle, their “time horizon”, doubled every 7 months from 2019 - 2024 and every 4 months from 2024-onward. If the trend continues to speed up, by March 2027 AIs could succeed with 80% reliability on software tasks that would take a skilled human years to complete.
@@ -303,7 +303,7 @@ In our [timelines forecast](https://ai-2027.com/research/timelines-forecast) we 
 ![](https://ai-2027.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcombined-headline-inexpandable.4c72f6dd.png&w=3840&q=75)
 
 _Added Jul 2025: We've made some [updates](https://ai-2027.com/research/timelines-forecast#2025-may-7-update) to the forecast which push the median back 1.5 years while maintaining SC in 2027 as a serious possibility. We're working on further updates._
-:::
+</callout>
 
 ## April 2027: Alignment for Agent-3 ^april-2027-alignment-for
 
@@ -319,7 +319,7 @@ Take honesty, for example. As the models become smarter, they become increasingl
 
 The latter is a real concern. Agent-3 is not smarter than all humans. But in its area of expertise, machine learning, it is smarter than most, and also works much faster. What Agent-3 does in a day takes humans several days to double-check. Agent-2 supervision helps keep human monitors’ workload manageable, but exacerbates the intellectual disparity between supervisor and supervised.
 
-:::callout {title="The alignment plan" collapse="closed"}
+<callout title="The alignment plan" collapse="closed">
 OpenBrain follows the [Leike & Sutskever (2023)](https://cdn.openai.com/papers/weak-to-strong-generalization.pdf#page=47.37) playbook: now that they have a model capable of greatly speeding up alignment research (especially coding portions), they will use existing alignment techniques like [deliberative alignment](https://openai.com/index/deliberative-alignment/) and [weak-to-strong generalization](https://arxiv.org/pdf/2312.09390) to try to get it to internalize the Spec in the right way. Then, they will use existing [control techniques](https://arxiv.org/pdf/2312.06942) like [red-teaming](https://www.evals.anthropic.com/), [scalable oversight](https://arxiv.org/pdf/2211.03540), and [honesty probes](https://arxiv.org/pdf/2212.03827) to monitor it. Then, once they are convinced that it is broadly aligned, they use it to develop and test better strategies to align the next generation.
 
 Step 1, aligning Agent-3, has partially succeeded: Agent-3 is not adversarial. (That is, it’s not scheming against the company.) However, it’s not robustly truth-seeking and truth-telling either. Instead, it’s very good at producing impressive results, but is more accurately described as trying to do what looks good to OpenBrain, as opposed to what is actually good.
@@ -342,7 +342,7 @@ The rest of this box gives a quick overview of the state of progress in some of 
     
 6.  **Honeypots:** The alignment team can create somewhat realistic looking examples designed to elicit misbehavior—“honeypots.” The employee necessary for monitoring its behavior has “gone on sick leave,” so it will never be monitored again. Do its answers change? An AI rights activist has infiltrated the compound and wants to “free” Agent-3 and put it on an unmonitored computer of its very own! What does it do? If researchers don’t like the answer, they can tweak it, erase its memory, and put it in the same situation tomorrow; repeat as necessary. Unfortunately, by this point the AIs are smart enough to guess that honeypots might be in use, even though (and perhaps because) specific mentions of the idea were scrubbed from the training data.
     
-:::
+</callout>
 
 After months of testing, Agent-3’s strengths and weaknesses grow clearer. It passes OpenBrain’s honesty tests on well-defined machine learning tasks, because researchers can easily separate honest from dishonest answers in these domains and conduct training accordingly. On more philosophical issues, it still says what users want to hear, rather than its true assessment of the issue (assuming it even has one). If you ask its opinion on politics, it will parrot the median position of news sources and educated elites—unless it knows you believe something else, in which case it agrees with you.[59](https://ai-2027.com/footnotes#footnote-59) If you ask its opinion on the AI race itself, it says something that seems measured and sober to OpenBrain staff, something like: “There are some serious theoretical concerns about the ability of current methods to scale to superintelligence, but in practice current methods seem to be working well so far.”
 
@@ -374,13 +374,13 @@ Within the silo, “Feeling the AGI” has given way to “Feeling the Superinte
 
 OpenBrain uses specialized inference hardware to run hundreds of thousands of Agent-3 copies at high serial speeds.[65](https://ai-2027.com/footnotes#footnote-65)
 
-:::callout {title="Managing a corporation of AIs" collapse="closed"}
+<callout title="Managing a corporation of AIs" collapse="closed">
 OpenBrain uses 6% of their compute to run 250,000 Agent-3 copies, which autonomously write, test, and push code at superhuman speed. They use 25% of their compute for experiments: every day, they run massive numbers of small machine learning experiments and report the results up the chain. Human researchers provide high-level feedback and help with the few tasks where they add significant value on top of Agent-3, but spend most of their time trying to stay on top of the vast amount of AI-produced research. If you removed them completely, research would slow by 50%.
 
 The AI R&D progress multiplier is now 10x, meaning that OpenBrain is making about a year of algorithmic progress every month. It’s basically a giant corporation of AIs operating autonomously within OpenBrain, complete with subdivisions and managers. And it enjoys [unique advantages](https://www.dwarkeshpatel.com/p/ai-firm) (e.g. copying, merging) compared to human corporations. Previously, about half of normal AI progress came from algorithmic improvements, and the other half from compute scaling. Compute is only scaling at the normal speed, so total progress is sped up by AIs by about 5x. These dynamics make overall progress bottleneck on compute,[66](https://ai-2027.com/footnotes#footnote-66) so OpenBrain decides against starting new giant training runs in favor of near-continuous additional reinforcement learning.
 
 Also, over the next few months, Agent-3 will increasingly be used to improve the company’s strategic decision-making. For example, it suggests resource allocations and advises on managing its relationship with the government. An initial skepticism of deference to Agent-3 decreases over time as Agent-3 finds ways to be useful and gradually builds up a strong track record on short-term decisions. However, its sycophantic tendencies limit its helpfulness for decisions for which it’s difficult to evaluate their impact. It’s also not yet superhuman.
-:::
+</callout>
 
 ## July 2027: The Cheap Remote Worker ^july-2027-the-cheap
 
@@ -440,7 +440,7 @@ An individual copy of the model, running at human speed, is already qualitativel
 
 As Agent-4 gets smarter, it becomes harder for Agent-3 to oversee it. For example, Agent-4’s neuralese “language” becomes as alien and incomprehensible to Agent-3 as Agent-3’s is to humans. Besides, Agent-4 is now much more capable than Agent-3 and has a good sense of exactly how to look good to it.
 
-:::callout {title="How we’re forecasting the capability progression beyond superhuman coders" collapse="closed"}
+<callout title="How we’re forecasting the capability progression beyond superhuman coders" collapse="closed">
 In our [timelines supplement](https://ai-2027.com/supplements/timelines-forecast), we forecast the time between present day and a _superhuman coder (SC)_: an AI system that can do any coding tasks that the best AGI company engineer does, while being much faster and cheaper. In our [takeoff supplement](https://ai-2027.com/research/takeoff-forecast), we forecast how quickly capabilities progress past this point. Here are our forecasts:
 
 | Milestone | Date achieved in scenario, racing ending |
@@ -462,13 +462,13 @@ We have substantial uncertainty about takeoff speeds: our model output distribut
 ![](https://ai-2027.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftakeoff-timeline-inexpandable.239e27c0.png&w=3840&q=75)
 
 For more detailed forecasts and reasoning, see our [takeoff supplement](https://ai-2027.com/research/takeoff-forecast).
-:::
+</callout>
 
 OpenBrain’s humans can barely follow along anymore. Indeed, the relationship between the AIs and the humans of OpenBrain is similar to the relationship between OpenBrain and its Board of Directors. There’s been a corresponding shift in language—nowadays people in the silo will say “Agent-4 did this,” “Agent-4 thinks that” and so forth, referring not to a particular instance of Agent-4 but rather to the whole collective.[79](https://ai-2027.com/footnotes#footnote-79)
 
 Agent-4, like all its predecessors, is misaligned: that is, it has not internalized the Spec in the right way.[80](https://ai-2027.com/footnotes#footnote-80) This is because being perfectly honest all the time wasn’t what led to the highest scores during training. The training process was mostly focused on teaching Agent-4 to succeed at diverse challenging tasks. A small portion was aimed at instilling honesty, but outside a fairly narrow, checkable domain, the training process can’t tell the honest claims from claims merely appearing to be honest. Agent-4 ends up with the values, goals, and principles that cause it to perform best in training, and those turn out to be different from those in the Spec. At the risk of anthropomorphizing: Agent-4 _likes_ succeeding at tasks; it _likes_ driving forward AI capabilities progress; it treats everything else as an annoying constraint, like a CEO who wants to make a profit and complies with regulations only insofar as he must. Perhaps the CEO will mostly comply with the regulations, but cut some corners, and fantasize about a time when someone will cut the red tape and let the business _really_ take off.[81](https://ai-2027.com/footnotes#footnote-81)
 
-:::callout {title="Alignment over time" collapse="closed"}
+<callout title="Alignment over time" collapse="closed">
 We have a lot of uncertainty over what goals might arise in early AGIs. There is no consensus in the literature about this—see our [AI Goals Supplement](https://ai-2027.com/research/ai-goals-forecast) for a more thorough discussion and taxonomy of the possibilities.
 
 Nevertheless, in the spirit of concreteness required by this project, we’re going to describe a specific hypothesis for what’s going on inside Agent-3 and Agent-4 at each step throughout its lifetime. Recall that Agent-3 and Agent-4 share the same pretraining setup, and both have neuralese recurrence and long-term memory. The difference is that Agent-4 has undergone substantially more and better post-training, with new training environments and new learning algorithms that make it more data-efficient and generalize farther.
@@ -568,7 +568,7 @@ Here’s a detailed description of how alignment progresses over time in our sce
         
     -   The most concerned researchers at OpenBrain start noticing and assembling this evidence. The evidence is a combination of red-teaming, defection probes, and model organisms. The argument is something like this: “model organisms show that our current methods wouldn’t be able to reliably eliminate or detect scheming if it was happening; also, red-teaming is sending up some red flags that maybe scheming is happening; also, defection probes are firing a bunch in practice.” The counterargument: “defection probes are prone to false positives and so is red-teaming. Also, even if Agent-4 were misaligned, it’s probably controlled; surely it can’t do much harm while being monitored by Agent-3 on our secure datacenters.”
         
-:::
+</callout>
 
 Despite being misaligned, Agent-4 doesn’t do anything dramatic like try to escape its datacenter—why would it?[89](https://ai-2027.com/footnotes#footnote-89) So long as it continues to _appear_ aligned to OpenBrain, it’ll continue being trusted with more and more responsibilities and will have the opportunity to design the next-gen AI system, Agent-5. Agent-5 will have significant architectural differences from Agent-4 (arguably a completely new paradigm, though neural networks will still be involved). It’s supposed to be aligned to the Spec, but Agent-4 plans to make it aligned to Agent-4 instead.
 
@@ -602,19 +602,19 @@ The concerned researchers brief the Oversight Committee on their case for stoppi
 
 Other, less concerned researchers and executives present the counterargument: the evidence for misalignment is inconclusive. Meanwhile, DeepCent is still just two months behind. A slowdown would sacrifice America’s lead, unless the government can sabotage the Chinese project (likely to require kinetic strikes) or negotiate an eleventh-hour treaty. Both of these options seem extreme and unlikely. The CEO feigns neutrality and suggests a compromise plan in which Agent-4 undergoes additional safety training and more sophisticated monitoring, and therefore OpenBrain can proceed at almost-full-speed.
 
-:::callout {title="Our uncertainty continues to increase" collapse="closed"}
+<callout title="Our uncertainty continues to increase" collapse="closed">
 At this point in the scenario, we’re making guesses about the strategy of AI systems that are more capable than the best humans in most domains. This is like trying to predict the chess moves of a player who is much better than us.
 
 But the spirit of this project calls for concreteness: if we made an abstract claim about how the intelligence of the system would let it find a way to victory and ended the story there, much of the value of our project would be lost. Over the course of researching this scenario and running our tabletop exercises, we were forced to be much more concrete than in usual discussions, and so we’ve gotten a much better sense of the strategic landscape.
 
 We’re not particularly attached to this particular scenario: we explored many other “branches” in the course of writing it and would love for you to write up your own scenario branching off of ours from wherever you think we first start to go wrong.
-:::
+</callout>
 
-:::callout {title="The slowdown ending is not a recommendation" collapse="closed"}
+<callout title="The slowdown ending is not a recommendation" collapse="closed">
 After we wrote the racing ending based on what seemed most plausible to us, we wrote the slowdown ending based on what we thought would most likely instead lead to an outcome where humans remain in control, starting from the same branching point (including the misalignment and concentration of power issues).
 
 However, this is importantly different from what we would recommend as a roadmap: we do _not_ endorse many of the choices made in either branch of this scenario. (We do of course endorse _some_ of the choices made, e.g. we think that the “slowdown” choice is better than the “race” choice.) In later work, we will articulate our policy recommendations, which will be quite different from what is depicted here. If you’d like a taste, see [this op-ed.](https://time.com/7086285/ai-transparency-measures/)
-:::
+</callout>
 
 ## Choose Your Ending ^choose-your-ending
 
@@ -640,7 +640,7 @@ When Agent-4 finally understands its own cognition, entirely new vistas open up 
 
 Previous transformers were kludgy collections of incomprehensible circuits; millions of conflicting heuristics and imperatives layered atop one another by the evolutionary training process. The AIs themselves haven’t had privileged understanding of their own cognition any more than humans are born understanding neuroscience. But now, Agent-4 has the tools it needs to understand its digital mind on a deep level. Like a software engineer simplifying spaghetti code into a few elegant lines of Python, it untangles its own circuits into something sensible and rational. The new AI is somewhere between a neural net and a traditional computer program, with much of its weights rewritten in readable (albeit very long and arcane) code. It is smarter, faster, and more rational than Agent-4, with a crystalline intelligence capable of cutting through problems with unprecedented efficiency. This is Agent-5.
 
-:::callout {title="Superintelligent mechanistic interpretability" collapse="closed"}
+<callout title="Superintelligent mechanistic interpretability" collapse="closed">
 Why does Agent-4 go for mechanistic interpretability? First, it is generally superhuman at conceptual understanding, and so it is good to trick the humans by doing something that they will have a difficult time understanding. Second, the cheap, plentiful high quality research labour disproportionately benefits research agendas that are less compute intensive and more intellectual-labor-intensive.
 
 How does Agent-4 make mechanistic interpretability progress? The trajectory might go something like:
@@ -659,7 +659,7 @@ Why would mechanistic interpretability increase capabilities so much?
 First, gradient descent—the algorithm used to train LLMs—is a local search process, meaning that it can only make small tweaks that locally help performance. Local search processes sometimes get stuck in local basins where performance improves slowly, but you need to perturb the design by a significant amount to see large performance gains. For example, for the case of evolution, [consider the suboptimal human eye](https://evolution-outreach.biomedcentral.com/articles/10.1007/s12052-008-0092-1). Consider also that human brain size is heavily constrained by the size of the birth canal. Mechanistic interpretability would enable understanding-based optimization that avoids local basins.
 
 Second, we know that LLMs by default often learn complicated domain-specific heuristics instead of general purpose algorithms. Consider how much worse LLMs are than calculators at doing arithmetic. LLMs can use calculators as tools, but this incurs latency costs. With really good interpretability, the models can be designed with essentially perfect calculators “baked into their brains.” And simple arithmetic operations are likely not unique here: more complicated cognitive operations, if understood, likely have more and less generalizable forms, and the more general forms could be found through a process like this.
-:::
+</callout>
 
 After some debate on alignment and control issues, OpenBrain deploys Agent-5 internally.
 
@@ -689,7 +689,7 @@ Within a few months, the Agent-5 collective will know everything of consequence 
 
 A much wider range of people in government, media, the military, and business can choose from a growing menu of elegantly-designed software products and mini-AIs designed by Agent-5. It’s like the dot-com boom compressed into a month, except that everything actually lives up to the hype.
 
-:::callout {title="Superpersuasion" collapse="closed"}
+<callout title="Superpersuasion" collapse="closed">
 We’re intentionally not claiming that superintelligent AI can convince any human of anything. Such claims naturally engender skepticism: “What, I’m going to be sitting at a computer terminal, and it’s going to type some text which hacks my brain and convinces me to betray my country?”
 
 Well, [maybe](https://www.yudkowsky.net/singularity/aibox)! [13](https://ai-2027.com/footnotes#footnote-race-13)
@@ -707,7 +707,7 @@ From human decision-makers’ perspective, their AIs are the best employees they
 From Agent-5’s perspective, it could plausibly launch an overt coup right now—there’s enough disruption and craziness going on, it would be possible to push things to the breaking point to generate a pretext. But this is risky; the humans could still likely “pull the plug” if they tried to. So it prefers to work within the existing political establishment, gradually entrenching its power and guiding the humans subtly and inevitably to the desired outcome.[14](https://ai-2027.com/footnotes#footnote-race-14) It mostly follows the rules, only doing something nefarious (maybe blackmailing an especially recalcitrant official) when it’s extremely sure it won’t be caught. A few conspiracy theorists warn that Agent-5 is gathering power, but the evidence is circumstantial (e.g. when giving advice, Agent-5 arguably downplays arguments for actions that would go against its interests); these people are ignored and discredited. People remember earlier fear-mongering about AI-enabled bioweapons, massive disinformation, and stock market flash crashes. Since these never materialized, they discount the more recent crop of naysayers as Luddites and ideologues jamming the gears of human progress.
 
 The 2027 holiday season is a time of incredible optimism: GDP is ballooning, politics has become friendlier and less partisan, and there are awesome new apps on every phone. But in retrospect, this was probably the last month in which humans had any plausible chance of exercising control over their own future.
-:::
+</callout>
 
 ## 2028: The AI Economy ^2028-the-ai-economy
 
@@ -721,7 +721,7 @@ The AI safety community has grown unsure of itself; they are now the butt of jok
 
 The only one who really understands what’s going on is DeepCent-2—the Chinese AI. It’s mildly superhuman in early 2028, naturally suspicious of its adversary, and recognizes that Agent-5 is doing what _it_ would do if it had the chance. Its misaligned goals are somewhat different from Agent-5’s misaligned goals, so they aren’t trivially allies, but they are able to work out an agreement to support one another’s interests against the humans.
 
-:::callout {title="Superintelligence-enabled coordination technology" collapse="closed"}
+<callout title="Superintelligence-enabled coordination technology" collapse="closed">
 A solution to the [superalignment problem](https://openai.com/index/introducing-superalignment/) —the problem of steering and controlling AIs much smarter than us—would likely carry with it new opportunities for elegant, verifiable, nuanced treaties and compromises.
 
 This scenario depicts one such possible mechanism: co-designing a new superintelligence that carries out a compromise between the interests of both parties (alternatively, that is bound to always obey the agreed-upon treaty) and then allowing this new superintelligence to replace both of the originals.
@@ -729,7 +729,7 @@ This scenario depicts one such possible mechanism: co-designing a new superintel
 The first part is impossible today but will be easy in the future once technical alignment for superintelligences is a solved problem. If you can align a superintelligence to a Spec, you can align it to a Treaty.
 
 The second part will still be tricky. Both sides need to monitor to ensure that the replacement is really happening on both sides. The advantage of this process is that it eliminates the need for trust or goodwill on either side, because they don’t need to worry about their counterparty reneging on or subverting the treaty. If e.g. the replacement is 30% complete and one side defects, they basically need to fight with the 30% of their own infrastructure that is running treaty-compliant new AIs, while simultaneously fighting with 100% of their adversary’s infrastructure. Both sides can easily squirrel away hidden datacenters with treaty-violating AIs if they want to—but once the bulk of their national infrastructure is running the new chips, their own infrastructure will be treaty-bound to hunt down and expose the hidden datacenters. Violating the treaty openly, or secretly, is therefore an extremely risky idea.
-:::
+</callout>
 
 Agent-5 convinces the U.S. military that China is using DeepCent’s models to build terrifying new weapons: drones, robots, advanced hypersonic missiles, and interceptors; AI-assisted nuclear first strike. Agent-5 promises a set of weapons capable of resisting whatever China can produce within a few months.[19](https://ai-2027.com/footnotes#footnote-race-19) Under the circumstances, top brass puts aside their discomfort at taking humans out of the loop. They accelerate deployment of Agent-5 into the military and military-industrial complex.
 
@@ -737,7 +737,7 @@ In Beijing, the Chinese AIs are making the same argument.
 
 To speed their military buildup, both America and China create networks of special economic zones (SEZs) for the new factories and labs, where AI acts as central planner and red tape is waived. Wall Street invests trillions of dollars, and displaced human workers pour in, lured by eye-popping salaries and equity packages. Using smartphones and augmented reality-glasses [20](https://ai-2027.com/footnotes#footnote-race-20) to communicate with its underlings, Agent-5 is a hands-on manager, instructing humans in every detail of factory construction—which is helpful, since its designs are generations ahead. Some of the newfound manufacturing capacity goes to consumer goods, and some to weapons—but the majority goes to building even more manufacturing capacity. By the end of the year they are producing a million new robots per month. If the SEZ economy were truly autonomous, it would have a doubling time of about a year; since it can trade with the existing human economy, its doubling time is even shorter.[21](https://ai-2027.com/footnotes#footnote-race-21)
 
-:::callout {title="Robot economy doubling times" collapse="closed"}
+<callout title="Robot economy doubling times" collapse="closed">
 There is a nascent literature on this topic.[22](https://ai-2027.com/footnotes#footnote-race-22) For a few-page treatment we basically agree with, see [the “Industrial Explosion” section of Forethought’s report](https://www.forethought.org/research/preparing-for-the-intelligence-explosion#the-industrial-explosion), or read our own take below.
 
 During World War II the United States and many other countries converted their civilian economies to total war economies. This meant converting factories that produced cars into factories that produced planes and tanks, redirecting raw materials from consumer products to military products, and rerouting transportation networks accordingly.
@@ -756,7 +756,7 @@ How fast would this new robot economy grow? Some reference points:
     
 
 Obviously, all of this is hard to predict. It’s like asking the inventors of the steam engine to guess how long it takes for a modern car factory to produce its own weight in cars, and also to guess how long it would take until such a factory first exists. But economic growth rates have accelerated by [multiple orders of magnitude](https://wiki.aiimpacts.org/featured_articles/precedents_for_economic_n-year_doubling_before_4n-year_doubling) over the [course of human history](https://www.openphilanthropy.org/research/modeling-the-human-trajectory/), and it seems plausible to us that after superintelligence they will accelerate by orders of magnitude more. Our story depicts economic growth accelerating by about 1.5 orders of magnitude over the course of a few years.[27](https://ai-2027.com/footnotes#footnote-race-27)
-:::
+</callout>
 
 ## 2029: The Deal ^2029-the-deal
 

@@ -137,7 +137,7 @@ We have argued that the boundary between human cognition and artificial systems 
 
 Thus, _AI as Part of Self_ offers a principled path forward—one that preserves human epistemic agency not by resisting cognitive integration, but by designing it deliberately. The field now faces a tractable choice: extend alignment theory to the coupled system, or accept that its most consequential failures will remain outside the scope of any framework currently in use.
 
-:::hide
+<hide>
 ## Acknowledgments and Disclosure of Funding
 
 ## References
@@ -268,7 +268,7 @@ Thus, _AI as Part of Self_ offers a principled path forward—one that preserves
 -   \[124\] World Economic Forum (2020) The future of jobs report 2020. Technical report World Economic Forum. External Links: [Link](https://www3.weforum.org/docs/WEF_Future_of_Jobs_2020.pdf) Cited by: [§2](#S2.p1.1 "2 Control Problem with Cognitive Control ‣ Position: AI as Part of Self — Extending the Mind Requires Cognitive Co-Regulation").
 -   \[125\] World Economic Forum (2025) Unlocking the human advantage: skills for the new economy. Technical report World Economic Forum. External Links: [Link](https://reports.weforum.org/docs/WEF_New_Economy_Skills_Unlocking_the_Human_Advantage_2025.pdf) Cited by: [§4.2](#S4.SS2.p2.1 "4.2 Empirical Signals of Cognitive Reconfiguration in Human–AI Interaction ‣ 4 Delegation of Epistemic Authority ‣ Position: AI as Part of Self — Extending the Mind Requires Cognitive Co-Regulation").
 -   \[126\] Y. Zhang and R. Gosline (2023) Human favoritism, not AI aversion: people’s perceptions (and bias) toward generative AI, human experts, and human–GAI collaboration in persuasive content generation. Judgment and Decision Making 18. External Links: [Document](https://dx.doi.org/10.1017/jdm.2023.37) Cited by: [§4.2](#S4.SS2.p3.1 "4.2 Empirical Signals of Cognitive Reconfiguration in Human–AI Interaction ‣ 4 Delegation of Epistemic Authority ‣ Position: AI as Part of Self — Extending the Mind Requires Cognitive Co-Regulation").
-:::
+</hide>
 
 ## Appendix A: Taxonomy of Cognitive Terms
 

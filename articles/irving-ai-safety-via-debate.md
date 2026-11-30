@@ -630,7 +630,7 @@ We have described debate as an approach to aligning AI systems stronger than hum
 
 More broadly, we now have two proposals for aligning strong agents based on human preferences: amplification and debate. If there are two there are likely more, especially as amplification and debate are sufficiently similar that properties of one can be moved across to the other. We encourage the reader to search for others.
 
-:::hide
+<hide>
 
 ## Acknowledgements ^acknowledgements
 
@@ -672,7 +672,7 @@ We thank Jan Leike, Rohin Shah, and Victoria Krakovna for comments on initial ve
 -   OpenAI \[2016\] OpenAI. Faulty reward functions in the wild. [https://blog.openai.com/faulty-reward-functions](https://blog.openai.com/faulty-reward-functions), 2016.
 -   Lowe et al. \[2017b\] Ryan Lowe, Yi Wu, Aviv Tamar, Jean Harb, Pieter Abbeel, and Igor Mordatch. Multi-agent actor-critic for mixed cooperative-competitive environments. In _Advances in Neural Information Processing Systems_, pages 6382–6393, 2017b.
 
-:::
+</hide>
 
 [^note-1]: We say Nash equilibria instead of optimal play since (1) we will consider versions where turns are simultaneous and (2) choosing a limited capacity model can make a perfect information game act as an imperfect information game.
 [^note-2]: Unfortunately this debate protocol for simulation works only for deterministic simulation (see [[#^5-9-stochastic-simulation|Section 5.9]]).

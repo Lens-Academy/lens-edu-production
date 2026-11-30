@@ -190,7 +190,7 @@ Understanding the distinction between mindfulness and equanimity will also facil
 
 Perhaps this is a small contribution to a larger shift in orientation around the whole issue of well-being and human flourishing, which so often seems to aim at maximizing pleasure and sustaining happiness while avoiding or eliminating pain and ameliorating the effects of emotional discomfort. It may be that overall well-being is better served by learning to cultivate equanimity, both as an effective state for responding skillfully to whatever is arising in the present moment, and as a healthy trait that can be strengthened over time and integrated into one’s character.
 
-:::hide
+<hide>
 
 ## Acknowledgments ^acknowledgments
 
@@ -350,4 +350,4 @@ This work was supported in part by the National Institutes of Health (grant numb
 -   .Wirtz PH, von Känel R, Emini L, Suter T, Fontana A, Ehlert U. Variations in anticipatory cognitive stress appraisal and differential proinflammatory cytokine expression in response to acute stress. _Brain, Behavior, and Immunity_. 2007. 21(6):851-859. doi: 10.1016/j.bbi.2007.02.003 \[[DOI](https://doi.org/10.1016/j.bbi.2007.02.003)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/17412556/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Brain%2C%20Behavior%2C%20and%20Immunity&title=Variations%20in%20anticipatory%20cognitive%20stress%20appraisal%20and%20differential%20proinflammatory%20cytokine%20expression%20in%20response%20to%20acute%20stress&author=Wirtz%20PH&author=von%20K%C3%A4nel%20R&author=Emini%20L&author=Suter%20T&author=Fontana%20A&volume=21&issue=6&publication_year=2007&pages=851-859&pmid=17412556&doi=10.1016/j.bbi.2007.02.003&) \]
 -   .Yamakawa K, Matsunaga M, Isowa T, Kimura K, Kasugai K, Yoneda M, Kaneko H, _et al_. Transient responses of inflammatory cytokines in acute stress. _Biological Psychology_. 2009. 82(1):25-32. doi: 10.1016/j.biopsycho.2009.05.001 \[[DOI](https://doi.org/10.1016/j.biopsycho.2009.05.001)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/19446599/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Biological%20Psychology&title=Transient%20responses%20of%20inflammatory%20cytokines%20in%20acute%20stress&author=Yamakawa%20K&author=Matsunaga%20M&author=Isowa%20T&author=Kimura%20K&author=Kasugai%20K&volume=82&issue=1&publication_year=2009&pages=25-32&pmid=19446599&doi=10.1016/j.biopsycho.2009.05.001&) \]
 
-:::
+</hide>

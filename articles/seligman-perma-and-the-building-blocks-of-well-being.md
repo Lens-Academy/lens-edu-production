@@ -84,7 +84,7 @@ The decision about useful elements of SWB should take reality, as well as the ps
 
 So the investigation of what are the best elements of SWB is in its infancy. Inter-correlating self-report measures, as Goodman et al. (2017) did, is a good start. In addition, however, measuring objective indices, longitudinally as well as synchronously, and testing the influence of interventions will help in this difficult theoretical task. Laying out and testing the causal and third variable connections among the elements will also help. So I conclude that PERMA is merely a good start on the complex work-in-progress that will result in an adequate theory of the elements of well-being.
 
-:::hide
+<hide>
 
 ## **Acknowledgement** ^acknowledgement
 
@@ -106,4 +106,4 @@ No potential conflict of interest was reported by the author.
 - McQuaid, M., & Kern, M. (2017). *Your well-being blueprint: Feeling good and doing well at work*. Melbourne: Michelle McQuaid.
 - Seligman, M. (2011). *Flourish*. New York, NY: Free Press.
 
-:::
+</hide>

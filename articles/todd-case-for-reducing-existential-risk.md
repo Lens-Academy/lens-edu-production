@@ -451,7 +451,7 @@ Now you can either read some responses to these arguments, or skip ahead to prac
 
 The arguments presented rest on some assumptions that not everyone will accept. Here we present some of the better responses to these arguments.
 
-:::callout {title="You need to focus more on your friends and family" collapse="closed"}
+<callout title="You need to focus more on your friends and family" collapse="closed">
 
 We’re only talking about what the priority should be if you are trying to help people in general, treating everyone’s interests as equal (what philosophers sometimes call “impartial altruism”).
 
@@ -461,17 +461,17 @@ How to balance these priorities is a difficult question. If you’re in the fort
 
 Otherwise, you might need to focus on your personal life right now, contributing on the side, or in the future.
 
-:::
+</callout>
 
-:::callout {title="You think the risks are much lower than we've argued" collapse="closed"}
+<callout title="You think the risks are much lower than we've argued" collapse="closed">
 
 We don’t have robust estimates of many of the human-caused risks, so you could try to make your own estimates and conclude that they’re much lower than we’ve made out. If they were sufficiently low, then reducing them would cease to be the top priority.
 
 We don’t find this plausible for the reasons covered. If you consider all the potential risks, it seems hard to be confident they’re under 1% over the century, and even a 1% risk probably warrants much more action than we currently see.
 
-:::
+</callout>
 
-:::callout {title="You think there's almost nothing more we can do about the risks" collapse="closed"}
+<callout title="You think there's almost nothing more we can do about the risks" collapse="closed">
 
 We rate these risks as less “solvable” than issues like global health, so expect progress to be harder per dollar. That said, we think their scale and neglectedness more than makes up for this, and so they end up more effective in expectation. Many people think [effective altruism](https://www.effectivealtruism.org/) is about only supporting “proven” interventions, but that’s a myth. It’s worth taking interventions that only have a small chance of paying off, if the upside is high enough. The leading funder in the community now advocates an approach of [“hits-based giving”](https://www.openphilanthropy.org/blog/hits-based-giving).
 
@@ -483,9 +483,9 @@ A related response is that we’re already taking the best interventions to redu
 
 Another example like this is that economists sometimes claim that we should just focus on economic growth, since that will put us in the best possible position to handle the risks in the future. We don’t find this plausible because some types of economic growth increase the risks (e.g. the discovery of new weapons), so it’s unclear that economic growth is a top way to reduce the risks. Instead, we’d at least focus on [differential technological development](https://en.wikipedia.org/wiki/Differential_technological_development), or the other more targeted efforts listed above.
 
-:::
+</callout>
 
-:::callout {title="You think there's a better way of helping the future" collapse="closed"}
+<callout title="You think there's a better way of helping the future" collapse="closed">
 
 Although reducing these risks is worth it for the present generation, much of their importance comes from [their long-term effects](https://80000hours.org/articles/future-generations/) — once civilisation ends, we give up the entire future.
 
@@ -513,9 +513,9 @@ Speeding up progress is also far less neglected, since it benefits the present g
 
 To read more about other ways of helping future generations, see Chapter 3 of [_On the Overwhelming Importance of Shaping the Far Future_](https://rucore.libraries.rutgers.edu/rutgers-lib/40469/) by Dr Nick Beckstead.
 
-:::
+</callout>
 
-:::callout {title="You're confident the future will be short or bad" collapse="closed"}
+<callout title="You're confident the future will be short or bad" collapse="closed">
 
 If you think it’s virtually guaranteed that civilisation won’t last a long time, then the value of reducing these risks is significantly reduced (though perhaps still worth taking to help the present generation and any small number of future generations).
 
@@ -527,9 +527,9 @@ What’s more, even if you’re not sure how good the future will be, or suspect
 
 Beyond that, you should likely put your attention into ways to decrease the chance that the future will be bad, such as avoiding s-risks.
 
-:::
+</callout>
 
-:::callout {title="You're confident we have much stronger moral obligations to help the present generation" collapse="closed"}
+<callout title="You're confident we have much stronger moral obligations to help the present generation" collapse="closed">
 
 If you think we have much stronger obligations to the present generation than future generations (such as person-affecting views of ethics), then the importance of reducing these risks would go down. Personally, we [don’t think these views are particularly compelling](https://80000hours.org/articles/future-generations/#3-do-we-have-moral-obligations-to-future-generations).
 
@@ -539,7 +539,7 @@ What’s more, if you’re uncertain about whether we have moral obligations to 
 
 Nevertheless, if you think that we don’t have large obligations to future generations _and_ that the risks are also relatively unsolvable (or that there is no useful research to be done), then another way to help present generations could come out on top. This might mean working on global health or mental health. Alternatively, you might think there’s another moral issue that’s more important, such as factory farming.
 
-:::
+</callout>
 
 ---
 
@@ -581,13 +581,13 @@ Once you’ve read that article, or if you’ve already thought about what you w
     -   [Will MacAskill on what we owe the future](https://80000hours.org/podcast/episodes/will-macaskill-what-we-owe-the-future/)
     -   [Anders Sandberg on war in space, whether civilisations age, and the best things possible in our universe](https://80000hours.org/podcast/episodes/anders-sandberg-best-things-possible-in-our-universe/)
 
-:::hide
+<hide>
 
 ## Read next
 
 This article is part of our foundations series. See the [full series](https://80000hours.org/advanced-series), or keep reading:
 
-:::
+</hide>
 
 [^note-1]: > In the course of the last four months it has been made probable — through the work of Joliot in France as well as Fermi and Szilárd in America — that it may become possible to set up a nuclear chain reaction in a large mass of uranium, by which vast amounts of power and large quantities of new radium-like elements would be generated. Now it appears almost certain that this could be achieved in the immediate future. >  > This new phenomenon would also lead to the construction of bombs, and it is conceivable — though much less certain — that extremely powerful bombs of a new type may thus be constructed. A single bomb of this type, carried by boat and exploded in a port, might very well destroy the whole port together with some of the surrounding territory. However, such bombs might very well prove to be too heavy for transportation by air. _Einstein–Szilárd letter_, Wikipedia,   [Archived link](https://web.archive.org/web/20171017093405/https://en.wikipedia.org/wiki/Einstein%E2%80%93Szil%C3%A1rd_letter), retrieved 17-October-2017
 [^cite-2]: Nick Bostrom [defines an existential risk](https://www.nickbostrom.com/existential/risks.html) as an event that “could cause human extinction or permanently and drastically curtail humanity’s potential.” An existential risk is distinct from a [global catastrophic risk (GCR)](https://en.wikipedia.org/wiki/Global_catastrophic_risk) in its scope — a GCR is catastrophic at a global scale, but retains the possibility for recovery. An existential threat [seems to be used](https://www.theatlantic.com/ideas/archive/2019/06/2020-candidates-say-everything-existential-threat/591967/) as a linguistic modifier of a threat to make it appear more dire.

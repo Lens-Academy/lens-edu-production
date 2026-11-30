@@ -27,7 +27,7 @@ Add discussion note here:
 
 _(Post now available as a pdf:_ [_https://arxiv.org/abs/2212.11415_](https://arxiv.org/abs/2212.11415) _)_
 
-:::callout {title="TL;DR"}
+<callout title="TL;DR">
 Unaligned AI will have a convergent instrumental incentive to make its thoughts difficult for us to interpret. In this article, I discuss many ways that a capable AI might circumvent scalable interpretability methods and suggest a framework for thinking about these risks.
 
 **Summary of key points**
@@ -122,7 +122,7 @@ I categorize potential interpretability circumvention methods on three levels:
 -   We can draw many analogies between mind-reading/interpretability circumvention and cybersecurity. These ideas may perhaps be called ‘cognitosecurity’.
 -   A lot of circumvention methods rely on gradient hacking, which requires advanced capabilities. These methods might therefore be less likely to happen because a misaligned AI that’s capable of gradient hacking probably has better ways to escape.
 -   Using interpretability tools in the loss function seems likely to be very bad (in most circumstances) for interpreting dangerous thought.
-:::
+</callout>
 
 # **Full article:** ^full-article
 

@@ -1312,7 +1312,7 @@ _Implied probability that we’ll avoid scenarios like the one discussed in the 
 
 We can also imagine _expanding_ the argument into many further premises, so as to bring out/highlight conjunctiveness that might be hiding within it. I think doing this might well be valuable; but I won’t attempt it here.
 
-:::hide
+<hide>
 ## References ^references
 
 -   \[ABH19\] Amanda Askell, Miles Brundage and Gillian Hadfield “The Role of Cooperation in Responsible AI Development” arXiv: 1907.04534 In _arXiv:1907.04534 \[cs\]_, 2019 URL: [http://arxiv.org/abs/1907.04534](http://arxiv.org/abs/1907.04534)
@@ -1411,7 +1411,7 @@ We can also imagine _expanding_ the argument into many further premises, so as t
 -   \[Yudd\] Unknown(possibly Yudkowsky) “Consequentialist cognition” In _Arbital_ URL: [https://arbital.com/p/consequentialist/](https://arbital.com/p/consequentialist/)
 -   \[Yude\] Unknown(possibly Yudkowsky) “General intelligence” In _Arbital_ URL: [https://arbital.com/p/general\_intelligence/](https://arbital.com/p/general_intelligence/)
 -   \[Yud08\] Eliezer Yudkowsky “Artificial Intelligence as a positive and negative factor in global risk” In _Global Catastrophic Risks_ Machine Intelligence Research Institute, 2008, pp. 308–345 DOI: [10.1093/oso/9780198570509.003.0021](https://dx.doi.org/10.1093/oso/9780198570509.003.0021)
-:::
+</hide>
 
 \*
 

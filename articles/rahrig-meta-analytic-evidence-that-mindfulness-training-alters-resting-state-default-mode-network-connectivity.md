@@ -169,9 +169,9 @@ Thus, the current meta-analysis was conducted using SDM (SDM- _PSI_ version 6.21
 
 The online version contains supplementary material available at 10.1038/s41598-022-15195-6.
 
-:::hide
+<hide>
 ## References ^references
-:::
+</hide>
 
 [^cite-1]: 1..Christoff K, Ream JM, Gabrieli JD. Neural basis of spontaneous thought processes. _Cortex_. 2004. 40(4–5):623-630. doi: 10.1016/S0010-9452(08)70158-8 \[[DOI](https://doi.org/10.1016/S0010-9452\(08\)70158-8)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/15505972/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Cortex&title=Neural%20basis%20of%20spontaneous%20thought%20processes&author=Christoff%20K&author=Ream%20JM&author=Gabrieli%20JD&volume=40&issue=4%E2%80%935&publication_year=2004&pages=623-630&pmid=15505972&doi=10.1016/S0010-9452\(08\)70158-8&) \]
 [^cite-2]: 2..Mason MF, Norton MI, Van Horn JD, Wegner DM, Grafton ST, Macrae CN. Wandering minds: The default network and stimulus-independent thought. _Science_. 2007. 315(5810):393-395. doi: 10.1126/science.1131295 \[[DOI](https://doi.org/10.1126/science.1131295)\] \[[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC1821121/)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/17234951/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Science&title=Wandering%20minds%3A%20The%20default%20network%20and%20stimulus-independent%20thought&author=Mason%20MF&author=Norton%20MI&author=Van%20Horn%20JD&author=Wegner%20DM&author=Grafton%20ST&volume=315&issue=5810&publication_year=2007&pages=393-395&pmid=17234951&doi=10.1126/science.1131295&) \]

@@ -92,7 +92,7 @@ After all, consider: what’s the main effect of ‘me wanting X’? It’s ‘m
 
 By contrast, in humans, self-reflective (meta)preferences mostly ([though not exclusively](https://www.lesswrong.com/posts/73xBjgoHuiKvJ5WRk/intuitive-self-models-2-conscious-awareness#2_5_2_Positive_valence_S_X__models_also_tend_to_go_with_X_s_that_are_object_level_motivating__other_things_equal_)) come from Approval Reward. By and large, our “true”, endorsed, ego-syntonic desires are approximately whatever kinds of desires would impress our friends and idols (see [previous post §3.1](https://www.lesswrong.com/posts/fPxgFHfs5yHzYqgG7/social-drives-2-approval-reward-from-norm-enforcement-to#3_1__How_I_think_of_myself__winds_up_wildly_skewed_towards__what_s_socially_admired_)).
 
-:::callout {title="Box: More detailed argument about where self-reflective preferences come from" collapse="closed"}
+<callout title="Box: More detailed argument about where self-reflective preferences come from" collapse="closed">
 The actual effects of “me wanting X” are
 
 - (1) I may act on that desire, and thus get X (and stuff correlated with X),
@@ -105,7 +105,7 @@ Any of these three pathways can lead to a meta-preference wherein “me wanting 
 (What about (2A)? That’s another funny “non-default” case. Like Approval Reward, this might circumvent many “alignment-is-hard” arguments, at least in principle. But it has its own issues. Anyway, I’ll be putting the (2A) possibility aside for this post.)
 
 (Actually, human Approval Reward in practice probably involves a dash of (2A) on top of the (2B)—most people are imperfect at hiding their true intentions from others.)
-:::
+</callout>
 
 …OK, finally, let’s jump into those “6 reasons” that I promised in the title!
 
@@ -247,9 +247,9 @@ but rather
 
 For my part, I’m obviously very interested in the question of whether we can and should put Approval Reward (and [Sympathy Reward](https://www.lesswrong.com/posts/KuBiv9cCbZ6ALjHFw/social-drives-1-sympathy-reward-from-compassion-to)) into Brain-Like AGI, and what might go right and wrong if we do so. More on that in (hopefully) upcoming posts!
 
-:::hide
+<hide>
 *Thanks Seth Herd, Linda Linsefors, Charlie Steiner, Simon Skade, Jeremy Gillen, and Justis Mills for critical comments on earlier drafts.*
-:::
+</hide>
 
 [^note-byrnes-1]:
 	…and by extension today’s LLMs, [which (I claim) get their powers mainly from imitating humans](https://www.lesswrong.com/posts/bnnKGSCHJghAvqPjS/foom-and-doom-2-technical-alignment-is-hard#2_3_1__Where_do_you_get_your_capabilities_from__).

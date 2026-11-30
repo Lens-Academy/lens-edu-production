@@ -24,12 +24,12 @@ Add discussion note here:
 
 %%
 
-:::callout {title="Key points"}
+<callout title="Key points">
 - Adults who offload thinking to AI lose capacity they built. Children may never build it at all.
 - When students process information through the same model, the result may be similar minds.
 - Auditing AI output requires expertise the child is still supposed to be developing.
 - In a study, developers who delegated coding to AI produced working code but failed conceptual understanding.
-:::
+</callout>
 
 I've spent the past year or so writing about cognitive offloading, especially in children. I’ve argued that outsourcing to AI weakens critical thinking skills. I’ve read the recent research. I’m seeing the patterns play out in schools and universities.
 
@@ -83,7 +83,7 @@ The downside of adult offloading is people get less sharp. The downside of adole
 
 **[Facebook](https://www.psychologytoday.com/us/basics/social-media "Psychology Today looks at Facebook")/LinkedIn image: Fabio Principe/Shutterstock**
 
-:::hide
+<hide>
 References
 
 Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the future of critical thinking. Societies, 15(1), 6. [https://doi.org/10.3390/soc15010006](https://doi.org/10.3390/soc15010006)
@@ -91,4 +91,4 @@ Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the
 Shen, J. H., & Tamkin, A. (2026). How AI impacts skill formation. arXiv preprint, arXiv:2601.20245. [https://doi.org/10.48550/arXiv.2601.20245](https://doi.org/10.48550/arXiv.2601.20245)
 
 Sourati, Z., Ziabari, A. S., & Dehghani, M. (2026). The homogenizing effect of large language models on human expression and thought. Trends in Cognitive Sciences. Advance online publication. [https://doi.org/10.1016/j.tics.2026.01.003](https://doi.org/10.1016/j.tics.2026.01.003)
-:::
+</hide>

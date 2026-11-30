@@ -32,9 +32,9 @@ This article uses World Bank poverty data expressed in 2011 international-$, whi
 
 ## How much does it matter to be born into a productive, industrialized economy?
 
-:::callout {tone="amber"}
+<callout tone="amber">
 **Note:** Since the publication of this article, the World Bank has updated its poverty data. See the note at the end for more information.
-:::
+</callout>
 
 What is most important for how healthy, wealthy, and educated you are is not who you are, but *where* you are. Your knowledge and how hard you work matter too, but much less than the one factor that is entirely outside anyone's control: whether you happen to be born into a productive, industrialized economy or not.
 
@@ -136,13 +136,13 @@ What we have seen in the data here is one of the most important insights of deve
 
 What gives people the chance for a good life is when the entire society and economy around them changes for the better. This is what development and economic growth are about: transforming a place so that what was previously only attainable for a few comes into reach for all.
 
-:::hide
+<hide>
 #### Acknowledgments
 
 I want to thank Joe Hasell and Toby Ord for their feedback on this article and visualizations.
-:::
+</hide>
 
-:::callout {title="The World Bank has updated its poverty and inequality data since the publication of this article" tone="amber"}
+<callout title="The World Bank has updated its poverty and inequality data since the publication of this article" tone="amber">
 This article uses a previous release of the World Bank's poverty and inequality data, in which incomes were expressed in 2011 international dollars.
 
 The World Bank has since updated its methods, and now measures incomes in 2021 international-$. As part of these changes, the International Poverty Line used to measure extreme poverty has also been updated: from $1.90 a day (in 2011 prices) to $2.15 a day (in 2017 prices) to $3 a day (in 2021 prices).
@@ -154,13 +154,13 @@ Explore the latest data and read more about the World Bank's methodology:
 * [Poverty Data Explorer](https://ourworldindata.org/explorers/poverty-explorer)
 * [The $3 International Poverty Line](https://ourworldindata.org/new-international-poverty-line-3-dollars-per-day)
 * [From $1.90 to $2.15 a day: the updated International Poverty Line](https://ourworldindata.org/from-1-90-to-2-15-a-day-the-updated-international-poverty-line)
-:::
+</callout>
 
-:::hide
+<hide>
 ## Continue reading on Our World in Data
 
 [How much economic growth is necessary to reduce global poverty substantially?](https://ourworldindata.org/poverty-minimum-growth-needed)
-:::
+</hide>
 
 [^note-roser-1]: I have written a detailed description of this chart and the shown data in [my post on Global poverty in an unequal world](https://ourworldindata.org/higher-poverty-global-line).
 

@@ -629,7 +629,7 @@ Hardware-enabled mechanisms offer significant potential for advancing the govern
 
 These tools could play a pivotal role in ensuring responsible AI development and fostering international cooperation, particularly as the capabilities and risks of advanced AI systems continue to grow. However, realizing this potential requires addressing several critical open questions. These include assessing the resilience of potential implementations against adversarial attacks and navigating potential trade-offs between security, privacy, and operational scalability. Implementation will depend on fostering collaboration between researchers, policy-makers and industry stakeholders to ensure mechanisms are effective and can be deployed at scale. By prioritizing these areas for further investigation, researchers can unlock the full promise of hardware-enabled mechanisms as tools for ensuring secure and responsible AI development.
 
-:::hide
+<hide>
 ## References ^references
 
 -   Aarne et al. (2024) Aarne, O., Tim, F., and Caleb, W. (2024). Secure, governable chips. Center for a New American Security. https://www. cnas. org/publications/reports/secure-governable-chips. Using On-Chip Mechanisms to Manage National Security Risks from AI & Advanced Computing.
@@ -711,7 +711,7 @@ These tools could play a pivotal role in ensuring responsible AI development and
 -   Zhang et al. (2024) Zhang, A. K., Perry, N., Dulepet, R., Ji, J., Menders, C., Lin, J. W., Jones, E., Hussein, G., Liu, S., Jasper, D., Peetathawatchai, P., Glenn, A., Sivashankar, V., Zamoshchin, D., Glikbarg, L., Askaryar, D., Yang, M., Zhang, T., Alluri, R., Tran, N., Sangpisit, R., Yiorkadjis, P., Osele, K., Raghupathi, G., Boneh, D., Ho, D. E., and Liang, P. (2024). Cybench: A framework for evaluating cybersecurity capabilities and risks of language models. arXiv preprint arXiv:2408.08926.
 -   Zhu et al. (2024) Zhu, J., Hang, Y., and Shunfan, Z. (2024). Confidential computing on nvidia h100 gpu: A performance benchmark study. arXiv e-prints, (pp. arXiv–2409). URL: [https://arxiv.org/html/2409.03992v2](https://arxiv.org/html/2409.03992v2)
 
-:::
+</hide>
 
 ## Authors ^authors
 
@@ -735,10 +735,10 @@ Ankur Srivastava is a Professor in the Department of Electrical and Computer Eng
 
 Stjepan Picek is an Associate Professor at Radboud University, The Netherlands.
 
-:::hide
+<hide>
 ## Acknowledgements ^acknowledgements
 
 This report is based on a workshop organized in August 2024 by the Center for AI Safety.
 
 We would like to thank workshop participants who were unable to take part in the writing of this report but contributed greatly to the discussion: Anthony Aguirre, Berk Sunar, Caleb Withers, Chau-Wai Wong, Daniel Holcomb, Patrick Schaumont, Sanjit Seshia, Simha Sethumadhavan, Tim Fist and Waleed Khalil.
-:::
+</hide>

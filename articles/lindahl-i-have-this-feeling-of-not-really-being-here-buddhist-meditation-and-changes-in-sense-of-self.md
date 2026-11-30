@@ -257,7 +257,7 @@ The promotion of no-self and not-self in scientific and clinical circles and in 
 
 [^note-vce-sample]: The original VCE study was comprised of 20 practitioners each from Theravāda, Zen, and Tibetan traditions. This paper also includes within the Theravāda group data from 8 additional practitioners of vipassanā in the tradition of S.N. Goenka who were participants in a subsequent replication study.
 
-:::hide
+<hide>
 
 ## References ^references
 
@@ -390,4 +390,4 @@ Wynne, A. (2010) The atman and its negation, Journal of the International Associ
 
 Zahavi, D. (2005) Subjectivity and Selfhood: Investigating the First-Person Perspective, Cambridge, MA: MIT Press.
 
-:::
+</hide>

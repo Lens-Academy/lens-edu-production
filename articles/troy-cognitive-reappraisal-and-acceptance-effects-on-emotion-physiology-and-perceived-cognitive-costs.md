@@ -315,7 +315,7 @@ The present study used a within-subjects design to compare the effects of two em
 
 This work was supported by start-up funds from Franklin & Marshall College awarded to Allison S. Troy, a faculty research grant from the Committee on Grants at Franklin & Marshall College awarded to Allison S. Troy, and by Hackman Summer Scholar Awards from Franklin & Marshall College awarded to Anna Brunner, Rachel Friedman, and Mark-era C. Jones. Anna Brunner, Rachel Friedman, and Markera C. Jones contributed equally to this article. We thank Alexander Benson, Melissa Gluck, Kristen Green, Meghan Hershey, Margaret Johns, Sage Rush, Steele Schauer, Margaret Shanley, Hunter Siegrist, Zachary Walden, Taylor Walston, and Isabel Zahn for their assistance with data collection, and Meredith Bashaw for her assistance with data analysis.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ### Emotion Regulation Instructions ^emotion-regulation-instructions
 
 #### Full Reappraisal Instructions Used in the Emotion Regulation Task ^full-reappraisal-instructions-used
@@ -325,9 +325,9 @@ Please watch the following film clip carefully. This time, as you watch, try to 
 #### Full Acceptance Instructions Used in the Emotion Regulation Task ^full-acceptance-instructions-used
 
 Please watch the following film clip carefully. This time, as you watch, try to experience your feelings fully and do not try to control or change them in any way. It is quite normal for this film clip to create some level of discomfort or negative emotion. Nevertheless, please let your feelings run their natural course and allow yourself to stay with your emotions, as fully as possible, without trying to control your feelings in any way. In other words, try your best to fully accept the feelings that you experience during the film clip. This can be difficult at times, so it is very important that you try your best. Please ask the research assistant if you have questions about this task. It is very important that you carefully watch the film clip, but allow your feelings to run their natural course without trying to control or change them.
-:::
+</callout>
 
-:::hide
+<hide>
 ## References ^references
 
 -   . Aldao, Nolen-Hoeksema, & Schweizer (2010). Emotion regulation strategies across psychopathology: A meta-analytic review. _Clinical Psychology Review_, 30, 217–237. doi: 10.1016/j.cpr.2009.11.004 \[[DOI](https://doi.org/10.1016/j.cpr.2009.11.004)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/20015584/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Clinical%20Psychology%20Review&title=Emotion%20regulation%20strategies%20across%20psychopathology%3A%20A%20meta-analytic%20review&author=%20Aldao&author=%20Nolen-Hoeksema&author=%20Schweizer&volume=30&publication_year=2010&pages=217-237&pmid=20015584&doi=10.1016/j.cpr.2009.11.004&) \]
@@ -412,4 +412,4 @@ Please watch the following film clip carefully. This time, as you watch, try to 
 -   . Webb, Miles, & Sheeran (2012). Dealing with feeling: A meta-analysis of the effectiveness of strategies derived from the process model of emotion regulation. _Psychological Bulletin_, 138, 775–808. doi: 10.1037/a0027600 \[[DOI](https://doi.org/10.1037/a0027600)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/22582737/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Psychological%20Bulletin&title=Dealing%20with%20feeling%3A%20A%20meta-analysis%20of%20the%20effectiveness%20of%20strategies%20derived%20from%20the%20process%20model%20of%20emotion%20regulation&author=%20Webb&author=%20Miles&author=%20Sheeran&volume=138&publication_year=2012&pages=775-808&pmid=22582737&doi=10.1037/a0027600&) \]
 -   . Weidman, Steckler, & Tracy (2017). The jingle and jangle of emotion assessment: Imprecise measurement, casual scale usage, and conceptual fuzziness in emotion research. _Emotion_, 17, 267–295. doi: 10.1037/emo0000226 \[[DOI](https://doi.org/10.1037/emo0000226)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/27642656/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Emotion&title=The%20jingle%20and%20jangle%20of%20emotion%20assessment%3A%20Imprecise%20measurement%2C%20casual%20scale%20usage%2C%20and%20conceptual%20fuzziness%20in%20emotion%20research&author=%20Weidman&author=%20Steckler&author=%20Tracy&volume=17&publication_year=2017&pages=267-295&pmid=27642656&doi=10.1037/emo0000226&) \]
 -   . Wolgast, Lundh, & Viborg (2011). Cognitive reappraisal and acceptance: An experimental comparison of two emotion regulation strategies. _Behaviour Research and Therapy_, 49, 858–866. doi: 10.1016/j.brat.2011.09.011 \[[DOI](https://doi.org/10.1016/j.brat.2011.09.011)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/21999941/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Behaviour%20Research%20and%20Therapy&title=Cognitive%20reappraisal%20and%20acceptance%3A%20An%20experimental%20comparison%20of%20two%20emotion%20regulation%20strategies&author=%20Wolgast&author=%20Lundh&author=%20Viborg&volume=49&publication_year=2011&pages=858-866&pmid=21999941&doi=10.1016/j.brat.2011.09.011&) \]
-:::
+</hide>

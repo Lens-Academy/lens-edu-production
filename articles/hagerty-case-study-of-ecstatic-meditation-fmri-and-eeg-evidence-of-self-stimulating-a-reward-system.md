@@ -140,11 +140,11 @@ More potential subjects will become available as more English-speaking students 
 
 The authors declared that they have no conflict of interests.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 This research is dedicated to the memory of Dr. Douglas Finlayson of Seattle, WA, who initiated this study. Thanks are also due to Rick Mendius and Rick Hanson for comments on earlier drafts. Earlier versions were presented at the Mind and Life Summer Research Institute, June 6-12, 2008, in Garrison, NY, and at Cognitive Neuroscience Society, March 18, 2009, in San Francisco, CA.
-:::
+</hide>
 
 ## References ^references
 

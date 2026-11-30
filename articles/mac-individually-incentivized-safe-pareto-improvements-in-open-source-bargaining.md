@@ -252,7 +252,7 @@ Other open questions concern conceptual aspects of SPIs:
 
 Thanks to Akash Wasil, Alex Kastner, Caspar Oesterheld, Guillaume Corlouër, James Faville, Maxime Riché, Nathaniel Sauerberg, Sylvester Kollin, Tristan Cook, and Euan McLean for comments and suggestions.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 # Appendix A: Formal statement ^appendix-a-formal-statement
 
 In this appendix, we more formally prove the claim made in the main text. For more details, we refer the reader to [DCM](https://arxiv.org/abs/2403.05103).
@@ -308,9 +308,9 @@ _Otherwise, again by the non-punishment assumption,_ $V \subseteq \tilde V^i \su
     -   _If_ $V = \emptyset$_, then_ $\tilde V^i \subseteq PMP_i(u^\text{Def})$ _and_ $u_i(\tilde p_i, p_{-i}) \geq u_i(p_i, p_{-i})$ _by definition of the PMP;_
     -   _Otherwise, by transitivity of the selection function we have_ $u^\text{Sel}(\tilde V^i) \geq u^\text{Sel}(V)$_, and thus_ $u_i(\tilde p_i, p_{-i}) \geq u_i(p_i, p_{-i})$.
 
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 # Appendix B: Coordinating on a choice of selection function ^appendix-b-coordinating-on
 
 In the main text, we assumed that players always coordinate on a choice of selection function. This appendix justifies this assumption. See also Appendix B of [DCM](https://arxiv.org/abs/2403.05103).
@@ -323,7 +323,7 @@ More formally: Suppose that it’s common knowledge that the selection function 
 
 It seems reasonable that, for selection functions $s_1, s_2$ with $s_1 \neq s_2$, and for any outcome $u$, we have $q_i[R_{-i}(u | s_1) | s_1] = q_i[R_{-i}(u | s_2) | s_2]$. (Informally, player $i$ doesn’t expect the choice of selection function to affect how aggressively counterparts bargain. This is because if the selection function is unfavorable to some counterpart, such that they will always do poorly under some class of agreement sets, that counterpart can just pick a renegotiation set function that prevents the agreement set from being in that class.) Then, player $i$ expects to do just as well whether $s_1$ or $s_2$ is used. If this is true for any player and any pair of selection functions, players don’t have incentives not to coordinate on a choice of selection function.
 
-:::
+</callout>
 
 [^note-1]: An outcome $u$ is a _Pareto improvement_ on another outcome $u'$ if all players weakly prefer $u$ to $u'$, and at least one player strictly prefers $u$ over $u'$. We’ll also sometimes say that $u$ _Pareto dominates_ $u'$ or that $u$ is _Pareto-better_ than $u'$. An outcome is _Pareto-efficient_ if it’s not possible to Pareto improve on it. The set of Pareto-efficient outcomes is called the _Pareto frontier._ We’ll say that $u$ _weakly_ Pareto improves on $u'$ if all players weakly prefer $u$ to $u'$.
 [^note-2]: “With certainty”: For any unmodified strategy each player might play.

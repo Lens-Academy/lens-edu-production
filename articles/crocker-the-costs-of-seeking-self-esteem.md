@@ -196,7 +196,7 @@ A small example of my own attempt to make such a shift might give you a sense of
 
 Although I am far from being able to make this shift at will, this is a small example of how it works: when we are able to identify a goal that is directed toward what we can give or create rather than what we can get, we are paradoxically more likely to satisfy our true needs for competence and relatedness, to receive the gift of feedback and criticism, and connect with others through our shared purpose. Making this shift from seeking self-esteem to pursuing goals that are larger than the self, that involve creating, building, and giving, rather than getting and having is not easy or painless; the academy, by rewarding stars, seems particularly designed to keep people engaged in the pursuit of self-esteem. Fortunately, SPSSI seems to disproportionately attract scholars who genuinely want to give and create something larger than themselves. Making this shift involves facing our ego-based fears of being worthless, being rejected, and being unsafe, yet pursuing our other-directed goals anyway. And it must truly be a gift, not a loan—given with the full understanding that we may get back nothing in return. But as Claire Nuer argued, this is where true connection and the possibility of real learning lie. And this is where we might be able to give up a momentary pleasure of achieving high self-esteem and to experience a much deeper satisfaction and joy that comes with learning and creating, giving, and connecting with others.
 
-:::hide
+<hide>
 ## References ^references
 
 Baumeister, R. F. (1998). The self. In D. T. Gilbert, S. T. Fiske, & G. Lindzey (Eds.), Handbook of social psychology (4th ed., Vol. 2, pp. 680–740). New York: McGraw-Hill.
@@ -275,6 +275,6 @@ Tice, D. M. (1991). Esteem protection or enhancement? Self-handicapping motives 
 White, R. W. (1959). Motivation reconsidered: The concept of competence. Psychological Review, 66, 297–333.
 
 Wolfe, C. T., & Crocker, J. (2002). What does the self want? A contingencies of self-worth perspective on motivation. In S. Spencer & Z. Kunda (Eds.), The Ontario Symposium: Goals and motivated cognition (pp. 147–170). Hillsdale, NJ: Erlbaum.
-:::
+</hide>
 
 [^note-author-note]: The research reported in this manuscript was supported by National Institute of Mental Health grants 1 R01 MH58869-01, and 1 K02 MH01747-01. I want to thank the many graduate students, postdocs, and colleagues who have collaborated with me in this work, including Alexandra Bouvrette, Riia Luhtanen, Lora Park, Sam Sommers, and Connie Wolfe, and the participants in my lab, who have shaped and refined this work. Thanks are also due to Susan Ashford, Alexandra Bouvrette, Shawna Lee, Debra Myerson, Lora Park, Alice Tybout, and Charles Behling for their helpful comments on earlier drafts of this manuscript, and to Claire Nuer and Learning as Leadership for inspiring my research on the costs of seeking self-esteem, and encouraging me to examine the costs of my own pursuit of self-esteem. Correspondence concerning this article should be addressed to Jennifer Crocker, Research Center for Group Dynamics, Institute for Social Research, 426 Thompson Street, Ann Arbor, Michigan 48106 [e-mail: jcrocker@umich.edu].

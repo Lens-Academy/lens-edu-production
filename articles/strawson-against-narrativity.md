@@ -245,7 +245,7 @@ University of Reading
 Reading RG6 6AA  
 email gstrawson@mac.com
 
-:::hide
+<hide>
 ## References ^references
 
 Baddeley, A. (1994). ‘The remembered self and the enacted self’, in The remembering self: construction and accuracy in the self-narrative, edited by U. Neisser & R. Fivush (Cambridge: Cambridge University Press).
@@ -320,7 +320,7 @@ Taylor, C. (1989). Sources of the Self (Cambridge: Cambridge University Press).
 Wagenaar, W. (1994). ‘Is memory self-serving?’, in The remembering self.
 
 Wilkes, K. (1998). ‘GNOTHE SEAUTON (Know Thyself )’, Journal of Consciousness Studies 5, pp. 153–65 reprinted in Models of the Self.
-:::
+</hide>
 
 [^note-stoics]: So do the Stoics, as far as I can see.
 [^cite-sartre-1938]: Sartre 1938.

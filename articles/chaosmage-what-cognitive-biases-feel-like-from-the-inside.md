@@ -93,6 +93,6 @@ What do you think about this? Should we communicate more concretely? If so, shou
 
 Would you like to correct these tables? Would you like to propose more analogous observations or other biases?
 
-:::hide
+<hide>
 Thanks to Simon, miniBill and others for helping with the draft of this post.
-:::
+</hide>

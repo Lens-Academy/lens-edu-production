@@ -200,7 +200,7 @@ We are not sure if all of these trends will unfold, nor if they will do so anyti
 
 The era of protocols for syndromes is over, and the collapse of that former vision gives CBT and evidence-based therapy more generally a chance to reconsider its future from the ground up. The agenda suggested by PBT is positive, possible, and progressive. We hope this article offers not just a snapshot of where we are today but also shines a beacon toward a powerful and useful place we can go.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 Dr. Hofmann receives financial support from the Alexander von Humboldt Foundation (as part of the Humboldt Prize), NIH/NCCIH (R01AT007257), NIH/NIMH (R01MH099021, U01MH108168), and the James S. McDonnell Foundation 21 st Century Science Initiative in Understanding Human Cognition – Special Initiative. He receives compensation for his work as an advisor from the Palo Alto Health Sciences and for his work as a Subject Matter Expert from John Wiley & Sons, Inc. and SilverCloud Health, Inc. He also receives royalties and payments for his editorial work from various publishers.
@@ -270,4 +270,4 @@ Dr. Hofmann receives financial support from the Alexander von Humboldt Foundatio
 -   .In: Wilson DS, Hayes SC, editors. _Evolution and contextual behavioral science: An integrated framework for understanding, predicting, and influencing human behavior_. Oakland, CA: Context Press/New Harbinger Publications; \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Evolution%20and%20contextual%20behavioral%20science%3A%20An%20integrated%20framework%20for%20understanding%2C%20predicting%2C%20and%20influencing%20human%20behavior&) \]
 -   .Wolitzky-Taylor KB, Arch JJ, Rosenfield D, Craske MG. Moderators and non-specific predictors of treatment outcome for anxiety disorders: A comparison of cognitive behavioral therapy to acceptance and commitment therapy. _Journal of Consulting and Clinical Psychology_. 2012. 80:786-799. doi: 10.1037/a0029418 \[[DOI](https://doi.org/10.1037/a0029418)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/22823858/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Journal%20of%20Consulting%20and%20Clinical%20Psychology&title=Moderators%20and%20non-specific%20predictors%20of%20treatment%20outcome%20for%20anxiety%20disorders%3A%20A%20comparison%20of%20cognitive%20behavioral%20therapy%20to%20acceptance%20and%20commitment%20therapy&author=Wolitzky-Taylor%20KB&author=Arch%20JJ&author=Rosenfield%20D&author=Craske%20MG&volume=80&publication_year=2012&pages=786-799&pmid=22823858&doi=10.1037/a0029418&) \]
 -   .In: Zettle RD, Hayes SC, Barnes-Holmes D, Biglan T, editors. _The Wiley handbook of Contextual Behavioral Science_. Chichester, UK: Wiley/Blackwell; 2016. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=The%20Wiley%20handbook%20of%20Contextual%20Behavioral%20Science&publication_year=2016&) \]
-:::
+</hide>

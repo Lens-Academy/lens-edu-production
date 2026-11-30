@@ -55,8 +55,8 @@ So, my complaint is not so much about these authors’ views but about a [Motte 
 
 In my view, the lack of an agreed-upon performance measure is an important fact about the nature of decision theory research. Nonetheless, I think that, e.g., MIRI is doing and has done very valuable work on decision theory. More generally I suspect that being wrong or imprecise about this issue (that is, about the lack of performance metrics in the decision theory of Newcomb-like problems) is probably not an obstacle to having good object-level ideas. (Similarly, while I’m not a moral realist, I think being a moral realist is not necessarily an obstacle to saying interesting things about morality.)
 
-:::hide
+<hide>
 ### Acknowledgement ^acknowledgement
 
 This post is largely inspired by conversations with Johannes Treutlein. I also thank Emery Cooper for helpful comments.
-:::
+</hide>

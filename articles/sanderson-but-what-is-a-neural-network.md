@@ -309,7 +309,7 @@ And how does it take on that challenge? How does this network learn the appropri
 
 Oh, but before you go, I do have one little asterisk to mention about the sigmoid function if that sounds interesting to you:
 
-:::callout {title="Bonus Note: The Problem With Sigmoids" tone="neutral" collapse="closed"}
+<callout title="Bonus Note: The Problem With Sigmoids" tone="neutral" collapse="closed">
 In the original video that this article is based on, I talked to Lisha Li, who did her PhD work on the theoretical side of deep learning. She was a representative from Amplify Partners, who sponsored the original video, and she stopped by to discuss the sigmoid function. Specifically, to mention that it has a major drawback.
 
 ![](https://storage.googleapis.com/3blue1brown-website-bucket/lessons/2017/neural-networks/sigmoid-old-school.jpg)
@@ -331,7 +331,7 @@ Earlier, I motivated the inclusion of the sigmoid by saying we want each neuron 
 You might wonder, then, why we need _any_ function wrapped around the matrix product. Forget sigmoid and ReLU, what about nothing at all? If the only thing we were doing was rescaling by weights and adding biases at each layer, then the result of propagating the information from the input layer to the output layer would be nothing more than a sequence of matrix multiplications (with some offsets along the way), which means the full function is _linear_. We won't go into the details here, but this would make the network dramatically less expressive. If you want to see a lovely visual explanation of what it means for data to be "linearly separable", and why having some non-linear step in a neural network is important, you may enjoy [this post](https://colah.github.io/posts/2014-03-NN-Manifolds-Topology/) by Chris Olah.
 
 But of course, we shouldn't get ahead of ourselves. We still need to discuss how the network learns from new data, which you can learn about in the following chapters.
-:::
+</callout>
 
 [^note-1]: Our focus in this series will be on just the neural network itself, which is arguably the most interesting part, but preparing data in this way is also very important for successful machine learning in the real world.
 
@@ -351,10 +351,10 @@ But of course, we shouldn't get ahead of ourselves. We still need to discuss how
 
     In fairness, this hardware often does more than just multiply matrices, but that's the main difference. And if you understand the above section, you understand why.
 
-:::hide
+<hide>
 ## Thanks
 
 Special thanks to those below for supporting this lesson.
 
 Desmos, Burt Humburg, CrypticSwarm, Juan Benet, Ali Yahya, William, Mayank M. Mehrotra, Lukas Biewald, Samantha D. Suplee, Yana Chernobilsky, Kaustuv DeBiswas, Kathryn Schmiedicke, Yu Jun, Dave Nicponski, Damion Kistler, Markus Persson, Yoni Nazarathy, Ed Kellett, Joseph John Cox, Luc Ritchie, Eric Chow, Mathias Jansson, Pedro Pérez Sánchez, David Clark, Michael Gardner, Harsev Singh, Mads Elvheim, Erik Sundell, Xueqi Li, David G. Stork, Tianyu Ge, Ted Suzman, Linh Tran, Andrew Busey, John Haley, Ankalagon, Eric Lavault, Boris Veselinovich, Julian Pulgarin, Jeff Linse, Cooper Jones, Ryan Dahl, Mark Govea, Robert Teed, Jason Hise, Meshal Alshammari, Bernd Sing, James Thornton, Mustafa Mahdi, Mathew Bramson, Jerry Ling, Vecht, Shimin Kuang, Rish Kundalia, Achille Brighton, Ripta Pasay, Psylence, Soufiane KHIAT, dim85, Chris, Gokcen Eraslan, Richard Barthel, EurghSireAwe, Ryan Cumings, Alex Samarin, Yixiu Zhao, James Park, John C. Vesey, Suraj Pratap, Sergii Iastremskyi, Tomohiro Furusawa, Sean Bibby, PatrickJMT, Kenneth Larsen, Steve Cohen, Guy rosen, Ankit Agarwal, James Golab, Chad Hurst, Valentin Mayer-Eichberger, Sidwill, Devin Scott, Hadrien Pierre, Dmitry Chepuryshkin, Kevin Norris, Jake Vartuli - Schonberg, Manuel Garcia, Florian Ragwitz, Nikolay Dubina, Mikko, Alvin Khaled, Brooks Ryba, Myles Buckley, Sven Ostertag, Marcelo Gómez, Mohannad Elhamod, Justin Helps, Chris Willis, Jim Lauridson, Jim Mussared, Gabriel Cunha, Loro Lukic, Lee Burnette, Alexander Juda, Andy Petsch, Otavio Good, V, Brendan Shah, Andrew Mcnab, Matt Parlmer, Dan Davison, aidan boneham, Henry Reich, Paul Constantine, Ben Granger
-:::
+</hide>

@@ -158,7 +158,7 @@ However, I’ve argued that if this incentive is absent (e.g., because the devel
 
 ---
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix A: Reasons why capabilities research might be bad when “burning the lead” ^appendix-a-reasons-why
 
 I proposed that it might be a good idea to do capabilities research to improve safety when “burning the lead”. I expect many people to react that this is heuristically a bad idea. This reaction is worth paying attention to. I expect a bunch of skepticism will come from not buying that AI developers will actually pay for increased safety rather than fooming close to as fast as possible. I am also skeptical about this. But if we focus on good futures, AI projects are moderately likely to intentionally hold back. Ideally, we’d robustly implement the mechanisms for incentivizing capabilities restraint _before_ trying to advance capabilities research on this basis.
@@ -195,7 +195,7 @@ Here is an incomplete list of considerations missing from my model:
     
 -   Research builds on other research, in ways that aren’t modeled by changing the shape of the Pareto frontier. For example, interpretability research could lead to future research progress on capabilities.
     
-:::
+</callout>
 
 [^note-1]: Note that this is a distinct definition from Pareto improvements. As we’ll see, it’s common for AI capabilities research to enable previously unattainable usefulness, at the cost of decreasing safety (often to previously unattainable lows).
 [^note-2]: There’s some modeling choice we have to make here about which options are on the current Pareto frontier versus require expanding the Pareto frontier, and it’s pretty subtle. For example, inference speedups make it so that developers can train their model with larger quantities of RL for cheaper. It would potentially require some entrepreneurship / further technological development to implement these speedups in the context of their RL pipeline, build up other necessary complementary capacity, and then figure out how to make use of it, which is why there’s some ambiguity about how to model it.

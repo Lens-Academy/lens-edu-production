@@ -373,7 +373,7 @@ Association Yangon, Myanmar. 18th October 1978
 
 [^note-comprehension-knowledge]: The preceding paragraphs refer to the ‘knowledge of comprehension’ *samasana-ṭāṇa*.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## **APPENDIX** ^appendix-2
 
 Below is a concise excerpted translation from the Pāḷi of the Mahāsatipaṭṭhāna Sutta accompanied by a commentary from the author, Mahāsī Sayādaw. This is offered as an expanded aid in this meditation technique, a reference to the source from which all Satipaṭṭhāna meditation arose, the words of the Buddha.
@@ -417,9 +417,9 @@ The rising and falling movement of the abdomen is therefore a proper object for 
 “Whatever is an internal element of motion, and whatever is an external element of motion, just these are the element of motion. By means of perfect intuitive wisdom it should be seen of this as it really is, thus: ‘This is not mine, this I am not, this is not my self’.
 
 Thus it will be seen that the contemplation of the rising and the falling movement of the abdomen is in accord with the above discourses and also with the Mahāsatipaṭṭhāna Sutta (Dhātumanasikārapabba — section on attention to the elements), Again, the wind element that causes the movement and pressure of the abdomen, comprised in the corporeality group, is the truth of suffering.
-:::
+</callout>
 
-:::hide
+<hide>
 ###### **Mahāsī Sāsana Yeiktha Meditation Centre, Yangon, Myanmar** ^mah-s-s-sana-2
 
 ### **Information for Foreign Meditators** ^information-for-foreign-meditators
@@ -456,4 +456,4 @@ Individual interviews with the meditation teacher are scheduled at regular inter
 In this way each meditator will receive personal attention and guidance throughout the entire course of meditation and will have the opportunity of gaining personal knowledge and experience of Satipattana Vipassanā Meditation through all stages of progressive vipassanā insight.
 
 **N.B.** All instruction and discourses for foreign meditators will be through the medium of English which the prospective meditator should have at least at working knowledge.
-:::
+</hide>

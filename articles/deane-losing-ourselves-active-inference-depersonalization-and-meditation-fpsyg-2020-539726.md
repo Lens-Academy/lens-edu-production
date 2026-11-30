@@ -236,7 +236,7 @@ The authors declare that the research was conducted in the absence of any commer
 
 ## References ^references
 
-:::hide
+<hide>
 
 -   1
     
@@ -1092,7 +1092,7 @@ The authors declare that the research was conducted in the absence of any commer
     
     -   [Google Scholar](http://scholar.google.com/scholar_lookup?author=D.%2BM..%2BWolpert&author=J.%2BR..%2BFlanagan&publication_year=2001&title=Motor%2Bprediction.&journal=Curr.+Biol.&volume=11&pages=R729-R732)
 
-:::
+</hide>
 
 [^note-1]: See for a recent phenomenological account of depersonalization and meditative insight.
 [^note-2]: For an excellent account of the neuroscience supporting the role of affect (including valence and arousal) in simultaneously tracking the relationship between the organism and the environment, and preparing the organism to make improvements to that relationship, see Lisa Feldman-Barrett’s work (2017).

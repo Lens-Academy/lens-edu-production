@@ -405,7 +405,7 @@ Yousif Almulla, John E. Ball, Daniel Blank, Steve Byrnes, Ryan Carey, Michael De
 -   Wang et al. \[2007\] Tao Wang, Michael Bowling, and Dale Schuurmans. Dual representations for dynamic programming and reinforcement learning. In _International Symposium on Approximate Dynamic Programming and Reinforcement Learning_, pages 44–51. IEEE, 2007.
 -   Wang et al. \[2008\] Tao Wang, Michael Bowling, Dale Schuurmans, and Daniel J Lizotte. Stable dual dynamic programming. In _Advances in Neural Information Processing Systems_, pages 1569–1576, 2008.
 
-:::callout {title="Appendix A" collapse="closed"}
+<callout title="Appendix A" collapse="closed">
 
 ## Appendix A Comparing Power with information-theoretic empowerment ^appendix-a-comparing-power
 
@@ -423,9 +423,9 @@ Power returns intuitive answers in these situations. $\lim_{\gamma\to 1}\text{{P
 
 Empowerment can be adjusted to account for these cases, perhaps by considering the channel capacity between the agent’s actions and the state trajectories induced by stationary policies. However, since Power is formulated in terms of optimal value, we believe that Power is better suited for mdps than information-theoretic empowerment is.
 
-:::
+</callout>
 
-:::callout {title="Appendix B" collapse="closed"}
+<callout title="Appendix B" collapse="closed">
 
 ## Appendix B Seeking Power can be a detour ^appendix-b-seeking-power
 
@@ -477,9 +477,9 @@ Consider the environment of fig. 10. Since $\text{{RSD}}_{\text{nd}}\left(s_{3}\
 
 If $\mathbb{P}_{\mathcal{D}_{\text{any}}}\left({\color{#4073BF}s_{1}},\texttt{N},1\right)\geq_{\text{{most}}\text{: }\mathfrak{D}_{\text{any}}}\mathbb{P}_{\mathcal{D}_{\text{any}}}\left({\color{#4073BF}s_{1}},\texttt{NE},1\right)$, then [[#^lemma-b-3-geq|Lemma B.3]] shows that $\mathbb{P}_{\mathcal{D}_{X\text{-}\text{iid}}}\left({\color{#4073BF}s_{1}},\texttt{N},1\right)\geq\mathbb{P}_{\mathcal{D}_{X\text{-}\text{iid}}}\left({\color{#4073BF}s_{1}},\texttt{NE},1\right)$ for all $\mathcal{D}_{X\text{-}\text{iid}}$. But the proof of [[#^proposition-b-1-greater|Proposition B.1]] showed that $\mathbb{P}_{\mathcal{D}_{X_{u}\text{-}\text{iid}}}\left({\color{#4073BF}s_{1}},\texttt{N},1\right)<\mathbb{P}_{\mathcal{D}_{X_{u}\text{-}\text{iid}}}\left({\color{#4073BF}s_{1}},\texttt{NE},1\right)$ for $X_{u}\coloneqq\text{unif}(0,1)$. Therefore, it cannot be true that $\mathbb{P}_{\mathcal{D}_{\text{any}}}\left({\color{#4073BF}s_{1}},\texttt{N},1\right)\geq_{\text{{most}}\text{: }\mathfrak{D}_{\text{any}}}\mathbb{P}_{\mathcal{D}_{\text{any}}}\left({\color{#4073BF}s_{1}},\texttt{NE},1\right)$. ∎
 
-:::
+</callout>
 
-:::callout {title="Appendix C" collapse="closed"}
+<callout title="Appendix C" collapse="closed">
 
 ## Appendix C Sub-optimal Power ^appendix-c-sub-optimal-power
 
@@ -522,9 +522,9 @@ $\text{{Power}}^{\text{pol}}_{\mathcal{D}_{\text{bound}}}\left({\color{#4073BF}s
 
 As the agent learns more about the environment and improves pol, the agent’s $\text{{Power}}^{\text{pol}}_{\mathcal{D}_{\text{bound}}}$ increases. The agent seeks $\text{{Power}}^{\text{pol}_{2}}_{\mathcal{D}_{\text{bound}}}$ by navigating to $s_{\ell}$ instead of $s_{r}$, but seeks more $\text{{Power}}_{\mathcal{D}_{\text{bound}}}$ by navigating to $s_{r}$ instead of $s_{\ell}$. Intuitively, bounded agents gain power by improving pol and by formally seeking $\text{{Power}}^{\text{pol}}_{\mathcal{D}_{\text{bound}}}$ within the environment.
 
-:::
+</callout>
 
-:::callout {title="Appendix D" collapse="closed"}
+<callout title="Appendix D" collapse="closed">
 
 ## Appendix D Lists of results ^appendix-d-lists-of
 
@@ -548,9 +548,9 @@ _How to transfer optimal policy sets across discount rates._ Suppose reward func
 
 While Regan and Boutilier \[2010\] consider a visit distribution function $\mathbf{f}\in\mathcal{F}(s)$ to be non-dominated if it is optimal for some reward function in a set $\mathcal{R}_{\text{}}\subseteq\mathbb{R}^{\left|\mathcal{S}\right|}$, our stricter [[#^definition-3-6-non-domination|definition 3.6]] considers $\mathbf{f}$ to be non-dominated when $\exists\mathbf{r}\in\mathbb{R}^{\left|\mathcal{S}\right|},\gamma\in(0,1)\mathrel{\mathop{\ordinarycolon}}\mathbf{f}(\gamma)^{\top}\mathbf{r}>\max_{\mathbf{f}^{\prime}\in\mathcal{F}(s)\setminus\left\{\mathbf{f}\right\}}\mathbf{f}^{\prime}(\gamma)^{\top}\mathbf{r}$.
 
-:::
+</callout>
 
-:::callout {title="Appendix E" collapse="closed"}
+<callout title="Appendix E" collapse="closed">
 
 ## Appendix E Theoretical results ^appendix-e-theoretical-results
 
@@ -1763,7 +1763,7 @@ Suppose $\mathbf{e}_{s_{x}},\mathbf{e}_{s^{\prime}}\in\text{{RSD}}\left(s\right)
 
 Suppose there exists another $\mathbf{e}_{s^{\prime\prime}}\in\text{{RSD}}\left(s\right)$. By [[#^lemma-e-51-when|Lemma E.51]], $\mathbf{e}_{s^{\prime\prime}}\in\text{{RSD}}_{\text{nd}}\left(s\right)$. Furthermore, since $s^{\prime\prime}\not\in\left\{s^{\prime},s_{x}\right\}$ , $\mathbf{e}_{s^{\prime\prime}}\in\left(\text{{RSD}}\left(s\right)\setminus\left\{\mathbf{e}_{s_{x}}\right\}\right)\setminus\left\{\mathbf{e}_{s^{\prime}}\right\}=D\setminus\phi\cdot D^{\prime}$. Therefore, $\mathbf{e}_{s^{\prime\prime}}\in\text{{RSD}}_{\text{nd}}\left(s\right)\cap\left(D\setminus\phi\cdot D^{\prime}\right)$. Then apply the second condition of [[#^theorem-6-13-average-optimal|Theorem 6.13]] to conclude that $\mathbb{P}_{\mathcal{D}_{\text{any}}}\left(\{\mathbf{e}_{s_{x}}\},\text{average}\right)\not\geq_{\text{{most}}\text{: }\mathfrak{D}_{\text{bound}}}\mathbb{P}_{\mathcal{D}_{\text{any}}}\left(\text{{RSD}}\left(s\right)\setminus\{\mathbf{e}_{s_{x}}\},\text{average}\right)$. ∎
 
-:::
+</callout>
 
 [^note-1]: This paper assumes that reward functions reasonably describe a trained agent’s goals. Sometimes this is roughly true (_e_._g_., chess with a sparse victory reward signal) and sometimes it is not true. Turner \[2022\] argues that capable rl algorithms do not necessarily train policy networks which are best understood as optimizing the reward function itself. Rather, they point out that—especially in policy gradient approaches—reward provides gradients to the network and thereby modifies the network’s generalization properties, but doesn’t ensure the agent generalizes to “robustly optimizing reward” off of the training distribution.
 [^note-2]: $\mathcal{D}_{\text{bound}}$’s bounded support ensures that $\mathbb{E}_{R\sim\mathcal{D}_{\text{bound}}}\left[V^{*}_{R}\left(s,\gamma\right)\right]$ is well-defined.

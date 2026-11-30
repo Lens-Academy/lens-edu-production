@@ -167,7 +167,7 @@ The investigation of the dynamics and nature of conscious experience, particular
 
 Mental representations of the self that synthesize information from sensory, affective and/or cognitive domains. Constructive styles of meditation often involve developing and/or strengthening adaptive self-schema.
 
-:::hide
+<hide>
 ## Citations ^citations
 
 -   1.Diener E, _et al_. Subjective well-being: Three decades of progress.. _Psychol. Bull_. 1999. 125:276-302. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Psychol.%20Bull&title=Subjective%20well-being%3A%20Three%20decades%20of%20progress.&author=Diener%20E&volume=125&publication_year=1999&pages=276-302&) \]
@@ -297,4 +297,4 @@ Mental representations of the self that synthesize information from sensory, aff
 -   125.Buddhaghosa B. _The path of purification: Visuddhimagga_. Buddhist Publication Society; 1991. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=The%20path%20of%20purification%3A%20Visuddhimagga&author=Buddhaghosa%20B&publication_year=1991&) \]
 -   126.Roberts PA. _Mahamudra and Related Instructions: Core teachings of the Kagyu Schools_. Wisdom Publications; 2011. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Mahamudra%20and%20Related%20Instructions%3A%20Core%20teachings%20of%20the%20Kagyu%20Schools&author=Roberts%20PA&publication_year=2011&) \]
 
-:::
+</hide>
