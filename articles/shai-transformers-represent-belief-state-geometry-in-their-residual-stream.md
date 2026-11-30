@@ -229,7 +229,7 @@ Our work takes a significant step towards concretizing the understanding of the 
 -   \[32\] Ilya Sutskever. Building AGI, alignment, future models, spies, Microsoft, Taiwan, & enlightenment. Podcast on Dwarkesh Patel Podcast, March 2023. URL [https://www.youtube.com/watch?v=YEUclZdj\_Sc](https://www.youtube.com/watch?v=YEUclZdj_Sc). Accessed: 2024-05-22.
 -   \[33\] D. R. Upper. _Theory and Algorithms for Hidden Markov Models and Generalized Hidden Markov Models_. PhD thesis, University of California, Berkeley, 1997. Published by University Microfilms Intl, Ann Arbor, Michigan.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix A Appendix / supplemental material ^appendix-a-appendix-supplemental
 
 ### A.1 Supplemental Figures ^a-1-supplemental-figures
@@ -351,7 +351,7 @@ The models were trained using legacy code found in the following scripts:
 
 These instructions should ensure that the environment is correctly set up and that the figures can be reproduced as described in the paper.
 
-:::
+</callout>
 
 [^note-1]: For arbitrarily large, possibly non-ergodic HMMs with arbitrary initial distribution over the latent states, this does not limit the sophistication of training data.
 

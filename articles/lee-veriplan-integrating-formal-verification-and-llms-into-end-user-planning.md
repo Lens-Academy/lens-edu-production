@@ -414,7 +414,7 @@ Finally, our sample size is limited to 12 participants. Larger scale studies can
 
 This paper introduces VeriPlan, a system that integrates formal verification techniques with LLMs to enhance their reliability and usability for end-user planning tasks. Our evaluation shows that the core features of VeriPlan—the rule translator, flexibility sliders, and model checker—improved users’ perceptions of performance, usability, satisfaction, and reliability in LLM outputs. These findings emphasize the value of incorporating formal verification methods in LLMs for everyday users, providing rigidity and deterministic boundaries to mitigate the probabilistic nature of LLMs, making them more reliable for planning tasks. The integration of user-controlled flexibility in verification further enhanced creativity in plan generation and aligned outputs with personal preferences and evolving contexts. Finally, our results underscore the importance of user control in the model-checking process, which significantly improves the reliability and usability of LLM outputs. Based on these insights, VeriPlan offers valuable implications for LLMs as end-user planning tools, highlighting the need for verification methods and user control features to ensure reliability, user-centered adaptability, and alignment with complex real-world needs.
 
-:::hide
+<hide>
 ###### Acknowledgements. ^acknowledgements
 
 We thank the reviewers for their helpful comments. This work was supported by the National Science Foundation awards 1925043 and 2152163. This research was also partially supported by the U.S. Naval Research Laboratory (NRL) and an NRC Postdoctoral Research Associateship awarded to DP at NRL. The views and conclusions contained herein are those of the authors and should not be interpreted as necessarily representing the official policies, either expressed or implied, of the U.S. Navy.
@@ -549,7 +549,7 @@ We thank the reviewers for their helpful comments. This work was supported by th
 -   Zhao et al. (2023) Wayne Xin Zhao, Kun Zhou, Junyi Li, Tianyi Tang, Xiaolei Wang, Yupeng Hou, Yingqian Min, Beichen Zhang, Junjie Zhang, Zican Dong, et al. 2023. A survey of large language models. _arXiv preprint arXiv:2303.18223_ (2023).
 -   Zheng et al. (2024) Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao Zhuang, Zi Lin, Zhuohan Li, Dacheng Li, Eric Xing, et al. 2024. Judging llm-as-a-judge with mt-bench and chatbot arena. _Advances in Neural Information Processing Systems_ 36 (2024).
 
-:::
+</hide>
 
 [^note-1]: The supplementary materials can be found at [https://osf.io/va6d5/?view\_only=8d74c81f765746908420e63479f6f36d](https://osf.io/va6d5/?view_only=8d74c81f765746908420e63479f6f36d)
 [^note-2]: The supplementary materials can be found at [https://osf.io/va6d5/?view\_only=8d74c81f765746908420e63479f6f36d](https://osf.io/va6d5/?view_only=8d74c81f765746908420e63479f6f36d)

@@ -124,11 +124,11 @@ Partly, because connecting the dots felt too important to leave unsaid. But more
 
 Nothing here is set in stone. AI can expand human capability, but only if we are deliberate about how we use it. What we need to figure out is how to realise those benefits while preserving the human judgement and agency to remain meaningfully in control.
 
-:::hide
+<hide>
 **References**
 
 Kulveit, J., Douglas, R., Ammann, N., Turan, D., Krueger, D., & Duvenaud, D. (2025). ‘Systemic Existential Risks from Incremental AI Development’. arXiv:2501.16946
-:::
+</hide>
 
 [^note-cognitive-dependency]: _\*These measures formed part of a four-item scale showing acceptable internal consistency (Cronbach’s alpha = 0.79). ‘Cognitive dependency’ is used as an interpretative label for the observed pattern. Related concepts in cognitive science and human-AI interaction research include cognitive offloading and automation bias._
 

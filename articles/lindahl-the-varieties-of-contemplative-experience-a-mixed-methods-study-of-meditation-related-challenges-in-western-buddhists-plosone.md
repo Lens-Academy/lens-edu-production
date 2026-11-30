@@ -403,7 +403,7 @@ Finally, the study also aims to provide resources and practical methods to facil
 - [S4 File.](https://doi.org/10.1371/journal.pone.0176239.s004) Phenomenology codebook. (PDF)
 - [S5 File.](https://doi.org/10.1371/journal.pone.0176239.s005) Influencing factors codebook. (PDF)
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 We would like to thank the Clinical and Affective Neuroscience Laboratory at Brown University.
@@ -418,7 +418,7 @@ We would like to thank the Clinical and Affective Neuroscience Laboratory at Bro
 6.  **Methodology:** WB JL RR.
 7.  **Writing – original draft:** WB JL DC NF RR.
 8.  **Writing – review & editing:** WB JL DC NF RR.
-:::
+</hide>
 
 [^cite-1]: Lindahl JR. Why right mindfulness might not be right for mindfulness. Mindfulness. 2015;6:57–62.
 [^cite-2]: Goyal M, Singh S, Sibinga EM, Gould NF, Rowland-Seymour A, Sharma R, et al. Meditation programs for psychological stress and well-being: a systematic review and meta-analysis. JAMA internal medicine. 2014;174(3):357–68. PubMed Central PMCID: PMC4142584. pmid:24395196 [doi:10.1001/jamainternmed.2013.13018](https://doi.org/10.1001/jamainternmed.2013.13018)

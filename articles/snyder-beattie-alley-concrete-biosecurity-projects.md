@@ -89,9 +89,9 @@ Despite how promising and scalable we think some biosecurity interventions are, 
 
 Again, please fill in [this coordination form](https://docs.google.com/forms/d/e/1FAIpQLSc5Lao8hdqFU49ojhPW7TiM5aCTAJ0H1_qBzINAonHTyS951w/viewform?usp=sf_link) to stay informed of developments and opportunities.
 
-:::hide
+<hide>
 *We thank Chris Bakerlee, Jamie Balsillie, Kevin Esvelt, Kyle Fish, Cate Hall, Holden Karnofsky, Grigory Khimulya, Mike Levine, and Carl Shulman for feedback on this post.*
-:::
+</hide>
 
 [^note-snyder-1]: E.g. if biorisk was 1% in the next century, each of these interventions would cut the absolute risk of catastrophe by at least 0.01%
 

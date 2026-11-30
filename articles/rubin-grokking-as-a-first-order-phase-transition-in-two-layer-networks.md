@@ -254,7 +254,7 @@ In this work, we studied two different models exhibiting forms of Grokking and r
 
 As our results utilize a rather general formalism Seroussi et al. (2023), we believe they generalize to deep networks and varying architecture. As such, they invite further examination of feature learning in the wild from the prism of the latent kernel adaptation . Such efforts may provide, for instance, potential measures of when a model is close to Grokking by tracking outliers in the weight or pre-activation distributions along dominant kernel eigenvectors. As latent kernels essentially provide a spectral decomposition of neuron variance, they may help place empirical observations on neuron sensitivity and interpretability Zeiler & Fergus (2014) on firmer analytical grounds. Finally, they suggest novel ways of pruning and regulating networks by removing low-lying latent kernel eigenvalues from internal representations.
 
-:::hide
+<hide>
 ## References ^references
 
 -   Ariosto et al. (2022) S Ariosto, R Pacelli, M Pastore, F Ginelli, M Gherardi, and P Rotondo. Statistical mechanics of deep learning beyond the infinite-width limit. _arXiv preprint arXiv:2209.04882_, 2022.
@@ -296,9 +296,9 @@ As our results utilize a rather general formalism Seroussi et al. (2023), we be
 -   Williams (1996) Christopher Williams. Computing with infinite networks. _Advances in neural information processing systems_, 9, 1996.
 -   You et al. (2014) Zhao You, Xiaorui Wang, and Bo Xu. Exploring one pass learning for deep neural network training with averaged stochastic gradient descent. In _2014 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)_, pp. 6854–6858, 2014. doi: 10.1109/ICASSP.2014.6854928.
 -   Zeiler & Fergus (2014) Matthew D. Zeiler and Rob Fergus. Visualizing and understanding convolutional networks. In David Fleet, Tomas Pajdla, Bernt Schiele, and Tinne Tuytelaars (eds.), _Computer Vision – ECCV 2014_, pp. 818–833, Cham, 2014. Springer International Publishing. ISBN 978-3-319-10590-1.
-:::
+</hide>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Supplementary Material ^supplementary-material
 
 ## Appendix A Teacher-student model ^appendix-a-teacher-student-model
@@ -748,4 +748,4 @@ Figure 6: **Learnability of target components.** Here we track the output projec
 Both figures represent different ways in which there is delayed generalization. In Fig. 5, we observe the delayed generalization associated with Grokking in Nanda et al. (2023), where after an extended period of no change to the test loss or even a slight increase, a sharp drop appears. Another measure of generalization is improving how well the test and train compare in terms of learning output components. In Fig. 6, a delayed generalization is observed in the sense that the narrower networks (ie after the phase transition), continue learning the cubic component of the target for the test data, whereas the learning of the train data saturates and slows down.
 
 In conclusion, we have demonstrated that feature learning phase transitions discussed in the main text are accompanied by delayed generalization associated with Grokking. The above result, together with the known Grokking behavior of the second model Gromov (2023), supports our conjecture that first-order phase transitions are a potential underlying mechanism of Grokking. We note that our formalism naturally extends to the finite size dataset regime by applying Cohen et al. (2021) to augment the EK results as also used in Refs. Naveh & Ringel (2021); Seroussi et al. (2023) in the context of kernel adaptation. Our focus on the EK limit in the analytical analysis was mainly for simplicity.
-:::
+</callout>

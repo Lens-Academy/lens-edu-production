@@ -657,7 +657,7 @@ In addition to developing these capability evaluations, the AI safety community 
 
 This paper presented a framework for adapting control evaluations and measures to evolving AI capabilities, illustrating how AI developers can construct proportional safety cases as capabilities advance. Rather than treating AI control as a distant theoretical concern, we have shown that many components of future AI control are already deployed today as minimum viable products that can be systematically scaled up. The capability trajectory we outlined demonstrates why AI developers can adopt an iterative approach to control measures. While we’ve highlighted fundamental difficulties of designing control evaluation for superintelligent agents, our framework suggests a roadmap for the near-to-medium term. By implementing capability-appropriate control measures and establishing clear if-then commitments for future capability thresholds, AI developers can help ensure that control measures keep pace with AI progress, creating a foundation for responsible development that can adapt as capabilities continue to advance.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 The paper has benefited from comments made by Bowen Baker, Alec Banks, Robin Bloomfield, Marie Buhl, James Burn, Nate Burnikell, Stephen Casper, Alan Chan, Josh Clymer, Alan Cooney, Xander Davies, Nicola Ding, Owain Evans, Ryan Greenblatt, Charlie Griffin, Benjamin Hilton, Ture Hinrichsen, Rogan Inglis, Will Kirby, Robert Kirk, Ian Kivlichan, Daniel Kokotajlo, Victoria Krakovna, David Lindner, Ollie Matthews, Vlad Mikulik, Jacob Pfau, Mary Phuong, Martín Soto, Mojmir Stehlik, Tyler Tracy, Anna Wang, Jasmine Wang, Tony Wang, and Joseph Yudelson.
@@ -705,4 +705,4 @@ The paper has benefited from comments made by Bowen Baker, Alec Banks, Robin Blo
 -   Wijk et al. (2024) Hjalmar Wijk, Tao Lin, Joel Becker, Sami Jawhar, Neev Parikh, Thomas Broadley, Lawrence Chan, Michael Chen, Josh Clymer, Jai Dhyani, Elena Ericheva, Katharyn Garcia, Brian Goodrich, Nikola Jurkovic, Megan Kinniment, Aron Lajko, Seraphina Nix, Lucas Sato, William Saunders, Maksym Taran, Ben West, and Elizabeth Barnes. RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts. 2024\. URL [https://arxiv.org/abs/2411.15114](https://arxiv.org/abs/2411.15114).
 -   Wu et al. (2021) Jeff Wu, Long Ouyang, Daniel M. Ziegler, Nisan Stiennon, Ryan Lowe, Jan Leike, and Paul Christiano. Recursively summarizing books with human feedback. _arXiv preprint arXiv:2109.10862_, 2021. URL [https://arxiv.org/abs/2109.10862](https://arxiv.org/abs/2109.10862).
 
-:::
+</hide>

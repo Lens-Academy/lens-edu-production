@@ -111,7 +111,7 @@ We greatly value your feedback and suggestions, particularly at this early stage
 
 *LEEP was incubated under* *[Charity Entrepreneurship](http://www.charityentrepreneurship.com/), an effective altruism organization, which provided our initial funding with a $60,000 seed grant. Our current team members are co-founders Jack Rafferty and Lucia Coulter.*
 
-:::collapse
+<hide>
 ## References
 
 1. UNEP 2019: [Update on the global status of legal limits on lead in paint. September 2019](https://www.unenvironment.org/resources/report/2019-update-global-status-legal-limits-lead-paint)
@@ -127,6 +127,6 @@ We greatly value your feedback and suggestions, particularly at this early stage
 11. Charity Entrepreneurship 2020: [Lead Paint Regulation](https://www.charityentrepreneurship.com/uploads/1/0/7/2/10726656/leadpaintregulation.pdf)
 12. Baumgartner et al. 2009: Lobbying and Policy Change: Who wins, who loses, and why?
 
-:::
+</hide>
 
 {>>TODO: Licensed content<<}

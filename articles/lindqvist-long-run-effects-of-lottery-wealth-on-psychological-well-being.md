@@ -348,7 +348,7 @@ We find that our annuity-rescaled treatment-effects on *Overall LS* and *Financi
 
 We conclude by emphasizing three of our study's limitations. A first is that in the spirited debate about the "Easterlin hypothesis" (e.g. Easterlin, 1974; Easterlin, 1995; Clark *et al.*, 2008; Stevenson and Wolfers, 2008; Sacks *et al.*, 2012) a key question is whether absolute or relative economic conditions are more important determinants of well-being (see also Luttmer, 2005). Since a lottery prize causes both relative and absolute wealth to increase, it is not clear that our results are relevant for resolving the controversy. Second, even though the demographic characteristics of individuals in our *Respondents Sample* are overall similar to a representative sample of Swedish adults, lottery players may differ along unobserved dimensions in ways that limit the generalizability of our findings, especially in settings outside Sweden or very narrowly defined subsamples. Finally, previous research has found that financial distress (e.g., Berlin and Kaunitz, 2015; Dobbie and Song, 2015) and negative wealth shocks (e.g. McInerney *et al.*, 2013) can have substantial adverse effects on well-being. Since all lottery prizes induce positive changes in wealth, our data do not allow us to explore the intriguing possibility that the effects of negative and positive wealth shocks are asymmetric.
 
-:::hide
+<hide>
 
 *Acknowledgments.* All authors contributed equally to this work. We thank Agneta Berge, Ed Kong, Chanwook Lee, Tuan Nguyen, and Becky Royer for excellent research assistance. We thank seminar participants at Advances with Field Experiments 2018, Columbia, CReAM Workshop on Topics in Labour Economics, Essex, IFN, HECER, HKUST, LSE, Michigan, NIPE (Braga), OsloMet, SMU, SOFI, Stanford, Sussex, Uppsala, Vienna and Princeton for comments. Daniel Benjamin, Fredrik Bergdahl, Martin Berlin, Samantha Cherney, Bruno Frey, David Laibson, Erik Mohlin, Abhijeet Singh, and Lise Vesterlund provided especially helpful feedback at various stages of the project. The study was supported by the Swedish Research Council (B0213903), the Hedelius Wallander Foundation (P2011:0032:1), and Riksbanksens Jubileumsfond (P15-0615:1). The collection and analysis of the survey data was approved by the Regional Ethical Review Board in Stockholm on 7 April 2016 (2016/524-31/5).
 
@@ -418,7 +418,7 @@ Supplementary data are available at *Review of Economic Studies* online.
 - YOUNG, A. (2018), "Channeling Fisher: Randomization Tests and the Statistical Insignificance of Seemingly Significant Experimental Results", *The Quarterly Journal of Economics*, **134**, 557–598.
 - ZEGER, S. L. and LIANG, K.-Y. (1986), "Longitudinal Data Analysis for Discrete and Continuous Outcomes", *Biometrics*, **42**, 121–130.
 
-:::
+</hide>
 
 [^note-low-income-countries]: Most studies in low- and middle-income countries also find positive effects of wealth or income on well-being. For example, unconditional cash grants have been shown to improve short-run subjective well-being in Kenya (Haushofer and Shapiro, 2016) and Malawi (Baird *et al.*, 2013), though not in Ecuador (Paxson and Schady, 2010).
 

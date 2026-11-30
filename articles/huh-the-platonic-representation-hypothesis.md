@@ -158,9 +158,9 @@ Figure 6: The Multitask Scaling Hypothesis: Models trained with an increasing nu
 
 Each training datapoint and objective (task) places an additional constraint on the model. As data and tasks scale, the volume of representations that satisfy these constraints must proportionately grow smaller, as visualized in Figure [6](#S3.F6 "Figure 6 ‣ 3 Why are representations converging? ‣ The Platonic Representation Hypothesis") and stated below:
 
-:::callout {title="The Multitask Scaling Hypothesis" tone="blue"}
+<callout title="The Multitask Scaling Hypothesis" tone="blue">
  There are fewer representations that are competent for $N$ tasks than there are for $M<N$ tasks. As we train more general models that solve more tasks at once, we should expect fewer possible solutions.
-:::
+</callout>
 
 This has been previously termed as the Contravariance principle by [Cao & Yamins (2024)](#bib.bib16), which states that the set of solutions to an easy goal is large, while the set of solutions to a challenging goal is comparatively smaller. Moreover, we argue that this narrower solution set also generalizes better. As data scales, models that optimize the empirical risk $\mathbb{E}_{x\sim\hat{\mathcal{D}}}[\mathcal{L}(f,x)]$ also improve on the population risk $\mathbb{E}_{x\sim\mathcal{D}}[\mathcal{L}(f,x)]$, and become better at capturing statistical structures of the true data generating process ($\mathsf{reality}$).
 
@@ -172,17 +172,17 @@ In addition to data-scaling, many modern representation learning objectives   
 
 Suppose there is a globally optimal representation for standard learning objectives. Then, under sufficient data, scaling a model (i.e., using larger function classes $\mathcal{F}$ ), as well as improved optimization , should be more effective at finding better approximations to this optimum, as illustrated in [Figure 5](#S3.F5 "In 3 Why are representations converging? ‣ The Platonic Representation Hypothesis"). With the same training objective, larger models, even of different architectures, will thus tend to converge toward this optimum. When different training objectives share similar minimizers, larger models are better at finding these minimizers, and will train to similar solutions over the training tasks. We summarize this hypothesis as follows:
 
-:::callout {title="The Capacity Hypothesis" tone="blue"}
+<callout title="The Capacity Hypothesis" tone="blue">
  Bigger models are more likely to converge to a shared representation than smaller models.
-:::
+</callout>
 
 ### 3.3 Convergence via Simplicity Bias ^3-3-convergence-via
 
 Arriving at the same mapping on the training data does not prohibit the models from developing distinct internal representations. It is not unreasonable to posit that the representations used to detect a dog in a 1M parameter model could be quite different than that used by a 1B parameter model. What would stop a billion-parameter (and counting) model from learning an overly complicated and distinct representation? One key factor might be simplicity bias:
 
-:::callout {title="The Simplicity Bias Hypothesis" tone="blue"}
+<callout title="The Simplicity Bias Hypothesis" tone="blue">
  Deep networks are biased toward finding simple fits to the data, and the bigger the model, the stronger the bias. Therefore, as models get bigger, we should expect convergence to a smaller solution space.
-:::
+</callout>
 
 Such simplicity bias could be coming from explicit regularization $\mathcal{R}(f)$ commonly used in deep learning (e.g., weight decay and dropout). However, even in the absence of external influences, deep networks naturally adhere to Occam’s razor, implicitly favoring simple solutions that fit the data ([Solomonoff, 1964](#bib.bib113); [Gunasekar et al., 2018](#bib.bib39); [Arora et al., 2019a](#bib.bib5); [Valle-Perez et al., 2019](#bib.bib130); [Huh et al., 2023](#bib.bib49); [Dingle et al., 2018](#bib.bib25); [Goldblum et al., 2023](#bib.bib35)). Figure [7](#S3.F7 "Figure 7 ‣ 3.3 Convergence via Simplicity Bias ‣ 3 Why are representations converging? ‣ The Platonic Representation Hypothesis") visualizes how simplicity bias can drive convergence.
 

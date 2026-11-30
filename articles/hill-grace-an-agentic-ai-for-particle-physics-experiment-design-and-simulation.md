@@ -570,7 +570,7 @@ This material is also based upon work supported by the NSF Graduate Research Fel
 [^cite-irving-2018]: G. Irving, P. Christiano, and D. Amodei (2018) AI safety via debate. arXiv preprint arXiv:1805.00899.
 [^cite-du-2024]: Y. Du et al. (2024) Improving Factuality and Reasoning in Language Models through Multiagent Debate. In Proceedings of the 41st International Conference on Machine Learning (ICML).
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix A DarkSide-50 Simulation Outputs ^appendix-a-darkside-50-simulation
 
 This appendix presents the detailed simulation outputs from the DarkSide-50 detector optimization study described in Section 3.2. The figures below document baseline detector performance characteristics, nuclear recoil discrimination capability, spatial response uniformity, position reconstruction analysis, and optimization results.
@@ -621,9 +621,9 @@ The PMT count and coverage both increase by 33% (normalized value 1.33), as expe
 
 Figure 7: Normalized performance comparison between baseline (75 PMT) and optimized (100 PMT) detector configurations. The 33% increase in PMT count and coverage yields disproportionately larger improvements in light yield (3.05$\times$) and detection efficiency (2.02$\times$), indicating that the baseline configuration was photosensor-coverage-limited.
 
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix B Muon Spectrometer Simulation Outputs ^appendix-b-muon-spectrometer
 
 This appendix presents the detailed simulation outputs from the muon spectrometer design study described in Section 3.1.3. The figures below document energy deposition profiles, configuration performance comparisons, and the fundamental trade-off between muon detection precision and pion rejection capability.
@@ -704,4 +704,4 @@ Table 6: Summary of muon spectrometer performance metrics across three configura
 | Pion rejection factor | $1.72\pm 0.17$ | $4.06\pm 0.41$ | $12.75\pm 1.28$ |
 | Pion resolution (average) | 0.0434 | 1.9336 | 0.1763 |
 
-:::
+</callout>

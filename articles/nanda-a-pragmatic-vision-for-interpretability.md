@@ -479,7 +479,7 @@ Our thanks to the many people who gave feedback on drafts, and substantially imp
 
 We've gradually formed these thoughts over years, informed by conversations with many people. We are particularly grateful to Rohin Shah for many long discussions over the years, and for being right about many of these points well before we were. Special thanks to the many who articulated these points before we did and influenced our thinking: Buck Shlegeris, Sam Marks, Stephen Casper, Ryan Greenblatt, Jack Lindsey, Been Kim, Jacob Steinhardt, Lawrence Chan, Chris Potts and likely many others.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 
 ## Appendix: Common Objections ^appendix-common-objections
 
@@ -562,7 +562,7 @@ We've also been pleasantly surprised by black-box methods' effectiveness. Readin
 
 Zooming out: standard machine learning, especially on frontier models, is essentially non-mechanistic non-interpretability, typically focused on outward behavior and end-to-end optimization, rarely asking "what's actually happening inside?" Both **using internals** and **aiming for understanding** offer powerful affordances that unlock new possibilities, and suggests that interpretability researchers can find many ways to add value where most frontier ML researchers would struggle.
 
-:::
+</callout>
 
 [^note-1]: This is in contrast with our prior approach, where our North Star was ambitious reverse-engineering of networks. While our hope was still that this would ultimately help AGI go well, our main focus in practice was on getting closer to general deep understanding.
 [^note-2]: Though we think that pragmatically useful tools have come out of it

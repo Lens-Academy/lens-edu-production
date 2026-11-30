@@ -38,10 +38,10 @@ The approaches that researchers and practitioners suggest for protecting cogniti
 
 ### Pre-delegation: before AI enters the loop
 
-:::callout {title="The Pre-Delegation Trap" tone="amber"}
+<callout title="The Pre-Delegation Trap" tone="amber">
 - **The Problem:** We instinctively outsource the blank page before we even know what we think, conditioning ourselves to let models drive our initial direction.
 - **The Friction Fix:** Spend 5 minutes jotting down rough bullets of your baseline knowledge before prompting. If the domain is entirely blank, ask the AI for _diagnostic questions_, not answers.
-:::
+</callout>
 
 The temptation at this stage is the most familiar one. A task lands in the inbox, the blank prompt box is right there, and the friction of writing out what you actually think before asking for help feels like time you don’t have. Skipping that step is the default mode for most people I know, including me. It’s also where we risk conditioning ourselves to offload our thinking to the models, gradually losing our cognitive and creative muscles.
 
@@ -57,10 +57,10 @@ Both behaviours do the same thing in different forms. They keep our thinking ahe
 
 ### Engagement: while AI is in the loop
 
-:::callout {title="The Engagement Trap" tone="amber"}
+<callout title="The Engagement Trap" tone="amber">
 - **The Problem:** Getting carried away by momentum, inadvertently editing the AI’s brief rather than authoring your own within a frame you didn’t choose.
 - **The Friction Fix:** Deploy the “nemesis prompt.” Force the model to find holes in its own logic and treat it as a sparring partner to push against, rather than an authority to defer to.
-:::
+</callout>
 
 Once the conversation with an AI on a task gets going, it’s easy to feel carried forward. You’re tweaking, improving and making progress. But at some point, almost without noticing, the origin of the work shifts. The draft you’re refining came from the model. The options you’re weighing were its suggestions. You’ve been thinking hard, but inside a frame you didn’t choose.
 
@@ -76,10 +76,10 @@ Conversations with AI reward momentum over reflection. Without an interruption, 
 
 ### Evaluation: what to do with what AI delivers
 
-:::callout {title="The Evaluation Trap" tone="amber"}
+<callout title="The Evaluation Trap" tone="amber">
 - **The Problem:** “Fluency bias” - mistaking highly polished, well-structured output for objective truth or deep understanding.
 - **The Friction Fix:** Pay down your _epistemic debt_ by closing the chat and restating the causal logic in your own words. Never treat a substantive claim as settled until it survives contact with an independent source.
-:::
+</callout>
 
 The temptation at the evaluation stage is different. By the time AI hands something back, it’s usually polished and well-structured. You’ve already spent effort on battling the model to get the desired output, and the friction of stress-testing what’s in front of you feels like overkill, especially when nothing about the output sets off an alarm.
 

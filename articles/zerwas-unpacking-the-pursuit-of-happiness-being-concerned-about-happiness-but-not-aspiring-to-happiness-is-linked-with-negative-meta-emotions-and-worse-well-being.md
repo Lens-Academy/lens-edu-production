@@ -404,7 +404,7 @@ Our five samples were diverse in many ways, including gender, age, and geographi
 
 Extremely valuing happiness has been linked with lower well-being; however, the current work delved deeper to examine for whom this is the case and why. Replicated results showed that being concerned about one’s happiness relates to lower well-being, and this is in part due to negative meta-emotional experiences during positive events in daily life. Conversely, aspiring to happiness was not consistently related to well-being. Ultimately, valuing happiness is not inherently problematic; instead, concern and judgment about one’s happiness can undermine it.
 
-:::hide
+<hide>
 ## References ^references
 
 Bailen, N. H., Wu, H., & Thompson, R. J. (2019). Meta-emotions in daily life: Associations with emotional awareness and depression. Emotion, 19(5), 776–787. https://doi.org/10.1037/emo0000488
@@ -534,7 +534,7 @@ Zerwas, F. K., & Ford, B. Q. (2021). The paradox of pursuing happiness. Current 
 Zerwas, F. K., Ford, B. Q., John, O. P., & Mauss, I. B. (2023, October 6). Unpacking the pursuit of happiness: Being concerned about happiness but not aspiring to happiness is linked with negative meta-emotions and worse well-being. https://osf.io/8ryt2/
 
 Zhao, Y., Wang, Q., & Wang, J. (2020). Valuing happiness predicts higher well-being: The moderating role of acceptance. PsyCh Journal, 9(1), 132–143. https://doi.org/10.1002/pchj.319
-:::
+</hide>
 
 [^note-krasko-items]: Krasko et al. (2020) translated the items from the original Valuing Happiness Scale into German and formed two factors from them. They scored the items slightly differently than in Study 1a of the current work; one item was dropped completely (I want to feel happier than I generally am), and one item was switched to the other scale (To have a meaningful life, I need to feel happy most of the time). We believe the scoring was similar enough to support empirical distinction between the two happiness goal orientations and the two individual differences presented here.
 

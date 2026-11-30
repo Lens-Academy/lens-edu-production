@@ -379,7 +379,7 @@ Ultimately, our findings confirm that the most commonly used GenAI tools are not
 
 Therefore, it is imperative that we scaffold the novice programmer experience of GenAI tools from the very beginning by lowering the metacognitive demand on the user ([Tankelevitch et al. 2024]). There are already multiple novice-friendly tools that attempt to do this by exposing students to GenAI in scaffolded ways, such as Prompt Problems ([Denny et al. 2024a]), CodeHelp ([Liffiton et al. 2024]), CodeAid ([Kazemitabaar et al. 2024]), and Ivie ([Yan et al. 2024]). Some “digital TAs” are also emerging that scaffold students through the problem solving process without providing answers ([Denny et al. 2024b]). All of these tools can show students how to use GenAI responsibly without replacing the critical thinking component of the programming problem solving process. Another key component for moving forward in the era of GenAI is to finally invest in explicitly teaching novice programmers metacognitive behaviors and skills ([Margulieux et al. 2024]; [Tankelevitch et al. 2024]; [Xie et al. 2023]). Our findings above illustrate well that a failure in metacognition can lead to poor results with using GenAI. Without addressing these issues, the gap between the well-prepared and the under-prepared in computing education may grow even wider.
 
-:::hide
+<hide>
 
 ###### Acknowledgements.
 
@@ -459,7 +459,7 @@ This research is funded by the Google Award for Inclusion Research Program and w
 -   Zastudil et al. (2023) Cynthia Zastudil, Magdalena Rogalska, Christine Kapp, Jennifer Vaughn, and Stephen MacNeil. 2023. Generative AI in Computing Education: Perspectives of Students and Instructors. In _2023 IEEE Frontiers in Education Conference (FIE)_. 1–9. [https://doi.org/10.1109/FIE58773.2023.10343467](https://doi.org/10.1109/FIE58773.2023.10343467)
 -   Ziegler et al. (2024) Albert Ziegler, Eirini Kalliamvakou, X. Alice Li, Andrew Rice, Devon Rifkin, Shawn Simister, Ganesh Sittampalam, and Edward Aftandilian. 2024. Measuring GitHub Copilot’s Impact on Productivity. _Commun. ACM_ 67, 3 (feb 2024), 54–63. [https://doi.org/10.1145/3633453](https://doi.org/10.1145/3633453)
 
-:::
+</hide>
 
 [^note-1]: [csed.acm.org](https://csed.acm.org/)
 [^note-2]: r 0.0-0.19 very weak, 0.2-0.39 weak, 0.4-0.59 moderate, 0.6-0.79 strong and 0.8-1.0 very strong.

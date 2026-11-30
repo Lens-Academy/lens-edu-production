@@ -225,7 +225,7 @@ _So it’s like my self-other system got really confused. \[…\] I didn’t eve
 
 ---
 
-:::hide
+<hide>
 ## REFERENCES ^references
 
 [\-- Jared Lindahl and Willoughby Britton. 2019. ‘I Have This Feeling of Not Really Being Here’: Buddhist Meditation and Changes in Sense of Self. _Journal of Consciousness Studies_ 26(7-8)](https://pdfs.semanticscholar.org/617c/778fd7532778ef1db9a97701b7c1eaa5eaaa.pdf)
@@ -237,4 +237,4 @@ _So it’s like my self-other system got really confused. \[…\] I didn’t eve
 [\-- Jared Lindahl, Nathan Fisher, David Cooper, Rochelle Rosen, and Willoughby Britton. 2017. The Varieties of Contemplative Experience: A Mixed-Methods Study of Meditation-Related Challenges in Western Buddhists. _PLOS ONE_ 12(5): e0176239](https://www.cheetahhouse.org/--%20Jared%20Lindahl,%20Nathan%20Fisher,%20David%20Cooper,%20Rochelle%20Rosen,%20and%20Willoughby%20Britton.%202017.%C2%A0%20The%20Varieties%20of%20Contemplative%20Experience:%20A%20Mixed-Methods%20Study%20of%20Meditation-Related%20Challenges%20in%20Western%20Buddhists.%20PLOS%20ONE%2012\(5\):%20e0176239)
 
 [\-- Jared Lindahl, Chris Kaplan, Evan Winget, and Willoughby Britton. 2014. A Phenomenology of Meditation-Induced Light Experiences: Traditional Buddhist and Neurobiological Perspectives. _Frontiers in Psychology: Consciousness Research_ Vol. 4:973: What Can Neuroscience Learn from Contemplative Practices?](https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00973/full)
-:::
+</hide>

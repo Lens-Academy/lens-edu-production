@@ -30,7 +30,7 @@ Nowadays, before getting into a bunch of specific stories, I try to say somethin
 
 > There's a ton of ways humanity can die out from the introduction of AI. I'm happy to share specific stories if necessary, but plenty of risks arise just from the fact that *humans are extremely slow.* Transistors can fire about 10 million times faster than human brain cells, so it's possible we'll eventually have digital minds operating 10 million times faster than us, meaning from a decision-making perspective we'd look to them like stationary objects, like plants or rocks. This speed differential exists whether or not you believe in a centralized AI system calling the shots, or an economy of many, so it applies to a wide variety of "stories" for how the future could go. To give you a sense, here's what humans look like when slowed down by only around 100x:
 
-::video[[../video_transcripts/adam-magyar-stainless-alexanderplatz]]
+<clip>[[../video_transcripts/adam-magyar-stainless-alexanderplatz]]</clip>
 
 > %%(cred to an anonymous friend for suggesting this one)%%
 >

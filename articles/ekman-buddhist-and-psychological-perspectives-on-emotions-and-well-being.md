@@ -108,7 +108,7 @@ The Buddhist, but not Western, view considers hatred to be intrinsically harmful
 
 Buddhist conceptions and practices that deal with emotional life make three very distinct contributions to psychology. Conceptually, they raise issues that have been ignored by many psychologists, calling on the field to make more finely nuanced distinctions in thinking about emotional experience. Methodologically, they offer practices that could help individuals report on their own internal experiences, and such practices might thereby provide crucial data that is much more detailed and comprehensive than that gathered by the techniques psychologists now use to study subjective emotional experience. Finally, Buddhist practices themselves offer a therapy, not just for the disturbed, but for all who seek to improve the quality of their lives. We hope what we have reported will serve to spark the interest of psychologists to learn more about this tradition.
 
-:::hide
+<hide>
 ## Recommended Reading ^recommended-reading
 
 - Goleman, D. (2003). *Beyond destructive emotions: A scientific collaboration with the Dalai Lama*. New York: Bantam Books.
@@ -135,6 +135,6 @@ Buddhist conceptions and practices that deal with emotional life make three very
 - Wallace, B.A. (2005). *Genuine happiness: Meditation as the path to fulfillment*. Hoboken, NJ: John Wiley and Sons.
 - Watson, D., Clark, L.A., & Tellegen, A. (1988). Development and validation of brief measures of positive and negative affect: The PANAS scales. *Journal of Personality and Social Psychology, 54*, 1063–1070.
 - Wilson, T., & Gilbert, D. (in press). Affective forecasting: Knowing what to want. *Current Directions in Psychological Science*.
-:::
+</hide>
 
 [^note-participants]: The participants at this meeting, besides the Dalai Lama, were Richard Davidson, Paul Ekman, Owen Flanagan, Daniel Goleman, Mark Greenberg, Thupten Jinpa, Matthieu Ricard, Jeanne Tsai, Francisco Varela, and Alan Wallace. We thank the Mind and Life Institute of Boulder, Colorado for organizing the meeting in India and a subsequent meeting during which we wrote this article.

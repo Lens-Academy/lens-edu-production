@@ -405,7 +405,7 @@ Finally, future research would also benefit from examining the more proximal mec
 
 The tendency to accept versus judge one’s mental experiences represents a fundamental individual difference that should have key implications for downstream outcomes. Although many ideas remain to be tested, the present studies provide replicated evidence that the psychological health benefits of acceptance are wide-reaching, apply to diverse individuals, are robust to potential confounds, and are at least in part due to the role of acceptance in helping individuals experience less negative emotion in response to stressors.
 
-:::hide
+<hide>
 ## References ^references
 
 - Aldao, A., Nolen-Hoeksema, S., & Schweizer, S. (2010). Emotion-regulation strategies across psychopathology: A meta-analytic review. *Clinical Psychology Review, 30*, 217–237. <http://dx.doi.org/10.1016/j.cpr.2009.11.004>
@@ -496,7 +496,7 @@ The tendency to accept versus judge one’s mental experiences represents a fund
 - Wegner, D. M., Schneider, D. J., Carter, S. R., III, & White, T. L. (1987). Paradoxical effects of thought suppression. *Journal of Personality and Social Psychology*, 53, 5–13. <http://dx.doi.org/10.1037/0022-3514.53.1.5>
 - Wittchen, H.-U., & Boyer, P. (1998). Screening for anxiety disorders. Sensitivity and specificity of the Anxiety Screening Questionnaire (ASQ-15). *The British Journal of Psychiatry*, 173, 10–17.
 - Wolgast, M., Lundh, L.-G., & Viborg, G. (2011). Cognitive reappraisal and acceptance: An experimental comparison of two emotion regulation strategies. *Behaviour Research and Therapy*, 49, 858–866. <http://dx.doi.org/10.1016/j.brat.2011.09.011>
-:::
+</hide>
 
 Received October 13, 2016
 

@@ -28,9 +28,9 @@ Add discussion note here:
 
 ![](https://80000hours.org/wp-content/uploads/2023/05/80000hours_classical_painting_bright_colours_science_scientific_c3d4869e-b078-46d6-a3d8-a667ea84dae9.png)
 
-:::callout {tone="neutral"}
+<callout tone="neutral">
 This article summarises our old ‘key ideas’ series, which we stopped updating in 2023. We’d suggest reading [the summary of our career guide](https://80000hours.org/career-guide/summary/) instead.
-:::
+</callout>
 
 **TL;DR:** Get good at something that lets you effectively contribute to big and neglected global problems.
 

@@ -272,7 +272,7 @@ To combine these changes to the model’s takeoff with my changes to the model�
 
 ![Chart: Brendan's Aug 2026 model-based TED-AI forecast (p50 Sep 2030) vs his all-things-considered forecast (p50 Apr 2031), probability density.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/lifland-q2-5-2026-timelines-update-uplift-and-revenue-img14-2448b3f5.webp)
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix ^appendix
 
 ### How our AGI forecasts have changed since 2021 ^how-our-agi-forecasts
@@ -330,7 +330,7 @@ We model ECI as the unique affine transform of log(effective compute) satisfying
     
 -   This is the same as saying that each OOM of training compute adds a constant number of ECI points, and that the ECI reachable at a given training compute otherwise grows at a (currently) constant number of points per year, via the process of software R&D.
 
-:::
+</callout>
 
 [^note-1]: It’s possible we were subconsciously biased to confirm our existing views when choosing parameter estimates, but we did our best not to look at results when doing so. An exception is that Eli looked at the results of the simplified uplift model before setting his uplift parameters.
 [^note-2]: Sonnet 4.5 (Sep 25): median 1.25x (selected for top 30 Claude Code usage); Mythos Preview (Apr 7 26, Feb 24 internal deployment): 4x geomean

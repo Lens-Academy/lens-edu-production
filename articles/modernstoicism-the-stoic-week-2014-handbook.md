@@ -1091,7 +1091,7 @@ Great Ideas series.
 - Seneca: Penguin Classics (a selection) or Oxford World’s Classics (a selection), who also publish his essays. Note
 also a selection of essays in the Penguin Great Ideas series.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendices ^appendices
 
 ## 1. Meet the Team ^1-meet-the-team
@@ -1190,7 +1190,7 @@ Cognitive-Behavior Therapy 21 (2003), 37-55 (reprinted in Still & Dryden 2012).
 - R. W. Montgomery, ‘The Ancient Origins of Cognitive Therapy: The Reemergence of Stoicism’, Journal of Cognitive
 Psychotherapy 7 (1993), 5-19.
 
-:::
+</callout>
 
 The End
 

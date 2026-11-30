@@ -363,7 +363,7 @@ We believe that the future of first- and second-person methods depends on the sc
 
 We have discussed here the differences between DES and PIM to expose the anatomy of introspective methods and lay them open for consideration and analysis, but the important discussion is not merely about DES and PIM but about all introspective methods, including armchair introspection, simply inquiring “What’s in your experience?”, the various sampling methods (Hurlburt, 1997), and so on. We are of the opinion that DES avoids the risks imperiling introspection more adequately than do other methods, but the final decision in such matters belongs to science, not to us. It is imperative for science to examine all introspective methods and their individual features to determine which features are necessary, which are desirable, which are inadequate, and so on. We think that it would be a mistake for science to treat the differing introspective methods as simply alternative ways of exploring experience, as if all were equally good. Science simply must face these issues/methods squarely and soon; failure to discriminate/evaluate/endorse/criticize/discard will in the long run destroy all first- and second-person investigations.
 
-:::hide
+<hide>
 ## References ^references
 
 - Allport, G. W. (1942). *The use of personal documents in psychological science*. New York: Social Science Research Council.
@@ -400,4 +400,4 @@ We have discussed here the differences between DES and PIM to expose the anatomy
 - Polivy, J., & Herman, C. P. (2002). Causes of eating disorders. *Annual Review of Psychology*, 53, 187–213.
 - Stice, E. (2001). Risk factors for eating pathology: Recent advances and future directions. In R. H. Striegel-Moore, & L. Smolak (Eds.), *Eating disorders: Innovative directions in research and practice*. Washington, DC: APA Service Center.
 - Tavris, C. (2003). Mind games: Psychological warfare between therapists and scientists. *Chronicle of Higher Education*, B7–B9, February 28, 2003.
-:::
+</hide>

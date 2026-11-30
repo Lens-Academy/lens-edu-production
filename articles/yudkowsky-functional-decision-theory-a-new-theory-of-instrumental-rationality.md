@@ -655,7 +655,7 @@ The adjustments required to get from CDT to FDT, however, are not small. FDT is 
 
 We do not yet know whether FDT is optimal among decision theories, or even (on a formal level) what optimality consists in. Our initial results, however, suggest that FDT is an important advance over CDT and EDT. If there are better decision theories, we expect them to extend and enrich FDT’s approach, rather than returning to CDT or EDT’s characteristic methods for constructing hypotheticals and selecting actions.
 
-:::hide
+<hide>
 ## References ^references
 
 -   Aaronson, Scott. 2013. _Why philosophers should care about computational complexity_. Computability: Turing, Gödel, Church, and Beyond.
@@ -752,7 +752,7 @@ We do not yet know whether FDT is optimal among decision theories, or even (on a
     
 -   Yudkowsky, Eliezer. 2010. _Timeless Decision Theory_.
 
-:::
+</hide>
 
 [^note-1]: _Throughout this paper, we use dollars to represent the subjective utility of outcomes._
 [^note-2]: Specifically, EDT prescribes one-boxing unless the agent assigns prior probability 1 to the hypothesis that she will two-box. See section [[#^comparing-the-three-decision|6]] for details.

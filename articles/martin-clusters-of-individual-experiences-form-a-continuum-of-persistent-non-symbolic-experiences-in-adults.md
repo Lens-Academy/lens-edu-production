@@ -257,7 +257,7 @@ In Location 3, participants' experience of inner peace and beingness continued t
 
 Another major transition occurred at Location 4, which includes both the transitional location and those beyond it where the experience it ushers in continues to deepen. All remaining vestiges of self-related thoughts are gone by this point, as are experiences of emotion. Feelings of deep interconnectedness and union with God, an all pervasive consciousness, and so forth also disappeared. These participants reported having no sense of agency or any ability to make a decision. It felt as if life was simply unfolding and they were watching the process happen. Severe memory deficits were common in these participants, including the inability to recall scheduled events that were not regular and ongoing. Participants who progressed to this location from one or more previous ones reported the highest level of well-being. Often this amazed them as they did not imagine anything could have been better than Location 3.
 
-:::hide
+<hide>
 ## Appreciation ^appreciation
 
 I deeply thank the lead research associate for this project, Kelly Larson, for her tireless work and help during key years of this project.
@@ -286,6 +286,6 @@ I also sincerely thank all of the distinguished academics and researchers who ha
 - Smallwood, J. & Schooler, J.W. (2006). The Restless Mind. *Psychological Bulletin*, 132(6), 946-958.
 - Stace, W. (1960). *Mysticism and philosophy*. Philadelphia: Lippincott.
 - Thomas, L. E., & Cooper, P. E. (1980). Incidence and psychological correlates of intense spiritual experiences. *Journal of Transpersonal Psychology*, 12, 75-85.
-:::
+</hide>
 
 [^note-affiliation]: Executive Director, [www.Non-Symbolic.org](http://www.Non-Symbolic.org)

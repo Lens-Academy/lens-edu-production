@@ -175,7 +175,7 @@ In other words, you can decide only to rate or measure your *acts* and *performa
 
 Rational Emotive Behavior Therapy (REBT) recommends this second, more elegant solution, because it appears more honest, more practical, and leads to fewer philosophical difficulties than the inelegant one. But if you absolutely insist on a “self”-rating, we recommend that you rate yourself as “good” *merely* because you are alive. That kind of “egoism” will get you into very little trouble!
 
-:::hide
+<hide>
 Burns, D.D. (1993). *Ten Days to Self-Esteem*. New York: Morrow.
 
 Dryden, W. (1994). *Overcoming Guilt!* London: Sheldon Press.
@@ -197,4 +197,4 @@ Ellis A. (1988). *How to Stubbornly Refuse to Make Yourself Miserable About Anyt
 Ellis, A. (Speaker). (1989). *Unconditionally Accepting Yourself and Others*. Cassette recording. New York: Institute for Rational-Emotive Therapy.
 
 Ellis, A. (1994). *Reason and Emotion in Psychotherapy*. Revised and
-:::
+</hide>

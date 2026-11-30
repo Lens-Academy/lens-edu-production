@@ -347,7 +347,7 @@ We are indebted to various organizations for their support:
 - [57] Eric Wong and Zico Kolter. Provable defenses against adversarial examples via the convex outer adversarial polytope. In *International conference on machine learning*, pages 5286–5295. PMLR, 2018.
 - [58] Chiyuan Zhang, Samy Bengio, Moritz Hardt, Benjamin Recht, and Oriol Vinyals. Understanding deep learning (still) requires rethinking generalization. *Communications of the ACM*, 64(3): 107–115, 2021.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## A Subtleties of our approach ^a-subtleties-of-our
 
 In this section, we address some subtleties and frequently asked questions about our approach.
@@ -2081,7 +2081,7 @@ Throughout most of this paper, we talk about doing mechanistic interpretability 
 
 In general, which proof methods perform best is an indication of where structure exists in the model. For example, in quadratic EU proofs, when `max_diff` performs worse than `mean_query+max_diff` and `svd_query+max_diff`, this indicates that  $E$  has a relatively strong behavioral component shared across query tokens that  $U$  is not that good at filtering out. Similarly, when, e.g., `mean_recursive+max_diff_subproduct_recursive` performs better than `max_diff_subproduct_recursive`, this indicates that even after removing the first one or two principal components from  $\mathbf{E}_q$ ,  $Q$ ,  $K$ , and  $\bar{\mathbf{E}}$ , there is still enough common structure that it is worth factoring out the mean behavior.
 
-:::
+</callout>
 
 [^note-corresponding-author]: Corresponding author. Please direct correspondence to [jgross@mit.edu](mailto:jgross@mit.edu).
 

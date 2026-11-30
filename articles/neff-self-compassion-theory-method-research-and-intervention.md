@@ -235,7 +235,7 @@ The author is not aware of any affiliations, memberships, funding, or financial 
 
 ## LITERATURE CITED ^literature-cited
 
-:::hide
+<hide>
 
 Albertson ER, Neff KD, Dill-Shackleford KE. 2015. Self-compassion and body dissatisfaction in women: a randomized controlled trial of a brief meditation intervention. Mindfulness 6(3):444–54
 
@@ -541,4 +541,4 @@ Zhang JW, Kessler E, Braasch JLG. 2021. Self-compassion mindsets can predict sta
 
 Zuroff DC, Clegg K-A, Levine SL, Hermanto N, Armstrong BF, et al. 2021. Beyond trait models of self-criticism and self-compassion: variability over domains and the search for signatures. Pers. Individ. Diff. 170:110429
 
-:::
+</hide>

@@ -147,7 +147,7 @@ Despite the limitations of the literature, the evidence suggests that mindfulnes
 
 Future research in meditation would benefit by addressing methodological and conceptual issues that remain. All forms of meditation, including both mindfulness and mantra, imply that more time spent meditating will yield larger effects. Most forms, but not all, also present meditation as a skill that requires expert instruction and time dedicated to practice. Thus, more training with an expert and practice in daily life should lead to greater competency in the skill or practice, and greater competency or practice would presumably lead to better outcomes. However, when compared with other skills that require training, such as writing, the amount of training or “dose” afforded in the trials was quite small and generally the training was offered over a fairly short period of time. These three components – trainer expertise, amount of practice, and skill – require further investigation. We were unable to examine the extent to which trainer expertise influences clinical outcome, since teacher qualifications were not reported in detail in most trials. Trials need to document the amount of training instructors provide and patients receive and the amount of home practice patients complete. This will allow future investigators to examine questions about “dosing” related to outcome.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 The authors gratefully acknowledge the support of our AHRQ Task Order Officer, Shilpa H. Amin, M.D. We extend our appreciation to our Key Informants and members of our Technical Expert Panel, all of whom provided thoughtful advice and input during our research process.
@@ -167,9 +167,9 @@ None of the investigators has any affiliations or financial involvement that con
 Johns Hopkins University Evidence-based Practice Center, Baltimore, MD.
 
 All authors had full access to all the data. Dr. Goyal takes full responsibility for the completeness and integrity of the data.
-:::
+</hide>
 
-:::hide
+<hide>
 ## Reference List ^reference-list
 
 -   1.Barnes PM, Bloom B, Nahin RL. Complementary and alternative medicine use among adults and children: United States, 2007. _Natl Health Stat Report_. 2008. 1-23. \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/19361005/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Natl%20Health%20Stat%20Report&title=Complementary%20and%20alternative%20medicine%20use%20among%20adults%20and%20children%3A%20United%20States%2C%202007&author=Barnes%20PM&author=Bloom%20B&author=Nahin%20RL&issue=12&publication_year=2008&pages=1-23&pmid=19361005&) \]
@@ -255,4 +255,4 @@ All authors had full access to all the data. Dr. Goyal takes full responsibility
 -   81.Fournier JC, DeRubeis RJ, Hollon SD, _et al_. Antidepressant drug effects and depression severity: a patient-level meta-analysis. _JAMA_. 2010. 303(1):47-53. doi: 10.1001/jama.2009.1943 \[[DOI](https://doi.org/10.1001/jama.2009.1943)\] \[[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3712503/)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/20051569/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA&title=Antidepressant%20drug%20effects%20and%20depression%20severity%3A%20a%20patient-level%20meta-analysis&author=Fournier%20JC&author=DeRubeis%20RJ&author=Hollon%20SD&volume=303&issue=1&publication_year=2010&pages=47-53&pmid=20051569&doi=10.1001/jama.2009.1943&) \]
 -   82.Hart W. _The Art of Living: Vipassana Meditation as taught by SN Goenka_. Igatpuri, India: Vipassana Research Institute; 2005. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=The%20Art%20of%20Living%3A%20Vipassana%20Meditation%20as%20taught%20by%20SN%20Goenka&author=Hart%20W&publication_year=2005&) \]
 -   83.Schulz KF, Altman DG, Moher D. CONSORT 2010 statement: updated guidelines for reporting parallel group randomised trials. _BMJ_. 2010. 340:C332. doi: 10.1136/bmj.c332 \[[DOI](https://doi.org/10.1136/bmj.c332)\] \[[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC2844940/)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/20332509/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMJ&title=CONSORT%202010%20statement%3A%20updated%20guidelines%20for%20reporting%20parallel%20group%20randomised%20trials&author=Schulz%20KF&author=Altman%20DG&author=Moher%20D&volume=340&publication_year=2010&pages=C332&pmid=20332509&doi=10.1136/bmj.c332&) \]
-:::
+</hide>

@@ -255,13 +255,13 @@ As more tokens are observed, the neural activation pattern reflects updated beli
 
 The authors benefited from discussions with many wonderful colleagues. TJE is supported by the University of Manchester Dame Kathleen Ollerenshaw Fellowship.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix A Classical, quantum, and post-quantum states: Beliefs beyond the simplex ^appendix-a-classical-quantum
 
 While the belief states of a classical model live in a probability simplex (a type of polytope), belief states over quantum and post-quantum states can live in more general cross sections of generalized cones that can’t be described by a finite number of vertices. The contrast between classical and quantum memory states offers an easy analogy. A classical bit has only two pure states—zero and one. If we have some uncertainty about its state, then it can be in a probabilistic mixture of these two states—a convex combination that lives on the one-simplex. In contrast, a quantum bit (i.e., a ‘qubit’) has an uncountably infinite number of distinct pure states $\{\ket{\psi}\!\bra{\psi}:\ket{\psi}=c_{0}\ket{0}+c_{1}\ket{1};\,|c_{0}|^{2}+|c_{1}|^{2}=1;\,c_{0},c_{1}\in\mathbb{C};\,\bra{\psi}=\ket{\psi}^{\dagger}\}$, typically represented as the surface of the Bloch sphere—Note that while $\ket{\psi}$ is a linear combinations of $\ket{0}$ and $\ket{1}$, the state $\ket{\psi}\!\bra{\psi}$ as a rank-1 operator of trace 1 is nevertheless not a convex combination of any other pure states (which are all restricted to rank-1 operators of trace 1). Meanwhile the interior of the Bloch ball corresponds to all possible distinct non-pure mixed states of a qubit—convex combinations of pure states (although any non-pure quantum mixed state has infinitely many different convex combinations that lead to it). More generally, pure states are the extremal states that cannot be obtained by convex combinations of other states.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix B Quantum Representations: From density matrices and Kraus operators to GHMMs via either Liouville-space or generalized Bloch representations ^appendix-b-quantum-representations
 
 ### B.1 (Transposed) Liouville-space representation ^b-1-transposed-liouville-space
@@ -349,9 +349,9 @@ $$
 $$
 
 with $G^{(x_{1:L})}=G^{(x_{1})}\cdots G^{(x_{L})}$.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix C Shared properties across quantum representations ^appendix-c-shared-properties
 
 How unique are the generalized Bloch representations of a process? Indeed, other representations can be easily obtained by changing the Hermitian operator basis. Belief geometry associated with minimal generative models is nevertheless unique up to linear transformation of the space.
@@ -359,9 +359,9 @@ How unique are the generalized Bloch representations of a process? Indeed, other
 More generally, different representations will all have the same spectral properties on their non-zero eigenspaces, so long as those eigenspaces are not in the nullspace of the history and future spaces. The belief geometry will be unique up to a linear transformation—and so the geometric relationship among beliefs will be qualitatively preserved across representations.
 
 When a single Kraus operator is associated with an observation $x$—i.e., when $\sum_{y}K_{x,y}\otimes K_{x,y}^{*}=K_{x}\otimes K_{x}^{*}$—then the spectral properties of the transition operator $T^{(x)}$ are inherited from the spectral properties of the Kraus operator $K_{x}$. From the properties of the tensor product, it immediately follows from the Liouville-space representation that the eigenvalues of the transition operators $T^{(x)}$ are all the possible products of the eigenvalues $\Lambda_{K_{x}}$ of the corresponding Kraus operator and its complex conjugates: $\Lambda_{T^{(x)}}=\bigcup_{\lambda,\zeta\in\Lambda_{K_{x}}}\{\lambda^{*}\zeta\}$. Moreover, the eigenvectors of $T^{(x)}$ can similarly be composed from the tensor products of the $K_{x}$ left and right eigenvectors with other complex-conjugated left and right eigenvectors of $K_{x}$.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix D Example processes ^appendix-d-example-processes
 
 ### D.1 Classical: Mess3 process ^d-1-classical-mess3
@@ -573,9 +573,9 @@ $$
 with $\alpha,\beta,\nu\in\mathbb{R}$, such that $\alpha>1>\beta>0$, $\alpha+\beta\neq 2$, $\ln(\alpha)/\ln(\beta)\in\mathbb{R}\setminus\mathbb{Q}$. The scalar value $\nu$ is chosen to make $T$ have a maximal eigenvalue of 1.
 
 Following Fanizza et al. \[6\], in our experiments we use a parametrization of the post-quantum process with $\alpha=e$, $\beta=1/2$, $\ket{m_{0}\rangle\!}=\begin{bmatrix}1&1&0\end{bmatrix}^{\top}$, and $\bra{\!\langle\mu_{0}}=\begin{bmatrix}1&-1&-1\end{bmatrix}$.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix E Experimental Methods for Training Networks ^appendix-e-experimental-methods
 
 We performed standard self-supervised pretraining on next-token-prediction cross-entropy loss. Given the parameter vector of weights and biases $\bm{\theta}$, and a given context $x_{1:\ell-1}$, a neural-network sequence model produces logits for the next token $-\log\Pr_{\bm{\theta}}(X_{\ell}|X_{1:\ell-1}=x_{1:\ell-1})$. Given an input sequence $x_{1:L}$, the pretraining loss is $-\sum_{\ell=1}^{L-1}\log\Pr_{\bm{\theta}}(x_{\ell+1}|x_{1:\ell})$.
@@ -645,9 +645,9 @@ Table 3: Experiment-specific variations from standard configuration
 All experiments are implemented in PyTorch 2.0 with CUDA acceleration, using FP32 precision throughout. Training is distributed across multiple GPUs, with specific GPU assignments managed through a parallel execution framework. To ensure reproducibility, we use fixed random seeds.
 
 We maintain 4 layers across all architectures to ensure fair comparison of inductive biases rather than capacity differences. The high checkpoint frequency (every 100 epochs) enables detailed analysis of learning dynamics and convergence behavior. Finally, we deliberately avoid dropout, weight decay, or other regularization techniques to study the pure learning dynamics of each architecture on these processes. All code for training, analysis, and figure creation is publicly available, as well as saved model checkpoints and analysis results files, see Appendix [[#^appendix-h-code-for|H]] below.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix F Analysis methods to probe for belief geometry in activations ^appendix-f-analysis-methods
 
 ### F.1 General Approach ^f-1-general-approach
@@ -752,9 +752,9 @@ By comparing these geometric relationships, we evaluate whether the linear probe
 To verify that the learned representations are not artifacts of the architecture alone, we compare against networks with randomly initialized weights (i.e., before any training (backpropagation) has happened). This control undergoes the same regression analysis, allowing us to quantify how much structure arises from training versus architecture.
 
 We also apply the same regression pipeline to classical Markov models of order 3, mapping their belief states to neural activations. We chose the Markov order to be 3 since in our main experimental condition for a post-classical process (the Bloch Walk Process), the Markov-order-3 approximation of the process has 64 states, and thus the corresponding 64-dimensional belief states should exactly fit into the hidden-state dimensionality of our neural networks. This provides a baseline for assessing whether neural networks learn representations aligned with classical approximations of the post-classical processes, or if they truly represent beliefs over the post-classical processes.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix G Experimental Evidence for the universality of belief geometry in networks across architectures and types of stochastic processes ^appendix-g-experimental-evidence
 
 Our central claim of universality—that the discovery of minimal belief geometry is independent of neural network architecture—is supported by a comprehensive set of experiments. While the main text highlights results for Transformers and LSTMs (Fig. 2), we performed identical analyses on vanilla Recurrent Neural Networks (RNNs) and Gated Recurrent Units (GRUs). The results, presented in Figs. 5, 6, 7, and 8 below, show that all tested architectures successfully learn to linearly represent the correct classical, quantum, and post-quantum belief geometries of their respective training data. The affine-mapped activation geometries and their corresponding RMSE plots consistently demonstrate a strong preference for the minimal generator over classical approximations and random baselines, reinforcing that this phenomenon is a fundamental outcome of the training process rather than an artifact of a specific architecture.
@@ -774,9 +774,9 @@ Figure 7: **Vanilla RNNs captures the correct minimal belief geometry.** Compari
 ![Refer to caption](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/riechers-neural-networks-leverage-nominally-quantum-and-post-quantum-representations-img8-44e931c9.png)
 
 Figure 8: **GRU network performance mirrors other architectures in learning belief geometries.** Comparison of ground truth belief geometries (left column) with the affine-mapped activation geometries from a trained 4-layer Gated Recurrent Unit (GRU) network (center column) for all four process types. The visual and quantitative results are consistent with those from Transformer, LSTM, and vanilla RNN architectures. The GRU successfully identifies and represents the minimal belief geometry in its activations, as shown by the low RMSE values for the correct generator (blue/purple) compared to classical approximations (red) and random networks (gray). This further strengthens the claim that the discovery of minimal belief geometries is a universal feature of training recurrent-style networks on next-token prediction.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix H Code for Training and Analysis ^appendix-h-code-for
 
 In the interest of reproducibility and completeness, we provide the codebase used to train networks, run analysis, and create the figures in this manuscript. That can be found [at this github link](https://github.com/adamimos/epsilon-transformers/tree/quantum-public).
@@ -830,9 +830,9 @@ Table 4: Training resources for all models. Each hyperlink provides access to th
 |  | LSTM | 20241121152808 | 48 | [434104d](https://github.com/adamimos/epsilon-transformers/tree/434104d753915cea435eff07f03e376c29e6e20f) | [\[run\]](https://wandb.ai/adamimos/quantum_rnn_experiments_20241121152808/runs/zrbnc2hn?nw=nwuseradamimos) | [config](https://huggingface.co/datasets/SimplexAI/quantum-representations/blob/main/models/20241121152808_48/run_config.yaml) | [HF](https://huggingface.co/datasets/SimplexAI/quantum-representations/tree/main/models/20241121152808_48) |
 |  | GRU | 20241121152808 | 56 | [434104d](https://github.com/adamimos/epsilon-transformers/tree/434104d753915cea435eff07f03e376c29e6e20f) | [\[run\]](https://wandb.ai/adamimos/quantum_rnn_experiments_20241121152808/runs/is6du73b?nw=nwuseradamimos) | [config](https://huggingface.co/datasets/SimplexAI/quantum-representations/blob/main/models/20241121152808_56/run_config.yaml) | [HF](https://huggingface.co/datasets/SimplexAI/quantum-representations/tree/main/models/20241121152808_56) |
 |  | RNN | 20241121152808 | 64 | [434104d](https://github.com/adamimos/epsilon-transformers/tree/434104d753915cea435eff07f03e376c29e6e20f) | [\[run\]](https://wandb.ai/adamimos/quantum_rnn_experiments_20241121152808/runs/8yzz2ljf) | [config](https://huggingface.co/datasets/SimplexAI/quantum-representations/blob/main/models/20241121152808_64/run_config.yaml) | [HF](https://huggingface.co/datasets/SimplexAI/quantum-representations/tree/main/models/20241121152808_64) |
-:::
+</callout>
 
-:::hide
+<hide>
 ## References ^references
 
 -   \[1\] Adam S. Shai, Sarah E. Marzen, Lucas Teixeira, Alexander Gietelink Oldenziel, and Paul M. Riechers. Transformers represent belief state geometry in their residual stream. _NeurIPS, arXiv:2405.15943_, 2024.
@@ -857,7 +857,7 @@ Table 4: Training resources for all models. Each hyperlink provides access to th
 -   \[20\] Paul M. Riechers, Henry R. Bigelow, Eric A. Alt, and Adam S. Shai. Next-token pretraining implies in-context learning. _arXiv:2505.18373_, 2025.
 -   \[21\] L. Jakóbczyk and M. Siennicki. Geometry of Bloch vectors in two-qubit system. _Physics Letters A_, 286(6):383–390, 2001.
 -   \[22\] Neel Nanda and Joseph Bloom. Transformerlens. [https://github.com/TransformerLensOrg/TransformerLens](https://github.com/TransformerLensOrg/TransformerLens), 2022.
-:::
+</hide>
 
 [^note-1]: E.g., there are many physical microstates consistent with the logical 001 memory state of three bits of magnetic memory. The specific microstate within each equivalence class is by design irrelevant to the logical operations.
 [^note-2]: The restriction to a finite number of states is necessary for the whole theory to remain nontrivial, since all processes can in principle be simulated by an infinite-state HMM.
