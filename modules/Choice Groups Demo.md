@@ -12,7 +12,7 @@ source:: [[../Lenses/XLab Verification - v-intuitions]]
 # Lens:
 source:: [[../Lenses/XLab Verification - v-intuitions-plan-a]]
 
-<choose pick="1">
+<choose count="1">
 # Lens:
 source:: [[../Lenses/XLab Verification - v-intuitions-a1]]
 # Lens:
@@ -22,7 +22,7 @@ source:: [[../Lenses/XLab Verification - v-intuitions-b1]]
 # Lens:
 source:: [[../Lenses/XLab Verification - v-intuitions-drills-1]]
 
-<choose pick="3">
+<choose count="3">
 # Lens:
 source:: [[../Lenses/XLab Verification - v-hw-claim]]
 # Lens:

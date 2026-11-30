@@ -18,7 +18,7 @@ source:: [[../../Lenses/Iliad/C.1 Intro to ML Engineering/Iliad C.1.3 - Claude C
 # Lens: Claude Code cheat sheet
 source:: [[../../Lenses/alignment-hive-claude-code-cheat-sheet]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Paper for the final project (inference only, no GPU needed)
 source:: [[../../Lenses/chen-reasoning-models-dont-always-say-what-they-think]]

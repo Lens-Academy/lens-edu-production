@@ -14,7 +14,7 @@ source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1 - AI Align
 # Lens: A.1.1 Session 1: Alignment targets
 source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1.1 - Session 1 - Alignment targets]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Coherent extrapolated volition
 source:: [[../../Lenses/yudkowsky-coherent-extrapolated-volition]]
@@ -90,7 +90,7 @@ source:: [[../../Lenses/lifland-q2-5-2026-timelines-update-uplift-and-revenue]]
 # Lens: A.1.6 Session 6: Hugging Face as a misalignment case study
 source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1.6 - Session 6 - Hugging Face as a misalignment case study]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Hugging Face's disclosure
 source:: [[../../Lenses/system-security-incident-disclosure-july-2026]]

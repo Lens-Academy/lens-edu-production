@@ -10,7 +10,7 @@ source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2 - Alignment in
 # Lens: A.2.2 Pretraining
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.2 - Pretraining]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Pretraining data filtering
 source:: [[../../Lenses/anthropic-enhancing-model-safety-through-pretraining-data-filtering]]
@@ -25,7 +25,7 @@ source:: [[../../Lenses/marks-the-persona-selection-model-why-ai-assistants-migh
 # Lens: A.2.3 Post-training
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.3 - Post-training]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: The Claude Constitution
 source:: [[../../Lenses/anthropic-claudes-constitution]]
@@ -40,7 +40,7 @@ source:: [[../../Lenses/kutasov-teaching-claude-why]]
 # Lens: A.2.4 Deployment 1: strategy
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.4 - Deployment 1 - strategy]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Anthropic Responsible Scaling Policy
 source:: [[../../Lenses/anthropic-responsible-scaling-policy]]
@@ -52,7 +52,7 @@ source:: [[../../Lenses/openai-our-updated-preparedness-framework]]
 # Lens: A.2.5 Deployment 2: building the safety system
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.5 - Deployment 2 - building the safety system]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Detecting and countering misuse of AI
 source:: [[../../Lenses/anthropic-countering-misuse-of-ai-september-2026]]
