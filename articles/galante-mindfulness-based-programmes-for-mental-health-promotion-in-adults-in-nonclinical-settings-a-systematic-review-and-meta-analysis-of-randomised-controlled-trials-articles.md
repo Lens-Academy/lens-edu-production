@@ -410,7 +410,7 @@ The modest trial quality improvement over time may in part reflect low investmen
 
 In sum, compared with taking no action, MBPs promote mental health in the average nonclinical setting but cannot be expected to work in every setting. Although MBPs may have specific effects on some common mental health symptoms, other interventions may be equally effective. MBPs should be implemented with care in nonclinical settings and partnered with well–conducted research.
 
-:::hide
+<hide>
 ## Supporting information ^supporting-information
 
 S1 Appendix. Supporting information file.
@@ -494,7 +494,7 @@ randomised controlled trial
 SMD
 
 standardised mean difference
-:::
+</hide>
 
 [^cite-1]: 1\. Vos, Barber, Bell, Bertozzi-Villa, Biryukov, Bolliger, _et al._ Global, regional, and national incidence, prevalence, and years lived with disability for 301 acute and chronic diseases and injuries in 188 countries, 1990–2013: a systematic analysis for the Global Burden of Disease Study 2013. _Lancet_. 2015;386 (9995):743–800. doi: 10.1016/S0140-6736(15)60692-4 \[[DOI](https://doi.org/10.1016/S0140-6736\(15\)60692-4)\] \[[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4561509/)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/26063472/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Lancet&title=Global%2C%20regional%2C%20and%20national%20incidence%2C%20prevalence%2C%20and%20years%20lived%20with%20disability%20for%20301%20acute%20and%20chronic%20diseases%20and%20injuries%20in%20188%20countries%2C%201990%E2%80%932013%3A%20a%20systematic%20analysis%20for%20the%20Global%20Burden%20of%20Disease%20Study%202013&author=%20Vos&author=%20Barber&author=%20Bell&author=%20Bertozzi-Villa&author=%20Biryukov&volume=386&issue=9995&publication_year=2015&pages=743-800&pmid=26063472&doi=10.1016/S0140-6736\(15\)60692-4&) \]
 [^note-2]: 2.Mental Health Foundation. _Mental health foundation strategy 2020–2025: Making prevention happen_. London, UK: Mental Health Foundation; 2019. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Mental%20health%20foundation%20strategy%202020%E2%80%932025%3A%20Making%20prevention%20happen&publication_year=2019&) \]

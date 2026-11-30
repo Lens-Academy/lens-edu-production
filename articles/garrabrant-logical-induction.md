@@ -2905,7 +2905,7 @@ There is some hope that logical inductors will shed light on the question of how
 
 Logical inductors are far from efficient, but they do raise an interesting empirical question. While the theoretically ideal ensemble method (the universal semimeasure (Li and Vitányi 1993)) is uncomputable, practical ensemble methods often make very good predictions about their environments. It is therefore plausible that practical logical induction-inspired approaches could manage logical uncertainty well in practice. Imagine we pick some limited domain of reasoning, and a collection of constant- and linear-time traders. Imagine we use standard approximation methods (such as gradient descent) to find approximately-stable market prices that aggregate knowledge from those traders. Given sufficient insight and tweaking, would the resulting algorithm be good at learning to respect logical patterns in practice? This is an empirical question, and it remains to be tested.
 
-:::hide
+<hide>
 ### Acknowledgements ^acknowledgements
 
 We acknowledge Abram Demski, Alex Appel, Benya Fallenstein, Daniel Filan, Eliezer Yudkowsky, Jan Leike, János Kramár, Nisan Stiennon, Patrick LaVictoire, Paul Christiano, Sam Eisenstat, Scott Aaronson, and Vadim Kosoy, for valuable comments and discussions. We also acknowledge contributions from attendees of the MIRI summer fellows program, the MIRIxDiscord group, the MIRIxLA group, and the MIRI$\chi$ group.
@@ -3152,9 +3152,9 @@ This research was supported as part of the Future of Life Institute (futureoflif
     
 -   Zynda, Lyle. 1995. _Old evidence and new theories_. Philosophical Studies.
     
-:::
+</hide>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Preliminaries ^preliminaries
 
 ### Organization of the Appendix ^organization-of-the-appendix
@@ -6555,7 +6555,7 @@ We may further assume without loss of generality that for each $i$, we have $n_i
 In particular, it is the case that ${\psi^{\circ}_{m_i - 1}}$ propositionally implies ${\psi^{\circ}_{n_i}}$. Because $\mathbb{W}_i({\psi^{\circ}_{m_i - 1}}) = 1$ and $\mathbb{W}_i\in\mathcal{PC}(D_{n_i})$, this implies $\mathbb{W}_i\in\mathcal{PC}({D^{\circ}}_{n_i})$, i.e., $\mathbb{W}_i$ was plausible at time step $n_i$ according to ${{\overline{D}}^{\circ}}$. But then we have that the sequence of values $\mathbb{W}_i ( {\textstyle \sum_{j \leq n_i} T_j({\overline{\mathbb{P}}}) } )  \geq \mathbb{W}_i ( {\textstyle \sum_{j \leq n_i} T^\circ_j({{\overline{\mathbb{P}}}^{\circ}}) } )-1$ is unbounded below, contradicting that ${\overline{T}}^\circ$ exploits ${{\overline{\mathbb{P}}}^{\circ}}$ over ${{\overline{D}}^{\circ}}$.
 
 Thus we have shown that, assuming that ${\overline{T}}^\circ$ exploits ${{\overline{\mathbb{P}}}^{\circ}}$ over ${{\overline{D}}^{\circ}}$, also ${\overline{T}}$ exploits ${\overline{\mathbb{P}}}$ over ${\overline{D}}$. This contradicts that ${\overline{\mathbb{P}}}$ is a logical inductor, so in fact it cannot be that ${\overline{T}}^\circ$ exploits ${{\overline{\mathbb{P}}}^{\circ}}$; thus ${{\overline{\mathbb{P}}}^{\circ}}$ is a logical inductor over ${{\overline{D}}^{\circ}}$, as desired. ◻
-:::
+</callout>
 
 [^note-1]: Because ${\mathsf{PA}}$ is a first-order theory, and the only assumption we made about $\mathcal{L}$ is that it is a propositional logic, note that the axioms of first-order logic—namely, specialization and distribution—must be included as theorems in ${\overline{D}}$.
 [^note-2]: _In particular, expressible features are a generalization of arithmetic circuits. The specific definition is somewhat arbitrary; what matters is that expressible features be (1) continuous; (2) compactly specifiable in polynomial time; and (3) expressive enough to identify a variety of inefficiencies in a market._

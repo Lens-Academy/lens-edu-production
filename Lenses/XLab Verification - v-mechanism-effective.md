@@ -1,28 +1,30 @@
 ---
 id: '783c38a6-2552-4902-96bf-48de75aa30ad'
-title: "What makes a verification mechanism effective?"
-tldr: "Before you learn how any verification mechanism works, write down your guesses: how buildable, how politically feasible, how much it proves, and how durable it is. Rank twelve mechanisms on those four lanes, keep the set, and use it as a baseline as you learn more in Part 2 and the separate capstone."
-summary_for_tutor: "Imported from XLab's Verification curriculum; preserve source framing. Opens with the module objectives and four metric definitions (technical feasibility, political feasibility, verification effectiveness, durability), each with XLab's low and high anchor examples, plus a closed callout on the page giving each metric's five rung labels. The mechanism-sort widget then runs the rating exercise itself: twelve mechanism cards, four five-rung scales each, markers landing on four ranking lanes, sealed at the end. Do not reveal the reference map or grade against it; that comparison belongs to the separate capstone after Parts 1 and 2. A short page note after the widget says there is no key and no score, then an open question on the heuristics used. Then the Swiss-cheese section, a one-line lead-in to the evidence-taxonomies widget (five maps of the same twelve mechanisms, with per-mechanism placement panels and the strengths and limits of each map inside the widget), and three choice checks built from those maps."
+title: "What Makes a Verification Mechanism Effective?"
+tldr: "Before you learn how any verification mechanism works, write down your guesses: how buildable, how politically feasible, how much it proves, and how durable it is. Rank twelve mechanisms on those four lanes, keep the set, and use it as a baseline as you learn more in Compute Verification 2 and the separate capstone."
+summary_for_tutor: "Adapted from the source lesson; preserve its framing. Opens with the module objectives and four metric definitions (technical feasibility, political feasibility, verification effectiveness, durability), each with the source lesson's low and high anchor examples, plus a closed callout on the page giving each metric's five rung labels. The mechanism-sort widget then runs the rating exercise itself: twelve mechanism cards, four five-rung scales each, markers landing on four ranking lanes, sealed at the end. Do not reveal the reference map or grade against it; that comparison belongs to the separate capstone after Compute Verification 1 and 2. A short page note after the widget says there is no key and no score, then an open question on the heuristics used. Then the Swiss-cheese section, a one-line lead-in to the evidence-taxonomies widget (five maps of the same twelve mechanisms, with per-mechanism placement panels and the strengths and limits of each map inside the widget), and three choice checks built from those maps."
 tags: [wip]
 reading_minutes: 40
 tutor_minutes: 12
 ---
 #### Text
 content::
-This module introduces four main areas of verification mechanisms: hardware, cloud, intelligence, and human. Week 5 examines hardware in detail; Part 2 continues with the other three. Each layer has its own strengths and weaknesses, evaluated on important metrics like technical feasibility and political feasibility.
+This module introduces four main areas of verification mechanisms: hardware, cloud, intelligence, and human. Unit 5 examines hardware in detail; Compute Verification 2 continues with the other three. Each layer has its own strengths and weaknesses, evaluated on important metrics like technical feasibility and political feasibility.
 
-:::callout {title="Across Parts 1 and 2, you will work toward these goals:" tone="blue"}
+<callout title="Across Compute Verification 1 and 2, you will work toward these goals:" tone="blue">
 1. Explain the relative strengths, weaknesses, current state of implementation, and most realistic path forward for hardware, cloud, intelligence, and human mechanisms, including overlaps and dependencies.
 2. Evaluate any verification mechanism by the claims they test, the evidence they produce, cost of implementation, deployment maturity, and principal failure modes, including actors likely to break it and why.
 3. Explain the confidentiality–verifiability tension and identify the most promising privacy-preserving verification mechanisms.
 4. Distinguish costly from cheap signals: robust mechanisms that would force an evader to attack multiple independent streams vs. weak mechanisms whose results need to be corroborated by independent sources.
-:::
+</callout>
 
 \## Feasibility Intuitions
 
-Before we dive in, record your baseline intuitions: rank each mechanism across four metrics using your current understanding. Keep these rankings so you can revisit them as you learn more in Part 2 and the separate capstone.
+Before we dive in, record your baseline intuitions: rank each mechanism across four metrics using your current understanding. Keep these rankings so you can revisit them as you learn more in Compute Verification 2 and the separate capstone.
 
-**1. Technical feasibility.** Does the technical infrastructure and requisite research exist to build and run this mechanism at operable scale today? Includes technological maturity, dependencies, cost, and small-enough error rates.
+{++{"author":"Luc's AI","timestamp":1795997121198}@@Under each metric, the Low and High entries are example mechanisms that mark the two ends of its scale. Some of them also appear as cards in the rating exercise below.
+
+++}**1. Technical feasibility.** Does the technical infrastructure and requisite research exist to build and run this mechanism at operable scale today? Includes technological maturity, dependencies, cost, and small-enough error rates.
 
 | Low | High |
 | --- | --- |
@@ -49,7 +51,7 @@ Before we dive in, record your baseline intuitions: rank each mechanism across f
 
 Rate each mechanism on four metrics; every rating drops it onto the ranking lanes below, so you can see your full ordering take shape. Keep the set for comparison with the reference map in the separate capstone.
 
-:::callout {title="How the four metrics are defined, and what each rung means (open before you rate)" tone="neutral" collapse="closed"}
+<callout title="How the four metrics are defined, and what each rung means (open before you rate)" tone="neutral" {--{"author":"Luc's AI","timestamp":1795997126743}@@collapse="closed">--}{++{"author":"Luc's AI","timestamp":1795997126743}@@collapse="open">++}
 **Technical feasibility.** Can this be built and run at the required scale today, not in a demo, not in five years? How mature is the underlying technology? What dependencies does it drag in? What does it cost to build and operate? What are the error rates in the field? Rungs: Not close, Research, Prototype, Buildable, Running.
 
 **Political feasibility.** Would the specific parties whose cooperation is required actually adopt and enforce it, now or under conditions you can name? What are the incentives of the parties who must act? How intrusive is it, and what does it cost in confidentiality? Does it have an institutional home, who runs it? Enforcement, not just signature. Rungs: Non-starter, Rivals yield, Hard bargain, Willing, Piggybacks.
@@ -57,7 +59,7 @@ Rate each mechanism on four metrics; every rating drops it onto the ranking lane
 **Verification effectiveness.** How much verification does it actually deliver when it runs? Evidence strength: loose inference or specific proof, against a motivated evader? Threat-surface coverage: which actors and which activities does it see? Weak on either dimension caps the score: conclusive proof about a sliver is as limited as vague hints about everyone. Rungs: Near nothing, Weak/narrow, Capped, Solid, Strong & broad.
 
 **Durability.** How fast does it decay, from technical progress, adversary adaptation, or political change? Does technical progress erode its assumptions? Can adversaries adapt around it? Does it survive political change? A high scorer works about as well in five years as today. Rungs: Leaking now, Decaying, Needs upkeep, Ages slowly, Decade-proof.
-:::
+</callout>
 
 #### Text
 content::
@@ -93,7 +95,7 @@ The Swiss-cheese model asks us to combine defenses whose holes do not line up. T
 
 \## Evidence Taxonomies
 
-It’s important to note that the way we’ve taxonomized verification mechanisms in this course is not necessarily the only or most accepted way to do so. There are several different ways you can taxonomize the evidence streams of verification, according to your writing goals and audience context. We’ve chosen the hardware/cloud/intel/human four buckets, the by-layer taxonomy, for pedagogical simplicity. Keep in mind that when going forwards, you should proactively think about the best taxonomy or categorization level for your audience; think back to the upstream and downstream exercises you completed in [[../Lenses/XLab Verification - v-scoping-upstream-downstream|earlier this week]]. For instance, you’d want to prioritize mechanisms by policy goal when speaking to congressional officials, while you’d want to focus more on the easy-to-visualize by-layer organization for educational purposes.
+It’s important to note that the way we’ve taxonomized verification mechanisms in this course is not necessarily the only or most accepted way to do so. There are several different ways you can taxonomize the evidence streams of verification, according to your writing goals and audience context. We’ve chosen the hardware/cloud/intel/human four buckets, the by-layer taxonomy, for pedagogical simplicity. Keep in mind that when going forwards, you should proactively think about the best taxonomy or categorization level for your audience; think back to the upstream and downstream exercises you completed [[../Lenses/XLab Verification - v-scoping-upstream-downstream|earlier in this unit]]. For instance, you’d want to prioritize mechanisms by policy goal when speaking to congressional officials, while you’d want to focus more on the easy-to-visualize by-layer organization for educational purposes.
 
 \### Five maps of the evidence
 
@@ -145,7 +147,7 @@ feedback-instructions:: Evading state: satellite imagery, power-draw monitoring,
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
-XLab. "2.0 What makes a verification mechanism effective?" *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/mechanism-effective)
+<callout title="Works cited" tone="neutral" collapse="closed">
+XLab. "2.0 What Makes a Verification Mechanism Effective?" *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/mechanism-effective)
 *The source lesson this page adapts, including the mechanism-sort and evidence-taxonomies widgets.*
-:::
+</callout>

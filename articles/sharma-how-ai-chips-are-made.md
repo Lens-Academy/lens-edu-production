@@ -71,15 +71,15 @@ The cheapest stage in the chain to fund and one of the most concentrated. Three 
 
 *1,683 words / 7 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 Chip design turns an idea for a new chip into a complete blueprint. A chip holds billions of transistors, tiny electrical switches, and the blueprint fixes where each one sits and how it is wired to the others. The chip works in ticks, and a signal has to cross those wires within one tick, less than a billionth of a second. Software from three companies, Synopsys, Cadence and Siemens, lays out a plan like that, checks it and signs it off, and a chip factory accepts only designs that have passed those tools. The factory prints each layer of the design onto silicon through a stencil, and changing the plan after that costs a fresh set of stencils and several months. Withhold the software and no new chip can be designed.
-:::
+</callout>
 
 ### In short ^in-short
 
 Three vendors sell every complete design flow used at the leading edge [3](https://newsletter.semianalysis.com/p/eda-market-primer). Design is cheap next to what it commits: tens of millions of dollars of engineering and masks decide what tens of billions of dollars of factory capacity will make [1](https://newsletter.semianalysis.com/p/the-dark-side-of-the-semiconductor). It is the control a government can impose fastest, and the one China is closest to neutralizing, though CSET still finds no complete domestic flow [17](https://cset.georgetown.edu/article/semiconductors-more-u-s-leverage-more-bad-news-for-beijing-part-3/). The largest buyers now design their own parts, with Broadcom doing the implementation and the buyer's name on the product [11](https://investors.broadcom.com/news-releases/news-release-details/openai-and-broadcom-announce-strategic-collaboration-deploy-10).
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** Extreme
 
 **Substitutability:** Hard. Only three complete sets of chip design software exist, and a fourth would have to be written from nothing and approved by a foundry.
@@ -113,7 +113,7 @@ China designs its own AI accelerators, but Huawei's best, the Ascend 950, delive
 **Where the US stands**
 
 The United States has the two largest design-software vendors and the leading custom-chip design houses. Siemens EDA is German-owned, but the American technology inside it still needs US export licenses.
-:::
+</callout>
 
 Design is the only stage in this chain with no factory, and the one a foreign government can shut off fastest. In 2025 one did. For five weeks, every Chinese chip designer lost the software that turns a design into something a factory can print.
 
@@ -213,50 +213,50 @@ On Epoch AI's estimates, Huawei's flagship chip for 2026, the Ascend 950, delive
 - **Design services depth.** Whether a partner can carry a customer's circuit list to a finished mask set on the newest node.
 - **Legal exposure.** How much of the flow is US-origin technology, and so subject to export licensing.
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 5: What does chip design produce?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 5: What does chip design produce?" tone="neutral" collapse="closed">
 A blueprint of the chip: where each transistor sits and how it is wired.
 
 A chip factory builds only designs that have passed checks in approved design software. [[#^how-it-works|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 5: Who sells the software used to design leading-edge chips?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 5: Who sells the software used to design leading-edge chips?" tone="neutral" collapse="closed">
 Three firms: Synopsys, Cadence and Siemens EDA.
 
 Together they held more than 85 percent of the market in 2025. [[#^who-makes-it|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 5: Why is that software hard to replace?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 5: Why is that software hard to replace?" tone="neutral" collapse="closed">
 A new vendor would have to write a complete set of tools from nothing and get a foundry to approve it.
 
 Each foundry certifies its process against specific versions of the existing tools. [[#^the-chokepoint|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 5: Can China design the newest chips on its own software?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 5: Can China design the newest chips on its own software?" tone="neutral" collapse="closed">
 Not yet.
 
 CSET finds that Chinese design software cannot handle the newest chips. In 2025 the United States stopped these sales to China for five weeks. [[#^the-chokepoint|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 5 of 5: How far behind Nvidia is Huawei's best AI chip?" tone="neutral" collapse="closed"}
+<callout title="Card 5 of 5: How far behind Nvidia is Huawei's best AI chip?" tone="neutral" collapse="closed">
 About three to four years, on Epoch AI's estimate.
 
 Huawei's flagship for 2026, the Ascend 950, delivers about half the computing performance of Nvidia's H100, which began shipping in 2022. [[#^the-chokepoint|Reread: The chokepoint]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Five things to remember" tone="green"}
+<callout title="Five things to remember" tone="green">
 - Chip design turns an idea into a blueprint, and a factory builds only designs checked in approved software.
 - Synopsys, Cadence and Siemens EDA sell the software used to design every leading-edge chip.
 - A new vendor would have to write a complete set of tools and win a foundry's approval.
 - China designs its own AI chips but cannot yet design the newest ones on its own software.
 - Huawei's best AI chip trails Nvidia's by three to four years, on Epoch AI's estimate.
-:::
+</callout>
 
-:::callout {title="Sources (19)" tone="neutral" collapse="closed"}
+<callout title="Sources (19)" tone="neutral" collapse="closed">
 1. [The Dark Side Of The Semiconductor Design Renaissance – Fixed Costs Soaring Due To Photomask Sets, Verification, and Validation](https://newsletter.semianalysis.com/p/the-dark-side-of-the-semiconductor). SemiAnalysis · 24 July 2022. Tier B.
 2. [Ironwood: The first Google TPU for the age of inference](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/). Google · 9 April 2025. Tier A.
 3. [EDA Market Primer](https://newsletter.semianalysis.com/p/eda-market-primer). SemiAnalysis · 21 May 2026. Tier B.
@@ -276,7 +276,7 @@ Huawei's flagship for 2026, the Ascend 950, delivers about half the computing pe
 17. [Semiconductors: More U.S. Leverage, More Bad News For Beijing (Part 3)](https://cset.georgetown.edu/article/semiconductors-more-u-s-leverage-more-bad-news-for-beijing-part-3/). Center for Security and Emerging Technology (CSET) · 25 October 2021. Tier A.
 18. [Pushing the Limits: Huawei's AI Chip Tests U.S. Export Controls](https://cset.georgetown.edu/publication/pushing-the-limits-huaweis-ai-chip-tests-u-s-export-controls/). Center for Security and Emerging Technology (CSET) · 17 June 2024. Tier A.
 19. [Will Huawei catch up to Nvidia by 2030?](https://epoch.ai/publications/huaweis-roadmap-to-2031). Epoch AI · 24 September 2026. Tier A.
-:::
+</callout>
 
 ## Silicon and Wafers ^silicon-and-wafers
 
@@ -284,15 +284,15 @@ China makes almost all of the world's polysilicon and almost none of the 300 mm 
 
 *1,424 words / 6 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 Every chip is built on a wafer, a thin round slice of silicon about 30 centimeters across that carries hundreds of chips at once. Making one starts with sand, which is silicon bound to oxygen. The sand is refined until, of every hundred billion atoms, fewer than one is anything other than silicon. The silicon is melted, a small seed crystal is lowered to the surface and drawn slowly back up, and the melt freezes onto it as one long cylinder, a single crystal with its atoms in one unbroken orderly pattern from end to end. Saws cut the cylinder into discs, and each disc is polished until its surface is flat to within a few atoms, right out to the edge. Only five companies in the world make these wafers to that standard, and none of them is American or Chinese.
-:::
+</callout>
 
 ### In short ^in-short-2
 
 The wafer is a cheap input and a concentrated one: five firms and $11.4 billion of revenue sit under every leading-edge chip [5](https://www.siltronic.com/fileadmin/investorrelations/2026/Q1/20260429_Siltronic_InvestorPresentation__.pdf) [1](https://www.prnewswire.com/news-releases/semi-reports-2025-annual-worldwide-silicon-wafer-shipments-and-revenue-results-302683028.html). China's polysilicon dominance is real but in the wrong grade, and its 300 mm position is small [6](https://cset.georgetown.edu/wp-content/uploads/The-Semiconductor-Supply-Chain-Issue-Brief-1.pdf). The epitaxial mix matters more than the square inches, because that is what AI demand buys and where the incumbents make money. The failed move to 450 mm showed that this stage of the chain changes over decades.
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** High
 
 **Substitutability:** Moderate. Five firms already make 300 mm wafers that fabs have approved, but a fab has to test and approve a new supplier separately for every chip it makes.
@@ -326,7 +326,7 @@ China made about 93 percent of the world's polysilicon in 2023, but 98 percent o
 **Where the US stands**
 
 No American firm makes wafers in volume. Hemlock makes polysilicon in Michigan, and GlobalWafers of Taiwan took a CHIPS Act award of up to $406 million toward a $3.5 billion Texas plant that opened in May 2025.
-:::
+</callout>
 
 The whole world market for silicon wafers came to $11.4 billion of revenue on 12,973 million square inches in 2025 [1](https://www.prnewswire.com/news-releases/semi-reports-2025-annual-worldwide-silicon-wafer-shipments-and-revenue-results-302683028.html). That is a small fraction of Nvidia's data center revenue, and every leading-edge chip behind it was built on one of these discs.
 
@@ -418,43 +418,43 @@ One fatal defect ruins far more silicon on a GPU die that fills a whole printed 
 - **Diameter**, where 300 mm carries every leading-edge node and 99.7 percent of capacity at 45 nm and below [6](https://cset.georgetown.edu/wp-content/uploads/The-Semiconductor-Supply-Chain-Issue-Brief-1.pdf).
 - **Contract structure**, since long-term agreements set price and volume years ahead and keep a jump in demand from moving the price.
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: What is a wafer?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: What is a wafer?" tone="neutral" collapse="closed">
 A thin disc of pure silicon, about 30 centimeters across, that carries hundreds of chips.
 
 It is sliced from a single crystal and polished flat to within a few atoms. [[#^how-it-works-2|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Who makes the wafers for leading-edge chips?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Who makes the wafers for leading-edge chips?" tone="neutral" collapse="closed">
 Five firms, in Japan, Taiwan, Germany and South Korea.
 
 They are Shin-Etsu, SUMCO, GlobalWafers, Siltronic and SK Siltron. None is American or Chinese. [[#^who-makes-it-2|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: Why does switching wafer suppliers take years?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: Why does switching wafer suppliers take years?" tone="neutral" collapse="closed">
 A fab must test and approve a new supplier separately for every chip it makes.
 
 The switch takes two to five years. [[#^the-chokepoint-2|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: China makes most of the world's polysilicon. Why does that give it little hold over chip wafers?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: China makes most of the world's polysilicon. Why does that give it little hold over chip wafers?" tone="neutral" collapse="closed">
 Almost all of it is solar grade, too impure for chips.
 
 In 2023, 98 percent of China's output was solar grade. Chinese firms held under 1 percent of the 300 mm wafer market in 2021. [[#^the-chokepoint-2|Reread: The chokepoint]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - Every chip starts on a wafer, a polished disc of pure silicon about 30 centimeters across.
 - Five firms in Japan, Taiwan, Germany and South Korea make the wafers for leading-edge chips.
 - A fab needs two to five years to approve a new wafer supplier.
 - China makes most of the world's polysilicon, but almost all of it is too impure for chips.
-:::
+</callout>
 
-:::callout {title="Sources (13)" tone="neutral" collapse="closed"}
+<callout title="Sources (13)" tone="neutral" collapse="closed">
 1. [SEMI Reports 2025 Annual Worldwide Silicon Wafer Shipments and Revenue Results](https://www.prnewswire.com/news-releases/semi-reports-2025-annual-worldwide-silicon-wafer-shipments-and-revenue-results-302683028.html). PR Newswire · 10 February 2026. Tier A.
 2. [Mineral Commodity Summaries 2026](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf). U.S. Geological Survey · 5 February 2026. Tier A.
 3. [SUMCO, production processes page](https://www.sumcosi.com/english/products/process/). SUMCO. Tier A.
@@ -468,7 +468,7 @@ In 2023, 98 percent of China's output was solar grade. Chinese firms held under 
 11. [The Mineral Industry of China in 2020-2021](https://pubs.usgs.gov/myb/vol3/2023/myb3-2023-china.pdf). U.S. Geological Survey · 17 February 2026. Tier A.
 12. [GlobalWafers America Officially Opens for Business - GlobalWafers Co., Ltd. All rights reserved.](https://www.sas-globalwafers.com/en/gwc_news_en_20250516/). GlobalWafers · 15 May 2025. Tier A.
 13. [Biden-Harris Administration Announces CHIPS Incentives Awards with GlobalWafers to Support Domestic Production of Silicon Wafers](https://www.commerce.gov/news/press-releases/2024/12/biden-harris-administration-announces-chips-incentives-awards). U.S. Department of Commerce · 17 December 2024. Tier A.
-:::
+</callout>
 
 ## Chemicals, Gases and Photoresist ^chemicals-gases-and-photoresist
 
@@ -476,15 +476,15 @@ A few hundred chemicals separate a blank wafer from a working chip. Japan makes 
 
 *1,467 words / 6 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 Photoresist is a coating that changes wherever light hits it. A machine spins a coat of it, thinner than a soap bubble, across the wafer. Light shines through a stencil onto the coat, and a liquid wash then takes away the parts the light reached. What remains is a pattern, and the next machine cuts that pattern into the wafer beneath, a step called etching. A few hundred other gases and liquids lay down layers, strip them off and clean the wafer between steps. All of them have to be clean to about one stray metal atom in every trillion. Each formula is approved for one factory and one product at a time, and a new supplier has to earn that approval from scratch, so a second source takes years. Nine tenths of the world's photoresist comes from Japan, and no factory can swap it out quickly.
-:::
+</callout>
 
 ### In short ^in-short-3
 
 Photoresist is the most concentrated input at this stage: about 90 percent Japanese in 2021 and 78 percent in 2023 [3](https://cset.georgetown.edu/wp-content/uploads/The-Semiconductor-Supply-Chain-Issue-Brief-1.pdf) [4](https://www.meti.go.jp/policy/mono_info_service/joho/conference/semicon_digital/0014/handeji14-4.pdf), with one of the largest suppliers now 84 percent owned by a Japanese state fund [5](https://www.jiccapital.co.jp/en/news/.assets/E_20240417_JIC_JICC_PressRelease.pdf). Individual molecules are far more concentrated than the gas industry that sells them: neon and nitrogen trifluoride come from a handful of plants. China's gallium, germanium and antimony controls affect non-silicon chips and optics but not a silicon GPU, and the gallium suspension runs for one year from November 2025 [14](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf). The qualification cycle matters more than the spot price, because every disruption so far was absorbed within a year and each one added a second source somewhere.
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** High
 
 **Substitutability:** Moderate. Rated on photoresist, the hardest input in this stage: Japan makes about four-fifths of it, and Korea needed five years to develop substitutes.
@@ -518,7 +518,7 @@ China cannot make photoresist for extreme-ultraviolet printing or for the finest
 **Where the US stands**
 
 American firms are strong in filters, containers, polishing slurries and gas delivery: Entegris, DuPont and Air Products. They are nearly absent from advanced photoresist since JSR of Japan bought Inpria, an American startup, in 2021.
-:::
+</callout>
 
 A modern fab is a chemical plant with lithography attached. Air Liquide alone supplies more than 200 molecules and roughly 50,000 cylinders a year [1](https://www.airliquide.com/group/activities/electronics). None of it costs much by the metric ton, and any one of them missing stops the fab.
 
@@ -599,43 +599,43 @@ The slower risk is the European Union's proposed restriction on PFAS, the long-l
 - **Transportability**: bulk gases are made on site at the fab, and only cylinder-shipped specialty gases can be embargoed.
 - **Byproduct exposure**: gallium is recovered mostly from bauxite refining and germanium from zinc concentrates, so supply depends on another industry's economics [14](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf).
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: What does photoresist do?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: What does photoresist do?" tone="neutral" collapse="closed">
 It holds the pattern printed by light, so the next step can etch that pattern into the wafer.
 
 A wash removes the parts the light reached. The pattern that remains guides the etch. [[#^how-it-works-3|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Which country makes most of the world's photoresist?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Which country makes most of the world's photoresist?" tone="neutral" collapse="closed">
 Japan.
 
 Japan made about 90 percent in 2021 and 78 percent in 2023. [[#^who-makes-it-3|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: Why does replacing a photoresist supplier take years?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: Why does replacing a photoresist supplier take years?" tone="neutral" collapse="closed">
 Each formula is approved for one layer of one product at one factory.
 
 After Japan's 2019 export licenses, Korea needed five years to build substitutes. [[#^the-chokepoint-3|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: Do China's controls on gallium and germanium hurt silicon AI chips?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: Do China's controls on gallium and germanium hurt silicon AI chips?" tone="neutral" collapse="closed">
 Very little. Neither metal goes into a silicon chip.
 
 Both go into optics and non-silicon chips such as LEDs and lasers. [[#^the-chokepoint-3|Reread: The chokepoint]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - Photoresist holds the pattern printed by light so the next step can etch it into the wafer.
 - Japan makes most of the world's photoresist: about 90 percent in 2021 and 78 percent in 2023.
 - Each resist is approved for one layer of one product at one factory, so a new supplier takes years.
 - China's gallium and germanium controls hit optics and non-silicon chips, and barely touch a silicon GPU.
-:::
+</callout>
 
-:::callout {title="Sources (16)" tone="neutral" collapse="closed"}
+<callout title="Sources (16)" tone="neutral" collapse="closed">
 1. [Electronics | Air Liquide](https://www.airliquide.com/group/activities/electronics). Air Liquide. Tier A.
 2. [JSR Agrees to Acquire EUV Pioneer Inpria Corporation | 2021 | News](https://www.jsr.co.jp/jsr_e/news/2021/20210917.html). JSR Corporation · 17 September 2021. Tier A.
 3. [The Semiconductor Supply Chain - Issue Brief](https://cset.georgetown.edu/wp-content/uploads/The-Semiconductor-Supply-Chain-Issue-Brief-1.pdf). Center for Security and Emerging Technology (CSET) · 21 January 2021. Tier A.
@@ -652,7 +652,7 @@ Both go into optics and non-silicon chips such as LEDs and lasers. [[#^the-choke
 14. [Mineral Commodity Summaries 2026](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf). U.S. Geological Survey · 5 February 2026. Tier A.
 15. [Mineral Commodity Summaries 2026](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf). U.S. Geological Survey · 5 February 2026. Tier A.
 16. [ECHA supports PFAS restriction with targeted derogations](https://echa.europa.eu/-/echa-supports-pfas-restriction-with-targeted-derogations). European Chemicals Agency · 26 March 2026. Tier A.
-:::
+</callout>
 
 ## Lithography ^lithography
 
@@ -660,15 +660,15 @@ The most concentrated stage in the chain. One firm in the Netherlands builds eve
 
 *1,564 words / 7 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 Lithography prints the pattern of a circuit onto the wafer. A machine holds a stencil of one layer of the circuit up to a lamp and projects the image, four times smaller, onto the silicon. Light cannot draw a line much finer than its own wave, so the finer the lines, the shorter the wavelength of light needed to print them. Air soaks up the shortest light now in use, so the machine has to print in a vacuum. Only one company has ever built a machine that prints with it, and it is Dutch. Export controls are government rules on who a company may sell to. Every advanced chip passes through that firm's machines, so a rule aimed at it reaches all advanced chipmaking.
-:::
+</callout>
 
 ### In short ^in-short-4
 
 ASML, in Veldhoven, using Zeiss mirrors from Oberkochen, sets the resolution of every leading-edge AI chip. ASML booked 48 EUV systems in 2025, four of them High-NA [1](https://ourbrand.asml.com/m/419103cb23dfeaa4/original/asml-2025-annual-report-financial-performance-section.pdf). Export controls cut China's share of ASML system sales from 41 percent in 2024 to 33 percent in 2025 [4](https://ourbrand.asml.com/m/3136300aa4999bc1/original/2026_01_28_Presentation-Investor-Relations-Q4-2025.pdf), and China's answer is domestic immersion DUV plus an EUV prototype that has not yet made a chip. No announced program changes this bottleneck before 2030.
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** Extreme
 
 **Substitutability:** Very hard. ASML is the only maker of EUV scanners, only Zeiss can polish their mirrors, and a state-funded Chinese team has made the light but has not printed a chip.
@@ -699,7 +699,7 @@ No EUV scanner has ever been sold to a customer in China. CSIS judges that China
 **Where the US stands**
 
 No American firm makes scanners. The US government still controls who may buy them, through Dutch export licenses, the American-made parts inside each machine, and its entity list of firms that may not be supplied.
-:::
+</callout>
 
 Every transistor in an AI accelerator gets its shape from a machine one company builds. ASML sold 327 lithography systems in 2025, 48 of them extreme ultraviolet, and nobody else sells EUV [1](https://ourbrand.asml.com/m/419103cb23dfeaa4/original/asml-2025-annual-report-financial-performance-section.pdf).
 
@@ -843,43 +843,43 @@ For AI accelerators, EUV is the point of control. It prints the finest layers, t
 - **Field size.** The patch of wafer one exposure covers. High-NA halves it, so big AI dies must be stitched until 12-inch masks arrive [8](https://www.asml.com/en/company/stories/2024/5-things-high-na-euv).
 - **Source power.** Brighter light, more wafers an hour, which is why the 1,000-watt demonstration matters [7](https://ourbrand.asml.com/m/8ab959d4926657b/original/asml-2025-annual-report-strategic-report-section.pdf).
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: What does lithography do?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: What does lithography do?" tone="neutral" collapse="closed">
 It prints each layer of a chip's circuit onto the wafer.
 
 The machine projects the image of a stencil, four times smaller, onto the silicon. [[#^how-it-works-4|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Why do the finest layers need extreme-ultraviolet (EUV) light?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Why do the finest layers need extreme-ultraviolet (EUV) light?" tone="neutral" collapse="closed">
 Finer lines need light of a shorter wavelength, and EUV has the shortest in use.
 
 Air and glass absorb EUV light, so the machine works in a vacuum and uses mirrors instead of lenses. [[#^how-it-works-4|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: Who makes EUV machines?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: Who makes EUV machines?" tone="neutral" collapse="closed">
 Only ASML, in the Netherlands.
 
 ASML booked 48 EUV systems in 2025. Its mirrors come from one supplier, Zeiss. [[#^who-makes-it-4|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: Can China buy or build an EUV machine?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: Can China buy or build an EUV machine?" tone="neutral" collapse="closed">
 No. None has been sold to China, and its own prototype has printed no chip.
 
 China's answer so far is domestic immersion DUV machines, which use longer-wavelength light. [[#^controls-and-chinas-answer|Reread: Controls and China's answer]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - Lithography prints each layer of a chip's circuit onto the wafer.
 - The finest layers need extreme-ultraviolet light, which works only in a vacuum and with mirrors.
 - ASML of the Netherlands is the only maker of EUV machines, and Zeiss is the only maker of their mirrors.
 - No EUV machine has been sold to China, and its own prototype has printed no chip.
-:::
+</callout>
 
-:::callout {title="Sources (26)" tone="neutral" collapse="closed"}
+<callout title="Sources (26)" tone="neutral" collapse="closed">
 1. [ASML 2025 Annual Report](https://ourbrand.asml.com/m/419103cb23dfeaa4/original/asml-2025-annual-report-financial-performance-section.pdf). ASML · 24 February 2026. Tier A.
 2. [TWINSCAN NXE:3400B: EUV lithography systems](https://www.asml.com/en/products/euv-lithography-systems/twinscan-nxe3400b). ASML. Tier A.
 3. [Lenses & mirrors - Lithography principles](https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors). ASML. Tier A.
@@ -906,7 +906,7 @@ China's answer so far is domestic immersion DUV machines, which use longer-wavel
 24. [One Year Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities](https://www.federalregister.gov/documents/2025/11/12/2025-19846/one-year-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed-entities). Federal Register (Commerce Department; Industry and Security Bureau) · 12 November 2025. Tier A.
 25. [China starts production of home-grown immersion DUV chipmaking tools, source says](https://www.reuters.com/world/china/china-starts-production-home-grown-immersion-duv-chipmaking-tools-source-2026-07-28/). Reuters · 28 July 2026. Tier B.
 26. [How China built its 'Manhattan Project' to rival the West in AI chips](https://www.reuters.com/world/china/how-china-built-its-manhattan-project-rival-west-ai-chips-2025-12-17/). Reuters · 17 December 2025. Tier B.
-:::
+</callout>
 
 ## Photomasks and Pellicles ^photomasks-and-pellicles
 
@@ -914,15 +914,15 @@ Every leading-edge chip depends on a business worth tens of billions of yen. Two
 
 *1,421 words / 6 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 A photomask is the stencil that lithography prints from, one for each layer of a chip. The same plate prints its layer on wafer after wafer, so one plate shapes millions of chips. No glass lets the short light now in use pass through, so instead of a window the plate is a mirror, built up from about forty pairs of very thin layers, and the light bounces off it. A dark pattern drawn on top of the mirror soaks up the light wherever no line should print. Any speck of dust on the plate repeats on every wafer it prints. Two Japanese firms make almost all of those mirrors. A business almost nobody has heard of can hold up every advanced chip in the world.
-:::
+</callout>
 
 ### In short ^in-short-5
 
 Photomasks are the cheapest chokepoint in this chain, which is why nobody has funded an entrant. Three blank suppliers in the world on AGC's count [6](https://www.agc.com/en/hub/pr/the-japanese-glass-behind-next-generation-chips.html), one of them describing its own share as exceptionally high [8](https://www.hoya.com/ir/2025/en/review/it.html), and a single-vendor actinic inspection tool [10](https://www.lasertec.co.jp/en/ir/plan/message.html) are needed for every EUV layer of every leading-edge accelerator. Pellicles remain unproven in production, so fabs trade throughput against defect risk product by product [11](https://www.asml.com/en/news/stories/2022/the-euv-pellicle-indistinguishable-from-magic). And mask-set costs of $10 million to $40 million decide which AI chips get designed [14](https://newsletter.semianalysis.com/p/the-dark-side-of-the-semiconductor).
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** Extreme
 
 **Substitutability:** Hard. Only three firms make the blank plates for EUV masks, and only Lasertec sells the tool that checks a finished mask in EUV light.
@@ -956,7 +956,7 @@ SMIC runs two mask shops of its own in Shanghai, but only for the older g-line, 
 **Where the US stands**
 
 Photronics is the largest mask maker that sells to outside customers, and KLA makes mask inspection tools, but no American firm makes an EUV mask blank or a tool that checks a mask in EUV light.
-:::
+</callout>
 
 Every EUV layer on an AI accelerator needs a flawless mask, built on a blank plate that two Japanese firms supply and passed by an inspection tool that one Japanese firm makes. AGC, one of the two, says it is the only company in the world that takes an EUV blank all the way from the glass to the finished coating [1](https://www.agc.com/en/news/detail/1203819_2814.html).
 
@@ -1034,43 +1034,43 @@ A decade on, no pellicle membrane is transparent, tough and long-lived at once, 
 - **Pellicle transmission and lifetime.** Transmission counts twice, and the best demonstrated carbon nanotube membranes pass 97 percent in a single crossing [12](https://www.imec-int.com/en/press/imec-demonstrates-cnt-pellicle-utilization-euv-scanner).
 - **Mask-set cost per node.** $10M to $40M at the leading edge, which decides which designs can use it [14](https://newsletter.semianalysis.com/p/the-dark-side-of-the-semiconductor).
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: What is a photomask?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: What is a photomask?" tone="neutral" collapse="closed">
 The stencil that lithography prints from, one for each layer of a chip.
 
 The same plate prints its layer on wafer after wafer, so any flaw on it repeats on every wafer. [[#^how-it-works-5|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: How many firms make the blank plates for EUV masks?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: How many firms make the blank plates for EUV masks?" tone="neutral" collapse="closed">
 Three, led by AGC and Hoya of Japan.
 
 Only one firm, Lasertec of Japan, sells the tool that checks a finished EUV mask in EUV light. [[#^who-makes-it-5|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: Why has no new firm entered the business?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: Why has no new firm entered the business?" tone="neutral" collapse="closed">
 The market is too small to pay for the years of work a newcomer would need.
 
 The existing suppliers spent about twenty years learning to make plates without defects. [[#^the-chokepoint-5|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: What masks can China make?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: What masks can China make?" tone="neutral" collapse="closed">
 Masks for older machines only.
 
 No Chinese firm makes an EUV mask blank or a tool that checks an EUV mask. [[#^the-chokepoint-5|Reread: The chokepoint]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - A photomask is the stencil for one layer of a chip, and any flaw on it repeats on every wafer.
 - Three firms make EUV mask blanks, and only Lasertec sells the tool that checks them in EUV light.
 - The market is too small to repay a newcomer for twenty years of learning to avoid defects.
 - China makes masks only for older machines.
-:::
+</callout>
 
-:::callout {title="Sources (16)" tone="neutral" collapse="closed"}
+<callout title="Sources (16)" tone="neutral" collapse="closed">
 1. [AGC to Boost Production Capacity of EUVL Photomask Blanks](https://www.agc.com/en/news/detail/1203819_2814.html). AGC · 27 April 2023. Tier A.
 2. [Photomask blanks - Shin-Etsu Chemical Co., Ltd.](https://www.shinetsu.co.jp/en/products/electronics-materials/photomask-blanks/). Shin-Etsu Chemical · 3 April 2019. Tier A.
 3. [The refined EUV mask model I.A. MAKHOTKIN1*, M. WU1, V. SOLTWISCH2, F. SCHOLZE2, V. PHILIPSEN1](https://arxiv.org/pdf/1912.09075). arXiv · 19 December 2019. Tier A.
@@ -1087,7 +1087,7 @@ No Chinese firm makes an EUV mask blank or a tool that checks an EUV mask. [[#^t
 14. [The Dark Side Of The Semiconductor Design Renaissance – Fixed Costs Soaring Due To Photomask Sets, Verification, and Validation](https://newsletter.semianalysis.com/p/the-dark-side-of-the-semiconductor). SemiAnalysis · 24 July 2022. Tier B.
 15. [Photronics Reports Full Year and Fourth Quarter Fiscal 2025 Results](https://www.globenewswire.com/news-release/2025/12/10/3203040/0/en/Photronics-Reports-Full-Year-and-Fourth-Quarter-Fiscal-2025-Results.html). GlobeNewswire (release by Photronics) · 10 December 2025. Tier A.
 16. [Mask Service](https://www.smics.com/en/site/mask). SMIC. Tier A.
-:::
+</callout>
 
 ## Deposition and Etch ^deposition-and-etch
 
@@ -1095,15 +1095,15 @@ Lithography prints the pattern; deposition and etch do the rest, over a thousand
 
 *1,561 words / 7 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 Deposition and etch build the chip itself, one layer at a time. Deposition lays down a film a few atoms thick. Lithography prints a pattern on it. Etch then eats away everything the pattern does not protect, and the next film goes down on top. A chip takes more than a thousand of these rounds. Some of the holes the etch cuts are hundreds of times deeper than they are wide, the shape of a finger-wide shaft dropping through several floors, and the film has to coat them right to the bottom. The etch has to eat one material and leave the one beside it untouched. Four firms in America, Japan and the Netherlands make most of these machines, and China has come closer to matching them here than anywhere else.
-:::
+</callout>
 
 ### In short ^in-short-6
 
 Deposition and etch are the volume business of a fab: over a thousand steps per wafer, four American, Japanese and Dutch firms taking most of the money, and no monopoly like ASML's in lithography. The AI roadmap makes each step harder faster than it adds steps, because gate-all-around, HBM and backside power ask each chamber for better selectivity and deeper holes. China has closed the gap fastest in deposition and etch and slowest in ALD, the tool gate-all-around logic depends on.
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** High
 
 **Substitutability:** Moderate. Most deposition and etch steps have three or four approved tool makers; atomic layer deposition is the exception.
@@ -1137,7 +1137,7 @@ Of all kinds of chipmaking tool, deposition and etch is where Chinese makers are
 **Where the US stands**
 
 Two of the three largest deposition and etch tool makers are American. The US government lists dry etch, atomic layer deposition and deep-hole deposition tools as controlled exports, and one rule also covers tools built outside the United States with American technology.
-:::
+</callout>
 
 Applied Materials and Lam Research, the two largest deposition and etch suppliers, booked $28.4 billion and $23.2 billion of revenue in their latest fiscal years [1](https://data.sec.gov/api/xbrl/companyconcept/CIK0000006951/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json) [2](https://www.sec.gov/Archives/edgar/data/707549/000070754926000033/lrcx_exhibitx991xq4x2026.htm).
 
@@ -1269,43 +1269,43 @@ The chokepoint is real but weaker than lithography's. Three or four credible ven
 - **Throughput.** Wafers per hour, which sets cost per layer and decides how many lots a fab can run.
 - **Particles and chamber matching.** How large a share of the defects a fab can tolerate comes from these tools, and whether one chamber behaves like the next, which metrology and inspection measure (see [[#^metrology-and-inspection|Metrology and inspection]]).
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: What do deposition and etch do?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: What do deposition and etch do?" tone="neutral" collapse="closed">
 Deposition lays down a thin film, and etch cuts away the parts the printed pattern leaves exposed.
 
 A chip takes more than a thousand of these rounds, one layer at a time. [[#^how-it-works-6|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Who makes most deposition and etch tools?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Who makes most deposition and etch tools?" tone="neutral" collapse="closed">
 Four firms: Applied Materials, Lam Research, Tokyo Electron and ASM International.
 
 They are American, Japanese and Dutch. No single firm dominates the way ASML does in lithography. [[#^who-makes-it-6|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: In which kind of chipmaking tool have Chinese makers come closest to the leaders?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: In which kind of chipmaking tool have Chinese makers come closest to the leaders?" tone="neutral" collapse="closed">
 Deposition and etch.
 
 Chinese suppliers held about 11 percent of dry etch and 7 percent of deposition in 2024. [[#^china-and-the-controls|Reread: China and the controls]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: Which deposition tool is China furthest behind in?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: Which deposition tool is China furthest behind in?" tone="neutral" collapse="closed">
 Atomic layer deposition, with under 1 percent of the market.
 
 The newest gate-all-around transistors depend on it. [[#^china-and-the-controls|Reread: China and the controls]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - Deposition lays down thin films and etch cuts them into patterns, over more than a thousand rounds per chip.
 - Four American, Japanese and Dutch firms make most of these tools, and none dominates.
 - Chinese makers have come closest to the leaders here, with about 11 percent of dry etch in 2024.
 - China is furthest behind in atomic layer deposition, which the newest transistors depend on.
-:::
+</callout>
 
-:::callout {title="Sources (25)" tone="neutral" collapse="closed"}
+<callout title="Sources (25)" tone="neutral" collapse="closed">
 1. [Revenue from Contract with Customer, Excluding Assessed Tax (us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax) reported by APPLIED MATERIALS INC /DE, XBRL company concept data](https://data.sec.gov/api/xbrl/companyconcept/CIK0000006951/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json). U.S. Securities and Exchange Commission (XBRL data for APPLIED MATERIALS INC /DE). Tier A.
 2. [LAM RESEARCH CORP, Form 8-K current report for the period ended 2026-07-29 (8-K)](https://www.sec.gov/Archives/edgar/data/707549/000070754926000033/lrcx_exhibitx991xq4x2026.htm). U.S. Securities and Exchange Commission (filing by LAM RESEARCH CORP) · 29 July 2026. Tier A.
 3. [The Semiconductor Supply Chain - Issue Brief](https://cset.georgetown.edu/wp-content/uploads/The-Semiconductor-Supply-Chain-Issue-Brief-1.pdf). Center for Security and Emerging Technology (CSET) · 21 January 2021. Tier A.
@@ -1331,7 +1331,7 @@ The newest gate-all-around transistors depend on it. [[#^china-and-the-controls|
 23. [Commerce Strengthens Export Controls to Restrict China's Capability to Produce Advanced Semiconductors for Military Applications](https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military). U.S. Bureau of Industry and Security · 2 December 2024. Tier A.
 24. [Expansion of End-User Controls To Cover Affiliates of Certain Listed Entities](https://www.govinfo.gov/content/pkg/FR-2025-09-30/pdf/2025-19001.pdf). U.S. Government Publishing Office (Federal Register) · 30 September 2025. Tier A.
 25. [One Year Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities](https://www.govinfo.gov/content/pkg/FR-2025-11-12/pdf/2025-19846.pdf). U.S. Government Publishing Office (Federal Register) · 12 November 2025. Tier A.
-:::
+</callout>
 
 ## Metrology and Inspection ^metrology-and-inspection
 
@@ -1339,15 +1339,15 @@ No fab is planned around measuring and inspecting wafers, and no fab works witho
 
 *1,541 words / 7 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 Metrology and inspection are the factory's quality control. Between the steps that build a chip, another machine looks the wafer over. It checks whether the lines are the right width, whether this layer landed squarely on the last one, and whether a speck of dirt has killed a circuit. An AI accelerator is the part built to run AI, and its main chip, the one that does the calculating, is one of the largest cut from a wafer. A bigger chip is a bigger target for a speck. On a chip that size, halving the stray specks lifts the share of working chips from about half to about seven in ten. One American firm sells seven times as many of those machines as its nearest rival, so a chip factory, or fab, cut off from it can buy every other tool and still not learn why its chips fail.
-:::
+</callout>
 
 ### In short ^in-short-7
 
 Yield is set by defect density and die area, and AI accelerators have the largest dies in production. KLA holds about 57 percent of the market, six to seven times its nearest rival, and is still gaining [2](https://d1io3yog0oux5.cloudfront.net/_7791115a123b86b3f10b1a5eb5210224/klatencor/db/1166/10653/file/2026+Investor+Day+Master+Final_IR+copy.pdf), with Applied Materials, Lasertec, Hitachi High-Tech, ASML, Nova, Onto and Camtek splitting the rest [3](https://chipexplorer.eto.tech/?parentNode=N118&selectedNode=N60). KLA's packaging process control revenue is heading toward $1.1 billion in 2026 [1](https://d1io3yog0oux5.cloudfront.net/_b9ee755a5f60dd0fb3f9e27967aed6af/klatencor/db/1117/10668/letter_to_shareholders/KLA+Earnings+Shareholder+Letter+-+Q4+FY26.pdf). No one has recorded a Chinese gain in process control, which is why the controls on it are the ones China can least easily answer with domestic tools.
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** High
 
 **Substitutability:** Moderate. KLA is the largest maker of measuring and inspecting tools, but every kind has a second maker, so losing KLA would slow a fab without stopping it.
@@ -1382,7 +1382,7 @@ Of all major kinds of chipmaking tool, metrology and inspection is where Chinese
 **Where the US stands**
 
 KLA is the largest maker of metrology and inspection tools in the world. It puts its own 2024 share at 56.5 percent, or 6.5 times its nearest rival. CSET's Supply Chain Explorer puts it at 56.8 percent of the 2025 market. American firms hold 72 percent of this market and Japanese firms 14 percent. A December 2024 US rule added inspection and measurement tools for patterned 300 mm wafers to the controlled list, for tools that can find defects 21 nm across or smaller.
-:::
+</callout>
 
 Process control is about a tenth of what a fab spends on tools, out of a wafer equipment market of roughly $120 billion in 2025 [1](https://d1io3yog0oux5.cloudfront.net/_b9ee755a5f60dd0fb3f9e27967aed6af/klatencor/db/1117/10668/letter_to_shareholders/KLA+Earnings+Shareholder+Letter+-+Q4+FY26.pdf). At its March 2026 investor day KLA put its own 2024 share at 56.5 percent, six and a half times its nearest competitor [2](https://d1io3yog0oux5.cloudfront.net/_7791115a123b86b3f10b1a5eb5210224/klatencor/db/1166/10653/file/2026+Investor+Day+Master+Final_IR+copy.pdf); CSET's own count for 2025 is 56.8 percent [3](https://chipexplorer.eto.tech/?parentNode=N118&selectedNode=N60).
 
@@ -1502,43 +1502,43 @@ Process control is a chokepoint of concentration. Several firms can build a good
 - **Sampling plan.** How many wafers and sites per lot, a cost decision as much as a physics one, which sets what process control costs the fab.
 - **Time to result.** How fast a measurement reaches the process engineer, which sets the speed of yield learning.
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: What do metrology and inspection tools do?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: What do metrology and inspection tools do?" tone="neutral" collapse="closed">
 They check each wafer between steps for line width, layer alignment and defects.
 
 Their measurements tell a fab why its chips fail. [[#^how-it-works-7|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Why do AI chips depend so much on finding defects?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Why do AI chips depend so much on finding defects?" tone="neutral" collapse="closed">
 They are among the largest chips made, and a bigger chip is more likely to catch a defect.
 
 On a chip that size, halving the defects raises the share of working chips from about half to about seven in ten. [[#^packaging-ai-and-china|Reread: Packaging, AI and China]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: Who leads the market for these tools?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: Who leads the market for these tools?" tone="neutral" collapse="closed">
 KLA, an American firm, with about 57 percent.
 
 That is six to seven times its nearest rival. Every kind of tool still has a second maker. [[#^who-makes-it-7|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: How strong are Chinese makers of these tools?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: How strong are Chinese makers of these tools?" tone="neutral" collapse="closed">
 Weaker than in any other major kind of chipmaking tool.
 
 They held 0.7 percent of the market in 2025. [[#^packaging-ai-and-china|Reread: Packaging, AI and China]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - Metrology and inspection tools check each wafer between steps and tell a fab why its chips fail.
 - AI chips are among the largest made, so finding defects matters most for them.
 - KLA of the United States holds about 57 percent of the market, six to seven times its nearest rival.
 - Chinese makers are weakest here, with 0.7 percent of the market in 2025.
-:::
+</callout>
 
-:::callout {title="Sources (15)" tone="neutral" collapse="closed"}
+<callout title="Sources (15)" tone="neutral" collapse="closed">
 1. [Letter to Shareholders Q4 Fiscal 2026](https://d1io3yog0oux5.cloudfront.net/_b9ee755a5f60dd0fb3f9e27967aed6af/klatencor/db/1117/10668/letter_to_shareholders/KLA+Earnings+Shareholder+Letter+-+Q4+FY26.pdf). KLA Corporation · 27 July 2026. Tier A.
 2. [Compounding Sustainable Outperformance](https://d1io3yog0oux5.cloudfront.net/_7791115a123b86b3f10b1a5eb5210224/klatencor/db/1166/10653/file/2026+Investor+Day+Master+Final_IR+copy.pdf). KLA Corporation · 13 March 2026. Tier A.
 3. [Supply Chain Explorer: Advanced Chips](https://chipexplorer.eto.tech/?parentNode=N118&selectedNode=N60). Emerging Technology Observatory (ETO). Tier A.
@@ -1554,7 +1554,7 @@ They held 0.7 percent of the market in 2025. [[#^packaging-ai-and-china|Reread: 
 13. [Inside Beijing’s Chipmaking Offensive](https://cset.georgetown.edu/article/inside-beijings-chipmaking-offensive/). Center for Security and Emerging Technology (CSET) · 14 July 2025. Tier A.
 14. [Foreign-Produced Direct Product Rule Additions, and Refinements to Controls for Advanced Computing and Semiconductor Manufacturing Items](https://www.govinfo.gov/content/pkg/FR-2024-12-05/pdf/2024-28270.pdf). U.S. Government Publishing Office (Federal Register) · 5 December 2024. Tier A.
 15. [Commerce Strengthens Export Controls to Restrict China's Capability to Produce Advanced Semiconductors for Military Applications](https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military). U.S. Bureau of Industry and Security · 2 December 2024. Tier A.
-:::
+</callout>
 
 ## Transistors and the Front End ^transistors-and-the-front
 
@@ -1562,15 +1562,15 @@ Three companies can build a 2 nm-class transistor. Shrinking stopped lowering th
 
 *1,553 words / 7 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 The front end of a chip factory is the part that builds the transistors, the billions of tiny switches in every chip. Each switch is a valve. Current runs along a narrow strip of silicon called the channel, and a small voltage on a gate above the strip opens or shuts the flow. Shorter strips switch faster and more of them fit on a chip, but make the strip short enough and the valve stops sealing: current leaks through even when the gate is off, and the chip burns power doing nothing. The fix is to wrap the gate around all four sides of the strip, so it can squeeze the flow shut from every side, and that takes a long sequence of steps that have to run in exact order. Only three companies, TSMC, Intel and Samsung, can do it, a list so short that an export control can name every one of them.
-:::
+</callout>
 
 ### In short ^in-short-8
 
 Every gain since the FinFET era has come from process steps and new materials, while shrinking the geometry gave less each node. TSMC's own numbers show the density gain per node falling from 1.2 times at N2P to about 1.1 at A16 [4](https://www.tsmc.com/english/dedicatedFoundry/technology/platform_HPC_tech_advancedTech). Three companies can run a 2 nm-class process, and only TSMC runs it at volume for outside customers. SRAM has stopped shrinking, which is why accelerators keep their memory off the logic die. China can reach 5 nm-class geometry without EUV, and CSIS still judges that China cannot build a working EUV system, which is the gap the export controls defend [16](https://www.csis.org/blogs/strategic-technologies-blog/breakthroughs-or-boasts-assessing-recent-chinese-lithography).
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** Extreme
 
 **Substitutability:** Hard. Three firms make gate-all-around transistors, the newest kind, and none sells its process recipe.
@@ -1604,7 +1604,7 @@ SMIC ships a process it calls N+3, measured at 113.4 million transistors per squ
 **Where the US stands**
 
 Intel runs the only American-owned line that makes the newest transistors. Its 18A process brought gate-all-around transistors and backside power, where power is fed from under the transistors, to market together. Intel is also the first to use High-NA EUV scanners, the newest kind, in volume production.
-:::
+</callout>
 
 A Blackwell GPU is 208 billion switches on two dies, each the largest a lithography machine can print in one shot [1](https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/). Every switch has to turn on fully, turn off completely, and keep doing it for years. Making the switches is the front end of line; wiring them together is the back end.
 
@@ -1701,43 +1701,43 @@ See [[#^lithography|Lithography]] and [[#^geopolitics|Geopolitics]].
 - **SRAM scaling.** The cell that holds one bit has stopped shrinking, which caps how much cache an accelerator can afford.
 - **Cost per transistor.** No foundry publishes wafer prices, so the shrinking density gain per node is the proxy. On that proxy, cost per transistor is rising for the first time.
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: Why do the newest transistors wrap the gate around the channel?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: Why do the newest transistors wrap the gate around the channel?" tone="neutral" collapse="closed">
 To stop current leaking when the switch is off.
 
 Shorter channels switch faster but leak. A gate on all four sides can shut the flow off completely. [[#^how-it-works-8|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Which companies can make these gate-all-around transistors?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Which companies can make these gate-all-around transistors?" tone="neutral" collapse="closed">
 TSMC, Intel and Samsung.
 
 Only TSMC makes them in volume for outside customers. [[#^who-makes-it-8|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: Why is the front end hard for a new firm to enter?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: Why is the front end hard for a new firm to enter?" tone="neutral" collapse="closed">
 No firm sells its process recipe, the exact sequence of steps that builds the transistors.
 
 A newcomer has to develop its own. [[#^the-chokepoint-8|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: How does China's SMIC make advanced chips without an EUV machine?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: How does China's SMIC make advanced chips without an EUV machine?" tone="neutral" collapse="closed">
 It prints each layer in two or four passes on older deep-ultraviolet tools.
 
 This reaches 5 nm-class features. CSIS judges that China still cannot build a working EUV system. [[#^the-chokepoint-8|Reread: The chokepoint]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - The newest transistors wrap the gate around all four sides of the channel to stop current leaking.
 - Only TSMC, Intel and Samsung can make them, and only TSMC does so in volume for outside customers.
 - No firm sells its process recipe, so a newcomer has to develop its own.
 - SMIC reaches 5 nm-class features without EUV by printing each layer in several passes.
-:::
+</callout>
 
-:::callout {title="Sources (16)" tone="neutral" collapse="closed"}
+<callout title="Sources (16)" tone="neutral" collapse="closed">
 1. [NVIDIA Blackwell Architecture](https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/). Nvidia · 18 December 2025. Tier A.
 2. [Intel's Transistor Technology Breakthrough Represents Biggest Change to Computer Chips in 40 Years](https://www.intel.com/pressroom/archive/releases/2007/20070128comp.htm). Intel · 27 January 2007. Tier A.
 3. [2nm Technology](https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm). TSMC. Tier A.
@@ -1754,7 +1754,7 @@ This reaches 5 nm-class features. CSIS judges that China still cannot build a wo
 14. [China launches $47bn chip fund to counter U.S. restrictions](https://asia.nikkei.com/spotlight/supply-chain/china-launches-47bn-chip-fund-to-counter-u.s.-restrictions). Nikkei Asia · 27 May 2024. Tier B.
 15. [China starts production of home-grown immersion DUV chipmaking tools, source says](https://www.reuters.com/world/china/china-starts-production-home-grown-immersion-duv-chipmaking-tools-source-2026-07-28/). Reuters · 28 July 2026. Tier B.
 16. [Breakthroughs or Boasts? Assessing Recent Chinese Lithography Advancements | Strategic Technologies Blog](https://www.csis.org/blogs/strategic-technologies-blog/breakthroughs-or-boasts-assessing-recent-chinese-lithography). Center for Strategic and International Studies. Tier A.
-:::
+</callout>
 
 ## Foundries and Fabs ^foundries-and-fabs
 
@@ -1762,15 +1762,15 @@ TSMC runs six plants that each print more than 100,000 wafers a month. All six a
 
 *1,391 words / 6 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 A foundry is a fab that makes chips for other companies. Those companies send in their designs, and the foundry runs them all through the same building on the same tools. The building costs tens of billions of dollars, and the air inside is cleaner than an operating room. Even so, a wafer crosses hundreds of machines over several months inside sealed boxes, never touching that air. No chip company sells enough of one product to fill a factory like that on its own, so the world shares a handful of them. TSMC runs the biggest, and all six of its largest plants sit in Taiwan, which is why one island's politics reaches the whole chip supply.
-:::
+</callout>
 
 ### In short ^in-short-9
 
 The foundry model won because leading-edge fabs are too expensive for one design house, and it concentrated because only the leader earns enough to build the next node. TSMC's six gigafabs hold 13 of the 17 million wafers a year it can make, and all six are in Taiwan [1](https://www.tsmc.com/english/dedicatedFoundry/manufacturing/gigafab). Intel and Samsung are credible technically and unproven commercially, and Intel is now part-owned by its government [10](https://www.intc.com/news-events/press-releases/detail/1748/intel-and-trump-administration-reach-historic-agreement-to). Diversification costs $165 billion and a decade in the American case alone [9](https://pr.tsmc.com/english/news/3210), which makes the concentration in Taiwan a fact about the 2020s and 2030s.
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** Extreme
 
 **Substitutability:** Hard. Intel and Samsung also run lines for the newest chips, but TSMC has not built one of its largest fabs outside Taiwan, and the slow part is training the workforce.
@@ -1804,7 +1804,7 @@ SMIC and Hua Hong are China's largest foundries. SMIC had revenue of $9.327 bill
 **Where the US stands**
 
 Intel Foundry is the only American-owned foundry that makes the newest chips. It lost $2.089 billion on $5.8 billion of revenue in the second quarter of 2026. The federal government owns 9.9 percent of Intel and takes no part in running it.
-:::
+</callout>
 
 TSMC calls a plant a GIGAFAB once it runs more than 100,000 wafers a month, each a 300 mm disc, twelve inches across. It operates six of them, and every one is in Taiwan [1](https://www.tsmc.com/english/dedicatedFoundry/manufacturing/gigafab).
 
@@ -1897,43 +1897,43 @@ Diversification is slow because the hard part of a fab is a workforce that has r
 - **Customer concentration.** A foundry owned by a chipmaker competes with its own customers, which caps who will trust it with a flagship design.
 - **Geographic exposure.** How much of a buyer's supply sits on one island, one grid, one fault system.
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: What is a foundry?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: What is a foundry?" tone="neutral" collapse="closed">
 A chip factory that makes chips designed by other companies.
 
 A fab costs tens of billions of dollars, and no chip company sells enough of one product to fill one alone. [[#^how-it-works-9|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Where are TSMC's largest plants?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Where are TSMC's largest plants?" tone="neutral" collapse="closed">
 All six are in Taiwan.
 
 They hold 13 of the 17 million wafers TSMC can make in a year. [[#^who-makes-it-9|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: What is the slowest part of building leading-edge chipmaking outside Taiwan?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: What is the slowest part of building leading-edge chipmaking outside Taiwan?" tone="neutral" collapse="closed">
 Training a workforce that has run the process for years.
 
 Money can buy the building. TSMC has committed $165 billion to the United States and has not yet built one of its largest plants there. [[#^the-chokepoint-9|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: How much of China's fab capacity can make the newest chips?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: How much of China's fab capacity can make the newest chips?" tone="neutral" collapse="closed">
 Almost none.
 
 China has more capacity than any other region, but SMIC cannot buy an EUV machine. [[#^the-chokepoint-9|Reread: The chokepoint]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - A foundry makes chips for other companies, because no chip company can fill a fab alone.
 - All six of TSMC's largest plants are in Taiwan.
 - Money can buy a fab building, and training the workforce is the slow part.
 - China has more fab capacity than any other region, and almost none of it can make the newest chips.
-:::
+</callout>
 
-:::callout {title="Sources (12)" tone="neutral" collapse="closed"}
+<callout title="Sources (12)" tone="neutral" collapse="closed">
 1. [GIGAFAB® Facilities](https://www.tsmc.com/english/dedicatedFoundry/manufacturing/gigafab). TSMC. Tier A.
 2. [Navigating the Costly Economics of Chip Making](https://www.bcg.com/publications/2023/navigating-the-semiconductor-manufacturing-costs). Boston Consulting Group · 28 September 2023. Tier A.
 3. [Fab Capacity](https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity). TSMC. Tier A.
@@ -1946,7 +1946,7 @@ China has more capacity than any other region, but SMIC cannot buy an EUV machin
 10. [Intel and Trump Administration Reach Historic Agreement to Accelerate American Technology and Manufacturing Leadership](https://www.intc.com/news-events/press-releases/detail/1748/intel-and-trump-administration-reach-historic-agreement-to). Intel · 22 August 2025. Tier A.
 11. [Taylor | US Fab | Samsung Semiconductor Global](https://semiconductor.samsung.com/sas/company/taylor/). Samsung Electronics · 11 September 2025. Tier A.
 12. [Emerging Resilience in the Semiconductor Supply Chain](https://www.bcg.com/publications/2024/emerging-resilience-in-semiconductor-supply-chain). Boston Consulting Group · 8 May 2024. Tier A.
-:::
+</callout>
 
 ## Memory and HBM ^memory-and-hbm
 
@@ -1954,15 +1954,15 @@ Three firms make every HBM stack in the world. The stack is the largest block of
 
 *1,396 words / 6 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 High bandwidth memory, or HBM, is where an AI chip keeps the numbers it is working on, and it is built to hand them over fast. A memory maker stacks up to sixteen memory chips into a cube, drills holes straight down through the stack, and fills the holes with copper so that every layer is wired to the ones below. The cube then sits beside the processor, the chip that does the calculating. Stacking is the hard part, because each chip is ground so thin that the copper in its holes shows through its back, the finished cube has to fit under the plate that cools it, and one bad chip ruins the whole cube. Only SK hynix, Samsung and Micron have made it work, and a single line in an American export control reaches all three.
-:::
+</callout>
 
 ### In short ^in-short-10
 
 HBM is the most expensive component in an AI accelerator, and three firms supply all of it: the two Korean ones sold 82.5 percent in 2025 [11](https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm). The limit now is heat and height inside a 775-micrometer cube [9](https://news.skhynix.com/en/tech-note-series-ep2/), and the fix, hybrid bonding, is two generations away. The export control on HBM works because one bandwidth-density threshold catches every part worth buying [15](https://www.federalregister.gov/documents/2024/12/05/2024-28270/foreign-produced-direct-product-rule-additions-and-refinements-to-controls-for-advanced-computing).
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** Extreme
 
 **Substitutability:** Hard. Three firms ship HBM, and no fourth firm has both the newest DRAM and a line that stacks it.
@@ -1994,7 +1994,7 @@ No Chinese firm ships HBM3E or HBM4 in volume. CXMT is the only Chinese firm tha
 **Where the US stands**
 
 Micron is the only American HBM maker. BIS, the US export control office, requires a license for HBM faster than 2 GB/s per square millimeter of package or stack area, under control number ECCN 3A090.c, and every stack now in production is faster than that.
-:::
+</callout>
 
 An AI accelerator is a machine for moving numbers past arithmetic units, and arithmetic got cheap faster than the moving did. High bandwidth memory now decides how fast a GPU runs.
 
@@ -2099,43 +2099,43 @@ China's HBM maker is CXMT, and it is behind the three. That gap is closing from 
 - **Thermal path** gets worse with every layer: the chip at the bottom runs hottest, and each one added above it makes the heat harder to get out.
 - **Qualification** means passing Nvidia's data-rate test, above 10 Gb/s, against JEDEC's 8 [5](https://news.skhynix.com/en/sk-hynix-completes-worlds-first-hbm4-development-and-readies-mass-production/).
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: What is HBM?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: What is HBM?" tone="neutral" collapse="closed">
 Memory chips stacked into a cube beside the processor and wired to pass data fast.
 
 Copper-filled holes run straight down through the stack, which holds up to sixteen chips. [[#^how-it-works-10|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Why does an AI chip need such fast memory?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Why does an AI chip need such fast memory?" tone="neutral" collapse="closed">
 For each word it writes, it reads the whole model from memory.
 
 Memory speed and size usually set how many users one chip can serve. [[#^how-it-works-10|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: Who makes HBM?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: Who makes HBM?" tone="neutral" collapse="closed">
 Three firms: SK hynix, Samsung and Micron.
 
 The two Korean firms sold 82.5 percent of it in 2025. A fourth maker would need both the newest DRAM and a line that stacks it. [[#^who-makes-it-10|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: Can China get advanced HBM?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: Can China get advanced HBM?" tone="neutral" collapse="closed">
 No. US export controls cover every stack in production, and no Chinese firm makes it in volume.
 
 CXMT is the one Chinese firm that could plausibly get there. [[#^the-chokepoint-10|Reread: The chokepoint]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - HBM is memory stacked into a cube beside the processor and wired to pass data fast.
 - An AI chip reads its whole model from memory for each word, so memory speed limits it.
 - Only SK hynix, Samsung and Micron make HBM.
 - US export controls cover every HBM stack in production, and no Chinese firm makes it in volume.
-:::
+</callout>
 
-:::callout {title="Sources (16)" tone="neutral" collapse="closed"}
+<callout title="Sources (16)" tone="neutral" collapse="closed">
 1. [High-bandwidth memory (HBM)](https://www.micron.com/products/memory/hbm). Micron Technology. Tier A.
 2. [JEDEC® and Industry Leaders Collaborate to Release JESD270-4 HBM4 Standard: Advancing Bandwidth, Efficiency, and Capacity for AI and HPC](https://www.jedec.org/news/pressreleases/jedec%C2%AE-and-industry-leaders-collaborate-release-jesd270-4-hbm4-standard-advancing). JEDEC Solid State Technology Association · 16 April 2025. Tier A.
 3. [Micron, HBM3E product page](https://www.micron.com/products/memory/hbm/hbm3e). Micron Technology. Tier A.
@@ -2152,7 +2152,7 @@ CXMT is the one Chinese firm that could plausibly get there. [[#^the-chokepoint-
 14. [AMD Instinct MI355X Specs, Pricing & AI Inference Benchmarks](https://inferencex.semianalysis.com/chips/mi355x). SemiAnalysis. Tier B.
 15. [Foreign-Produced Direct Product Rule Additions, and Refinements to Controls for Advanced Computing and Semiconductor Manufacturing Items](https://www.federalregister.gov/documents/2024/12/05/2024-28270/foreign-produced-direct-product-rule-additions-and-refinements-to-controls-for-advanced-computing). Federal Register (Commerce Department; Industry and Security Bureau) · 5 December 2024. Tier A.
 16. [15 CFR 742.6, Regional stability](https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-742/section-742.6). Electronic Code of Federal Regulations. Tier A.
-:::
+</callout>
 
 ## Advanced Packaging ^advanced-packaging
 
@@ -2160,15 +2160,15 @@ Lithography stopped being the limit on chip size in 2022. The limit now is how l
 
 *1,402 words / 6 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 Packaging joins finished chips into one component and mounts them on a base, called a substrate, wired almost as finely as the chips themselves. A lithography machine, which prints a chip's circuits, can cover only a rectangle about the size of a postage stamp in one shot, and a modern accelerator needs more circuit than fits in one, so it cannot be one chip. It is made as several pieces, set side by side on a shared slab of silicon and wired together through it, with the stacked memory a few millimeters away. Slab, chips and base all expand at different rates when heated, so the package can warp and its joints crack. Getting that right in large numbers is hard enough that nearly every AI accelerator is packaged by TSMC, in Taiwan.
-:::
+</callout>
 
 ### In short ^in-short-11
 
 Advanced packaging capped AI chip output through 2024 and 2025: the physics was solved and the lines were not built. On Epoch AI's estimate Nvidia alone took 60.3 percent of the world's CoWoS in 2025, and four American designers took around 90 percent [9](https://epoch.ai/data-insights/ai-chip-supply-chain-constraints). By March 2026 the binding constraint had moved back to front-end wafers [10](https://newsletter.semianalysis.com/p/the-great-ai-silicon-shortage). The concentration is unchanged: China can package chips but not the 2.5D structures AI accelerators need, and the American alternatives do not start until 2028.
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** Extreme
 
 **Substitutability:** Moderate. Intel's EMIB can do the same job as TSMC's CoWoS, and the real shortage is in making enough working packages at the volume Nvidia orders.
@@ -2202,7 +2202,7 @@ China is far stronger at packaging and testing chips than at making them. JCET a
 **Where the US stands**
 
 No firm yet does CoWoS-class packaging in volume in the United States. Amkor is building a $7B packaging and test plant in Peoria, Arizona, with up to $407M of CHIPS Act money, and production starts in early 2028.
-:::
+</callout>
 
 A lithography scanner prints a rectangle 26 mm by 33 mm, or 858 mm2, in one exposure [1](https://www.asml.com/en/products/euv-lithography-systems/twinscan-nxe3400c). Every AI accelerator worth buying is bigger than that. Packaging is the stage that lets an accelerator be larger than that rectangle, and it decides how much larger.
 
@@ -2323,43 +2323,43 @@ Each generation on TSMC's roadmap needs a larger interposer.
 - **Bonder throughput** is slow by nature: thermocompression and hybrid bonding place one die at a time, and three or four firms hold the tools [13](https://www.asmpt.com/en/investor-relations/news-events/asmpt-announces-2025-annual-results/).
 - **Substrate size** limits everything above it. A 14-reticle interposer needs a resin substrate that will not warp under it, which pushes ABF build-up film to its limits; see [[#^substrates-and-pcbs|Substrates and PCBs]].
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: Why is an AI accelerator built from several chips in one package?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: Why is an AI accelerator built from several chips in one package?" tone="neutral" collapse="closed">
 It needs more circuit than a lithography machine can print in one shot.
 
 Packaging sets the pieces and their memory side by side on a shared slab of silicon and wires them together. [[#^how-it-works-11|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Who packages nearly every AI accelerator?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Who packages nearly every AI accelerator?" tone="neutral" collapse="closed">
 TSMC, in Taiwan.
 
 Its process is called CoWoS. Nvidia alone took an estimated 60.3 percent of it in 2025. [[#^who-makes-it-11|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: Why did packaging limit AI chip output in 2024 and 2025?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: Why did packaging limit AI chip output in 2024 and 2025?" tone="neutral" collapse="closed">
 Too few packaging lines had been built.
 
 The methods already worked. By March 2026 the limit had moved back to making wafers. [[#^the-chokepoint-11|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: Can China or the United States package AI accelerators at volume?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: Can China or the United States package AI accelerators at volume?" tone="neutral" collapse="closed">
 Not yet.
 
 China packages chips at scale, but almost none on the silicon slab AI chips need. The first American line, Amkor's in Arizona, starts in early 2028. [[#^the-chokepoint-11|Reread: The chokepoint]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - An AI accelerator needs more circuit than one chip can hold, so packaging joins several chips and their memory.
 - TSMC packages nearly every AI accelerator, in Taiwan.
 - Packaging limited AI chip output in 2024 and 2025 because too few lines had been built.
 - Neither China nor the United States packages AI accelerators at volume yet.
-:::
+</callout>
 
-:::callout {title="Sources (19)" tone="neutral" collapse="closed"}
+<callout title="Sources (19)" tone="neutral" collapse="closed">
 1. [TWINSCAN NXE:3400C](https://www.asml.com/en/products/euv-lithography-systems/twinscan-nxe3400c). ASML. Tier A.
 2. [TSMC, CoWoS technology page](https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm). TSMC. Tier A.
 3. [Nvidia's Blackwell Reworked - Shipment Delays & GB200A Reworked Platforms](https://semianalysis.com/2024/08/04/nvidias-blackwell-reworked-shipment/). SemiAnalysis · 4 August 2024. Tier B.
@@ -2379,7 +2379,7 @@ China packages chips at scale, but almost none on the silicon slab AI chips need
 17. [Amkor Technology Breaks Ground on New Semiconductor Advanced Packaging and Test Campus in Arizona; Expands Investment to $7 Billion](https://ir.amkor.com/news-releases/news-release-details/amkor-technology-breaks-ground-new-semiconductor-advanced). Amkor Technology. Tier A.
 18. [Inside Beijing’s Chipmaking Offensive](https://cset.georgetown.edu/article/inside-beijings-chipmaking-offensive/). Center for Security and Emerging Technology (CSET) · 14 July 2025. Tier A.
 19. [JCET Releases 2024 Annual Report, Achieves Record-High Revenue](https://www.jcetglobal.com/en/site/news-detail?id=1952). JCET Group · 20 April 2025. Tier A.
-:::
+</callout>
 
 ## Substrates and PCBs ^substrates-and-pcbs
 
@@ -2387,15 +2387,15 @@ A Japanese food company makes 95 percent of the insulating film inside high-end 
 
 *1,356 words / 6 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 A package substrate is the adapter between a chip and the circuit board under it. The chip's connections come out finer than a human hair; the board is wired in millimeters. The substrate is built up like plywood. A stiff core of glass cloth and resin sits in the middle. Thin sheets of epoxy film are pressed onto both faces, a laser burns holes through each sheet, and copper is plated into the holes to carry signals from one layer to the next. Every added layer is another set of holes that can fail. A handful of firms build these substrates, and the film and the glass cloth each come from a single Japanese supplier, so a shortage here stops accelerators shipping.
-:::
+</callout>
 
 ### In short ^in-short-12
 
 TSMC says packaging capacity already caps what its customers can ship. The two materials that make a substrate possible come from single Japanese suppliers: Ajinomoto puts its film at 95 percent of that market, and Nitto Boseki claims an overwhelming advantage in the glass cloth beneath it. Substrate plants in Japan, Taiwan and Korea are spending billions, but film and glass cloth add capacity more slowly than GPU output grows. Glass cores fix the physics eventually; on Intel's and Samsung's own dates, they do not fix 2027.
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** Extreme
 
 **Substitutability:** Hard. Rated on the insulating film inside the substrate: Ajinomoto supplies about 95 percent of it by its own count, and every substrate maker would have to re-approve a replacement layer by layer.
@@ -2429,7 +2429,7 @@ Most of the firms competing in circuit boards are Chinese or Taiwanese. Nitto Bo
 **Where the US stands**
 
 No American firm makes these substrates in volume. TTM Technologies is the main American circuit board maker. Data center computing was 24 percent of its sales in 2025, up from 14 percent in 2023. Intel is developing substrates made of glass for the second half of the decade.
-:::
+</callout>
 
 On TSMC's July 2026 earnings call, chief executive C.C. Wei said packaging capacity is now so tight that it limits customers' growth [1](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf). The silicon interposer that wires chips together inside a package spans a few millimeters. Past its edge the wiring turns to epoxy and glass: a build-up substrate, a printed circuit board of thirty layers, then a rack.
 
@@ -2518,43 +2518,43 @@ Flatness is the first thing lost as packages grow. TSMC has told investors that 
 - **Dielectric properties**, how much signal the core laminate absorbs, set the speeds the substrate and the board underneath can run.
 - **Qualification time** protects the incumbents. Approving a second supplier for a film or a laminate takes years.
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: What does a package substrate do?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: What does a package substrate do?" tone="neutral" collapse="closed">
 It connects a chip's hair-fine connections to a circuit board wired in millimeters.
 
 It is built in layers of epoxy film and copper around a stiff glass-cloth core. [[#^how-it-works-12|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Which two substrate materials each come from one Japanese supplier?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Which two substrate materials each come from one Japanese supplier?" tone="neutral" collapse="closed">
 The insulating film, from Ajinomoto, and the glass cloth, from Nitto Boseki.
 
 Ajinomoto puts its share of the film at about 95 percent. [[#^the-materials-underneath|Reread: The materials underneath]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: Why would replacing Ajinomoto's film take years?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: Why would replacing Ajinomoto's film take years?" tone="neutral" collapse="closed">
 Every substrate maker would have to approve the new film in each layer of each product.
 
 That takes five to ten years. [[#^the-chokepoint-12|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: Does any American firm make these substrates in volume?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: Does any American firm make these substrates in volume?" tone="neutral" collapse="closed">
 No.
 
 The makers are in Japan, Taiwan, Korea and China. [[#^who-makes-it-12|Reread: Who makes it]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - A package substrate connects a chip's fine connections to a circuit board wired in millimeters.
 - The film and the glass cloth inside it each come from one Japanese supplier.
 - Replacing the film would take five to ten years of approvals.
 - No American firm makes these substrates in volume.
-:::
+</callout>
 
-:::callout {title="Sources (19)" tone="neutral" collapse="closed"}
+<callout title="Sources (19)" tone="neutral" collapse="closed">
 1. [Q2 2026 Taiwan Semiconductor Manufacturing Co Ltd Earnings Call (Chinese, English) — edited transcript](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf). LSEG StreetEvents (transcript of a TSMC earnings call), via TSMC · 16 July 2026. Tier A.
 2. [The Ajinomoto Group’s Unexpected Role in Semiconductor Manufacturing: The Insulating Film “ABF” Born from “AminoScience” | Stories](https://www.ajinomoto.com/stories/the-ajinomoto-groups-unexpected-role-in-semiconductor-manufacturing-the-insulating-film-abf-born-from-aminoscience). Ajinomoto · 5 March 2026. Tier A.
 3. [Ajinomoto, Business Briefing: ABF-Based Growth Strategy in ICT, 12 June 2023](https://www.ajinomoto.co.jp/company/en/ir/event/business_briefing/main/01113/teaserItems1/01/linkList/00/link/3_ICT_E.pdf). Ajinomoto · 12 June 2023. Tier A.
@@ -2574,7 +2574,7 @@ The makers are in Japan, Taiwan, Korea and China. [[#^who-makes-it-12|Reread: Wh
 17. [TTM TECHNOLOGIES INC, Form 10-K annual report for the period ended 2025-12-29 (10-K)](https://www.sec.gov/Archives/edgar/data/1116942/000119312526051976/ttmi-20251229.htm). U.S. Securities and Exchange Commission (filing by TTM TECHNOLOGIES INC) · 17 February 2026. Tier A.
 18. [Revenue from Contract with Customer, Excluding Assessed Tax (us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax) reported by TTM TECHNOLOGIES, INC., XBRL company concept data](https://data.sec.gov/api/xbrl/companyconcept/CIK0001116942/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json). U.S. Securities and Exchange Commission (XBRL data for TTM TECHNOLOGIES, INC.). Tier A.
 19. [Thailand carves out a less-glamorous AI niche: printed circuit boards](https://asia.nikkei.com/business/technology/tech-asia/thailand-carves-out-a-less-glamorous-ai-niche-printed-circuit-boards). Nikkei Asia · 3 September 2025. Tier B.
-:::
+</callout>
 
 ## Test and Assembly ^test-and-assembly
 
@@ -2582,15 +2582,15 @@ Assembly and test decide which dies are allowed into a package that costs more t
 
 *1,251 words / 5 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 Before a chip can be sold, a machine has to put questions to it and check every answer. While the chips are still on the wafer, thousands of needles press onto small metal pads on each one, send in signals and read what comes back; the tester marks any chip that answers wrong, and that chip goes no further. A modern accelerator glues together a dozen expensive pieces, and one bad piece throws away all of them. So the industry tests sooner, hotter and longer than it used to, to make a weak chip fail on the test bench before it reaches a finished product, and two firms, one Japanese and one American, sell most of the machines that do it.
-:::
+</callout>
 
 ### In short ^in-short-13
 
 Test used to be the cheap step at the end. With a dozen expensive dies in one package, it now protects everything made before it: the market for logic chip testers grew about 68 percent in 2025 [7](https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_260427_note.pdf) and burn-in has started moving back onto the wafer [3](https://www.aehr.com/2026/07/aehr-test-systems-reports-fiscal-2026-fourth-quarter-and-full-year-financial-results-with-record-quarterly-bookings-and-100-million-effective-backlog/). Advantest has turned a duopoly into a two-thirds share of the machines. The assembly business beneath it stays fragmented, and four of the top ten assembly and test firms are Chinese [19](https://cset.georgetown.edu/article/inside-beijings-chipmaking-offensive/), which is why export controls have little effect on assembly and test.
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** High
 
 **Substitutability:** Moderate. No test or assembly tool has only one maker, but switching testers means rebuilding every one of the customer's test programs.
@@ -2624,7 +2624,7 @@ Assembly and test is the stage where China is most competitive. CSET at Georgeto
 **Where the US stands**
 
 American firms are strong in test machines and probe cards, the beds of pins that touch each chip on the wafer: Teradyne, FormFactor, Cohu and Aehr. They are weak in assembly. Amkor is building a $7 billion packaging and test campus in Arizona and has a long-term deal with TSMC to fill it.
-:::
+</callout>
 
 Semiconductor manufacturing runs to 400 to 600 steps, and Advantest counts test as the only one that puts electricity through the chip [1](https://www.advantest.com/document/en/investors/ir-library/investors-guide/Investors_Guide_2504E.pdf). Every stage so far makes dies; the back end of the industry, assembly and test, decides which of them are allowed into a package.
 
@@ -2713,36 +2713,36 @@ Assembly and test is also the part of the chain where China is strongest, becaus
 - **Thermal control** matters more every generation. A kilowatt-class accelerator has to be held at temperature in the socket while it is tested at speed.
 - **Capacity and geography** are the practical constraint. Taiwan, China and Malaysia hold most of the floor space, and new capacity takes years.
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 3: Why do chipmakers now test chips earlier and more often?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 3: Why do chipmakers now test chips earlier and more often?" tone="neutral" collapse="closed">
 One bad chip can ruin a package that holds a dozen expensive ones.
 
 Testing makes a weak chip fail before it is built into a finished product. [[#^how-it-works-13|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 3: Who makes most chip testers?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 3: Who makes most chip testers?" tone="neutral" collapse="closed">
 Advantest of Japan and Teradyne of the United States.
 
 Together they hold about 80 percent of the market. Advantest alone holds about 65 percent. [[#^who-makes-it-13|Reread: Who makes it]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 3: Where does China stand in assembly and test?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 3: Where does China stand in assembly and test?" tone="neutral" collapse="closed">
 It is China's strongest stage in the chain.
 
 Four of the top ten assembly and test firms are Chinese, and their tools face far lighter export controls than lithography tools. [[#^the-back-ends-geography|Reread: The back end's geography]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Three things to remember" tone="green"}
+<callout title="Three things to remember" tone="green">
 - Chips are tested early and often because one bad chip can ruin a package of expensive ones.
 - Advantest and Teradyne make about 80 percent of chip testers.
 - Assembly and test is China's strongest stage, with four of the top ten firms.
-:::
+</callout>
 
-:::callout {title="Sources (28)" tone="neutral" collapse="closed"}
+<callout title="Sources (28)" tone="neutral" collapse="closed">
 1. [Investors Guide April 25, 2025](https://www.advantest.com/document/en/investors/ir-library/investors-guide/Investors_Guide_2504E.pdf). Advantest · 13 May 2025. Tier A.
 2. [Aehr Receives $22 Million Follow-On Order for AI Processor Wafer-Level Burn-In Systems](https://www.aehr.com/2026/08/aehr-receives-22-million-follow-on-order-for-ai-processor-wafer-level-burn-in-systems/). Aehr Test Systems · 12 August 2026. Tier A.
 3. [Aehr Test Systems Reports Fiscal 2026 Fourth Quarter and Full Year Financial Results with Record Quarterly Bookings and $100 Million Effective Backlog](https://www.aehr.com/2026/07/aehr-test-systems-reports-fiscal-2026-fourth-quarter-and-full-year-financial-results-with-record-quarterly-bookings-and-100-million-effective-backlog/). Aehr Test Systems · 14 July 2026. Tier A.
@@ -2771,7 +2771,7 @@ Four of the top ten assembly and test firms are Chinese, and their tools face fa
 26. [TSMC and Amkor Technology Announce Long Term Partnership to Accelerate Advanced Packaging in the United States](https://ir.amkor.com/news-releases/news-release-details/tsmc-and-amkor-technology-announce-long-term-partnership). Amkor Technology. Tier A.
 27. [Amkor and TSMC to Expand Partnership and Collaborate on Advanced Packaging in Arizona](https://pr.tsmc.com/english/news/3174). TSMC · 4 October 2024. Tier A.
 28. [Global Annual Semiconductor Sales Increase 25.6% to $791.7 Billion in 2025 - Semiconductor Industry Association](https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/). Semiconductor Industry Association · 6 February 2026. Tier A.
-:::
+</callout>
 
 ## Systems and Networking ^systems-and-networking
 
@@ -2779,15 +2779,15 @@ A finished package is useless until it is bolted to a baseboard, fed a thousand 
 
 *1,325 words / 6 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 One AI chip is not enough to train a model. So seventy-two of them are wired together in a rack, a cabinet the size of a wardrobe, and run as one computer. Each chip sits on its own board and draws more than a thousand amps, several times the current a whole house is wired to carry. The chips have to swap results with each other all the time, and a copper wire can carry those signals only a few meters before they fade, so the longer links send them as light down glass fiber. Many companies can build the rack. Only a few can make the lasers that send the light, and that is the narrow point.
-:::
+</callout>
 
 ### In short ^in-short-14
 
 At the rack, the hard parts are power and light. Assembly is competitive and can move countries in a year. The control points are NVLink-class scale-up switching, which one firm still owns [3](https://www.nvidia.com/en-us/data-center/nvlink/), and indium phosphide lasers, where Nvidia paid $4 billion for capacity it could not order [17](https://nvidianews.nvidia.com/news/nvidia-announces-strategic-partnership-with-lumentum-to-develop-state-of-the-art-optics-technology) and 70 percent of the feedstock is Chinese [16](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf).
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** High
 
 **Substitutability:** Moderate. Rated on the two most concentrated parts: Nvidia alone sells NVLink, the link that joins the accelerators in a rack, and few firms make the lasers for the optical links.
@@ -2821,7 +2821,7 @@ China holds two parts of the optical link that the United States does not. Chine
 **Where the US stands**
 
 American firms make the switch chips, the links that join accelerators inside a rack, and the lasers, but do almost none of the rack assembly. Nvidia's partners began building racks in Houston and Dallas in 2025. In July 2026 the Federal Communications Commission barred new approvals for imported equipment containing parts from firms on its Covered List.
-:::
+</callout>
 
 A package computes nothing until it is built into a machine, and building the machine is a separate industry from making the package.
 
@@ -2914,43 +2914,43 @@ Optical module assembly is a separate case: concentrated, but not technically ha
 - **Serviceability** falls with co-packaged optics, which trade field-replaceable modules for a switch that goes back whole when a channel fails.
 - **Supply concentration** is in the components: many firms assemble the modules; far fewer can make the lasers inside them.
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: What is an AI rack?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: What is an AI rack?" tone="neutral" collapse="closed">
 A cabinet of 72 AI chips wired together to run as one computer.
 
 The chips swap results with each other constantly. [[#^how-it-works-14|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: Why do the longer links between AI chips carry signals as light?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: Why do the longer links between AI chips carry signals as light?" tone="neutral" collapse="closed">
 Copper carries the signals only a few meters before they fade.
 
 A laser turns the signal into pulses of light that travel down glass fiber. [[#^how-it-works-14|Reread: How it works]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: Which parts of an AI rack are hardest to replace?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: Which parts of an AI rack are hardest to replace?" tone="neutral" collapse="closed">
 Nvidia's NVLink switching and the lasers for the optical links.
 
 Rack assembly is easy to move. If Foxconn stopped, Quanta and Wistron could take over within a few quarters. [[#^the-chokepoint-14|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: What does China control in the optical links?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: What does China control in the optical links?" tone="neutral" collapse="closed">
 About 70 percent of the world's indium, the raw material for the lasers.
 
 Chinese firms also assemble high-speed optical modules in volume. [[#^the-chokepoint-14|Reread: The chokepoint]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - An AI rack wires 72 chips together to run as one computer.
 - Longer links carry signals as light, because copper fades after a few meters.
 - NVLink switching and the lasers are the hard parts, and rack assembly is easy to move.
 - China produces about 70 percent of the world's indium, the raw material for the lasers.
-:::
+</callout>
 
-:::callout {title="Sources (22)" tone="neutral" collapse="closed"}
+<callout title="Sources (22)" tone="neutral" collapse="closed">
 1. [System Hardware & Components](https://docs.nvidia.com/enterprise-reference-architectures/nvl72-ai-factory/latest/components.html). Nvidia. Tier A.
 2. [NVIDIA, Partners Drive Next-Gen Efficient Gigawatt AI Factories in Buildup for Vera Rubin](https://blogs.nvidia.com/blog/gigawatt-ai-factories-ocp-vera-rubin). Nvidia · 13 October 2025. Tier A.
 3. [NVLink & NVLink Switch for Advanced Multi-GPU Communication](https://www.nvidia.com/en-us/data-center/nvlink/). Nvidia · 20 April 2026. Tier A.
@@ -2973,7 +2973,7 @@ Chinese firms also assemble high-speed optical modules in volume. [[#^the-chokep
 20. [Marvell Technology, Inc., Form 8-K current report for the period ended 2024-12-02 (8-K)](https://www.sec.gov/Archives/edgar/data/1835632/000183563224000193/final2024_12x02xmarvell-.htm). U.S. Securities and Exchange Commission (filing by Marvell Technology, Inc.) · 2 December 2024. Tier A.
 21. [Hon Hai Technology Group (Foxconn) Announces FY2025 & 4Q25 Financial Results - Hon Hai Technology Group](https://www.honhai.com/en-us/press-center/press-releases/latest-news/1978). Hon Hai Precision Industry (Foxconn) · 16 March 2026. Tier A.
 22. [NVIDIA to Manufacture American-Made AI Supercomputers in US for First Time](https://blogs.nvidia.com/blog/nvidia-manufacture-american-made-ai-supercomputers-us/). Nvidia · 14 April 2025. Tier A.
-:::
+</callout>
 
 ## Data Centers and Power ^data-centers-and-power
 
@@ -2981,15 +2981,15 @@ The chips are no longer the slowest part of a data center buildout. A large tran
 
 *1,334 words / 6 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 A data center's job is to feed electricity to the machines inside it and carry away the heat they give off. One rack of AI chips, a cabinet the size of a wardrobe, draws 142 kilowatts, and every watt of it comes back out as heat, more than air can carry away, so water is piped through the rack instead. A large training site already holds a hundred thousand chips, and the newest sites are planned in gigawatts. One gigawatt is the whole output of a large power station, and OpenAI's planned sites add up to more than nine of them by 2029. Getting that much electricity to the door is harder than putting up the building, because the transformers and heavy switches that connect a site to the grid, and the turbines that make the power, come from a few suppliers and take years to arrive.
-:::
+</callout>
 
 ### In short ^in-short-15
 
 The rack became the unit of AI compute at 142 kW and is heading for a megawatt by 2027 [4](https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/), which forces liquid cooling and an 800-volt bus on every large operator [3](https://blogs.nvidia.com/blog/gigawatt-ai-factories-ocp-vera-rubin). Nine vendors sell the cooling equipment, so buying it is a question of price [3](https://blogs.nvidia.com/blog/gigawatt-ai-factories-ocp-vera-rubin). The power equipment comes with queues: transformers take three years [1](https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%20signed%20by%20Secretary%20Granholm%20on%207-10-24.pdf), six years of turbine output is already booked [9](https://www.sec.gov/Archives/edgar/data/1996810/000199681026000147/gevpressrelease2q26.htm), and Texas has fifty times more large load in the queue than it has approved to switch on [13](https://www.ercot.com/files/docs/2026/07/29/ERCOT-Senate-July-29-Panel-1-Assessing-The-Grid.pdf). When an AI buildout slips, the delay is usually in the substation yard.
 
-:::callout {title="Chokepoint card" tone="amber"}
+<callout title="Chokepoint card" tone="amber">
 **Concentration:** High
 
 **Substitutability:** Moderate. Several approved vendors sell every piece of power and cooling equipment, but a transformer takes three years to arrive and GE Vernova's gas turbines have orders for about six years ahead.
@@ -3023,7 +3023,7 @@ China has spare generating capacity, a large domestic industry making transforme
 **Where the US stands**
 
 The United States has the demand and the money but cannot shorten the wait for equipment. Transformers and turbines both take years to arrive. Most large power transformers are imported, and no restarted nuclear reactor is running yet.
-:::
+</callout>
 
 For thirty years the semiconductor industry set the pace and everything downstream followed. A wafer clears a leading-edge fab in months; a large power transformer takes three years, and before 2020 the same order took under one [1](https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%20signed%20by%20Secretary%20Granholm%20on%207-10-24.pdf).
 
@@ -3126,43 +3126,43 @@ The chip chain moves faster: foundry and memory capacity have repeatedly expande
 - **Firmness of supply** separates a signed interconnection agreement from a delivered transformer.
 - **Energy per token** is the only efficiency measure that matters commercially. It keeps falling, but the number of tokens rises faster [12](https://cloud.google.com/blog/products/compute/inside-the-ironwood-tpu-codesigned-ai-stack).
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 4: Why are AI racks cooled with water?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 4: Why are AI racks cooled with water?" tone="neutral" collapse="closed">
 One rack draws 142 kilowatts, and that much heat is more than air can carry away.
 
 Every watt a rack draws comes back out as heat. [[#^cooling|Reread: Cooling]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 4: How big are the newest AI data centers?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 4: How big are the newest AI data centers?" tone="neutral" collapse="closed">
 They are planned in gigawatts, each the output of a large power station.
 
 OpenAI's planned sites add up to more than nine gigawatts by 2029. [[#^capacity-and-demand|Reread: Capacity and demand]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 4: What slows down building an AI data center most?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 4: What slows down building an AI data center most?" tone="neutral" collapse="closed">
 Waiting for power equipment.
 
 A large power transformer takes about 36 months to arrive, and GE Vernova's gas turbines are booked about six years ahead. [[#^the-chokepoint-15|Reread: The chokepoint]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 4: What limits China's AI data center buildout?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 4: What limits China's AI data center buildout?" tone="neutral" collapse="closed">
 The supply of AI chips. China has power to spare.
 
 China has spare generating capacity and makes its own transformers. The United States imports most of its large transformers. [[#^the-chokepoint-15|Reread: The chokepoint]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Four things to remember" tone="green"}
+<callout title="Four things to remember" tone="green">
 - One AI rack draws 142 kilowatts, too much heat for air, so racks are cooled with water.
 - The newest AI sites are planned in gigawatts, each the output of a large power station.
 - Power equipment is the slow part: a large transformer takes about 36 months to arrive.
 - China has power to spare and is limited by the supply of AI chips.
-:::
+</callout>
 
-:::callout {title="Sources (14)" tone="neutral" collapse="closed"}
+<callout title="Sources (14)" tone="neutral" collapse="closed">
 1. [U.S. Department of Energy Large Power Transformer Resilience Report to Congress, July 2024](https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%20signed%20by%20Secretary%20Granholm%20on%207-10-24.pdf). U.S. Department of Energy · 10 July 2024. Tier A.
 2. [System Hardware & Components](https://docs.nvidia.com/enterprise-reference-architectures/nvl72-ai-factory/latest/components.html). Nvidia. Tier A.
 3. [NVIDIA, Partners Drive Next-Gen Efficient Gigawatt AI Factories in Buildup for Vera Rubin](https://blogs.nvidia.com/blog/gigawatt-ai-factories-ocp-vera-rubin). Nvidia · 13 October 2025. Tier A.
@@ -3177,7 +3177,7 @@ China has spare generating capacity and makes its own transformers. The United S
 12. [Inside the Ironwood TPU codesigned AI stack](https://cloud.google.com/blog/products/compute/inside-the-ironwood-tpu-codesigned-ai-stack). Google Cloud · 6 November 2025. Tier A.
 13. [Electric Reliability Council of Texas, ERCOT update to the Senate Committee on Business and Commerce, 29 July 2026](https://www.ercot.com/files/docs/2026/07/29/ERCOT-Senate-July-29-Panel-1-Assessing-The-Grid.pdf). Electric Reliability Council of Texas · 29 July 2026. Tier A.
 14. [Electric Reliability Council of Texas, Large Load Interconnection Status Update, 13 March 2026](https://www.ercot.com/files/docs/2026/03/12/March-TAC-Report.pdf). Electric Reliability Council of Texas · 13 March 2026. Tier A.
-:::
+</callout>
 
 ## The Economics of AI Chips ^the-economics-of-ai
 
@@ -3185,9 +3185,9 @@ Inside an AI accelerator the silicon is the cheap part. Memory and packaging are
 
 *1,241 words / 5 min*
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 A bill of materials is the list of parts inside a product and what each one costs to build. For an AI accelerator, the processor itself, the chip that does the calculating, is the cheap part, about a seventh of the total. The stacked memory beside it is nearly half, and the packaging that wires the two together costs more than the chip. Three firms in the world make that memory and one Taiwanese firm does that packaging, so the costliest parts are also the scarcest, and that is where a government's rules bite hardest.
-:::
+</callout>
 
 ### In short ^in-short-16
 
@@ -3328,36 +3328,36 @@ Per unit of compute, logic keeps getting cheaper and everything wrapped around i
 - **Rack watts.** Past about 140 kW a rack, power and cooling capex grows faster than accelerator capex [21](https://docs.nvidia.com/enterprise-reference-architectures/nvl72-ai-factory/latest/components.html).
 - **Compressibility class.** Whether the line falls when volume doubles. If it does not, capacity is the constraint.
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 3: What does an Nvidia B200 cost to build, and what does it sell for?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 3: What does an Nvidia B200 cost to build, and what does it sell for?" tone="neutral" collapse="closed">
 About $6,400 to build. It sells for $30,000 to $40,000.
 
 The build cost is an estimate by Epoch AI. Nvidia's gross margin is 75 percent. [[#^the-b200-bill-of|Reread: The B200 bill of materials]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 3: What is the most expensive part of an AI accelerator?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 3: What is the most expensive part of an AI accelerator?" tone="neutral" collapse="closed">
 The stacked memory, about 45 percent of the cost to build.
 
 The logic chips that do the calculating are about 14 percent. [[#^memory-is-the-largest|Reread: Memory is the largest line]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 3: Why does packaging cost more than the logic chips?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 3: Why does packaging cost more than the logic chips?" tone="neutral" collapse="closed">
 A package that fails after assembly throws away the chips and the memory inside it.
 
 Packaging and its scrap come to about 33 percent of the cost. [[#^packaging-substrate-and-test|Reread: Packaging, substrate and test]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Three things to remember" tone="green"}
+<callout title="Three things to remember" tone="green">
 - A B200 costs about $6,400 to build and sells for $30,000 to $40,000.
 - The stacked memory is the most expensive part, about 45 percent of the cost.
 - Packaging costs more than the logic chips, because a failed package throws away everything inside it.
-:::
+</callout>
 
-:::callout {title="Sources (21)" tone="neutral" collapse="closed"}
+<callout title="Sources (21)" tone="neutral" collapse="closed">
 1. [NVIDIA's B200 costs around $6,400 to produce](https://epoch.ai/data-insights/b200-cost-breakdown). Epoch AI · 10 December 2025. Tier A.
 2. [NVIDIA Blackwell Architecture](https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/). Nvidia · 18 December 2025. Tier A.
 3. [Vera Rubin NVL72 vs GB200 NVL72? Inference TCO & Architecture Analysis](https://inferencex.semianalysis.com/blog/vera-rubin-nvl72-vs-gb200-nvl72-inference). SemiAnalysis · 23 July 2026. Tier B.
@@ -3379,15 +3379,15 @@ Packaging and its scrap come to about 33 percent of the cost. [[#^packaging-subs
 19. [SEMI Reports Global Semiconductor Equipment Billings Reached $135 Billion in 2025, Up 15% Year-on-Year](https://www.semi.org/en/SEMI-Reports-Global-Semiconductor-Equipment-Billings-Reached-135-Billion-in-2025). SEMI · 7 April 2026. Tier A.
 20. [Hyperscaler capex has quadrupled since GPT-4's release](https://epoch.ai/data-insights/hyperscaler-capex-trend). Epoch AI · 26 February 2026. Tier A.
 21. [System Hardware & Components](https://docs.nvidia.com/enterprise-reference-architectures/nvl72-ai-factory/latest/components.html). Nvidia. Tier A.
-:::
+</callout>
 
 ## Geopolitics ^geopolitics
 
 Every stage in this chain sits in someone's jurisdiction. Since 2018 the United States has been converting that fact into policy, and China has been building substitutes.
 
-:::callout {title="In plain terms" tone="neutral"}
+<callout title="In plain terms" tone="neutral">
 An export control is a rule that makes a sale need the government's permission. The government names an item and a buyer, and from then on its own companies must hold a license before they ship that item to that buyer. The American government stretches the rule to cover goods made abroad with American technology. Few governments can use such a rule to much effect, because it works only when their own firms sell something the buyer cannot get elsewhere. The machines, software and chemicals that make an advanced chip come from a short list of firms in the United States, the Netherlands, Japan and South Korea. China can copy the simpler machines within a few years. It cannot yet copy the machine that prints the finest circuits, the chemistry that machine needs, or high-bandwidth memory, the stacked memory beside an AI chip.
-:::
+</callout>
 
 ### In short ^in-short-17
 
@@ -3578,50 +3578,50 @@ The Gulf gains without making anything: named Emirati buyers take advanced compu
 - **SMIC's advanced-node ramp.** 45,000 wafers a month at end-2025, an estimated 60,000 in 2026 and 80,000 in 2027, every one of them multiply exposed because SMIC has no extreme-ultraviolet machine [46](https://newsletter.semianalysis.com/p/huawei-ascend-production-ramp). Yield is the open question.
 - **Taiwan's overseas-production ban against its $250 billion investment promise.** The two contradict each other, and one will be dropped.
 
-::::callout {title="Flashcards" tone="blue"}
+<callout title="Flashcards" tone="blue">
 Recall each answer, then open the card.
 
-:::callout {title="Card 1 of 5: When does an export control work?" tone="neutral" collapse="closed"}
+<callout title="Card 1 of 5: When does an export control work?" tone="neutral" collapse="closed">
 When a country's own firms sell something the buyer cannot get elsewhere.
 
 The machines, software and chemicals for advanced chips come from a few firms in the United States, the Netherlands, Japan and South Korea. [[#^chokepoints-and-who-holds|Reread: Chokepoints and who holds them]]
-:::
+</callout>
 
-:::callout {title="Card 2 of 5: How do US export controls reach goods made in other countries?" tone="neutral" collapse="closed"}
+<callout title="Card 2 of 5: How do US export controls reach goods made in other countries?" tone="neutral" collapse="closed">
 They cover foreign goods made with American technology.
 
 In August 2020 the United States used this reach to cut Huawei off from chips made abroad with American technology. [[#^the-us-export-control-campaign|Reread: The US export-control campaign, 2018 to today]]
-:::
+</callout>
 
-:::callout {title="Card 3 of 5: What have export controls achieved against China?" tone="neutral" collapse="closed"}
+<callout title="Card 3 of 5: What have export controls achieved against China?" tone="neutral" collapse="closed">
 They have kept China below the leading edge.
 
 China still cannot get EUV machines, their resist or high-bandwidth memory. Its own toolmakers took 35 percent of its home market in 2025. [[#^chinas-response|Reread: China's response]]
-:::
+</callout>
 
-:::callout {title="Card 4 of 5: What have the controls cost allied toolmakers?" tone="neutral" collapse="closed"}
+<callout title="Card 4 of 5: What have the controls cost allied toolmakers?" tone="neutral" collapse="closed">
 A large share of their sales to China.
 
 China's share of ASML's system sales fell from 41 percent in 2024 to 33 percent in 2025. Its share of Tokyo Electron's sales fell from 47 to 27 percent. [[#^allies-the-netherlands-japan|Reread: Allies: the Netherlands, Japan, Korea and Europe]]
-:::
+</callout>
 
-:::callout {title="Card 5 of 5: Where are the most advanced chips made today?" tone="neutral" collapse="closed"}
+<callout title="Card 5 of 5: Where are the most advanced chips made today?" tone="neutral" collapse="closed">
 Only in Taiwan.
 
 No policy so far has moved leading-edge chipmaking or packaging off the island. [[#^taiwan|Reread: Taiwan]]
-:::
+</callout>
 
-::::
+</callout>
 
-:::callout {title="Five things to remember" tone="green"}
+<callout title="Five things to remember" tone="green">
 - An export control works only when a country's firms sell something the buyer cannot get elsewhere.
 - US controls also cover foreign goods made with American technology.
 - The controls have kept China below the leading edge, and Chinese toolmakers took 35 percent of their home market in 2025.
 - The controls cut Dutch and Japanese toolmakers' sales to China.
 - The most advanced chips are still made only in Taiwan.
-:::
+</callout>
 
-:::callout {title="Sources (62)" tone="neutral" collapse="closed"}
+<callout title="Sources (62)" tone="neutral" collapse="closed">
 1. [Where the Chips Fall: U.S. Export Controls Under the Biden Administration from 2022 to 2024](https://www.csis.org/analysis/where-chips-fall-us-export-controls-under-biden-administration-2022-2024). Center for Strategic and International Studies · 12 December 2024. Tier A.
 2. [Choking off China’s Access to the Future of AI](https://www.csis.org/analysis/choking-chinas-access-future-ai). Center for Strategic and International Studies · 11 October 2022. Tier A.
 3. [ETO Chip Explorer source data: provision.csv](https://raw.githubusercontent.com/georgetown-cset/eto-chip-explorer/main/data/provision.csv). Center for Security and Emerging Technology (CSET) / Emerging Technology Observatory. Tier A.
@@ -3684,7 +3684,7 @@ No policy so far has moved leading-edge chipmaking or packaging off the island. 
 60. [S.1705 – Chip Security Act, 119th Congress (2025-2026), bill text](https://www.congress.gov/bill/119th-congress/senate-bill/1705/text). U.S. Congress (Congress.gov, Library of Congress). Tier A.
 61. [UNANIMOUS: Bipartisan Huizenga Legislation to Curb AI Chip Smuggling Passes Committee](https://huizenga.house.gov/news/documentsingle.aspx?DocumentID=404259). U.S. House of Representatives (Office of Rep. Bill Huizenga) · 26 March 2026. Tier A.
 62. [Investor Relations / April 30, 2026](https://www.tel.com/ir/library/report/pjuomj00000000tf-att/fy26q4transcript-e.pdf). Tokyo Electron · 30 April 2026. Tier A.
-:::
+</callout>
 
 ## AI Chips ^ai-chips
 

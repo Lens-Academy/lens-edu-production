@@ -162,7 +162,7 @@ A second limitation concerns our mediational findings. In Study 2, we found that
 
 Our findings point at important directions for future research, exploring a fascinating paradox. Although happiness is regarded as one of the most basic and rational human pursuits, valuing happiness – as many people do -- can backfire.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 This study was supported by a grant from the National Institute on Aging (1R21AG031967) awarded to Iris Mauss. We thank Matthew Boland, Leaf Van Boven, June Gruber, and Michelle N. Shiota for their contributions to this research.
@@ -229,7 +229,7 @@ This study was supported by a grant from the National Institute on Aging (1R21AG
 -   .Wegner DM. Ironic processes of mental control. _Psychological Review_. 1994. 101(1):34-52. doi: 10.1037/0033-295x.101.1.34 \[[DOI](https://doi.org/10.1037/0033-295x.101.1.34)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/8121959/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Psychological%20Review&title=Ironic%20processes%20of%20mental%20control&author=Wegner%20DM&volume=101&issue=1&publication_year=1994&pages=34-52&pmid=8121959&doi=10.1037/0033-295x.101.1.34&) \]
 -   .Zimmerman M, Coryell W. The inventory to diagnose depression (IDD): A self-report scale to diagnose major depressive disorder. _Journal of Consulting and Clinical Psychology_. 1986. 55(1):55-59. doi: 10.1037//0022-006x.55.1.55 \[[DOI](https://doi.org/10.1037//0022-006x.55.1.55)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/3571659/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Journal%20of%20Consulting%20and%20Clinical%20Psychology&title=The%20inventory%20to%20diagnose%20depression%20%28IDD%29%3A%20A%20self-report%20scale%20to%20diagnose%20major%20depressive%20disorder&author=Zimmerman%20M&author=Coryell%20W&volume=55&issue=1&publication_year=1986&pages=55-59&pmid=3571659&doi=10.1037//0022-006x.55.1.55&) \]
 
-:::
+</hide>
 
 [^note-1]: The seven items were as follows. 1. How happy I am at any given moment says a lot about how worthwhile my life is. 2. If I don't feel happy, maybe there is something wrong with me. 3. I value things in life only to the extent that they influence my personal happiness. 4. I would like to be happier than I generally am. 5. Feeling happy is extremely important to me. 6. I am concerned about my happiness even when I feel happy. 7. To have a meaningful life, I need to feel happy most of the time.
 [^note-2]: Because variance of depression symptoms was greater in the higher than the lower-stress group (at +/− _SD_ of stress), we log-transformed depression symptoms, which yielded equal variances. All results were equivalent with log-transformed and non-transformed data. Therefore, figures and means present non-transformed scores.

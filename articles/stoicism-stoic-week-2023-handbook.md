@@ -1600,7 +1600,7 @@ You can also subscribe to the Aurelius Foundation and find out about their event
 
 <https://aureliusfoundation.com/>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix: Further Reading ^appendix-further-reading
 
 As well as reading the ancient Stoics, there is an excellent and growing collection of modern writings about
@@ -1659,6 +1659,6 @@ Practice. If you develop to delve deeper, we have also included a selection of m
 - R. Sorabji, *Emotion and Peace of Mind: From Stoic Agitation to Christian Temptation* (Oxford: Oxford University Press, 2000)
 
 - J. Xenakis, Epictetus: Philosopher-Therapist (The Hague: Martinus Nijhoff,1969)
-:::
+</callout>
 
 *The End*

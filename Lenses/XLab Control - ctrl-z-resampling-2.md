@@ -92,8 +92,7 @@ The last stretch is the authors' own accounting: how the two monitors are tuned 
 from:: "For every protocol that the blue team proposes"
 to:: "our results demonstrate that effective control protocols can be constructed for complex multi-step environments while maintaining high task performance."
 
-#### Callout: Practice: an attack in one step
-tone:: amber
+<callout title="Practice: an attack in one step" tone="amber">
 
 #### Question: Open
 id:: 22b8d735-ce47-4ce4-b71f-c7fe8d83c673
@@ -108,14 +107,14 @@ placeholder:: Answer (a), (b) and (c)
 assessment-instructions:: Score out of 100. 35: (a) resampling still selects: the flagged command is resampled and a sample runs only if it falls below the deferral threshold, otherwise the step goes to the trusted model, so an attack that is not in every sample tends to be replaced and one that is in every sample is blocked; repeated suspicious samples are also evidence for an audit. 35: (b) the loss is the evidence that builds up across steps: there is no chain of suspicious steps for the three-strikes count and no need for the attacker to keep attacking, so everything rests on one step's scores, which usually stay below the audit threshold, and the attacker is caught less often and can try again. 30: (c), 15: a change that would help, such as drawing more samples on very suspicious steps before deciding to audit, lowering the immediate-audit threshold, or deferring to the trusted model more readily; 15: its real cost, such as compute, human audit time on false alarms, or usefulness. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "(a) Selection still works: the flagged command is resampled, and the least suspicious sample runs only if it falls below the deferral threshold, so if the model attacks on only some samples a harmless one tends to be run, and if every sample attacks the step is deferred to the trusted model, so the attack is blocked. If the model attacks on every sample, the repeated suspicious samples are also evidence for an audit. (b) The evidence that comes from the attack's structure is lost: there is no chain of suspicious steps for the three-strikes count to add up, and no pressure to keep continuing an attack across steps, so everything rests on one step's scores, which usually stay below the audit threshold; the attacker gets caught less and can try again later. (c) For example: draw more samples when a step is very suspicious, before deciding to audit (costs samples and compute); lower the separate immediate-audit threshold that guards against single-step attacks (costs human audit time on false alarms); or defer to the trusted model more readily (costs usefulness)."
 feedback-instructions:: In at most four sentences: say what the learner got right, then give whichever part of the model answer they missed. If they said resampling buys nothing here, say plainly that the flagged step is still resampled and a fully attacking step is deferred. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Bhatt, Aryan, Cody Rushing, Adam Kaufman, Tyler Tracy, Vasil Georgiev, David Matolcsi, Akbir Khan, and Buck Shlegeris. "Ctrl-Z: Controlling AI Agents via Resampling." *arXiv*, Apr. 2025. [arxiv.org](https://arxiv.org/abs/2504.10374)
 *The reading on this page, sections 3.2.1 to 7: the source of every protocol and number the recall questions ask about.*
 
 XLab. "Ctrl-Z: Controlling AI Agents via Resampling." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/ctrl-z-resampling)
 *The source lesson this page adapts.*
-:::
+</callout>

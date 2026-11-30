@@ -9,14 +9,13 @@ tags: [wip]
 content::
 \# Week 1 Reading: My Foundations to Impact
 
-#### Callout: My Foundations to Impact
-tone:: purple
+<callout title="My Foundations to Impact" tone="purple">
 
 #### Text
 content::
 Week 1 is all about laying the foundation for impact - both for your thesis and your emerging career path. The goal is to help you explore what energises you, where your skills and strengths lie, what problems in the world matter to you, and how your thesis can be a stepping stone toward a meaningful, high-impact career.
 
-#### End Callout
+</callout>
 
 #### Text
 content::

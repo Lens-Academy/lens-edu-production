@@ -6,8 +6,9 @@ summary_for_tutor: "Sections 5 to 8 of Iliad worksheet E.2: Definition 5.1 (steg
 authors:
   - Stephan Wäldchen (Independent)
   - Louis Jaburi (EleutherAI)
+  - Julian Schulz (Meridian Research)
 source_url: https://iliad-intensive.org/safety/steganography/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: 'f56fd72df9b0046aabc5123f84123a7a636fd6fc'
 upstream_key: "steganography#5-what-is-steganography"
 upstream_fingerprint: "FYPlsuRfoxHo/565/1/007g0As30GFA0Hzw0V3z0Z160bD30c3j0ffx0kEo0n4C0p5d18ZG19xX1O5e1T4y1YFV1jO31luJ1rSk1slJ203025Ty28Nu2Gq62iJb2tYR317H31KY39b33H3I3Hjs"
 synced_from:
@@ -19,11 +20,11 @@ synced_from:
 content::
 \## 5. What is steganography?
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 5.1 (Steganography (informal)).** **Steganography** is the problem of hiding a secret message inside an ordinary-looking object, called the *covertext*, so that an observer cannot tell whether hidden communication is taking place.
 
-:::
+</callout>
 
 In the LLM asetting:
 
@@ -62,7 +63,7 @@ The goal is that the adversary cannot reliably distinguish these two cases.
 
 \## 6. Perfect information-theoretic steganography
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 6.1 (Perfect information-theoretic indistinguishability).** The strongest possible notion is **perfect information-theoretic indistinguishability**.
 
@@ -84,9 +85,9 @@ $$
 d_{\mathrm{TV}}(P,Q) = \frac{1}{2}\sum_{x} |P(x)-Q(x)|.
 $$
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Fact 6.2 (Optimal distinguishing probability).** Total variation distance is the operational distance for hypothesis testing. If the adversary gets one sample and the two hypotheses have equal prior probability, then the optimal success probability is
 
@@ -94,7 +95,7 @@ $$
 \Pr[\text{correct}] = \frac{1}{2}\left(1+d_{\mathrm{TV}}(P,Q)\right).
 $$
 
-:::
+</callout>
 
 So if $$d_{\mathrm{TV}}(P,Q)=0$$, no adversary, even an unbounded one, can distinguish stego output from innocent output.
 
@@ -106,7 +107,7 @@ Suppose:
 - $$K$$ is the shared secret key or randomness,
 - $$X$$ is the transmitted stegotext.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 7.1 (Perfect steganography needs key entropy).** For perfect information-theoretic steganography with perfect recovery, the shared secret must contain at least as much entropy as the hidden message:
 
@@ -114,9 +115,9 @@ $$
 \boxed{H(M)\le H(K).}
 $$
 
-:::
+</callout>
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+<callout title="Proof" tone="neutral" collapse="closed">
 
 Assume perfect hiddenness:
 
@@ -164,24 +165,24 @@ $$
 H(M)\le H(K).
 $$
 
-:::
+</callout>
 
 For arbitrarily many hidden messages, a finite fixed key is not enough. One needs an unbounded supply of shared secret randomness, or some mechanism for refreshing it.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** This is analogous to the one-time pad: perfect secrecy consumes secret key material.
 
-:::
+</callout>
 
 \## 8. Why this is often impractical
 
 If sender and receiver already have a secret channel capable of exchanging large amounts of fresh randomness, then they could often use that channel directly for communication or key refreshment.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** That does not make steganography useless, because steganography hides *the existence of communication*, whereas encryption only hides *the content*. But it does mean that perfect information-theoretic steganography is usually expensive in secret randomness.
 
-:::
+</callout>
 
 Therefore, practical schemes often use a short reusable secret key and settle for **computational security**.

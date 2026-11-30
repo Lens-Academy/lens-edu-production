@@ -242,7 +242,7 @@ A plausible mechanism is also what greatly increases scientists’ confidence in
 
 Thus, causal inference based on observational data is not a lost cause per se—indeed, in combination with additional knowledge from the relevant domain, highly convincing causal arguments can be made. Further research into psychological mechanisms and processes, which will frequently involve experimental studies, including well-designed surrogate interventions, can strengthen the potential of observational data. Likewise, observational data can be used to ensure the external validity of findings from constrained experimental settings and also hint toward new phenomena that potentially warrant further research. Different research designs are neither mutually interchangeable nor rivals, but can contribute unique information to help answer common research questions. The most convincing causal conclusions will always be supported by multiple designs. As Angrist and Pischke (2010) noted, “In the empirical universe, evidence accumulates across settings and study designs, ultimately producing some kind of consensus” (p. 25).
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix: Glossary ^appendix-glossary
 
 **Ancestor.** A variable that causally affects another variable, influencing it either directly (ancestor $\rightarrow$ X) or indirectly (ancestor $\rightarrow$ mediator $\rightarrow$ X). Direct ancestors are also called parents.
@@ -278,7 +278,7 @@ Thus, causal inference based on observational data is not a lost cause per se—
 **Noncausal path.** A path that contains at least one fork or inverted fork and can transmit a noncausal association if unblocked.
 
 **Path.** A sequence of edges that connect a sequence of nodes. In a DAG for observational data, a path is a sequence of arrows connecting variables. The arrows of a path need not point in the same direction.
-:::
+</callout>
 
 ### Action Editor ^action-editor
 
@@ -314,7 +314,7 @@ Parts of this manuscript are loosely based on two blog posts on collider bias an
 [^note-adoption]: This holds only under certain assumptions that would be violated if, for example, children are placed in “matching” adoptive families.
 [^note-thought-experiment]: Note that this is a thought experiment and is thus unconstrained by any considerations of practicality or feasibility.
 
-:::hide
+<hide>
 ## References ^references
 
 Achen, C. H. (2005). Let's put garbage-can regressions and garbage-can probits where they belong. *Conflict Management and Peace Science*, 22, 327–339.
@@ -385,4 +385,4 @@ Lee, J. J. (2012). Correlation and causation in the study of personality. *Europ
 - Turkheimer, E., & Harden, K. P. (2014). Behavior genetic research methods: Testing quasi-causal hypotheses using multivariate twin data. In H. T. Reis & C. M. Judd (Eds.), *Handbook of research methods in social and personality psychology* (pp. 159–187). New York, NY: Cambridge University Press.
 - Voelkle, M. C., Oud, J. H., Davidov, E., & Schmidt, P. (2012). An SEM approach to continuous time modeling of panel data: Relating authoritarianism and anomia. *Psychological Methods*, 17, 176–192.
 - Westfall, J., & Yarkoni, T. (2016). Statistically controlling for confounding constructs is harder than you think. *PLOS ONE*, 11(3), Article e0152719. doi:10.1371/journal.pone.0152719
-:::
+</hide>

@@ -34,7 +34,7 @@ Equation 21 extends the definition of degeneracy from Equation 19. If $$\Psi$$ i
 
 To relate degeneracy to the Fisher information matrix, we introduce two standard definitions.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.3 (Score function).** Let $$\Psi : {\mathcal{W}} \to {\mathcal{D}}$$ be a parameter–distribution map with densities $$p(y \mid x, w)$$ that are positive and differentiable in $$w$$. The **score function** at $$w$$ is
 
@@ -50,9 +50,9 @@ $$
 
 The directional score measures how sensitive the log-density is to perturbations of $$w$$ in direction $$v$$.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.11 (Basic properties of the score function).** Let $$\Psi : {\mathcal{W}} \to {\mathcal{D}}$$ be a parameter–distribution map with positive densities $$p(y \mid x, w)$$, differentiable in $$w$$. Assume that for each $$x$$ and $$w$$, the operations $$\nabla_{w}$$ and $$\int_{{\mathcal{Y}}} \cdot\, dy$$ may be exchanged.
 
 **(a)** Show that the score function satisfies the following identity: for each $$x \in {\mathcal{X}}$$, $$y \in {\mathcal{Y}}$$, and $$w \in {\mathcal{W}}$$,
@@ -67,18 +67,18 @@ $$
 {\mathbb{E}}_{y \sim p(y \mid x, w)}\bigl[s(x, y, w)\bigr] = 0.  \tag{25}
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Differentiate the identity $$\int_{{\mathcal{Y}}} p(y \mid x, w) \, dy = 1$$.
 
-:::
+</callout>
 
 **(c)** Show that if $$\Psi$$ is degenerate at $$w$$ in direction $$v$$, then the directional score vanishes identically: $$s_{v}(x, y, w) = 0$$ for all $$x \in {\mathcal{X}}$$ and $$y \in {\mathcal{Y}}$$.
 
 **(d)** Show the converse: if the directional score $$s_{v}(x, y, w)$$ vanishes for all $$x \in {\mathcal{X}}$$ and $$y \in {\mathcal{Y}}$$ at $$w$$, then $$\Psi$$ is degenerate at $$w$$ in direction $$v$$.
-::::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since $$p(y \mid x, w) > 0$$, the logarithm is well-defined and the chain rule gives
 
@@ -110,9 +110,9 @@ $$
 
 for all $$x, y$$ (using $$p > 0$$). That is, $$D_{v} \Psi(w) = 0$$.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.4 (Fisher information matrix).** Let $$\Psi : {\mathcal{W}} \to {\mathcal{D}}$$ be a parameter–distribution map with score function $$s$$. Let $$q(x)$$ denote the marginal distribution of inputs. The **Fisher information matrix** $$I : {\mathcal{W}} \to {\mathbb{R}}^{d \times d}$$ is defined by
 
@@ -120,13 +120,13 @@ $$
 I(w) = {\mathbb{E}}_{x \sim q(x)}\, {\mathbb{E}}_{y \sim p(y \mid x, w)}\!\bigl[ s(x,y,w)\, s(x,y,w)^{\top} \bigr]. \tag{26}
 $$
 
-:::
+</callout>
 
 The Fisher information matrix is symmetric and positive semidefinite at every $$w$$ (being an expectation of positive semidefinite matrices $$s\, s^{\top}$$). However, the Fisher information matrix may not be symmetric positive *definite,* that is, it may be singular.
 
 The following exercise shows that singularity of the Fisher information matrix is equivalent to degeneracy of the parameter–distribution map under mild regularity conditions.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.12 (Fisher information and degeneracy).** Let $$\Psi : {\mathcal{W}} \to {\mathcal{D}}$$ be a parameter–distribution map with densities $$p(y \mid x, w)$$. Assume that $$p(y \mid x, w) > 0$$ for all $$y \in {\mathcal{Y}}$$, $$x \in {\mathcal{X}}$$, $$w \in {\mathcal{W}}$$, that $$w \mapsto p(y \mid x, w)$$ is differentiable, and that $$q(x) > 0$$ for all $$x \in {\mathcal{X}}$$.
 
 **(a)** Show that for any unit vector $$v \in {\mathbb{R}}^{d}$$,
@@ -136,18 +136,18 @@ v^{\top} I(w)\, v = {\mathbb{E}}_{x \sim q(x)}\, {\mathbb{E}}_{y \sim p(y \mid x
 $$
 
 **(b)** Using Exercise 2.11(c), show that if $$D_{v} \Psi(w) = 0$$ for some non-zero $$v$$, then $$I(w)$$ is not positive definite.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Check the definition of positive definite.
 
-:::
+</callout>
 
 **(c)** Using Exercise 2.11(d), show that if $$I(w)$$ is not positive definite, then there exists a non-zero $$v$$ for which $$D_{v} \Psi(w) = 0$$.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Check the definition of positive definite.
 
-:::
+</callout>
 
 **(d)** Conclude that
 
@@ -156,9 +156,9 @@ $$
 $$
 
 That is, the null space of the Fisher information matrix is exactly the space of degenerate directions of the parameter–distribution map.
-::::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since $$v$$ is a unit vector, $$s_{v} = D_{v} \log p = \frac{v}{\|v\|}\cdot s = v \cdot s$$. From the definition of $$I(w)$$ in (26),
 
@@ -174,9 +174,9 @@ $$
 
 For the kernel characterisation: clearly $$0 \in \ker I(w)$$. For non-zero $$v$$, $$v \in \ker I(w)$$ means $$I(w)\,v = 0$$, which (since $$I(w)$$ is positive semidefinite) is equivalent to $$v^{\top} I(w)\, v = 0$$. Normalising to $$\hat{v}= v/\|v\|$$, part (a) gives $${\mathbb{E}}[s_{\hat{v}}^{2}] = 0$$, which as in part (c) implies $$s_{\hat{v}}= 0$$ everywhere. By Exercise 2.11(d), $$D_{\hat{v}}\Psi(w) = 0$$, and hence $$D_{v} \Psi(w) = 0$$. Conversely, if $$D_{v} \Psi(w) = 0$$ for non-zero $$v$$, then Exercise 2.11(c) gives $$s_{v} = 0$$, so $$v^{\top} I(w)\, v = \|v\|^{2} {\mathbb{E}}[s_{v}^{2}] = 0$$, hence $$I(w)\, v = 0$$. Therefore $$\ker I(w) = \{v \in {\mathbb{R}}^{d} : D_{v} \Psi(w) = 0\}$$.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Watanabe's strictly singular models).** Watanabe 2009 defines a statistical model as *strictly singular* if either of two conditions hold:
 
@@ -187,4 +187,4 @@ By Exercise 2.12, under mild regularity conditions, the first condition is equiv
 
 Watanabe 2007; Watanabe 2009 observe that many of the results from classical statistics crucially assume among their regularity conditions the parameter–distribution map is identifiable and the Fisher information matrix is nonsingular. Whereas, in a statistical model based on a non-trivial neural network (or any other statistical model involving hierarchical structure), it is typical for the Fisher information matrix to include singularities.
 
-:::
+</callout>

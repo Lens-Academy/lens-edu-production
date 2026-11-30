@@ -713,7 +713,7 @@ The follow translations are recommended:
 - Epictetus: Oxford World's Classics or Penguin Classics (only selections). There is also a selection in the Penguin Great Ideas series.
 - Seneca: Penguin Classics (a selection) or Oxford World's Classics (a selection), who also publish his essays. Note also a selection of essays in the Penguin Great Ideas series.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix: Further Reading ^appendix-further-reading
 
 Here are some further reading suggestions if you would like to learn more about ancient Stoicism, putting Stoicism into practice, or the connections between Stoicism and psychotherapy.
@@ -762,4 +762,4 @@ First of all, we should mention *Stoicism Today: Selected Writings: 1*, edited b
 
 *The End*
 
-:::
+</callout>

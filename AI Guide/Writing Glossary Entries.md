@@ -38,7 +38,7 @@ How the text is matched:
 - Upper and lower case do not matter, except for a phrase written all in capitals. "ADS" matches only "ADS", never "ads".
 - Straight and curly apostrophes are the same.
 - The longest phrase wins. If "AI alignment" and "alignment" are both on a lens, the text "AI alignment" gets the first one.
-- Words in headings, links, code, footnotes and closed boxes (`:::hide`) never get the line.
+- Words in headings, links, code, footnotes and closed boxes (`<hide>`) never get the line.
 
 The first entries were imported from the aisafety.info glossary on 2026-09-26. We have permission to use them.
 

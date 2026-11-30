@@ -31,7 +31,7 @@ This section discusses yet more attempts to address the reward misspecification 
 
 ## Reward Modeling
 
-::video[[../video_transcripts/robert-miles-ai-safety-training-ai-without-writing-a-reward-function-with-reward-modelling]]
+<clip>[[../video_transcripts/robert-miles-ai-safety-training-ai-without-writing-a-reward-function-with-reward-modelling]]</clip>
 
 *Video 6.3: Optional video explaining reward modeling.*
 
@@ -60,7 +60,7 @@ The general reward modeling framework forms the basis for other feedback based t
 
 ## Reinforcement Learning from Human Feedback (RLHF)
 
-::video[[../video_transcripts/rational-animations-the-true-story-of-how-gpt-2-became-maximally-lewd]]
+<clip>[[../video_transcripts/rational-animations-the-true-story-of-how-gpt-2-became-maximally-lewd]]</clip>
 
 *Video 6.4: Optional video explaining RLHF and a specification gaming failure.*
 
@@ -199,7 +199,7 @@ Some of those problems may get worse as systems become more capable. RLHF has be
 
 Overall, just because the model is instruction tuned does not mean that the training process is safe, and RLHF needs to be incorporated into a broader technical safety framework (for example, Responsible Scaling Policies or the Preparedness Framework are partial attempts to be such frameworks, or the paper "Model evaluation for extreme risks" ([Shevlane et al., 2023](https://arxiv.org/abs/2305.15324))).
 
-:::callout {title="Instruction tuning vs alignment — Optional · 1 min read" tone="neutral" collapse="closed"}
+<callout title="Instruction tuning vs alignment — Optional · 1 min read" tone="neutral" collapse="closed">
 
 Instruction Tuning is a process where the model is fine-tuned (via RL or supervised learning) to better understand and follow human instructions. This involves training the model on a dataset that contains a variety of instructions and their desired outcomes. The primary goal of Instruction Tuning is to enhance the AI's ability to interpret and execute commands as intended by users. This improves user experience and broadens the model's applicability. For example:
 
@@ -211,7 +211,7 @@ Alignment in AI refers to the process of ensuring that an AI's actions and decis
 
 To sum up, just because a model has undergone an instruction tuning technique like the RLHF process, it doesn't necessarily mean that the model is aligned. The term "aligned model" is often used, but it is advisable to adopt the more accurate terminology "Instruction-tuned," rather than "aligned model," to avoid confusion and more accurately represent the specific training process the model has experienced.
 
-:::
+</callout>
 
 ![Figure 6.24](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/ai-safety-atlas-specification-gaming-figure-6-24.webp)
 

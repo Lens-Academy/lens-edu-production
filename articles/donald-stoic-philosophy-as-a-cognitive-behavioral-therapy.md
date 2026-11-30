@@ -231,7 +231,7 @@ Moreover, some clients, and therapists, find Stoicism more congruent than Buddhi
 
 Although Stoicism was used as a therapy overall it has a more preventative orientation than CBT and in that respect it may hold promise as a form of training in emotional-resilience. CBT is a therapy; Stoicism is a philosophy of life. That does introduce limitations because some clients may disagree with the core concepts and values of Stoicism. That said, the values are not so far removed from some of the concepts relating to value taught in approaches such as ACT. Moreover, teaching clients about Stoicism is no more problematic in this regard than teaching them about Buddhism. However, there are clearly already many individuals who find Stoicism appealing as a philosophy, and broadly agree with its ethical values. The very fact that Stoicism is _bigger_ and _deeper_ than CBT in its aim to provide a philosophy of life perhaps gives us reason to believe that its benefits may be more lasting than those of existing CBT-based resilience training programs. People who study Stoicism embrace it as part of their life rather than viewing it merely as a set of coping techniques, which they might later forget if they don’t repeat their initial training. Stoicism offers people a permanent alternative to their existing worldview, which is aligned with CBT in many regards, and might provide a framework for changes that could endure long after initial exposure to them through books and courses. Our hope is that in the future research may be conducted on the potential applications of combined Stoicism and CBT based training courses as a form of long-term emotional resilience-building.
 
-:::hide
+<hide>
 
 ### References ^references
 
@@ -292,6 +292,6 @@ Although Stoicism was used as a therapy overall it has a more preventative orien
 
 Republished by kind permission of _The Behavior Therapist_ from vol. 42, no. 2, available as PDF download from the website of ABCT.
 
-:::
+</hide>
 
 [^note-cicero]: Cicero was an Academic philosopher not a Stoic, although he was sympathetic to Stoicism and wrote extensively about it making him one of our main sources for information on the philosophy. Beck et al., under the influence of Ellis, reproduce this error in their own account.

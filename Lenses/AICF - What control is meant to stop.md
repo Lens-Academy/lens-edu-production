@@ -14,9 +14,9 @@ In this four-minute clip from the 80,000 Hours podcast (April 2025), Rob Wiblin 
 
 #### Text
 content::
-:::callout {title="Prefer reading?" tone="blue"}
+<callout title="Prefer reading?" tone="blue">
 If you would rather read than watch, click the transcript button beside any video in this course to read along or read the transcript instead.
-:::
+</callout>
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-controlling-ai-that-wants-to-take-over-so-we-can-use-it-anyway-buck-shlegeris]]

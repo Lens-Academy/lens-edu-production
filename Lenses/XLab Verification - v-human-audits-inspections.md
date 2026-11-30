@@ -73,11 +73,11 @@ content::
 
 \## Build the inspection order
 
-:::callout {title="Read first: the brief and the Project Lattice case file" tone="neutral" collapse="closed"}
+<callout title="Read first: the brief and the Project Lattice case file" tone="neutral" collapse="closed">
 **Build the inspection order.** A power anomaly has raised a concrete concern. Choose the mechanism, set the ceiling imposed by access, and write an order that can survive both evasion and a legitimate confidentiality objection. The case file stays available here while you work through the exercise below.
 
 **Project Lattice.** A declared data center reports no training run above the treaty threshold. Independently obtained power-allocation and procurement records show a six-week expansion under the same project code. The records identify a facility and time period but not the workload. The agreement permits periodic inspections and a short-notice inspection when a specific concern cannot be resolved through consultation.
-:::
+</callout>
 
 #### Widget
 source:: [[../widgets/human-audits-inspections]]
@@ -85,7 +85,7 @@ required:: true
 
 #### Text
 content::
-:::callout {title="Inspection order and bounded finding (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Inspection order and bounded finding (open after you have answered)" tone="neutral" collapse="closed">
 The completed file separates the purpose of each mechanism, the maximum conclusion supported by each access condition, and the terms that make managed access an evidentiary accommodation rather than a veto.
 
 - Independent audit: tests defined claims and practices against a standard within a stated engagement scope.
@@ -98,11 +98,11 @@ The completed file separates the purpose of each mechanism, the maximum conclusi
 - Preservation and protection: bind relevant record holders at notice and pair collection with vetted access, secure handling, purpose limits, and restricted retention.
 - Refusal: apply deadlines, alternative access, documentation, and authorized escalation; distinguish an access breach from proof of the suspected run.
 - Managed access: mask unrelated fields and restrict personnel, location, copying, and use, but preserve independent access to the allocation evidence needed to answer the same question.
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Wasil, Akash R., Tom Reed, Jack William Miller, et al. "Verification Methods for International AI Agreements." *arXiv*, Aug. 2024. [arxiv.org](https://arxiv.org/html/2408.16074)
 *Wasil et al. survey verification methods available to an international AI agreement, from national technical means to personnel-based routes.*
 
@@ -115,4 +115,4 @@ Brundage, Miles, Noemi Dreksler, Aidan Homewood, et al. "Frontier AI Auditing: T
 
 XLab. "2.4.3 Audits and Inspections." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/human-audits-inspections)
 *The source lesson this page adapts, including the Build the inspection order exercise.*
-:::{>>{"author":"Elias's AI","timestamp":1788016215814}@@Widget rebuilt from human-policy-labs.ts (AUDITS_INSPECTIONS_LAB). The lesson's Wasil link is the #S6.SS2 anchor, which is not itself in citations.json entries; the general html entry for the same paper is listed. Brundage 2601.11699 is only in pending.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788016215814}@@Widget rebuilt from human-policy-labs.ts (AUDITS_INSPECTIONS_LAB). The lesson's Wasil link is the #S6.SS2 anchor, which is not itself in citations.json entries; the general html entry for the same paper is listed. Brundage 2601.11699 is only in pending.<<}

@@ -44,9 +44,9 @@ to:: This shows that the late checkpoint’s sensitivity to the grader is not sp
 
 #### Text
 content::
-:::callout {title="Check your prediction" tone="green"}
+<callout title="Check your prediction" tone="green">
 The grader gap grows across the o3 lineage while non-grader gaps stay small. If you predicted flat or falling, take a look at §7 (Limitations) where the authors give the strongest counter-considerations to their own reading.
-:::
+</callout>
 
 #### Article
 from:: ### 5.2 Contrastive SDF for honesty features
@@ -70,10 +70,10 @@ feedback-instructions:: 60 to 150 words. Short paragraphs, no lists. Do not over
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Højmark, Axel, Jérémy Scheurer, Evgenia Nitishinskaya, Felix Hofstätter, Jason Wolfe, Theodore Ehrenborg, Bronson Schoen, and Alexander Meinke. "Measuring Reward-Seeking via Contrastive Belief Updates." *arXiv*, 21 July 2026. [arxiv.org](https://arxiv.org/abs/2607.18966v1)
 *The paper this lesson walks through (Figure 8 and section 4 to the conclusion in this part): the validation of the contrastive instrument on model organisms and on externally trained reward hackers, and its application across an OpenAI o3 RL run.*
 
 XLab. "Measuring Reward-Seeking via Contrastive Belief Updates (guided)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-5/measuring-reward-seeking-guided)
 *The source lesson this page adapts.*
-:::
+</callout>

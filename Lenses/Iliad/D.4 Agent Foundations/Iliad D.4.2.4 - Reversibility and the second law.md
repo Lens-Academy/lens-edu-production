@@ -49,7 +49,7 @@ One further consequence of reversibility remains to be extracted before we estab
 
 We now establish the second law for the class of doubly stochastic coarse-grained dynamics identified above, namely that the entropy of the coarse-grained state cannot decrease under a single step of the chain.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 4.1 (Second Law for Doubly Stochastic Chains).** Let $$P$$ be a doubly stochastic transition matrix on a countable state space, let the random variable $$X$$ (the coarse-grained state now) have distribution $$\mu$$, and let $$Y$$ (the state one step later) have distribution $$P\mu$$, where $$(P\mu)(y) := \sum_{x} P(y,x)\,\mu(x)$$. Then
 
@@ -57,9 +57,9 @@ $$
 H(Y) \;\ge\; H(X).
 $$
 
-:::
+</callout>
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+<callout title="Proof" tone="neutral" collapse="closed">
 
 We establish the theorem in two steps.
 
@@ -91,7 +91,7 @@ $$
 
 which rearranges to $$H(P\mu) \ge H(\mu)$$.
 
-:::
+</callout>
 
 We draw attention to the ingredients of the proof: the list is short, and every item is physical in origin. The argument invoked the Markov property, which permitted a single step to be written as a transition matrix, and double stochasticity, which followed from Liouville's theorem, that is, from the *reversibility* of the microscopic dynamics; nothing further was required. Consequently, macroscopic irreversibility, the rise of entropy, stands in no tension with microscopic reversibility; it follows from it, once we grant that observers track coarse cells rather than microstates. This is the precise content of the assertion that "the second law follows from the reversibility of physics".
 

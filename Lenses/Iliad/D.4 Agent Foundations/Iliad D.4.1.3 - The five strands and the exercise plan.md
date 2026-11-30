@@ -23,39 +23,39 @@ content::
 
 **1. Consequentialist foundations.** If an agent's preferences are cyclic, an adversary can money-pump it through trades that each look acceptable but leave it strictly worse off. So any agent that reliably avoids such dominated strategies behaves *as if* it maximizes a utility function. The **complete class theorem** sharpens this: any decision rule that is not dominated (Pareto-optimal across environments) is Bayes-optimal under some prior with full support. This is *representational*, not mechanistic: it says a capable, non-self-defeating agent looks like a Bayesian expected-utility maximizer from the outside, without saying it has a utility function inside, and without telling us *which* utility function (the hard part). *Takeaway: coherence gives a reflectively-stable target (a dominated strategy is one a rational agent would self-modify away from), but it under-determines the agent's actual goals.* *Readings:* [Coherent decisions imply consistent utilities](https://www.lesswrong.com/s/SgomvxZ3cJWy2SBCu/p/RQpNHSiWaXTvDxt6R) (Introduction; "Why not circular preferences?"; "Probabilities and expected utilities" through "Conditional probability"; Conclusion); [The measuring stick of utility](https://www.lesswrong.com/posts/73pTioGZKNcfQmvGF/the-measuring-stick-of-utility-problem); [Complete class: consequentialist foundations](https://www.lesswrong.com/posts/sZuw6SGfmZHvcAAEP/complete-class-consequentialist-foundations).
 
-::card[[../../yudkowsky-coherent-decisions-imply-consistent-utilities|Coherent decisions imply consistent utilities]]
+<card>[[../../yudkowsky-coherent-decisions-imply-consistent-utilities|Coherent decisions imply consistent utilities]]</card>
 
-::card[[../../johnswentworth-the-measuring-stick-of-utility-problem|The measuring stick of utility]]
+<card>[[../../johnswentworth-the-measuring-stick-of-utility-problem|The measuring stick of utility]]</card>
 
-::card[[../../abramdemski-complete-class-consequentialist-foundations|Complete class: consequentialist foundations]]
+<card>[[../../abramdemski-complete-class-consequentialist-foundations|Complete class: consequentialist foundations]]</card>
 
 **2. Löb's theorem and tiling agents.** A capable agent may build a successor more capable than itself. By *Vingean reflection*, it cannot verify the successor by simulating it (if it could predict the successor's exact moves, it would be that capable already), so it must reason abstractly about the successor's *design*. The natural strategy ("trust the successor because it only takes actions it has proved safe") needs the parent to trust the successor's proofs. **Löb's theorem** blocks this: if a consistent system `L` can prove "if `L` proves `C` then `C`", then `L` already proves `C`. A consistent system cannot vouch for its own proofs in the abstract, only for a strictly weaker system's. So a naive chain of self-improvements uses an ever-weaker proof system (a "telomere" of logical strength that runs out), the *finite descent problem*. The tiling-agents programme studies whether this obstacle can be overcome. *Takeaway: self-trust under self-modification is not free; it runs straight into a logical wall.* *Readings:* [Introduction to Löb's theorem](https://intelligence.org/files/lob-notes-IAFF.pdf) (up to and including section 3); [Vingean reflection](https://www.lesswrong.com/w/vingean-reflection); [Walkthrough of the tiling agents paper](https://www.lesswrong.com/posts/QGrX3qK3qxQYK9D4C/walkthrough-of-the-tiling-agents-for-self-modifying-ai-paper) (start through "Finite Descent Problem", then "What self-modifying agents need").
 
-::card[[../../lavictoire-an-introduction-to-l-bs-theorem-in-miri-research|Introduction to Löb's theorem]]
+<card>[[../../lavictoire-an-introduction-to-l-bs-theorem-in-miri-research|Introduction to Löb's theorem]]</card>
 
-::card[[../../lesswrong-vingean-reflection|Vingean reflection]]
+<card>[[../../lesswrong-vingean-reflection|Vingean reflection]]</card>
 
-::card[[../../so8res-walkthrough-of-the-tiling-agents-for-self-modifying-ai-paper|Walkthrough of the tiling agents paper]]
+<card>[[../../so8res-walkthrough-of-the-tiling-agents-for-self-modifying-ai-paper|Walkthrough of the tiling agents paper]]</card>
 
 **3. Logical induction.** Standard Bayesian reasoning assumes *logical omniscience*: the agent instantly knows all consequences of its beliefs. A bounded agent cannot (it may know a program's source yet not its output, or the axioms yet not whether a number is prime). **Logical induction** (Garrabrant et al.) handles this by picturing a market that prices logical sentences in [0,1]; the *logical-induction criterion* requires only that no efficient (polynomial-time) trader can exploit the market for unbounded profit, a computable weakening of the Dutch-book argument. That single condition yields convergence and coherence in the limit, timely learning of statistical patterns (it prices "the nth digit of pi is 7" near 1/10 without computing it), and *self-trust* (current credence equals a weighted average of expected future credences). *Takeaway: a principled model of how a bounded agent should hold probabilities over facts it has not yet computed.* *Readings:* [An intuitive guide to Garrabrant induction](https://www.lesswrong.com/posts/y5GftLezdozEHdXkL/an-intuitive-guide-to-garrabrant-induction); [Logical induction](https://arxiv.org/pdf/1609.03543) (chapters 1 and 3; skim chapter 4).
 
-::card[[../../xu-an-intuitive-guide-to-garrabrant-induction|An intuitive guide to Garrabrant induction]]
+<card>[[../../xu-an-intuitive-guide-to-garrabrant-induction|An intuitive guide to Garrabrant induction]]</card>
 
 **4. Optimization and thermodynamics.** A powerful agent reliably steers the world into a narrow region of outcomes, ones extremely unlikely under any random process. This is *local entropy reduction*: concentrating probability mass from a broad initial distribution onto a narrow target. Even a pure predictor has an objective reason to attend to optimizers: naming what an optimizer steers toward predicts the outcome cheaply and robustly, where modelling the initial conditions would be expensive and chaos-fragile. Steering is bounded by information: the **Touchette-Lloyd** inequality says the entropy reduction a sighted agent achieves over a blind baseline is at most the mutual information between its observations and actions ($$\Delta H \leq \Delta H_{\text{blind}}^{\max}+ I(X;A)$$). *Algorithmic thermodynamics* (Ebtekar and Hutter) replaces ensemble entropy with Kolmogorov complexity, giving laws for individual states and making an embedded agent's knowledge an endogenous physical quantity (algorithmic mutual information between memory and environment), which is exactly its budget for optimization. *Takeaway: optimization is physically constrained, and "knowing more" formally means "being able to optimize more."* *Readings:* the self-contained note [Optimization and thermodynamics](https://iliad-intensive.org/agency/optimization-thermodynamics) (read entirely; appendix optional) is the primary reading; its underlying sources are [The ground of optimization](https://www.lesswrong.com/posts/znfkdCoHMANwqc2WE/the-ground-of-optimization-1) (up to and including "Relationship to Garrabrant and Demski's Embedded Agency"), [Generalized heat engine](https://www.lesswrong.com/posts/uKWXktrR7KpbgZAs4/generalized-heat-engine), and [Algorithmic thermodynamics and three types of optimization](https://www.lesswrong.com/posts/CJRxQiTKEzior7jGq/algorithmic-thermodynamics-and-three-types-of-optimization).
 
-::card[[../../flint-the-ground-of-optimization|The ground of optimization]]
+<card>[[../../flint-the-ground-of-optimization|The ground of optimization]]</card>
 
-::card[[../../johnswentworth-generalized-heat-engine|Generalized heat engine]]
+<card>[[../../johnswentworth-generalized-heat-engine|Generalized heat engine]]</card>
 
-::card[[../../c-algorithmic-thermodynamics-and-three-types-of-optimization|Algorithmic thermodynamics and three types of optimization]]
+<card>[[../../c-algorithmic-thermodynamics-and-three-types-of-optimization|Algorithmic thermodynamics and three types of optimization]]</card>
 
 **5. Descriptive agent foundations.** *Normative* agent foundations asks what an ideal agent should look like; *descriptive* asks what agents actually arising in the world (bacteria, neural networks, future AI) look like, and aims to read off their goals, world model, and decision structure from the outside. It works bottom-up from properties of the world (modularity, selection pressures, computational limits). **Selection theorems** aim to prove results of the form "any system selected to achieve goal G in environment E must contain structure approximately isomorphic to X", giving mechanistic rather than merely representational accounts of agency. A key example: the world's *modularity* (it decomposes into sparsely-interacting subsystems) is what makes both world-modelling (Bayesian networks propagate updates locally) and planning (general-purpose search can pursue decoupled subgoals) tractable. *Takeaway: the complementary direction to coherence: not "non-dominated agents can be described as maximizers" but "what pressures make agent-like structure actually arise."* *Readings:* [Selection theorems: a program for understanding agents](https://www.lesswrong.com/posts/G2Lne2Fi7Qra5Lbuf/selection-theorems-a-program-for-understanding-agents); [How we picture Bayesian agents](https://www.lesswrong.com/posts/TiBsZ9beNqDHEvXt4/how-we-picture-bayesian-agents); [What selection theorems do we expect/want](https://www.lesswrong.com/posts/RuDD3aQWLDSb4eTXP/what-selection-theorems-do-we-expect-want).
 
-::card[[../../johnswentworth-selection-theorems-a-program-for-understanding-agents|Selection theorems: a program for understanding agents]]
+<card>[[../../johnswentworth-selection-theorems-a-program-for-understanding-agents|Selection theorems: a program for understanding agents]]</card>
 
-::card[[../../johnswentworth-how-we-picture-bayesian-agents|How we picture Bayesian agents]]
+<card>[[../../johnswentworth-how-we-picture-bayesian-agents|How we picture Bayesian agents]]</card>
 
-::card[[../../johnswentworth-what-selection-theorems-do-we-expectwant|What selection theorems do we expect/want]]
+<card>[[../../johnswentworth-what-selection-theorems-do-we-expectwant|What selection theorems do we expect/want]]</card>
 
 \#### 2.2.4 Cross-pollination discussion
 

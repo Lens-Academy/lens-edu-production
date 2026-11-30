@@ -12,11 +12,11 @@ These are the interactive exercise types we build courses out of. Every one belo
 
 On a real course they are spread across many pages, mixed in with the reading and the video they are about, and their content carries the subject matter. Here they are all in one place, with easy questions, so you can see the range in a few minutes.
 
-:::callout {title="Two things worth knowing" tone="blue"}
+<callout title="Two things worth knowing" tone="blue">
 Everything except the rating is graded, and the grading is done by a model reading a rubric the course author wrote and the learner never sees. That is why a fill in the blank accepts an equivalent phrasing instead of only the exact string, and why an open question can be marked on reasoning rather than on keywords.
 
 The author also writes what the AI says back. Feedback is not a generic "good job"; it is instructions, written per question, about what to look for and what to push on.
-:::
+</callout>
 
 #### Text
 content::
@@ -170,6 +170,6 @@ Keep the feedback to two sentences on the conversation, then one sentence on wha
 
 #### Text
 content::
-:::callout {title="What is not on this page" tone="neutral" collapse="closed"}
+<callout title="What is not on this page" tone="neutral" collapse="closed">
 The exercises are only half of it. A real lens also holds the reading itself, rendered in place from the original source with the unassigned part collapsed, and video clipped to the timestamps the author picked, so that every exercise above sits directly under the thing it is about. A module ends with a test drawn from a learning outcome, and a course splits into weeks around group meetings with their own discussion documents and surveys.
-:::
+</callout>

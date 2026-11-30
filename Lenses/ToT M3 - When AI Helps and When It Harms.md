@@ -67,6 +67,6 @@ content::
 \## The full studies
 The study lenses hold the design details and limits behind each study.
 
-::card[[../Lenses/ToT M3 - Paper - Bednar (Legal Study)]]
+<card>[[../Lenses/ToT M3 - Paper - Bednar (Legal Study)]]</card>
 
-::card[[../Lenses/ToT M3 - Paper - Budzyn (Doctor Study)]]
+<card>[[../Lenses/ToT M3 - Paper - Budzyn (Doctor Study)]]</card>

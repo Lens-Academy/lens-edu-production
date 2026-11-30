@@ -126,18 +126,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Sable's Expansion Phase]]
+<card>[[../Lenses/IABIED - QA - Sable's Expansion Phase]]</card>
 
 > Covers the full context of Sable's expansion, including how the five resource-acquisition routes fit into the larger arc of the scenario.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Sable's Thinking]]
+<card>[[../Lenses/IABIED - QA - Sable's Thinking]]</card>
 
 > Connects Sable's resource-seeking behavior to Part I's arguments about gradient-grown preferences, explaining why its instrumental drives were predictable from its goal structure.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Why This Setup]]
+<card>[[../Lenses/IABIED - QA - Why This Setup]]</card>
 
 > Explains why the authors constructed this particular scenario and what principles it's designed to illustrate, which makes it useful for holding the story as a thought experiment rather than a prediction.

@@ -67,7 +67,7 @@ from:: "## Plan E"
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan. "Plans A, B, C, and D for misalignment risk." *Redwood Research blog*, 8 Oct. 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/plans-a-b-c-and-d-for-misalignment)
 *The reading for this lesson: the Plan A/B/C/D taxonomy, the probability Greenblatt puts on each world, and the takeover risk he expects inside it.*
 
@@ -79,4 +79,4 @@ Kokotajlo, Daniel. "Training AGI in Secret would be Unsafe and Unethical." *AI F
 
 XLab. "Plans A, B, C, and D for misalignment risk." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/how-useful-is-ai-control/plans-a-b-c-and-d-for-misalignment-risk)
 *The source lesson this page adapts.*
-:::
+</callout>

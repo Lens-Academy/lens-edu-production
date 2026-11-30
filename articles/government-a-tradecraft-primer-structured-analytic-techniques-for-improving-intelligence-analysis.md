@@ -183,7 +183,7 @@ Explicitly identifying working assumptions during an analytic project helps:
 - Identify developments that would cause you to abandon an assumption.
 - Prepare analysts for changed circumstances that could surprise them.
 
-:::callout {title="Key Assumptions Check: The 2002 DC Sniper Case" tone="blue"}
+<callout title="Key Assumptions Check: The 2002 DC Sniper Case" tone="blue">
 
 The outbreak of sniper shootings in the Washington, DC area in the fall of 2002 provides a good example of how this technique could have been applied. After the initial flurry of shootings, the operating assumption that quickly emerged was that the shootings were the work of a single, white male who had some military training and was driving a white van. If law enforcement officials had conducted a Key Assumptions Check, they could have broken this statement into its key components and assessed the validity of each statement as follows:
 
@@ -201,7 +201,7 @@ The outbreak of sniper shootings in the Washington, DC area in the fall of 2002 
 - Be receptive to new leads and citizen tips, such as eyewitness reports that the sniper fled the scene driving a specific model Chevrolet.
 - More seriously consider evidence that subsequently became available, which contradicted a key assumption. If officials had stated explicitly that they were assuming the sniper was acting alone, they might have been sensitive to new information that contradicted that key assumption. Often this type of information gets “lost in the noise” if the analyst has not already thought about what key assumptions he or she is making.
 
-:::
+</callout>
 
 #### THE METHOD ^the-method
 
@@ -257,7 +257,7 @@ An analyst or a team might begin a quality of information check by developing a 
 - Consider whether ambiguous information has been interpreted and caveated properly.
 - Indicate a level of confidence that analysts can place in sources, which are likely to figure in future analytic assessments.
 
-:::callout {title="Quality of Information Problem on Iraq" tone="blue"}
+<callout title="Quality of Information Problem on Iraq" tone="blue">
 
 “... Analysts community wide are unable to make fully informed judgments on the information they received, relying instead on nonspecific source lines to reach their assessments. Moreover, relevant operational data is nearly always withheld from analysts, putting them at a further analytical disadvantage . . .”
 
@@ -269,7 +269,7 @@ An analyst or a team might begin a quality of information check by developing a 
 
 —*Commission on the Intelligence Capabilities of the United States Regarding Weapons of Mass Destruction.*
 
-:::
+</callout>
 
 ### INDICATORS OR SIGNPOSTS OF CHANGE ^indicators-or-signposts
 
@@ -508,7 +508,7 @@ If there is a strongly held view that an event is unlikely, then postulating pre
 - Identify for each pathway a set of indicators or “observables” that would help you anticipate that events were beginning to play out this way.
 - Identify factors that would deflect a bad outcome or encourage a positive outcome.
 
-:::callout {title="High Impact of a Low-Probability Event: Pearl Harbor" tone="blue"}
+<callout title="High Impact of a Low-Probability Event: Pearl Harbor" tone="blue">
 
 "... So far as relations directly between the United States and Japan are concerned, there is less reason today than there was a week ago for the United States to be apprehensive lest Japan make "war" on this country.
 
@@ -516,9 +516,9 @@ Were it a matter of placing bets, the undersigned would give odds of five to one
 
 *—State Department Special Assessment, 27 November 1941*
 
-:::
+</callout>
 
-:::callout {title="High-Impact/Low-Probability Analysis on 9/11" tone="blue"}
+<callout title="High-Impact/Low-Probability Analysis on 9/11" tone="blue">
 
 The 9/11 Commission report includes examination of speculative analysis that was provided to senior policymakers highlighting what were thought to be highly unlikely scenarios that would have a very high impact. One of those items was the 6 August 2001 President's Daily Brief, which stated:
 
@@ -530,7 +530,7 @@ We have not been able to corroborate some of the more sensational threat reporti
 
 *—9/11 Commission Report, declassified and approved for release 10 April 2004.*
 
-:::
+</callout>
 
 ### “WHAT IF?” ANALYSIS ^what-if-analysis
 
@@ -561,7 +561,7 @@ Like other contrarian methods, “What If?” analysis must begin by stating cle
 - Consider the scope of the positive and negative consequences of each scenario and their relative impacts.
 - Monitor the indicators developed on a periodic basis.
 
-:::callout {title="“What If?” Analysis: An Unlikely Outcome in Yugoslavia, 1990." tone="blue"}
+<callout title="“What If?” Analysis: An Unlikely Outcome in Yugoslavia, 1990." tone="blue">
 
 The possibility of muddling through is very low. In the unlikely event that it happens, this is what it would look like.
 
@@ -585,7 +585,7 @@ Only the Serbs can open the door to a confederation Yugoslavia, and Serbia's lea
 
 *—Excerpts from the declassified NIE: Prospects for Yugoslavia, October 1990.*
 
-:::
+</callout>
 
 ## Imaginative Thinking Techniques ^imaginative-thinking-techniques
 
@@ -618,7 +618,7 @@ Paradoxically, brainstorming should be a very structured process to be most prod
 
 A two-phase, twelve-step, structured process is often used to get the most out of the brainstorming sessions:
 
-:::callout {title="Brainstorming and Divergent Thinking: Perspectives of an Experienced Practitioner" tone="blue"}
+<callout title="Brainstorming and Divergent Thinking: Perspectives of an Experienced Practitioner" tone="blue">
 
 “... First, leave rank at the door and focus on “a democracy of ideas.” Thoughts from experts, senior officers, and supervisors are of course, valuable and welcome, but such experts are not permitted to cut off debate by citing their seniority. In fact, it pays to invite junior officers as well as senior ones who are not involved directly in working the issue under discussion. Some of the most creative ideas at brainstorming sessions frequently come from relatively junior people who can look at a problem with fresh perspective, or from senior ones who are not experts on the issue.
 
@@ -630,7 +630,7 @@ Fourth, keep the brainstorming session to no more than 90 minutes. There is no h
 
 Fifth, record ideas in a visible way. Lots of people take notes at brainstorming sessions for their own use, and that is good. We have found it valuable to have someone jot down the ideas presented on large paste-a-note sheets that we put on the walls. This allows participants in brainstorming sessions to react to ideas generated earlier. Moreover, analysts are encouraged to participate in such exercises if they see their own ideas put down in writing. Having a notional record of brainstorming also helps the analyst who ends up writing a report based on the discussion. Ideas that may not be used in one report are invariably put to use later, so it is good to have a record of them . . .”
 
-:::
+</callout>
 
 #### Divergent Thinking Phase ^divergent-thinking-phase
 
@@ -700,7 +700,7 @@ On issues that lend themselves to Red Team analysis, a manager needs to build a 
 - Develop a set of “first-person” questions that the adversary would ask, such as: “How would I perceive incoming information; what would be my personal concerns; or to whom would I look for an opinion?”
 - Draft a set of policy papers in which the leader or group makes specific decisions, proposes recommendations, or lays out courses of actions. The more these papers reflect the cultural and personal norms of the target, the more they can offer a different perspective on the analytic problem.
 
-:::callout {title="A Red Team Perspective: Iran's Military Strategy Vis-a-vis the United States" tone="blue"}
+<callout title="A Red Team Perspective: Iran's Military Strategy Vis-a-vis the United States" tone="blue">
 
 “... The United States and Israel may be contemplating military operations against Iran, as per recent media reports ... A week-long combined air and ground maneuver has just concluded in five of the southern and western provinces of Iran, mesmerizing foreign observers, who have described as ‘spectacular’ the massive display of high-tech, mobile operations, including rapid-deployment forces relying on squadrons of helicopters, air lifts, missiles, as well as hundreds of tanks and tens of thousands of well-coordinated personnel using live munitions.
 
@@ -716,7 +716,7 @@ There is a sense of national-security siege in Iran these days, in light of a ti
 
 —Excerpts from Kaveh L. Afrasiabi (Tehran University), “How Iran Will Fight Back,” cited in *Asia Times Online Ltd.*, 2004.
 
-:::
+</callout>
 
 Red Team analysis is not easy to conduct. It requires significant time to develop a team of qualified experts who can think like the adversary. The team has to distance itself from the normal analysis and work as though living in the target's world. Without a sophisticated understanding of the culture, operational environment, and personal histories of the foreign group, analysts will not be able to behave or think like the enemy. Analysts can never truly escape their own experiences and mind-sets, but this technique can at least prevent them from falling into "mirror-imaging" unconsciously.
 
@@ -850,7 +850,7 @@ Analysts might also use a final review to decide if they have identified a list 
 
 ## Selective Bibliography ^s-e-l-e
 
-:::hide
+<hide>
 
   Graham Allison, *Essence of Decision: Explaining the Cuban Missile Crisis*: Examines the Kennedy Administration's decisionmaking style from alternative perspectives of the "rational actor," "organizational actor," and "bureaucratic politics" models.
 
@@ -880,4 +880,4 @@ James Surowiecki, *The Wisdom of Crowds*. Argues that diversity and independence
 
 M. Mitchell Waldrop, *Complexity: The Emerging Science at the Edge of Disorder and Chaos*. Introduces the literature of complex systems and suggests why forecasting anything complicated is so difficult.
 
-:::
+</hide>

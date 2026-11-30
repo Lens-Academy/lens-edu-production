@@ -321,7 +321,7 @@ Weld and Etzioni (1994) directed a “call to arms” to computer scientists, no
 
 This is our call to arms: regardless of whether research efforts follow the path laid out in this document, significant effort must be focused on the study of superintelligence alignment as soon as possible.
 
-:::hide
+<hide>
 # References ^references
 
 - Armstrong, Stuart. 2015. “Motivated Value Selection for Artificial Agents.” In *1st International Workshop on AI and Ethics at AAAI-2015*. Austin, TX.
@@ -383,4 +383,4 @@ This is our call to arms: regardless of whether research efforts follow the path
 - . 2013. *The Procrastination Paradox*. Brief Technical Note. Berkeley, CA: Machine Intelligence Research Institute. <http://intelligence.org/files/ProcrastinationParadox.pdf>.
 - . 2014. *Distributions Allowing Tiling of Staged Subjective EU Maximizers*. Technical report 2014–1. Berkeley, CA: Machine Intelligence Research Institute, May 11. Revised May 31, 2014. <http://intelligence.org/files/DistributionsAllowingTiling.pdf>.
 - Yudkowsky, Eliezer, and Marcello Herreshoff. 2013. *Tiling Agents for Self-Modifying AI, and the Löbian Obstacle*. Early Draft. Berkeley, CA: Machine Intelligence Research Institute. <http://intelligence.org/files/TilingAgents.pdf>.
-:::
+</hide>

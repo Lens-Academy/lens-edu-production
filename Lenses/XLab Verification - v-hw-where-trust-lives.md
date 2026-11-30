@@ -15,9 +15,9 @@ Hardware verification can place trust inside the accelerator, in a separate digi
 
 Use one verification target for the comparison:
 
-:::callout {title="Verification target" tone="blue"}
+<callout title="Verification target" tone="blue">
 Determine whether all covered compute in a declared data center is accounted for by permitted workloads.
-:::
+</callout>
 
 \#### Architecture A: on-chip monitoring
 
@@ -43,9 +43,9 @@ Possible components include device identity, secure or measured boot, signed cou
 
 Current confidential-computing support on accelerators is a deployed security primitive, not proof of treaty compliance. For example, NVIDIA describes Hopper confidential computing as protecting code and data in use from the host and basic physical attacks under its stated threat model. A treaty adversary may be stronger than that threat model, and a confidential workload may still violate the treaty.
 
-:::callout {title="Source" tone="neutral" collapse="closed"}
+<callout title="Source" tone="neutral" collapse="closed">
 NVIDIA, [*NVIDIA H100 Tensor Core GPU Security*](https://images.nvidia.com/aem-dam/en-zz/Solutions/data-center/h100/PB-11133-001_v01.pdf), the confidential-computing whitepaper and current product documentation.
-:::
+</callout>
 
 \#### Architecture B: off-chip digital monitoring
 
@@ -69,9 +69,9 @@ Possible components include network taps, server or rack gateways, input/output 
 
 Recent work has proposed fingerprinting or committing cluster input and output through external taps and secure gateways. These designs are research proposals. Their value is to make the trust-placement problem concrete, not to show that the engineering and political problems are solved.
 
-:::callout {title="Source" tone="neutral" collapse="closed"}
+<callout title="Source" tone="neutral" collapse="closed">
 N. Cankaya et al., *Fingerprinting All AI Cluster I/O Without Mutually Trusted Processors*, [arXiv 2606.10724](https://arxiv.org/abs/2606.10724), June 2026. Treat the architecture and implementation schedule as a research proposal.
-:::
+</callout>
 
 \#### Architecture C: off-chip analog monitoring
 
@@ -181,7 +181,7 @@ feedback-instructions:: The learner has just read where trust can live, compared
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "2.1.6 Where Should Trust Live?" *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/hardware-where-trust-lives)
 *The source lesson this page adapts. The NVIDIA H100 security whitepaper and Cankaya et al. are cited inline above.*
-:::
+</callout>

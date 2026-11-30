@@ -9,24 +9,24 @@ tags: [wip]
 content::
 \# Week 7 Worksheet: Unblocking Your Impactful Career
 
-:::callout {title="Instructions" tone="blue"}
+<callout title="Instructions" tone="blue">
 
 By the end of this worksheet, you should have named your top Head, Heart, and Hand uncertainties, chosen your top 1-3 to focus on, and figured out how your thesis (or another concrete next step) can help you actually test them.
 
-:::
+</callout>
 
 📖 **Recommended additional read:** our guide on using AI tools well as you work through your worksheets and thesis.
 
-::card[[../Lenses/ET Additional - Using AI Tools Well|Using AI Tools Well]]{allow-external}
+<card allow-external>[[../Lenses/ET Additional - Using AI Tools Well|Using AI Tools Well]]</card>
 
-:::callout {title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral"}
+<callout title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral">
 
 1. [[#^part-1|**Part 1: What Is My Top Uncertainty or Blocker?**]]: rate your Head, Heart and Hand uncertainties and write down what's really going on
 2. [[#^part-2|**Part 2: Take Next Steps on Your Blockers**]]: choose 1-3 blockers and a small, concrete next step for each
 3. [[#^part-3|**Part 3. Continue Stakeholder Outreach**]]: keep updating your Stakeholder Outreach Tracker
 4. [[#^part-4|**Part 4. Prepare for Week 8 Presentations**]]: get your final presentation ready using the template
 
-:::
+</callout>
 
 ---
 
@@ -38,8 +38,7 @@ For the dimension that feels most relevant, write down what is genuinely uncerta
 
 You might find that more than one dimension resonates with you. That's completely fine - but try to identify the one that feels most like the bottleneck right now. That's where you'll get the most value from focusing on your next steps.
 
-#### Callout: 🎚️ When thinking about your career, which dimension feels most uncertain?
-tone:: blue
+<callout title="🎚️ When thinking about your career, which dimension feels most uncertain?" tone="blue">
 
 #### Text
 content::
@@ -63,7 +62,7 @@ content:: **🤝 Hand:** I haven't tested enough things yet or spoken to / worke
 scale:: 5
 optional:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -71,15 +70,13 @@ content::
 
 Now write down what's genuinely uncertain for you in each dimension. Open whichever feel most relevant, starting with your highest-rated one!
 
-#### Callout: 🧠 Head uncertainties (click to open)
-tone:: blue
-collapse:: closed
+<callout title="🧠 Head uncertainties (click to open)" tone="blue" collapse="closed">
 
 #### Text
 content::
 📖 *Need a refresher? Look back at the **🧠 Head** section of this week's reading:*
 
-::card[[../Lenses/ET W7 - Reading 1b - What Is My Actual Blocker|2. What is my actual blocker?]]
+<card>[[../Lenses/ET W7 - Reading 1b - What Is My Actual Blocker|2. What is my actual blocker?]]</card>
 
 #### Question: Open
 id:: 005aa5a9-f687-49bc-825b-11a5466f9f7b
@@ -90,17 +87,15 @@ content::
 These can often be resolved through more thinking, research and analysis, i.e. uncertainties about the problem, the field, or what is actually needed. *For example: "I’m not sure this field actually needs more researchers..."*
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: ❤️ Heart uncertainties (click to open)
-tone:: red
-collapse:: closed
+<callout title="❤️ Heart uncertainties (click to open)" tone="red" collapse="closed">
 
 #### Text
 content::
 📖 *Need a refresher? Look back at the **❤️ Heart** section of this week's reading:*
 
-::card[[../Lenses/ET W7 - Reading 1b - What Is My Actual Blocker|2. What is my actual blocker?]]
+<card>[[../Lenses/ET W7 - Reading 1b - What Is My Actual Blocker|2. What is my actual blocker?]]</card>
 
 #### Question: Open
 id:: 3e8ad01c-b3dc-4eda-9fe2-359b64daf131
@@ -111,17 +106,15 @@ content::
 These can often only be resolved through honest self-reflection, i.e. uncertainties about who you want to be, how you want to live, what energises you, and any limiting beliefs or "shoulds" quietly shaping your choices. *For example: "I’m not sure if I enjoy research day-to-day, or just the idea of it..."*
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: 🤝 Hand uncertainties (click to open)
-tone:: green
-collapse:: closed
+<callout title="🤝 Hand uncertainties (click to open)" tone="green" collapse="closed">
 
 #### Text
 content::
 📖 *Need a refresher? Look back at the **🤝 Hand** section of this week's reading:*
 
-::card[[../Lenses/ET W7 - Reading 1b - What Is My Actual Blocker|2. What is my actual blocker?]]
+<card>[[../Lenses/ET W7 - Reading 1b - What Is My Actual Blocker|2. What is my actual blocker?]]</card>
 
 #### Question: Open
 id:: 2ad660ab-ae21-4568-9642-516e7a838e10
@@ -132,7 +125,7 @@ content::
 These can often only be resolved through doing, i.e. things you haven't yet tested in reality: people you haven't spoken to, work you haven’t tried, or signals you haven't generated yet. *For example: "I haven't spoken to anyone working in this field yet..."*
 optional:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -156,7 +149,7 @@ Looking across what you've written in Part 1, **which 1–3 uncertainties matter
 
 Now look back at the **Head, Heart, and Hand next steps and resources** in this week's reading (each section has a numbered list of "Potential next steps you can take to make progress on these blockers"):
 
-::card[[../Lenses/ET W7 - Reading 2 - Examples and Resources for Different Blockers|3. Examples & Resources for Different Blockers]]
+<card>[[../Lenses/ET W7 - Reading 2 - Examples and Resources for Different Blockers|3. Examples & Resources for Different Blockers]]</card>
 
 Which ones could help you make progress on the uncertainties you've identified? Choose **1–3 concrete actions to take over the next week**. Try to make them specific and small enough that you can actually do them. For example:
 
@@ -177,7 +170,7 @@ content::
 
 **Instructions:** Please continue your stakeholder mapping and outreach in your Stakeholder Outreach Tracker from Week 4’s worksheet. It's the same tracker that lives in the **📇 My Stakeholder Outreach Tracker** tab, so anything you add here also shows up there and in Week 4 (and vice versa)! We recommend identifying and reaching out to >20 stakeholders. If you haven’t received any replies from your Week 4 outreach, we encourage you to reach out to additional stakeholders.
 
-::card[[../Lenses/ET Tool - My Stakeholder Outreach Tracker|📇 My Stakeholder Outreach Tracker (the same tracker, in its own tab)]]{allow-external}
+<card allow-external>[[../Lenses/ET Tool - My Stakeholder Outreach Tracker|📇 My Stakeholder Outreach Tracker (the same tracker, in its own tab)]]</card>
 
 #### Widget
 source:: [[../widgets/et-w4-stakeholder-tracker]]
@@ -200,10 +193,9 @@ Looking honestly at what's blocking you, whether it's in your head, your heart o
 
 **Next up: this week's Journalling prompts** 👇 Take a few minutes to gently explore any limiting beliefs you hold about your impact.
 
-::card[[../Lenses/ET W7 - Journalling - Limiting Beliefs on Impact|Week 7 Journalling: Limiting Beliefs on Impact]]
+<card>[[../Lenses/ET W7 - Journalling - Limiting Beliefs on Impact|Week 7 Journalling: Limiting Beliefs on Impact]]</card>
 
-#### Callout: 🪞 After your group discussion: reflection
-tone:: green
+<callout title="🪞 After your group discussion: reflection" tone="green">
 
 #### Text
 content::
@@ -220,4 +212,4 @@ content::
 placeholder:: e.g. something I will do differently in my project is...
 optional:: true
 
-#### End Callout
+</callout>

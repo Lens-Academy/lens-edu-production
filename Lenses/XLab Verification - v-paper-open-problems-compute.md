@@ -22,7 +22,7 @@ to:: all of which are open problems.
 
 #### Text
 content::
-:::callout {title="Source" tone="neutral" collapse="closed"}
+<callout title="Source" tone="neutral" collapse="closed">
 Reuel, Anka, Ben Bucknall, Stephen Casper, Tim Fist, Lisa Soder, Onni Aarne, Lewis Hammond, et al. "Open Problems in Technical AI Governance." *arXiv*, 2024. [arxiv.org/abs/2407.14981](https://arxiv.org/abs/2407.14981)
 *Sections 5.2 (Verification: Compute) and 6.2 (Security: Compute), pages 27 to 29 and 34 to 36 of the paper. Licensed CC BY 4.0.*
-:::
+</callout>

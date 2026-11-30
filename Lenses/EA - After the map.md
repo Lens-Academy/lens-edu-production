@@ -16,5 +16,5 @@ Part II of the course is a practice path: you run the experiments you chose and 
 
 You do not need to wait for it. Your protocols are saved on the previous pages, and you can start the first one whenever you are ready. The library modules stay open, so you can also read about a school you have not studied yet, or about one whose claim your experiment tests.
 
-::card[[../Lenses/EA - Protocol for your first experiment]]
+<card>[[../Lenses/EA - Protocol for your first experiment]]</card>
 > Your protocol, with the tutor's review.

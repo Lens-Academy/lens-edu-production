@@ -30,10 +30,9 @@ content::
 
 👉 **Ready? Head to this week's worksheet:**
 
-::card[[../Lenses/ET SP W6 - Worksheet - Reverse Engineering Your Thesis|Week 6 Worksheet: Reverse Engineering Your Thesis]]
+<card>[[../Lenses/ET SP W6 - Worksheet - Reverse Engineering Your Thesis|Week 6 Worksheet: Reverse Engineering Your Thesis]]</card>
 
-#### Callout: ⭐ Quick check-in on this week's readings
-tone:: purple
+<callout title="⭐ Quick check-in on this week's readings" tone="purple">
 
 #### Question: Rating
 id:: efdb8699-dff3-4358-a623-479aeec3f776
@@ -41,9 +40,7 @@ content:: How valuable were this week's readings for you?
 low-label:: Not valuable
 high-label:: Very valuable
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 4ff54748-2427-4551-8fc2-a317dbffa438
@@ -51,6 +48,6 @@ content:: Anything you'd like to share about this week's readings? What landed, 
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

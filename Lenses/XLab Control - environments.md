@@ -9,7 +9,7 @@ tags: []
 ---
 #### Text
 content::
-:::callout {title="Key terms used on this page" tone="neutral" collapse="closed"}
+<callout title="Key terms used on this page" tone="neutral" collapse="closed">
 **Control protocol.** The pipeline of safety techniques a lab runs untrusted model outputs through designed to extract useful work while preventing, and catching, bad actions. ([AI Control: Improving Safety Despite Intentional Subversion](https://arxiv.org/abs/2312.06942))
 
 **Scheming.** Schemers are AIs that eventually take substantial material action (control subversion, research sabotage) and manipulate their training procedures (alignment faking, sandbagging) to gain long-term power over their developers in service of pursuing their misaligned goals. ([The case for ensuring that powerful AIs are controlled](https://www.lesswrong.com/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled))
@@ -25,7 +25,7 @@ content::
 **Trusted monitoring.** A basic control protocol: the untrusted model does the work while a weaker trusted model rates how suspicious each output looks, letting humans audit the most suspicious slice. ([AI Control: Improving Safety Despite Intentional Subversion](https://arxiv.org/abs/2312.06942))
 
 **Exfiltration.** An AI getting a copy of its own weights out of the developer's control so it can run and act without the lab's safety measures. Also called self-exfiltration or weight exfiltration.
-:::
+</callout>
 
 A control protocol's effectiveness is determined by whether scheming models under its measures would be capable of executing a subversion strategy and increasing the probability of an unacceptable outcome. In order to properly evaluate our control protocols, we need proxy deployments where a red team, acting as the untrusted model, does their best to break the protocol within their affordances. An environment is the structure that mimics deployment circumstances.
 
@@ -101,7 +101,7 @@ The infrastructure that environments run in: an open-source library built on UK 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan. "control-evaluations." *GitHub*, Redwood Research, 2023. [github.com](https://github.com/rgreenblatt/control-evaluations)
 *The code for the original APPS backdooring setting, the environment in which trusted monitoring and defer-to-trusted were first measured.*
 
@@ -125,4 +125,4 @@ Greenblatt, Ryan, and Buck Shlegeris. "The case for ensuring that powerful AIs a
 
 XLab. "Environments." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/areas-of-control-work/environments)
 *The source lesson this page adapts.*
-:::
+</callout>

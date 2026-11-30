@@ -151,7 +151,7 @@ Given the potentially negative effects of CSWs and self-validation goals on rela
 
 Along these lines, we argue that people who are highly contingent can consciously decide to adopt a goal that is larger than themselves and includes others, such as wanting to create a mutually caring and supportive relationship, rather than validating their likeability or attractiveness. By adopting goals that are beneficial to both the self and to others, people can learn to act autonomously instead of being controlled by external feedback. Over time, choosing goals that include the self with others may reduce people's automatic associations between threat and rejection, thereby minimizing the impact of external feedback on self-worth and enabling people to create close, mutually caring relationships with others.
 
-:::hide
+<hide>
 
 ## ACKNOWLEDGMENTS ^acknowledgments
 
@@ -226,4 +226,4 @@ The research reported in this chapter was supported by a National Science Founda
 - Simpson, J. A., Rholes, W. S., & Nelligan, J. S. (1992). Support-seeking and support-giving within couple members in an anxiety-provoking situation: The role of attachment styles. *Journal of Personality and Social Psychology*, 62, 434–446.
 - Vohs, K. D., & Heatherton, T. F. (2001). Self-esteem and threats to self: Implications for self-construals and interpersonal perceptions. *Journal of Personality and Social Psychology*, 81, 1103–1118.
 
-:::
+</hide>

@@ -13,7 +13,7 @@ This section is **optional, but strongly recommended!** If you've formed a peer 
 
 **Roles:** rotate a **host** (opens the session and keeps the flow) and a **timekeeper** each week.
 
-:::callout {title="🗓️ Session plan (1h)" tone="blue"}
+<callout title="🗓️ Session plan (1h)" tone="blue">
 
 **5m · Check-in:** One word or one sentence on how you're arriving this week.
 
@@ -30,7 +30,7 @@ One person notes everyone's commitments in a shared doc so you can check in on t
 
 **5m · Close:** Each person says their one commitment for next week out loud, and confirm your next session time.
 
-:::
+</callout>
 
 \## 💬 Week 2 discussion questions
 

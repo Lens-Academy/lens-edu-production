@@ -86,25 +86,25 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - Is Intelligence Meaningful]]
-::card[[../Lenses/IABIED - QA - Human-Level Intelligence]]
-::card[[../Lenses/IABIED - QA - Intelligence as Multiple Skills]]
-::card[[../Lenses/IABIED - QA - Intelligence Overrated]]
-::card[[../Lenses/IABIED - QA - General Intelligence]]
-::card[[../Lenses/IABIED - QA - Intelligence as Scalar]]
-::card[[../Lenses/IABIED - QA - AI Critical Thresholds]]
-::card[[../Lenses/IABIED - QA - ChatGPT as General Intelligence]]
-::card[[../Lenses/IABIED - QA - How Smart Could Superintelligence Get]]
-::card[[../Lenses/IABIED - QA - Obstacles to Superintelligence]]
-::card[[../Lenses/IABIED - QA - Predicting Superintelligence]]
-::card[[../Lenses/IABIED - QA - Machines Fundamentally Uncreative]]
-::card[[../Lenses/IABIED - QA - Something Special About Humans]]
-::card[[../Lenses/IABIED - QA - Machines Becoming Conscious]]
-::card[[../Lenses/IABIED - QA - Intelligence as Prediction and Steering]]
-::card[[../Lenses/IABIED - QA - Shallowness of Current AIs]]
-::card[[../Lenses/IABIED - QA - Power of Intelligence]]
-::card[[../Lenses/IABIED - QA - Special Behavior from Mundane Parts]]
-::card[[../Lenses/IABIED - QA - Same Work Different Ways]]
+<card>[[../Lenses/IABIED - QA - Is Intelligence Meaningful]]</card>
+<card>[[../Lenses/IABIED - QA - Human-Level Intelligence]]</card>
+<card>[[../Lenses/IABIED - QA - Intelligence as Multiple Skills]]</card>
+<card>[[../Lenses/IABIED - QA - Intelligence Overrated]]</card>
+<card>[[../Lenses/IABIED - QA - General Intelligence]]</card>
+<card>[[../Lenses/IABIED - QA - Intelligence as Scalar]]</card>
+<card>[[../Lenses/IABIED - QA - AI Critical Thresholds]]</card>
+<card>[[../Lenses/IABIED - QA - ChatGPT as General Intelligence]]</card>
+<card>[[../Lenses/IABIED - QA - How Smart Could Superintelligence Get]]</card>
+<card>[[../Lenses/IABIED - QA - Obstacles to Superintelligence]]</card>
+<card>[[../Lenses/IABIED - QA - Predicting Superintelligence]]</card>
+<card>[[../Lenses/IABIED - QA - Machines Fundamentally Uncreative]]</card>
+<card>[[../Lenses/IABIED - QA - Something Special About Humans]]</card>
+<card>[[../Lenses/IABIED - QA - Machines Becoming Conscious]]</card>
+<card>[[../Lenses/IABIED - QA - Intelligence as Prediction and Steering]]</card>
+<card>[[../Lenses/IABIED - QA - Shallowness of Current AIs]]</card>
+<card>[[../Lenses/IABIED - QA - Power of Intelligence]]</card>
+<card>[[../Lenses/IABIED - QA - Special Behavior from Mundane Parts]]</card>
+<card>[[../Lenses/IABIED - QA - Same Work Different Ways]]</card>
 
 # Lens: IABIED - QA - Is Intelligence Meaningful
 optional:: true
@@ -235,24 +235,24 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - Gradient Descent Matters]]
-::card[[../Lenses/IABIED - QA - Do Experts Understand AIs]]
-::card[[../Lenses/IABIED - QA - Intelligence Understandable]]
-::card[[../Lenses/IABIED - QA - AIs Think in English]]
-::card[[../Lenses/IABIED - QA - AIs Just Math]]
-::card[[../Lenses/IABIED - QA - Just Predicting Next Token]]
-::card[[../Lenses/IABIED - QA - AIs Just Parroting]]
-::card[[../Lenses/IABIED - QA - Cold and Logical AIs]]
-::card[[../Lenses/IABIED - QA - LLMs Like Their Training Data]]
-::card[[../Lenses/IABIED - QA - Surpassing Humans from Human Data]]
-::card[[../Lenses/IABIED - QA - Building Without Understanding]]
-::card[[../Lenses/IABIED - QA - Hallucinations Show Weakness]]
-::card[[../Lenses/IABIED - QA - Running Out of Resources]]
-::card[[../Lenses/IABIED - QA - LLMs to Superintelligence]]
-::card[[../Lenses/IABIED - QA - Knowledge of LLMs]]
-::card[[../Lenses/IABIED - QA - Obvious Insights Take Time]]
-::card[[../Lenses/IABIED - QA - Full Description of an LLM]]
-::card[[../Lenses/IABIED - QA - Intelligence Isn't Ineffable]]
+<card>[[../Lenses/IABIED - QA - Gradient Descent Matters]]</card>
+<card>[[../Lenses/IABIED - QA - Do Experts Understand AIs]]</card>
+<card>[[../Lenses/IABIED - QA - Intelligence Understandable]]</card>
+<card>[[../Lenses/IABIED - QA - AIs Think in English]]</card>
+<card>[[../Lenses/IABIED - QA - AIs Just Math]]</card>
+<card>[[../Lenses/IABIED - QA - Just Predicting Next Token]]</card>
+<card>[[../Lenses/IABIED - QA - AIs Just Parroting]]</card>
+<card>[[../Lenses/IABIED - QA - Cold and Logical AIs]]</card>
+<card>[[../Lenses/IABIED - QA - LLMs Like Their Training Data]]</card>
+<card>[[../Lenses/IABIED - QA - Surpassing Humans from Human Data]]</card>
+<card>[[../Lenses/IABIED - QA - Building Without Understanding]]</card>
+<card>[[../Lenses/IABIED - QA - Hallucinations Show Weakness]]</card>
+<card>[[../Lenses/IABIED - QA - Running Out of Resources]]</card>
+<card>[[../Lenses/IABIED - QA - LLMs to Superintelligence]]</card>
+<card>[[../Lenses/IABIED - QA - Knowledge of LLMs]]</card>
+<card>[[../Lenses/IABIED - QA - Obvious Insights Take Time]]</card>
+<card>[[../Lenses/IABIED - QA - Full Description of an LLM]]</card>
+<card>[[../Lenses/IABIED - QA - Intelligence Isn't Ineffable]]</card>
 
 # Lens: IABIED - QA - Gradient Descent Matters
 optional:: true
@@ -369,13 +369,13 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - Human-Like Emotions]]
-::card[[../Lenses/IABIED - QA - Machine Own Priorities]]
-::card[[../Lenses/IABIED - QA - AIs Just Tools]]
-::card[[../Lenses/IABIED - QA - Passive and Docile]]
-::card[[../Lenses/IABIED - QA - Anthropomorphism and Mechanomorphism]]
-::card[[../Lenses/IABIED - QA - The Road to Wanting]]
-::card[[../Lenses/IABIED - QA - Smart AIs Spot Lies]]
+<card>[[../Lenses/IABIED - QA - Human-Like Emotions]]</card>
+<card>[[../Lenses/IABIED - QA - Machine Own Priorities]]</card>
+<card>[[../Lenses/IABIED - QA - AIs Just Tools]]</card>
+<card>[[../Lenses/IABIED - QA - Passive and Docile]]</card>
+<card>[[../Lenses/IABIED - QA - Anthropomorphism and Mechanomorphism]]</card>
+<card>[[../Lenses/IABIED - QA - The Road to Wanting]]</card>
+<card>[[../Lenses/IABIED - QA - Smart AIs Spot Lies]]</card>
 
 # Lens: IABIED - QA - Human-Like Emotions
 optional:: true

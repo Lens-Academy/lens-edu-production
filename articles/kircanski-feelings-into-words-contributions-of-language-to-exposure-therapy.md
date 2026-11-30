@@ -162,7 +162,7 @@ It should also be noted that participants in the exposure-alone group may have i
 
 Future investigations should examine the effects of affect labeling, reappraisal, and distraction on fear responding in a larger clinical sample over a longer time period. It is possible that word use may have differing effects across various samples and time intervals. Together, the findings reported here suggest that verbalizing fear and anxiety during exposure to a feared stimulus can improve the subsequent ability to effectively manage aspects of one's emotional experience and behavior.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 Katharina Kircanski is now at Stanford University. The authors wish to acknowledge the contributions of Robert Bjork, John Piacentini, Steven Reise, and Golnaz Tabibnia to the conception and design of this study.
@@ -206,4 +206,4 @@ This research was supported by National Institutes of Health Grant No. 1F31MH084
 - Sehlmeyer, C., Dannlowski, U., Schöning, S., Kugel, H., Pyka, M., Pfleiderer, B., . . . Arolt, V. (2011). Neural correlates of trait anxiety in fear extinction. *Psychological Medicine*, 41, 789–798. doi:10.1017/S0033291710001248
 - Tabibnia, G., Lieberman, M. D., & Craske, M. G. (2008). The lasting effect of words on feelings: Words may facilitate exposure effects to threatening images. *Emotion*, 8, 307–317. doi:10.1037/1528-3542.8.3.307
 - Wilhelm, F. H., Roth, W. T., & Sackner, M. A. (2003). The LifeShirt: An advanced system for ambulatory measurement of respiratory and cardiac function. *Behavior Modification*, 27, 671–691. doi:10.1177/0145445503256321
-:::
+</hide>

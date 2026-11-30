@@ -23,9 +23,9 @@ Add discussion note here:
 
 %%
 
-:::hide
+<hide>
 ***Epistemic status:** Very speculative, especially Parts 3 and 4. Like many good things, this post is based on a conversation with Paul Christiano; most of the good ideas are his, any errors are mine.*
-:::
+</hide>
 
 ### I
 

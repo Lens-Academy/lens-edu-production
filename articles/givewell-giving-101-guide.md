@@ -56,9 +56,9 @@ That doesn't mean you should necessarily support international aid, but, just li
 
 * [Your Dollar Goes Further Overseas](https://www.givewell.org/want-to-change-peoples-lives-give-internationally)
 
-:::collapse
+<hide>
 [Next](https://www.givewell.org/giving101/Changing-Someones-Life)
-:::
+</hide>
 
 [^note-1]: On average, grants from our [Top Charities Fund](https://www.givewell.org/top-charities-fund) in 2021 saved a life for about $5,000. Learn more about our estimated cost to save a life in ["How We Produce Impact Estimates."](https://www.givewell.org/impact-estimates)
 

@@ -546,7 +546,7 @@ can be accomplished to greater degrees using sufficiently advanced intelligence.
 considering the likely consequences of superhuman AI, we must respect both risk and
 opportunity.26
 
-:::collapse
+<hide>
 ## References
 
 - Anderson, Britt. 1993. "Evidence from the Rat for a General Factor That Underlies Cognitive Performance and That Relates to Brain Size: Intelligence?" *Neuroscience Letters* 153 (1): 98–102. doi:10.1016/0304-3940(93)90086-Z.
@@ -706,4 +706,4 @@ opportunity.26
 - . 2008a. "Artificial Intelligence as a Positive and Negative Factor in Global Risk." In Bostrom and Ćirković 2008, 308–345.
 - . 2008b. "Efficient Cross-Domain Optimization." *Less Wrong* (blog), October 28. [http://lesswrong.com/lw/vb/efficient\\_crossdomain\\_optimization/](http://lesswrong.com/lw/vb/efficient_crossdomain_optimization/).
 - . 2011. "Complex Value Systems in Friendly AI." In Schmidhuber, Thórisson, and Looks 2011, 388–393.
-:::
+</hide>

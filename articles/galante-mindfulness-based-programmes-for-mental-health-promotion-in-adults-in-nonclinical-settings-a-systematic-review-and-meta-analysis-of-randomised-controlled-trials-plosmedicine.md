@@ -264,7 +264,7 @@ The modest trial quality improvement over time may in part reflect low investmen
 
 In sum, compared with taking no action, MBPs promote mental health in the average nonclinical setting but cannot be expected to work in every setting. Although MBPs may have specific effects on some common mental health symptoms, other interventions may be equally effective. MBPs should be implemented with care in nonclinical settings and partnered with well–conducted research.
 
-:::hide
+<hide>
 
 ## Acknowledgments ^acknowledgments
 
@@ -1358,4 +1358,4 @@ We are extremely grateful to our professional and public stakeholder groups for 
       -   [PubMed/NCBI](http://www.ncbi.nlm.nih.gov/pubmed/23467527 "Go to article in PubMed")
       -   [Google Scholar](http://scholar.google.com/scholar?q=Public+mental+health+commissioning+guidance%3A+Embedding+mental+health+in+local+public+health+work+Campion+2013 "Go to article in Google Scholar")
 
-:::
+</hide>

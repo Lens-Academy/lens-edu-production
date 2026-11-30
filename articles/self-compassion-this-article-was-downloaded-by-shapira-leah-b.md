@@ -338,7 +338,7 @@ positive self-help exercise matches the propensities of the person who engages i
 [^note-separate-anovas]: Neediness and connectedness were examined in separate repeated measures ANOVA models due to their considerable overlap (Table 1; $r = 0.40$).
 [^note-baseline-covariate]: For each simple effect contrast, scores at baseline were entered as a covariate in order to detect changes in well-being from baseline to each point in time.
 
-:::hide
+<hide>
 ## References ^references
 
 Aspinwall, L.G., & Taylor, S.E. (1992). Modeling cognitive adaptation: A longitudinal investigation of the impact of individual differences and coping on college adjustment and performance. *Journal of Personality and Social Psychology, 63*, 989–1003.
@@ -419,4 +419,4 @@ Luyten, P., Sabbe, B., Blatt, S.J., Meganck, S., Jansen, B., De Grave, C., ..., 
 - Zuroff, D.C., Mongrain, M., & Santor, D.A. (2004). Conceptualizing and measuring personality vulnerability to depression: Comment on Coyne and Whiffen (1995). *Psychological Bulletin, 130*, 489–511.
 - Zuroff, D.C., Moskowitz, D.S., & Cote, S. (1999). Dependency, self-criticism, interpersonal behaviour, and effect: Evolutionary perspectives. *British Journal of Clinical Psychology, 28*, 231–250.
 - Zuroff, D.C., Quinlan, D.M., & Blatt, S.J. (1990). Psychometric properties of the Depressive Experiences Questionnaire in a college population. *Journal of Personality Assessment, 55*, 65–72.
-:::
+</hide>

@@ -206,24 +206,24 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Can Interpretability Solve This]]
+<card>[[../Lenses/IABIED - QA - Can Interpretability Solve This]]</card>
 
 > The natural follow-up: even if interpretability worked perfectly, why doesn't it close the gap to alignment? An expansion of the weak-superalignment objection.
 
 ---
 
-::card[[../Lenses/IABIED - QA - AIs Debate Compete Oversee]]
+<card>[[../Lenses/IABIED - QA - AIs Debate Compete Oversee]]</card>
 
 > Discusses the family of "use AIs to monitor AIs" proposals that share structural features with strong superalignment. Useful if the student wants to apply the capability-paradox reasoning to neighboring plans.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Various Other Alignment Plans]]
+<card>[[../Lenses/IABIED - QA - Various Other Alignment Plans]]</card>
 
 > A broader sweep of the field's currently-floated plans, with the chapter's reasoning about which ones reduce to the same structural problems and which ones don't.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Race for Alignment Research]]
+<card>[[../Lenses/IABIED - QA - Race for Alignment Research]]</card>
 
 > Engages the question of whether the field could outrun the capability-paradox by getting alignment ahead of capability, and what conditions would have to hold for that race to be winnable.

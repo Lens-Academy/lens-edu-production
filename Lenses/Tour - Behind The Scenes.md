@@ -9,9 +9,9 @@ tutor_minutes: 0
 
 #### Text
 content::
-:::callout {title="What this page is" tone="blue"}
+<callout title="What this page is" tone="blue">
 Everything up to here was the learner's side. This page is the production side: how the four pages you just read were written, checked and shipped, and what runs around them once a cohort starts.
-:::
+</callout>
 
 \## Courses are files, and the editor is the product
 

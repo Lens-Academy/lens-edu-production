@@ -521,11 +521,11 @@ All relevant data are within the paper and its Supporting Information files. Sen
 
 This study was supported by grant number K23-AT006328-01A1 from the National Center for Complementary and Integrative Health ([https://nccih.nih.gov/](https://nccih.nih.gov/)) at the National Institutes of Health, grant number 256/12 from the Bial Foundation ([www.bial.com](http://www.bial.com/)) (WB), the Varela Research Award from the Mind and Life Institute ([www.mindandlife.org](http://www.mindandlife.org/)) (NF) and the 1440 Foundation ([www.1440.org](http://www.1440.org/)) (WB, JL). The funders had no role in the study design, data collection, decision to publish or preparation of the manuscript.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 We would like to thank the Clinical and Affective Neuroscience Laboratory at Brown University.
-:::
+</hide>
 
 [^cite-1]: 1\. Lindahl. Why right mindfulness might not be right for mindfulness. _Mindfulness_. 2015;6:57–62. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Mindfulness&title=Why%20right%20mindfulness%20might%20not%20be%20right%20for%20mindfulness&author=%20Lindahl&volume=6&publication_year=2015&pages=57-62&) \]
 [^cite-2]: 2\. Goyal, Singh, Sibinga, Gould, Rowland-Seymour, Sharma, _et al._ Meditation programs for psychological stress and well-being: a systematic review and meta-analysis. _JAMA internal medicine_. 2014;174(3):357–68. PubMed Central PMCID: PMC4142584. doi: [10.1001/jamainternmed.2013.13018](https://doi.org/10.1001/jamainternmed.2013.13018) doi: 10.1001/jamainternmed.2013.13018 \[[DOI](https://doi.org/10.1001/jamainternmed.2013.13018)\] \[[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4142584/)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/24395196/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA%20internal%20medicine&title=Meditation%20programs%20for%20psychological%20stress%20and%20well-being%3A%20a%20systematic%20review%20and%20meta-analysis&author=%20Goyal&author=%20Singh&author=%20Sibinga&author=%20Gould&author=%20Rowland-Seymour&volume=174&issue=3&publication_year=2014&pages=357-68&pmid=24395196&doi=10.1001/jamainternmed.2013.13018&) \]

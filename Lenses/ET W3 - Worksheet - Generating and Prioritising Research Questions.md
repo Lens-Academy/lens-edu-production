@@ -9,21 +9,19 @@ tags: [wip]
 content::
 \# Week 3 Worksheet: Generating & Prioritising Research Questions
 
-:::callout {title="Instructions" tone="blue"}
+<callout title="Instructions" tone="blue">
 
 Please spend most of your prep time this week on the worksheet - the reading is written as a companion to it, explaining the thinking behind each step below.
 
 As a key reminder: The path to discovering your research question won't be perfectly linear, and that's totally normal! You'll cycle between reading, thinking, and jotting down ideas, back and forth, again and again. We will also move into stakeholder outreach in Week 4 that will lead to more iteration and changes! Coming up with ideas is just a messy process by nature (the problems you're tackling are genuinely [wicked](https://www.cold-takes.com/useful-vices-for-wicked-problems/)).
 
-:::
+</callout>
 
 📖 **Recommended additional read:** our guide on using AI tools well as you work through your worksheets and thesis.
 
-::card[[../Lenses/ET Additional - Using AI Tools Well|Using AI Tools Well]]{allow-external}
+<card allow-external>[[../Lenses/ET Additional - Using AI Tools Well|Using AI Tools Well]]</card>
 
-#### Callout: 📊 Optional: Prefer to work in a spreadsheet? (click to open)
-tone:: amber
-collapse:: closed
+<callout title="📊 Optional: Prefer to work in a spreadsheet? (click to open)" tone="amber" collapse="closed">
 
 #### Text
 content::
@@ -37,11 +35,11 @@ content:: If you're using the spreadsheet, please paste the link to your copy he
 placeholder:: Paste your spreadsheet link here
 optional:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral"}
+<callout title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral">
 
 1. [[#^step-1|**Step 1: Bottleneck Analysis**]]: describe your problem and name its key bottleneck
 2. [[#^step-2|**Step 2: Generate a Wide List of Candidate Questions**]]: brainstorm 10-20 candidate research questions
@@ -49,7 +47,7 @@ content::
 4. [[#^step-4|**Step 4: Choose Your Top 1-2 with a Weighted Factor Model**]]: weight your factors and score your shortlist
 5. [[#^step-5|**Step 5: Final Selection**]]: write down your top 1-2 questions and your reasoning
 
-:::
+</callout>
 
 ---
 
@@ -57,7 +55,7 @@ content::
 
 📖 *For more info and guidance, see **Step 1** in this week's reading:*
 
-::card[[../Lenses/ET W3 - Reading 2 - Bottlenecks to Progress on Your Problem Area|2. Step-by-step Guide: How to Generate and Select Your Top Question]]
+<card>[[../Lenses/ET W3 - Reading 2 - Bottlenecks to Progress on Your Problem Area|2. Step-by-step Guide: How to Generate and Select Your Top Question]]</card>
 
 **Instructions:** In this step, you'll break down your chosen problem and name what you think is truly limiting progress on it.
 
@@ -96,7 +94,7 @@ content::
 
 📖 *For more info and guidance, see **Step 2** in this week's reading:*
 
-::card[[../Lenses/ET W3 - Reading 2 - Bottlenecks to Progress on Your Problem Area|2. Step-by-step Guide: How to Generate and Select Your Top Question]]
+<card>[[../Lenses/ET W3 - Reading 2 - Bottlenecks to Progress on Your Problem Area|2. Step-by-step Guide: How to Generate and Select Your Top Question]]</card>
 
 Browse the resources listed in the reading (Effective Thesis's Research Question Database, the AI brainstorming tool, research agendas, the topic navigation tool, key papers in your area) and use the angle prompts if you get stuck: building on existing work, systematic data collection, decision support, and your own unique contribution.
 
@@ -120,7 +118,7 @@ content::
 
 📖 *For more info and guidance, see **Step 3** in this week's reading:*
 
-::card[[../Lenses/ET W3 - Reading 2 - Bottlenecks to Progress on Your Problem Area|2. Step-by-step Guide: How to Generate and Select Your Top Question]]
+<card>[[../Lenses/ET W3 - Reading 2 - Bottlenecks to Progress on Your Problem Area|2. Step-by-step Guide: How to Generate and Select Your Top Question]]</card>
 
 1. **Quick pass (5 min per question):** without doing new research, score each question you listed in Step 2 from 1 to 10 based on what you already know. Narrow your list down to your top 5-10.
 2. **Optional deeper pass (15-20 min per question):** if time allows, do a little light research on your shortlisted 5-10 before moving to Step 4.
@@ -138,7 +136,7 @@ content::
 
 📖 *For more info and guidance, see **Step 4** in this week's reading:*
 
-::card[[../Lenses/ET W3 - Reading 2 - Bottlenecks to Progress on Your Problem Area|2. Step-by-step Guide: How to Generate and Select Your Top Question]]
+<card>[[../Lenses/ET W3 - Reading 2 - Bottlenecks to Progress on Your Problem Area|2. Step-by-step Guide: How to Generate and Select Your Top Question]]</card>
 
 Take your shortlist of 5-10 questions from Step 3 and build your Weighted Factor Model (WFM) in the tool below:
 
@@ -195,10 +193,9 @@ Remember, your top questions don't need to be perfect or final. Hold them loosel
 
 **Next up: this week's Journalling prompts** 👇 Take a few minutes to reflect on the bottlenecks in your own life.
 
-::card[[../Lenses/ET W3 - Journalling - Bottlenecks in Your Life|Week 3 Journalling: Bottlenecks in Your Life]]
+<card>[[../Lenses/ET W3 - Journalling - Bottlenecks in Your Life|Week 3 Journalling: Bottlenecks in Your Life]]</card>
 
-#### Callout: 🪞 After your group discussion: reflection
-tone:: green
+<callout title="🪞 After your group discussion: reflection" tone="green">
 
 #### Text
 content::
@@ -215,10 +212,9 @@ content::
 placeholder:: e.g. something I will do differently in my project is...
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: ⭐ Quick check-in on this week's worksheet
-tone:: purple
+<callout title="⭐ Quick check-in on this week's worksheet" tone="purple">
 
 #### Question: Rating
 id:: c8cfa451-a5ec-40d7-bc1e-4a17b6772568
@@ -226,9 +222,7 @@ content:: How useful was this week's worksheet for you?
 low-label:: Not useful
 high-label:: Very useful
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: d658b7be-025c-424a-ba0c-b005059a7fc8
@@ -236,6 +230,6 @@ content:: Anything you'd like to share about this week's worksheet? What helped,
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

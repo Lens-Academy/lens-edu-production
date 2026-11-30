@@ -13,23 +13,23 @@ tutor_minutes: 15
 
 #### Text
 content::
-:::callout {title="What this session is for (Leon Lang)" tone="neutral"}
+<callout title="What this session is for (Leon Lang)" tone="neutral">
 
 The participants learn to reason about how to decompose the *technical* problem of AI alignment (in a machine learning context) into subproblems via training stories and outer/inner misalignment. They also learn about inductive biases, which govern the generalization behavior of AI systems. After this session, students know what questions to ask when reasoning about whether a procedure leads to an aligned AI.
 
-:::
+</callout>
 
 Spend about **20 minutes** reading the following texts, concentrating on the one most interesting to you.
 
-::card[[../Lenses/evhub-how-do-we-become-confident-in-the-safety-of-a-machine-learning-system|Training stories]]
+<card>[[../Lenses/evhub-how-do-we-become-confident-in-the-safety-of-a-machine-learning-system|Training stories]]</card>
 
 > Read everything before the section "How mechanistic does [...]"
 
-::card[[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Reward misspecification]]
+<card>[[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Reward misspecification]]</card>
 
-::card[[../Lenses/shah-how-undesired-goals-can-arise-with-correct-rewards|Goal misgeneralization]]
+<card>[[../Lenses/shah-how-undesired-goals-can-arise-with-correct-rewards|Goal misgeneralization]]</card>
 
-::card[[../Lenses/wilson-deep-learning-is-not-so-mysterious-or-different|On soft inductive biases]]
+<card>[[../Lenses/wilson-deep-learning-is-not-so-mysterious-or-different|On soft inductive biases]]</card>
 
 #### Question: Open
 id:: 2f54a7c0-ce49-472e-95d1-5f5dedb38e5c

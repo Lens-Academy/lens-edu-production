@@ -144,6 +144,6 @@ We started out from one particular alignment strategy—a really bad one, but we
 
 Fortunately, Goodhart is not inevitable. It is possible to come up with formulations which match our concepts precisely enough that they hold up under lots of optimization pressure; mutual information is a good example. This is (one frame for) why alignment researchers invest in pseudophilosophical problems like “what are agents, mathematically?”. We want “True Names” of relevant concepts, formulations which will robustly generalize as intended.
 
-:::hide
+<hide>
 _Thankyou to Jack, Eli and everyone who attended our discussion last week which led to this post._
-:::
+</hide>

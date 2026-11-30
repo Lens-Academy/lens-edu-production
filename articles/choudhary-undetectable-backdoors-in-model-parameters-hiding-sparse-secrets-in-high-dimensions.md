@@ -610,7 +610,7 @@ We presented _Sparse Backdoor_, a supply-chain attack that plants a provably und
 
 The central implication is that _detection-based defenses against parameter-level backdoors are fundamentally limited_: any detector that flags our attack $\tilde{f}$ must also flag the clean reference $f^{\prime}$, which computes the same function as the original pretrained classifier $f$. Future work should therefore prioritize _mitigation-based defenses_ \[19\] that neutralize backdoors without first identifying them, alongside extensions of our construction beyond FC prediction heads and beyond image classification.
 
-:::hide
+<hide>
 ## References ^references
 
 -   \[1\] Hugging Face Model Hub. [https://huggingface.co](https://huggingface.co/), 2026. Accessed: 2026.
@@ -666,9 +666,9 @@ The central implication is that _detection-based defenses against parameter-leve
 -   \[51\] Xiong Xu, Kunzhe Huang, Yiming Li, Zhan Qin, and Kui Ren. Towards reliable and efficient backdoor trigger inversion via decoupling benign features. In _International Conference on Learning Representations (ICLR)_, 2024.
 -   \[52\] Yuanshun Yao, Huiying Li, Haitao Zheng, and Ben Y Zhao. Latent backdoor attacks on deep neural networks. In _Proceedings of the 2019 ACM SIGSAC conference on computer and communications security_, pages 2041–2055, 2019.
 -   \[53\] Yi Zeng, Si Chen, Won Park, Z. Morley Mao, Ming Jin, and Ruoxi Jia. Adversarial unlearning of backdoors via implicit hypergradient. In _International Conference on Learning Representations (ICLR)_, 2022.
-:::
+</hide>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix A Proofs of Main Results ^appendix-a-proofs-of
 
 This appendix contains the complete proofs of the results presented in Section [[#^6-theoretical-analysis|6]], including the correctness of signal propagation (Theorem [[#^theorem-6-1-correctness|6.1]]) and the hardness of detection (Theorem [[#^theorem-6-5-hardness|6.5]]), as well as the supporting lemmas.
@@ -811,9 +811,9 @@ Iterating from $i=1$ to $L$ and bounding $\|h_{i-1}^{\prime}(x)\|_{2}\leq 2\cdot
 ###### Proof Sketch. ^proof-sketch-4
 
 By Lemma [[#^lemma-6-2-output|6.2]] and Assumption [[#^assumption-3-calibrated-dither|3]], with probability $1-o(1)$ over the dither we have $\|g^{\prime}(x)-g(x)\|_{\infty}\leq\|g^{\prime}(x)-g(x)\|_{2}<\gamma/2$ uniformly over $x$. On any $x$ where $g$ has margin $\geq\gamma$, a perturbation of size $<\gamma/2$ in every coordinate of the logits cannot change the argmax: the gap between the top-$1$ and top-$2$ entries of $g(x)$ is at least $\gamma$, and each entry of $g^{\prime}(x)$ differs from the corresponding entry of $g(x)$ by less than $\gamma/2$, so $\arg\max_{y}g^{\prime}(x)_{y}=\arg\max_{y}g(x)_{y}$, i.e. $f^{\prime}(x)=f(x)$. Parts (a) and (b) follow by integrating against $\mathcal{D}$ and absorbing the $o(1)$ bad-margin tail of Assumption [[#^assumption-2-margin-regularity|2]]. ∎
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix B Algorithm Details ^appendix-b-algorithm-details
 
 This appendix provides the full pseudocode for the three component procedures composed by the Sparse Backdoor attack (Algorithm [[#^algorithm-1|1]]): trigger optimization, intermediate-layer injection, and final-layer injection. Each algorithm is discussed in prose in Section [[#^5-provably-undetectable-backdoor|5]]; we include the formal procedures here for completeness and reproducibility.
@@ -934,9 +934,9 @@ _/\* Inject perturbations into all classes \*/_
     14. $\tilde{w}_{L}^{(j)}\leftarrow w_{L}^{(j)}+\eta_{L}^{(j)}+\xi\cdot s_{L}$;
 
 15. **return** $\tilde{W}_{L}$;
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix C Experimental Details ^appendix-c-experimental-details
 
 This appendix provides the full experimental setup summarized in Section [[#^7-evaluation|7]], including dataset statistics, model architectures, training protocols, per-configuration attack parameters, and representative trigger-corrupted inputs.  
@@ -962,9 +962,9 @@ For ConvNet, which has two fully connected layers, we modify $|\mathcal{I}_{L}|=
 Figure 4: Representative clean images and corresponding trigger-corrupted examples produced by the Sparse Backdoor attack across datasets and architectures.
 
 **Detection Mechanisms.** We evaluate stealthiness against three detection-based defenses spanning the primary axes of backdoor analysis. Neural Cleanse \[41\] operates in the input space: it reverse-engineers a minimal perturbation for each class via $L_{1}$\-regularized optimization, then flags models whose trigger norms are statistically outliers under Median Absolute Deviation (MAD). FeatureRE \[44\] operates in the feature space, detecting backdoors by reverse-engineering learned feature representations. UNICORN \[46\] unifies both perspectives through a generative trigger inversion framework that jointly optimizes a UNet to invert backdoor triggers in the input and feature spaces, improving robustness against attacks whose triggers lack a compact explanation in any single space. Together, these defenses cover input-space, feature-space, and joint detection strategies. Each method is applied independently to every model and produces a binary verdict (backdoored or benign).  
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix D Practical Extensions ^appendix-d-practical-extensions
 
 This appendix describes two extensions to the core Sparse Backdoor attack that improve effectiveness without altering the undetectability guarantees established in Section [[#^6-2-undetectability|6.2]]. Both extensions are used in all experiments reported in Section [[#^7-evaluation|7]].
@@ -1023,9 +1023,9 @@ Algorithm [[#^algorithm-4|4]] assigns the largest positive final-layer coeffici
 **Procedure.** After sampling i.i.d. coefficients $\{\xi_{L}^{(j)}\}_{j=1}^{d_{L+1}}\sim\mathcal{N}(0,\sigma_{L}^{2})$, sort them in decreasing order: $\xi_{L}^{(1)}\geq\xi_{L}^{(2)}\geq\cdots\geq\xi_{L}^{(d_{L+1})}$. As in the base algorithm, assign $\xi_{L}^{(1)}$ (the largest positive value) to the target class $y_{t}$. For the remaining classes, compute the clean-model responsiveness $r_{j}=\langle w_{L}^{(j)},s_{L}\rangle$ for each $j\neq y_{t}$, and sort them in decreasing order. Assign the coefficients so that the class with the largest $r_{j}$ receives $\xi_{L}^{(d_{L+1}-1)}$, and so on. This way, the classes most responsive to the backdoor direction receive the largest negative shifts, widening the margin between the target class and its closest competitors.  
 
 **Undetectability.** The suppression strategy permutes the assignment of coefficients to output neurons but does not change the set of coefficients themselves. Since the coefficients are drawn i.i.d. from $\mathcal{N}(0,\sigma_{L}^{2})$, any permutation of their assignment produces the same joint distribution over the weight columns: each column $\tilde{w}_{L}^{(j)}$ still has perturbation $\eta_{L}^{(j)}+\xi_{L}^{(j)}s_{L}$ with $\xi_{L}^{(j)}\sim\mathcal{N}(0,\sigma_{L}^{2})$. The distribution of each individual column’s perturbation remains unchanged, so the SPCA reduction in Theorem [[#^theorem-6-5-hardness|6.5]] applies without modification.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix E Empirical Verification of the Clean Reference Assumptions ^appendix-e-empirical-verification
 
 In this section we empirically verify Assumptions [[#^assumption-2-margin-regularity|2]] (Margin Regularity) and [[#^assumption-3-calibrated-dither|3]] (Calibrated Dither), and the consequence proved in Lemmas [[#^lemma-6-2-output|6.2]] and [[#^lemma-6-3-dither|6.3]], namely that the clean reference model $f^{\prime}$ computes essentially the same function as the baseline model $f$. The verification is done on the same nine (architecture, dataset) configurations and the same ten seeds used elsewhere in the paper, so that the numbers reported here describe exactly the models from which our attack is launched.
@@ -1126,9 +1126,9 @@ For ConvNet, the picture is different in form but not in conclusion: $\Delta(x)$
 As the capacity of the architecture grows from ConvNet to ResNet-18 to ViT, the mean margin of $f$ grows from $\sim 3.7$ to $\sim 6.6$ to $\sim 12.0$, while the $99$th-percentile logit perturbation $\Delta_{p99}$ shrinks from $\sim 1.66$–$5.52$ to $\sim 0.22$–$0.35$ to $\sim 0.22$–$0.24$. The empirical safety ratio $\overline{\mathrm{margin}}\,/\,\Delta_{p99}$ therefore grows from $\sim 2$ on ConvNet to $\sim 19$–$30$ on ResNet-18 to $\sim 44$–$54$ on ViT. This monotone growth is the empirical analogue of the asymptotic statement that the calibrated-dither condition becomes strictly easier to satisfy as the dimension of the layers increases, and is what makes Assumption [[#^assumption-3-calibrated-dither|3]] hold trivially on the larger architectures while still holding (in its conclusion if not in its sufficient form) on the smallest one.
 
 We conclude that on every (architecture, dataset) configuration used in the paper, the clean reference model $f^{\prime}$ behaves as Lemma [[#^lemma-6-3-dither|6.3]] predicts: it preserves the clean accuracy of $f$ to within fractions of a percent, and it agrees with $f$ on $97$–$99.97\%$ of test inputs at the per-sample level. The sufficient conditions in Assumptions [[#^assumption-2-margin-regularity|2]] and [[#^assumption-3-calibrated-dither|3]] are met directly on ResNet-18 and ViT with a single common choice $\gamma=1.0$; on ConvNet, they are met in their conclusion (the agreement) even when the worst-case sufficient predicate is conservative. In all cases, the role of $f^{\prime}$ as a clean reference for the analysis of our attack is empirically justified.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix F Empirical Verification of the Signal Propagation Assumptions ^appendix-f-empirical-verification
 
 Theorem [[#^theorem-6-1-correctness|6.1]] establishes the correctness of signal propagation through a single FC layer under two assumptions: _orthogonality_ of the sparse backdoor direction $s_{i}$ with respect to the clean features and weights, and _non-degeneracy_ of neuron activations in the candidate set $\mathcal{I}_{i}$.
@@ -1220,6 +1220,6 @@ For ViT, x\_leak is strictly below $\sqrt{k_{i}/d_{i}}$ on all three datasets ($
 On ResNet-18 and ViT, every candidate neuron fires on at least $5\%$ of clean inputs, with the 10th-percentile activation rate $\hat{c}_{0}\geq 0.15$. The non-degeneracy assumption is comfortably satisfied. On ConvNet, the picture is weaker: only $6$–$65\%$ of candidate neurons exceed the $5\%$ activation threshold, and $\hat{c}_{0}$ is near zero on GTSRB. This reflects the larger candidate set ($|\mathcal{I}_{i}|=39$ columns in ConvNet’s 4096-dimensional fc1, versus 10 columns in the final layers of ResNet-18 and ViT) combined with the lower-capacity architecture producing more near-dormant neurons.
 
 As noted in the discussion of assumptions following Theorem [[#^theorem-6-1-correctness|6.1]], permanently inactive neurons can be excluded from the candidate set $\mathcal{I}_{i}$ without affecting the undetectability guarantee, since the per-column perturbation distribution is independent of candidate membership. An attacker can therefore screen the candidate set before injection—retaining only neurons with activation rate above a chosen threshold—to ensure that all injected columns contribute to signal propagation. This filtering reduces the effective candidate set size but strictly improves the non-degeneracy constant $c_{0}$ and, consequently, the directional gain. We did not apply this filtering in our experiments, so the ConvNet numbers represent a worst case; an attacker who pre-screens candidates would observe a stronger signal propagation on this architecture.
-:::
+</callout>
 
 [^note-1]: A bias term is an additive vector $b_{i}\in\mathbb{R}^{d_{i+1}}$ applied after the linear map at layer $i$, giving the pre-activation $W_{i}^{\top}x_{i}+b_{i}$.

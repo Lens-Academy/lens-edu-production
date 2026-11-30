@@ -28,10 +28,10 @@ source:: [[../video_transcripts/far-ai-aryan-bhatt-the-high-stakes-control-roadm
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Bhatt, Aryan. "The high stakes control roadmap: now to the singularity." *FAR.AI*, 15 May 2026. [youtube.com](https://www.youtube.com/watch?v=rttkT223KHk)
 *The talk this lesson is built around: Redwood Research's high-stakes control lead on what the frontier companies have shipped, what will not happen by default, and the three priorities he wants held from now to the singularity.*
 
 XLab. "The high-stakes control roadmap (talk)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/high-stakes-control-talk)
 *The source lesson this page adapts.*
-:::
+</callout>

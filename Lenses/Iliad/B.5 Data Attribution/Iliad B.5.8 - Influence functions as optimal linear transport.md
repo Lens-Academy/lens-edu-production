@@ -52,7 +52,7 @@ The $$1/\beta$$ normalization kills the determinant term (which is $$O(1)$$) and
 
 [^4]: For small $$\varepsilon$$ the map $$w\mapsto w+\varepsilon r(w)$$ is a diffeomorphism, so the inverse is well-defined. The exact formula requires evaluating $$r$$ at the pre-image; the expression above is correct to the order we need.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.3 (Influence functions as optimal parameter shifts).** Let $$w^{*}$$ be a non-degenerate minimum of $$L$$ with positive-definite Hessian $$H = \nabla^{2} L(w^{*})$$. In this exercise we work at the unique minimum, so the $$\beta\to\infty$$ limit simply evaluates everything at $$w^{*}$$.
 
 **(a)** **(KL in terms of energies.)** Starting from (13), substitute $$p_{0}^{\beta}(w) = e^{-\beta L(w)}/Z(\beta,0)$$ and $$p_{\varepsilon}^{\beta}(w) = e^{-\beta(L(w)-\varepsilon L_k(w))}/Z(\beta,\varepsilon)$$, and show that
@@ -101,9 +101,9 @@ which is minimized at $$r = b = \mathrm{BIF}(z_{k},w) = (A + \lambda I)^{-1}x_{k
 - This exercise is an *optimality result*: the IF shift minimizes the KL divergence between the shifted and true perturbed distributions. The $$\beta\to\infty$$ result (parts a–d) needs only mild regularity of $$\mathcal{L}$$ and works even for singular $$H$$ (via the pseudoinverse).
 
 Summarize: the Laplace expansion tells you *what* the IF is (the leading Gaussian term of the BIF). The optimality perspective tells you *why* it works (it is the best first-order correction to the parameter distribution). The second viewpoint does not require the posterior to be Gaussian, which is why Mlodozeniec et al. 2025 argue that it provides a better explanation for the empirical success of IFs in deep learning.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *(a)* Using $$p_{0}^{\beta}(w) = e^{-\beta L(w)}/Z(\beta,0)$$ and $$p_{\varepsilon}^{\beta}(w) = e^{-\beta(L(w)-\varepsilon L_k(w))}/Z(\beta,\varepsilon)$$, substituting into (13) gives
 
@@ -156,10 +156,10 @@ This is minimized at $$r = b = (A+\lambda I)^{-1}x_{k} r_{k}$$. To check consist
 
 This provides what Mlodozeniec et al. 2025 call a "distributional" justification for IFs in deep learning. The original justification (implicit function theorem, convexity) does not hold for neural networks. The Laplace/BIF justification (Exercise 3.2) requires Gaussianity of the posterior, which also fails. But the transport optimality result asks only for bounded derivatives and a well-defined minimum — conditions much closer to what actually holds in practice.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Optimal transport).** In the language of optimal transport, the map $$w\mapsto w+\varepsilon r(w)$$ is called a *transport map*, and the distribution of the shifted parameters is its *pushforward*, written $$T_{\varepsilon\#}p_{0}^{\beta}$$. The cost functional $$\mathcal{F}$$ is the asymptotic KL divergence between the pushforward and the target. Exercise 3.3 then says that the influence function is the *KL-optimal transport map* from the unperturbed to the perturbed Boltzmann distribution, at first order in $$\varepsilon$$. This is the perspective developed in Mlodozeniec et al. 2025, who prove a more general version (their Theorem 3) that applies to all smooth diffeomorphisms, not just maps of the form $$w+\varepsilon r(w)$$.
 
-:::
+</callout>

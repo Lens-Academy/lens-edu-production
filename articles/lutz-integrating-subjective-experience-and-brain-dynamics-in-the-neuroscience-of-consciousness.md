@@ -196,7 +196,7 @@ As we have proposed throughout this paper, the investigation of such empirical i
 
 We dedicate this paper to the memory of Francisco Varela, who first proposed the research programme of neurophenomenology (Varela, 1996), and profoundly shaped the ideas expressed here. For an obituary see: http://psyche.csse.monash.edu.au/v7/psyche-7-12-thompson.html
 
-:::hide
+<hide>
 
 ## Acknowledgements ^acknowledgements
 
@@ -384,7 +384,7 @@ Zahavi, D. (2002), ‘First-person thoughts and embodied self-awareness: some re
 
 Zahavi, D. and Parnas, J. (1998), ‘Phenomenal consciousness and self-awareness: a phenomenological critique of representational theory’, Journal of Consciousness Studies, 5 (5–6), pp. 687–705.
 
-:::
+</hide>
 
 [^note-reflexivity]: It is important not to confuse this sense of ‘reflexivity’ (as intransitive and non-reflective self-awareness) with other usages that equate reflexivity and reflective consciousness (e.g. Block, 2001, who regards ‘reflexivity’ as ‘phenomenality’ plus ‘reflection’ or ‘introspective access’). As Wider (1997) discusses in her clear and succinct historical account, the concept of reflexivity as pre-reflective self-awareness goes back to Descartes, and is a central thread running from his thought through Kant, Husserl, Sartre and Merleau-Ponty.
 

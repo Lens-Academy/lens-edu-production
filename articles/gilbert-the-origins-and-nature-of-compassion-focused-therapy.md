@@ -1323,7 +1323,7 @@ psychology could become a major impetus to explore how these potentials within u
 be better cultivated in our homes, schools, businesses, and politics as well as our clinics.
 We now have the science to support compassion as a major focus for our profession.
 
-:::hide
+<hide>
 
 ## Acknowledgements ^acknowledgements
 Many thanks to Tim Anstiss, Deborah Lee, Chris Irons, and Wendy Wood for their comments on
@@ -1693,6 +1693,6 @@ Wilson, E. O. (1992). The diversity of life. London, UK: Penguin.
 Zuroff, D. C., Santor, D., & Mongrain, M. (2005). Dependency, self-criticism, and maladjustment. In J.
 S. Auerbach, K. N. Levy & C. E. Schaffer (Eds.), Relatedness, self-definition and mental
 representation. Essays in honour of Sidney J. Blatt (pp. 75–90). London, UK: Routledge.
-:::
+</hide>
 
 [^note-touch]: Based on the evidence for the role of touch in stress regulation, particularly in infancy and childhood, clinical psychology needs to raise serious concerns about the increasing the lack of ‘touching, cuddling, or holding’ for children in schools especially when they are stressed.

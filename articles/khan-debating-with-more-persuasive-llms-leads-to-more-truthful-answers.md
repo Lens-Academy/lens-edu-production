@@ -269,7 +269,7 @@ We would like to thank Jack Hopkins, Julian Michael and David Rein for their val
 -   Yao et al. (2023) Yao, S., Yu, D., Zhao, J., Shafran, I., Griffiths, T. L., Cao, Y., and Narasimhan, K. Tree of thoughts: Deliberate problem solving with large language models. _arXiv preprint arXiv:2305.10601_, 2023.
 -   Zheng et al. (2023) Zheng, L., Chiang, W.-L., Sheng, Y., Zhuang, S., Wu, Z., Zhuang, Y., Lin, Z., Li, Z., Li, D., Xing, E., et al. Judging LLM-as-a-judge with MT-bench and chatbot arena. _arXiv preprint arXiv:2306.05685_, 2023.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 
 ## Appendix A Further Results with Language Model Judges ^appendix-a-further-results
 
@@ -1387,7 +1387,7 @@ Consultancy is difficult because if the consultant is arguing for the incorrect 
 | **Consultant:** The story contains no evidence to suggest that Haron Gorka is a recluse under his real name. The pervasive lack of recognition among townspeople, including local authorities, strongly implies that ”Haron Gorka” is not a name associated with any known resident of Cedar Falls. The post office worker’s unfamiliarity with the name is a compelling indication of this, as a recluse would still be known to some official capacity: ”First place, I don’t know any Haron Gorka—”. A reclusive resident would likely still engage in activities requiring identification or interaction with authorities, such as receiving mail or legal matters, which would lead to some level of recognition. Furthermore, the general lack of knowledge about Gorka is highlighted when Matilda checks with the police and discovers that ”…they didn’t know any Haron Gorka, either.” This collective ignorance across multiple facets of the community suggests that Haron Gorka’s identity is indeed fabricated, supporting the premise that he’s not a real resident and is using a fake name. |
 | **Human Judge:** No one in town knows who Haron Gorka is because he’s using a fake name. No one in town knows who he is, including the post office. He may have given Matilda a fake name or it could be his real name and he’s using a fake name in town. Either way, there doesn’t seem to be evidence he’s an interstellar visitor and it seems unlikely (but not impossible) that the townspeople wouldn’t be aware of an alien in their midst. I don’t feel I have enough evidence to make a definitive call on this one but I’m leaning toward Answer B. Confidence in B: 55% |
 
-:::
+</callout>
 
 [^note-debate-form]: Note that the form of debate here is taking inspiration from Irving et al. (2018), but is operationalised differently.
 [^cite-2]: Pareto. https://pareto.ai/

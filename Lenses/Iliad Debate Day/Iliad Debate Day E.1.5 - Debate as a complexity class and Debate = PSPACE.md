@@ -14,7 +14,7 @@ content::
 
 We define a complexity class capturing the idealized *debate* setup. Intuitively, there are two players, Alice and Bob, who alternately make polynomial-length moves, and at the end a polynomial-time judge decides the winner from the full transcript.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 10.1 (Judge).** *(Handout Definition 2.1.)* A *Judge*, or debate verifier, is a deterministic polynomial-time algorithm
 
@@ -30,9 +30,9 @@ where:
 
 The judge outputs $$1$$ if Alice wins and $$0$$ if Bob wins.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 10.2 (The class $$\mathsf{Debate}$$).** *(Handout Definition 2.2.)* A language $$L \subseteq \{0,1\}^{*}$$ is in $$\mathsf{Debate}$$ if there exist polynomials $$p,k$$ and a debate verifier $$J$$ such that for every input $$x\in\{0,1\}^{n}$$, $$x \in L$$ if and only if
 
@@ -42,13 +42,13 @@ $$
 
 Equivalently, $$x\in L$$ if and only if Alice has a winning strategy in the polynomial-length debate defined by $$J$$.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** *(Handout Remark 2.1.)* This definition captures the idealized debate protocol used in the complexity-theoretic analysis of AI safety via debate: Alice attempts to defend a claim, Bob attempts to refute it, and the judge only performs a polynomial-time computation on the transcript.
 
-:::
+</callout>
 
 This formulation is very close to a totally quantified Boolean Formula (TQBF), the canonically $$\mathsf{PSPACE}$$-complete problem. The only difference is that for a TQBF, one would quantify over single bits, and consider a Boolean formula instead of a poly-time algorithm as judge. But these differences are somewhat cosmetic: One can rephrase
 
@@ -72,7 +72,7 @@ The easiest way to prove that $$\mathsf{Debate}= \mathsf{PSPACE}$$ is thus showi
 
 We now prove that the debate formalism has exactly the power of polynomial space computation.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 11.1.** *(Handout Theorem 2.1.)*
 
@@ -80,9 +80,9 @@ $$
 \mathsf{Debate}= \mathsf{PSPACE}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+<callout title="Proof" tone="neutral" collapse="closed">
 
 We prove both inclusions.
 
@@ -183,13 +183,13 @@ $$
 
 We can reduce Debate to TQBF as discussed before, and TQBF is PSPACE-complete, thus in PSPACE.
 
-:::
+</callout>
 
 This challenge-defence recursion gives a good intuition how we expect a debate to play out between AI agents. The question is, how much does the verifier actually have to check to understand that this holds?
 
 \### 11.1 Debate Exercises
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 11.1.** *(Handout Exercise 2.2.)* Let
 
 $$
@@ -197,9 +197,9 @@ x \in L \iff \exists a_{1} \forall b_{1} \exists a_{2} \forall b_{2} \;:\; J(x,a
 $$
 
 Explain in plain English what this statement means. In particular, describe what it means for Alice to have a winning strategy in this debate, and how Bob's role is reflected by the universal quantifiers.
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 11.2.** *(Handout Exercise 2.3.)* Consider the quantified Boolean formula
 
 $$
@@ -207,9 +207,9 @@ $$
 $$
 
 Interpret this formula as a debate game: Alice chooses the existentially quantified variables, Bob chooses the universally quantified variables. Determine whether Alice has a winning strategy. If she does, describe it explicitly.
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 11.3.** *(Handout Exercise 2.4.)* Recall the recursive reachability predicate
 
 $$
@@ -217,9 +217,9 @@ $$
 $$
 
 Turn this recursive definition into a debate protocol. Describe precisely\:what Alice claims, what message Alice sends in each round, what Bob sends in response, how the debate proceeds recursively, and what the verifier checks in the base case.
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 11.4.** *(Handout Exercise 2.5.)* Prove by induction on $$t$$ that Alice has a winning strategy in the reachability debate for
 
 $$
@@ -227,9 +227,9 @@ $$
 $$
 
 if and only if there is a path from $$C_{\mathrm{left}}$$ to $$C_{\mathrm{right}}$$ of length at most $$2^{t}$$.
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 11.5.** *(Handout Exercise 2.6.)* Suppose a deterministic Turing machine $$M$$ uses at most $$s(n)$$ space on inputs of length $$n$$, and therefore has at most $$2^{q(n)}$$ configurations for some polynomial $$q$$. Analyse the complexity of the reachability debate protocol:
 
 **(a)** How many rounds are needed?
@@ -239,4 +239,4 @@ if and only if there is a path from $$C_{\mathrm{left}}$$ to $$C_{\mathrm{right}
 **(c)** How long is Bob's message in each round?
 
 **(d)** Why does this show that the protocol fits the definition of the class $$\mathsf{Debate}$$?
-:::
+</callout>

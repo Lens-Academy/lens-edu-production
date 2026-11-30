@@ -892,7 +892,7 @@ However, unlike in [[#^a-2|Example 2]], the Relying Party can use the Nonce to d
 
 However, the Relying Party must still be careful not to allow continued use beyond the period for which it deems the Attestation Result to remain valid. Thus, if the Attestation Result sends a validity lifetime in terms of `time(RX_v)-time(RG_v)`, then the Relying Party can check `time(OP_r)-time(ER_r) < time(RX_v)-time(RG_v)`.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 The authors would like to thank the following people for their input:
@@ -904,7 +904,7 @@ Joerg Borchert, Carsten Bormann, Nancy Cam-Winget, Guy Fedorkow, Jessica Fitzger
 Thomas Hardjono created initial versions of the terminology section in collaboration with Ned Smith. Eric Voit provided the conceptual separation between Attestation Provision Flows and Attestation Evidence Flows. Monty Wisemen was a key author of a document that was merged to create this document. Carsten Bormann provided many of the motivational building blocks with respect to the Internet Threat Model.
 
 Peter Loscocco contributed critical review feedback as part of the weekly design team meetings that added precision and depth to several sections.
-:::
+</hide>
 
 ## Authors' Addresses ^authors-addresses
 

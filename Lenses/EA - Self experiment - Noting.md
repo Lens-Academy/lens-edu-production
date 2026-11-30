@@ -12,12 +12,11 @@ tags:
 content::
 This experiment comes from Mahasi Sayadaw, a Burmese monk described in his booklet's author note as "a leader in the contemporary resurgence of Vipassana meditation". His method is **noting**: labelling each experience silently as it happens. His claim is close to the not-self discourse you read at the start of this module. In his words, people wrongly take the mind to be a "self", but "in reality, such a living entity does not exist, but there does exist a continuous process of elements of mind which occur singly, one at a time, in succession".
 
-#### Callout: Before you start
-tone:: amber
+<callout title="Before you start" tone="amber">
 #### Text
 content::
 Lindahl and Britton found that most changes in the sense of self in their sample first appeared on retreat, where people practise for many hours a day. Fifteen minutes is far less, but the stop rule still applies: stop if you feel frightened, unreal or detached from your body or feelings, and do not repeat it if that lasts. The method page lists what to do then.
-#### End Callout
+</callout>
 
 #### Text
 content::

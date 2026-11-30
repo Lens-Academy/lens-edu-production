@@ -14,8 +14,7 @@ Each experiment below tests a claim from this module, using the teacher's own in
 
 Pick one. The first three test claims about suffering and wellbeing. The last one tests a claim about the self.
 
-#### Callout: 1. Does dropping resistance shrink suffering?
-tone:: blue
+<callout title="1. Does dropping resistance shrink suffering?" tone="blue">
 #### Text
 content::
 **Claim.** Shinzen Young: suffering is pain multiplied by resistance, so suffering falls as resistance falls, even when the pain stays the same ([Natural Pain Relief](https://www.shinzen.org/wp-content/uploads/2016/12/art_synopsis-pain.pdf)).
@@ -34,10 +33,9 @@ Use a discomfort you already have, such as an ache from sitting, a sore muscle, 
 **Dose.** Four sessions on four days, 15 to 20 minutes each. Four days is the training length in a lab study by Zeidan and colleagues of a different mindfulness training, where meditating during heat pain cut how unpleasant people rated it by 57% and how intense they rated it by 40%, compared with resting ([Zeidan et al. 2011](https://www.jneurosci.org/content/31/14/5540)). The session length is our suggestion.
 
 **Measure.** Before and after each session, rate two things separately from 0 to 10: how intense the sensation is, and how much it bothers you. Zeidan's study used the same split between intensity and unpleasantness. If Shinzen is right, the "bothers me" number should fall more than the intensity number.
-#### End Callout
+</callout>
 
-#### Callout: 2. Eight weeks of MBSR at home
-tone:: blue
+<callout title="2. Eight weeks of MBSR at home" tone="blue">
 #### Text
 content::
 **Claim.** MBSR reduces stress and helps you live "with greater calm" ([UMass](https://www.ummhealth.org/services-treatments/center-mindfulness/mindfulness-programs/mbsr)). The trials in this module found small to moderate drops in anxiety, depression and stress, and a smaller rise in wellbeing.
@@ -47,10 +45,9 @@ content::
 **Dose.** The original course asks for about 45 to 60 minutes of home practice a day ([UMass](https://www.ummhealth.org/services-treatments/center-mindfulness/mindfulness-programs/mbsr)). Across 43 studies, participants actually did about 64% of what was assigned, about 30 minutes a day six days a week, and those who practised more improved somewhat more (r = 0.26) ([Parsons et al. 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5501725/)). Log your minutes so you can check this on yourself.
 
 **Measure.** Before week 1 and after week 8, fill in the five-item Satisfaction with Life Scale ([Penn](https://ppc.sas.upenn.edu/resources/questionnaires-researchers/satisfaction-life-scale)). Each evening, rate your stress that day from 0 to 10 (our suggestion). Goyal and colleagues found no evidence that meditation programmes beat other active treatments such as exercise ([Goyal et al. 2014](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/1809754)). If you want to know whether meditation does more for you than something else would, we suggest tracking the same numbers for eight weeks of another activity first, for example regular exercise.
-#### End Callout
+</callout>
 
-#### Callout: 3. A month of sitting, scored by Culadasa's stages
-tone:: blue
+<callout title="3. A month of sitting, scored by Culadasa's stages" tone="blue">
 #### Text
 content::
 **Claim.** Culadasa: progress in meditation runs through stages that you can recognise yourself, and some people get through all ten in months to a few years of daily practice ([Culadasa 2008](https://dharmatreasure.org/wp-content/uploads/LightOnMeditationHandout.pdf)).
@@ -58,10 +55,9 @@ content::
 **What to do.** Sit once a day using Harris's nine instructions from the first lens ([Harris](https://www.samharris.org/blog/how-to-meditate)). Sit 20 to 45 minutes for 30 days (our suggestion: Culadasa's own figure for fast progress is one to two hours a day).
 
 **Measure.** Score yourself with Culadasa's criteria. Stage 1 is mastered when you do not miss a daily sit unless it is unavoidable. Stage 2 is mastered when, in a sit, your attention stays on the breath noticeably longer than it is lost, and periods of attention last minutes while mind-wandering lasts seconds ([Culadasa 2008](https://dharmatreasure.org/wp-content/uploads/LightOnMeditationHandout.pdf)). After each sit, write down the share of time you think you were on the breath and how often you noticed you had wandered. At the end of the month, compare week 1 with week 4.
-#### End Callout
+</callout>
 
-#### Callout: 4. What is the self made of? A noting practice
-tone:: blue
+<callout title="4. What is the self made of? A noting practice" tone="blue">
 #### Text
 content::
 **Claim.** Shinzen Young: when body sensations, emotions, mental images and mental talk get tangled, they create the impression that the self is a thing, and sorting them apart dissolves that impression ([What is Mindfulness?](https://www.shinzen.org/wp-content/uploads/2016/08/WhatIsMindfulness_SY_Public_ver1.5.pdf)). Ingram makes a similar claim: looked at closely, sensations come and go, do not satisfy, and "ain't us" ([MCTB2](https://www.mctb.org/mctb2/table-of-contents/part-i-the-fundamentals/7-the-seven-factors-of-awakening/)).
@@ -71,14 +67,13 @@ content::
 **Dose.** 15 minutes a day for two weeks (our suggestion). Do not take this to retreat intensity on your own: Ingram warns against skipping sleep, fasting and very long sits on retreat ([MCTB2](https://www.mctb.org/mctb2/table-of-contents/part-ii-light-and-shadows/21-a-clear-goal/)), and both he and Shinzen describe hard stages that intensive practice can bring.
 
 **Observe.** Each time you have a strong sense of "me", label what it is made of: a feeling in the body, a mental picture, inner talk. After each session write one or two lines on whether you found anything else.
-#### End Callout
+</callout>
 
-#### Callout: If it goes badly
-tone:: amber
+<callout title="If it goes badly" tone="amber">
 #### Text
 content::
 Shinzen's remedy when "too much too soon" comes up is to change the technique, reduce your practice time, or both ([What is Mindfulness?](https://www.shinzen.org/wp-content/uploads/2016/08/WhatIsMindfulness_SY_Public_ver1.5.pdf)). In Britton's study, lasting bad effects went with signs of hyperarousal (for example agitation or poor sleep) and dissociation (for example feeling unreal or detached) ([Britton et al. 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8845498/)). If you notice these, cut back. If you have thoughts of harming yourself, stop and contact a doctor or a crisis line.
-#### End Callout
+</callout>
 
 #### Text
 content::

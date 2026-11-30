@@ -12,12 +12,11 @@ tags:
 content::
 This experiment comes from Advaita Vedanta. Ramana Maharshi described it in his short text *Who Am I?*, which began as written answers to a visitor's questions around 1902 ([introduction to the text](https://www.gururamana.org/Resources/Books/Who_Am_I_English.pdf)). David Godman, who writes about Ramana's teachings, explains it below on his website and quotes Ramana's own instructions. The claim behind it, in Godman's words: the "I" that seems to think your thoughts "isn't actually a real entity", and when attention stays on it, it subsides and "that disappearance will reveal to you who you really are".
 
-#### Callout: Before you start
-tone:: amber
+<callout title="Before you start" tone="amber">
 #### Text
 content::
 Stop if you feel frightened, unreal or detached from your body or feelings, and do not repeat the experiment if that feeling lasts after you stop. The method page lists what to do then. Lindahl and Britton's study found that losing the sense of a basic self was the change most often linked to distress, so treat any feeling of "not being there" as a reason to stop rather than to push on.
-#### End Callout
+</callout>
 
 #### Text
 content::

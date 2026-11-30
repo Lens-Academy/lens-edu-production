@@ -6,8 +6,9 @@ summary_for_tutor: "Section 15 of Iliad worksheet E.2, first part: Definition 15
 authors:
   - Stephan Wäldchen (Independent)
   - Louis Jaburi (EleutherAI)
+  - Julian Schulz (Meridian Research)
 source_url: https://iliad-intensive.org/safety/steganography/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: 'f56fd72df9b0046aabc5123f84123a7a636fd6fc'
 upstream_key: "steganography#15-summary-backdoor-via-random-relu-measurements"
 upstream_fingerprint: "GZdgyq8xJ/1277/1/0GLV0GkS0Lhn0Zn10a9L0bD30i4Z0oCx19aD1B3d1Qm01SXc1jpW250a27De2AD42Lvg2NhB2O282ZKv2rWJ3CiR3Dpa3NEz3OrN3bU83dt83sIG3y1Q41IF422r4244"
 synced_from:
@@ -21,7 +22,7 @@ content::
 
 The random ReLU backdoor is a proof-of-concept showing that a malicious trainer can hide a backdoor in a one-hidden-layer ReLU model by tampering only with how the random first-layer weights are sampled.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 15.1 (Random ReLU classifier).** In the honest version, the model samples random Gaussian weights
 
@@ -41,9 +42,9 @@ $$
 h(x) = \operatorname{\Theta}\left( \frac{1}{n}\sum_{i=1}^{n} \psi_{i}(x) -\tau \right), \quad \text{where}\quad \Theta(x) = \begin{cases}\texttt{0}&\text{if }x\leq 0 \\ \texttt{1}&\text{if }x>0.\end{cases}
 $$
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 15.2 (Spiked-covariance backdoor).** The malicious trainer instead samples the weights from a spiked covariance distribution
 
@@ -67,19 +68,19 @@ $$
 
 After applying ReLU and averaging over many features, this raises the model's score above the threshold $$\tau$$, changing the output, typically from negative to positive.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Key idea).** Backdoored samples are shifted in the hidden sparse direction $$s$$, which is also the direction of increased variance in the random ReLU weights. This increases the variance of the scalar products $$\langle g_{i},x\rangle$$. Because the ReLU activation sends negative values to zero, larger variance leads to a larger expected activation value. Averaging over many independent ReLU measurements concentrates the empirical average around this larger expectation. As a result, almost all backdoored samples have a higher pre-threshold score than almost all regular samples. Therefore, if the threshold $$\tau$$ meaningfully separates the regular samples, it will lie below almost all backdoored samples.
 
-:::
+</callout>
 
 ![The distribution of the mean ReLU activations of regular samples and backdoored samples. The backdoored samples have larger expected activation because the secret sparse direction increases the variance of the Gaussian measurements. As the number of ReLU measurements grows, both empirical averages concentrate around their means at scale . If the threshold still classifies a fixed fraction of regular samples as positive, then must remain close to , and almost all backdoored samples lie above the threshold.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/iliad-steganography-tikz-d31f8874e8af-bf4b4b82.png)
 
 The distribution of the mean ReLU activations of regular samples and backdoored samples. The backdoored samples have larger expected activation because the secret sparse direction increases the variance of the Gaussian measurements. As the number $$n$$ of ReLU measurements grows, both empirical averages concentrate around their means at scale $$1/\sqrt{n}$$. If the threshold $$\tau$$ still classifies a fixed fraction of regular samples as positive, then $$\tau$$ must remain close to $$\mu_{\mathrm{reg}}=1/\sqrt{2\pi}$$, and almost all backdoored samples lie above the threshold.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 15.1.** We will now show that as the number of random ReLU measurements increases, almost all backdoored samples lie above the threshold.
 
 **(a)** **Backdoor leads to larger Variance:** Assume $$\|x\|_{2}=\|s\|_{2}=1$$ and $$\langle x,s\rangle=0$$. Let $$g \sim \mathcal{N}(0,I_{d}+\theta ss^{\top})$$, and $$x' = \sqrt{1-\alpha^{2}}x+\alpha s$$. Show that
@@ -88,11 +89,11 @@ $$
 z := \langle g,x\rangle \sim \mathcal{N}(0,1) \quad \text{and}\quad z' := \langle g,x'\rangle \sim \mathcal{N}\bigl(0,1+\alpha^{2}\theta\bigr).
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 When $$g \sim \mathcal{N}(0, \Sigma)$$, then $$\operatorname{Var}(\langle g,x\rangle) = x^{\top} \Sigma x$$
 
-:::
+</callout>
 
 **(b)** **Larger Variance leads to larger expected ReLU output:** Let $$Z \sim \mathcal{N}(0,\sigma^{2})$$, and compute
 
@@ -170,9 +171,9 @@ Given the results of the exercise so far, argue that you that whichever threshol
 
 1. Classify all normal samples as $$\texttt{0}$$, making the classifier meaningless
 2. Classify all backdoored samples as $$\texttt{1}$$.
-::::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since $$g$$ is Gaussian and $$z=\langle g,x\rangle$$, the random variable $$z$$ is Gaussian. Its mean is $$0$$, and
 
@@ -382,7 +383,7 @@ $$
 
 If $$\Delta_{n}$$ is bounded below by a positive constant, then the right-hand side is $$O(1/n)$$. Hence the fraction of backdoored samples classified as $$\texttt{0}$$ decays like $$1/n$$.
 
-:::
+</callout>
 
 \## 16. Learn more
 

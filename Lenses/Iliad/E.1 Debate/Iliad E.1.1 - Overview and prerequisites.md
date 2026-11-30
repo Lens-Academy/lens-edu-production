@@ -21,7 +21,7 @@ content::
 - $$\bigstar$$ How Turing machines work ([Watch this Video](https://www.youtube.com/watch?v=gJQTFhkhwPA)), and a basic understanding of the idea of computational complexity ([Watch this video](https://www.youtube.com/watch?v=YX40hbAHx3s)), including the most important classes, P, NP, PSPACE, the notion of NP-completeness, and polynomial-time reductions, Oracle Turing machines.
 - The difference between deterministic and non-Deterministic Turing machines, how mathematics is built on the axioms of set theory (used for most mathematics) or type theory (used mostly for proof checkers).
 
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 - The basic idea of Provably Safe AI as both a Control and a Scalable Oversight Technique
 - The difference between syntactic and semantic problems and why a world model is necessary to turn semantics into syntax.
@@ -30,7 +30,7 @@ content::
 - Secondary Debate concepts: Cross-Examination,
 - Are familiar with the UK AISI safety case, and are able to defend/critique it.
 
-:::
+</callout>
 
 %% Facilitator logistics (hidden from learners):
 \## 2. Roadmap for today

@@ -688,7 +688,7 @@ Fisher, 2008) and support the view that defusion can be an active ingredient in 
 work remains to be done as the field attempts to elucidate not only the most effective interventions, but
 also the processes of change engaged by these interventions (Rosen & Davison, 2003).
 
-:::hide
+<hide>
 
 ## References ^references
 
@@ -855,4 +855,4 @@ Scott.gaynor@wmich.edu
 269-387-4482 (phone)
 269-387-4550 (fax)
 
-:::
+</hide>

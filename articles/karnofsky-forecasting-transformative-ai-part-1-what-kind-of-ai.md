@@ -148,9 +148,9 @@ It's hard to predict what a world with PASTA might look like, but two salient po
 
 The next 3 posts will argue that PASTA is more likely than not to be developed this century.
 
-:::hide
+<hide>
 **Next in series:** [Why AI alignment could be hard with modern deep learning](https://www.cold-takes.com/why-ai-alignment-could-be-hard-with-modern-deep-learning/)
-:::
+</hide>
 
 ---
 

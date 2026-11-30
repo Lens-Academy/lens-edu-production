@@ -25,7 +25,7 @@ A proposal is not a promise. It is a bet you can lose gracefully. At the start o
 - **Inputs and unknowns.** What you carry in from the taught courses (your defended-ranking memo, a mechanism dossier, a red-team table), which two or three sources you start from, and the two things you do not know yet that could sink the project. The second half of this week exists to find those out.
 - **Hours.** The brief declares its own effort, 10 to 22 hours across the bank. This course gives you about 13 to 14 hours of project time across weeks 2 to 5 at the default pace (see the course overview). If your brief asks for more, say now where the extra comes from: a partner, more hours a week, or a smaller realistic version.
 
-:::callout {title="Illustrative example (made up, deliberately rough)" tone="neutral" collapse="closed"}
+<callout title="Illustrative example (made up, deliberately rough)" tone="neutral" collapse="closed">
 Brief: "Does Switching Off the Cooling Switch Off the Training?" from the bank.
 
 **Question and reader.** If an inspector confirms that a named datacenter's cooling plant is off, what is the largest training workload that could still be running there, and for how long? Reader: the inspectorate officer who has to sign a certificate saying a halt is a halt. With the answer, they know which second observation to demand before signing; without it, they sign on cooling status alone.
@@ -39,7 +39,7 @@ Brief: "Does Switching Off the Cooling Switch Off the Training?" from the bank.
 **Inputs and unknowns.** From the taught courses: my defended-ranking memo rated physical-layer inspection as durable but narrow; this project is the narrowness made concrete. Sources: the two listed on the brief, plus whatever the hardware-layer lessons cited on thermal signatures. Unknowns that could sink it: whether any public source gives numbers on running accelerators with the plant off, and whether the answer differs so much between cooling designs that one table cannot hold it. Second session this week: ninety minutes of source hunting before writing anything else.
 
 **Hours.** Brief says 12 to 18. I have about 4 hours a week. Plan across weeks 2 to 5: 3 / 4 / 3.5 / 3. If I am behind at the draft handoff, I drop the countermeasure column and deliver claim → observable → evasion only.
-:::
+</callout>
 
 #### Question: Open
 id:: 99dde013-dc73-40a6-a87f-4e303a961150

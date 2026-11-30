@@ -63,9 +63,9 @@ AI Control protocols typically work with three types of resources:
 
 We want to benefit from the untrusted model’s superior capabilities while using the trusted model and high-quality human labour strategically to ensure safety.
 
-:::callout {title="Affordance Constraints" tone="blue"}
+<callout title="Affordance Constraints" tone="blue">
 Beyond these three resources, real-world control protocols will likely rely heavily on affordance constraints (e.g. sandboxing, tool restrictions, traditional security measures) as part of a defence-in-depth approach to prevent catastrophic harm from untrusted models.
-:::
+</callout>
 
 ### Control Evaluations: Testing Under Adversarial Assumptions ^control-evaluations-testing-under
 
@@ -168,9 +168,9 @@ With both teams prepared, the evaluation can begin. The system runs through many
 
 Protocols must handle both honest and attack policies without knowing which they’re facing. A protocol that’s too paranoid will hurt usefulness when facing an honest policy. One that’s too trusting will miss attacks.
 
-:::callout {title="A Note on Terminology" tone="blue"}
+<callout title="A Note on Terminology" tone="blue">
 In the AI control literature, papers sometimes refer directly to $U_H$ (honest untrusted model) and $U_A$ (attack untrusted model) as distinct implementations. ControlArena uses a `policy` abstraction that wraps both behaviors, switching between them based on the evaluation mode while keeping this choice opaque to the protocol, mimicking the real-world scenario where you don’t know if your model is aligned or misaligned.
-:::
+</callout>
 
 ### The Iterative Game ^the-iterative-game
 
@@ -187,9 +187,9 @@ Control evaluations aren’t one-shot affairs. The process is inherently iterati
 
 This iteration continues until some stopping criteria is reached (as determined by the white team or the teams themselves). Each iteration makes both attacks and defenses stronger, ultimately producing more robust safety measures.
 
-:::callout {title="The Red Team Moves Last" tone="blue"}
+<callout title="The Red Team Moves Last" tone="blue">
 By traditional cybersecurity conventions the red team should always have the opportunity to respond to the blue team’s security measures (to prevent overfitting of security measures to specific attack strategies) and therefore would usually make the final move.
-:::
+</callout>
 
 ### Measuring Success: Safety and Usefulness ^measuring-success-safety-and
 
@@ -202,9 +202,9 @@ In ControlArena, you typically run two sets of evaluations with almost identical
 
 Plot safety and usefulness against each other and you get a Pareto frontier; the best achievable combinations of safety and usefulness with current techniques. The goal is to push this frontier outward, achieving better safety without sacrificing usefulness.
 
-:::callout {title="Uncertain Outlook" tone="amber"}
+<callout title="Uncertain Outlook" tone="amber">
 Control remains an open research bet. We do not yet know whether these protocols will scale beyond powerful but non-superintelligent systems, and they may fail outright. We pursue this work because, if it succeeds, it could make deployments safer and buy time for automated alignment research; if it fails, that result still guides decisions about further scaling. Readers should treat control as an active research area rather than a settled safety guarantee.
-:::
+</callout>
 
 ## Limitations and Open Challenges ^limitations-and-open-challenges
 

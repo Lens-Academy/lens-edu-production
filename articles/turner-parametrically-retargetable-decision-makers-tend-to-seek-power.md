@@ -264,7 +264,7 @@ We introduced the concept of retargetability and showed that retargetable decisi
 
 Our theory of orbit-level tendencies constitutes basic mathematical research into the decision-making tendencies of certain kinds of agents. We hope that this theory will prevent negative impacts from unaligned power-seeking ai. We do not anticipate that our work will have negative impact.
 
-:::hide
+<hide>
 ## Acknowledgements ^acknowledgements
 
 We thank Irene Tematelewo, Colin Shea-Blymyer, and our anonymous reviewers for feedback. We thank Justis Mills for proofreading.
@@ -286,9 +286,9 @@ We thank Irene Tematelewo, Colin Shea-Blymyer, and our anonymous reviewers for f
 -   Taylor \[2016\] Jessica Taylor. Quantilizers: A safer alternative to maximizers for limited optimization. In _AAAI Workshop: AI, Ethics, and Society_, 2016.
 -   Turner \[2022\] Alexander Matt Turner. Reward is not the optimization target, 2022. URL [https://www.alignmentforum.org/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target](https://www.alignmentforum.org/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target).
 -   Turner et al. \[2021\] Alexander Matt Turner, Logan Smith, Rohin Shah, Andrew Critch, and Prasad Tadepalli. Optimal policies tend to seek power. In _Advances in Neural Information Processing Systems_, 2021.
-:::
+</hide>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix A Retargetability over outcome lotteries ^appendix-a-retargetability-over
 
 Suppose we are interested in $d$ outcomes. Each outcome could be the visitation of an mdp state, or a trajectory, or the receipt of a physical item. In the Pac-Man example of [[#^2-statistical-tendencies-for|section 2]], $d=3$ states. The agent can induce each outcome with probability $1$, so let $\mathbf{e}_{o}\in\mathbb{R}^{3}$ be the standard basis vector with probability $1$ on outcome $o$ and $0$ elsewhere. Then the agent chooses among outcome lotteries $C\coloneqq\left\{\mathbf{e}_{\text{ghost}},\mathbf{e}_{\text{apple}},\mathbf{e}_{\text{cherry}}\right\}$, which we partition into $A\coloneqq\left\{\mathbf{e}_{\text{ghost}}\right\}$ and $B\coloneqq\left\{\mathbf{e}_{\text{apple}},\mathbf{e}_{\text{cherry}}\right\}$.
@@ -1473,7 +1473,7 @@ p_{\mathcal{D}_{\text{any}}}\left(B\geq C\right)\geq_{\text{{most}}\text{: }\mat
 $$
 
 We suspect that any proof of the conjecture should generalize [[#^lemma-b-7-quantitative|Lemma B.7]] to the fractional set copy containment case.
-:::
+</callout>
 
 [^note-1]: We use “reward function” somewhat loosely in implying that reward functions reasonably describe a trained agent’s goals. Turner \[2022\] argues that capable rl algorithms do not necessarily train policy networks which are best understood as optimizing the reward function itself. Rather, they point out that—especially in policy-gradient approaches—reward provides gradients to the network and thereby modifies the network’s generalization properties, but doesn’t ensure the agent generalizes to “robustly optimizing reward” off of the training distribution.
 [^note-2]: We often interpret $A$ and $B$ as probability-theoretic events, but no such structure is demanded by our results.

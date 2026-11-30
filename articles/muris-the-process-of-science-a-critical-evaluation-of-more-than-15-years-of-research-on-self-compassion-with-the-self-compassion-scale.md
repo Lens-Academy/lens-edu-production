@@ -177,7 +177,7 @@ We have taken the research field of self-compassion as an illustration of the tr
 
 **Ethical Approval** All procedures were in accordance with ethical standards. The research protocol was approved by the Ethical Review Committee Psychology and Neuroscience at Maastricht University, The Netherlands.
 
-:::hide
+<hide>
 
 ## References ^references
 
@@ -285,4 +285,4 @@ We have taken the research field of self-compassion as an illustration of the tr
 - Zessin, U., Dickhäuser, O., & Garbade, S. (2015). The relationship between self-compassion and well-being: a meta-analysis. *Applied Psychology: Health and Well-being*, 7, 340–364.
 - Zhang, H., Dong, L., Watson-Singleton, N. N., Tarantino, N., Carr, E. R., Niles-Carnes, L. V., Patterson, B., & Kaslow, N. J. (2019). Psychometric properties of the Self-Compassion Scale in an African American sample. *Mindfulness*, 10, 1395–1405.
 
-:::
+</hide>

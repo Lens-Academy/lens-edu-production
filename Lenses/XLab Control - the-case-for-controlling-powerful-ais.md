@@ -15,16 +15,16 @@ Part 1 of 4. This is the founding text of AI control, and it is long, so it runs
 source:: [[../articles/greenblatt+buck-the-case-for-ensuring-that-powerful-ais-are-controlled]]
 to:: it focuses attention on the types of interventions whose effectiveness is easiest to reason about.
 
-#### Callout: Quick recall
+<callout title="Quick recall">
 ![[../Questions/Two lines of defense - alignment and control]]
 feedback-instructions:: In at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer so they leave with it, in your own words if it is long. Alignment ensures models are not scheming. Control ensures that even if they are scheming, they cannot subvert the safety measures. With both, a catastrophe requires both to fail. No follow-up questions; tell them to move on.
-#### End Callout
+</callout>
 
 #### Article
 from:: # Evaluating whether you have control is doable
 to:: See [here](https://www.alignmentforum.org/posts/LhxHcASQwpNa3mRNk/untrusted-smart-models-and-trusted-dumb-models) for more discussion.[^note-greenblatt-buck-7]
 
-#### Callout: Scenario exercise: run the evaluation
+<callout title="Scenario exercise: run the evaluation">
 #### Text
 content::
 You have just seen what makes a model untrusted and the two steps of a control evaluation. Now run one yourself: five deployment setups, the same question each time.
@@ -37,9 +37,9 @@ First, meet the cast.
 | **T** | the trusted model | An older, much weaker model that isn't capable of scheming effectively, so its work is honest but not as good as U. |
 | **H** | human auditors | Honest and skilled, but scarce: they can only ever look at a small fraction of any work. |
 
-:::callout {title="The question, every time" tone="neutral"}
+<callout title="The question, every time" tone="neutral">
 Assuming U is actively scheming, does this setup hold the control property? What variables and conditions dictate whether this is the case?
-:::
+</callout>
 
 \#### Scenario 1: straight to production
 
@@ -127,14 +127,14 @@ id:: 58968fa3-60c2-4a82-a12a-6d6d7fd63935
 content:: Does this setup hold the control property? What does that depend on? Then say what resampling does to a scheming U in two cases: U attacks on every try, or U attacks only rarely.
 assessment-instructions:: Score out of 100. Setup: before each command the untrusted model U proposes runs, the weaker trusted model T scores it for suspicion; a suspicious command does not run, and the step is rewound and resampled from U, up to three tries, with U keeping no memory between tries; if the retries also look suspicious, the whole bundle goes to human auditors H, otherwise the least suspicious retry runs. Unacceptable outcome: model weights leave the cluster. 30: the verdict and what it depends on: control can hold but is not guaranteed; it holds only if T can flag U's attacks as suspicious in the first place, so the capability gap between U and T must not be too large. 35: if U attacks on every try, its retries are attacks too, and several suspicious attempts are far stronger evidence than one, so the bundle goes to H and U is likely caught. 35: if U attacks only rarely, a flagged attack is simply replaced by a resampled benign action, so the attack does not run. Give credit for each point whenever the answer shows the idea, in any wording. Cap at 40 if the answer says the setup holds the control property whatever T is able to detect. Model answer, for the feedback, not a grading checklist: "The core principle of this protocol is that U keeps no memory across retries. A rewound U doesn't know its first attempt was flagged. For an attack to survive a resample, the retries must also be attacks. However, three independent draws of malicious commands are far stronger evidence than one, and thus greatly increases the probability of being audited by H and being caught. If instead U doesn't attack as often, whenever T flags one attempt, a resample draws U's benign output and executes that instead. Thus U is forced to incriminate itself or remain benign. Thus the control property holds if there isn't a sufficiently large capability gap between U and T."
 feedback-instructions:: In at most seven sentences, say what the learner's answer got right and, if anything is missing or wrong, the most important thing, then give the resolution and name the protocol. This is resampling. Because U keeps no memory across retries, a rewound U does not know it was flagged, so surviving a resample requires the retries to be attacks too, and three independent malicious draws are far stronger evidence than one. If U attacks rarely instead, a resample simply draws its benign output and runs that. U is pushed either to incriminate itself or to stay benign, and the control property holds provided the capability gap between U and T is not too large.
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, and Buck Shlegeris. "The case for ensuring that powerful AIs are controlled." *AI Alignment Forum*, 24 Jan. 2024. [alignmentforum.org](https://www.alignmentforum.org/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled)
 *The reading this lesson is built from. This part covers the opening of the post through the start of "Evaluating whether you have control is doable": the control property, control versus alignment, and how to decide which models are untrusted.*
 
 XLab. "The case for ensuring that powerful AIs are controlled." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/the-case-for-controlling-powerful-ais)
 *The source lesson this page adapts, including the five-scenario evaluation exercise.*
-:::
+</callout>

@@ -723,7 +723,7 @@ The following translations are recommended:
 - Epictetus: Oxford World's Classics or Penguin Classics (only selections). There is also a selection in the Penguin Great Ideas series.
 - Seneca: Penguin Classics (a selection) or Oxford World's Classics (a selection), who also publish his essays. Note also a selection of essays in the Penguin Great Ideas series.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 
 ## Appendix: Further Reading ^appendix-further-reading
 
@@ -771,7 +771,7 @@ First of all, we should mention *Stoicism Today: Selected Writings: 1*, edited b
 - S. A. Moore Brookshire, 'Utilizing Stoic Philosophy to Improve Cognitive Behavioral Therapy', *NC Perspectives* 1 (2007), 30-36.
 - R. W. Montgomery, 'The Ancient Origins of Cognitive Therapy: The Reemergence of Stoicism', *Journal of Cognitive Psychotherapy* 7 (1993), 5-19.
 
-:::
+</callout>
 
 *The End*
 

@@ -72,10 +72,10 @@ feedback-instructions:: In two to five sentences, name what the learner got righ
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Woodruff, Anders Cairns, and Alex Mallen. "Fail safe(r) at alignment by channeling reward-hacking into a 'spillway' motivation." *Redwood Research blog*, Apr. 2026. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/fail-safer-at-alignment-by-channeling)
 *The reading for this lesson: the proposal that developers deliberately install a satiable score-seeking motivation for reward-hacking pressure to run into, and switch it off in deployment.*
 
 XLab. "Fail safe(r) at alignment by channeling reward-hacking into a 'spillway' motivation." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-5/spillway-motivation)
 *The source lesson this page adapts.*
-:::
+</callout>

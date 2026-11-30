@@ -332,7 +332,7 @@ The following information was supplied regarding data availability:
 
 The datasets analyzed for this study are available at Figshare: Juneau, Catherine; Shankland, Rebecca; Dambrun, Michael (2020): Trait and State Equanimity: The Effect of Mindfulness-Based Meditation Practice. figshare. Dataset. [DOI 10.6084/m9.figshare.12162090.v3](https://doi.org/10.6084/m9.figshare.12162090.v3).
 
-:::hide
+<hide>
 ## References ^references
 
 -   Baer, Smith & Allen (2004).Baer RA, Smith GT, Allen KB. Assessment of mindfulness by self-Report: the Kentucky inventory of mindfulness skills. _Assessment_. 2004. 11(3):191-206. doi: 10.1177/1073191104268029 \[[DOI](https://doi.org/10.1177/1073191104268029)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/15358875/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Assessment&title=Assessment%20of%20mindfulness%20by%20self-Report%20%3A%20the%20Kentucky%20inventory%20of%20mindfulness%20skills&author=Baer%20RA&author=Smith%20GT&author=Allen%20KB&volume=11&issue=3&publication_year=2004&pages=191-206&pmid=15358875&doi=10.1177/1073191104268029&) \]
@@ -398,4 +398,4 @@ The datasets analyzed for this study are available at Figshare: Juneau, Catherin
 -   Weber (2017).Weber J. Mindfulness is not enough: why equanimity holds the key to compassion. _Mindfulness & Compassion_. 2017. 2(2):149-158. doi: 10.1016/j.mincom.2017.09.004 \[[DOI](https://doi.org/10.1016/j.mincom.2017.09.004)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Mindfulness%20%26%20Compassion&title=Mindfulness%20is%20not%20enough%3A%20why%20equanimity%20holds%20the%20key%20to%20compassion&author=Weber%20J&volume=2&issue=2&publication_year=2017&pages=149-158&doi=10.1016/j.mincom.2017.09.004&) \]
 -   Weber (2019).Weber J. Operationalising equanimity in clinical practice: a mindful approach. _Clinical Psychology Forum_. 2019. 322:4-6. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Clinical%20Psychology%20Forum&title=Operationalising%20equanimity%20in%20clinical%20practice%3A%20a%20mindful%20approach&author=Weber%20J&volume=322&publication_year=2019&pages=4-6&) \]
 -   Weber & Lowe (2018).Weber J, Lowe M. Development and validation of the equanimity barriers scale \[EBS\]. _Current Psychology_. 2018. 1-15. doi: 10.1007/s12144-018-9969-5 \[[DOI](https://doi.org/10.1007/s12144-018-9969-5)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Current%20Psychology&title=Development%20and%20validation%20of%20the%20equanimity%20barriers%20scale%20%5BEBS%5D&author=Weber%20J&author=Lowe%20M&publication_year=2018&pages=1-15&doi=10.1007/s12144-018-9969-5&) \]
-:::
+</hide>

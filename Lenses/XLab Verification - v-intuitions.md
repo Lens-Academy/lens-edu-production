@@ -11,9 +11,9 @@ tutor_minutes: 0
 content::
 Next we ask what a verification regime would look like: how long it would take to build, what it would cover, and how soon it is needed. We use AI 2040: Plan A, the most detailed public forecast of a successful AI slowdown with a verification regime, as the worked example.
 
-:::callout {title="By the end of this module, you will be able to:" tone="blue"}
+<callout title="By the end of this module, you will be able to:" tone="blue">
 Interrogate a concrete verification proposal: identify its load-bearing mechanism, its weakest link, and the assumptions it depends on, then form a coherent, defendable position on it.
-:::
+</callout>
 
 \## AI 2040: Plan A?
 
@@ -30,14 +30,14 @@ For its dates, percentages, and recommendations, ask:
 Use logic and evidence to support your judgment.
 Then choose an essay option (optional):
 
-- **Option A:** [[../Lenses/XLab Verification - v-intuitions-a1|Stress-test Plan A]]. Assess whether its verification regime would work and where it could fail.
+- **Option A:** [[../Lenses/XLab Verification - v-intuitions-a1|Stress-Test Plan A]]. Assess whether its verification regime would work and where it could fail.
 - **Option B:** [[../Lenses/XLab Verification - v-intuitions-b1|Compare Plan A and Plan S]]. Read about Plan S, then weigh a verified slowdown against a complete shutdown.
 
 In either option, four short responses help you develop your argument for the final essay.
 
-:::callout {title="A good writing practice" tone="neutral" collapse="closed"}
+<callout title="A good writing practice" tone="neutral" collapse="closed">
 Clarify the source of each claim you make, and explicitly identify gaps, uncertainties, or ambiguities as they appear. You won't know everything, and you aren't expected to.
-:::
+</callout>
 {>>{"author":"Elias's AI","timestamp":1788014588121}@@Order note: the "Works cited" segment currently lands before this question's "Why" callout; move it to the very end of the lens when accepting.<<}
 
 {>>{"author":"Elias's AI","timestamp":1788009461717}@@Proposed: drop per-lesson XLab source footer.<<}

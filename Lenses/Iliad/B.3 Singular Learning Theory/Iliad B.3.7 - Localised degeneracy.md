@@ -26,7 +26,7 @@ Within certain subsets of parameter space, many neural network architectures (in
 
 We begin with some examples of transformations that are only continuous symmetries within certain subsets of parameter space.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.8 (Localised symmetry example).** Recall the parameter–function map from Exercise 2.3, with $${\mathcal{W}} = {\mathbb{R}}^{2}$$ and with $$(a, b) \in {\mathcal{W}}$$ mapping to the constant function $$f_{a,b}= a \cdot b$$. Consider the two families of transformations $$T^{(a)}_{t}, T^{(b)}_{t} : {\mathcal{W}} \to {\mathcal{W}}$$ for $$t \in {\mathbb{R}}$$ such that
 
 $$
@@ -38,9 +38,9 @@ $$
 **(b)** In which subset of parameter space does each family of transformations constitute a symmetry for all $$t\in{\mathbb{R}}$$?
 
 **(c)** Compare your results to your answer to Exercise 2.3(d).
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** $$T^{(a)}_{t}$$ translates along the $$a$$-axis: it shifts the first coordinate by $$t$$ while leaving the second fixed. $$T^{(b)}_{t}$$ translates along the $$b$$-axis.
 
@@ -50,11 +50,11 @@ Similarly, $$\{T^{(b)}_{t}\}$$ is a symmetry when restricted to the $$b$$-axis $
 
 **(c)** From Exercise 2.3(d), the coordinate directions $$(1, 0)$$ and $$(0, 1)$$ are degenerate precisely on the coordinate axes: $$(1, 0)$$ is degenerate on $$\{b = 0\}$$ and $$(0, 1)$$ is degenerate on $$\{a = 0\}$$. This matches exactly: the axis $$\{b = 0\}$$ is where the $$a$$-translation symmetry acts, providing the degenerate direction $$(1, 0)$$, and the axis $$\{a = 0\}$$ is where the $$b$$-translation symmetry acts, providing $$(0, 1)$$.
 
-:::
+</callout>
 
 The above example is technically a two-layer DLN with $$m=h=1$$. Let us now explore localised degeneracy in a general two-layer DLN and then in a non-trivial MLP.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.9 (Degeneracy in the two-layer DLN).** Consider the two-layer DLN from Example 1.3, with $$h=m$$. The parameter space encodes two matrices $$A, B \in {\mathbb{R}}^{m \times m}$$, and the parameter–function map sends $$(A, B)$$ to the function $$\Phi(A,B) = f_{A,B}: {\mathbb{R}}^{m} \to {\mathbb{R}}^{m}$$ such that $$f_{A,B}(x) = BAx$$ for $$x \in {\mathbb{R}}^{m}$$.
 
 **(a)** Let $$(\delta\!A, \delta\!B)$$ be a unit perturbation in parameter space (a unit vector in the underlying parameter space $${\mathbb{R}}^{2m^2}$$, decoded into a pair of matrices). Show that the directional derivative of the parameter–function map at $$(A, B)$$ in direction $$(\delta\!A, \delta\!B)$$ is the linear map
@@ -64,11 +64,11 @@ D_{(\delta\!A, \delta\!B)}\Phi(A, B) = B\,\delta\!A + \delta\!B\, A.
 $$
 
 That is, $$D_{(\delta\!A, \delta\!B)}\Phi(A, B) x = (B\,\delta\!A + \delta\!B\, A) x$$.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use the limit definition, (20).
 
-:::
+</callout>
 
 **(b)** Show that at the zero parameter $$(A, B) = (0, 0)$$, every direction in parameter space is degenerate. Count the number of dimensions in the subspace of degenerate directions.
 
@@ -80,7 +80,7 @@ $$
 m^{2} + (m-r_{A})(m-r_{B}).
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 The following is a guide to one possible approach.
 
@@ -92,10 +92,10 @@ The following is a guide to one possible approach.
 
 Alternatively: substitute singular value decompositions $$A = U_{1} \Sigma_{1} V_{1}^{\top}$$ and $$B = U_{2} \Sigma_{2} V_{2}^{\top}$$ into the degeneracy condition $$B\,\delta\!A + \delta\!B\, A = 0$$, and change variables to absorb the orthogonal factors. The condition becomes an equation between two diagonally-scaled matrices, whose solutions can be counted entry by entry.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Encoding $$(A, B)$$ and $$(\delta\!A, \delta\!B)$$ as vectors in the underlying parameter space $${\mathbb{R}}^{2m^2}$$, the directional derivative is
 
@@ -166,9 +166,9 @@ $$
 \begin{aligned}&2 (m - r_{A})(m - r_{B}) + \left( m^{2} - (m - r_{A})(m - r_{B}) \right) \\&\quad= m^{2} + (m - r_{A})(m - r_{B}).\end{aligned}
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.10 (Redundant units in an MLP).** Consider a single-hidden-layer MLP with scalar inputs and outputs, $$h$$ hidden units with activation function $$\sigma : {\mathbb{R}} \to {\mathbb{R}}$$, and an output bias. The parameter space is $${\mathcal{W}} = {\mathbb{R}}^{3h+1}$$ with parameters $$w = (a_{1}, b_{1}, c_{1}, \ldots, a_{h}, b_{h}, c_{h}, d)$$, and the parameter–function map is
 
 $$
@@ -182,9 +182,9 @@ Here, for each hidden unit $$i$$, $$a_{i}$$ is the outgoing weight, $$b_{i}$$ is
 **(b)** Suppose $$b_{i} = 0$$ (unit $$i$$ has zero incoming weight). Show that the direction $$(\delta a_{i}, \delta d) = (1, -\sigma(c_{i}))$$ (with all other components zero) is degenerate at $$w$$.
 
 **(c)** Suppose $$h \geq 2$$ and $$(b_{i}, c_{i}) = (b_{j}, c_{j})$$ for some $$i \neq j$$ (units $$i$$ and $$j$$ have the same incoming weights and biases). Show that the direction $$(\delta a_{i}, \delta a_{j}) = (1, -1)$$ (with all other components zero) is degenerate at $$w$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** At $$a_{i} = 0$$, the parameter–function map reduces to
 
@@ -218,25 +218,25 @@ $$
 
 In the direction $$(\delta a_{i}, \delta a_{j}) = (1, -1)$$, this combined contribution changes by $$\sigma(b_{i} x + c_{i}) - \sigma(b_{j} x + c_{j}) = 0$$. All other terms in $$f_{w}$$ are unchanged, so $$D_{(1,-1)}\Phi(w) = 0$$. Again, no conditions on $$\sigma$$ are needed.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Localised symmetries in neural networks).** Each degenerate direction identified in the exercises above corresponds to a localised symmetry: a curve of functionally equivalent parameters that continuously extends only within a subset of parameter space.
 
 1. In the DLN, the global change-of-basis symmetry $$(A, B) \mapsto (G A, B G^{-1})$$ for invertible $$G \in {\mathbb{R}}^{m\times m}$$ accounts for $$m^{2}$$ degenerate directions. These directions are present even when $$A$$ and $$B$$ have full rank. However, as we showed in Exercise 2.9, when $$A$$ or $$B$$ drops rank, $$(m - r_{A})(m - r_{B})$$ additional degenerate directions open up. These extra directions are localised to the rank-deficient region of parameter space.
 2. In the MLP, at a parameter with $$a_{i} = 0$$, the path $$t \mapsto (\ldots, a_{i}, b_{i} + t, c_{i}, \ldots)$$ traces equivalent parameters within $$\{a_{i} = 0\}$$ (since $$f_{w}$$ does not depend on $$b_{i}$$ when $$a_{i} = 0$$), but this does not extend to a symmetry at nearby parameters with $$a_{i} \neq 0$$. Similarly, at a parameter with $$(b_{i}, c_{i}) = (b_{j}, c_{j})$$, the path transferring weight between units $$i$$ and $$j$$ is a localised version of the sum symmetry from Exercise 2.5.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Rank of a neural network parameter).** In both exercises above, the degree of degeneracy at a parameter is controlled by the amount of redundant capacity in the network. For the two-layer DLN, this is measured by the rank of the product $$BA$$: a rank-$$r$$ linear map can be implemented with a hidden dimension of $$r$$, leaving $$m - r$$ dimensions redundant. For a general single-hidden-layer MLP, this idea generalises in that we can define the rank of a parameter $$w$$ as the minimum number of hidden units needed to implement $$f_{w}$$ (Farrugia-Roberts 2022; Farrugia-Roberts 2024). In the linear case, this "neural network rank" coincides with the matrix rank of $$BA$$. In both settings, lower rank corresponds to a higher number of degenerate directions.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Measure zero degenerate sets).** When a parameter–function map is degenerate somewhere but not everywhere, it is often the case that it is degenerate only within a measure-zero subset of parameter space. This means that sampling parameters uniformly at random results in a degenerate parameter with probability zero. However, this does not mean that the degeneracies can be dismissed. The learning process applies a non-random selection pressure and may select parameters from a measure-zero set. Moreover, the existence of degenerate parameters can have practical consequences for nearby non-degenerate parameters, and the collective neighbourhoods of all degenerate parameters comprise a non-measure-zero subset of parameter space.
 
-:::
+</callout>

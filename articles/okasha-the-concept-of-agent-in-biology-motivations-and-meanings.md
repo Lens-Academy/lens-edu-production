@@ -91,7 +91,7 @@ The notion that organisms are, or are akin to, or can usefully be treated as, ag
 
 6.  Proponents of “basal cognition” would extend this claim to organisms that lack nervous systems, e.g., Lyon et al. ([^cite-36]).
 
-:::hide
+<hide>
 ## References ^references
 
 -   Andrews K, Monsó S (2021) Animal cognition. In: Zalta EN (ed) The Stanford encyclopedia of philosophy (spring 2021 edition). [https://plato.stanford.edu/archives/spr2021/entries/cognition-animal/](https://plato.stanford.edu/archives/spr2021/entries/cognition-animal/)
@@ -153,13 +153,13 @@ The notion that organisms are, or are akin to, or can usefully be treated as, ag
 -   Varela FJ (1981) Autonomy and autopoiesis. In: Roth G, Schwegler H (eds) Self-organizing systems: an interdisciplinary approach. Campus Verlag, Frankfurt, pp 14–24
     
 -   Walsh DM (2015) Organisms, agency, and evolution. Cambridge University Press, Cambridge
-:::
+</hide>
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 Thanks to Lenny Moss, Matteo Mossio, and Richard Watson for their comments on an earlier draft of this article.
-:::
+</hide>
 
 ## Funding ^funding
 

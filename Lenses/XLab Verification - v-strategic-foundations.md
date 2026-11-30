@@ -2,7 +2,7 @@
 id: '4f5ceb89-f774-41b3-b382-f63f044c2823'
 title: "Strategic Foundations"
 tldr: "Background in game theory and international relations: why promises between rivals need to be costly to be believed, how evidence turns into compliance judgments, and why a leader can sign in good faith and still fail to deliver. Two primers on game theory are required. For the rest, prioritize reading the pathway you are weakest on."
-summary_for_tutor: "Opening page of Strategic foundations. Preserve the source's framing. A chart shows the four reading pathways in game theory and international relations and which readings belong to each. The two game theory primers, Strategic Thinking and Game Theory (sections 1 and 6, and the inspection-game part of 8.2), follow as required pages; the other five readings are optional and reached from the additional readings page; a required page of six ungraded checks (Primer Practice, moved here from unit 1) follows them; an optional written output (actor, authority, and evidence map) closes the module. Two readings in the source's pathways need a subscription or institutional access and are listed only in the Works cited. The page has no questions."
+summary_for_tutor: "Opening page of Strategic Foundations. Preserve the source's framing. A chart shows the four reading pathways in game theory and international relations and which readings belong to each. The two game theory primers, Strategic Thinking and Game Theory (sections 1 and 6, and the inspection-game part of 8.2), follow as required pages; the other five readings are optional and reached from the additional readings page; a required page of six ungraded checks (Primer Practice, moved here from unit 1) follows them; an optional written output (actor, authority, and evidence map) closes the module. Two readings in the source's pathways need a subscription or institutional access and are listed only in the Works cited. The page has no questions."
 tags: [wip]
 reading_minutes: 3
 tutor_minutes: 0
@@ -42,7 +42,7 @@ Primer Practice, a short drill on these ideas, follows the readings while an opt
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 The seven readings in the chart are cited on their own pages, with author, year, and link.
 
 Two more readings in the source's pathways need a subscription or institutional access, which some participants have:
@@ -55,6 +55,6 @@ Wagner, R. Harrison (1988). [Economic Interdependence, Bargaining Power, and Pol
 
 XLab. "0.4 Strategic Foundations." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/strategic-foundations)
 *The source lesson this page adapts.*
-:::
+</callout>
 {>>{"author":"Elias's AI","timestamp":1788009465201}@@Proposed: drop per-lesson XLab source footer.<<}
 

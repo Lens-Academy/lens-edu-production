@@ -152,18 +152,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Is It Hopeless]]
+<card>[[../Lenses/IABIED - QA - Is It Hopeless]]</card>
 
 > Addresses the argument that trying to stop AI development is futile, serving as a direct companion to the chapter's "un-writing a fate" claim.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Daily Life Believing This]]
+<card>[[../Lenses/IABIED - QA - Daily Life Believing This]]</card>
 
 > Explores how to live and act once you believe the risk is real, connecting to the chapter's C.S. Lewis closing on living well under existential threat.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Shut Down Global AI Development]]
+<card>[[../Lenses/IABIED - QA - Shut Down Global AI Development]]</card>
 
 > Examines the practical feasibility of the shutdown argument, extending the chapter's nuclear precedent analogy to concrete questions about implementation.

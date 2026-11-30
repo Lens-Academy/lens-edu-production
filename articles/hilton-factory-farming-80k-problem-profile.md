@@ -44,7 +44,7 @@ The rough argument is:
 
 What's more, we think that this problem is [[#^work-on-factory-farming-is-highly-neglected|highly neglected]] and that there are [[#^there-are-promising-ways-of-solving-this-problem|clear ways to make progress]] — which makes factory farming a highly pressing problem overall.
 
-:::callout {title="Our overall view"}
+<callout title="Our overall view">
 **Scale:** We kill [[#^how-many-animals-are-in-farms|around 1.6 to 4.5 trillion animals a year]]. There's no consensus about how to compare this to the scale of issues that affect humans, because people disagree about the moral significance of animals. However, we believe there are [[#^to-what-extent-do-animals-deserve-our-moral-consideration|good reasons to think that the suffering of animals on farms has moral significance]]. And, just thinking about the suffering involved in the slaughter process, when [[#^using-welfare-ranges|we adjust for the best quantitative assessment we can find for how 1.6 to 4.5 trillion animals being killed per year compares to human suffering]], this amounts to the equivalent of around [[#^how-can-we-compare-the-pressingness-of-factory-farming-to-existential-risks|60 million to 800 billion humans going through that same experience]]. (Though this is a very under-researched question, so this conversion should be treated as extremely uncertain – see [[#^using-welfare-ranges|below]].)
 
 This is also just a rough proxy for the scale of the issue; before slaughter, these animals are almost always kept in [[#^how-do-we-treat-these-animals|factory farming conditions]], where we'd guess they suffer great harms. As for the future, we expect this problem to [[#^how-might-factory-farming-change-in-the-future|worsen in the short term]] but we would guess that working on it [[#^what-might-happen-to-factory-farming-in-the-very-long-run-future|doesn't have a substantial impact on the very long-term future]].
@@ -54,7 +54,7 @@ This is also just a rough proxy for the scale of the issue; before slaughter, th
 **Solvability:** This seems moderately tractable and there are [[#^there-are-promising-ways-of-solving-this-problem|some plausible ways we could make progress]].
 
 **Profile depth:** In-depth
-:::
+</callout>
 
 Table of Contents
 
@@ -251,7 +251,7 @@ Welfare concerns for snails appear to include: high stocking densities, disease,
 
 The main welfare concerns for insects (including black soldier flies, mealworms, and crickets) include: high stocking densities[^cite-78], disease and parasites[^cite-79], cannibalism[^cite-80], injury[^cite-81], handling stress (such as vibrations that may be perceived as predatory attack, or exposing light-averse insects to bright lights)[^cite-82], withdrawal of food before slaughter or from adults (in particular, black soldier fly adults are never fed)[^cite-83], live transport[^cite-84], and slaughter by roasting, baking, microwaving, freezing in air or asphyxiation — all without anaesthesia.[^cite-85]
 
-:::callout {title="Images of farmed chickens" collapse="closed"}
+<callout title="Images of farmed chickens" collapse="closed">
 _Note: These photographs were taken in the course of undercover investigations by animal activists, so there’s clearly a source of bias here. That said, we’d guess that these represent ‘normal’ farms much more than photographs produced by the industry — at the very least, they seem more consistent with the standards described above. We haven’t included photographs of individual instances of animal abuse or of slaughter itself, as we think they’re too graphic, and individual instances of abuse are unlikely to be representative._
 
 ![Chickens in a small cage](https://80000hours.org/wp-content/uploads/2024/09/cage-chickens.jpg)
@@ -265,9 +265,9 @@ Free-range broiler chickens on a US farm, from a [2017 undercover investigation 
 ![chickens hanging by leg shackles](https://80000hours.org/wp-content/uploads/2024/09/shackled-chickens.jpg)
 
 Shackled chickens prior to slaughter. Image by Animal Equality, via [The Humane League](https://thehumaneleague.org/article/how-can-we-end-greatest-animal-suffering-in-slaughterhouses)
-:::
+</callout>
 
-:::callout {title="Images of farmed pigs" collapse="closed"}
+<callout title="Images of farmed pigs" collapse="closed">
 _Note: As with the photographs of chickens above, these photographs were taken in the course of undercover investigations by animal activists, so there’s clearly a source of bias here. That said, we’d guess that these represent ‘normal’ farms much more than photographs produced by the industry — at the very least, they seem more consistent with the standards described above. We haven’t included photographs of individual instances of animal abuse or of slaughter itself, as we think they’re too graphic, and individual instances of abuse are unlikely to be representative._
 
 ![pregnant sows standing in small pens](https://80000hours.org/wp-content/uploads/2024/09/pig-gestation.jpg)
@@ -281,9 +281,9 @@ A farrowing crate in the UK, from an undercover investigation by [World Animal P
 ![dirty piglets lying on top of each other in a small pen](https://80000hours.org/wp-content/uploads/2024/09/piglets.jpg)
 
 Enclosure in the fattening area in a farm in Spain, from an undercover investigation by [Tras los Muros](https://traslosmuros.com/en/pig-factory-farm-investigation)
-:::
+</callout>
 
-:::callout {title="Images of farmed cattle" collapse="closed"}
+<callout title="Images of farmed cattle" collapse="closed">
 _Note: As with the photographs of chickens and pigs above, some of these photographs were taken in the course of undercover investigations by animal activists, so there’s clearly a source of bias here. That said, we’d guess that these represent ‘normal’ farms much more than photographs produced by the industry — at the very least, they seem more consistent with the standards described above. We haven’t included photographs of individual instances of animal abuse or of slaughter itself, as we think they’re too graphic, and individual instances of abuse are unlikely to be representative._
 
 ![Cows attached by a leash to small pens](https://80000hours.org/wp-content/uploads/2024/09/cow-tether.jpg)
@@ -301,9 +301,9 @@ Cow being stunned with a captive bolt at a slaughterhouse in Mexico, from an und
 ![baby cows standing separated in small pens](https://80000hours.org/wp-content/uploads/2024/09/veal-pens.jpg)
 
 White veal housing. Photograph by Marta Brščić, from the European Food Safety Authority [report into the welfare of calves](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7896)
-:::
+</callout>
 
-:::callout {title="Images of farmed sheep and goats" collapse="closed"}
+<callout title="Images of farmed sheep and goats" collapse="closed">
 _Note: as with the photographs of animals above, some of these photographs were taken in the course of undercover investigations by animal activists, so there’s clearly a source of bias here. We haven’t included photographs of individual instances of animal abuse or of slaughter itself, as we think they’re too graphic, and individual instances of abuse are unlikely to be representative._
 
 ![Ewes and lambs in an outdoor enclosure](https://80000hours.org/wp-content/uploads/2024/09/sheep-enclosure.png)
@@ -317,9 +317,9 @@ Goats at a dairy farm in the UK, from an [undercover investigation by Animal Jus
 ![sheep wedged into stunning restraint with electrical stunning tongs around head](https://80000hours.org/wp-content/uploads/2024/09/sheep-stun.jpg)
 
 A sheep being inappropriately stunned at a slaughterhouse in the UK, from an [undercover investigation by Animal Equality](https://www.dailymail.co.uk/femail/article-7610173/Hidden-camera-reveals-sheep-getting-stuck-conveyor-belt-dead-ones-placed-live-ones.html)
-:::
+</callout>
 
-:::callout {title="Images of farmed fish" collapse="closed"}
+<callout title="Images of farmed fish" collapse="closed">
 _Note: as with the photographs of animals above, these photographs were taken in the course of undercover investigations by animal activists, so there’s clearly a source of bias here. We haven’t included photographs of individual instances of animal abuse, as we think they’re too graphic and are unlikely to be representative._
 
 ![salmon swimming near cage wall](https://80000hours.org/wp-content/uploads/2024/09/fish.png)
@@ -329,9 +329,9 @@ Salmon swimming alongside a cage wall in the UK, from an [undercover investigati
 ![sea bass packed into a container and some struggling to escape as lid is placed over top](https://80000hours.org/wp-content/uploads/2024/09/fish-slaughter.png)
 
 Sea bass in Turkey jumping and struggling as a lid is fitted over a box containing an ice slurry. Photograph by [Havva Zorlu / We Animals Media](https://stock.weanimalsmedia.org/asset/37359/)
-:::
+</callout>
 
-:::callout {title="Images of farmed frogs and softshell turtles" collapse="closed"}
+<callout title="Images of farmed frogs and softshell turtles" collapse="closed">
 _Note: as with the photographs of animals above, some of these photographs were taken and shared by animal activists, so there’s clearly a source of bias here. That said, we’d guess that these represent ‘normal’ farms much more than photographs produced by the industry — at the very least, they seem more consistent with the standards described above. We haven’t included photographs of individual instances of animal abuse or of slaughter itself, as we think they’re too graphic, and individual instances of abuse are unlikely to be representative._
 
 ![Thousands of frogs piled on top of each other in a large enclosure](https://80000hours.org/wp-content/uploads/2024/09/frogfarm.png)
@@ -341,9 +341,9 @@ Frog farm in China, from a video by [John Oberg](https://x.com/JohnOberg/status/
 ![Tens of turtles, some on top of each other, in a cage](https://80000hours.org/wp-content/uploads/2024/09/turtle-farm.jpg)
 
 Chinese soft-shelled turtles await slaughter in Vietnam. Photograph by [Amy Jones / Moving Animals / We Animals Media](https://stock.weanimalsmedia.org/asset/?st=caba31ccf539ad949dccccb6213e7157f317a4be)
-:::
+</callout>
 
-:::callout {title="Images of farmed snails and insects" collapse="closed"}
+<callout title="Images of farmed snails and insects" collapse="closed">
 ![Net sacks full of snails overflowing crates](https://80000hours.org/wp-content/uploads/2024/09/snails.png)
 
 Live snails in sacks ready for transport, from [Touchstone Snails](https://touchstonesnailfranchise.com/)
@@ -351,7 +351,7 @@ Live snails in sacks ready for transport, from [Touchstone Snails](https://touch
 ![Trays full of adult and larvae mealworms on shelves](https://80000hours.org/wp-content/uploads/2024/09/insect-farming.png)
 
 Mealworm trays — (A) are larvae growing trays, (B) are adult reproductive trays. From [Insect mass production technologies](https://doi.org/10.1016/B978-0-12-802856-8.00006-5)
-:::
+</callout>
 
 ## To what extent do animals deserve our moral consideration? ^to-what-extent-do-animals-deserve-our-moral-consideration
 

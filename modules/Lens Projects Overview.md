@@ -42,25 +42,25 @@ Each unit is about 3 to 5 hours of work plus a 90-minute group meeting. The cour
 
 \## The path
 
-:::callout {title="Unit 1: Plan" tone="blue"}
+<callout title="Unit 1: Plan" tone="blue">
 Choose your track, agree the AI use policy, browse a gallery of potential projects, and write your proposal canvas: a problem, a specific audience, the change you expect, and a version you can make with what you already have. Meeting 1: two-minute pitches, and the group challenges your audience and your predicted change.
-:::
+</callout>
 
-:::callout {title="Unit 2: Start acting" tone="blue"}
+<callout title="Unit 2: Start acting" tone="blue">
 Test your riskiest assumption with people from your audience, build a rough first version in one sitting, and revise your proposal. Meeting 2: show your rough version, not an update about it. Review partners are paired.
-:::
+</callout>
 
-:::callout {title="Unit 3: Re-scope" tone="blue"}
+<callout title="Unit 3: Re-scope" tone="blue">
 Decide whether to continue, re-scope or switch. This is the last point at which switching is allowed. Cut what will not fit, and hand your review partner a draft a stranger can read. Meeting 3: partners read each other's drafts live.
-:::
+</callout>
 
-:::callout {title="Unit 4: Polish" tone="blue"}
+<callout title="Unit 4: Polish" tone="blue">
 Write a review of your partner's draft against your track's rubric, revise from the review you received, and finish the work. Meeting 4: the group stress-tests a review point you rejected.
-:::
+</callout>
 
-:::callout {title="Unit 5: Share" tone="blue"}
+<callout title="Unit 5: Share" tone="blue">
 Publish or share your work, check whether your prediction came true, write your project card, and practise telling the story in an interview roleplay. Meeting 5: three minutes each, then questions.
-:::
+</callout>
 
 \## How your work is read
 
@@ -136,11 +136,11 @@ options::
 
 #### Text
 content::
-:::callout {title="Sharing your data with other AI safety organisations" tone="blue"}
+<callout title="Sharing your data with other AI safety organisations" tone="blue">
 If you opt in, we may share parts of your course participation, such as your project, discussion contributions and attendance, with organisations we trust and think are making a positive contribution to the field. Those organisations sometimes email people about jobs and other opportunities that could be a good next step after this course.
 
 We will only share it if you say yes below. **It does not affect anything in this course**, and you can opt out at any time.
-:::
+</callout>
 
 #### Question: Choice
 id:: 0f52d765-7b3f-41b3-aa84-cbadec2b89e7

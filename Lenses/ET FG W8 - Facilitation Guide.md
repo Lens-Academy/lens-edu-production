@@ -31,24 +31,22 @@ These are the key takeaways from the Accelerator. Useful to have in mind for fee
 
 \### Overview of Week 8 Responsibilities
 
-#### Callout: Overview of Week 8 Responsibilities
-tone:: amber
+<callout title="Overview of Week 8 Responsibilities" tone="amber">
 
 #### Text
 content::
 - **Communication (Friday before):** Send participants a reminder to complete their presentations before the session (see template message in CD HQ)
-- **Remind Participants to submit their presentations for the central Effective Thesis Team to review** (There will be a link in the CD HQ you can share, and on Lens Academy which they will all have access to)
+- **Remind participants to submit their presentations** (research proposal summary slides) as part of their post-programme off-boarding form. They will each have been sent a personal email link to the form.
 - **Prepare and lead** the 1.5h Final Week 8 Presentation using the Weekly Facilitation Guide below
 - **During your discussion - please ask everyone to fill in their post-programme feedback form**
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 \### Facilitation Guide for Week 8
 
-#### Callout: Facilitation Guide for Week 8
-tone:: neutral
+<callout title="Facilitation Guide for Week 8" tone="neutral">
 
 #### Text
 content::
@@ -56,7 +54,7 @@ content::
 
 *If you have a larger group (>4 participants), please see [[../Lenses/ET FG Resources - Group Size Recommendations|Recommendations on Group Size]] for alternative formats.*
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -70,11 +68,9 @@ content::
 
 *This is the flow we recommend for your 1.5h session, split into parts. Tap each stage to open it. Feel free to adapt the structure to your group - if you have a larger group (>4 participants), see [[../Lenses/ET FG Resources - Group Size Recommendations|Recommendations on Group Size]] for alternative formats.*
 
-#### Callout: Part 1: Welcome & Connection
-tone:: neutral
+<callout title="Part 1: Welcome & Connection" tone="neutral">
 
-#### Callout: 1. 3m · Welcome & Group Check-In
-collapse:: closed
+<callout title="1. 3m · Welcome & Group Check-In" collapse="closed">
 
 #### Text
 content::
@@ -82,10 +78,9 @@ content::
 - Emphasize that this session is about sharing progress, celebrating learning, and receiving constructive feedback.
 - Remind participants that presentations are not about “perfect” outputs but about demonstrating thoughtful integration of frameworks and application to their idea.
 
-#### End Callout
+</callout>
 
-#### Callout: 2. 7m · 1:1 Speed Friending
-collapse:: closed
+<callout title="2. 7m · 1:1 Speed Friending" collapse="closed">
 
 #### Text
 content::
@@ -97,15 +92,13 @@ content::
 
 **If you would like to do a group activity/game instead, see the [[../Lenses/ET FG Resources - Icebreaker Speed Friending Question List|Icebreaker/ Speed Friending Question List]] for some ideas.**
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: Part 2: Participant Presentations with Live Feedback
-tone:: neutral
+<callout title="Part 2: Participant Presentations with Live Feedback" tone="neutral">
 
-#### Callout: 3. 60m · Presentations
-collapse:: closed
+<callout title="3. 60m · Presentations" collapse="closed">
 
 #### Text
 content::
@@ -121,15 +114,13 @@ content::
    - One question to take forward
    - One resource, person or organisation that could help
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: Part 3: Group Discussion & Close
-tone:: neutral
+<callout title="Part 3: Group Discussion & Close" tone="neutral">
 
-#### Callout: 4. 15m · Group Discussion and Synthesis
-collapse:: closed
+<callout title="4. 15m · Group Discussion and Synthesis" collapse="closed">
 
 #### Text
 content::
@@ -143,10 +134,9 @@ content::
 - **Next Steps:** What is one concrete action you will take in the next month to move your thesis or project forward?
 - **Community & Support:** How can this cohort or your peers continue to support you after the program ends?
 
-#### End Callout
+</callout>
 
-#### Callout: 5. 5-10m · Outro + Survey
-collapse:: closed
+<callout title="5. 5-10m · Outro + Survey" collapse="closed">
 
 #### Text
 content::
@@ -160,24 +150,21 @@ content::
 - Remind participants to stay connected as a cohort and support each other beyond the program.
 - Close with inspiration and encouragement: the end of the program is the start of their impact journey.
 
-**\[Super Important 🙂\] Ask participants to complete** [the final program survey here](https://airtable.com/appcKo5GTmHnUaBlg/pagGHPBww4E31JabV/form). We will also send this out personally.
+**\[Super Important 🙂\] Ask participants to complete their post-programme off-boarding form.** They will each have been sent a personal email link to the form.
 
-#### End Callout
+</callout>
 
-#### Callout: 6. Optional: Social
-collapse:: closed
+<callout title="6. Optional: Social" collapse="closed">
 
 #### Text
 content::
 **Optional Social:** We encourage participants to stick around after the final session to connect, celebrate their work, and enjoy some informal time together, perhaps over dinner/pizza. If you need extra support to host the social, reach out to Alex (alex@effectivethesis.org)
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: ⭐ Weekly facilitator check-in (click to open)
-tone:: purple
-collapse:: closed
+<callout title="⭐ Weekly facilitator check-in (click to open)" tone="purple" collapse="closed">
 
 #### Text
 content:: A quick check-in to fill in after your session. All questions are optional, and your answers help us improve the guides and support you better!
@@ -214,10 +201,10 @@ content:: Anything else you'd like to share?
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: ✅ Mark attendance for this week
+<callout title="✅ Mark attendance for this week">
 #### Text
 content::
 Ran this week's session? Tick who came on [Your groups](https://lensacademy.org/collab/groups). Open your group, pick this week's session and tick each participant who attended. Sessions nobody has marked yet are flagged there, so you can catch up on earlier weeks too.
-#### End Callout
+</callout>

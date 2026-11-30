@@ -94,10 +94,10 @@ While many approaches have been proposed, ranging from reward modeling to agent 
 
 ![A collage of animated clips illustrating examples of specification gaming.](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/6227571a4fecbb9610562856_Fig208.gif)
 
-:::hide
+<hide>
 **Notes**
 
 We would like to thank Hado van Hasselt and Csaba Szepesvari for their feedback on this post.
 
 Custom figures by Paulo Estriga, Aleks Polozuns, and Adam Cain.
-:::
+</hide>

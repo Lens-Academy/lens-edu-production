@@ -227,7 +227,7 @@ At the same time, some policy makers and social scholars do seem attuned to the 
 
 As we move further into our new century, it appears that the topic of eudaimonia is ever more relevant and timely. In this respect the study of what constitutes eudaimonia, and what promotes it, are among the most important agendas in contemporary behavioral science, much as it was a critical part of ancient philosophies.
 
-:::hide
+<hide>
 ## REFERENCES ^references
 
 Aristotle.: 2002, Nichomachean Ethics (S. Broadie and C. Rowe, translators and commentary) (Oxford, New York).
@@ -349,4 +349,4 @@ Williams, G.C., E.M. Cox, V. Hedberg and E.L Deci: 2000, ‘Extrinsic life goals
 Williams, G.C., Z.R. Freedman and E.L Deci: 1998, ‘Supporting autonomy to motivate glucose control in patients with diabetes’, Diabetes Care 21, pp. 1644–1651.
 
 Address for correspondence: RICHARD M. RYAN, University of Rochester, Rochester, NY 14627, USA. E-mail: ryan@psych.rochester.edu
-:::
+</hide>

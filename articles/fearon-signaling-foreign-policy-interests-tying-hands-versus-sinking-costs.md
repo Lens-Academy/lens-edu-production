@@ -406,7 +406,7 @@ which solves to yield the expression for  $m^*$ , given in proposition 2.
 
 Types with  $v_D > \hat{v}_D$  will do strictly better to send  $m^*$ , and types with  $v_D < \hat{v}_D$  gain 0 by sending  $m = 0$ . Because the latter would receive a negative expected utility for sending some  $m$  such that  $0 < m < m^*$ , they choose optimally by choosing  $m = 0$ , in accord with the equilibrium strategy given in the text.
 
-:::hide
+<hide>
 ## REFERENCES ^references
 
 - Bourne, K. 1970. *The foreign policy of Victorian England, 1830-1902*. London: Clarendon.
@@ -438,4 +438,4 @@ Types with  $v_D > \hat{v}_D$  will do strictly better to send  $m^*$ , and type
 - Snyder, G., and P. Diesing. 1977. *Conflict among nations*. Princeton, NJ: Princeton University Press.
 - Spence, A. M. 1973. Job market signaling. *Quarterly Journal of Economics* 87:355-74.
 - Taylor, A.J.P. 1961. *The origins of the second world war*. London: Hamilton.
-:::
+</hide>

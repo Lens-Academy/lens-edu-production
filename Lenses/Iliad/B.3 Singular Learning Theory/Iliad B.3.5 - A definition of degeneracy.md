@@ -49,20 +49,20 @@ By convention, if we say that the parameter–function map is simply **degenerat
 
 The following exercises explore this definition in some toy parametrisations of a simple function class (constants), displaying in the simplest possible setting some basic forms of degeneracy that will arise repeatedly throughout the tutorial.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.1 (Parametrising the space of constants).** Let $${\mathcal{X}} = \{\ast\}$$ and $${\mathcal{Y}} = {\mathbb{R}}$$, so that we have a hypothesis class of constants. Consider the scalar parameter space $${\mathcal{W}} = {\mathbb{R}}$$ and the parameter–function map that maps $$w$$ to $$f_{w} = w$$ (the output is just the parameter itself).
 
 **(a)** What is the directional derivative of the parameter–function map in direction $$v = 1$$?
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 What kind of derivative does this reduce to?
 
-:::
+</callout>
 
 **(b)** At which points in the parameter space is this parameter–function map degenerate, if any?
-::::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since $${\mathcal{W}} = {\mathbb{R}}$$ is one-dimensional, the directional derivative in direction $$v = 1$$ reduces to the ordinary derivative:
 
@@ -72,24 +72,24 @@ $$
 
 **(b)** The directional derivative is $$1 \neq 0$$ for all $$w \in {\mathcal{W}}$$. Therefore, the parameter–function map is *not degenerate* at any point.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.2 (Degeneracy from raising a parameter to a power).** Again, consider a hypothesis class of constants and the scalar parameter space $${\mathcal{W}} = {\mathbb{R}}$$. This time, define a parameter–function map that maps $$w$$ to $$f_{w} = w^{3}$$.
 
 **(a)** Show that this architecture indexes exactly the same hypothesis class as the architecture described in Exercise 2.1.
 
 **(b)** What is the directional derivative of the parameter–function map in direction $$v = 1$$?
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 What kind of derivative does this reduce to?
 
-:::
+</callout>
 
 **(c)** At which points in the parameter space is the parameter–function map degenerate, if any?
-::::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The hypothesis class of Exercise 2.1 is $${\mathcal{F}} = \{f_{w} = w : w \in {\mathbb{R}}\} = {\mathbb{R}}$$. The hypothesis class here is $${\mathcal{F}} = \{f_{w} = w^{3} : w \in {\mathbb{R}}\}$$. Since $$w \mapsto w^{3}$$ is a bijection on $${\mathbb{R}}$$, as $$w$$ ranges over $${\mathbb{R}}$$, $$w^{3}$$ takes every real value exactly once. So $${\mathcal{F}} = {\mathbb{R}}$$ in both cases.
 
@@ -101,33 +101,33 @@ $$
 
 **(c)** The directional derivative $$3w^{2} = 0$$ if and only if $$w = 0$$. So the parameter–function map is degenerate at $$w = 0$$ only. It is somewhere degenerate but not everywhere degenerate.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.3 (Degeneracy from multiplying two parameters together).** Again, consider a hypothesis class of constants. Consider this time the two-dimensional parameter space $${\mathcal{W}} = {\mathbb{R}}^{2}$$. Define a parameter–function map that maps $$w = (a, b)$$ to $$f_{w} = a \cdot b$$.
 
 **(a)** Show that this architecture indexes exactly the same hypothesis class as the architecture described in Exercise 2.1.
 
 **(b)** What is the directional derivative of the parameter–function map in direction $$v = (1, 0)$$?
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 What kind of derivative does this reduce to?
 
-:::
+</callout>
 
 **(c)** What is the directional derivative of the parameter–function map in direction $$v = (0, 1)$$?
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 What kind of derivative does this reduce to?
 
-:::
+</callout>
 
 **(d)** At which points in the parameter space is the parameter–function map degenerate *in these directions,* if any?
 
 **(e)** At which points in the parameter space is the parameter–function map degenerate, if any?
-::::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The hypothesis class is $${\mathcal{F}} = \{f_{w} = ab : (a, b) \in {\mathbb{R}}^{2}\} = {\mathbb{R}}$$, since for any target $$c \in {\mathbb{R}}$$ we can choose, e.g., $$a = c$$ and $$b = 1$$. This is the same as in Exercise 2.1.
 
@@ -158,9 +158,9 @@ This is a single linear equation in two unknowns $$(v_{1}, v_{2})$$.
 
 Therefore, the parameter–function map is degenerate *everywhere*. Note that the previous part found degeneracy only on the coordinate axes because it checked only the coordinate directions. Checking for parameter–function map degeneracy requires checking all possible directions.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.4 (Degeneracy from adding two parameters together).** Again, consider a hypothesis class of constants. Consider this time the two-dimensional parameter space $${\mathcal{W}} = {\mathbb{R}}^{2}$$. Define a parameter–function map that maps $$w = (a, b)$$ to $$f_{w} = a + b$$.
 
 **(a)** Show that this architecture indexes exactly the same hypothesis class as the architecture described in Exercise 2.1.
@@ -168,9 +168,9 @@ Therefore, the parameter–function map is degenerate *everywhere*. Note that th
 **(b)** What is the directional derivative of the parameter–function map in direction $$v = (1, -1)$$?
 
 **(c)** At which points in the parameter space is the parameter–function map degenerate, if any?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The hypothesis class is $${\mathcal{F}} = \{f_{w} = a + b : (a, b) \in {\mathbb{R}}^{2}\} = {\mathbb{R}}$$, since for any target $$c \in {\mathbb{R}}$$ we can choose, e.g., $$a = c$$ and $$b = 0$$. This is the same as in Exercise 2.1.
 
@@ -182,4 +182,4 @@ $$
 
 **(c)** The direction $$v = (1, -1)$$ gives a zero directional derivative at *every* point $$(a, b) \in {\mathcal{W}}$$. Therefore, the parameter–function map is everywhere degenerate. This reflects the fact that the map $$(a, b) \mapsto a + b$$ has a global continuous symmetry: translating along the direction $$(1, -1)$$ does not change the output.
 
-:::
+</callout>

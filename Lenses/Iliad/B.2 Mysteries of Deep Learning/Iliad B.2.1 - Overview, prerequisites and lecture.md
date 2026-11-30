@@ -6,9 +6,9 @@ summary_for_tutor: "Opening part of Iliad worksheet B.2 Mysteries of Deep Learni
 authors:
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/mysteries-of-deep-learning/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '132fcda2ba3a2d81fbf5c901e6b3b47b94d02bab'
 upstream_key: "mysteries-of-deep-learning#prerequisites"
-upstream_fingerprint: "uUNIbS7kn2L9/480/1/09kF0DnR0IPd0T4Z0TYD0grY0uk71AsK1Ylm1bL51fyn1vsd2E0G2IaZ2L7f2NoF2Zz52skn35EO3Ni43PeW40Q840fx4Fpu4Mc24b8L4u4F574t57Eo5Cgd5Mt85dpl"
+upstream_fingerprint: "uUNIbS7kn2L9/541/1/09kF0DnR0IPd0T4Z0TYD0grY0uk71AsK1Ylm1bL51fyn1vsd2E0G2IaZ2L7f2NoF2OWl2Zz52skn35EO3Ni43PeW40Q840fx4Fpu4Mc24b8L4u4F574t57Eo5Cgd5Mt8"
 synced_from:
   source: "iliad"
   url: "https://iliad-intensive.org/learning/mysteries-of-deep-learning/#prerequisites"
@@ -22,7 +22,7 @@ content::
 * Basic understanding of deep learning, sufficient to read non-specialist ML papers
 * Knowledge of mechanistic interpretability (Day C.2) is very helpful motivation but not logically necessary
 
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 * Students can explain and distinguish the three classical mysteries of why deep learning performs well: approximation, generalization, and optimization.
 * Students understand why each of the three classical mysteries implicitly requires leveraging structure in reality: learning is not tractable for arbitrary tasks, so deep learning must be using non-generic properties of real-world tasks to succeed.
@@ -31,7 +31,13 @@ content::
 * Students understand the "program synthesis" hypothesis as one proposed framework connecting deep learning to Solomonoff induction, and can evaluate its strengths and limitations
 * Students can articulate why solving these mysteries matters for AI safety: understanding the basic mechanisms by which deep learning works is necessary for any *systematic* (generalizing OOD) alignment interventions or measurements to even be possible
 
-:::
+</callout>
+
+<callout title="More material for this day" tone="blue">
+
+Charles Renshaw-Whitman taught this day in the October 2026 run and compiled his own readings and exercises for it: four notebooks covering statistical learning theory, why LLMs became the dominant paradigm, deep learning as program synthesis, and a tour of surprising observations, plus four interactive figures. See [Mysteries of Deep Learning, October 2026](https://charlesr-w.github.io/crw-iliad-intensive-oct-2026/).
+
+</callout>
 
 \## Fast-track
 
@@ -47,15 +53,15 @@ The content is already attempting to compress a somewhat disjointed research fie
 
 \### Lecture
 
-[Slides.](https://drive.google.com/drive/folders/1SV-VYOSTzEGcRxw5GuDBCLbwQWj3k0Ym)
+[Slides.](https://drive.google.com/file/d/1ZEkjSSQ6MzrrW3ULLjvbNrQgzkZUgZ0S/view)
 
 *Discussion questions:*
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 From an AI safety perspective, why is it worth trying to scientifically figure out how deep learning works? Why would we need scientific understanding for safety if such understanding seems to have been unnecessary for capabilities?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
@@ -67,11 +73,11 @@ Answer: many answers are acceptable here. A few points one might mention:
 
 ::: %%
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 What distinguishes the three classical mysteries discussed in the talk from each other? Which ones depend on the training procedure?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 

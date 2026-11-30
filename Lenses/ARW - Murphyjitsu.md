@@ -59,7 +59,7 @@ content::
 
 Here is your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You have not written your bugs list yet. You can go back to the bugs list page, or use any plan you are about to start."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You have not written your bugs list yet. You can go back to the bugs list page, or use any plan you are about to start.</answer>
 
 Pick one bug that you already have a plan for, or that you are about to make a plan for. A small one is best for a first try: a habit you want to start, an email you keep meaning to send, a project step this month. If nothing on your list fits, use any real plan you care about.
 
@@ -101,12 +101,10 @@ id:: 604e32b4-c25e-46db-9cee-9e6df38d7b88
 content:: Name one moment in the next few days where a five-second Murphyjitsu could help you. What would you ask yourself?
 feedback-instructions:: The learner has learned Murphyjitsu and read the handbook's five-second version (agreeing to meet a friend, quickly imagining it going wrong, and asking for their phone number). They named a moment in the next few days where a quick version could help. Ungraded. Reply in under 60 words, one reply. If the moment is specific (a situation they can recognise when it comes), confirm in one sentence. If it is general ("whenever I plan something"), ask which actual moment this week they mean. No praise.
 
-#### Callout: The post's further resources
-collapse:: closed
-tone:: neutral
+<callout title="The post's further resources" collapse="closed" tone="neutral">
 
 #### Article
 source:: [[../articles/cfar-duncan-murphyjitsu-an-inner-simulator-algorithm]]
 from:: ## **Inner Simulator—Further Resources**
 
-#### End Callout
+</callout>

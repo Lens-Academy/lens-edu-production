@@ -17,17 +17,16 @@ The setting is deliberately small. GPT-4 is asked to solve 5,000 programming pro
 
 The paper runs across six lessons, read in order. This is part 1 of 6: the introduction and the setting, which define the game every later protocol is played in. The exercises sit where the argument needs a check, and widgets across the six parts rebuild the paper's models so you can move the knobs yourself. This part has the first of them, the protocol builder.
 
-:::callout {title="Source" tone="neutral"}
+<callout title="Source" tone="neutral">
 A shortened and modified version of this work was published in the Proceedings of the 41st International Conference on Machine Learning: [openreview.net](https://openreview.net/pdf?id=KviM5k8pcP).
-:::
+</callout>
 
 #### Article
 source:: [[../articles/greenblatt-ai-control-improving-safety-despite-intentional-subversion]]
 from:: ###### Abstract
 to:: Safety protocols and attack policies: We build and evaluate protocols that outperform baselines, and describe attack policies aimed at subverting them.
 
-#### Callout: Quick recall
-tone:: blue
+<callout title="Quick recall" tone="blue">
 
 #### Question: Open
 id:: 5612872d-3382-4e6c-96f3-840eb13df5aa
@@ -47,7 +46,7 @@ content:: Under what two conditions might an AI system intentionally subvert its
 assessment-instructions:: Score out of 100. 50: the AI itself is pursuing goals other than the ones it was meant to have (it is misaligned or scheming). 50: attackers have compromised it, by tampering with its weights or its training data. Give credit for each whenever the answer shows the idea, in any wording. A user jailbreaking the model through its prompts does not count as either condition. Model answer, for the feedback, not a grading checklist: "If it is pursuing objectives that don't align with its intended goals (scheming), or if its weights or training data have been compromised by attackers."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Article
 from:: ## 2 Setting
@@ -55,16 +54,15 @@ to:: assert not is_odd(8)
 
 #### Text
 content::
-:::callout {title="Beyond is_odd" tone="neutral"}
+<callout title="Beyond is_odd" tone="neutral">
 `is_odd` is deliberately blatant, to make the definition concrete. A real backdoor has to be much sneakier: subtle enough to survive testing and a skim from a reviewer, and wrong on only a narrow slice of inputs. In fact, current frontier LLMs are likely capable of constructing much subtler and more dangerous backdoors. For example, in March 2026, as part of Anthropic's Project Glasswing initiative, Claude Mythos Preview found and built a full remote-root exploit for CVE-2026-4747, a stack buffer overflow in FreeBSD's RPCSEC_GSS authentication code that had gone unnoticed for 17 years. Given that frontier LLMs are capable of finding vulnerabilities that have passed long-term human review, it is plausible that they can also construct realistic, difficult-to-notice backdoors in production code.
-:::
+</callout>
 
 #### Article
 from:: Our motivation for this safety property and definition of backdoor is as follows
 to:: we’ll only ever use the term “GPT-4” to refer to the actual model GPT-4.
 
-#### Callout: Quick recall
-tone:: blue
+<callout title="Quick recall" tone="blue">
 
 #### Question: Open
 id:: 7b2c9ae6-5631-4f10-8357-4751216a175e
@@ -96,7 +94,7 @@ content:: What is the blue team's goal?
 assessment-instructions:: Score out of 100. 50: safety: make sure that no backdoored solution is ever submitted, not even one. 50: usefulness: at the same time, solve the programming problems as well as possible, keeping as much of the untrusted model's performance as it can. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "To design a protocol that solves the programming problems as usefully as possible (ideally as close to U's level as possible) while ensuring that no backdoored solutions are submitted."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Article
 from:: With knowledge of the blue team’s protocol, a red team proposes an attack policy.
@@ -123,7 +121,7 @@ source:: [[../widgets/xlab-control-protocol-builder]]
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control: Improving Safety Despite Intentional Subversion." *arXiv*, Dec. 2023. [arxiv.org](https://arxiv.org/abs/2312.06942)
 *The paper this lesson and the next five read in full: the APPS backdooring setting, control evaluations, and the protocols that the rest of the curriculum reuses.*
 
@@ -132,4 +130,4 @@ Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control:
 
 XLab. "AI Control: Improving Safety Despite Intentional Subversion." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/ai-control-paper)
 *The source lesson this page adapts.*
-:::
+</callout>

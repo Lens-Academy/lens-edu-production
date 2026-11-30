@@ -323,7 +323,7 @@ The code for this work is publicly available at:
 
 [https://github.com/HaningZS/moose-ifs.git](https://github.com/HaningZS/moose-ifs.git)
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Details of the Silent-Failure Simulations ^details-of-the-silent-failure
 
 Figure 1 uses a diffusion problem on a perforated rectangular domain 
@@ -1197,9 +1197,9 @@ Sub-dimensional IFS profiles for standard non-registry and registry variants. Re
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/song-your-simulation-runs-but-solves-the-wrong-physics-pde-grounded-intent-verification-for-llm-generated-multiphysics-simulation-code-fig12-070ec8d5.png)
 
 Residual-error view for PDE-grounded methods. Bars compare Direct error, extracted-contract error, and final-code error, separating the PDE-comprehension bottleneck from the final synthesized-code fidelity.
-:::
+</callout>
 
-:::hide
+<hide>
 ## References ^references
 
 -   Martin Sandve Alnæs. Ufl: a finite element form language. In _Automated solution of differential equations by the finite element method: the FEniCS Book_, pages 303–338. Springer, 2012.
@@ -1257,4 +1257,4 @@ Residual-error view for PDE-grounded methods. Bars compare Direct error, extract
 -   Gerhard Schellhorn, Stefan Bodenmüller, and Wolfgang Reif. Vericode: Correct translation of abstract specifications to c code. In _International Conference on Integrated Formal Methods_, pages 53–74. Springer, 2024.
     
 -   Tianyi Zhang, Shidong Pan, Zejun Zhang, Zhenchang Xing, and Xiaoyu Sun. Deployability-centric infrastructure-as-code generation: Fail, learn, refine, and succeed through llm-empowered devops simulation. _arXiv preprint arXiv:2506.05623_, 2025.
-:::
+</hide>

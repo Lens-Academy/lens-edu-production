@@ -40,7 +40,7 @@ from:: # Rogue internal deployments via external APIs
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Roger, Fabien, and Buck Shlegeris. "Rogue internal deployments via external APIs." *LessWrong*, 15 Oct. 2025. [lesswrong.com](https://www.lesswrong.com/posts/fqRmcuspZuYBNiQuQ/rogue-internal-deployments-via-external-apis)
 *The reading for this lesson: the threat, the cross-company variant, and the mitigations the post does and does not expect to work.*
 
@@ -52,4 +52,4 @@ Greenblatt, Ryan. "Prioritizing threats for AI control." *Redwood Research blog*
 
 XLab. "Rogue internal deployments via external APIs." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/rogue-internal-deployments-via-external-apis)
 *The source lesson this page adapts.*
-:::
+</callout>

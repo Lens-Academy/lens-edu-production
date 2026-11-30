@@ -21,7 +21,7 @@ content::
 
 It is useful to know the basics of reinforcement learning, reinforcement learning from human feedback (RLHF), and AI alignment, as taught in other modules of this course.
 
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 - learn the place of reward learning in the AI alignment landscape;
 - can reason about the (speculative) assumptions that motivate this research area as a whole;
@@ -29,7 +29,7 @@ It is useful to know the basics of reinforcement learning, reinforcement learnin
 - can reason about situations where such conditions do not hold, like underspecification and misspecification, and efforts to account for, or correct, such issues;
 - and understand how reward learning can be embedded into the framework of assistance games, which can be regarded as one conceptualization of the entire alignment problem.
 
-:::
+</callout>
 
 %% Facilitator logistics (hidden from learners):
 \## Roadmap for the day (as taught in the April 2026 Iliad Intensive)

@@ -659,7 +659,7 @@ Table 4: An overview of observable data attributes.
 | Workload hyperparameters | _Workload classification, compute accounting, detailed workload verification._ | Yes. Can potentially be made privacy-preserving using confidential computing techniques. | Possible to collect with customer consent. | Unclear (highly dependent on implementation). |
 | Training dataset | _Workload classification, compute accounting, detailed workload verification._ | Yes. Can potentially be made privacy-preserving using confidential computing techniques. | Possible to collect with customer consent. | Unclear (highly dependent on implementation). |
 
-:::hide
+<hide>
 ## References
 
 -   Aarne et al. (2024) Aarne, O., Fist, T., and Withers, C. Secure, Governable Chips. Technical report, Center for a New American Security, January 2024. URL [https://www.cnas.org/publications/reports/secure-governable-chips](https://www.cnas.org/publications/reports/secure-governable-chips).
@@ -835,7 +835,7 @@ Table 4: An overview of observable data attributes.
 -   Wikipedia contributors (2023) Wikipedia contributors. Hardware performance counter, August 2023. URL [https://en.wikipedia.org/w/index.php?title=Hardware\_performance\_counter&oldid=1169157291](https://en.wikipedia.org/w/index.php?title=Hardware_performance_counter&oldid=1169157291).
 -   Williams et al. (2008) Williams, S., Waterman, A., and Patterson, D. Roofline: An Insightful Visual Performance Model for Floating-Point Programs and Multicore Architectures, October 2008. URL [https://people.eecs.berkeley.edu/˜kubitron/cs252/handouts/papers/RooflineVyNoYellow.pdf](https://people.eecs.berkeley.edu/~kubitron/cs252/handouts/papers/RooflineVyNoYellow.pdf).
 
-:::
+</hide>
 
 [^note-1]: Focusing on essential data that informs without compromising privacy and confidentiality.
 [^note-2]: For a discussion of compute as a governance node, see Sastry et al. 2024.

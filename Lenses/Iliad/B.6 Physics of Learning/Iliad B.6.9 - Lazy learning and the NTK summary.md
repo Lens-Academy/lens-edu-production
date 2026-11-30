@@ -35,7 +35,7 @@ $$
 
 Each feature is learned at a characteristic timescale $$t_{\mu} \approx 1/(\eta\, s_{\mu}^{2})$$ .
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.3 (Lazy predictions on test points).** Derive that on an arbitrary test point $$x$$, not necessarily part of the training data,
 
 $$
@@ -43,9 +43,9 @@ f_{\theta(t)}(x) = f_{\theta_0}(x) - \Theta(x,x^{\mu}) \Theta^{-1}_{\mu\nu}(1\!\
 $$
 
 where $$\Theta(x,x^{\mu}) = \nabla_{\theta} f(x)\cdot \nabla_{\theta} f(x^{\mu})$$ is the NTK for a test-train pair (which remains constant during training, just like the train-train NTK $$\Theta^{\mu\nu}$$).
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 In the linearized regime, $$f_{\theta(t)}(x) = f_{\theta_0}(x) + \nabla_{\theta} f(x)\cdot(\theta(t)-\theta_{0})$$ with all gradients at $$\theta_{0}$$. The parameter motion integrates the flow: $$\dot\theta = -\eta \sum_{\mu} \nabla_{\theta} f^{\mu}\, \Delta^{\mu}(t)$$ with $$\Delta(t) = e^{-\eta t \Theta}\Delta(0)$$ from (4.34), so
 
@@ -55,7 +55,7 @@ $$
 
 Contracting with $$\nabla_{\theta} f(x)$$ and recognizing $$\Theta(x,x^{\mu}) = \nabla_{\theta} f(x)\cdot\nabla_{\theta} f(x^{\mu})$$ yields (4.36). (The test–train kernel is constant during training for the same reason the train–train one is: it is built from the frozen gradients at $$\theta_{0}$$.)
 
-:::
+</callout>
 
 From Exercise 4.3, we see that at the end of training $$t\to\infty$$ the network obeys
 
@@ -89,7 +89,7 @@ All this breaks down if
 
 Both $$L$$ and $$n$$ large are interesting cases for modern neural networks!
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.4 (★) (Numerics: the lazy network (lab)).** This lab, and its continuation in Exercise 5.3, trains one small network in both the fan-in and the mean-field normalization and tests the claims of Sections 4 and 5 numerically. The setup runs in seconds, in about sixty lines of NumPy; reproduce it, then modify it.
 
 *The starter model.* Inputs are one-dimensional: $$n=30$$ equispaced training points $$x^{\mu}\in[-2,2]$$, with targets from a two-neuron teacher, $$y(x) = 2\tanh(3x) - \frac{3}{2}\tanh(x)$$. The student is a one-hidden-layer $$\tanh$$ network
@@ -113,9 +113,9 @@ $$
 **(d)** *Mode by mode.* Diagonalize $$\Theta_{0}$$ and plot $$|(U^{T}\Delta)_{k}(t)|$$ on a semilog axis for a few $$k$$: straight lines with slopes $$-\eta s_{k}^{2}$$, the features being learned at $$t_{k} = 1/(\eta s_{k}^{2})$$, largest eigenvalue first, as in (4.35). Compare with the Bayesian version, Exercise 4.5(b).
 
 **(e)** *Prediction.* Compare the trained function on fresh test points with the frozen-kernel prediction (4.36).
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Reference results for the setup as specified (single seeds; small-$$N$$ numbers fluctuate).
 
@@ -129,4 +129,4 @@ Reference results for the setup as specified (single seeds; small-$$N$$ numbers 
 
 **(e)** At $$N=300$$ the trained function on test points agrees with (4.36) to within a few percent; the agreement degrades as $$N$$ shrinks, which is feature learning beginning to stir. The continuation is Exercise 5.3.
 
-:::
+</callout>

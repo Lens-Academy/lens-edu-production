@@ -61,12 +61,12 @@ This is what we think implementing the deal would look like in 2029 in our scena
 
 We recommend focusing pre-deal effort on sprinting towards a minimal verification package that can be used to securely retrofit 99% of the world's AI compute to be verified as inference-only, and for at least 99% of the world's AI compute to be known-to-exist (at least to intelligence agencies) with low uncertainty, so that it can’t be hidden from a future compute declaration (and therefore verification regime) with plausible deniability.[^note-verification-plan-9]
 
-:::callout {title="Why do we recommend this?" tone="neutral" collapse="closed"}
+<callout title="Why do we recommend this?" tone="neutral" collapse="closed">
 
 If the year is 2029, and there is no verification progress relative to today, our best guess is that frontier AI services would need to mostly (e.g., 90%) stay offline for 6-12 months in the wake of a deal if both sides wanted to be highly confident there wasn’t fast frontier AI development continuing. If there were a minimum-viable inference-only retrofitting solution prepared, the equivalent period would be more like 2-5 months. The difference between these in terms of economic impact might be in the trillions of dollars by 2029. Of course, it would be even better if there was a more general verification solution ready, that could e.g., also allow approved training and experiments to continue, but we think this is likely to be harder, and only provide a marginal gain on top of an inference-only solution, because most of the economic upside can be retained by only keeping inference online (since training and experiments will be intentionally limited under a slowdown deal anyway, especially at first while negotiations on how to proceed with AI development are negotiated).
 
 Even with such a verification solution ready, the maximum verification coverage of a deal is still bounded by the percentage of the world's compute that can be brought under the deal. If the US, China, or any other actor has plausible deniability on how much compute they have, they can use that plausible deniability to hide compute from the deal, and use it as unverified compute in a covert project. But if the total unknown compute is under 1% of world compute, we think any such covert effort is likely to be inconsequential: our [covert project supplement](https://ai-2040.com/supplements/covert-ai-projects#section-6-overall-risk-estimate) models this directly, and estimates roughly a 13% chance that a competently-pursued covert project reaches deal-undermining AI before detection or handoff, under our recommended scaling strategy. These estimates apply to the start of the deal: as the deal goes on, the uncertainty should narrow and the plausible covert stock should shrink, as tracing and audits converge, detection efforts accumulate (see the [detection estimates](https://ai-2040.com/supplements/covert-ai-projects#section-3-detecting-covert-ai-infrastructure) in the covert project supplement), and more compute is brought under verification. Of course, the lower the unknown compute is, the better but we think around 1% of world compute is likely to be an achievable target and sufficient for a stable deal.
-:::
+</callout>
 
 **Top priority recommendations:**
 
@@ -83,7 +83,7 @@ Even with such a verification solution ready, the maximum verification coverage 
 
 To set up a stable deal, we recommend immediately carrying out a mutual compute declaration and supply chain records audit to maximize the amount of compute that is brought under the deal. Then implementing the best available inference-only verification solution to this compute to enforce a brief pause on training and experiments. In parallel, we recommend a sprint to set up a verification regime for resumed training and experiments.
 
-:::callout {title="Why do we recommend this?" tone="neutral" collapse="closed"}
+<callout title="Why do we recommend this?" tone="neutral" collapse="closed">
 
 Given that unknown compute can’t be brought under the verification of a deal, the first priority should be to minimize the amount of compute that is unknown. The urgent action needed for this is to immediately carry out a declaration of existing compute and compute currently in transit or production. Both the US and China should then be able to carry out an audit and inspection of each other’s declaration, and compare it against their private intelligence efforts (to the extent they properly prepared this) to resolve their uncertainties over how much compute each other have.
 
@@ -92,7 +92,7 @@ Around 85% of global compute should be owned by US or Chinese entities, so aimin
 Following this declaration, we recommend a brief AI R&D pause (i.e., new training runs and experiments), with existing compute being converted to inference-only. As explained above, we think this achieves the goal of a deal (slowdown in AI progress) while keeping most of the economic upside (AI services and products keep running), while also being relatively easier to verify. Whatever the best inference-only verification solution that is ready should be used. We currently recommend aiming for a network-tap and recomputation based approach, but more R&D is needed to figure out if another approach will be better. It’s also possible that only an inferior solution will be ready, but still sufficient to be used in the initial setup of a deal until something better is ready.
 
 Finally, we recommend setting up the verification regime for resuming training and experiments as a separate effort that happens after the deal begins because we think there are important properties of R&D verification to decide on once the deal is setup, and also extremely high security requirements needed for the R&D verification to enable a stable deal going forward. In particular, there is a decision to make about what level of transparency to aim for (we recommend a ‘Total Research Transparency’ regime, but more on the possibilities to decide between in our [transparency supplement](https://ai-2040.com/supplements/transparency-plan)), and in any case there are high security requirements, so we believe that the verified datacenters will need to be built from scratch. If new construction is deemed to take unacceptably long, or there is a sufficiently secure retrofitting solution for R&D verification, then there could be an interim period where pre-existing datacenters are used for R&D. That being said, we think after around 2 years, when verification and security requirements are elevated, and something like 90% of the world’s compute will be new post-deal compute anyway, we recommend more strongly having new, post-deal, highly secure datacenters.
-:::
+</callout>
 
 **Top priority recommendations:**
 
@@ -109,23 +109,23 @@ Finally, we recommend setting up the verification regime for resuming training a
     -   We recommend a specific regime we call Total Research Transparency in the Plan A scenario, but as explained in our [transparency supplement](https://ai-2040.com/supplements/transparency-plan), there are conditions under which a different approach may be better. Regardless of the regime, there should be some combination of highly secure R&D clusters and highly secure post-deal inference clusters built, because across most transparency regimes we imagine at least AI model weights and verification correctness requiring [SL5](https://www.rand.org/pubs/research_reports/RRA2849-1.html) (robust to nation state actors) level security. Because of this we think these clusters should be built from scratch.
         
 
-:::callout {title="What AI R&D agreements should actually be verified?" tone="neutral" collapse="closed"}
+<callout title="What AI R&D agreements should actually be verified?" tone="neutral" collapse="closed">
 
 The primary purpose of the deal is to create the conditions that can allow for slowing down AI development in order to increase safety, by paying safety taxes in safety resource allocation (e.g., doing alignment research instead of capabilities research) or development directions (e.g., agreeing to not pursue a certain research direction or use a certain efficient algorithm that might be less safe). Overall, we refer to this safety focused slow down on AI research as ‘AI research titration’. The method of AI research titration may be crude at first (e.g., harsh experiment compute caps) and become more sophisticated over time (e.g., case by case decisions informed by scientific understanding of capabilities externalities).
 
 We additionally think that a deal may have to deal with potentially destabilizing levels of hardware research, and hardware production levels. In the Plan A scenario we recommend hardware research titration and a cap & trade policy on robots and compute production to deal with the risks from these sources. All of this is explored in more detail in the [Plan A verification story](https://ai-2040.com/supplements/verification-plan#verifying-the-deal-in-our-plan-a-scenario).
-:::
+</callout>
 
 ## Phase 3. Improve Robustness
 
 Once a deal has been set up, we expect many improvements to its robustness will be possible. We recommend investing heavily in hardware security; improving the verification regime; pursuing favorable trade-offs in hardware design that favor deal robustness (e.g., by making verification easier, improving various security properties, differentially favoring the actors in the deal over covert projects, etc.); and reducing incentives to pull out of the deal (e.g., through mutually assured compute destruction, and balancing deal dissolution outcomes between actors).
 
-:::callout {title="Why do we recommend this?" tone="neutral" collapse="closed"}
+<callout title="Why do we recommend this?" tone="neutral" collapse="closed">
 
 We expect there to be many achievable improvements to the robustness of the deal. Given that the deal breaking down is one of the biggest threats to Plan A succeeding, as explored in our [deal decline supplement](https://ai-2040.com/supplements/deal-decline), reducing the incentive to pull out of the deal is a core part of improving the deal’s stability. Covertly defecting from the deal is another core threat to the deal (as explored in our [covert project supplement](https://ai-2040.com/supplements/covert-ai-projects)), so another core part of improving the deal’s robustness is making the verification regime better, both on the level of assurance of known compute and reducing the amount of unknown compute; improving various other security properties, like model weights security; and more generally making it harder for potential defecting actors to make or steal progress.
-:::
+</callout>
 
-:::callout {title="Concrete ideas for deal robustness" tone="neutral" collapse="closed"}
+<callout title="Concrete ideas for deal robustness" tone="neutral" collapse="closed">
 
 **Deal dissolution contingencies and incentive shaping.**
 
@@ -180,7 +180,7 @@ One of the core recommendations we make in Plan A is that to the extent capabili
 **Hardware-software co-design.**
 
 If it proves technically possible, transition to new AI algorithms that run poorly on pre-deal compute but well on newly designed and manufactured post-deal compute. For instance, introduce new model architectures and number formats different from those for which pre-deal compute was optimized. This way, covert projects cannot easily steal algorithms from the Consortium and run them on mostly pre-deal dark compute.
-:::
+</callout>
 
 ## Verifying the deal in our Plan A scenario
 
@@ -196,7 +196,7 @@ The intelligence agencies in the US begin internally keeping tabs on AI compute 
 
 The US executive branch starts expressing interest in deal optionality and verification measures that could enable this. After a series of [RFIs](https://en.wikipedia.org/wiki/Request_for_information) they choose to focus efforts on a network-tap and recomputation centered approach for an inference-only retrofitting solution. The prospect of installing devices in each other’s datacenters raises initial alarm bells but it's a tractable security problem to work on. Ultimately due to the sheer simplicity of some of the possible network tap designs (essentially a piece of glass splitting optical signals), and parallel investment into various physical security agendas, it becomes a palpable possibility that these taps might actually be worth producing en-masse in case they were to be needed. Unilaterally trusted recomputation servers (that the network taps redirect traffic to and are responsible for actually performing the verification) are more complicated and thus harder to trust by default, but there are large investments made here. The R&D programs are purposely transparent and open sourced to build trust. China also sees the incentive to develop and build their own symmetrical solution in a similarly transparent way. In the latter half of the year, they agree to mutual information sharing about important verification-relevant information which is otherwise not sensitive, especially about each other’s networking and computing paradigms, which is necessary in order to build compatible network taps and recomputation servers.[^note-verification-plan-13] Several pilots from different sources of funding and different places around the world are carried out over the course of the year, improvements to the designs are iterated on, and preparations are made to increase production scales. Ultimately the US and China end up opting for network tap solutions with extremely simple optical splitting designs that have minimal room for any vulnerabilities, rather than some of the more ambitious designs that we propose in the box below, or different [cryptographic based-approaches](https://pearlresearch.ai/), which are more uncertain, but if they work (at sufficiently low cost) they might be even better and easier to trust.
 
-:::callout {title="Concrete inference-only retrofitting proposal." tone="neutral" collapse="open"}
+<callout title="Concrete inference-only retrofitting proposal." tone="neutral" collapse="open">
 
 Our current best guess is that the US and China should aim for an inference-only solution that uses network taps and a recomputation server. It appears to us to capture the vast majority of the upside in enabling an initial slowdown deal to be highly verified and low economic cost, while being achievable and easy to build. We are less confident in the second part of this, which is why we more confidently recommend RFIs and iteration starting as soon as possible on piloting and iterating on approaches.
 
@@ -238,11 +238,11 @@ A rough sketch for what these secure network gateways might look like. There are
 These could be used in place of the network taps in a similar setup as before.
 
 ![](https://ai-2040.com/verification-plan/image1.png)
-:::
+</callout>
 
 On top of this key effort to build the network-tap and recomputation centered approach, there is also significant funding (order of $100M) mobilized into R&D for other approaches, including software-only and cryptography-centric (e.g., [ZKPs](https://en.wikipedia.org/wiki/Zero-knowledge_proof)) approaches, and a similar pool for physical security R&D (order of $100M) that supplements the inference-only retrofitting solution.
 
-:::callout {title="Other promising verification directions." tone="neutral" collapse="closed"}
+<callout title="Other promising verification directions." tone="neutral" collapse="closed">
 
 Instead of the partial recomputation approach we sketched out, it might be possible to verify inference-only in other ways, e.g.:
 
@@ -257,7 +257,7 @@ Instead of the partial recomputation approach we sketched out, it might be possi
 3.  Crude hardware modifications.
     
     -   Removing major scale out interconnect and e.g., installing some simple sensors and other physical security mechanisms might also suffice for verifying inference-only for an initial phase of a deal (e.g., 1 year) until higher assurance measures are ready for larger amounts of compute and higher stakes workloads.
-:::
+</callout>
         
 
 ### 2028: Chip tracking is mature
@@ -284,7 +284,7 @@ More detail on the suggested interventions by cluster size bucket below:
 
 The chip declaration also involves keeping extremely close tabs on all new compute production, and any chips above certain performance metrics of AI-relevance need to either be directed to known locations to be included under the verification measures. While lower powered consumer compute production can likely remain unrestricted.
 
-:::callout {title="Chip flow restrictions." tone="neutral" collapse="closed"}
+<callout title="Chip flow restrictions." tone="neutral" collapse="closed">
 
 The US and China need to minimize the plausible flow of future compute production to illegal projects. This means they need to monitor its manufacturing and guard its transportation. Luckily AI compute manufacturing is highly centralized in few facilities around the world, and this should continue to be the case through 2029. We think it is highly tractable for them to successfully account for 100% of the new AI compute production (along with critical components like high performance AI memory and networking); our [covert project supplement](https://ai-2040.com/supplements/covert-ai-projects#section-2-preventing-covert-compute-procurement) estimates diversion from post-deal production can be kept to approximately zero, with very high confidence that the total is under 100K H100e. We recommend having companies be allowed to direct new compute they purchase to one of two places.
 
@@ -296,7 +296,7 @@ The US and China need to minimize the plausible flow of future compute productio
 ![[../widgets/ai-2040-chip-flow]]
 
 At first, we propose that any chip with low enough interconnect, compute, memory and bandwidth can be produced unrestricted. Then by 2032, we tentatively propose a cap, with a slight alleviation of the compute threshold (to give room for more consumer applications that might require higher edge compute) and a tightening of the interconnect threshold (to hopefully lower their potential usefulness in a covert project if diverted). More on this in the [2032 section](https://ai-2040.com/supplements/verification-plan#2032-cap-and-trade-for-robots-and-compute).
-:::
+</callout>
 
 ### Feb 2029: Inference-only retrofit begins
 
@@ -322,7 +322,7 @@ Starting in April and through the rest of 2029, most of the richest 20 countries
 
 As part of the transparency regime, the plan is to do broad public deployment of approved frontier models, but under SL5 model weights security achieved through SL5 output verification and distillation mitigations. The plan is to offer a mixture of [Zero Data Retention](https://code.claude.com/docs/en/zero-data-retention) (ZDR) inference for consumers, and transparent inference for higher-risk deployments. More on this in our [transparency supplement](https://ai-2040.com/supplements/transparency-plan). We think these clusters probably need to be built from scratch to reach SL5 model weights security and verification integrity.
 
-:::callout {title="Zero Data Retention (ZDR) inference" tone="neutral" collapse="closed"}
+<callout title="Zero Data Retention (ZDR) inference" tone="neutral" collapse="closed">
 
 In order to balance the benefits of ZDR (AI users having strong privacy guarantees) with the risks (AI being used for existentially dangerous applications), we propose 3 tiers of privacy offerings for inference during the deal:
 
@@ -341,7 +341,7 @@ In order to balance the benefits of ZDR (AI users having strong privacy guarante
     - Mitigations: normal classifier, refusals, unlearning etc. mitigations, and compression / distillation mitigations.
     - Finetuning API: yes
     - Inference-fleet cap (global): 100B H100e
-:::
+</callout>
 
 ### August - September 2029: Inference-only ready on 95% of world compute
 
@@ -351,7 +351,7 @@ With several of the largest compute owners joining the deal over the summer, 95%
 
 In both Canada and Mongolia, mutually constructed datacenters come online at around 1GW in Canada and 2GW scale in Mongolia by September (around 2% of world compute) scaling to around 15% of global compute by the end of the year. Companies are allowed to start hosting compute in these clusters and bid over space as it comes online. Initially, only very small experiments get approved and there is red teaming and iteration on the verification and security measures to test and improve their efficacy.
 
-:::callout {title="An overview of possible verification approaches." tone="neutral" collapse="closed"}
+<callout title="An overview of possible verification approaches." tone="neutral" collapse="closed">
 
 Existing work on AI verification ([Baker et. al.](https://arxiv.org/abs/2507.15916), [Scher et. al.](https://arxiv.org/abs/2506.15867), [Harack et. al.](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/), [Cankaya et. al.](https://aigi.ox.ac.uk/wp-content/uploads/2026/04/Fingerprinting_All_AI_Cluster_IO.pdf)) introduces many concepts and proposals that could be leveraged or developed to perform R&D verification.
 
@@ -380,9 +380,9 @@ Five key verification metrics we care about include:
     
 
 What verification solution to choose will likely have complex tradeoffs between these metrics. Our current best guess is to primarily rely on on-path information collection (i.e., network taps) and then partial recomputation as the verification algorithm, since it seems most likely to be robustly scalable to extremely high coverage and confidence.
-:::
+</callout>
 
-:::callout {title="Key ingredients to any verification approach that we will assume are pursued." tone="neutral" collapse="closed"}
+<callout title="Key ingredients to any verification approach that we will assume are pursued." tone="neutral" collapse="closed">
 
 Drawing on previous AI verification work ([Baker et. al.](https://arxiv.org/abs/2507.15916), [Scher et. al.](https://arxiv.org/abs/2506.15867), [Harack et. al.](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/), [Cankaya et. al.](https://aigi.ox.ac.uk/wp-content/uploads/2026/04/Fingerprinting_All_AI_Cluster_IO.pdf)) we think there should be many layers of defense in any verification approach. In other parts of this supplement we typically focus on the verification approach that we think can do the heaviest lifting, but we think many other measures will also be necessary or at the very least helpful, including:
 
@@ -391,7 +391,7 @@ Drawing on previous AI verification work ([Baker et. al.](https://arxiv.org/abs/
 -   **Human-based methods.** Whistleblower programs, interviews of personnel, and embedded auditors could go a long way in uncovering large-scale violations, especially early on. We don't rely on these as load-bearing in any of our proposals, but we see them being very useful supplements, particularly during the early stages before more robust technical mechanisms are ready to come online.
     
 -   **Mutually trusted manufacturing and supply chain security measures.** Many verification mechanisms will depend on hardware, e.g., network taps, recomputation servers, tamper-evident enclosures, etc., actually being what they claim to be. This creates a desire for mutual verification of the manufacturing and supply chain for verification hardware itself. Harack et al. note that off-chip mechanisms in particular might be mutually verified through non-invasive downstream tests or cooperative production at trailing-node fabs. There's also the promising idea of sidestepping the mutual trust problem in some areas with synchronized unilateral checks: [Cankaya](https://nacicankaya.substack.com/p/catching-misreporting-about-ml-hardware-bd2) proposes using passive optical fiber splitters (no digital logic, just fused glass) so both parties can independently observe network traffic without needing to trust the other's hardware, combined with unilaterally trusted devices to independently implement their own verification.
-:::
+</callout>
     
 
 ### Early 2030: Full R&D verification underway
@@ -404,7 +404,7 @@ The high level capability schedule we recommend is to scale to the maximum capab
 
 But even with a desired high level capability schedule in mind it may be hard to actually enforce this level of capabilities progress, especially to the extent that capabilities progress is unpredictable from inputs (e.g., compute), hard to measure, or fast paced by default. Our best guess is that harsh compute caps, and then a mixture of quality ad-hoc rules will be sufficient, as explained in more detail in the below box.
 
-:::callout {title="Research Titration: How to control the speed of R&D progress?" tone="neutral" collapse="closed"}
+<callout title="Research Titration: How to control the speed of R&D progress?" tone="neutral" collapse="closed">
 
 This part of the plan ultimately relies on regulatory competence on what is likely to be a thorny, complex, unpredictable problem of deciding what speed is the correct speed to titrate research to. This is therefore a weaker part of the plan that we are worried about, and hope that future work could improve on the ideas of how to navigate it well. Ultimately, this is one of the core reasons that we recommend Total Research Transparency, because we think it can help there be more accurate and effective regulatory decisions. We do think there are some promising approaches that tradeoff between requiring less regulatory competence, and being a more accurate proxy for the research titration goal being attempted. These two concepts we’ll refer to as:
 
@@ -425,7 +425,7 @@ We highlight a few approaches below, and roughly where we think they fall on thi
     
 
 ![[../widgets/ai-2040-research-titration]]
-:::
+</callout>
 
 With a particular set of rules on research in place, there is a separate problem of enforcing these rules are actually followed. We can divide the problem of enforcing the R&D rules into two parts:
 
@@ -436,7 +436,7 @@ With a particular set of rules on research in place, there is a separate problem
 
 Our view is that workload verification is solvable in a similar way to what we discussed previously (evidence collection via network taps, and then partial recomputation of randomly selected reproducible packets), whereas workload approval will be closely tied to the form of AI R&D rules that are in place (e.g., are they just experiment compute caps? Are there specific banned techniques? Are there specific required techniques?) and our overall baseline proposal for approval is for this to just be manually carried out by teams of auditors in the R&D clusters.
 
-:::callout {title="Workload Approval." tone="neutral" collapse="closed"}
+<callout title="Workload Approval." tone="neutral" collapse="closed">
 
 The core difficulty here is that it might be unclear whether the workload follows the rules, especially as the rules are more ad-hoc. Also, it might be possible for AI companies to do adversarial attacks, like trying to encode a non-compliant workload inside a workload that looks compliant on the surface. As the regime progresses and they have more and more compute under mutual verification, attacks like this that exploit tiny percentages of the total compute for a non-compliant purpose might become significant.
 
@@ -452,9 +452,9 @@ Possible mitigations we can think of are:
 A potential overall regime to use is to maintain ‘white’ lists of code and data that has been vetted and approved to be used, and/or ‘black’ lists of code/data that is banned, and/or ‘gold’ lists of techniques that are required on every workload of a certain type. Then the workload approval problem can be reduced to simply checking against these lists in order to approve or deny a workload. It might be drastically harder to implement a covertly rogue workload using only whitelisted code, but it also might just punt the problem to whatever the process is for populating these lists. At least this might help with making workload approval a more transparent process that companies and even the broader public can contribute to (at least on everything that is publicly available, which later into the deal might exclude some internally discovered algorithms that there is an attempt to keep secure through the embargo mechanism we describe in our transparency proposal).
 
 ![](https://ai-2040.com/verification-plan/image9.png)
-:::
+</callout>
 
-:::callout {title="Workload Verification." tone="neutral" collapse="closed"}
+<callout title="Workload Verification." tone="neutral" collapse="closed">
 
 We also mentioned multiple different types of evidence collection or verification that might be used. Our guess is that in order to reach extremely high levels of assurance, which will be increasingly necessary in Plan A (more on this later), a reproducibility mandate, combined with complete (and increasingly granular) on-path evidence collection, paired with a partial recomputation based verification algorithm, will be a viable approach. That being said, we are not confident that another approach (e.g., using low latency challenges and validity checks) might not be able to reach the same levels of assurance at lower costs or higher levels of assurance at equal costs. For the purposes of making the case that the verification problem will be viable, we will talk about the complete (and increasingly granular) on-path evidence collection with partial recomputation based verification algorithm.
 
@@ -479,7 +479,7 @@ The concrete regime we imagine for the first few years of the deal is to still u
 4.  **Verification:** Auditors sample randomly and do partial recomputation and other checks to catch violations of workload correctness.
     
 5.  **Evaluations and release:** For workloads that consist of final training runs there can be an extra step that involves running evaluations that also get verified for correctness, and then final model approval for release leads to the model weights being downloaded from the opaque internal database and transported to the inference-only clusters. This process is extremely high stakes from a model weights theft perspective, so would need to be carefully designed and executed.
-:::
+</callout>
     
 
 ### Late 2030: Secure inference-only clusters for post-deal model deployment come online
@@ -498,7 +498,7 @@ The case for being worried about AI software progress was illustrated in AI 2027
 
 Three major reasons to be worried about unconstrained hardware progress:
 
-:::callout {title="Production explosion effects" tone="neutral"}
+<callout title="Production explosion effects" tone="neutral">
 
 We should be worried about an explosion in the industrial capacity (e.g., number of robots) on earth, even absent design improvements.
 
@@ -509,27 +509,27 @@ An absurd number of robots might be able to do destabilizing things like:
 (1) Create massive military advantages for first movers (either directly in the form of a robot army, or through pure industrial capacity, e.g., missile/weapons production capacity),
 
 (2) Build AI hardware covertly (by building all the equipment & facility needed to do so from the ground up in a secret location)
-:::
+</callout>
 
-:::callout {title="Destabilizing robot designs" tone="neutral"}
+<callout title="Destabilizing robot designs" tone="neutral">
 
 We should also be worried about new advanced designs, e.g., self-replicating microbot/nanobot/biotech.
 
 Biological anchors (and precedents of humans beating biology with intelligent designs) should have us worried that scary robot designs are possible. Specifically, we should be worried about self-replicating nanotech / biotech that have very fast doubling times.
 
 The core concern here is that these designs, unlike macroscale robots, might be too hard to govern, and break any regulations once they are invented.
-:::
+</callout>
 
-:::callout {title="Destabilizing AI compute designs" tone="neutral"}
+<callout title="Destabilizing AI compute designs" tone="neutral">
 
 We should also be worried about AI hardware design improvements that make it easier to manufacture.
 
 AI hardware design improvements and/or paradigm shifts might make it easy to defect from the deal. If there is a paradigm shift in hardware design making it no longer require an extremely specialized, complex, and centralized manufacturing supply chain to make AI compute, it might be tractable for covert projects to manufacture more AI compute in an undetected way threatening the stability of the deal.
-:::
+</callout>
 
 Similarly we want other high risk scientific domains such as biology research to have R&D restricted. Our default proposal for this is to rely on inference refusals and monitoring on the majority of public deployment, and then potentially set up dedicated locations that allow high-stakes hardware and other scientific research to be carried out in mutually verified research labs, where we make some (not necessarily identical) security-transparency tradeoff choices, and mutually verify that the companies follow the titration rules on hardware R&D, which can also be some combination of safety cases, ad-hoc rules, human interpretability requirements and resource caps (similar to software research).
 
-:::callout {title="Inference restrictions, monitoring and refusals for high-risk domains." tone="neutral" collapse="closed"}
+<callout title="Inference restrictions, monitoring and refusals for high-risk domains." tone="neutral" collapse="closed">
 
 One downside of publicly deploying highly capable models is that they could enable dangerous research, or illegal projects could use those models to help them with AI research, or directly distill the outputs of these models to help train their models. In order for broad inference deployment to not lead to distillation, illegal project uplift, or other dangerous research, there needs to not only be correct output verification, but also some sufficient combination of refusals, monitoring, and compression.
 
@@ -549,9 +549,9 @@ One downside of publicly deploying highly capable models is that they could enab
         
 
 We currently think these are tractable mitigations that will allow a lot of broad deployment, but are uncertain. There should be ongoing testing for distillation and detecting dangerous research.
-:::
+</callout>
 
-:::callout {title="Hardware research restrictions." tone="neutral" collapse="closed"}
+<callout title="Hardware research restrictions." tone="neutral" collapse="closed">
 
 1.  **Setting rules on hardware research**
     
@@ -567,7 +567,7 @@ We currently think these are tractable mitigations that will allow a lot of broa
         
 
 Overall, we are very uncertain about how to verify hardware research rules, and have the current sense that it might be harder than software (but also think it's plausibly easier). That being said the default speed and risk level, and therefore the overall slowdown required we think is likely to be lower.
-:::
+</callout>
 
 ### 2032: Cap & Trade for Robots and Compute
 
@@ -577,18 +577,18 @@ In Plan A we propose a cap starting in 2032 that limits the number of robots and
 
 Actually enforcing the cap & trade permit rules might be very difficult if robot and/or AI compute production happens all over the world, so we propose centralizing new built up industrial capacity and robots in special economic zones (SEZs) to make for easier enforcement of the cap & trade rules.
 
-:::callout {title="How to enforce the cap & trade rules." tone="neutral" collapse="closed"}
+<callout title="How to enforce the cap & trade rules." tone="neutral" collapse="closed">
 
 Our proposal for this is to centralize all the built up industrial capacity and robots in special economic zones (SEZs), to centralize the enforcement and associated surveillance in these restricted zones, and allow the rest of the economy to not be subjected to any hardware verification checks.
 
 The SEZs can then have a similar high level verification approach to either hardware research and/or the inference-only and software R&D approach, where production gets broken up into discrete steps, and these get randomly, manually audited by humans (and/or with trusted AI monitoring assistance).
 
 The rest of the economy can then be left unverified, but should probably have upper bounds on the robots, power and other potential inputs to hardware production. If these bounds are low, then there can be minimal surveillance outside of the SEZs. That being said, we guess the bounds might be too costly to keep sufficiently low because people really want diffused robots. So it might be good to have reliable geolocation on the diffused robots and maybe random inspections. In order to avoid too much diffused compute as well, we also propose that robots have very little unverified edge compute, and instead largely be served via the cloud on the monitored (ideally automated by AIs to be privacy preserving) and verified inference-only clusters, until there is robust edge compute verification.
-:::
+</callout>
 
 The same cap and trade principle is extended to other products and services that are destabilizing in unrestricted quantities, but can be safe in lower quantities. Two major examples are products with edge compute and unmonitored inference. Things that might particularly rely on edge compute include self-driving cars and consumer compute, while unmonitored inference might be particularly valuable to governments for military operations. Under cap and trade the regime can accommodate these activities being legal, under safe societal-scale caps that maintain the stability of the deal. Then there can be markets for the permits the people, firms and the government can bid between each other to have the rights for.
 
-:::callout {title="Unverified edge compute cap." tone="neutral" collapse="closed"}
+<callout title="Unverified edge compute cap." tone="neutral" collapse="closed">
 
 **We propose a cap of 30M effective-H100e of unverified edge compute being allowed to exist in the world, with estimates of 25M [effective](https://ai-2040.com/supplements/compute-supplement#appendix-the-effective-h100e-model) H100e predating the deal, there are only 5M credits available for new unverified production.** **With sufficient edge verification measures, the compute can be exempt.**
 
@@ -602,7 +602,7 @@ On top of the unverified consumer compute cap, it might be desirable to have a c
 
 ![[../widgets/ai-2040-chip-flow-2032]]
 
-:::
+</callout>
 
 Putting together research titration and production capping, we have the following overview:
 
@@ -712,7 +712,7 @@ Plotting confidence against coverage for several verification budgets (i.e., dif
 
 These curves show the confidence-coverage relationship at different values of $N_{\text{verified}}$. Higher $N_{\text{verified}}$ gives you higher assurance (shifts the curve right). Since $N_{\text{verified}} = C / s$, **the curve can be shifted higher either by (1) increasing the recomputation budget $C$ or (2) shrinking the packet size $s$.**
 
-:::callout {title="When the Poisson approximation breaks down." tone="neutral" collapse="closed"}
+<callout title="When the Poisson approximation breaks down." tone="neutral" collapse="closed">
 
 The product $C \cdot N_{\text{fake}}$ (recomputation budget times number of fake packets) is the single quantity that determines 99% catch probability: it just needs to exceed about 4.6.
 
@@ -727,7 +727,7 @@ For $N_{\text{fake}} = 1$ this gives $P(\text{catch}) = C$. To catch a single fa
 The Poisson formula is accurate whenever $N_{\text{fake}}$ is at least a few dozen and $C$ is small (say under 10%). For $N_{\text{fake}} = 100$, the exact required budget for 99% catch is 4.5%, vs Poisson's 4.6%, which is very close. For $N_{\text{fake}} = 1000$ the exact answer is 0.459%, vs Poisson's 0.46%. The two agree better as $N_{\text{fake}}$ grows. Things only diverge in the small-$N_{\text{fake}}$ corner, which is also exactly the corner where random sampling stops being useful and you have to recompute everything.
 
 So the practical takeaway: random sampling buys you a lot once you're catching attacks that span at least dozens of packets. To catch attacks below that, shrink packets (decrease $p$) so the same fake compute-work spans more packets.
-:::
+</callout>
 
 ### A.4 Worked Examples
 

@@ -168,7 +168,7 @@ T: "The end."
 -   Intensity in the face of existential risk is appropriate. To enable intensity in the face of existential risk, don't require yourself to throw your mind away in order to be intense.
     
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 # Appendix: What is this "fun" you speak of? ^appendix-what-is-this
 
 ## What's a circle? ^whats-a-circle
@@ -255,6 +255,6 @@ Sometimes walls are wet.
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/tsvibt-please-dont-throw-your-mind-away-img5-5a2460ec.png) ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/tsvibt-please-dont-throw-your-mind-away-img6-3e0d547d.png) ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/tsvibt-please-dont-throw-your-mind-away-img7-97ca0c4c.png) ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/tsvibt-please-dont-throw-your-mind-away-img8-6ef47a5d.jpg)
 
 Sometimes they're wet shaped like a V, and sometimes like an A. Why, exactly?
-:::
+</callout>
 
 _Thanks to Justis Mills for feedback on this post._

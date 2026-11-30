@@ -9,14 +9,13 @@ tags: [wip]
 content::
 \# Week 5 Reading: Developing Your Theory of Change
 
-#### Callout: Developing your Theory of Change
-tone:: purple
+<callout title="Developing your Theory of Change" tone="purple">
 
 #### Text
 content::
 Week 5 focuses on one of the most important - but least taught - skills for turning academic work into real-world impact: developing a Theory of Change (ToC). While many theses aim to address important problems, they often stop at producing research, leaving the pathway from findings to impact implicit or assumed. This week challenges that default by helping you make those pathways explicit, intentional, and strategic.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -125,8 +124,7 @@ This is an even stronger ToC as it recognises the uncertainties at each step and
 
 **Key idea:** By working backwards from the change you want to see, your ToC links the vision of a better world → the bottleneck on progress → the stakeholders that need to act differently → your research, ensuring your thesis is strategically designed for real-world impact.
 
-#### Callout: Example: Developing a ToC for an Animal Welfare Thesis
-tone:: blue
+<callout title="Example: Developing a ToC for an Animal Welfare Thesis" tone="blue">
 
 #### Text
 content::
@@ -139,7 +137,7 @@ content::
 
 ![Example: Developing a ToC for an Animal Welfare Thesis](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/et-w5-reading-09.png)
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -155,10 +153,9 @@ content::
 
 👉 **Ready? Head to this week's worksheet:**
 
-::card[[../Lenses/ET SP W5 - Worksheet - Developing Your Theory of Change|Week 5 Worksheet: Developing Your Theory of Change]]
+<card>[[../Lenses/ET SP W5 - Worksheet - Developing Your Theory of Change|Week 5 Worksheet: Developing Your Theory of Change]]</card>
 
-#### Callout: ⭐ Quick check-in on this week's readings
-tone:: purple
+<callout title="⭐ Quick check-in on this week's readings" tone="purple">
 
 #### Question: Rating
 id:: 0d955f59-3a86-47d3-b426-05fae5f42656
@@ -166,9 +163,7 @@ content:: How valuable were this week's readings for you?
 low-label:: Not valuable
 high-label:: Very valuable
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: e82e5f7c-37e7-4bfd-87bc-1ed3c3106987
@@ -176,6 +171,6 @@ content:: Anything you'd like to share about this week's readings? What landed, 
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

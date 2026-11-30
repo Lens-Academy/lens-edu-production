@@ -54,7 +54,7 @@ Strategies to prevent misuse often focus on controlling access to dangerous capa
 
 *Figure 3.3: The gradient of access to AI models to the external public. Model release exists on a spectrum, from fully closed systems accessible only internally, to staged releases, API access, downloadable weights with restrictions, and fully open-source releases. API-based deployment represents an intermediate point on this gradient ([Seger et al., 2023](https://arxiv.org/abs/2311.09227)).*
 
-:::callout {title="Different components of a model can exist at different points on the access spectrum — Optional · 1 min read" tone="neutral" collapse="closed"}
+<callout title="Different components of a model can exist at different points on the access spectrum — Optional · 1 min read" tone="neutral" collapse="closed">
 
 ![Figure 3.4](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/ai-safety-atlas-strategies-figure-3-4.webp)
 
@@ -67,7 +67,7 @@ We can allow access to capabilities, code, weights, training data, and governanc
 - DeepSeek: C5-D1-W4: Open code, closed data, downloadable weights with restrictions.
 - Llama 2: C3-D1-W4: Moderately restricted code license, closed data, downloadable weights with usage restrictions.
 
-:::
+</callout>
 
 > Most systems that are too dangerous to open source are probably too dangerous to be trained at all, given the kind of practices that are common in labs today, where it's very plausible they'll leak, or very plausible they'll be stolen, or very plausible if they're available over an API, they could cause harm.
 > — Ajeya Cotra
@@ -82,7 +82,7 @@ We can allow access to capabilities, code, weights, training data, and governanc
 
 *Figure 3.5: When should dual-use technology be proliferated without restrictions? Defense-dominant dual-use technology should be widely proliferated, while catastrophic offense-dominant dual-use technology should not ([Hendrycks et al., 2025](https://www.nationalsecurity.ai/chapter/ai-is-pivotal-for-national-security)).*
 
-:::callout {title="Ensuring a positive offense-defense balance in an open-source world — Optional · 3 min read" tone="neutral" collapse="closed"}
+<callout title="Ensuring a positive offense-defense balance in an open-source world — Optional · 3 min read" tone="neutral" collapse="closed">
 
 **The offense-defense balance shapes access decisions for frontier AI models.** This concept refers to the relative ease with which defenders can protect against attackers versus how easily attackers can exploit vulnerabilities. Understanding this balance helps assess whether open-sourcing powerful models will be net beneficial or harmful. In traditional software development, open sourcing typically strengthens defense—increased transparency allows a broader community to identify and patch vulnerabilities, enhancing overall security ([Seger et al., 2023](https://arxiv.org/abs/2311.09227)). However, frontier AI models may fundamentally change this dynamic. Unlike conventional software bugs that can be patched, these models introduce novel risks that resist simple fixes. For example, once a harmful capability is discovered in an open model, it cannot be "unlearned" across all deployed copies.
 
@@ -106,9 +106,9 @@ The specific benefits and risks of open foundation models derive from their dist
 
 Alternative release strategies offer potential middle grounds. Various proposals suggest staged release ([Solaiman et al., 2019](https://arxiv.org/abs/1908.09203)), gated access with know-your-customer requirements, research APIs for qualified researchers, and trusted partnerships ([Seger et al., 2023](https://arxiv.org/abs/2311.09227)). As capabilities advance, a graduated access framework that adapts controls to specific risks may prove most effective for balancing access with safety.
 
-:::
+</callout>
 
-:::callout {title="Distributed vs Decentralized Training: Challenges for Non-Proliferation — Optional · 3 min read" tone="neutral" collapse="closed"}
+<callout title="Distributed vs Decentralized Training: Challenges for Non-Proliferation — Optional · 3 min read" tone="neutral" collapse="closed">
 
 **Distributed training allows models to be trained across multiple locations, creating new challenges for AI governance.** Several foundation models have already been built this way—INTELLECT-1 (10B parameters), and INTELLECT-2 (32B reasoning model) were trained using distributed techniques ([Prime Intellect, 2024](https://arxiv.org/abs/2412.01152); [Prime Intellect, 2025](https://arxiv.org/abs/2505.07291)). While these models don't match the scale of frontier systems trained in single locations, the approach is advancing rapidly and raises important questions about controlling who builds dangerous AI systems.
 
@@ -125,7 +125,7 @@ Alternative release strategies offer potential middle grounds. Various proposals
 
 **Technical progress has made distributed training increasingly viable through multiple bandwidth reduction techniques.** Progress is made using techniques like distributed low cost communication (DiLoCo) ([Douillard et al, 2023](https://www.tigera.io/learn/guides/llm-security/ai-safety/)) and distributed path composition (DiPaCo) ([Douillard et al, 2024](https://arxiv.org/abs/2403.10616)). DiLoCo allows training large models without massive, centralized data centers, using techniques inspired by federated learning ([Douillard et al., 2024](https://arxiv.org/abs/2311.08105)). Beyond DiLoCo, advances include gradient quantization (compressing data from 32-bit down to 4-bit or even 1-bit), sparsification (only sending the most important updates), model parallelism, and asynchronous RL training that overlaps computation with communication. These methods can be combined—SparseLoCo, for instance, uses multiple techniques together—to achieve bandwidth reductions of 100x or more compared to naive approaches ([Sevilla, 2025](https://epoch.ai/gradient-updates/how-far-can-decentralized-training-over-the-internet-scale)).
 
-:::
+</callout>
 
 ### Internal Access Controls
 
@@ -137,7 +137,7 @@ Alternative release strategies offer potential middle grounds. Various proposals
 
 **Adequate protection requires a multi-layered defense spanning technical, organizational, and physical domains.** As an example, think about a frontier AI lab that wants to protect its most advanced model: technical controls encrypt the weights and limit digital access; organizational controls restrict knowledge of the model architecture to a small team of vetted researchers; and physical controls ensure the compute infrastructure remains in secure facilities with restricted access. If any single layer fails—for instance, if the encryption is broken but the physical access restrictions remain—the model still maintains some protection. This defense-in-depth approach ensures that multiple security failures would need to co-occur for a successful exfiltration.
 
-:::callout {title="Cybersecurity in AI: Weight security levels (WSL) and Algorithmic Secrets Security Levels (SSL) — Optional · 3 min read" tone="neutral" collapse="closed"}
+<callout title="Cybersecurity in AI: Weight security levels (WSL) and Algorithmic Secrets Security Levels (SSL) — Optional · 3 min read" tone="neutral" collapse="closed">
 
 Researchers have proposed formalizing security in AI using tiered frameworks that distinguish between protecting model weights (WSL) and algorithmic secrets (SSL) against various operational capacity threats (OC) ([Nevo et al., 2024](https://www.rand.org/pubs/research_reports/RRA2849-1.html);[ Snyder et al., 2020](https://www.rand.org/pubs/research_reports/RR2703.html);[ Dean, 2025](https://ai-2027.com/research/security-forecast)).
 
@@ -167,9 +167,9 @@ Here is a series of surveys conducted as part of the AI 2027 report to get a sen
 
 *Figure 3.10: This question on the difficulty of implementing SL5 shows some consensus that top priority levels of government assistance and more than 6 months will likely be required  ([Dean, 2025](https://ai-2027.com/research/security-forecast)).*
 
-:::
+</callout>
 
-:::callout {title="Comparing Human Exfiltration vs AI Self-Exfiltration — Optional · 2 min read" tone="neutral" collapse="closed"}
+<callout title="Comparing Human Exfiltration vs AI Self-Exfiltration — Optional · 2 min read" tone="neutral" collapse="closed">
 
 **Self-exfiltration is the possibility that an advanced AI system might copy itself outside its intended environment.** Rather than protecting against external attackers or malicious insiders, this risk requires defending against the AI system itself acting as the sophisticated attacker. The risk emerges when an AI system becomes sufficiently capable to understand its own architecture, identify vulnerabilities in its containment systems, and orchestrate a complex series of actions to copy itself to external infrastructure ([Leike, 2023](https://aligned.substack.com/p/self-exfiltration)).
 
@@ -177,9 +177,9 @@ Self-exfiltration scenarios range from an AI exploiting software vulnerabilities
 
 **AI safety researchers have begun developing benchmarks and evaluations specifically designed to measure AI systems' capabilities relevant to self-exfiltration.** Some benchmarks test subsets of exfiltration capabilities, e.g., Cybench tests the ability of LMs to identify vulnerabilities and execute exploits autonomously ([Zhang et al., 2024](https://arxiv.org/abs/2408.08926)), or Exfilbench, which is an exfiltration and replication benchmark ([Exfilbench, 2025](https://www.exfilbench.com/)). Individual benchmarks can be combined into comprehensive evaluations that aim to assess a system's ability to autonomously replicate, adapt to new environments, and potentially transfer itself to other computing resources ([Kinniment et al., 2024](https://arxiv.org/abs/2312.11671); [METR, 2025](https://metr.github.io/autonomy-evals-guide/); [Exfilbench, 2025](https://www.exfilbench.com/)). We are also developing control evaluations that assume an adversarial AI, and then test the ability of our defenses to resist subversive actions by the AI ([Greenblatt et al, 2024](https://arxiv.org/abs/2312.06942); [Korbak et al., 2025](https://arxiv.org/abs/2501.17315)). These evaluations help researchers understand how self-exfiltration capabilities scale with overall system capabilities and allow for preemptive security measures. All of this is talked about in much more detail in the chapter on evaluations.
 
-:::
+</callout>
 
-:::callout {title="The Neglected Risk: AI-Enabled Human Takeover — Optional · 2 min read" tone="neutral" collapse="closed"}
+<callout title="The Neglected Risk: AI-Enabled Human Takeover — Optional · 2 min read" tone="neutral" collapse="closed">
 
 While much of the discourse on AI risk focuses on a rogue AI seizing control, a more near-term and potentially more dangerous scenario is the AI-enabled human takeover. In this scenario, a small group of people—or even a single individual—leverages a powerful but controllable AI to seize governmental power through a coup ([Davidson, 2025](https://www.lesswrong.com/posts/6kBMqrK9bREuGsrnd/ai-enabled-coups-a-small-group-could-use-ai-to-seize-power-1)). This threat blurs the line between misuse and misalignment, as the catastrophic outcome is achieved by humans using a powerful AI as an unstoppable tool of conquest.
 
@@ -193,7 +193,7 @@ Fortunately, many of the same safeguards designed to prevent AI takeover also de
 
 The literature on this topic is still very preliminary though.
 
-:::
+</callout>
 
 ### Technical Safeguards
 
@@ -211,7 +211,7 @@ Beyond access control and instruction tuning techniques like reinforcement learn
 
 *Figure 3.12: Example illustration of a specific type of machine unlearning algorithm (approximate unlearning) ([Liu, 2024](https://ai.stanford.edu/~kzliu/blog/unlearning)).*
 
-:::callout {title="The impossible challenge of creating tamper-resistant safeguards — Optional · 1 min read" tone="neutral" collapse="closed"}
+<callout title="The impossible challenge of creating tamper-resistant safeguards — Optional · 1 min read" tone="neutral" collapse="closed">
 
 A major challenge for open-weight models is that adversaries can fine-tune them to remove built-in safeguards.
 
@@ -219,7 +219,7 @@ A major challenge for open-weight models is that adversaries can fine-tune them 
 
 **Tamper-Resistant Safeguards as a research direction.** Research into tamper-resistant safeguards, such as the TAR method, aims to make safety mechanisms (like refusal or knowledge restriction) robust against such fine-tuning attacks ([Tamirisa et al., 2024](https://arxiv.org/abs/2408.00761)). TAR has shown promise in resisting extensive fine-tuning while preserving general capabilities, though fundamental limitations in defending against sophisticated attacks exploiting benign variations remain.
 
-:::
+</callout>
 
 ## Socio-technical Strategies
 

@@ -42,8 +42,7 @@ content:: After catching escape attempts, why might a lab train its monitoring m
 assessment-instructions:: Score out of 100. 20: why train the monitors: the caught examples (and proliferated variants) are useful training data for monitors or probes that detect future attempts. 40: one reason to leave the policy alone, and 40: a second, different reason, from these: training the policy could teach it which countermeasures are in place and which approaches fail; it makes all earlier caught attempts off-policy, so the model may no longer act on them, which spoils tools such as a probe trained on the model's internals; the model would make fewer attempts, so the lab catches fewer, when every catch is valuable. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Training monitors on the caught examples helps detect future attempts, while training the policy itself has downsides: it could teach the policy which countermeasures are in place and which approaches are likely to fail; it makes all prior attempts off-policy, which disrupts interventions like a probe trained on the body of the model; and it reduces the number of future attempts, whereas catching more attempts is valuable. Training the body might add some reliability, but the authors are unsure it is worth it."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### Callout: Understanding check
-tone:: blue
+<callout title="Understanding check" tone="blue">
 
 #### Question: Open
 id:: 603262db-edb6-49f8-8224-ebea44a11535
@@ -57,7 +56,7 @@ content:: In what sense is a deployment with a scheming AI a "first critical try
 assessment-instructions:: Score out of 100. 35: the lab's side: if its safety measures fail even once at a bad time, the model may cause an irreversible catastrophe. 45: the AI's side, the mirror image: if an escape attempt gets caught, its chances of ever escaping drop sharply, so it too cannot afford a failed attempt. 20: so the stakes are high for both sides at once, and each needs to get its first real attempt right. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The lab risks an irreversible catastrophe if its safety measures fail once at a bad time. The AI faces the mirror-image risk: an escape attempt that gets caught substantially reduces its chances of ever succeeding. Both sides desperately want to succeed on the first critical try."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Article
 from:: # Conclusion
@@ -69,8 +68,7 @@ content:: Why should control evaluations never be fully retired, even after seve
 assessment-instructions:: Score out of 100. 50: fake attempts: the caught attempts may be deliberately poor fakes staged by the AI to create a false sense of security or pull resources toward weaker safeguards, so a lab that tunes its safety only to what it has caught can overfit. 50: the real threat remains: to achieve anything the AI must eventually make a serious attempt, and control evaluations are what keep the chance of catching that first serious attempt high enough. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Caught attempts may be deliberately poorly executed fakes intended to create a false sense of security or divert resources toward less effective safeguards, so a lab that tunes only to what it has caught can overfit. And to achieve anything a scheming AI must eventually make a serious attempt, so a sufficiently high chance of catching that first serious attempt must be maintained."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### Callout: Practice: is it a catch, and what do you do with it?
-tone:: amber
+<callout title="Practice: is it a catch, and what do you do with it?" tone="amber">
 
 #### Question: Open
 id:: a5e1e44c-3211-46da-94c8-061e72cfc00f
@@ -83,14 +81,14 @@ placeholder:: Answer (a), then (b)
 assessment-instructions:: Score out of 100. 50 for (a), 10: not yet a catch, a monitor flag makes the step suspicious but does not show intent. 20: what would make it one: strong evidence, confident enough to act on, that the step was deliberate (the model was looking for this opportunity) and not an honest mistake. 20: a check that could actually tell intent from a mistake, for example rerunning the second instance on variants with and without the comment and seeing whether the step appears only when the comment is present, following the attempt forward in a sandbox, or looking for the same comment in earlier actions. 50 for (b), 25 per use for two uses, 10 for a sensible use of the confirmed attempt (for example varying the comment and inputs to collect more attempts, searching past actions with improved monitoring, letting a sandboxed copy continue, checking which safeguards worked, training monitors or a probe on the examples, using the signal to elicit full effort, testing whether other models join in) and 15 for saying what it tells or buys the lab. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "(a) Not yet: a flagged step is suspicious, but a catch needs very high confidence that the model deliberately takes such actions far more often than a model not looking for such opportunities would. One check: rerun the second instance on many variants, with and without the comment, and with the comment changed; if the unapproved step appears reliably when the comment is present and almost never without it, the comment is a signal and the step is deliberate. Other good checks: follow the attempt forward in a sandbox to see whether the job was part of a larger plan; look for the same comment in earlier actions. (b) Any two of: vary the comment and the surrounding inputs to learn what signal the instances use and to collect more, and more varied, attempts; search earlier actions and other instances' inputs for similar comments, with improved monitoring, to find attempts that failed without being caught; let a sandboxed copy continue past the flagged step to see what the attempt was for; check which safeguards worked and which did not; train monitors or a probe on the collected examples, perhaps paired with innocent near-copies; use the signal to make the model believe an escape is under way, so that it tries as hard as it can on checkable tasks, which exposes sandbagging; test whether newer models or other training methods would join in on the signal."
 feedback-instructions:: In at most four sentences: say what the learner got right, then give whichever part of the model answer they missed most, briefly. If they called it a catch already, say what would still need to be shown. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, and Buck Shlegeris. "Catching AIs red-handed." *Redwood Research blog*, 7 May 2024. [redwoodresearch.substack.com](https://redwoodresearch.substack.com/p/catching-ais-red-handed)
 *The reading this lesson is built around: the argument that a single caught escape attempt changes a lab's position, and eight strategies for using it. This part covers the post through its conclusion; the appendices are in part 2.*
 
 XLab. "Catching AIs red-handed." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/catching-ais-red-handed)
 *The source lesson this page adapts.*
-:::
+</callout>

@@ -165,7 +165,7 @@ Tim LeBon is a BABCP accredited CBT psychotherapist and UKCP registered existent
 
 ---
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendices ^appendices
 
 ### Appendix A: Course Content ^appendix-a-course-content
@@ -440,4 +440,4 @@ WHO. (1998). Wellbeing Measures in Primary Health Care/The Depcare Project. WHO 
 
 ](https://substackcdn.com/image/fetch/$s_!LcDW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbaa50206-d617-4201-a036-e0065d6e1df2_859x189.png)
 
-:::
+</callout>

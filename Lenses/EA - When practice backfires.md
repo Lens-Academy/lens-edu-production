@@ -21,8 +21,7 @@ to:: confirming the inadequacy of open-ended questions compared to specific ones
 content::
 A review of 83 studies with 6,703 people found adverse events in 8.3% of meditators overall, 3.7% in experimental studies and 33.2% in observational ones, and found that they "may occur in individuals with no previous history of mental health problems" ([Farias et al. 2020](https://pubmed.ncbi.nlm.nih.gov/32820538/)). In a survey of 1,370 regular meditators, unpleasant or adverse effects were more likely in people with a previous mental disorder, people who had been on retreats, and people prone to repetitive negative thinking ([Pauly et al. 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8693904/)).
 
-#### Callout: Optional: when calm costs motivation or repair
-collapse:: closed
+<callout title="Optional: when calm costs motivation or repair" collapse="closed">
 #### Text
 content::
 Andrew Hafenbrack tested what a few minutes of focused-breathing meditation does to guilt. Here he describes the experiments himself. They used brief meditations in the lab and online, so they say little about long-term practice.
@@ -35,7 +34,7 @@ to:: as it will likely improve how they feel without putting their relationships
 #### Text
 content::
 In earlier experiments, Hafenbrack and Kathleen Vohs found that brief mindfulness inductions "reduced motivation to tackle mundane tasks", while task performance was unaffected in all experiments but one ([Hafenbrack and Vohs 2018](https://doi.org/10.1016/j.obhdp.2018.05.001)).
-#### End Callout
+</callout>
 
 #### Text
 content::

@@ -111,15 +111,15 @@ content::
 
 Here is everything you wrote on this page:
 
-::answer{id="141a03a3-d60d-49cf-8e89-95fad66bb3c3"}
+<answer id="141a03a3-d60d-49cf-8e89-95fad66bb3c3" />
 
-::answer{id="fda4ad41-400e-4b91-8e7e-39422ef8e561"}
+<answer id="fda4ad41-400e-4b91-8e7e-39422ef8e561" />
 
-::answer{id="dbe9ee3f-d292-4aa0-8cfb-af21e250a08c"}
+<answer id="dbe9ee3f-d292-4aa0-8cfb-af21e250a08c" />
 
-::answer{id="2e51bbdd-1720-44e0-a951-5d01385c1937"}
+<answer id="2e51bbdd-1720-44e0-a951-5d01385c1937" />
 
-::answer{id="c4a43e53-8708-4506-b9ef-c250bdc7c73c"}
+<answer id="c4a43e53-8708-4506-b9ef-c250bdc7c73c" />
 
 #### Question: Open
 id:: 2b1b06a5-3a8d-46c2-8867-f2a16feeb010

@@ -26,7 +26,7 @@ $$
 
 where $$\Sigma(\theta)$$ is the covariance of the stochastic gradient noise and $$\eta$$ is the learning rate.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 8.1 (Boltzmann equilibrium).** The probability density $$p(\theta, t)$$ of the parameters evolves according to the Fokker–Planck equation:
 
 $$
@@ -40,9 +40,9 @@ p^{*}(\theta) \propto \exp\left(-\frac{2}{\eta \sigma^{2}}\mathcal{L}(\theta)\ri
 $$
 
 *Hint*: Setting $$\mathbf{j}= 0$$ with $$\Sigma = \sigma^{2} I$$ gives $$\nabla \mathcal{L}\, p + \frac{\eta\sigma^{2}}{2}\nabla p = 0$$. This is a first-order ODE for $$p$$ in terms of $$\mathcal{L}$$. Try the ansatz $$p \propto e^{-\beta \mathcal{L}}$$ and solve for $$\beta$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Setting $$\mathbf{j}= 0$$ (thermal equilibrium) with isotropic noise $$\Sigma = \sigma^{2} I$$:
 
@@ -74,18 +74,18 @@ $$
 
 This is the Boltzmann distribution with inverse temperature $$\beta = 2/(\eta\sigma^{2})$$. $$\square$$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 8.2 (Temperature and flatness).** The ratio $$\frac{2}{\eta \sigma^{2}}$$ plays the role of an inverse temperature $$\beta$$. Interpret what happens to the equilibrium distribution when:
 
 - $$\eta$$ is very small (low temperature)
 - $$\eta$$ is very large (high temperature)
 
 Which regime favors flatter minima, and why might this be beneficial for generalization?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The effective temperature is $$T = \eta\sigma^{2}/2$$.
 
@@ -95,13 +95,13 @@ The effective temperature is $$T = \eta\sigma^{2}/2$$.
 
 **Flat vs. sharp minima:** At moderate temperature, the Boltzmann distribution assigns more probability mass to **broad basins** (flat minima) than to narrow ones. This is because a flat minimum occupies a larger volume of parameter space at any given loss level — the width of the basin acts as an entropic contribution. Flat minima tend to generalize better because small perturbations to the parameters (or slight distribution shift in the data) do not dramatically change the loss. Thus the implicit bias of SGD noise toward flat minima is beneficial for generalization. $$\square$$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 8.3 (Anisotropic noise).** In practice, SGD noise is **not** isotropic: $$\Sigma(\theta)$$ depends on both the loss landscape and the data. Without solving anything, explain qualitatively why anisotropic noise can introduce an implicit bias that goes beyond what the loss function $$\mathcal{L}$$ alone would select. Specifically, why might SGD preferentially escape sharp directions of the loss while remaining stable along flat directions?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 When $$\Sigma(\theta)$$ is anisotropic, the noise strength varies by direction. The Fokker-Planck current becomes:
 
@@ -113,4 +113,4 @@ The second term introduces an **Itô drift** $$\frac{\eta}{2}\nabla\cdot\Sigma(\
 
 This creates a **direction-dependent regularizer**: SGD preferentially pushes parameters out of sharp directions (high gradient variance → large noise eigenvalue → fast escape) while preserving parameters along flat directions (low gradient variance → small noise eigenvalue → stability). This goes beyond what the Boltzmann distribution on $$\mathcal{L}$$ alone would predict. In general, detailed balance $$\mathbf{j}= 0$$ may not hold for anisotropic, state-dependent noise, leading to persistent probability currents and non-equilibrium steady states that further modify the implicit bias. $$\square$$
 
-:::
+</callout>

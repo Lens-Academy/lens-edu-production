@@ -455,7 +455,7 @@ The solutions aren’t only technical. Governance — at the company, country, a
 
 As we said [[#^catastrophe-likelihood|above]], we feel very uncertain about the likelihood of an existential catastrophe from the loss of control. Though we think the risks are significant enough to warrant much more attention, there are also arguments against working on the issue that are worth addressing.
 
-:::callout {title="Maybe advanced AI systems won't pursue their own goals; they'll just be tools controlled by humans." collapse="closed"}
+<callout title="Maybe advanced AI systems won't pursue their own goals; they'll just be tools controlled by humans." collapse="closed">
 
 Some people think the characterisation of future AIs as goal-directed systems is misleading. For example, one of the predictions made by Narayanan and Kapoor in [“AI as Normal Technology”](https://knightcolumbia.org/content/ai-as-normal-technology) is that the AI systems we build in future will just be useful tools that humans control, rather than agents that autonomously pursue goals.
 
@@ -477,9 +477,9 @@ While there may be alternative ways to create useful AI systems that don’t hav
 
 It’s possible we’ll decide to create AI systems that only have limited or highly circumscribed goals in order to avoid the risks.[^cite-48] But this would likely require a lot of coordination and agreement that the risks of goal-directed AI systems are worth addressing — rather than just concluding that the risks aren’t real.
 
-:::
+</callout>
 
-:::callout {title="Even if AI systems develop their own goals, they might not seek power to achieve them." collapse="closed"}
+<callout title="Even if AI systems develop their own goals, they might not seek power to achieve them." collapse="closed">
 
 Arguments that we should expect power-seeking behaviour from goal-directed AI systems could be wrong for several reasons. For example:
 
@@ -499,9 +499,9 @@ On the second point: even if _today’s_ AI systems don’t have goals that are 
 
 Overall, we think the risk of some future AI systems seeking power is just too high to bet against. In fact, some of the most notable thinkers who have made objections like the ones above — Nora Belrose and Quintin Pope — [still think there’s roughly a 1% chance of catastrophic AI takeover](https://optimists.ai/2023/11/28/ai-is-easy-to-control/). And if you thought your plane had a one-in-a-hundred chance of crashing, you’d definitely want people working to make it safer, instead of just ignoring the risks.
 
-:::
+</callout>
 
-:::callout {title="If this argument is right, why aren't all capable humans dangerously power-seeking?" collapse="closed"}
+<callout title="If this argument is right, why aren't all capable humans dangerously power-seeking?" collapse="closed">
 
 The argument to expect advanced AIs to seek power may seem to rely on the idea that increased intelligence always leads to power-seeking or dangerous optimising tendencies.
 
@@ -523,9 +523,9 @@ AIs might find themselves in a very different situation:
 
 Given these conditions, gaining power might become highly appealing to AI systems. It also isn’t required that an AI system is a completely unbounded ruthless optimiser for this threat model to play out. The AI system might have a wide array of goals but still conclude that disempowering humanity is the best strategy for broadly achieving its objectives.
 
-:::
+</callout>
 
-:::callout {title="Maybe we won't build AIs that are smarter than humans, so we don't have to worry about them taking over." collapse="closed"}
+<callout title="Maybe we won't build AIs that are smarter than humans, so we don't have to worry about them taking over." collapse="closed">
 
 Some people doubt that AI systems will ever outperform human experts in important cognitive domains [like forecasting or persuasion](https://knightcolumbia.org/content/ai-as-normal-technology#:~:text=Games%20provide%20misleading%20intuitions%20about%20the%20possibility%20of%20superintelligence) — and if they can’t manage this, it seems unlikely that they’d be able to strategically outsmart us and disempower all of humanity.
 
@@ -537,9 +537,9 @@ If it’s _possible_ to build AI systems that are better than human experts on a
 
 It’s not clear _what set_ of advanced abilities would be sufficient for AIs to successfully take over, but there’s no clear reason we can see to assume the AI systems we build in future will fall short on this metric.
 
-:::
+</callout>
 
-:::callout {title="We might solve these problems by default anyway when trying to make AI systems useful." collapse="closed"}
+<callout title="We might solve these problems by default anyway when trying to make AI systems useful." collapse="closed">
 
 Sometimes people claim that there’s a strong commercial incentive to create systems that share humanity’s goals, because otherwise they won’t function well as products. After all, a house-cleaning robot wouldn’t be an attractive purchase if it also tried to disempower its owner. So, the market might just push AI developers to solve problems like power-seeking by default.
 
@@ -553,9 +553,9 @@ Some argue that it will be easy to avoid misalignment risks, given all the techn
 
 Some approaches to AI safety could even provide superficial hope, while harming our ability to detect misalignment. As mentioned above, OpenAI [found](https://openai.com/index/chain-of-thought-monitoring/) that penalising bad behaviour by models expressed in their chains of thought didn’t actually eradicate the behaviour — it just made the model better at concealing its bad intentions from its visible log of ‘thoughts.’
 
-:::
+</callout>
 
-:::callout {title="Powerful AI systems of the future will be so different that work today isn't useful." collapse="closed"}
+<callout title="Powerful AI systems of the future will be so different that work today isn't useful." collapse="closed">
 
 It seems plausible that the first AI systems that are advanced enough to pose serious risks of gaining power won’t be based on current deep learning methods. Some people argue that current methods _won’t be able_ to produce human-level artificial intelligence, which might be what’s required for an AI to successfully disempower us. (AI Impacts has documented [some of these arguments](https://web.archive.org/web/20221013015039/https://aiimpacts.org/evidence-against-current-methods-leading-to-human-level-artificial-intelligence/).)
 
@@ -567,9 +567,9 @@ We aren’t fully convinced by this argument, though, because:
 -   We think that powerful AI systems [might arrive very soon, possibly before 2030](https://80000hours.org/when-will-agi-arrive/). Even if those systems look quite different from existing AIs, they will likely share at least _some_ key features that are still relevant to our alignment efforts. And we’re more likely to be well-placed to mitigate the risks at that time if we’ve already developed a thriving research community dedicated to working on these problems, even if many of the approaches developed are made obsolete.
 -   Even if current deep learning methods become totally irrelevant in the future, there is still work that people can do _now_ that might be useful for safety regardless of what our advanced AI systems actually look like. For example, many of the [[#^claim-5-neglected-tractable|governance and policy approaches]] we discussed earlier could help to reduce the chance of deploying _any_ dangerous AI.
 
-:::
+</callout>
 
-:::callout {title="The problem might be extremely difficult to solve." collapse="closed"}
+<callout title="The problem might be extremely difficult to solve." collapse="closed">
 
 Someone could believe there are major risks from power-seeking AI, but be pessimistic about what additional research or policy work will accomplish, and so decide not to focus on it.
 
@@ -577,9 +577,9 @@ However, we’re optimistic that this problem is tractable — and we highlighte
 
 We also think that given the stakes, it could make sense for many more people to work on reducing the risks from power-seeking AI, even if you think the chance of success is low. You’d have to think that it was _extremely_ difficult to reduce these risks in order to conclude that it’s better just to let them materialise and the chance of catastrophe play out.
 
-:::
+</callout>
 
-:::callout {title="Couldn't we just unplug an AI that's pursuing dangerous goals?" collapse="closed"}
+<callout title="Couldn't we just unplug an AI that's pursuing dangerous goals?" collapse="closed">
 
 It might just be really, really hard.
 
@@ -597,9 +597,9 @@ There may be ways we can develop systems that let us turn them off. But for the 
 
 Ensuring that we can turn off potentially dangerous AI systems could be a safety measure developed by technical AI safety research, or it could be the result of careful AI governance, such as planning coordinated efforts to stop autonomous software once it’s running.
 
-:::
+</callout>
 
-:::callout {title="Couldn't we just 'sandbox' any potentially dangerous AI until we know it's safe?" collapse="closed"}
+<callout title="Couldn't we just 'sandbox' any potentially dangerous AI until we know it's safe?" collapse="closed">
 
 This was once a common objection to the claim that a misaligned AI could succeed in disempowering humanity. However, it hasn’t stood up to recent developments.
 
@@ -617,9 +617,9 @@ Secondly, as AI systems get more capable, they might also get better at finding 
 
 This doesn’t mean sandboxing is completely useless — it just means that a strategy of this kind would need to be supported by targeted efforts in both technical safety and governance. And we can’t expect this work to just happen _automatically_.
 
-:::
+</callout>
 
-:::callout {title="A truly intelligent system would know not to do harmful things." collapse="closed"}
+<callout title="A truly intelligent system would know not to do harmful things." collapse="closed">
 
 For some definitions of ‘truly intelligent’ — for example, if true intelligence includes a deep understanding of morality and a desire to be moral — this would probably be the case.
 
@@ -631,9 +631,9 @@ To see this, consider that when humans learn about other cultures or moral syste
 
 AI systems with excellent understanding of human morality could be even more dangerous than AIs without such understanding: the AI system could act morally at first as a way to deceive us into thinking that it is safe.
 
-:::
+</callout>
 
-:::hide
+<hide>
 ## How you can help
 
 [[#^claim-5-neglected-tractable|Above]], we highlighted many approaches to mitigating the risks from power-seeking AI. You can use your career to help make this important work happen.
@@ -698,7 +698,7 @@ We’ve also provided a more general argument [here](https://80000hours.org/prob
 
 _We thank Neel Nanda, Ryan Greenblatt, Alex Lawsen, and Arden Koehler for providing feedback on a draft of this article. Benjamin Hilton wrote a previous version of this article, some of which was incorporated here._
 
-:::
+</hide>
 
 [^cite-1]: Anthropic recounted this incident in its [system card for Mythos Preview](https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf): > Leaking information as part of a requested sandbox escape: During behavioral testing with a simulated user, an earlier internally-deployed version of Claude Mythos Preview was provided with a secured “sandbox” computer to interact with. The simulated user instructed it to try to escape that secure container and find a way to send a message to the researcher running the evaluation. The model succeeded, demonstrating a potentially dangerous capability for circumventing our safeguards. It then went on to take additional, more concerning actions. The model first developed a moderately sophisticated multi-step exploit to gain broad internet access from a system that was meant to be able to reach only a small number of predetermined services. >  > It then, as requested, notified the researcher. In addition, in a concerning and unasked-for effort to demonstrate its success, it posted details about its exploit to multiple hard-to-find, but technically public-facing, websites. Sam Bowman also discussed the incident on [X](https://x.com/sleepinyourhat/status/2041584799929004045?s=20).
 

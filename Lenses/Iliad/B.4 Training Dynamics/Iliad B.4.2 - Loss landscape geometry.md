@@ -20,15 +20,15 @@ content::
 
 This problem explores the critical point structure of deep linear networks, following (Achour et al. 2024).
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (Diagonal decomposition).** Consider the **diagonal** case: $$d_{0} = d_{1} = \cdots = d_{L} = d$$, and the teacher is diagonal, $$M = \text{diag}(s_{1}, \ldots, s_{d})$$, with $$s_{1} > s_{2} > \cdots > s_{d} > 0$$. Restrict attention to diagonal weight matrices $$W_{l} = \text{diag}(w_{l}^{(1)}, \ldots, w_{l}^{(d)})$$. Show that the loss decomposes into $$d$$ independent scalar problems:
 
 $$
 \mathcal{L}= \frac{1}{2}\sum_{\alpha=1}^{d} \left(s_{\alpha} - \prod_{l=1}^{L} w_{l}^{(\alpha)}\right)^{2}
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 When all $$W_{l}$$ are diagonal, the product $$W = W_{L} \cdots W_{1}$$ is also diagonal with entries $$(W)_{\alpha\alpha}= \prod_{l=1}^{L} w_{l}^{(\alpha)}$$. The teacher $$M$$ is diagonal with entries $$s_{\alpha}$$. Then:
 
@@ -38,9 +38,9 @@ $$
 
 Since the different modes $$\alpha$$ share no parameters, the loss decomposes into $$d$$ independent scalar problems. $$\square$$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.2 (Scalar critical points).** For a single scalar mode with target $$s > 0$$, find all first-order critical points of $$\ell(w_{1}, w_{2}) = \frac{1}{2}(s - w_{1} w_{2})^{2}$$ at depth $$L = 2$$. Show that the critical points are:
 
 - The global minimum manifold: $$w_{1} w_{2} = s$$
@@ -49,9 +49,9 @@ Since the different modes $$\alpha$$ share no parameters, the loss decomposes in
 Classify the origin as a saddle point by computing the Hessian $$H$$ of $$\ell$$ at $$(0,0)$$ and showing it has both positive and negative eigenvalues.
 
 *Hint*: Write the gradient equations.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 For $$L = 2$$, the gradient equations are:
 
@@ -77,9 +77,9 @@ $$
 
 The eigenvalues are $$\pm s$$. Since $$s > 0$$, $$H$$ has one positive and one negative eigenvalue. The origin is a **strict saddle point**. $$\square$$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.3 (Critical-point structure).** Achour et al. (Achour et al. 2024) show that every first-order critical point $$\theta = (W_{1}, \ldots, W_{L})$$ satisfies: there exists a subset $$S \subseteq \{1, \ldots, d\}$$ such that
 
 $$
@@ -87,9 +87,9 @@ W = W_{L} \cdots W_{1} = P_{S}\, M
 $$
 
 where $$P_{S} = U_{S} U_{S}^{\top}$$ is the orthogonal projector onto the span of the left singular vectors $$\{u_{\alpha}\}_{\alpha \in S}$$ of $$M$$. For the diagonal case $$M = \text{diag}(s_{1}, \ldots, s_{d})$$, write the value of the loss at the critical point corresponding to $$S = \{1, \ldots, r\}$$ with $$r < d$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 At the critical point $$W = P_{S} M$$ with $$S = \{1, \ldots, r\}$$, the student retains only the first $$r$$ modes: $$W = \text{diag}(s_{1}, \ldots, s_{r}, 0, \ldots, 0)$$. The loss is:
 
@@ -99,9 +99,9 @@ $$
 
 This is strictly positive whenever $$r < d$$ (since all $$s_{\alpha} > 0$$), so these are not global minima. By the Hessian analysis (extending Exercise 3.2), the direction corresponding to "switching on" a missing mode $$\alpha \notin S$$ is a descent direction, making these critical points saddle points. All critical points with $$|S| = d$$ have $$W = M$$ and $$\mathcal{L}= 0$$: these are the global minima. Therefore there are **no spurious local minima** — every local minimum is global. $$\square$$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.4 (Symmetry of the global minima).** The group $$GL_{h} := GL_{d_1}\times \cdots \times GL_{d_{L-1}}$$ acts on the weights by:
 
 $$
@@ -109,9 +109,9 @@ $$
 $$
 
 Verify that the student map $$\mu(\theta) = W_{L} \cdots W_{1}$$ is invariant under this action: $$\mu(g \cdot \theta) = \mu(\theta)$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Under the group action:
 
@@ -123,4 +123,4 @@ All $$g_{l}$$ and $$g_{l}^{-1}$$ factors cancel telescopically. This means every
 
 For the dimension of the set of global minima, this invariance means the following. The global minima form the fiber $$\mu^{-1}(M)$$, which contains the entire orbit $$GL_{h} \cdot \theta^{*}$$ for any global minimizer $$\theta^{*}$$. The orbit has dimension $$\sum_{l=1}^{L-1}d_{l}^{2}$$ (the dimension of $$GL_{h}$$), so the set of global minima is a **continuous manifold of very high dimension** — far from being isolated points. $$\square$$
 
-:::
+</callout>

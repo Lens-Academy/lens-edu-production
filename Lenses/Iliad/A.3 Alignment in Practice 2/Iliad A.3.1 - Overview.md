@@ -20,7 +20,7 @@ content::
 
 - Calculus, and linear algebra
 
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 - Know the causal structure of a transformer
 - Know the steps of transformer training (pretraining, RLHF, constitutional AI, and RLVR) along with what they try to do with respect to alignment & capabilities, and where they fall short with respect to alignment & capabilities
@@ -28,7 +28,7 @@ content::
 - Know what chain of thought monitoring tries to do, and its shortcomings
 - Know broadly the techniques AI control recommends
 
-:::
+</callout>
 
 %% Facilitator logistics (hidden from learners):
 \## Roadmap for today

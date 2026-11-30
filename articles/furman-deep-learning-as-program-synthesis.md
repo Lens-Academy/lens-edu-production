@@ -243,11 +243,11 @@ Still, the question remains: **is this the exception or the rule?** It would be 
 
 Unfortunately, mechanistic interpretability is not yet enough to settle the question. The settings where today's mechanistic interpretability tools provide such clean, complete, and unambiguously correct results[^note-clean-results-caveat] are very rare.
 
-:::callout {title="Aren't most networks uninterpretable? Why this doesn't disprove the thesis." collapse="closed"}
+<callout title="Aren't most networks uninterpretable? Why this doesn't disprove the thesis." collapse="closed">
 Should we not take the lack of such clean mechanistic interpretability results as **active counterevidence** against our hypothesis? If models were truly learning programs in general, shouldn't those programs be readily apparent? Instead the internals of these systems appear far more "messy."
 
 This objection is a serious one, but it makes a leap in logic. It conflates the statement "our current methods have not found a clean programmatic structure" with the much stronger statement "no such structure exists." In other words, _absence of evidence is not evidence of absence_[^note-10]. The difficulty we face may not be an absence of structure, but a mismatch between the network's chosen representational scheme and the tools we are currently using to search for it.
-:::
+</callout>
 
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/iFymqTKHgftbzqMy7/yhcrw67yxwml3ebmpp4p)
 
@@ -315,7 +315,7 @@ Consider the task of image classification. A function that takes a 1024x1024 pix
 
 The textbook answer to this question is the **Universal Approximation Theorem (UAT)**. This theorem states that a neural network with a single hidden layer can, given enough neurons, approximate any continuous function to arbitrary accuracy. On its face, this seems to resolve the issue entirely.
 
-:::callout {title="A precise statement of the Universal Approximation Theorem" collapse="closed"}
+<callout title="A precise statement of the Universal Approximation Theorem" collapse="closed">
 
 Let $\sigma$ be a continuous, non-polynomial function. Then for every continuous function $f$ from a compact subset of $\mathbb{R}^n$ to $\mathbb{R}^m$, and some $\varepsilon>0$, we can choose the number of neurons $k$ large enough such that there exists a network $g$ with
 
@@ -326,7 +326,7 @@ $$
 where $g(x)= C \cdot \bigl(\sigma \circ (A\cdot x + b)\bigr)$ for some matrices $A\in\mathbb{R}^{k\times n}$, $b\in\mathbb{R}^k$, and $C\in\mathbb{R}^{m\times k}$.
 
 See [here](https://en.wikipedia.org/wiki/Universal_approximation_theorem#Arbitrary-width_case) for a proof sketch. In plain English, this means that for any well-behaved target function $f$, you can always make a one-layer network $g$ that is a "good enough" approximation, just by making the number of neurons $k$ sufficiently large.
-:::
+</callout>
 
 Note that the network here is a shallow one - the theorem doesn't even explain why you need _deep_ networks, an issue we'll return to when we talk about _depth separations_. In fact, one can prove theorems like this without even needing _neural networks_ at all - the theorem directly parallels the classic [Stone-Weierstrass theorem](https://en.wikipedia.org/wiki/Stone%E2%80%93Weierstrass_theorem) from analysis, which proves a similar statement for polynomials.
 
@@ -336,7 +336,7 @@ The UAT, then, is not a satisfying explanation. In fact, it's a mathematical res
 
 This is not merely a weakness of the UAT's particular proof; it is a fundamental property of high-dimensional spaces. Classical results in approximation theory show that this exponential scaling is not just an _upper_ bound on what's needed, but a strict **lower bound**. These theorems prove that _any_ method that aims to approximate _arbitrary_ smooth functions is doomed to suffer the curse of dimensionality.
 
-:::callout {title="The parameter count lower bound" collapse="closed"}
+<callout title="The parameter count lower bound" collapse="closed">
 
 There are many results proving various lower bounds on the parameter count available in the literature under different technical assumptions.
 
@@ -347,7 +347,7 @@ n \gtrsim \varepsilon^{-d/r}
 $$
 
 where $r$ is a measure of the function's smoothness. To maintain a constant error $\varepsilon$ as the dimension $d$ increases, the number of parameters $n$ must grow exponentially. This confirms that no clever trick can escape this fate _if the target functions are arbitrary_.
-:::
+</callout>
 
 The real lesson of the Universal Approximation Theorem, then, is not that neural networks are powerful. The real lesson is that **if the functions we learn in the real world were arbitrary, deep learning would be impossible.** The empirical success of deep learning with a reasonable number of parameters is therefore a profound clue about the _nature of the problems themselves_: they must have structure.
 
@@ -361,7 +361,7 @@ One of the most relevant results comes from considering _Boolean circuits_, whic
 
 This offers an explanation for how neural networks might evade the curse of dimensionality. Their effectiveness would stem not from an ability to represent _any_ high-dimensional function, but from their suitability for representing the tiny, structured subset of functions that have efficient programs. The problems seen in practice, from image recognition to language translation, appear to belong to this special class.
 
-:::callout {title="Why compositionality, specifically? Evidence from depth separation results." collapse="closed"}
+<callout title="Why compositionality, specifically? Evidence from depth separation results." collapse="closed">
 
 The argument so far is that real-world problems must have some special "structure" to escape the curse of dimensionality, and that this structure is _program structure or compositionality_. But how can we be sure? Yes, approximation theory requires that we must have _something_ that differentiates our target functions from arbitrary smooth functions in order to avoid needing exponentially many parameters, but it does not specify _what_. The structure does not necessarily have to be compositionality; it could be something else entirely.
 
@@ -376,7 +376,7 @@ Individually, many of these examples are mathematical constructions, too specifi
 A shallow network, by contrast, has no room for this kind of sequential processing. It must compute its output in a single, parallel step. While it can still perform "piece-by-piece" computation (which is what its _width_ allows), it cannot perform "step-by-step" computation. Faced with an inherently sequential problem, a shallow network is forced to simulate the entire multi-step computation at once. This can be highly inefficient, in the same way that simulating a sequential program on a highly parallel machine can sometimes require exponentially more resources.
 
 This provides a parallel to classical complexity theory. The distinction between depth and width in neural networks mirrors the distinction between sequential (P) and parallelizable (NC) computation. Just as it is conjectured that some problems are inherently sequential and cannot be efficiently parallelized (the NC ≠ P conjecture), these theorems show that some functions are inherently deep and cannot be efficiently "flattened" into a shallow network.
-:::
+</callout>
 
 ## **The paradox of generalization** ^the-paradox-of-generalization
 

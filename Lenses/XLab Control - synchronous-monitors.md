@@ -67,10 +67,10 @@ from:: There are many options for what to do with actions that look too suspicio
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Kaufman, Adam, and James Lucassen. "Blocking Live Failures with Synchronous Monitors." *LessWrong*, 30 Mar. 2026. [lesswrong.com](https://www.lesswrong.com/posts/e4G4E56ZiQqjXSxLp/blocking-live-failures-with-synchronous-monitors)
 *The post this lesson assigns: the detection-versus-prevention split, attack latency and rate of damage as the two axes that decide whether an asynchronous monitor is enough, and the case for blocking monitors where they are not.*
 
 XLab. "Blocking live failures with synchronous monitors." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/synchronous-monitors)
 *The source lesson this page adapts.*
-:::
+</callout>

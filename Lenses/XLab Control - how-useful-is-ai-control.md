@@ -35,7 +35,7 @@ Control's mechanism for reduction in x-risk is centered around the claims that
 - Given this catch-all, we would be able to prevent any scheming-induced catastrophic behaviors such as [exfiltrations](https://aligned.substack.com/p/self-exfiltration), [[../Lenses/XLab Control - rogue-deployments|rogue deployments]], [research sabotages](https://www.lesswrong.com/posts/LByP4qsF8a4g7Pz3p/research-sabotage-in-ml-codebases), etc.
 - Control aims to be this catch-all.
 
-:::callout {title="Terms used on this page" tone="neutral" collapse="closed"}
+<callout title="Terms used on this page" tone="neutral" collapse="closed">
 **X-risk.** Existential risk: the risk of an outcome that permanently destroys humanity's potential, a few avenues being extinction or an irreversible loss of control over the future.
 
 **Transformatively useful AI (TUAI).** AI capable enough to significantly accelerate the pace of safety research.
@@ -55,7 +55,7 @@ Control's mechanism for reduction in x-risk is centered around the claims that
 **Control evaluation.** An evaluation that stages mock attacks to estimate whether a protocol would catch a real schemer trying its best to subvert it.
 
 **Slop.** Plausible-looking but low-quality or subtly wrong AI output. Slop degrades AI-produced research, including safety research.
-:::
+</callout>
 
 We will refer to this overall plan, in which each controlled generation of AI aligns and builds the next until superintelligence is reached, as bootstrapping. Control's role is to keep that plan on the rails while it runs, not to carry out the alignment research itself.
 
@@ -63,13 +63,13 @@ We will refer to this overall plan, in which each controlled generation of AI al
 
 *The bootstrapping loop: each controlled generation of AI does alignment research, builds the next generation, and hands off, until superintelligence is reached.*
 
-:::callout {title="The loop, step by step" tone="neutral" collapse="closed"}
+<callout title="The loop, step by step" tone="neutral" collapse="closed">
 1. Generation N is a transformatively useful AI (TUAI) that can help us align and build the following generation.
 2. Gen N performs alignment research and helps build the next generation, Gen N+1.
 3. Handoff: Gen N+1, which should be more capable and aligned by Gen N's research if the plan works, takes over as the builder.
 4. Gen N+1 aligns and builds Gen N+2, which takes over alignment research and helps build the next generation.
 5. The loop repeats until superintelligence is reached, which is called bootstrapping.
-:::
+</callout>
 
 #### Text
 content::
@@ -104,7 +104,7 @@ Note that some of these arguments are partially right; a response that identifie
 
 Keep each response to at most 80 words. After you send it, you will see an example response that defenders of control give.
 
-:::callout {title="Toolbox: ideas from earlier lessons to use in your responses" tone="neutral" collapse="closed"}
+<callout title="Toolbox: ideas from earlier lessons to use in your responses" tone="neutral" collapse="closed">
 - **The decomposition.** P(unacceptable) = P(unacceptable | scheming) x P(scheming) + P(unacceptable | not scheming) x P(not scheming); control minimizes the first conditional.
 - **Worst-case assumption.** Control conditions on the model scheming; the question is "what happens if it does," never "has it misbehaved."
 - **Catch as win condition.** Incriminating a schemer beyond a reasonable doubt is treated as a win; a caught model can be resampled, interrogated, honeypotted, and used to harden protocols. See [[../Lenses/XLab Control - catching-ais-red-handed|Catching AIs red-handed]].
@@ -113,7 +113,7 @@ Keep each response to at most 80 words. After you send it, you will see an examp
 - **Bootstrapping.** Extract useful work from controlled early superhuman models to make progress on aligning the more capable models where control is less helpful.
 - **The control window.** The gap between "transformatively useful" and "uncontrollable"; control's value depends on this window being long enough.
 - **Evaluation limits.** Dangerous-capability evaluations lose informativeness under sandbagging (measured capability understates real capability) or a red-team ceiling (the red team can't match the model's attack space).
-:::
+</callout>
 
 #### Question: Open
 id:: 73c1c7ba-1403-45ae-8a7c-f9820b855ef8
@@ -223,7 +223,7 @@ The rest of this unit puts numbers on the question this lesson framed. [[../Lens
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Wentworth, John. "The Case Against AI Control Research." *LessWrong*, 21 Jan. 2025. [lesswrong.com](https://www.lesswrong.com/posts/8wBN8cdNAv3c7vt6p/the-case-against-ai-control-research)
 *The post this lesson answers: it argues that intentional scheming in early transformatively useful AI is a small slice of the x-risk probability mass, and that the median doom path is slop rather than scheming.*
 
@@ -253,4 +253,4 @@ Shlegeris, Buck. "Scalable oversight as a quantitative rather than qualitative p
 
 XLab. "How useful is AI control?" *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/how-useful-is-ai-control/how-useful-is-ai-control)
 *The source lesson this page adapts.*
-:::
+</callout>

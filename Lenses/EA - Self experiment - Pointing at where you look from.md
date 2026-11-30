@@ -14,12 +14,11 @@ This experiment comes from Douglas Harding, an English philosopher who described
 
 The method page of this module explains why you predict first and rate afterwards, and when to stop.
 
-#### Callout: Before you start
-tone:: amber
+<callout title="Before you start" tone="amber">
 #### Text
 content::
 This takes about two minutes and is low intensity. Stop if you feel frightened, unreal or detached from your body, and do not repeat it if that feeling lasts after you stop. The method page lists what to do then.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: f47502b3-9a39-4d2a-abe6-a9f58f6730cf

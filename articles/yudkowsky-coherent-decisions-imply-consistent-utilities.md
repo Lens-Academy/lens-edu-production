@@ -79,7 +79,7 @@ Are there any grounds besides "we like a certain mathematical formalism and your
 
 (Feel free to try to answer this yourself before continuing...)
 
-:::callout {title="Click here to reveal and continue" collapse="closed"}
+<callout title="Click here to reveal and continue" collapse="closed">
 Suppose I tell you that I prefer pineapple to mushrooms on my pizza. Suppose you're about to give me a slice of mushroom pizza; but by paying one penny ($0.01) I can instead get a slice of pineapple pizza (which is just as fresh from the oven). It seems realistic to say that most people with a pineapple pizza preference would probably pay the penny, if they happened to have a penny in their pocket.[^note-1]
 
 After I pay the penny, though, and just before I'm about to get the pineapple pizza, you offer me a slice of onion pizza instead—no charge for the change! If I was telling the truth about preferring onion pizza to pineapple, I should certainly accept the substitution if it's free.
@@ -87,7 +87,7 @@ After I pay the penny, though, and just before I'm about to get the pineapple pi
 And then to round out the day, you offer me a mushroom pizza instead of the onion pizza, and again, since I prefer mushrooms to onions, I accept the swap.
 
 I end up with exactly the same slice of mushroom pizza I started with... and one penny poorer, because I previously paid $0.01 to swap mushrooms for pineapple.
-:::
+</callout>
 
 This seems like a _qualitatively_ bad behavior on my part. By virtue of my incoherent preferences which cannot be given a consistent ordering, I have shot myself in the foot, done something self-defeating. We haven't said _how_ I ought to sort out my inconsistent preferences. But no matter how it shakes out, it seems like there must be _some_ better alternative—some better way I could reason that wouldn't spend a penny to go in circles. That is, I could at least have kept my original pizza slice and not spent the penny.
 
@@ -255,7 +255,7 @@ And that's why _the thingies you multiply probabilities by_—the thingies that 
 
 Well... actually we just argued[^note-6] that probabilities for [mutually exclusive](https://www.lesswrong.com/w/exclusive_exhaustive) outcomes should sum to _no more than 1._ What would be an example showing that, for non-dominated strategies, the probabilities for [exhaustive](https://www.lesswrong.com/w/exclusive_exhaustive) outcomes should sum to no less than 1?
 
-:::callout {title="Why exhaustive outcomes should sum to at least 1" collapse="closed"}
+<callout title="Why exhaustive outcomes should sum to at least 1" collapse="closed">
 Suppose that, in exchange for 1 apple, I credibly offer:
 
 -   To pay you 1.1 apples if a coin comes up heads.
@@ -265,7 +265,7 @@ Suppose that, in exchange for 1 apple, I credibly offer:
 If the probabilities you assign to these three outcomes sum to say 0.9, you will refuse to trade 1 apple for 1.1 apples.
 
 (This is strictly dominated by the strategy of agreeing to trade 1 apple for 1.1 apples.)
-:::
+</callout>
 
   
 

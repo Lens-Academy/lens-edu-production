@@ -779,7 +779,7 @@ The current study re-analyzed the data reported in previous meta-analyses that e
 
 **Writing – review & editing:** Carmela A. White, Bob Uttl, Mark D. Holder.
 
-:::hide
+<hide>
 ## References ^references
 
 1. Seligman MEP, Rashid T, Parks AC. Positive psychotherapy. *Am Psychol.* 2006; 61: 774–788. <https://doi.org/10.1037/0003-066X.61.8.774> PMID: 17115810
@@ -913,4 +913,4 @@ The current study re-analyzed the data reported in previous meta-analyses that e
 129. Passmore H-A, Holder MD. Noticing nature: Individual and social benefits of a two-week intervention. 2016; 0: 1–10. <https://doi.org/10.1080/17439760.2016.1221126>
 130. Kushlev K, Heintzelman SJ, Lutes LD, Wirtz D, Oishi S, Diener E. ENHANCE: Design and rationale of a randomized controlled trial for promoting enduring happiness & well-being. *Contemp Clin Trials*. 2017; 52: 62–74. <https://doi.org/10.1016/j.cct.2016.11.003> PMID: 27838475
 
-:::
+</hide>

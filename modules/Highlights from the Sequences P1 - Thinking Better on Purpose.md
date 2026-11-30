@@ -14,23 +14,23 @@ content::
 
 Humans can not only think, but think about our own thinking. This makes it possible for us to recognize the shortcomings of our default reasoning and work to improve it – the project of human rationality.
 
-::card[[../Lenses/HftS - The Lens That Sees Its Flaws]]
+<card>[[../Lenses/HftS - The Lens That Sees Its Flaws]]</card>
 
-::card[[../Lenses/HftS - What Do We Mean By Rationality]]
+<card>[[../Lenses/HftS - What Do We Mean By Rationality]]</card>
 
-::card[[../Lenses/HftS - Humans are not automatically strategic]]
+<card>[[../Lenses/HftS - Humans are not automatically strategic]]</card>
 
-::card[[../Lenses/HftS - Use the Try Harder, Luke]]
+<card>[[../Lenses/HftS - Use the Try Harder, Luke]]</card>
 
-::card[[../Lenses/HftS - Your Strength as a Rationalist]]
+<card>[[../Lenses/HftS - Your Strength as a Rationalist]]</card>
 
-::card[[../Lenses/HftS - The Meditation on Curiosity]]
+<card>[[../Lenses/HftS - The Meditation on Curiosity]]</card>
 
-::card[[../Lenses/HftS - The Importance of Saying Oops]]
+<card>[[../Lenses/HftS - The Importance of Saying Oops]]</card>
 
-::card[[../Lenses/HftS - The Martial Art of Rationality]]
+<card>[[../Lenses/HftS - The Martial Art of Rationality]]</card>
 
-::card[[../Lenses/HftS - Twelve Virtues of Rationality]]
+<card>[[../Lenses/HftS - Twelve Virtues of Rationality]]</card>
 
 # Lens: The Lens That Sees Its Flaws
 source:: [[../Lenses/HftS - The Lens That Sees Its Flaws]]

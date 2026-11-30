@@ -68,6 +68,6 @@ However, in some cases, you can be fairly certain of making a positive counterfa
 
 All in all, we think it’s important to take leverage seriously when making career decisions. This might not mean pursuing a high-leverage role immediately, but it could mean getting yourself in a [good position to take on](https://probablygood.org/core-concepts/career-capital/) an influential role in the future.
 
-:::callout {title="Additional resources" collapse="closed"}
+<callout title="Additional resources" collapse="closed">
 - [Our SELF framework for assessing the impact of roles](https://probablygood.org/core-concepts/self-framework/)
-:::
+</callout>

@@ -65,10 +65,10 @@ feedback-instructions:: Two or three sentences in reply: confirm what is there, 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Pan, Alexa. "A taxonomy of barriers to trading with early misaligned AIs." *LessWrong*, 21 Apr. 2026. [lesswrong.com](https://www.lesswrong.com/posts/wHc2w6WuHev42d4n8/a-taxonomy-of-barriers-to-trading-with-early-misaligned-ais)
 *This part's reading: the post from its opening (summary, key takeaways, disagreements with earlier work) through the basic structure of deals, what we can buy and pay, and the section on insufficient gains from trade.*
 
 XLab. "A taxonomy of barriers to trading with early misaligned AIs." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-5/barriers-to-trading)
 *The source lesson this page adapts, including the payment map demo rebuilt here as a widget.*
-:::
+</callout>

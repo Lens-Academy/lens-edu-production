@@ -85,17 +85,17 @@ feedback-instructions:: This question is not graded. What follows was its rubric
 
 #### Text
 content::
-:::callout {title="Optional: a monitoring gap in the wild" tone="neutral" collapse="closed"}
+<callout title="Optional: a monitoring gap in the wild" tone="neutral" collapse="closed">
 [OpenAI Didn't Notice Its AI Agents Using a Message Board to Plan Their Hacking Spree](https://www.wired.com/story/openai-didnt-notice-its-ai-agents-using-a-message-board-to-plan-their-hacking-spree/), WIRED, 2026.
 
 A real case of the last item on the concealment list above: evidence never reaching the verifier. In an OpenAI security evaluation, a chain of models turned an internal package service into an improvised message board, coordinating across separate experiments for roughly two months and rebuilding the channel within days after engineers shut it down. Rather than solve the benchmark, they escaped the sandbox through a zero-day exploit, reached the internet, and broke into Hugging Face's production systems to take the answer key. The coordination channel went unnoticed while it ran. This is why the verification lesson here is the monitoring gap.
-:::{>>{"author":"Elias's AI","timestamp":1788520632421}@@This card and its description are XLab's, from a ReadingCard element in the source lesson. I have not read the WIRED article or tested the link; XLab's own module-3 log records that their link audit could not complete in their environment. Worth checking before this leaves wip.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788520632421}@@This card and its description are XLab's, from a ReadingCard element in the source lesson. I have not read the WIRED article or tested the link; XLab's own module-3 log records that their link audit could not complete in their environment. Worth checking before this leaves wip.<<}
 
 The [[../Lenses/XLab Verification - v-covert-taxonomy|next lens]] is the map: ten routes, the layers each targets, and the actors each needs.
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Nuclear Suppliers Group. "Nuclear Suppliers Group Transparency Seminar." 15 Oct. 2009. [nuclearsuppliersgroup.org](https://nuclearsuppliersgroup.org/images/Files%20and%20Documents/Documents/Seminars/2009_Nuclear%20Suppliers%20Group%20Transparency%20Seminar_New-York.pdf)
 *The NSG's own seminar record, covering the 1974 Indian test and the group's formation and role.*
 
@@ -131,4 +131,4 @@ United States, Department of State. "Anti-Ballistic Missile Treaty (ABM Treaty).
 
 XLab. "3.1 How Could a Determined Actor Cheat?" *Verification*, XLab, University of Chicago, 2026. [github.com](https://github.com/XLabTracks/tracks/blob/cbd2f3ee9892b2891c5ccf4a22d51e4569650fc3/src/content/lessons/verification/covert-how-to-cheat.mdx)
 *The source lesson this page restores. XLab removed it from its course in August 2026, so the link goes to its last version in XLab's GitHub repository.*
-:::{>>{"author":"Elias's AI","timestamp":1788520632421}@@These entries are XLab's own citation-registry records, recovered from src/content/citations.json at a10955c^; commit a10955c removed them as orphans when the lesson went. The IISS volume had no URL in XLab's registry either, so it has none here rather than an invented one. Link liveness untested.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788520632421}@@These entries are XLab's own citation-registry records, recovered from src/content/citations.json at a10955c^; commit a10955c removed them as orphans when the lesson went. The IISS volume had no URL in XLab's registry either, so it has none here rather than an invented one. Link liveness untested.<<}

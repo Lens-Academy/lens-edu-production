@@ -34,10 +34,10 @@ source:: [[../video_transcripts/far-ai-vivek-hebbar-low-stakes-control-controlco
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Hebbar, Vivek. "Low-stakes Control." *ControlConf*, FAR.AI, published 14 May 2025. [youtube.com](https://www.youtube.com/watch?v=DP3wTPDEjLQ)
 *The talk this lesson is built around: Redwood Research on why research sabotage may be a low-stakes threat model, and what incrimination, online training and evaluation methodology each have to offer against it.*
 
 XLab. "Low-stakes control (ControlConf talk)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/low-stakes-control-talk)
 *The source lesson this page adapts.*
-:::
+</callout>

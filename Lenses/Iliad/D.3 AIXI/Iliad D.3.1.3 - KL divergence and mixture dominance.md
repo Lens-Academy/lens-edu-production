@@ -23,7 +23,7 @@ The KL divergence between two joint distributions over a length-$$n$$ history sp
 
 We introduce two pieces of notation that will be used throughout the rest of the worksheet:
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.1 (Cumulative and per-step KL).** For environments / predictors $$\nu, \rho$$, horizon $$n \geq 1$$, and $$1 \leq t \leq n$$, the **cumulative joint KL** and the **expected per-step KL at step $$t$$** are
 
@@ -35,9 +35,9 @@ with the conventions $$0 \ln \tfrac{0}{q}:= 0$$ for $$q \geq 0$$ and $$p \ln \tf
 
 We write $$D_{\infty}(\nu \parallel \rho) := \lim_{t \to \infty}D_{t}(\nu \parallel \rho)$$ and $$D^{\mu}_{\infty} := D_{\infty}(\mu \parallel \xi)$$.
 
-:::
+</callout>
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 2.2 (KL divergence is non-negative).** For any environments $$\nu, \rho$$ and any horizon $$n \geq 1$$ and step $$1 \leq t \leq n$$:
 
@@ -47,9 +47,9 @@ We write $$D_{\infty}(\nu \parallel \rho) := \lim_{t \to \infty}D_{t}(\nu \paral
 
 Proof in Appendix B.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.1 (Telescoping KL) [10].** Show by induction on $$n$$ that for all environments $$\nu, \rho$$,
 
 $$
@@ -58,14 +58,14 @@ $$
 
 where on the right-hand side, the $$t=1$$ summand uses the conventions $$\nu(x_{1} \mid x_{<1}) := \nu(x_{1})$$, $$\rho(x_{1} \mid x_{<1}) := \rho(x_{1})$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 For the induction step, factor $$\nu(x_{1:n}) = \nu(x_{<n})\,\nu(x_{n} \mid x_{<n})$$ (and likewise for $$\rho$$) inside the log; the log splits additively into two pieces matching $$D_{n-1}(\nu \parallel \rho)$$ and $$d_{n}(\nu \parallel \rho)$$.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By induction on $$n$$.
 
@@ -83,21 +83,21 @@ $$
 \begin{aligned}&D_{n}(\nu \parallel \rho) \\ ~&=~ \sum_{x_{1:n} \in \mathbb{B}^n}\nu(x_{1:n}) \,\ln \frac{\nu(x_{1:n})}{\rho(x_{1:n})}\\ ~&=~ \sum_{x_{1:n}}\nu(x_{n} \mid x_{<n}) \nu(x_{<n}) \,\ln \frac{\nu(x_{n} \mid x_{<n})\,\nu(x_{<n})}{\rho(x_{n} \mid x_{<n})\,\rho(x_{<n})}\\ ~&=~ \sum_{x_{1:n}}\nu(x_{n} \mid x_{<n}) \nu(x_{<n}) \left[\ln \frac{\nu(x_{n} \mid x_{<n})}{\rho(x_{n} \mid x_{<n})}~+~ \ln \frac{\nu(x_{<n})}{\rho(x_{<n})}\right]. \\ ~&=~ \underbrace{\sum_{x_{<n}} \nu(x_{<n}) \sum_{x_n} \nu(x_n \mid x_{<n}) \ln \frac{\nu(x_{n} \mid x_{<n})}{\rho(x_{n} \mid x_{<n})} }_{d_n(\nu \parallel \rho)}\\&\qquad ~+~ \sum_{x_{1:n}}\nu(x_{n} \mid x_{<n}) \nu(x_{<n}) \ln \frac{\nu(x_{<n})}{\rho(x_{<n})}\\ ~&=~ d_{n}(\nu \parallel \rho) ~+~ \underbrace{\sum_{x_{<n}} \nu(x_{<n}) \ln \frac{\nu(x_{<n})}{\rho(x_{<n})}}_{D_{n-1}(\nu \parallel \rho)}\cancel{\sum_{x_n} \nu(x_n \mid x_{<n})}\\ ~&=~ d_{n}(\nu \parallel \rho) + D_{n-1}(\nu \parallel \rho) ~=~ d_{n}(\nu \parallel \rho) + \sum_{t=1}^{n-1}d_{t}(\nu \parallel \rho) = \sum_{t=1}^{n}d_{t}(\nu \parallel \rho)\end{aligned}
 $$
 
-:::
+</callout>
 
 \## 3. Mixture dominance
 
 The mixture $$\xi$$ never assigns much less probability than any single environment weighted by its prior. This single inequality is the engine behind the cumulative bound of Section 4 below: dividing through gives $$\mu(x)/\xi(x) \leq 1/w_{\mu}$$, which is then fed into Pinsker and the chain rule in the proof of the main cumulative bound.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (Mixture dominance) [05].** Show that for every $$\nu \in {\mathcal{M}}$$ and every $$x \in \mathbb{B}^{*}$$,
 
 $$
 \xi(x) ~\geq~ w_{\nu} \cdot \nu(x).
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By Definition 1.2, $$\xi(x) = \sum_{\nu' \in {\mathcal{M}}}w_{\nu'}\,\nu'(x)$$. Every term in this sum is non-negative, so dropping all terms except the one with $$\nu' = \nu$$ can only decrease the sum:
 
@@ -105,9 +105,9 @@ $$
 \xi(x) ~=~ \sum_{\nu' \in {\mathcal{M}}}w_{\nu'}\, \nu'(x) ~\geq~ w_{\nu}\, \nu(x).
 $$
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Solomonoff specialization).** Under the Solomonoff prior, $$w_{\nu} = 2^{-K(\nu)}$$, so the bound becomes
 
@@ -117,4 +117,4 @@ $$
 
 This is what makes $$\xi_{U}$$ *universal*: a single predictor dominates the entire computable model class up to a factor that depends only on the model's description length.
 
-:::
+</callout>

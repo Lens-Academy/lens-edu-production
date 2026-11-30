@@ -295,7 +295,7 @@ Sôphrosynê = self-discipline, temperance, one of the Stoic cardinal virtues.
 
 Sunkatathesis = the discipline of assent.
 
-:::hide
+<hide>
 ## 8\. References and Further Readings ^8-references-and-further
 
 -   Algra, K. (2003) Stoic theology. In: B. Inwood (ed.) _The Cambridge Companion to the Stoics_. Cambridge University Press.
@@ -362,4 +362,4 @@ Sunkatathesis = the discipline of assent.
 -   Verbeke, G. (1983) _The Presence of Stoicism in Medieval Thought_. Catholic University of America Press.
 -   White, M.J. (2003) Stoic natural philosophy. In: B. Inwood (ed.) _The Cambridge Companion to the Stoics_. Cambridge University Press.
 -   Wilson, E. (2014) _The Greatest Empire: A Life of Seneca_. Oxford University Press.
-:::
+</hide>

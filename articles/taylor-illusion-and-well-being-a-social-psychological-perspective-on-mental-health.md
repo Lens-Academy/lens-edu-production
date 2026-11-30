@@ -258,7 +258,7 @@ In conclusion, the overriding implication that we draw from our analysis of this
 
 [^note-inconsistent-information]: Hastie and Kumar (1979) and others (see Higgins & Bargh, 1987, for a review) have found that under certain circumstances, inconsistent information is better recalled than consistent information. This finding appears to occur primarily under impression-formation conditions, however, which are unlikely to characterize self-inference.
 
-:::hide
+<hide>
 ## References ^references
 
 - Abramson, L. Y., & Alloy, L. B. (1981). Depression, non-depression, and cognitive illusions: A reply to Schwartz. *Journal of Experimental Psychology*, 110, 436-447.
@@ -506,4 +506,4 @@ Revision received June 25, 1987
 
 Accepted June 30, 1987 ■
 
-:::
+</hide>

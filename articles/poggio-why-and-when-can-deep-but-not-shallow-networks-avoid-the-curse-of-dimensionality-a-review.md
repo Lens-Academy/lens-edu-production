@@ -574,7 +574,7 @@ This work was supported by the Center for Brains, Minds and Machines (CBMM), fun
 -   \[55\] F. Girosi and T. Poggio, “Networks and the best approximation property,” _Biological Cybernetics_, vol. 63, pp. 169–176, 1990.
 -   \[56\] M. Anthony and P. Bartlett, _Neural Network Learning - Theoretical Foundations_. Cambridge University Press, 2002.
     
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix: observations, theorems and conjectures ^appendix
 
 ### 1 Boolean Functions ^appendix-1-boolean-functions
@@ -916,7 +916,7 @@ _Claim: Suppose that $I_{S_{n}}[f]$ has $M$ (convex, possibly degenerate) global
     
 Noteworthy features of generalization by “repeat SGD” is that the intrinsic noise associated with SGD wrt GD is the key to its generalization properties. The intuition is that because of the implicit noise, SGD finds with high probability structurally stable zeros (that are robust wrt to perturbations of the weights) and these coincide with $CV_{loo}$stable solutions.
 
-:::
+</callout>
 
 [^note-1]: We conjecture that the result may be similar to other examples in section [[#^4-2-lower-bounds-and|4.2]]. It says that among the class of functions that are piecewise linear, there exist functions that can be synthesized by deep networks with a certain number of units but require a much large number of units to be synthesized by shallow networks
 

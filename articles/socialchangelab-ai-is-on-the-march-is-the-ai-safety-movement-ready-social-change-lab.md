@@ -32,11 +32,11 @@ AI safety
 
 AI is reshaping the world at unprecedented speed. This report maps the emerging civil-society response – who is organising, what strategies they are using, and where the gaps are.
 
-:::callout {title="Key findings"}
+<callout title="Key findings">
 - **<0.1%** of global AI investment in 2024 went to safety research, out of over $250 billion invested in AI development
 - **2/3** of the UK public are worried about AI’s impact on jobs, democracy, and personal freedom - yet feel powerless to influence its direction
 - **4** strategic clusters of civil-society response identified: protest and mobilisation; narrative-shaping and watchdogs; public literacy and democratic engagement; and field-building and political lobbying
-:::
+</callout>
 
 ## Why this matters
 

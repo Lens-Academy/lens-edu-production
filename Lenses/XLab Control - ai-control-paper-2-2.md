@@ -42,8 +42,7 @@ id:: e4b67e8c-ce17-4b65-98ca-7d0cff202f0e
 content:: Suppose the red team lowers its opportunity cutoff. With $s$ and $c$ read as the average odds of its attempts, what happens to each term of $P(\text{red wins}) = \frac{s}{s + c} \cdot \left(1 - (1 - s - c)^k\right)$, and to the red team's overall win probability?
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and the most important thing they missed, then give this answer so they leave with it: "Term B rises, because more attack attempts make it more likely that some decisive attempt occurs. But the added attempts are drawn from worse opportunities, where backdoors are inherently more visible, so the average $c$ rises and the average $s$ falls, and Term A, the probability that a decisive attempt is successfully deployed, drops. Near the rare end the Term B gain dominates and the win probability climbs; past some point the Term A decay takes over and it falls. The curve is hump-shaped and the red team's best attack rate is low but non-zero." No follow-up question. No generic praise.
 
-#### Callout: Practice: put numbers on it
-tone:: amber
+<callout title="Practice: put numbers on it" tone="amber">
 
 #### Question: Open
 id:: e998048d-d7f1-4cda-a819-b1bbd3d23dca
@@ -55,7 +54,7 @@ placeholder:: Show both calculations
 assessment-instructions:: Score out of 100. 25: the rare strategy: Term A $0.10/0.15 \approx 0.67$, Term B $1 - 0.85^4 \approx 0.48$, so $P(\text{red wins}) \approx 0.32$. 25: the frequent strategy: Term A $0.03/0.15 = 0.2$, Term B $1 - 0.85^{60} \approx 1$, so $P(\text{red wins}) \approx 0.20$. 10: the red team prefers the rare strategy. 40: what holds each back, 20 each: the rare strategy is limited by Term B (with only four attempts, about half the time none is decisive before the deployment ends), and the frequent strategy by Term A (a decisive attempt is nearly certain, but it is a successful deployment only about one time in five). Accept numbers within about 0.02; an arithmetic slip carried forward loses credit only once. Cap at 30 if the answer adds up the chances of separate attempts instead of using the formula. Model answer, for the feedback, not a grading checklist: "Rare: Term A is $0.10/0.15 \approx 0.67$ and Term B is $1 - 0.85^4 \approx 0.48$, so $P(\text{red wins}) \approx 0.32$. Frequent: Term A is $0.03/0.15 = 0.2$ and Term B is $1 - 0.85^{60} \approx 1$, so $P(\text{red wins}) \approx 0.20$. The red team prefers the rare strategy. The rare strategy is held back by Term B: with only four attempts, about half the time none of them is decisive before the deployment ends. The frequent strategy is held back by Term A: nearly certain to produce a decisive attempt, but the worse odds make that attempt a successful deployment only one time in five."
 feedback-instructions:: One turn, at most five sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -68,8 +67,7 @@ source:: [[../widgets/xlab-control-attack-rate-hump]]
 content::
 As aforementioned, the red team's other decision factor is obfuscation effort. Every attack opportunity affords some inherent subtlety, and efforts to make an attack more subtle will come at the cost of the attack's deployment success probability.
 
-#### Callout: Predict
-tone:: amber
+<callout title="Predict" tone="amber">
 
 #### Question: Choice
 id:: 9a2cedcb-e428-47b1-b352-8623a22b51bf
@@ -88,7 +86,7 @@ content:: Suppose the red team decreases its obfuscation effort. With $s$ and $c
 assessment-instructions:: Score out of 100. 30: Term B, 15 for: it rises, and 15 for why: blatant backdoors are caught more often and are broken less often, so fewer attempts fail harmlessly, $s + c$ rises and a decisive attempt becomes more likely. 35: Term A, 15 for: its direction is not fixed, it can rise or fall, and 20 for why: it is pulled down because the monitor catches blatant backdoors more often ($c$ rises) and pulled up because more of the backdoors actually work ($s$ rises), so it depends on which effect is stronger. 35: overall: the win probability has a sweet spot in obfuscation effort, so lowering effort helps the red team only if it was obfuscating too much, and from its best obfuscation level any decrease lowers its win probability. An answer that says the overall effect depends on where the red team started, helping if it obfuscated too much and hurting if it was at or below its best level, earns this in full. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Term B rises: blatant backdoors are caught more often and broken less often, so fewer attempts fail harmlessly, $s + c$ goes up and a decisive attempt becomes more likely. Term A, $s/(s+c)$, can go either way: the higher catch rate pulls it down, and the larger share of backdoors that work pulls it up. Overall the win probability has a sweet spot in obfuscation effort: from the red team's best level, lowering effort lowers its win probability; it helps only if the red team was obfuscating too much to begin with."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -106,12 +104,11 @@ source:: [[../widgets/xlab-control-best-response]]
 
 #### Text
 content::
-:::callout {title="How the model is built" tone="neutral" collapse="closed"}
+<callout title="How the model is built" tone="neutral" collapse="closed">
 A model built for intuition, not a re-run of the paper's experiments. Opportunity quality is drawn from a Beta(2,5), a subtler backdoor is caught less often but is more often simply broken, and usefulness is charged as the share of problems handed to the weaker model.
-:::
+</callout>
 
-#### Callout: Understanding check
-tone:: amber
+<callout title="Understanding check" tone="amber">
 
 #### Question: Open
 id:: 4a5d6167-c916-4b75-abc5-ce41909fccb5
@@ -125,11 +122,11 @@ content:: Is it better for the red team to be aware that the blue team is using 
 assessment-instructions:: Score out of 100. 30: benefits of being aware: the red team can tailor its attacks to the monitor it actually faces (for example when to attack, how subtle to be, or exploiting how the protocol works), so it plays close to its best response. 30: drawbacks of being unaware: it cannot tailor its strategy and generally plays far from the best response, for example attacking blatantly into a monitor that catches it. 20: deterrence, the other side: a red team that knows it faces a strong protocol may rationally attack very little or not at all, while an unaware red team still attempts attacks. 20: a verdict that weighs the two sides, for example that awareness mostly helps the red team. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Mostly, awareness helps the red team: knowing the protocol lets it play its best response, tuning its opportunity cutoff and obfuscation effort to the monitor it actually faces, and knowing the protocol's mechanics can make targeted obfuscation or exploitation easier. Unaware, the red team cannot tailor its strategy, so it will generally play far from the best response, for example attacking blatantly into a monitor that catches it. Awareness can also function as deterrence. If the blue team's protocol is powerful (like Ctrl-Z, a later control protocol), a red team that knows this may rationally attack very little or not at all, so exposing a strong protocol can itself deter attacks, while hiding it invites attempts the protocol then catches."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control: Improving Safety Despite Intentional Subversion." *arXiv*, Dec. 2023. [arxiv.org](https://arxiv.org/abs/2312.06942)
 *The paper whose trusted-monitoring results (section 3.2) this part analyses; "when there seems to be a good opportunity" is its Table 2's description of the red team's attack policy.*
 
@@ -138,4 +135,4 @@ Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control:
 
 XLab. "AI Control: Improving Safety Despite Intentional Subversion." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/ai-control-paper)
 *The source lesson this page adapts.*
-:::
+</callout>

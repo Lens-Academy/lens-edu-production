@@ -48,14 +48,14 @@ assessment-instructions:: Score out of 100. 10: names one of the three disagreem
 feedback-instructions:: Say plainly what the learner got right and, if anything is missing or wrong, the most important thing. If the learner says they do not understand, give one concrete foothold from the text (for example, the opening of this part, which restates all three in a few lines; they are stated in full in the key disagreements section near the top of the post, in part 1) rather than repeating the question; if their next message still does not attempt the question, rephrase the whole question in different terms. Avoid generic praise (great job, excellent essay, well done).
 
 #### Article
-from:: :::callout {title="Appendix: Leads for future work and notes on political will" collapse="closed"}
+from:: <callout title="Appendix: Leads for future work and notes on political will" collapse="closed">
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Pan, Alexa. "A taxonomy of barriers to trading with early misaligned AIs." *LessWrong*, 21 Apr. 2026. [lesswrong.com](https://www.lesswrong.com/posts/wHc2w6WuHev42d4n8/a-taxonomy-of-barriers-to-trading-with-early-misaligned-ais)
 *This part's reading: the sections on counterparty risks from the AI's perspective and from ours, and the appendix of open research questions and notes on political will.*
 
 XLab. "A taxonomy of barriers to trading with early misaligned AIs." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-5/barriers-to-trading)
 *The source lesson this page adapts.*
-:::
+</callout>

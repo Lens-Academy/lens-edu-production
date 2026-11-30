@@ -13,7 +13,7 @@ This section is **optional, but strongly recommended!** If you've formed a peer 
 
 **Roles:** rotate a **host** (opens the session and keeps the flow) and a **timekeeper** each week.
 
-:::callout {title="🗓️ Week 8 session plan (1h)" tone="blue"}
+<callout title="🗓️ Week 8 session plan (1h)" tone="blue">
 
 **5m · Check-in:** What are you proud of yourself for over the last 8 weeks?
 
@@ -33,7 +33,7 @@ With a larger group, shorten the times or split into two smaller groups.
 
 Presentations don't need to be polished or finished! Share where you're genuinely at: the insights you're excited about, what didn't work, and the questions still alive for you.
 
-:::
+</callout>
 
 #### Question: Open
 id:: 2358c3e9-57ea-43f2-a20b-881462e7dd7e

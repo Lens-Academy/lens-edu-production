@@ -393,11 +393,11 @@ We described an end-to-end neurosymbolic pipeline from production Rust to Lean 
 
 Two directions of follow-up are immediate. First, we plan to participate in the Beneficial AI Foundation’s Signal Shot programme (Beneficial AI Foundation 2026), which targets end-to-end machine-checked verification of the Signal messaging stack in Lean 4. The Signal codebase is a natural next target for the same pipeline. Second, we plan to integrate AI provers more tightly into the verification CI/CD loop. Instead of invoking them per pull request, we would run them automatically on every freshly introduced `sorry` and let human reviewers see which obligations are now closed before they look at the code.
 
-:::hide
+<hide>
 ##### Acknowledgements. ^acknowledgements
 
 This work was funded by the Ethereum Foundation under the zkEVM Verification Project. We are grateful to Alexander Hicks and Derek Sorensen for initiating and guiding this engagement, providing feedback on specifications and proofs, and facilitating the collaboration across teams. We also thank the maintainers of Aeneas, Charon, Hax, Mathlib4, ArkLib, CompPoly, Aristotle, and Aleph for their open-source work and for cross-repository coordination on Lean toolchain alignment.
-:::
+</hide>
 
 ## References ^references
 

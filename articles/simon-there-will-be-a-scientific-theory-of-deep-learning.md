@@ -501,7 +501,7 @@ If you want to join this field, you are more than welcome. While there is no sin
 
 We will put as much useful introductory material as we can on [learningmechanics.pub](https://learningmechanics.pub/), and we encourage discussion in the comments there. We also encourage taking a crack at the open directions in [[#^5-open-directions-in|Section 5]]. Work hard, have fun, and best of luck — we hope to see a great deal more fundamental science of deep learning in the next few years!
 
-:::hide
+<hide>
 ## Acknowledgements ^acknowledgements
 
 We are grateful for feedback on this paper from many people from several overlapping groups: researchers working on the theory of machine learning, researchers working on AI safety and mechanistic interpretability, practitioners and applied deep learning scientists, neuroscientists, and physicists. This includes Alberto Bietti, Alex Infanger, Alex Williams, Amil Dravid, Anthony Thomas, Avrajit Ghosh, Bin Yu, Bruno Loureiro, Chandan Singh, Clémentine Dominé, David Berman, David Klindt, Denny Wu, Ev Gunter, Honam Wong, Itay Lavie, Jacob Yates, Jacob Zavatone-Veth, Jeff Gore, Jesse Hoogland, Jiechao Feng, Jingfeng Wu, Kaden Tro, Lauren Greenspan, Lenka Zdeborová, Lily Stelling, Lukas Bongartz, Nina Miolane, Noa Rubin, Peter Bartlett, Raymond Fan, Samyak Jain, Soufiane Hayou, Sultan Daniels, Wanyu Lei, Yasaman Bahri, and Zohar Ringel.
@@ -804,7 +804,7 @@ We are grateful for feedback on this paper from many people from several overlap
 - Ziyin and Chuang (2025) L. Ziyin and I. Chuang Proof of a perfect platonic representation hypothesis. arXiv preprint arXiv:2507.01098.
 - Ziyin et al. (2022) L. Ziyin, B. Li, and X. Meng Exact solutions of a deep linear network. Advances in Neural Information Processing Systems 35, pp. 24446–24458.
 
-:::
+</hide>
 
 [^note-1]: A complementary view is that any eventual complete theory of deep learning must encompass these simplified settings. Their solutions may provide conceptual scaffolding, serving as nucleation sites from which a more general theory crystallizes.
 [^note-2]: The lazy vs. rich dichotomy is conceptually similar to elastic vs. plastic deformation in materials. A material will deform linearly in response to a small force, and its internal atomic structure will not change. In response to a larger force, it will deform nonlinearly, and its internal structure changes.

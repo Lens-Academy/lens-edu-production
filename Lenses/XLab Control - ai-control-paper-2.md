@@ -18,13 +18,11 @@ to:: In our main results, we use an auditing proportion of 2%.
 
 #### Text
 content::
-:::callout {title="Optimal audit tradeoff" tone="neutral"}
+<callout title="Optimal audit tradeoff" tone="neutral">
 The paper states it "can analytically solve" this problem, and it is in fact a tractable derivation. The five-part exercise below works through it by hand, one step at a time: set up the red team's win probability as a function of its attack rate $p$, use the same rare-event approximation that shows up all over this field to make it differentiable, and solve for the optimal $p^*$. You may need a pen and paper.
-:::
+</callout>
 
-#### Callout: Optional: the optimal attack rate, worked by hand
-tone:: amber
-collapse:: closed
+<callout title="Optional: the optimal attack rate, worked by hand" tone="amber" collapse="closed">
 
 #### Question: Open
 id:: 1271edad-5d2c-456d-8757-a1e70093bcd9
@@ -67,7 +65,7 @@ optional:: true
 assessment-instructions:: Score out of 100. 30: both effects come from $p^*$ falling as $\alpha$ rises: a larger audited window makes each attempt riskier, so the optimising red team attacks less. 30: why the effect shrinks, 15 each: from $\alpha = 0.005$ to $0.02$ the red team has to cut $p^*$ a lot, so the blue team gains a lot, while from $0.10$ to $0.30$ $p^*$ is already low and barely moves; and the expected attempts $p^* N$ fall in the same shrinking steps because the same $p^*$ drives them. 40: the verdict: the diminishing returns come from the red team's optimisation (its attack rate adapting downward), not from the auditing mechanism itself. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Both effects follow from $p^*$ decreasing in $\alpha$: a larger audited window raises the per-attempt detection risk, so the optimizing red team reduces its attack rate. From $\alpha = 0.005$ to $0.02$ this forces a large reduction in $p^*$, which produces a large gain in blue-team win probability. From $\alpha = 0.10$ to $0.30$, $p^*$ is already near its lower range, so further increases in $\alpha$ change it little and the win probability changes little. The same declining $p^*$ drives the expected-attempts column ($p^* N$) down with diminishing magnitude. The diminishing returns arise from the red team's optimization, not from the auditing mechanism."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -138,8 +136,7 @@ With fixed odds the curve only climbs. Now finish the reconstruction and feed in
 
 The number checks out. But the model implies more than a number, it implies a strategy. Put that prediction to the test.
 
-#### Callout: Understanding check
-tone:: amber
+<callout title="Understanding check" tone="amber">
 
 #### Question: Open
 id:: 0dea4f20-4db7-4cb4-a48e-dccccb8409f8
@@ -153,11 +150,11 @@ content:: What about this model causes the discrepancy: why does the model predi
 assessment-instructions:: Score out of 100. 70: the cause: the model gives every attack the same odds of being caught and of getting through, however many attacks are made and on whichever problems, while in reality the odds differ from problem to problem (some problems give a backdoor good cover, others do not). 30: why fixed odds predict constant attacking: an extra attack is then as good as the first, so more attempts can only help. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The assumption that every attack carries the same odds, the same catch probability $c$ and deployment probability $s$, no matter how many attacks are made or which problems they target, while real problems differ in how much cover they give a backdoor. Under fixed odds an extra attack is always as good as the first, so more is always better."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Then add, as something worth knowing rather than a lost point, that attacking more often means also attacking on problems where a backdoor has little cover and is easier to catch, which is why rare attacking can do better; the next part works this out. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control: Improving Safety Despite Intentional Subversion." *arXiv*, Dec. 2023. [arxiv.org](https://arxiv.org/abs/2312.06942)
 *The paper this lesson continues: section 3's opening, the baselines of 3.1 and trusted monitoring in 3.2.*
 
@@ -166,4 +163,4 @@ Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control:
 
 XLab. "AI Control: Improving Safety Despite Intentional Subversion." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/ai-control-paper)
 *The source lesson this page adapts.*
-:::
+</callout>

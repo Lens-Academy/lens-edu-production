@@ -249,7 +249,7 @@ But a major motivation for thinking happiness the wrong object of policy is that
 
 However, the push for happiness-based policy is a recent development. In coming years, such questions will likely receive considerably more attention in the philosophical literature.
 
-:::hide
+<hide>
 
 ## Bibliography ^bibliography
 
@@ -633,4 +633,4 @@ However, the push for happiness-based policy is a recent development. In coming 
 
 For helpful comments, many thanks are due to Anna Alexandrova, Robert Biswas-Diener, Thomas Carson, Irwin Goldstein, Richard Lucas, Jason Raibley, Eric Schwitzgebel, Stephen Schueller, Adam Shriver, Edward Zalta, and an anonymous referee for the SEP. Portions of Section 2 are adapted from Haybron 2008, “Philosophy and the Science of Subjective Well-Being,” in Eid and Larsen, _The Science of Subjective Well-Being_, and used with kind permission of Guilford Press.
 
-:::
+</hide>

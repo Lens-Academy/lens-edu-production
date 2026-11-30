@@ -23,8 +23,7 @@ This part covers the post's summary and its sections 1 to 7, which end with the 
 source:: [[../articles/clymer-how-might-we-safely-pass-the-buck-to-ai]]
 to:: The next sections discuss several ways to justify trustworthiness.
 
-#### Callout: Practice: what passing the buck means, and why aim for it
-tone:: amber
+<callout title="Practice: what passing the buck means, and why aim for it" tone="amber">
 
 #### Question: Open
 id:: d91710b2-1faf-4b84-9cf7-3b3c11a24e37
@@ -34,14 +33,14 @@ placeholder:: Answer (a) and (b) in a few sentences
 assessment-instructions:: Score out of 100. 50: (a), 25: AI agents do most of the developer's internal AI research and development; 25: human oversight of the agents has little bearing on safety, for example because humans cannot keep up with the volume of work, so their approval is a rubber stamp that would not catch sabotage. 50: (b), 25 for each of two different reasons, any two of: weaker AI systems are easier to evaluate and train than superintelligent ones, so handing the work to them is easier than humans doing it all directly; AI agents will do most of the work of scaling safety anyway, because running at more than ten times human speed even a few months of their research is worth years of human work; AI agents can work directly with the AI systems they are trying to align, so human preparation now is less efficient than AI work later; the most promising plan for making superintelligence safe is to pass the buck again and again to more capable AI, so research on passing the buck also prepares for that. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "(a) When AI agents do most of the developer's internal AI research and development, and human oversight of those agents has little bearing on whether things stay safe. Humans may still press 'approve' on deployments, but if agents run thousands of research tasks a day, the humans cannot keep up and would not notice sabotage or fake safety results, so their approval is a rubber stamp. (b) First, weaker AI systems are easier to evaluate than superintelligent ones, so it is easier to train them to do what we intend and let them finish the job. Second, AI agents will probably do most of the work of scaling safety anyway: running at more than ten times human speed, six months of their research is worth years of human work, and they can work directly with the systems they are trying to align. A third reason: the most promising plan for scaling safety further is to pass the buck again to still more capable AI, so research on passing the buck helps there too."
 feedback-instructions:: In at most three sentences: say what the learner got right, then give whichever part of the model answer they missed, in one sentence. If they said the buck is passed only when humans formally stop approving, say plainly that for Clymer it happens once human oversight stops mattering for safety, even while approval continues. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Clymer, Josh. "How might we safely pass the buck to AI?" *Redwood Research blog*, 19 Feb. 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/how-might-we-safely-pass-the-buck)
 *The reading for this lesson, its summary and sections 1 to 7: the case that safely handing AI development to AI agents, rather than aligning superintelligence directly, should be the end goal of technical safety work, and the capability and trust conditions under which that handoff improves safety.*
 
 XLab. "How might we safely pass the buck to AI?" *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/how-might-we-safely-pass-the-buck-to-ai)
 *The source lesson this page adapts.*
-:::
+</callout>

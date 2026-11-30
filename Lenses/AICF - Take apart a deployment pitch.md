@@ -22,6 +22,6 @@ feedback-instructions:: Step out of character. In 80 to 150 words: name the stro
 
 #### Text
 content::
-:::callout {title="About this exercise" tone="neutral" collapse="closed"}
+<callout title="About this exercise" tone="neutral" collapse="closed">
 Dana and her lab are made up for this exercise. Parts of her plan echo real practices, such as monitoring with a company's most capable model (OpenAI's account in "OpenAI's monitor for its internal coding agents") and reviewing flagged actions after they run.
-:::
+</callout>

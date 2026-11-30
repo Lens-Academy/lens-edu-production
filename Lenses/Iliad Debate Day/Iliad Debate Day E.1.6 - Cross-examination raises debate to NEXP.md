@@ -20,7 +20,7 @@ The headline complexity result is that, in this idealized setting, cross-examina
 
 We now prove the key lower bound explaining why cross-examination is more powerful than ordinary debate.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 13.1 (Cross-examination).** *(Handout Definition 2.3.)* A language $$L \subseteq \{0,1\}^{*}$$ is in $$\mathsf{CX}$$ if there exist a deterministic polynomial-time verifier $$U$$ and a polynomial $$r$$ such that for every input $$x \in \{0,1\}^{n}$$,
 
@@ -43,9 +43,9 @@ Here:
 
 Since $$\mathcal{A}$$ is deterministic, all fresh copies of $$\mathcal{A}$$ answer the same query in the same way.
 
-:::
+</callout>
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 13.2.** *(Handout Theorem 2.2.)*
 
@@ -53,9 +53,9 @@ $$
 \mathsf{NEXP}\subseteq \mathsf{CX\text{-}Debate}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+<callout title="Proof" tone="neutral" collapse="closed">
 
 Let $$L\in \mathsf{NEXP}$$. Then there exist a nondeterministic Turing machine $$N$$ and a polynomial $$p$$ such that $$N$$ decides $$L$$ in time
 
@@ -168,4 +168,4 @@ $$
 \mathsf{NEXP}\subseteq \mathsf{CX\text{-}Debate}.
 $$
 
-:::
+</callout>

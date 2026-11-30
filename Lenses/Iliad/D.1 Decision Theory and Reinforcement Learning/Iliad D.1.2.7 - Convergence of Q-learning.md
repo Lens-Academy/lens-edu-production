@@ -25,7 +25,7 @@ The policy improvement theorem from Section 4 shows that we can in principle fin
 
 We will make use of the following stochastic approximation result, which we state without proof:
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 6.1 (Stochastic Approximation for Contractions (Tsitsiklis 1994, Theorem 3)).** Let $$\mathcal{X}= \{x : I \to \mathbb{R}\}$$ be the space of real-valued functions on a finite set $$I$$, equipped with the sup-norm $$\|x\|_{\infty} = \max_{i} |x(i)|$$. Let $$F : \mathcal{X}\to \mathcal{X}$$ be a contraction mapping with factor $$\gamma \in [0,1)$$ and unique fixed point $$x^{*}$$.
 
@@ -53,7 +53,7 @@ for some constant $$C > 0$$.
 
 Then $$x_{t}(i) \to x^{*}(i)$$ for all $$i \in I$$, with probability $$1$$.
 
-:::
+</callout>
 
 *What is stochastic?* The randomness of the iteration is carried by the noise: each $$w_{t}(i)$$ is a real-valued random variable, and $$w_{t}$$ is a random element of $$\mathbb{R}^{I}$$. Consequently, the iterates $$x_{1}, x_{2}, \ldots$$ are random (they depend on past noise $$w_{0}, \ldots, w_{t-1}$$), and the learning rates $$\alpha_{t}(i)$$ may be random as well if they depend on the history—e.g. on which coordinate was just visited. The contraction $$F$$, its fixed point $$x^{*}$$, the update rule itself, and the initial iterate $$x_{0}$$ are all deterministic. The theorem asserts that despite the noise, the random sequence $$(x_{t})$$ converges pointwise to $$x^{*}$$ almost surely.
 
@@ -88,7 +88,7 @@ The signal accumulates coherently (always pulling toward $$x^{*}$$), while the n
 
 Consider the following generalization of the Q-learning update from the ARENA materials, now with a time-varying learning rate $$\alpha_{t} > 0$$: given a current estimate $$Q_{t} : {\mathcal{S}} \times {\mathcal{A}} \to \mathbb{R}$$ and an observed transition $$(s_{t}, a_{t}, r_{t+1}, s_{t+1})$$ where $$s_{t+1}\sim T(\cdot \mid s_{t}, a_{t})$$ and $$r_{t+1}= R(s_{t}, a_{t}, s_{t+1})$$, the update is
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Q-Learning Update**
 
@@ -96,14 +96,14 @@ $$
 Q_{t+1}(s_{t}, a_{t}) = Q_{t}(s_{t}, a_{t}) + \alpha_{t}\bigl(r_{t+1}+ \gamma \max_{a' \in {\mathcal{A}}}Q_{t}(s_{t+1}, a') - Q_{t}(s_{t}, a_{t})\bigr),
 $$
 
-:::
+</callout>
 with $$Q_{t+1}(s,a) = Q_{t}(s,a)$$ for all $$(s,a) \neq (s_{t}, a_{t})$$. We will show that, under appropriate conditions, Q-learning converges to the optimal action-value function $$Q^{*}$$.
 
 Let $$\mathcal{Q}= \{Q : {\mathcal{S}} \times {\mathcal{A}} \to \mathbb{R}\}$$ denote the space of action-value functions, equipped with the sup-norm $$\|Q\|_{\infty} = \max_{s,a}|Q(s,a)|$$.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.1.** Overloading the notation from Definition 3.2, define the **Bellman optimality operator** on action-value functions, $$\mathcal{B}: \mathcal{Q}\to \mathcal{Q}$$, by
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Bellman Q-Operator**
 
@@ -111,17 +111,17 @@ $$
 (\mathcal{B}Q)(s,a) \coloneqq \sum_{s' \in {\mathcal{S}}}T(s' \mid s, a)\bigl[R(s,a,s') + \gamma \max_{a' \in {\mathcal{A}}}Q(s', a')\bigr].
 $$
 
-:::
+</callout>
 (Here $$\mathcal{B}$$ takes a $$Q$$-function to a $$Q$$-function, whereas the earlier $$\mathcal{B}$$ in Definition 3.2 takes a $$V$$-function to a $$V$$-function — whether $$\mathcal{B}$$ denotes the $$V$$- or $$Q$$-version is always clear from its argument.) Show that $$\mathcal{B}$$ is a $$\gamma$$-contraction on $$(\mathcal{Q}, \|\cdot\|_{\infty})$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 This is similar to the proof of Exercise 3.2.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Fix $$Q, Q' \in \mathcal{Q}$$ and $$(s,a) \in {\mathcal{S}} \times {\mathcal{A}}$$. By the inequality from Exercise 3.1 (applied at each $$s'$$) and the triangle inequality:
 
@@ -131,9 +131,9 @@ $$
 
 Taking the maximum over $$(s,a)$$ gives $$\|\mathcal{B}Q - \mathcal{B}Q'\|_{\infty} \le \gamma\,\|Q - Q'\|_{\infty}$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.2.** Define $$Q^{*} \coloneqq Q_{\pi^*}$$, the action-value function of the optimal policy $$\pi^{*}$$ from Section 3. We now show Bellman optimality equations and their consequences.
 
 **(a)** Show that $$Q^{*}(s,a) = \sum_{s' \in {\mathcal{S}}}T(s' \mid s, a)\bigl[R(s,a,s') + \gamma\, V^{*}(s')\bigr]$$.
@@ -141,9 +141,9 @@ Taking the maximum over $$(s,a)$$ gives $$\|\mathcal{B}Q - \mathcal{B}Q'\|_{\inf
 **(b)** Show that $$V^{*}(s) = \max_{a \in {\mathcal{A}}}Q^{*}(s,a)$$.
 
 **(c)** Conclude that $$Q^{*}$$ is the unique fixed point of $$\mathcal{B}$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** By Exercise 1.2(b) applied to $$\pi^{*}$$:
 
@@ -163,9 +163,9 @@ $$
 
 So $$Q^{*}$$ is a fixed point of $$\mathcal{B}$$. Uniqueness follows from Exercise 6.1 and Theorem 3.1.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.3.** Rewrite the Q-learning update in the form of Theorem 6.1:
 
 $$
@@ -173,9 +173,9 @@ x_{t+1}(i) = (1 - \alpha_{t}(i))\, x_{t}(i) + \alpha_{t}(i)\bigl[F(x_{t})(i) + w
 $$
 
 Specifically, identify the index set $$I$$, the mapping $$F$$, the iterates $$x_{t}$$, and the learning rates $$\alpha_{t}(i)$$. Then give an explicit expression for the noise $$w_{t}$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The identifications are:
 
@@ -198,19 +198,19 @@ $$
 
 i.e. the difference between the sampled target (using the single transition $$s_{t+1}$$) and its expectation over all possible transitions. For $$(s,a) \neq (s_{t}, a_{t})$$, we set $$w_{t}(s,a) = 0$$.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.4.** Show that the noise satisfies $$\mathbb{E}[w_{t}(s,a) \mid \mathcal{F}_{t}] = 0$$ for all $$(s,a) \in {\mathcal{S}} \times {\mathcal{A}}$$, where $$\mathcal{F}_{t}$$ denotes the history up to time $$t$$ as in Theorem 6.1.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Conditioned on $$\mathcal{F}_{t}$$, the quantities $$Q_{t}$$, $$s_{t}$$, and $$a_{t}$$ are all determined. What is the only remaining source of randomness?
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Conditioned on $$\mathcal{F}_{t}$$, the quantities $$Q_{t}$$, $$s_{t}$$, $$a_{t}$$ are all determined. The only remaining randomness is in $$s_{t+1}\sim T(\cdot \mid s_{t}, a_{t})$$. Therefore:
 
@@ -220,23 +220,23 @@ $$
 
 For $$(s,a) \neq (s_{t}, a_{t})$$, we have $$w_{t}(s,a) = 0$$ by definition, so $$\mathbb{E}[w_{t}(s,a) \mid \mathcal{F}_{t}] = 0$$ trivially.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.5.** Assume $$|R(s,a,s')| \le R_{\max}$$ for all $$s, a, s'$$. Show that there exists a constant $$C > 0$$ (depending only on $$R_{\max}$$ and $$\gamma$$) such that
 
 $$
 \mathbb{E}\bigl[w_{t}(s,a)^{2} \mid \mathcal{F}_{t}\bigr] \le C\bigl(1 + \|Q_{t}\|_{\infty}^{2}\bigr).
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 First show that $$|w_{t}(s_{t}, a_{t})| \le 2(R_{\max}+ \gamma\, \|Q_{t}\|_{\infty})$$.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *Step 1: a pointwise bound on $$w_{t}$$.* Using $$|R(s_{t}, a_{t}, s_{t+1})| \le R_{\max}$$ and $$|\max_{a'}Q_{t}(s_{t+1}, a')| \le \|Q_{t}\|_{\infty}$$, the sampled target satisfies
 
@@ -284,18 +284,18 @@ $$
 
 So $$C = 8\max(R_{\max}^{2}, \gamma^{2})$$ works. For $$(s,a) \neq (s_{t}, a_{t})$$, we have $$w_{t}(s,a) = 0$$, so the bound holds trivially with the same $$C$$.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.6.** Conclude: state the conditions on the learning rate schedule and the exploration policy under which Q-learning converges, i.e. $$Q_{t} \to Q^{*}$$ with probability $$1$$.
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** The ARENA implementation uses a constant learning rate $$\alpha$$, which does not satisfy $$\sum_{t} \alpha_{t}(s,a)^{2} < \infty$$. In practice, constant-rate Q-learning does not converge exactly but oscillates in a neighbourhood of $$Q^{*}$$ whose size shrinks with $$\alpha$$.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By Exercises 6.1–6.5, the Q-learning iteration satisfies all the hypotheses of Theorem 6.1, provided the learning rate conditions hold: for each $$(s,a) \in {\mathcal{S}} \times {\mathcal{A}}$$,
 
@@ -307,4 +307,4 @@ Under these conditions, Theorem 6.1 gives $$Q_{t} \to Q^{*}$$ with probability $
 
 Note that the first condition already implies that each state-action pair $$(s,a)$$ must be visited infinitely often. A concrete way to achieve all three conditions is to use an exploration policy that visits every $$(s,a)$$ infinitely often together with a per-coordinate learning rate $$\alpha_{t}(s,a) = 1/n_{t}(s,a)$$, where $$n_{t}(s,a)$$ counts the number of visits to $$(s,a)$$ up to time $$t$$. This satisfies $$\sum \alpha_{t}(s,a) = \sum_{k=1}^{\infty} 1/k = \infty$$ and $$\sum \alpha_{t}(s,a)^{2} = \sum_{k=1}^{\infty} 1/k^{2} < \infty$$.
 
-:::
+</callout>

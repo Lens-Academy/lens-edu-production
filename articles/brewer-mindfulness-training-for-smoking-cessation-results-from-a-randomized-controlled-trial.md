@@ -142,7 +142,7 @@ Strengths of this pilot trial include the random assignment from a diverse commu
 
 In conclusion, results from this study suggest that MT may have promise as a brief, stand-alone treatment for smoking cessation. Larger studies that not only replicate these findings, but evaluate the psychological and neurobiological mechanisms of action of MT, as well as those combining MT with pharmacotherapies are warranted.
 
-:::hide
+<hide>
 ## References ^references
 
 -   .Addington J, el-Guebaly N, Campbell W, Hodgins DC, Addington D. Smoking cessation treatment for patients with schizophrenia. _Am. J. Psychiatry_. 1998. 155:974-975. doi: 10.1176/ajp.155.7.974 \[[DOI](https://doi.org/10.1176/ajp.155.7.974)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/9659869/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Am.%20J.%20Psychiatry&title=Smoking%20cessation%20treatment%20for%20patients%20with%20schizophrenia&author=Addington%20J&author=el-Guebaly%20N&author=Campbell%20W&author=Hodgins%20DC&author=Addington%20D&volume=155&publication_year=1998&pages=974-975&pmid=9659869&doi=10.1176/ajp.155.7.974&) \]
@@ -225,4 +225,4 @@ In conclusion, results from this study suggest that MT may have promise as a bri
 -   .Ziedonis DM, Kosten TR, Glazer WM, Frances RJ. _Nicotine Dependence and Schizophrenia_. Washington, DC: American Psychiatric Association; 1994. doi: 10.1176/ps.45.3.204 \[[DOI](https://doi.org/10.1176/ps.45.3.204)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/7910577/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Nicotine%20Dependence%20and%20Schizophrenia&author=Ziedonis%20DM&author=Kosten%20TR&author=Glazer%20WM&author=Frances%20RJ&publication_year=1994&pmid=7910577&doi=10.1176/ps.45.3.204&) \]
 -   .Zinser M, Baker T, Sherman J, Cannon D. Relation between self-reported affect and drug urges and cravings in continuing and withdrawing smokers. _J. Abnorm. Psychol_. 1992. 92:617-629. doi: 10.1037//0021-843x.101.4.617 \[[DOI](https://doi.org/10.1037//0021-843x.101.4.617)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/1430600/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=J.%20Abnorm.%20Psychol&title=Relation%20between%20self-reported%20affect%20and%20drug%20urges%20and%20cravings%20in%20continuing%20and%20withdrawing%20smokers&author=Zinser%20M&author=Baker%20T&author=Sherman%20J&author=Cannon%20D&volume=92&publication_year=1992&pages=617-629&pmid=1430600&doi=10.1037//0021-843x.101.4.617&) \]
 
-:::
+</hide>

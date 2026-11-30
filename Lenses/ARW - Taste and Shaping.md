@@ -79,11 +79,11 @@ content::
 
 Your bugs list from week 1:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Pick any goal you want where one step keeps feeling bad."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Pick any goal you want where one step keeps feeling bad.</answer>
 
 The yuck you named earlier on this page:
 
-::answer{id="0e3c2ffe-732c-499f-b70f-534595cf95c8" fallback="You haven't named one yet."}
+<answer id="0e3c2ffe-732c-499f-b70f-534595cf95c8">You haven't named one yet.</answer>
 
 Pick one bug where you want the outcome but a step toward it feels yucky. The yuck above is a good candidate. Then work through it with the tutor. You will look for the exact moment the yuck shows up, ask what it might be protecting, check what your current habits are rewarding, and look for a change that makes the step feel like progress while staying true.
 

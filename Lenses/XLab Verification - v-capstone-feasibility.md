@@ -15,7 +15,7 @@ Verification is a rapidly changing field. Technological breakthroughs and geopol
 
 #### Text
 content::
-:::callout {title="Reference map" tone="neutral" collapse="closed"}
+<callout title="Reference map" tone="neutral" collapse="closed">
 Here is the set you sealed in 2.0, laid over the reference map — a judgment assembled from the module readings and current deployments. Disagreeing is fine; the useful question is which metric you disagree on, and what evidence would settle it.
 
 Open your own ratings from [[../Lenses/XLab Verification - v-mechanism-effective|2.0 Place your bets]] beside this table and compare mechanism by mechanism.
@@ -36,105 +36,105 @@ Open your own ratings from [[../Lenses/XLab Verification - v-mechanism-effective
 | Privacy-preserving proofs | Not close | Willing | Capped | Needs upkeep |
 
 Rungs, low to high. Technical feasibility: Not close, Research, Prototype, Buildable, Running. Political feasibility: Non-starter, Rivals yield, Hard bargain, Willing, Piggybacks. Verification effectiveness: Near nothing, Weak/narrow, Capped, Solid, Strong & broad. Durability: Leaking now, Decaying, Needs upkeep, Ages slowly, Decade-proof.
-:::
+</callout>
 
 Why the reference map lands where it does, mechanism by mechanism:
 
-:::callout {title="Chip identity and remote attestation" tone="neutral" collapse="closed"}
+<callout title="Chip identity and remote attestation" tone="neutral" collapse="closed">
 *Every AI accelerator carries a unique cryptographic identity and can prove to a remote verifier what firmware it is running. This would let a treaty body maintain a registry of who holds which chips and confirm the hardware has not been tampered with.*
 
 The primitives ship today on frontier accelerators; what is missing is the registry regime around them, so technical feasibility is high but not finished. Politics are middling: low intrusiveness helps, but rivals must still accept a shared registry. Effectiveness is the anchor case — attestation proves specific claims about specific hardware, and the concentrated supply chain means nearly every serious training effort passes through chips it can cover. Because it lives in silicon, it persists across model paradigms for the lifetime of the installed base.
 
 Sources: Aarne, Fist & Withers, Secure, Governable Chips (CNAS, 2024); Kulp et al., Hardware-Enabled Governance Mechanisms (RAND working paper, 2024); NVIDIA H100 confidential-computing and attestation documentation (2023)
-:::
+</callout>
 
-:::callout {title="On-chip compute metering" tone="neutral" collapse="closed"}
+<callout title="On-chip compute metering" tone="neutral" collapse="closed">
 *Chips measure how much computation they perform and what class of workload it is, then report the totals to a verifier. This could confirm that declared facilities stay under agreed compute thresholds.*
 
 Metering firmware that survives a motivated operator with physical access does not exist yet — this is research, not rollout. Politically, continuous usage reporting cuts deeper than an inventory of chips, and the fight over reporting granularity would be real. If it runs, though, it delivers: aggregate compute totals bear directly on threshold claims across everyone who uses covered chips. Rooted in hardware, it ages well, with the caveat that algorithmic efficiency slowly weakens what any compute number means.
 
 Sources: Shavit, What Does It Take to Catch a Chinchilla? (2023); Kulp et al., Hardware-Enabled Governance Mechanisms (RAND working paper, 2024)
-:::
+</callout>
 
-:::callout {title="Hardware licensing and remote authorization" tone="neutral" collapse="closed"}
+<callout title="Hardware licensing and remote authorization" tone="neutral" collapse="closed">
 *Chips require a cryptographic license, renewed on a schedule, to keep operating at full capability. An authority could suspend or revoke a violator's compute directly rather than relying on sanctions after the fact.*
 
 Tamper-resistant remote authorization that survives a state-level adversary with physical possession is years out; flexHEG-style designs are still on paper. Politically it is the hardest sell on the list — an external off-switch for domestic compute. Effectiveness lands mid-scale because it is control more than evidence: a valid license says little about what actually ran, even though coverage through the chip base would be broad. Durability tracks the hardware it rides on, minus a permanent arms race over defeat devices.
 
 Sources: Petrie, Heim et al., Interim Report: Mechanisms for Flexible Hardware-Enabled Guarantees (2024); Aarne, Fist & Withers, Secure, Governable Chips (CNAS, 2024); Wasil et al., Verification Methods for International AI Agreements (2024)
-:::
+</callout>
 
-:::callout {title="Independent verification of training claims" tone="neutral" collapse="closed"}
+<callout title="Independent verification of training claims" tone="neutral" collapse="closed">
 *Developers preserve checkpoints and training records, and verifiers recompute randomly chosen segments of the run on their own cluster. A match supports the claim that the declared training run is what actually happened.*
 
 Spoofed in the lab, expensive to recompute, and undemonstrated at frontier scale — early research. Politically it demands the crown jewels: checkpoints, data, and hyperparameters, though only for declared runs. Its effectiveness is capped by coverage, strong claims about runs someone chose to declare and silence about everyone else. It also decays fast: training techniques shift underneath it, and every shift reopens the spoofing question.
 
 Sources: Jia et al., Proof-of-Learning: Definitions and Practice (2021); Zhang et al., Adversarial Examples for Proof-of-Learning (2022); Shavit, What Does It Take to Catch a Chinchilla? (2023)
-:::
+</callout>
 
-:::callout {title="Cloud KYC and cluster registration" tone="neutral" collapse="closed"}
+<callout title="Cloud KYC and cluster registration" tone="neutral" collapse="closed">
 *Cloud providers verify who their large customers really are, including beneficial owners behind reseller chains, and register large clusters and training runs with an authority. Frontier-scale compute becomes hard to rent anonymously.*
 
 The high anchor for technical feasibility: identity, billing, and abuse infrastructure already run at scale, and the US has already moved through the 2023 executive order. Politics piggyback on domestic regulation of domestic firms. But identity is not activity — KYC narrows the suspect pool without establishing what anyone trained, and it sees only the cloud-hosted slice of the threat surface. Durability is middling: reseller chains and jurisdictional arbitrage adapt faster than rules do.
 
 Sources: Egan & Heim, Oversight for Frontier AI through a Know-Your-Customer Scheme for Compute Providers (2023); US Executive Order 14110, IaaS KYC provisions (2023); US Commerce/BIS proposed rule on IaaS customer identification (2024)
-:::
+</callout>
 
-:::callout {title="Cloud workload monitoring and reporting" tone="neutral" collapse="closed"}
+<callout title="Cloud workload monitoring and reporting" tone="neutral" collapse="closed">
 *Providers watch cluster allocation and utilization patterns, preserve logs and billing records, report suspicious use, and can suspend access. The provider becomes a standing observer of what its customers run.*
 
 Providers already see allocation, utilization, and billing; classifying workloads reliably enough to flag a covert run is the unsolved part. Politically it is a standing window into customers' most sensitive operations — tolerable domestically, harder across borders. Effectiveness is capped twice: signatures are gameable, and self-hosted or non-signatory compute never appears in the logs. It also needs constant upkeep, because every shift in training practice re-opens the classification problem.
 
 Sources: Heim, Fist, Egan et al., Governing Through the Cloud (2024); Wasil et al., Verification Methods for International AI Agreements (2024)
-:::
+</callout>
 
-:::callout {title="Satellite and infrastructure monitoring" tone="neutral" collapse="closed"}
+<callout title="Satellite and infrastructure monitoring" tone="neutral" collapse="closed">
 *Remote sensing tracks data-center construction, power draw, and cooling infrastructure. Frontier-scale facilities have physical signatures that are difficult to hide from overhead collection.*
 
 Mature, deployed, and consent-free: overhead collection is the easiest yes on the board, with sixty years of national-technical-means precedent behind it. What it delivers is bounded — it proves a facility exists and roughly what power it draws, for every actor on Earth, but says nothing about what runs inside. Coverage without depth caps effectiveness at the middle. Durability is decent while frontier compute stays physically enormous; efficiency gains and distributed training chip away at the signature.
 
 Sources: Baker, Nuclear Arms Control Verification and Lessons for AI Treaties (2023); SALT II and New START national-technical-means and noninterference provisions; Wasil et al., Verification Methods for International AI Agreements (2024)
-:::
+</callout>
 
-:::callout {title="Chip supply-chain tracking" tone="neutral" collapse="closed"}
+<callout title="Chip supply-chain tracking" tone="neutral" collapse="closed">
 *Export records, customs data, and financial activity trace accelerators from fabrication to installation. Diversions and smuggling routes show up as gaps between where chips were sold and where they can be accounted for.*
 
 Export licensing, customs data, and financial trails already track advanced chips; the machinery is real but leaky, with documented smuggling in the tens of thousands of units. The political high anchor lives here: reporting attached to export licenses that already operate. Effectiveness pairs broad coverage of who holds capability with weaker evidence about what they do with it. The decay vector is structural — smuggling networks adapt, and chip fabrication outside the control regime grows every year.
 
 Sources: Grunewald, AI Chip Smuggling into China (IAPS, 2023); US BIS advanced-computing export controls (2022, updated 2023)
-:::
+</callout>
 
-:::callout {title="National intelligence sharing" tone="neutral" collapse="closed"}
+<callout title="National intelligence sharing" tone="neutral" collapse="closed">
 *States pass leads from their own collection to an international verification body, the way national tips have pointed nuclear inspectors at undeclared facilities. The regime supplies the follow-up; the agencies supply the anomaly.*
 
 Collection exists today and needs no invention. The politics of sharing are the bottleneck: sources and methods, selective cooperation, wildly unequal capacity. Effectiveness is the coverage mirror-image of the consensual mechanisms — it can see precisely the undeclared activity everything else misses, but it delivers leads, not proof. And it is durable the way espionage is durable: the tradecraft adapts alongside whatever it watches.
 
 Sources: IAEA and UNSCOM experience with member-state information (Iraq, 1991 onward); Baker, Nuclear Arms Control Verification and Lessons for AI Treaties (2023)
-:::
+</callout>
 
-:::callout {title="Whistleblower channels and protections" tone="neutral" collapse="closed"}
+<callout title="Whistleblower channels and protections" tone="neutral" collapse="closed">
 *Secure reporting channels, anti-retaliation protections, and rewards give employees, contractors, and suppliers a path to report concealed activity. Insiders can see what no sensor reaches.*
 
 Channels are trivial to build; the mechanism is law and institutions, not technology. Protections exist in some jurisdictions and stop at exactly the borders where they would matter most. A single insider can deliver the most incriminating evidence available — but sporadically, uncorroborated, and nothing guarantees an insider exists where you need one, which caps effectiveness. Durability is decent: as long as humans build these systems, some of them can talk.
 
 Sources: A Right to Warn about Advanced Artificial Intelligence, open letter from AI-lab employees (2024); Wasil et al., Verification Methods for International AI Agreements (2024)
-:::
+</callout>
 
-:::callout {title="On-site and challenge inspections" tone="neutral" collapse="closed"}
+<callout title="On-site and challenge inspections" tone="neutral" collapse="closed">
 *International inspectors visit declared facilities on a routine schedule and can demand short-notice access to suspect sites. Managed-access rules decide what inspectors may see and what stays shielded.*
 
 The craft is proven and the institutions exist; nothing technical blocks it. Consent does: no major AI state currently accepts foreign inspectors inside frontier labs, and the CWC's challenge provision has never once been invoked. When inspectors do get in, effectiveness is high — direct observation resolves what remote evidence cannot, across declared and challenged sites alike. The regime decays politically rather than technically, one access fight at a time.
 
 Sources: Chemical Weapons Convention managed-access and challenge-inspection provisions (OPCW); Wasil et al., Verification Methods for International AI Agreements (2024); Baker, Nuclear Arms Control Verification and Lessons for AI Treaties (2023)
-:::
+</callout>
 
-:::callout {title="Privacy-preserving proofs" tone="neutral" collapse="closed"}
+<callout title="Privacy-preserving proofs" tone="neutral" collapse="closed">
 *Zero-knowledge proofs and secure multiparty computation let a developer prove a claim about a model or training run without revealing weights, code, or data. Verification without disclosure, if the cryptography scales.*
 
 The low anchor for technical feasibility: proving anything at frontier scale is orders of magnitude beyond today's cryptography, and fully homomorphic approaches are worse still. If that changed, the politics look comparatively good — this is the rare mechanism whose entire design goal is confidentiality. Effectiveness would be capped by scope: it proves exactly the claims parties agree to formalize, over runs they choose to prove, and nothing else. The cryptographic assumptions age well; the claim set needs renegotiating every time the paradigm moves.
 
 Sources: Garg et al., Experimenting with Zero-Knowledge Proofs of Training (2023); Kang et al., zero-knowledge proofs for ML inference (2022); Wasil et al., Verification Methods for International AI Agreements (2024)
-:::
+</callout>
 {>>{"author":"Elias's AI","timestamp":1788016020463}@@XLab's mechanism-sort-reveal widget overlays the learner's sealed 2.0 ratings (browser localStorage) on this reference map and computes per-mechanism gaps ("Close call", "Near miss", "Big gap"). The learner-specific overlay cannot be reproduced; the reference map and XLab's explanations are reproduced verbatim from the widget data file.<<}
 
 #### Question: Open
@@ -154,7 +154,7 @@ content::
 
 “Is this mechanism feasible?” is usually too vague to answer beyond an initial intuition check, like you did in [[../Lenses/XLab Verification - v-mechanism-effective|2.0]].{>>{"author":"Elias's AI","timestamp":1788015963580}@@MDX says "1.0.2", which does not exist in XLab's curriculum; the intuition check (Place your bets) is the mechanism-sort widget in 2.0. Reported to Elias for XLab.<<} Feasibility depends on myriad factors, including what the mechanism must verify, whom it must cover, where it would operate, how soon it must be deployed, and what level of performance is required. A serious feasibility assessment should answer four connected questions, which you were introduced to at the beginning of Module 2:
 
-:::callout {title="1. Technical Feasibility" tone="blue"}
+<callout title="1. Technical Feasibility" tone="blue">
 Can the mechanism be built and operated at the required scale? Examine the maturity of its hardware and software, its error rates, cost, staffing needs, security, dependencies, and performance under realistic conditions. Keep the distinction between a promising component and a complete operational system. The existence of hardware attestation, for example, does not by itself prove that a full training claim can be reliably verified.
 
 **Source:** Shavit (2023), [What does it take to catch a Chinchilla?](https://arxiv.org/abs/2303.11341) (arXiv:2303.11341)
@@ -162,9 +162,9 @@ Can the mechanism be built and operated at the required scale? Examine the matur
 **Excerpt (from the abstract):** “The system consists of interventions at three stages: (1) using on-chip firmware to occasionally save snapshots of the the neural network weights stored in device memory, in a form that an inspector could later retrieve; (2) saving sufficient information about each training run to prove to inspectors the details of the training run that had resulted in the snapshotted weights; and (3) monitoring the chip supply chain to ensure that no actor can avoid discovery by amassing a large quantity of un-tracked chips.”
 
 **What you should glean:** The author must chain three subsystems together before the mechanism can operate. Count the parts that exist today and the parts that are only proposals. The firmware, the training log, and the supply-chain monitor are each a separate engineering project, so the full system is far less mature than its most mature part.
-:::
+</callout>
 
-:::callout {title="2. Political Feasibility" tone="purple"}
+<callout title="2. Political Feasibility" tone="purple">
 Whose cooperation is required, and how easy is it to get them to agree? A verification system may depend on legislators, regulators, laboratories, cloud providers, chipmakers, standards bodies, inspectors, foreign governments, and/or enforcement agencies. Identify who must authorize, build, operate, provide access, interpret findings, and act on them. Then identify which actor could block implementation, and why: consider the benefits actors might receive, the costs and risks they might bear, and available alternatives.
 
 **Source:** Sheehan (Carnegie, Aug 2024), [China’s Views on AI Safety Are Changing—Quickly](https://carnegieendowment.org/research/2024/08/chinas-views-on-ai-safety-are-changing-quickly)
@@ -172,9 +172,9 @@ Whose cooperation is required, and how easy is it to get them to agree? A verifi
 **Excerpt:** The July 2024 Third Plenum decision called on the government to “establish an AI safety supervision and regulation system”: the first major CCP policy document to call for oversight aimed at frontier AI risks.
 
 **What you should glean:** One necessary actor put a new position into its most authoritative document type. This is direct data about political feasibility: a mechanism that needs the agreement of the Chinese government became easier to get in July 2024 than it was in 2023. Track the document type, not only the words, because a Plenum decision binds more actors than an op-ed does.
-:::
+</callout>
 
-:::callout {title="3. Verification Effectiveness" tone="green"}
+<callout title="3. Verification Effectiveness" tone="green">
 Would the mechanism produce evidence that matters? Ask what claim the evidence would actually support, how direct it is, whether it has been tested against adaptive evasion, and which actors or activities remain outside its coverage. A deployable mechanism may still contribute little to detecting, deterring, or demonstrating compliance.
 
 **Source:** Wasil, Reed, Miller & Barnett (2024), [Verification methods for international AI agreements](https://arxiv.org/abs/2408.16074) (arXiv:2408.16074)
@@ -182,9 +182,9 @@ Would the mechanism produce evidence that matters? Ask what claim the evidence w
 **Excerpt (on data center inspections):** “Inspections can only be carried out with the agreement of the host nation, potentially allowing time for concealment of violations.”
 
 **What you should glean:** The mechanism is fully buildable, but the evidence it produces is weak against an adaptive adversary. A clean inspection report only supports the claim “we found nothing at the declared site on the agreed day.” Ask what claim the evidence supports, not whether the mechanism can run.
-:::
+</callout>
 
-:::callout {title="4. Durability" tone="amber"}
+<callout title="4. Durability" tone="amber">
 Will the verification mechanism persist across technological and geopolitical change, or is it easily rendered obsolete by capability jumps or the decline of a fraught inter-country relationship? A fixed compute threshold is relatively fragile because improvements in algorithms can move dangerous capabilities below the regulated line. Chip-level logging or attestation may be more durable because it is anchored in physical infrastructure with slower turnover. Durability is therefore comparative: even hardware-based mechanisms require updating as chips, supply chains, and evasion strategies change.
 
 **Source:** Hooker (2024), [On the Limitations of Compute Thresholds as a Governance Strategy](https://arxiv.org/html/2407.05694v1) (arXiv:2407.05694)
@@ -192,7 +192,7 @@ Will the verification mechanism persist across technological and geopolitical ch
 **Excerpt (from the abstract):** “A key conclusion of this essay is that compute thresholds, as currently implemented, are shortsighted and likely to fail to mitigate risk. The relationship between compute and risk is highly uncertain and rapidly changing. Relying upon compute thresholds overestimates our ability to predict what abilities emerge at different scales.”
 
 **What you should glean:** The threshold decays because the quantity it measures and the risk it targets move apart over time. Ask this of each mechanism: which external change breaks the connection between what it measures and what the treaty cares about, and how fast does that change move? A mechanism with an update path survives; a fixed number does not.
-:::
+</callout>
 
 \## Drill Bench
 
@@ -220,9 +220,9 @@ feedback-instructions:: Explain: bucket 5, repurposed infrastructure, training d
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Bucket 5, repurposed infrastructure — training disguised as inference on legitimately held compute. Detectability is its weak flank: workload labels are cheap to fake, but utilization shape is not, which is why the cloud layer’s telemetry is the natural tripwire here.
-:::
+</callout>
 
 #### Question: Choice
 id:: 48ba02dd-3a2c-412e-8c4d-7b2c734cff27
@@ -240,9 +240,9 @@ feedback-instructions:: Explain: bucket 1, proxy organizations, the Meridian pat
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Bucket 1, proxy organizations — the Meridian pattern from the actor bench, now as a scheme: legal separation used to break the paper trail between buyer and beneficiary. The counter lives at the chokepoint (chip registries follow the silicon, not the org chart) plus beneficial-ownership analysis.
-:::
+</callout>
 
 #### Question: Choice
 id:: a522340c-1f5d-4c65-884b-37740844ffdf
@@ -260,9 +260,9 @@ feedback-instructions:: Explain: bucket 8, distributed training, sub-threshold f
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Bucket 8, distributed training — sub-threshold fragmentation. It attacks the *aggregation rule*, not the sensor: each site is individually legal. Which is the lesson — thresholds need language about combined runs and affiliated entities, or arithmetic becomes a loophole.
-:::
+</callout>
 
 #### Question: Choice
 id:: 0c314899-c2df-4cfe-8da1-a8d7f0965da7
@@ -280,9 +280,9 @@ feedback-instructions:: Explain: bucket 7, tampering, the scheme aimed at the re
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Bucket 7, tampering — the scheme aimed at the regime’s own instruments rather than at the underlying rule. Nastiest property: it converts a verification signal from evidence into disinformation, which is why key compromise procedures and cross-layer corroboration are regime-design requirements, not nice-to-haves.
-:::
+</callout>
 
 #### Question: Choice
 id:: 22b578ab-8f1b-4da7-8ce1-94ec70d04ecf
@@ -298,9 +298,9 @@ feedback-instructions:: Explain: no. Before the treaty there was no monitoring, 
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 No — before the treaty there was no monitoring, so the baseline “estimate” counted a fraction of an invisible total. Findings measure detection × incidence; the treaty changed the first factor massively. (Answer C overcorrects: the numbers do say something — they bound detection performance.)
-:::
+</callout>
 
 #### Question: Choice
 id:: cbb77e16-57e8-4ed3-a8ca-45149fd1ba5b
@@ -317,9 +317,9 @@ feedback-instructions:: Explain: both stories move cases across a visibility bou
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Both stories move cases across a visibility boundary — dead→wounded, invisible→detected — and both invite blaming the instrument for what it newly reveals. Verification regimes face this politically every year one: rising findings will be spun as regime failure when they are the regime working. Brief accordingly.
-:::
+</callout>
 
 \### Regime bench
 
@@ -343,7 +343,7 @@ feedback-instructions:: Five statements are asserted (sentences 1 to 5 of the me
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Extraction precedes evaluation: you cannot sort strong from weak until the claim list is the author’s and not yours. Five claims in, two phantoms out — now the sorting can start.
 
 - Individual verification mechanisms can each be defeated by a resourced adversary. Asserted — sentence (1), with three supporting examples.
@@ -353,7 +353,7 @@ Extraction precedes evaluation: you cannot sort strong from weak until the claim
 - Verification technology will mature substantially within a decade. Never addressed — plausible-sounding and absent, the classic planted distractor.
 - Pause-grade inspection conflicts with legitimate secrecy. Asserted — sentence (4).
 - The ministry should preserve freedom of action and fund national capability. Asserted — sentence (5), the memo’s recommendation.
-:::
+</callout>
 
 Sorting rule from the source pedagogy: strong arguments get engaged on the merits; weak ones get their flaw named. Both earn marks — mislabeling earns none.
 
@@ -369,9 +369,9 @@ feedback-instructions:: Explain: strong. The course itself teaches it: attestati
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Strong — the course itself teaches it: attestation breaks under physical access, PoL was spoofed, KYC dissolves in reseller chains. Concede the premise honestly; the regime’s answer is layering, never mechanism-perfection. Steelmanning the opponent’s true premises is what makes the eventual rebuttal land.
-:::
+</callout>
 
 #### Question: Choice
 id:: 092d5aa3-86c4-4f1f-8dcc-6a2c242718af
@@ -385,9 +385,9 @@ feedback-instructions:: Explain: weak, a composition fallacy. What is true of ea
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Weak — a composition fallacy: what is true of each layer separately is not true of the stack, *provided the layers fail independently*. Note the memo’s own tell — “it follows” marks the exact joint where the inference breaks. You will price this fallacy in numbers two steps from now.
-:::
+</callout>
 
 #### Question: Choice
 id:: fbceaea3-3472-4e9b-bdf4-97fd391ed607
@@ -401,9 +401,9 @@ feedback-instructions:: Explain: weak, generalizing from one failure while the c
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Weak — generalizing from one failure while the counterexamples run seventy years: IAEA safeguards, CWC managed access, START inspections. The honest residue is real, though: the BWC case proves political acceptability is a design constraint, which is exactly how the spine teaches it.
-:::
+</callout>
 
 #### Question: Choice
 id:: 03007ab7-3417-4f2f-bdf0-99ac8582e031
@@ -417,9 +417,9 @@ feedback-instructions:: Explain: strong. The secrets-and-people bench exists bec
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Strong — the secrets-and-people bench exists because this is true. The engagement: confidentiality-preserving verification (ZK proofs, attestation) where the technology exists, managed access where it does not yet. A reply that dismisses the secrecy concern loses the reader who most needs convincing.
-:::
+</callout>
 
 Counterargument discipline, part two of the source format: for each argument, formulate the counter that MEETS it — not the author, not the vibe.
 
@@ -435,9 +435,9 @@ feedback-instructions:: Explain: only the first meets the inference where it liv
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Only the first meets the inference where it lives — and carries its own scope condition. The second attacks the author (the position bench dissects that move), the third changes the subject, and the fourth concedes the memo’s frame by defending a claim the course itself rejects.
-:::
+</callout>
 
 #### Question: Choice
 id:: 879e9745-77e9-48cc-ba12-d8d3e528488b
@@ -451,9 +451,9 @@ feedback-instructions:: Explain: the first names the inferential flaw (overgener
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 The first names the inferential flaw (overgeneralization) AND salvages the argument’s true residue — the strongest form of counterargument in the source rubric. The second asserts without showing, the third dodges the political claim it needs to answer, the fourth moralizes and concedes nothing.
-:::
+</callout>
 
 The source tables demand counterarguments in the STRONG rows too — countering an argument you concede is sound is its own skill: you bound its scope, you never deny it.
 
@@ -469,9 +469,9 @@ feedback-instructions:: Explain: concede-and-bound is the only move that survive
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Concede-and-bound is the only move that survives contact with a true premise. The second option is the attribution reflex (the position bench dissects it), the third is a value assertion that persuades nobody who does not already agree, and the fourth is false — and silent about classified workloads, the collision’s hardest case.
-:::
+</callout>
 
 Now price the composition fallacy — computed, not chosen. Assume three independent evidence streams — hardware, intelligence, human — each with a 70% chance of catching a given covert program.
 
@@ -483,9 +483,9 @@ feedback-instructions:: Say what the learner got right and, if anything is missi
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 0.3 × 0.3 × 0.3 = 0.027 → 2.7%. Each mediocre layer alone misses one time in three; the stack misses one in thirty-seven. The proviso is load-bearing: layers sharing a blind spot (all fed by the same declarations, say) are one layer wearing three uniforms — independence is a design requirement, not a free assumption.
-:::
+</callout>
 
 \### Position bench
 
@@ -505,9 +505,9 @@ feedback-instructions:: Explain: speaker-directed, age and credentials, the sour
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Speaker-directed: age and credentials — the source rubric’s first family (personal characteristics: age, education, temperament). Cataloguing it is worth marks; relying on it is not: a claim’s truth does not vary with its speaker’s CV, and the strongest version of her argument survives her entirely.
-:::
+</callout>
 
 #### Question: Choice
 id:: d146fc3d-9143-4e43-9d76-33d508425485
@@ -521,9 +521,9 @@ feedback-instructions:: Explain: speaker-directed, second family: attribution, t
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Speaker-directed, second family: attribution — the speaker as instrument of concealed interests, declared goals diverging from real ones. Rhetorically devastating, evidentially empty: motives predict WHY someone argues, never WHETHER the argument holds. Flag it, name it, and return to the claims.
-:::
+</callout>
 
 #### Question: Choice
 id:: ef7fa9f1-ee5a-44d6-b872-cc7c73d14b55
@@ -537,9 +537,9 @@ feedback-instructions:: Explain: argument-directed, the axiom family, the source
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Argument-directed: the axiom family — the source rubric’s “contestable foundational premises”. This is the critique that does real work: it locates the load-bearing assumption and prices everything built on it. Note it applies symmetrically — the foundations’ securitization case must survive the same probe.
-:::
+</callout>
 
 #### Question: Choice
 id:: 2d4883b3-93c3-4c1f-b7c7-45757aedce89
@@ -553,9 +553,9 @@ feedback-instructions:: Explain: argument-directed, and a double hit from the ru
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Argument-directed, and a double hit from the rubric: radicalism-without-program (all negation, no positive design) and absent prognostic analysis (no accounting of the measure’s own consequences). That second flaw is fixable — and movement two of this bench fixes it, on our own measure, so the critique cannot be returned to sender.
-:::
+</callout>
 
 #### Question: Choice
 id:: 42e6609a-b738-40e3-9746-c9d2fdb6efc5
@@ -569,9 +569,9 @@ feedback-instructions:: Explain: argument-directed, the source rubric's subtlest
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Argument-directed — the source rubric’s subtlest row: a contradiction between the weight of the stated problem and the unsatisfactoriness of the proposed path. Conceding the diagnosis makes it MORE argument-directed, not less; nothing about the speaker is in play. (The rubric’s one remaining row — ideological capture — sits on the argument side too: it indicts the reasoning’s incentives, not the person’s character, though in street debate it constantly decays into attribution.)
-:::
+</callout>
 
 Movement two — the prognostic analysis the manifesto skipped, run honestly on the course’s own measure: an immediate emergency pause on all training runs above 10²⁵ FLOP. Source-pedagogy rule: a measure is not analyzed until you have named consequences for it and against it, across domains.
 
@@ -587,9 +587,9 @@ feedback-instructions:: Explain: against, in the technical domain, the evasion t
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Against, in the technical domain — the evasion taxonomy’s bucket 3 arriving on schedule. Not fatal: it argues for effective-compute indexing and periodic threshold review rather than for no pause. Naming a consequence against your own preferred measure is the discipline being drilled.
-:::
+</callout>
 
 #### Question: Choice
 id:: e16ba894-a1cb-4eb8-b449-173f1504e729
@@ -603,9 +603,9 @@ feedback-instructions:: Explain: for, institutionally, the foundations' design e
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 For, institutionally — the foundations’ design exception running forward: pause-grade machinery is reusable for caps, transparency, licensing. Regime design compounds; even a pause that lapses leaves the verification commons better than it found it.
-:::
+</callout>
 
 #### Question: Choice
 id:: 139208d1-6d1f-4cc8-b928-7d0d8fa58e53
@@ -619,9 +619,9 @@ feedback-instructions:: Explain: against, in the political domain, asymmetric bu
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 Against, in the political domain — asymmetric burden with compliance-weighted stakes. The two-level-game primer predicts where this bites: capable states’ domestic ratification. Mitigations (sunset clauses, shared monitoring budgets, technology-access provisions) belong in the capstone, not in denial.
-:::
+</callout>
 
 #### Question: Open
 id:: 04c7a34f-3906-4c7c-bf8c-e4f09a47b1ec
@@ -644,7 +644,7 @@ feedback-instructions:: Go component by component (goal, portfolio and ranking, 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Sheehan, Matt. "China’s Views on AI Safety Are Changing—Quickly." Carnegie Endowment for International Peace, Aug. 2024. [carnegieendowment.org](https://carnegieendowment.org/research/2024/08/chinas-views-on-ai-safety-are-changing-quickly)
 *Sheehan reads the July 2024 Third Plenum decision, the first major CCP policy document to call for an AI safety supervision and regulation system, as evidence of Beijing’s accelerating turn toward frontier-AI safety oversight.*
 
@@ -658,4 +658,4 @@ Shavit (2023), cited inline in the technical-feasibility card, has no verified c
 
 XLab. "4.1 Feasibility Judgments." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/capstone/capstone-feasibility)
 *The source lesson this page adapts, including the reference map and the drill bench.*
-:::
+</callout>

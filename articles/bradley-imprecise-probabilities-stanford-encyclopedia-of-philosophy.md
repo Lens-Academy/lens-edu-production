@@ -386,7 +386,7 @@ For the case of imprecise probabilities, however, the situation looks bleak. No 
 
 Imprecise probabilities offer a model of rational belief that does away with some of the idealisation required by the orthodox precise probability approach. Many motivations for such a move have been put forward, and many views on IP have been discussed. There are still several open philosophical questions relating to IP, and this is likely to be a rich field of research for years to come.
 
-:::hide
+<hide>
 ## Bibliography ^bibliography
 
 -   Al-Najjar, Nabil I., and Jonathan Weinstein, 2009, “The Ambiguity Aversion Literature: A Critical Assessment”, _Economics and Philosophy_, 25: 249–284.
@@ -589,4 +589,4 @@ Imprecise probabilities offer a model of rational belief that does away with som
 ### Acknowledgments ^acknowledgments
 
 Many thanks to Teddy Seidenfeld, Greg Wheeler, Paul Pedersen, Aidan Lyon, Catrin Campbell-Moore, Stephan Hartmann, the ANU Philosophy of Probability Reading Group, and an anonymous referee for helpful comments on drafts of this article.
-:::
+</hide>

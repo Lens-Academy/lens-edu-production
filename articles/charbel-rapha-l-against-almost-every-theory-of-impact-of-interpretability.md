@@ -412,7 +412,7 @@ Until civilization catches up to these basic lessons, we should avoid playing wi
 
 Perhaps the main problem I have with interp is that it implicitly reinforces the narrative that we must build powerful, dangerous AIs, and then align them. For X-risks, prevention is better than cure. Let’s _not_ build powerful and dangerous AIs. We aspire for them to be safe, by design.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 # Appendix ^appendix
 
 ## Related works ^related-works
@@ -602,7 +602,7 @@ Stephen Casper [lists](https://www.lesswrong.com/s/a6ne2ve5uturEEQK7/p/wt7HXaCW
     -   **Conclusion:** Thus, improving a lot in-distribution performance by several orders of magnitude seems to not have much impact on out-of-distribution. Even though Redwood [said](https://www.lesswrong.com/posts/n3LAgnHg6ashQK3fF/takeaways-from-our-robust-injury-classifier-project-redwood) that this project could have been conducted better, this is currently rather a negative result to improve the adversarial robustness (i.e. out-of-distribution Robustness). In addition, we can link these results to the paper [Adversarial Policies Beat Superhuman Go AIs, Wang et al.. 2022](https://arxiv.org/abs/2211.00241), which studies adversarial attacks on the Katago AI, which is superhuman in the game of Go. They show that it is probably possible to find simple adversarial strategies even against very superhuman AIs. And as a consequence, it seems that even for very robust and powerful AIs, It may always be possible to find adversarial attacks.
 -   **How to use this for deception?** Unclear. Do we watch what the AI does, tell it _'you are the lord of the universe, you can do whatever you want'_ or more subtle variations of this prompt and then see what happens? This is not really interpretability, it's much more prompt engineering with [consistency checks](https://arxiv.org/abs/2306.09983) or cyborgism than interp. (Beside, the interpretability technique that they used is quite underwhelming, only coloring tokens with the bigger gradient of the norm of the embedding of the token, and then basically iterating on synonymous of those important tokens).
 
-:::
+</callout>
 
 [^cite-1]: Is feature visualization useful? Some findings suggest no: [Red Teaming Deep Neural Networks with Feature Synthesis Tools](https://arxiv.org/abs/2302.10894).
 [^note-2]: GradCam: Maybe this [paper](https://www.notion.so/Against-Almost-every-Theories-of-Change-of-Interpretability-61ebd2937cab4e12b9eb777454b7ed29?pvs%3D21)? But this is still academic work.

@@ -16,7 +16,7 @@ source:: [[../articles/greenblatt+buck-the-case-for-ensuring-that-powerful-ais-a
 from:: In a control evaluation, a red team searches for strategies
 to:: and doing technique development to improve the weaknesses that they uncover.
 
-#### Callout: Reasoning prompts: why catching counts, and where evaluation runs out
+<callout title="Reasoning prompts: why catching counts, and where evaluation runs out">
 #### Question: Open
 id:: 70e0963f-0b05-4e4f-90bf-0fd785aed247
 content::
@@ -73,49 +73,49 @@ Nothing in the lens gives an answer here; grade the reasoning.
 **4**: As 3, plus either takes a reasoned position on the competitor question with its trade-off stated, or notices that the same model capable of the failure could also suppress the warning sign, and says what that does to the plan.
 
 Grade only against what this lens has supplied, plus the learner's own reasoning.
-#### End Callout
+</callout>
 
 #### Article
 from:: ## Currently, evaluating alignment seems much harder
 to:: But right now, those techniques don't exist.[^note-greenblatt-buck-16]
 
-#### Callout: Quick recall
+<callout title="Quick recall">
 #### Question: Open
 id:: cf059567-5f9d-4cbc-b766-8f931f67a70e
 content:: What does it mean for a set of safety techniques to have the control property?
 assessment-instructions:: Score out of 100. 50: the safety comes from the techniques, not from the model's choices: even a model that is actively trying cannot find and carry out a strategy that gets around them. An answer that only says the model is unlikely to cause the outcome even if it is scheming, without saying that the techniques are what stop it, earns 30 of these 50. 20: this has to hold for models that may be misaligned and scheming. 30: the threshold: any such strategy has at most a small probability of an unacceptable outcome, such as the model exfiltrating its weights or hacking the datacenter. Give credit for each point whenever the answer shows the idea, in any wording. Cap at 40 if the answer describes the model behaving safely in normal use, with no idea of it trying and failing. Model answer, for the feedback, not a grading checklist: "Potentially scheming models are not capable of finding and executing a subversion strategy that has more than a small probability of an unacceptable outcome, such as exfiltrating their weights or hacking the datacenter."
 feedback-instructions:: In at most four sentences: confirm what the learner got right and, if anything is missing or wrong, the most important thing, then state the model answer so they leave with it. A set of techniques has the control property when potentially scheming models are not capable of finding and executing a subversion strategy with more than a small probability of an unacceptable outcome, such as exfiltrating their weights or hacking the datacenter. No follow-up questions; tell them to move on.
-#### End Callout
+</callout>
 
 #### Article
 from:: ## Control evaluations and black-box techniques
 to:: We'll elaborate on why we think this is a good choice and details of the exact rules in the [[#^appendix-why-control-evaluations-are-conservative-about-inductive-biases-and-ai-internal-structure|Appendix "Why control evaluations are conservative about inductive biases and AI internal structure"]].
 
-#### Callout: Quick recall
+<callout title="Quick recall">
 ![[../Questions/Which models to treat as untrusted]]
 feedback-instructions:: In at most three sentences: confirm what the learner got right, correct any inversion of the test, and state the model answer. Lack of capability is the only known way to rule out scheming without fundamental breakthroughs, so a model that passes the relevant capability evaluations is treated as untrusted, and only models clearly too weak to plausibly be scheming are treated as trusted. No follow-up questions; tell them to move on.
-#### End Callout
+</callout>
 
 #### Article
 from:: # What might control techniques look like?
 to:: See the Appendices [[#^appendix-a-long-list-of-control-techniques|"A long list of control techniques"]] and [[#^appendix-control-techniques-from-our-paper|"Control techniques from our paper"]] for more thoughts on what control techniques could look like.
 
-#### Callout: Quick recall
+<callout title="Quick recall">
 ![[../Questions/Why control is easier to evaluate than alignment]]
 feedback-instructions:: In at most four sentences: confirm what the learner got right and, if anything is missing or wrong, the most important thing, then state the model answer. Control reduces to a capability question, whether the model is able to subvert the safety measures, and capabilities are something we know how to measure. Alignment evaluation is blocked because any behavior you observe might be produced precisely to make you think the model is aligned. No follow-up questions; tell them to move on.
-#### End Callout
+</callout>
 
-#### Callout: Practice: which model do you trust, and what does the evidence show?
+<callout title="Practice: which model do you trust, and what does the evidence show?">
 ![[../Questions/Which model do you trust - Model X and Model Y]]
 feedback-instructions:: In at most five sentences: say what the learner got right, then correct the most important gap. If they trusted Y because of its record, say plainly that good behaviour is what a scheming model would also show, and that passing the capability tests is what makes a model untrusted. If they missed the control alternative, state it in one sentence. No follow-up questions; tell them to move on.
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, and Buck Shlegeris. "The case for ensuring that powerful AIs are controlled." *AI Alignment Forum*, 24 Jan. 2024. [alignmentforum.org](https://www.alignmentforum.org/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled)
 *The reading this lesson is built from. This part covers control evaluations, why alignment is harder to evaluate, black-box techniques, and what control techniques might look like.*
 
 XLab. "The case for ensuring that powerful AIs are controlled." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/the-case-for-controlling-powerful-ais)
 *The source lesson this page adapts.*
-:::
+</callout>

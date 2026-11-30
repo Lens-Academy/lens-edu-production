@@ -215,7 +215,7 @@ Historically, the study of NDA has been theoretically motivated rather than empi
 
 [NIHMS977946-supplement-2.docx](https://pmc.ncbi.nlm.nih.gov/articles/instance/6265073/bin/NIHMS977946-supplement-2.docx)
 
-:::hide
+<hide>
 ## References ^references
 
 -   ._Diagnostic and statistical manual of mental disorders_. Washington: American Psychiatric Association; 2013. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Diagnostic%20and%20statistical%20manual%20of%20mental%20disorders&publication_year=2013&) \]
@@ -269,4 +269,4 @@ Historically, the study of NDA has been theoretically motivated rather than empi
 -   .Yaden DB, Haidt J, Hood RW, Vago DR, Newberg AB. The varieties of self-transcendent experience. _Review of General Psychology_. 2017. 2(12):143-160. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Review%20of%20General%20Psychology&title=The%20varieties%20of%20self-transcendent%20experience&author=Yaden%20DB&author=Haidt%20J&author=Hood%20RW&author=Vago%20DR&author=Newberg%20AB&volume=2&issue=12&publication_year=2017&pages=143-160&) \]
 -   .Vago DR, Silbersweig DA. Self-awareness, self-regulation, and self-transcendence (S-ART): a framework for understanding the neurobiological mechanisms of mindfulness. _Frontiers in Human Neuroscience_. 2012. 6. doi: 10.3389/fnhum.2012.00296 \[[DOI](https://doi.org/10.3389/fnhum.2012.00296)\] \[[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3480633/)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/23112770/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Frontiers%20in%20Human%20Neuroscience&title=Self-awareness%2C%20self-regulation%2C%20and%20self-transcendence%20%28S-ART%29%3A%20a%20framework%20for%20understanding%20the%20neurobiological%20mechanisms%20of%20mindfulness&author=Vago%20DR&author=Silbersweig%20DA&publication_year=2012&pages=6&pmid=23112770&doi=10.3389/fnhum.2012.00296&) \]
 
-:::
+</hide>

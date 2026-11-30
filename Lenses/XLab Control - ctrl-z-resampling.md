@@ -90,17 +90,17 @@ source:: [[../widgets/xlab-control-defer-to-resample]]
 
 #### Text
 content::
-:::callout {title="What the two moves show (open after you have tried both)" tone="neutral" collapse="closed"}
+<callout title="What the two moves show (open after you have tried both)" tone="neutral" collapse="closed">
 With c at 100 percent, raising k drifts the innocent minima left, so fewer audits and fewer deferrals are wasted, while the attacked step's minimum stays suspicious. The win-to-lose odds improve.
 
 Lowering c pushes attacked steps into "continue". Resampling selects for benign actions, so most attacks fizzle, and every incomplete attack is one more chance to catch the model on a later step.
 
 That pair of effects is the whole argument for resampling.
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Bhatt, Aryan, Cody Rushing, Adam Kaufman, Tyler Tracy, Vasil Georgiev, David Matolcsi, Akbir Khan, and Buck Shlegeris. "Ctrl-Z: Controlling AI Agents via Resampling." *arXiv*, Apr. 2025. [arxiv.org](https://arxiv.org/abs/2504.10374)
 *The reading on this page: the first control evaluation run in an agent environment, and the source of every protocol and number the recall questions ask about.*
 
@@ -109,4 +109,4 @@ Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control:
 
 XLab. "Ctrl-Z: Controlling AI Agents via Resampling." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/ctrl-z-resampling)
 *The source lesson this page adapts.*
-:::
+</callout>

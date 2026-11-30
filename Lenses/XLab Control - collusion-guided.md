@@ -74,15 +74,13 @@ feedback-instructions:: Reply in 60 to 150 words, short paragraphs, no lists. Sa
 from:: ## Analyzing this under the adversarial assumption: can the model implement a conditional policy that only lies on real attacks?
 to:: So it has to have a probability of lying that is much higher than 1/N, and so it’s harder for it to evade red teaming with synthetic inputs.
 
-#### Callout: Appendices (optional)
-tone:: neutral
-collapse:: closed
+<callout title="Appendices (optional)" tone="neutral" collapse="closed">
 
 #### Article
 from:: ## Appendix: More on how helpful untrusted monitoring would be if the untrusted model did its best
 to:: It’s easy to modify this rule of thumb to relax some of those assumptions.
 
-#### End Callout
+</callout>
 
 #### Article
 from:: Though most of that work has been focused on the application to reward generation, rather than the application to monitoring
@@ -90,10 +88,10 @@ to:: I think it also makes sense to test out what happens if you make an untrust
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Shlegeris, Buck. "How to prevent collusion when using untrusted models to monitor each other." *Redwood Research blog*, 25 Sept. 2024. [redwoodresearch.substack.com](https://redwoodresearch.substack.com/p/how-to-prevent-collusion-when-using)
 *The reading this lesson and the next are built around: an adversarial analysis of whether untrusted monitoring survives a monitor that wants to lie about its twin, and what defenses hold up if the two can agree on a signal.*
 
 XLab. "How to prevent collusion in untrusted monitoring (guided)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/collusion-guided)
 *The source lesson this page and the next adapt.*
-:::
+</callout>

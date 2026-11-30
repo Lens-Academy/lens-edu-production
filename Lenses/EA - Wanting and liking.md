@@ -19,12 +19,11 @@ source:: [[../video_transcripts/neurocracy-dr-kent-berridge-the-difference-betwe
 from:: 0:00
 to:: 5:58
 
-#### Callout: How far does this apply to people?
-tone:: amber
+<callout title="How far does this apply to people?" tone="amber">
 #### Text
 content::
 Berridge's key experiments were done in rats, and the strongest human evidence comes from addiction, where people can crave a drug they no longer enjoy ([Berridge and Robinson 2016](https://sites.lsa.umich.edu/berridge-lab/wp-content/uploads/sites/743/2019/10/2016-Berridge-Robinson-Liking-wanting-IS-theory-of-addiction-Am-Psychol.pdf)). For ordinary human wanting the picture is less clear. A systematic review by Eva Pool and colleagues found that "human experiments have produced contradictory results, raising doubts about the existence of separate wanting and liking influences in human reward processing". They suggest the reason may be the way the studies measured the two, which often confused both with "expected pleasantness", how much people think they will enjoy something ([Pool et al. 2016](https://doi.org/10.1016/j.neubiorev.2016.01.006), abstract).
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: c595344c-be1c-4ed6-afc9-b5e97fc19d93

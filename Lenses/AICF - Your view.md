@@ -10,11 +10,11 @@ tutor_minutes: 28
 content::
 In the first lesson of Unit 1 you wrote down your gut view on two questions: does controlling a powerful AI model that might be working against you sound doable or hopeless, and is work on it likely to help, or could it make things worse? You also gave a verdict, net positive, net negative or too close to call, and said how sure you were. Here is what you wrote:
 
-::answer{id="f3905d61-5ae7-4179-a7b6-7d9e5263ca99"}
+<answer id="f3905d61-5ae7-4179-a7b6-7d9e5263ca99" />
 
 If you skipped it then, you can still find the question in the first lesson of Unit 1:
 
-::card[[../modules/AI Control Fundamentals U1 What control is]]
+<card>[[../modules/AI Control Fundamentals U1 What control is]]</card>
 
 #### Question: Open
 id:: a448c56b-00d0-4fcb-a85b-c6e37e53801e

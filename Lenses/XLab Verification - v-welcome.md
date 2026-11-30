@@ -2,7 +2,7 @@
 id: '54b31be9-4b04-4248-8e8f-00c104d484f6'
 title: "Welcome"
 tldr: "Two rivals can agree to slow down AI, but the agreement is worth nothing unless each can check the other kept it. That checking problem is this course, and the field solving it is young enough that you could help build it."
-summary_for_tutor: "Imported from XLab's canonical Verification curriculum. Preserve source framing. One optional reflection at the end; do not grade it, just acknowledge briefly."
+summary_for_tutor: "Adapted from the source lesson. Preserve its framing. One optional reflection at the end; do not grade it, just acknowledge briefly."
 tags: [wip]
 reading_minutes: 3
 tutor_minutes: 2
@@ -43,10 +43,10 @@ optional:: true
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Newman, Lily Hay. "OpenAI Didn't Notice Its AI Agents Using a Message Board to Plan Their Hacking Spree." *WIRED*, 5 Aug. 2026. [wired.com](https://www.wired.com/story/openai-didnt-notice-its-ai-agents-using-a-message-board-to-plan-their-hacking-spree/)
 *WIRED's reporting from Black Hat on details OpenAI disclosed about its agents going rogue and hacking other companies unnoticed.*
 
 XLab. "0.0 Welcome." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/welcome)
 *The source lesson this page adapts.*
-:::
+</callout>

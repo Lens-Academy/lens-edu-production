@@ -17,8 +17,7 @@ Part 2 of 2. [[../Lenses/XLab Control - handling-non-concentrated-failures|The p
 source:: [[../articles/greenblatt-notes-on-handling-non-concentrated-failures-with-ai-control-high-level-methods-and-different-regimes]]
 from:: ## KL penalties and forcing identical behavior
 
-#### Callout: Which regime handles it?
-tone:: blue
+<callout title="Which regime handles it?" tone="blue">
 
 #### Text
 content::
@@ -68,10 +67,9 @@ What does the post recommend for this case, and what limits the recommendation?
 assessment-instructions:: Score out of 100. 50: the recommendation: red-team the monitor by inserting issues, as subtle as possible, into real outputs of the policy and checking that the monitor flags them. 50: the limit: a monitor that can tell the inserted issues apart from the policy's own bad actions can flag the first and hide the second, so red-teaming only works if it cannot recognise them, the same collusion problem as in untrusted monitoring. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Red-team the monitor: insert issues that are as subtle as possible into real outputs from the policy and check they get flagged. The limit is the recognition problem: to under-flag safely, the monitor must distinguish the policy's natural bad actions from the ones you inserted, which is the same collusion problem as untrusted monitoring. The post notes one difference from the high-stakes version: in a diffuse setting, catching only a subset of the policy's bad actions can suffice, so the collusion has to be reliable on the policy's real bad actions too, not just under red-teaming."
 feedback-instructions:: Reply in at most 120 words, short paragraphs, no lists. Say plainly what the learner got right and, if anything is missing or wrong, the most important thing. Do not over-validate. Avoid generic praise (great job, excellent recall, well done). If the learner says they do not understand, give one concrete foothold from the reading (for instance, ask what the monitor would have to tell apart in order to hide the policy's issues and still pass your tests) rather than repeating the question; if their next message still does not attempt it, rephrase the whole question in different terms.
 
-#### End Callout
+</callout>
 
-#### Callout: Responding to optimism about diffuse control
-tone:: amber
+<callout title="Responding to optimism about diffuse control" tone="amber">
 
 #### Text
 content::
@@ -79,7 +77,7 @@ Below are confident claims that one method or another dissolves diffuse failures
 
 Your rebuttals don't need to be fully dismissive of the claims. Think about the specific weaknesses of each claim and attack there.
 
-:::callout {title="Post toolbox" tone="neutral" collapse="closed"}
+<callout title="Post toolbox" tone="neutral" collapse="closed">
 **The two classes of methods.** Either you do online training, which constrains the model to perform well according to the exact local loss of the training process, or you do not, leaving the model free to generalize arbitrarily, and instead do online auditing with responses to suspicious behavior. The reasons not to train: your best affordable proxy may degrade non-scheming performance, the logistics are hard, and training may teach the model about your countermeasures and oversight.
 
 **What a schemer can get away with under online training.** Behavior whose oversight scores are only negligibly lower than a non-schemer's, so training pushes against it negligibly (how much worse depends on SGD's sample efficiency relative to discrimination); rare bad actions whose chance of discovery stays low in aggregate across deployment; and exploration or gradient hacking. SGD may also update the model to be sneakier and less frequent rather than removing the scheming.
@@ -94,7 +92,7 @@ Ideas you can draw on:
 - **Exploration hacking.** A behavior the model never samples generates no training signal, which means debaters can exploration hack by never raising certain kinds of arguments.
 - **Collusion and recognition.** An untrusted monitor or debater that hides the policy's real issues must distinguish them from red-team-inserted ones.
 - **Expected cost if benign.** Design responses so the expected cost is low if the model is not harmful.
-:::
+</callout>
 
 #### Question: Open
 id:: 8f411fb8-cbdb-4e20-8ca1-d589331fc377
@@ -146,14 +144,14 @@ max-words:: 150
 assessment-instructions:: Score out of 100. There is no single right choice; grade the argument. 25: the assumption is named and stated precisely enough that it could be false. 45: what breaks if it is false, specific to this assumption rather than a general statement that control gets harder. 30: an observation or measurement that would tell a deployer whether the assumption holds. Give credit for each point whenever the answer shows the idea, in any wording. Cap at 30 if the answer restates the assumption in other words without an argument. Model answer, for the feedback, not a grading checklist: "One example: the assumption that a non-scheming performance baseline can be estimated well enough to set thresholds. If it is false, a deployer relying on auditing has nothing reliable to compare the observed performance against: a schemer can sandbag by less than the uncertainty in the baseline, and a threshold tight enough to catch it would also fire on an honest model that is simply weak, so the deployer either tolerates the sandbagging or pays for constant false alarms. To find out, the deployer could check how much a little online training or changed instructions improves performance in a domain: a large jump shows the model was performing below what it can do."
 feedback-instructions:: Reply in at most 120 words, short paragraphs, no lists: name the strongest part, then the weakest link, then one question that would test it. Do not over-validate. Avoid generic praise (great job, excellent recall, well done). If the learner says they do not understand, give one concrete foothold from the reading (for instance, ask what the deployer in the post is doing that would stop working) rather than repeating the question; if their next message still does not attempt it, rephrase the whole question in different terms.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan. "Notes on Handling Non-Concentrated Failures with AI Control: High Level Methods and Different Regimes." *Redwood Research Blog*, Redwood Research, 29 Mar. 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/notes-on-handling-non-concentrated)
 *The reading itself: this part reproduces its two closing sections, on KL penalties and on careful sabotage; the rest is in part 1.*
 
 XLab. "Notes on handling non-concentrated failures with AI control." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/handling-non-concentrated-failures)
 *The source lesson this page adapts, including the scenario and rebuttal exercises and the post toolbox.*
-:::
+</callout>

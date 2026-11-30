@@ -13,35 +13,35 @@ A key tension common to any verification mechanism in this module is *confidenti
 
 The solution is **privacy-preserving verification**: mechanisms designed to verify compliance while conveying minimum or zero excess information to verifier parties. Here are previews of privacy-preserving mechanisms. Unit 5 examines hardware; Compute Verification 2 continues with cloud, intelligence, and human mechanisms:
 
-:::callout {title="Hardware identity and remote attestation" tone="neutral" collapse="closed"}
+<callout title="Hardware identity and remote attestation" tone="neutral" collapse="closed">
 ![A chip inside a facility sends a signed attestation report to the verifier; the verifier gets no direct access to the workload or weights.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/xlab-v-mechanism-privacy-attestation.png)
 
 A chip can use device-bound cryptographic credentials to report its identity and measured state. An attestation report can show the chip model, firmware, security settings, or approved software environment. Delay-based protocols can also estimate whether a chip is within an authorized area. The verifier receives a limited report instead of direct access to the workload, training data, or model weights. Remote attestation is already available on some AI hardware; [NVIDIA provides remote attestation for H100 GPUs](https://docs.nvidia.com/attestation/quick-start-guide/latest/attestation-examples/hopper_single_gpu.html). Recent work proposes [hardware fingerprints](https://arxiv.org/abs/2605.01930) as an additional way to identify individual GPUs. Learn more in [[../Lenses/XLab Verification - v-hw-attestation|Unit 5]].
-:::
+</callout>
 
-:::callout {title="Privacy-preserving workload telemetry" tone="neutral" collapse="closed"}
+<callout title="Privacy-preserving workload telemetry" tone="neutral" collapse="closed">
 ![Physical signals such as power and temperature leave the facility for classification; the workload's contents stay sealed inside.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/xlab-v-mechanism-privacy-telemetry.png)
 
 A monitor can use signals such as GPU utilization, memory use, temperature, and power consumption to classify a workload. These signals describe the physical effects of computation without recording model weights, training data, or hyperparameters. A verifier could use them to detect a possible training run while limiting access to its contents. In [*Detecting Hidden ML Training With Zero-Overhead Telemetry*](https://arxiv.org/abs/2606.19262), a classifier identified training workloads with 98.2 percent accuracy across the full test corpus. Accuracy fell to 43–87 percent for the most difficult unexpected and adversarially disguised workloads, however; the method is promising, but it still needs testing on distributed frontier training, larger clusters, and new evasion strategies. [[../Lenses/XLab Verification - v-hw-attestation|Unit 5]] explains hardware telemetry; Compute Verification 2 examines monitoring within cloud infrastructure.
-:::
+</callout>
 
-:::callout {title="Zero-knowledge proofs" tone="neutral" collapse="closed"}
+<callout title="Zero-knowledge proofs" tone="neutral" collapse="closed">
 ![A proof that the run satisfied the rule crosses to the verifier; the protected inputs themselves reveal nothing else.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/xlab-v-mechanism-privacy-zkp.png)
 
 A zero-knowledge proof can show that a run satisfied a rule without revealing the protected inputs, such as model weights. Working systems can prove selected inference and evaluation tasks on small transformers and some LLMs. Frontier training remains a research problem, however; a 2026 proposal estimates that a future system could verify dense frontier training with about 2–10 percent training overhead, but it also identifies thirteen unresolved technical problems and does not yet cover several common training architectures. [Attestable](https://attestable.com/blog/model-weights-security) describes a related use of sampled output proofs for model-weight security; this is a company account of its own system and should be treated as early implementation evidence. See [zero-knowledge verification for frontier training](https://arxiv.org/abs/2606.05433) and [verifiable model evaluations](https://arxiv.org/abs/2402.02675). [[../Lenses/XLab Verification - v-hw-attestation|Unit 5]] covers the hardware anchors that can connect a proof to a physical system.
-:::
+</callout>
 
-:::callout {title="Secure multiparty computation" tone="neutral" collapse="closed"}
+<callout title="Secure multiparty computation" tone="neutral" collapse="closed">
 ![Developer and verifier each hold private inputs; a joint computation returns only the agreed result to both.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/xlab-v-mechanism-privacy-mpc.png)
 
 Secure multiparty computation lets several parties evaluate an agreed function over private inputs. For example, a developer could supply secret-shared model weights while a verifier supplies private evaluation cases. The protocol would return an agreed result without giving either party the other party’s inputs. Large models remain difficult because the protocols require substantial communication, preprocessing, memory, and coordination. Performance is especially sensitive to network latency and nonlinear model operations. Current systems are most suitable for narrow evaluations with a clearly specified function; see [this 2026 system-level study of MPC for private machine learning](https://arxiv.org/abs/2604.00169).
-:::
+</callout>
 
-:::callout {title="Managed access" tone="neutral" collapse="closed"}
+<callout title="Managed access" tone="neutral" collapse="closed">
 ![A cleared inspector enters the facility under agreed rules; sensitive equipment stays shrouded.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/xlab-v-mechanism-privacy-managed-access.png)
 
 Authorized inspectors can receive limited physical or digital access to evidence, governed by rules specifying which records can be examined and restrictions on recording and copying. An AI inspection could use cleared inspectors, secure rooms, controlled terminals, and pre-agreed rules for retaining evidence, for instance. Managed access has an established basis in arms control; under the Chemical Weapons Convention, an inspected state may shroud sensitive equipment, remove unrelated papers, restrict some analyses, or offer alternative evidence, described in the [OPCW’s rules for managed-access inspections](https://www.opcw.org/chemical-weapons-convention/annexes/verification-annex/part-x-challenge-inspections-pursuant). AI-specific procedures would still require negotiation, trained inspectors, secure technical tools, and clear rules for handling model weights and proprietary data. Compute Verification 2 examines how intelligence can produce and corroborate an inspection lead, then covers inspectors, inspection rights, managed access, and the protection of sensitive information.
-:::
+</callout>
 
 No single mechanism provides complete verification. Hardware attestation and managed access can support bounded claims today. Workload telemetry has promising experimental results. Zero-knowledge proofs and secure multiparty computation are practical for selected tasks, but their use at frontier-training scale remains limited. A strong regime combines them: hardware provides trusted evidence, cloud mechanisms check selected computations, intelligence identifies suspicious activity, and inspectors resolve claims that remote methods cannot settle.
 
@@ -49,7 +49,7 @@ No single mechanism provides complete verification. Hardware attestation and man
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 NVIDIA. "Hopper Single GPU Attestation Example." *NVIDIA Attestation Tools documentation*, NVIDIA. [docs.nvidia.com](https://docs.nvidia.com/attestation/quick-start-guide/latest/attestation-examples/hopper_single_gpu.html)
 *NVIDIA's own quick-start walkthrough of remotely attesting an H100 GPU in Confidential Computing mode: the working evidence that remote attestation already ships on AI hardware.*
 
@@ -76,4 +76,4 @@ Organisation for the Prohibition of Chemical Weapons. "Verification Annex, Part 
 
 XLab. "2.0.1 Privacy-Preserving Mechanisms." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/mechanism-privacy)
 *The source lesson this page adapts, including the five mechanism cards.*
-:::
+</callout>

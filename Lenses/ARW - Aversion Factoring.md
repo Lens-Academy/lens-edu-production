@@ -56,7 +56,7 @@ A note on "exposure therapy" before you practise. In the algorithm it means a sm
 
 Your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You haven't written a bugs list yet. Pick anything you keep avoiding even though you think it's worth doing."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You haven't written a bugs list yet. Pick anything you keep avoiding even though you think it's worth doing.</answer>
 
 Pick one bug where you **avoid something you believe is worth doing**: a task you keep postponing, a conversation you dodge, a habit you meant to start. If last week's experiment stalled because you didn't want to do it when the moment came, that is a good candidate. We suggest a small aversion (flossing, a messy inbox, one awkward email) for a first try.
 

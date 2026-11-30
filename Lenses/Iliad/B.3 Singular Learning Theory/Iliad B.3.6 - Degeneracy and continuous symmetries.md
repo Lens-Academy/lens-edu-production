@@ -32,7 +32,7 @@ A **continuous symmetry** of a parameter–function map $$\Phi$$ is a family of 
 
 The continuous symmetry is **trivial at $$w$$** if $$\left.\frac{d}{dt}\right|_{t=0}T_{t}(w) = 0$$, or else **non-trivial at $$w$$**.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.5 (Continuous symmetry example).** Recall the parameter–function map from Exercise 2.4, with $${\mathcal{W}} = {\mathbb{R}}^{2}$$ and with $$(a, b) \in {\mathcal{W}}$$ mapping to the constant function $$f_{a,b}= a + b$$. Consider the family of transformations $$T_{t} : {\mathcal{W}} \to {\mathcal{W}}$$ for $$t \in {\mathbb{R}}$$ such that
 
 $$
@@ -44,9 +44,9 @@ $$
 **(b)** Show that this family of transformations is a continuous symmetry.
 
 **(c)** Show that this continuous symmetry is non-trivial everywhere.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The transformation $$T_{t}$$ translates the parameter $$(a, b)$$ by $$t$$ in the direction $$(1, -1)$$. The orbit of any parameter $$(a, b)$$ under this family is the line $$\{(a + t, b - t) : t \in {\mathbb{R}}\}$$, which has slope $$-1$$ in the $$(a, b)$$-plane.
 
@@ -57,17 +57,17 @@ $$
 
 **(c)** We have $$\frac{d}{dt}T_{t}(a, b) = (1, -1)$$ for all $$t$$. In particular, $$\left.\frac{d}{dt}\right|_{t=0}T_{t}(a, b) = (1, -1) \neq (0, 0)$$ for every $$(a, b) \in {\mathcal{W}}$$. So the symmetry is non-trivial at every parameter.
 
-:::
+</callout>
 
 At each parameter, a non-trivial continuous symmetry traces out a curve of functionally equivalent parameters. This indicates the presence of a direction in parameter space in which the function does not change. The following proposition formalises this connection between continuous symmetries and degeneracy.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Proposition 2.1.** If a parameter–function map $$\Phi$$ admits a continuous symmetry $$\{T_{t}\}$$ that is non-trivial at $$w$$, then $$\Phi$$ is degenerate at $$w$$.
 
-:::
+</callout>
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+<callout title="Proof" tone="neutral" collapse="closed">
 
 Define the curve in parameter space traced by the continuous symmetry, $$\gamma : {\mathbb{R}} \to {\mathcal{W}}$$ with $$\gamma(t) = T_{t}(w)$$. Fix $$t_{0} \in {\mathbb{R}}$$. Since $$T_{t}$$ is a continuous symmetry, the derivative along the curve at $$t_{0}$$ vanishes:
 
@@ -77,17 +77,17 @@ $$
 
 In particular, at $$t=0$$, we have $$0 = D_{\gamma'(0)}\Phi(\gamma(0)) = D_{\gamma'(0)}\Phi(w)$$ since $$\gamma(0) = w$$ by identity. Since $$T_{t}$$ is non-trivial at $$w$$, $$\gamma'(0)$$ is non-zero, so $$\gamma'(0)$$ is a degenerate direction at $$w$$.
 
-:::
+</callout>
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Corollary 2.2.** If a parameter–function map $$\Phi$$ admits a continuous symmetry $$\{T_{t}\}$$ that is non-trivial at every parameter $$w \in {\mathcal{W}}$$, then $$\Phi$$ is everywhere degenerate.
 
-:::
+</callout>
 
 The following exercises exhibit some continuous symmetries in two neural network architectures, a small ReLU MLP and a toy autoencoder. Similar architectures are studied in more detail from an SLT perspective by Carroll 2021 and Chen et al. 2023 respectively.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.6 (ReLU scaling symmetry).** Consider a two-layer MLP (Example 1.4) with $$\sigma = {\mathrm{relu}}$$, scalar inputs and outputs ($$m = 1$$), and a single hidden unit ($$h = 1$$). The parameter space is $${\mathcal{W}} = {\mathbb{R}}^{2}$$ with parameters $$(a, b)$$, and the parameter–function map is $$f_{a,b}(x) = b \cdot {\mathrm{relu}}(ax)$$.
 
 **(a)** Show that $${\mathrm{relu}}$$ is *positively homogeneous*: $${\mathrm{relu}}(\alpha z) = \alpha \, {\mathrm{relu}}(z)$$ for all $$\alpha > 0$$ and $$z \in {\mathbb{R}}$$.
@@ -97,9 +97,9 @@ The following exercises exhibit some continuous symmetries in two neural network
 **(c)** For a fixed parameter $$(a, b) \neq (0, 0)$$, compute the degenerate direction arising from this symmetry at $$(a, b)$$.
 
 **(d)** Show that the symmetry is trivial at the origin. Is this parameter–function map degenerate at the origin?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** We consider three cases. If $$z > 0$$, then $$\alpha z > 0$$ (since $$\alpha > 0$$), so $${\mathrm{relu}}(\alpha z) = \alpha z = \alpha {\mathrm{relu}}(z)$$. If $$z = 0$$, then $${\mathrm{relu}}(\alpha \cdot 0) = 0 = \alpha \cdot 0 = \alpha {\mathrm{relu}}(z)$$. If $$z < 0$$, then $$\alpha z < 0$$, so $${\mathrm{relu}}(\alpha z) = 0 = \alpha \cdot 0 = \alpha {\mathrm{relu}}(z)$$.
 
@@ -130,9 +130,9 @@ $$
 
 Since $$\nabla \Phi(0,0) = 0$$, every direction is degenerate at the origin. This degeneracy is not explained by the scaling symmetry.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.7 (Rotation symmetry in a linear autoencoder).** Consider a *linear autoencoder* with bottleneck dimension $$h$$ and ambient dimension $$m \geq h$$. The parameter space encodes a single matrix $$W \in {\mathbb{R}}^{h \times m}$$ and the parameter–function map sends $$W$$ to the function $$\Phi(W) = f_{W} : {\mathbb{R}}^{m} \to {\mathbb{R}}^{m}$$ where
 
 $$
@@ -154,14 +154,14 @@ show that $$T_{\theta}(W) = R(\theta) W$$ defines a continuous symmetry.
 **(c)** For a fixed parameter $$W \in {\mathbb{R}}^{2 \times m}$$, compute the degenerate direction that arises from this symmetry.
 
 **(d)** For general bottleneck dimension $$h$$, how many independent continuous symmetries does the orthogonal group $$O(h)$$ contribute?
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 What is the dimension of $$O(h)$$?
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** For orthogonal $$R$$ (i.e. $$R^{\top} R = I$$),
 
@@ -210,4 +210,4 @@ Each independent direction in $$O(h)$$ at the identity gives rise to a one-param
 
 So $$O(h)$$ contributes $$\frac{h(h-1)}{2}$$ independent continuous symmetries. For $$h = 2$$ this gives $$1$$, matching the single rotation symmetry from part (b).
 
-:::
+</callout>

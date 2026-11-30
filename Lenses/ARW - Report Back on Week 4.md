@@ -12,7 +12,7 @@ tags: [work-in-progress]
 content::
 At the end of last week's module you planned an experiment, for most of you a comfort zone experiment: a small, safe try of something you feel a bit blocked from. Here is your plan:
 
-::answer{id="fe8087d3-d915-4aa9-8337-126108467ac2" fallback="No plan from last week's module yet. That's fine: below, write about anything you tried since then to work on a bug."}
+<answer id="fe8087d3-d915-4aa9-8337-126108467ac2">No plan from last week's module yet. That's fine: below, write about anything you tried since then to work on a bug.</answer>
 
 A comfort zone experiment works if you came back with data. Finding out that the hesitation was protecting you counts as much as finding out it was out of date. We count an experiment that never happened as data too.
 
@@ -52,7 +52,7 @@ content::
 
 Your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Go back to the bugs list page in the opening module and write one: every practice in this course works on it."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Go back to the bugs list page in the opening module and write one: every practice in this course works on it.</answer>
 
 Bring it up to date. Cross off what is solved or no longer matters. Add bugs you noticed this week, including whatever got in the way of your experiment. Rewrite vague ones as something that actually happens.
 

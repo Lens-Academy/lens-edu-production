@@ -34,7 +34,7 @@ $$
 
 However, this increment may depend on the whole continuation $$h$$. What is missing is a temporal condition ensuring that the effect of prepending a transition depends only on that transition itself. Following (Bowling et al. 2023), this can be explored with the following additional axiom.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Axiom 5 (Temporal $$\gamma$$-indifference).** There exists a function $$\gamma\colon T\to[0,1]$$ such that for all $$\mu,\nu\in\Delta({\mathcal{H}}^{*})$$ and all $$t\in T$$,
 
@@ -42,7 +42,7 @@ $$
 \frac{1}{1+\gamma(t)}(t\cdot \mu)+\frac{\gamma(t)}{1+\gamma(t)}\nu \sim \frac{1}{1+\gamma(t)}(t\cdot \nu)+\frac{\gamma(t)}{1+\gamma(t)}\mu.
 $$
 
-:::
+</callout>
 
 Under expected utility, the indifference above is equivalent to
 
@@ -60,7 +60,7 @@ So the effect of prepending the same transition $$t$$ is to rescale the utility 
 
 Bowling et al. show that adding this axiom to the four vNM axioms is necessary and sufficient for a discounted-reward representation of preferences.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 6.1 (Markov reward representation, after Bowling et al.).** A weak preference relation $$\succcurlyeq$$ on $$\Delta({\mathcal{H}}^{*})$$ satisfies completeness, transitivity, continuity, independence, and temporal $$\gamma$$-indifference if and only if there exist functions $$u\colon {\mathcal{H}}^{*}\to{\mathbb{R}}$$, $$r\colon T\to{\mathbb{R}}$$, and $$\gamma\colon T\to[0,1]$$ such that $$u(\varepsilon)=0$$,
 
@@ -76,7 +76,7 @@ $$
 
 Moreover, $$r$$ is unique up to positive scale, and $$\gamma$$ is the same function appearing in the fifth axiom (Bowling et al. 2023).
 
-:::
+</callout>
 
 This theorem sharpens the vNM result in exactly the way reinforcement learning needs. Utility is no longer an arbitrary scalar attached to a complete trajectory; it is generated recursively from a local reward and a local weight on the future. Unrolling the recursion for a trajectory $$h=(t_{1},t_{2},\dots,t_{n})$$ gives
 
@@ -103,13 +103,13 @@ so utility is simply the additive cumulative reward.
 
 In summary, the step from vNM utility over whole trajectories to RL-style reward requires one more axiom. That axiom simultaneously identifies both the local reward signal and the form of discounting.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (MDPs, POMDPs, and locality).** The locality result of this section is especially natural in fully observed MDPs, where one often expects reward to depend only on the current state transition. In the present note, however, the primitive histories are sequences of observations and actions, and the corresponding local reward has the form $$r\colon {\mathcal{O}}\times {\mathcal{A}}\to{\mathbb{R}}$$. In partially observed settings this can be restrictive: a goal may be Markov in the hidden state, in the agent's belief state, or in some augmented memory state, without being reducible to a function of the current observation-action pair alone. In that sense, the fifth axiom should be read as characterizing when preferences admit a reward that is local in the chosen representation of experience. If the raw observation stream is too coarse, one may need to enrich the state description before a Markov reward representation becomes available (Bowling et al. 2023).
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Utility is not reward.**
 
@@ -138,9 +138,9 @@ $$
 
 So reward is a way of *decomposing* utility over complete trajectories into stepwise contributions. It is therefore downstream of preference, and even downstream of vNM utility. This is why different reward functions can encode the same utility or the same preference ordering, a point we return to in the next section (Bowling et al. 2023).
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.1 (Guided proof of the Markov reward representation theorem).** Assume the hypotheses of Exercise 5.1 together with temporal $$\gamma$$-indifference, and let $$u$$ be a vNM utility representation over trajectories.
 
 **(a)** Apply expected utility to temporal $$\gamma$$-indifference and show that for all lotteries $$\mu,\nu\in\Delta({\mathcal{H}}^{*})$$ and all transitions $$t\in T$$,
@@ -198,9 +198,9 @@ r'(t)=br(t)+(1-\gamma(t))a.
 $$
 
 Interpret this as a source of reward non-uniqueness.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Apply $$u$$ (in expected-utility form) to both sides of the axiom's indifference and multiply by $$1+\gamma(t)$$:
 
@@ -226,4 +226,4 @@ $$
 
 **(h)** $$r'(t)=u'(t\cdot\mu)-\gamma(t)u'(\mu) =\bigl(a+b\,u(t\cdot\mu)\bigr)-\gamma(t)\bigl(a+b\,u(\mu)\bigr) =b\,r(t)+(1-\gamma(t))a$$. The same preferences thus admit a family of reward functions: even with $$\gamma$$ fixed, $$r$$ is only determined up to a positive scaling and an additive shift modulated by $$1-\gamma(t)$$.
 
-:::
+</callout>

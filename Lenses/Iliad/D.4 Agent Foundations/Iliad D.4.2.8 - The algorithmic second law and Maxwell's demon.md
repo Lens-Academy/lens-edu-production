@@ -21,7 +21,7 @@ content::
 
 We now return to the physical setting of Section 4: a coarse-grained state space with equal-volume cells, evolving as a Markov chain with doubly stochastic, *computable* transition probabilities (the assumption that the laws of physics admit a short program constitutes a complexity-theoretic version of the Church–Turing thesis, and we choose our reference computer so that the dynamics are simply describable). In this setting the algorithmic entropy of the system in state $$x$$ is simply $$K(x)$$, and it obeys a second law descending from Levin's law of *randomness conservation*.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 7.2 (Algorithmic Second Law; Levin, Ebtekar–Hutter, Stated Informally).** Let $$(X_{t})$$ be a computable, doubly stochastic Markov chain modeling an isolated system's coarse-grained evolution, and let $$s < t$$ be two times. Then for every $$\delta > 0$$, with probability greater than $$1 - \delta$$,
 
@@ -29,7 +29,7 @@ $$
 K(X_{s}) - K(X_{t}) \;\mathrel{\stackrel{+}{<}}\; K(t - s) \;+\; \log \tfrac{1}{\delta}.
 $$
 
-:::
+</callout>
 
 The theorem asserts that *the description complexity of an isolated system's state almost never decreases, except by a precisely priced fluctuation allowance*. It improves upon the ensemble second law (Theorem 4.1) in two respects that are central to our purposes: it holds for each individual trajectory with high probability, rather than merely for the average of an ensemble, and it requires no initial distribution $$\mu$$ whatsoever, removing the exogenous ensemble exactly as Section 6 required.
 
@@ -41,7 +41,7 @@ The term $$K(t-s)$$, the complexity of the *elapsed time*, prices *deterministic
 
 One special case recurs throughout the demon analysis below, and we record it separately.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Corollary 7.3 (Invariance of Entropy under Deterministic Dynamics).** If the evolution over the interval is a computable bijection $$f$$ with a short description (for instance, a few steps of simply describable reversible dynamics), then
 
@@ -49,7 +49,7 @@ $$
 K(f(x)) \;\mathrel{\stackrel{+}{=}}\; K(x).
 $$
 
-:::
+</callout>
 
 The reason is immediate from the compression picture: given the dynamics, a description of $$x$$ is a description of $$f(x)$$ and vice versa, so the two complexities differ by at most the (small) complexity of $$f$$ itself. The corollary carries an important consequence: *substantial entropy production requires randomness*. A deterministic, simply describable evolution can shuffle states but cannot increase their complexity by more than a constant; in classical physics, the randomness that drives entropy production is supplied by the coarse-graining of chaotic microdynamics (Section 4.3), which continually injects effectively fresh random bits into the coarse description. A useful picture is the following: a doubly stochastic evolution is equivalent to drawing a random bijection at each step (for instance, by tossing coins), and entropy can increase by at most the number of coins tossed, and only to the extent that the coins are independent of the state. The Shannon-level second law is blind to this distinction between deterministic reshuffling and genuine randomization, whereas the algorithmic version registers it precisely.
 

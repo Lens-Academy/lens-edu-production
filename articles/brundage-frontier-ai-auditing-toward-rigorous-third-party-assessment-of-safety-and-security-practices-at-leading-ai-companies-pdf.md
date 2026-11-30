@@ -1992,8 +1992,8 @@ There are various trade-offs to consider when setting these thresholds. First, t
 
 Note also that it is difficult to reason about the burdensomeness of audits in isolation — the safety and security standards that are audited against are also important to consider, which we treat as distinct from the assurance level at which a system and company are evaluated against a given set of standards. A range of other factors are potentially relevant, as well, such as the context in which a frontier AI system might be deployed.
 
-:::hide
+<hide>
 # Acknowledgments ^acknowledgments
 
 Many gave us valuable feedback on earlier versions of the ideas discussed here and earlier versions of this paper, including but not limited to Mark Greaves, John Bailey, Tyler Cowen, Eileen Donahoe, Nathan Lambert, Geoff Ralston, Gopal Sarma, Adam Woodhall, Larissa Schiavo, Shahar Avin, Andrew Gamino-Cheong, Tom Zick, and Vijay Bolina. We're also grateful to Stone Addington and Carly Tryens for general support and Eden Beck and Erol Can Akbaba for assistance with formatting and copyediting. None of those listed here necessarily endorse the contents of the paper.
-:::
+</hide>

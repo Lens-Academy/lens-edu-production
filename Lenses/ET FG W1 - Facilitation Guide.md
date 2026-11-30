@@ -30,8 +30,7 @@ Please set a 5 minute window of this session to **encourage all learners to fill
 
 \### Overview of Week 1 Responsibilities
 
-#### Callout: Overview of Week 1 Responsibilities
-tone:: amber
+<callout title="Overview of Week 1 Responsibilities" tone="amber">
 
 #### Text
 content::
@@ -40,14 +39,13 @@ content::
 - **Prepare and lead** the 1.5h weekly discussion using the Weekly Facilitation Guide below
 - Set up your Mastermind Tracker for the 8 weeks and pick your two (or more) Week 2 Mastermind participants, so you can let them know at the end of this session
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 \### Facilitation Guide for Week 1
 
-#### Callout: Facilitation Guide for Week 1
-tone:: neutral
+<callout title="Facilitation Guide for Week 1" tone="neutral">
 
 #### Text
 content::
@@ -58,7 +56,7 @@ content::
 - Week 1 Readings, Worksheet and Journalling: [on Lens Academy](https://lensacademy.org/courses/effective-thesis-accelerator/curriculum) (recommended), or the [Google Doc version](https://docs.google.com/document/d/1KJHzOURygn6_8-B2znYYuaNA9Th8FZkNV-LNYO-w7gA/edit?usp=sharing) for printouts
 - Week 1 Slides [\[Shared - 2026\] Week 1: Foundations to Impact](https://docs.google.com/presentation/d/1OtnNuc_V2DwkJX3lipKqitjmDqYVnpkXawLvV1X1Iik/edit?slide=id.g374d8fb5114_0_595#slide=id.g374d8fb5114_0_595)
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -66,11 +64,9 @@ content::
 
 *This is the flow we recommend for your 1.5h session, split into parts. Tap each stage to open it. Feel free to adapt the structure to your group - if you have a larger group (>4 participants) or worksheets are still early, see [[../Lenses/ET FG Resources - Group Size Recommendations|Recommendations on Group Size]] for alternative formats.*
 
-#### Callout: Part 1: Welcome & Connection
-tone:: neutral
+<callout title="Part 1: Welcome & Connection" tone="neutral">
 
-#### Callout: 1. 5m · Welcome
-collapse:: closed
+<callout title="1. 5m · Welcome" collapse="closed">
 
 #### Text
 content::
@@ -79,10 +75,9 @@ content::
 - Briefly introduce yourself and your role as facilitator.
 - Share the overview and intention of this session: (1) Group connection (2) Introduction to the Accelerator, and (3) Exploration of Week 1’s module and worksheet, which focuses on foundations to impact
 
-#### End Callout
+</callout>
 
-#### Callout: 2. 7m · Personal Introductions
-collapse:: closed
+<callout title="2. 7m · Personal Introductions" collapse="closed">
 
 #### Text
 content::
@@ -92,10 +87,9 @@ Prompt to group: “Share your name, a research topic you’ve been curious abou
 
 Feel free to add in a fun question here - like your favourite dessert, book, movie, etc.
 
-#### End Callout
+</callout>
 
-#### Callout: 3. 7m · Speed Friending/ Icebreaker or Group activity
-collapse:: closed
+<callout title="3. 7m · Speed Friending/ Icebreaker or Group activity" collapse="closed">
 
 #### Text
 content::
@@ -112,15 +106,13 @@ content::
 - **[Where do you stand?](https://www.icebreakerspot.com/activities/where-do-you-stand#google_vignette)** But you can have participants give their own statements instead of premade ones.
 - **[list of games](https://newnarratives.philosophy.columbia.edu/sites/newnarratives.philosophy.columbia.edu/files/content/Just%20Ideas%20media/documents/Embodied%20Learning%20exercises.pdf)**
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: Part 2: Introduction to the Program
-tone:: neutral
+<callout title="Part 2: Introduction to the Program" tone="neutral">
 
-#### Callout: 4. 10m · Introduction to the program
-collapse:: closed
+<callout title="4. 10m · Introduction to the program" collapse="closed">
 
 #### Text
 content::
@@ -137,24 +129,21 @@ content::
 
 Emphasise that the program is designed to support learning, experimentation, and agency, not just output.
 
-#### End Callout
+</callout>
 
-#### Callout: 5. 5m · Pre-accelerator forms
-collapse:: closed
+<callout title="5. 5m · Pre-accelerator forms" collapse="closed">
 
 #### Text
 content::
 **Ask all learners to fill in pre-accelerator forms** if they haven’t already. This helps us at Effective Thesis get a better understanding of where everyone is starting from, so that we can tailor the programme better. Learners who have already filled it in can engage in a bit of simple small talk.
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: Part 3: Worksheet
-tone:: neutral
+<callout title="Part 3: Worksheet" tone="neutral">
 
-#### Callout: 6. 10m · Working on Worksheet Live
-collapse:: closed
+<callout title="6. 10m · Working on Worksheet Live" collapse="closed">
 
 #### Text
 content::
@@ -164,10 +153,9 @@ Ask participants to open the Week 1 Worksheet and introduce Week 1’s Worksheet
    - If they haven't started: focus on Part 1 (the four Ikigai dimensions) and a first draft of the thesis-as-Ikigai statement (2a).
    - If they've done it: refine the statement and add at least one career hypothesis to the table in 2b, using the career paths list in the reading.
 
-#### End Callout
+</callout>
 
-#### Callout: 7. 20m · Individual Sharing of Worksheets
-collapse:: closed
+<callout title="7. 20m · Individual Sharing of Worksheets" collapse="closed">
 
 #### Text
 content::
@@ -177,15 +165,13 @@ content::
 - "Share one career hypothesis and your biggest uncertainty about it."
 - Encourage active listening rather than advice-giving.
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: Part 4: Group Discussion & Close
-tone:: neutral
+<callout title="Part 4: Group Discussion & Close" tone="neutral">
 
-#### Callout: 8. 20m · Group sharing & Discussion
-collapse:: closed
+<callout title="8. 20m · Group sharing & Discussion" collapse="closed">
 
 #### Text
 content::
@@ -204,10 +190,9 @@ content::
 - Draw links between personal reflections and the program’s broader arc.
 - The goal of this exercise isn’t to get to any one right answer, but to encourage personal reflection and also group connection!
 
-#### End Callout
+</callout>
 
-#### Callout: 9. 10m · Outro: Intro to Next Week
-collapse:: closed
+<callout title="9. 10m · Outro: Intro to Next Week" collapse="closed">
 
 #### Text
 content::
@@ -218,13 +203,11 @@ content::
    - Explore the Week 1 Journaling prompts in their own time, which focus on personal reflection prompts for their life, not just academics
    - Weekly survey on Lens platform to share their feedback
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: ⭐ Weekly facilitator check-in (click to open)
-tone:: purple
-collapse:: closed
+<callout title="⭐ Weekly facilitator check-in (click to open)" tone="purple" collapse="closed">
 
 #### Text
 content:: A quick check-in to fill in after your session. All questions are optional, and your answers help us improve the guides and support you better!
@@ -261,10 +244,10 @@ content:: Anything else you'd like to share?
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: ✅ Mark attendance for this week
+<callout title="✅ Mark attendance for this week">
 #### Text
 content::
 Ran this week's session? Tick who came on [Your groups](https://lensacademy.org/collab/groups). Open your group, pick this week's session and tick each participant who attended. Sessions nobody has marked yet are flagged there, so you can catch up on earlier weeks too.
-#### End Callout
+</callout>

@@ -64,8 +64,7 @@ Shlegeris redraws his architecture for each compromise he describes. This versio
 #### Widget
 source:: [[../widgets/xlab-control-agent-architecture-threats]]
 
-#### Callout: Practice: a different architecture
-tone:: amber
+<callout title="Practice: a different architecture" tone="amber">
 
 #### Question: Open
 id:: 0fc4ec6a-1baf-43e3-9d45-c26a9884dece
@@ -78,17 +77,17 @@ placeholder:: Answer (a) and (b)
 assessment-instructions:: Score out of 100. (a) 60: two ways the model could run without the approval check, 30 each: 15 for a sound route, 10 for where it starts (which machine and what it uses there) and 5 for which measure it gets around. Any sound route counts, for example its own loop on the workstation running the local weights, code that modifies or restarts the existing loop to drop the check, copying the local weights out over the internet, or a second loop that calls the vendor but skips the check. (b) 40: 10 for "mostly no" and 30 for the reason: the vendor only sees requests sent to it, so routes using the local weights, a modified loop or copied-out weights leave nothing in its logs, and only a rogue loop that still calls the vendor would appear, and then only if someone looks. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "(a) Any two of: the model writes its own agent loop on the workstation that runs the local weight copy on the GPU, so its commands never pass the approval check and its queries never reach the vendor; because the agent loop runs on the same machine as the agent's code, the model's code can modify or restart the loop itself and switch the check off; the model copies the local weights out over the internet and has them run elsewhere, which gets around every measure; a second loop on the workstation that still calls the vendor but skips the approval check. (b) Mostly no: the vendor sees only requests sent to it, so a loop running the local weights, a modified loop, or copied-out weights produce nothing in its logs; only a rogue loop that still calls the vendor would show up, and then only if someone reads the logs for that."
 feedback-instructions:: In at most four sentences: say what the learner got right, then give whichever part of the model answer they missed. If they missed that the loop and the code share a machine, say plainly that code running there can change the loop and its check. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Article
 from:: ## Using this framework to discuss alleged examples of AIs modifying their own environments
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Shlegeris, Buck. "A basic systems architecture for AI agents that do autonomous research." *Redwood Research blog*, 26 Sept. 2024. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/a-basic-systems-architecture-for)
 *The post this lesson assigns, also posted to LessWrong: the inference/scaffold/execution split, and each threat scenario redrawn as a compromise of a specific machine.*
 
 XLab. "A basic systems architecture for AI agents that do autonomous research." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/systems-architecture)
 *The source lesson this page adapts.*
-:::
+</callout>

@@ -117,15 +117,15 @@ As anticipated, the velocity of neuron $$i$$ depends on its own state $$(c_{i},a
 | Langevin at temperature $$T$$ | noisy training, Section 2.1 |
 | $$m = \tanh(\beta(m+B))$$ | self-consistent Gibbs measure, Equation 5.22 below |
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.2 (Structure of the mean-field equations).** **(a)** Derive (5.12)–(5.13) and (5.15), and check that (5.16) reproduces them, using the symmetry of $$U$$.
 
 **(b)** (*Balancedness.*) For a positively homogeneous activation such as ReLU, $$\phi'(z)z = \phi(z)$$. Show that in this case (5.15) conserves $$c_{i}^{2} - |a_{i}|^{2}$$ for every neuron, exactly, along the flow. The two layers of a given neuron therefore remain coupled for all time. (On the other hand, distinct neurons will decouple from each other, as we'll see momentarily.)
 
 **(c)** Observe that for MSE loss $$\dot c_{i}$$ in (5.15) does not depend on $$c_{i}$$ (only on $$a_{i}$$ and the mean field). Where does the linearity of $$f_{\rho}$$ in $$c$$ enter?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Expanding the square in the loss and collecting single-sum and double-sum terms gives (5.12)–(5.13) directly. For the equations of motion, $$\partial f_{\rho_N}(x^{\mu})/\partial c_{i} = \frac{1}{N}\phi(a_{i}\cdot x^{\mu})$$ and $$\partial f_{\rho_N}(x^{\mu})/\partial a_{i} = \frac{1}{N}c_{i} \phi'(a_{i}\cdot x^{\mu})x^{\mu}$$; the chain rule plus $$\eta = N\tilde\eta$$ gives (5.15). Writing the same gradient through $$\Psi$$, the symmetry $$U(\theta,\theta')=U(\theta',\theta)$$ ensures the double sum contributes twice the one-sided derivative, matching (5.16).
 
@@ -133,7 +133,7 @@ As anticipated, the velocity of neuron $$i$$ depends on its own state $$(c_{i},a
 
 **(c)** Because $$f_{\rho}$$ is *linear* in the output weights, $$\partial f/\partial c_{i}$$ contains no $$c_{i}$$; the only route by which $$c_{i}$$ influences $$\dot c_{i}$$ is through the mean field $$\Delta^{\mu}$$ — i.e. through the population average, weighted by $$1/N$$. This linearity is also what makes the loss a quadratic (rather than higher-order) polynomial in each particle, i.e. what limits the interaction to be pairwise.
 
-:::
+</callout>
 
 \#### 5.2.4 From particles to measures: the continuity equation
 
@@ -203,7 +203,7 @@ How would one actually *solve* the self-consistent system (5.21)? The same way o
 
 In Figure 6 we instead solve the system by simply training a network with $$d=1$$. In the left panel, each dot is a neuron. Training is a flow of the cloud of neurons, and the cloud condenses onto the low-dimensional structures in weight space that realize the target — learning its features. Exercise 5.3 reproduces this figure, and sets it beside the frozen cloud of the lazy network.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.3 (★) (Numerics: the mean-field network (lab)).** Continue the lab of Exercise 4.4: same data, same teacher $$y(x) = 2\tanh(3x)-\frac{3}{2}\tanh(x)$$, same student (4.40), but now with the mean-field exponent $$\gamma = 1$$ and the rescaled updates (5.15),
 
 $$
@@ -221,9 +221,9 @@ with $$\Delta\tau = 5\times10^{-4}$$ for $$4\times10^{4}$$ steps, so that the re
 **(d)** *Watch the particles.* Scatter-plot the neuron cloud $$(a_{i},c_{i})$$ at $$\tau\approx0,\,0.4,\,2,\,20$$ for both runs. Lazy: the cloud is static (each weight moves $$O(1/\sqrt{N})$$). Mean-field: the cloud transports and condenses onto thin filaments, the configurations realizing the teacher, as in Figure 6. Repeat at $$N=3000$$: the pattern is the same, because you are looking at a deterministic limiting measure.
 
 **(e)** *Now play.* The starter teacher is itself a two-neuron $$\tanh$$ network, so the student's features can align *exactly* with the teacher's. Is that feature learning, or feature copying? Try teachers outside the model class and watch what the cloud does instead: $$y(x) = \sin(2x)$$; $$y(x) = |x|-1$$; a ReLU student on the $$\tanh$$ teacher (and vice versa); or move to $$d=2$$ with $$y(x) = \tanh(x_{1}+x_{2})$$ and plot the cloud of directions $$a_{i}/|a_{i}|$$. Which aspects of (c)–(d) are universal, and which were special to the aligned case?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Reference results (single seeds).
 
@@ -237,4 +237,4 @@ Reference results (single seeds).
 
 **(e)** For $$y=\sin(2x)$$ or $$|x|-1$$ the loss still falls (more slowly), and the cloud condenses onto *different*, task-shaped structures, with more filaments spread over a range of slopes $$a$$, since no finite set of teacher neurons exists to copy; the kernel still moves by $$O(1)$$. That is the cleaner demonstration that mean-field training *builds* features rather than merely locating the teacher's. Mismatched activations behave similarly. The lazy runs, by contrast, change in only one way, the quality of the fit (the random features either happen to span the target well or do not); the kernel and the cloud never adapt.
 
-:::
+</callout>

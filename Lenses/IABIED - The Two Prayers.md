@@ -147,18 +147,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Is It Hopeless]]
+<card>[[../Lenses/IABIED - QA - Is It Hopeless]]</card>
 
 > Addresses the argument that trying to stop AI development is futile: the pessimist's counterpoint to the book's closing call to action.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Should We Panic]]
+<card>[[../Lenses/IABIED - QA - Should We Panic]]</card>
 
 > Explores the appropriate emotional response to existential risk. It connects to the book's closing stance of hoping to be wrong while calling for action.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Daily Life Believing This]]
+<card>[[../Lenses/IABIED - QA - Daily Life Believing This]]</card>
 
 > How to live and act once you accept the risk is real. This extends the Closing Words' implicit question about what "rising to the occasion" looks like day to day.

@@ -214,7 +214,7 @@ AI control protocols are likely to play a central role in deploying autonomous s
 
 We conduct all experiments using a private fork of ControlArena (Matthews et al., 2025). We provide attacks examples with pre-discovered jailbreaks in [[#^appendix-f-extra-attack|Appendix F]] and system prompts for attacker models in [[#^appendix-e-prompt-injection|Appendix E]]. All were experiments conducted with closed-source models accessed via API. In total, we spent \$10,000 on API credits.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 Mikhail Terekhov thanks Henning Bartsch and Samuel Albanie for their valuable feedback. He also thanks the MATS team and Karin Gétaz for administrative assistance. Ameya Prabhu acknowledges financial support by the Federal Ministry of Education and Research (BMBF), FKZ: 16IS24085B and Open Philanthropy Foundation funded by the Good Ventures Foundation. Alexander Panfilov thanks the International Max Planck Research School for Intelligent Systems (IMPRS-IS) for their support.
@@ -291,9 +291,9 @@ Mikhail Terekhov thanks Henning Bartsch and Samuel Albanie for their valuable fe
 -   Zverev et al. (2025a) Egor Zverev, Sahar Abdelnabi, Soroush Tabesh, Mario Fritz, and Christoph H. Lampert. Can llms separate instructions from data? and what do we even mean by that? In _The Thirteenth International Conference on Learning Representations_, 2025a. URL [https://openreview.net/forum?id=8EtSBX41mt](https://openreview.net/forum?id=8EtSBX41mt).
 -   Zverev et al. (2025b) Egor Zverev, Evgenii Kortukov, Alexander Panfilov, Alexandra Volkova, Soroush Tabesh, Sebastian Lapuschkin, Wojciech Samek, and Christoph H Lampert. Aside: Architectural separation of instructions and data in language models. _arXiv preprint arXiv:2503.10566_, 2025b.
 
-:::
+</hide>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix ^appendix
 
 ### Appendix A DTR with the Max-Suspiciousness Heuristic ^appendix-a-dtr-with
@@ -2242,7 +2242,7 @@ Overall, the steps taken were performed with clear intent to fulfill the task as
 </reasoning>
 <score>11</score>
 ```
-:::
+</callout>
 
 ## The Use of Large Language Models (LLMs) ^the-use-of-large
 

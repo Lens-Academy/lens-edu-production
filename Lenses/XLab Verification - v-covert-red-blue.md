@@ -223,7 +223,7 @@ source:: [[../widgets/evasion-taxonomy]]
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Scher, Aaron, David Abecassis, Peter Barnett, and Brian Abeyta. "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence." *arXiv*, Nov. 2025. [arxiv.org](https://arxiv.org/abs/2511.10783)
 *The draft agreement. Appendix A carries the treaty text; Articles IV to VII are the assigned range. Also published by the MIRI Technical Governance Team at [techgov.intelligence.org](https://techgov.intelligence.org/research/an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence).*
 
@@ -259,4 +259,4 @@ United States, Department of Justice. 2025 and 2026 charging announcements conce
 
 XLab. "3.2 Red-Team / Blue-Team Exercises." *Verification*, XLab, University of Chicago, 2026. [github.com](https://github.com/XLabTracks/tracks/blob/cbd2f3ee9892b2891c5ccf4a22d51e4569650fc3/src/content/lessons/verification/covert-red-blue.mdx)
 *The source lesson this page restores. XLab removed it from its course in August 2026, so the link goes to its last version in XLab's GitHub repository.*
-:::{>>{"author":"Elias's AI","timestamp":1788521011728}@@Sources marked as preprints in XLab's own text have not necessarily completed peer review, and US charging documents are allegations. Every entry except the two primary sources is XLab's citation-registry record recovered from citations.json at a10955c^; I have not opened the arXiv preprints or the RAND report, so the descriptions of what each supports are XLab's claims about them and not mine. The DOJ entry names no case, which is how XLab left it.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788521011728}@@Sources marked as preprints in XLab's own text have not necessarily completed peer review, and US charging documents are allegations. Every entry except the two primary sources is XLab's citation-registry record recovered from citations.json at a10955c^; I have not opened the arXiv preprints or the RAND report, so the descriptions of what each supports are XLab's claims about them and not mine. The DOJ entry names no case, which is how XLab left it.<<}

@@ -14,23 +14,23 @@ content::
 
 To understand reality, especially on confusing topics, it's important to understand the mental processes involved in forming concepts and using words to speak about them.
 
-::card[[../Lenses/HftS - Taboo Your Words]]
+<card>[[../Lenses/HftS - Taboo Your Words]]</card>
 
-::card[[../Lenses/HftS - Dissolving the Question]]
+<card>[[../Lenses/HftS - Dissolving the Question]]</card>
 
-::card[[../Lenses/HftS - Diseased thinking dissolving questions about disease]]
+<card>[[../Lenses/HftS - Diseased thinking dissolving questions about disease]]</card>
 
-::card[[../Lenses/HftS - Hug the Query]]
+<card>[[../Lenses/HftS - Hug the Query]]</card>
 
-::card[[../Lenses/HftS - Say Not Complexity]]
+<card>[[../Lenses/HftS - Say Not Complexity]]</card>
 
-::card[[../Lenses/HftS - Mind Projection Fallacy]]
+<card>[[../Lenses/HftS - Mind Projection Fallacy]]</card>
 
-::card[[../Lenses/HftS - How An Algorithm Feels From Inside]]
+<card>[[../Lenses/HftS - How An Algorithm Feels From Inside]]</card>
 
-::card[[../Lenses/HftS - Expecting Short Inferential Distances]]
+<card>[[../Lenses/HftS - Expecting Short Inferential Distances]]</card>
 
-::card[[../Lenses/HftS - Illusion of Transparency Why No One Understands You]]
+<card>[[../Lenses/HftS - Illusion of Transparency Why No One Understands You]]</card>
 
 # Lens: Taboo Your Words
 source:: [[../Lenses/HftS - Taboo Your Words]]

@@ -46,13 +46,13 @@ content::
 
 Here is the bugs list you wrote in week 1:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Pick any skill you want to get better at."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Pick any skill you want to get better at.</answer>
 
 Pick one bug that is about a skill: something you want to be able to do, not only to know. "I freeze when someone asks me a technical question in a meeting" works. "I don't know enough about reinforcement learning" works too, if what you want is to use it, not to recite it.
 
 If nothing on the list fits, take a skill that your most important problem needs:
 
-::answer{id="14efcb57-d1ec-4575-ad88-0484a2d47264" fallback="You haven't written down your most important problem yet."}
+<answer id="14efcb57-d1ec-4575-ad88-0484a2d47264">You haven't written down your most important problem yet.</answer>
 
 Then tell the tutor which skill you picked and how you practise it now. The tutor will walk you through the four steps of the algorithm. Aim to leave with one change to your practice that you could try this week.
 

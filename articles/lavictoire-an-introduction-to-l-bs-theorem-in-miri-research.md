@@ -485,7 +485,7 @@ So before we count ourselves done with using modal logic in decision theory, we 
 
 In addition to the contributions of Vladimir Slepnev and Benja Fallenstein, the “evil decision problems” were introduced by Nick Bone. If you’d like to get into this topic, I recommend Benja’s recent posts on evil decision problems in provability logic, optimality of the model of UDT [8], and its sequel.
 
-:::hide
+<hide>
 # 8 Acknowledgments ^8-acknowledgments
 
 I originally prepared about half of these notes for a talk at a MIRIx workshop in Los Altos, California in November 2014; the feedback from the participants was especially helpful. When writing up the notes, I got some great assistance from Benja Fallenstein, Marcello Herreshoff, Elliot Jin, and Nathaniel Thomas.
@@ -510,7 +510,7 @@ I originally prepared about half of these notes for a talk at a MIRIx workshop i
 - [16] Eliezer Yudkowsky. A cartoon guide to Löb’s theorem. <http://www.yudkowsky.net/assets/pdf/LobsTheorem.pdf>.
 - [17] Eliezer Yudkowsky. Timeless decision theory. <http://intelligence.org/files/TDT.pdf>, 2010.
 - [18] Eliezer Yudkowsky and Marcello Herreshoff. Tiling agents for self-modifying AI, and the Löbian obstacle. <http://intelligence.org/files/TilingAgents.pdf>, 2013.
-:::
+</hide>
 
 [^note-exclamation-points]: I apologize for all of the exclamation points in the previous paragraph; in my defense, if any result deserves exclamation points, it’s Gödel’s First Incompleteness Theorem!
 

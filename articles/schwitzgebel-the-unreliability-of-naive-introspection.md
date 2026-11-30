@@ -193,7 +193,7 @@ I know better what's in the burrito I'm eating than I know my gustatory experien
 
 Descartes thought, or is often portrayed as thinking, that we know our own experience first and most directly and then infer from that to the external world.[^note-descartes-interpretation] If that’s right—if our judgments about the outside world, to be trustworthy, must be grounded in sound judgments about our experiences—then our epistemic situation is dire indeed. However, I see no reason to accept any such introspective foundationalism.[^note-foundationalism] Indeed, I suspect the opposite is nearer the truth: Our judgments about the world to a large extent drive our judgments about our experience. Properly so, since the former are the more secure.
 
-:::hide
+<hide>
 ## References ^references
 
 - Aristotle. 1961. *De Anima*, ed. W. D. Ross. Oxford: Oxford University Press.
@@ -287,7 +287,7 @@ Descartes thought, or is often portrayed as thinking, that we know our own exper
 - Unger, Peter. 1975. *Ignorance*. London: Clarendon.
 - Watson, John B. 1913. "Psychology as the Behaviorist Views It." *Psychological Review* 20: 158–77.
 - Wilson, Robert A. 2003. "Intentionality and Phenomenology." *Pacific Philosophical Quarterly* 84: 413–31.
-:::
+</hide>
 
 [^note-acknowledgements]: For helpful comments, criticism, and discussion, thanks to Donald Ainslie, Alvin Goldman, David Hunter, Tony Jack, Tori McGeer, Jennifer Nagel, Shaun Nichols, Gualtiero Piccinini, Josh Rust, Charles Siewert, Maja Spener (whose 2007 is similar in spirit to this essay), Aaron Zimmerman, and audiences at Washington University in St. Louis, Cal State Long Beach, University of Redlands, UC Santa Barbara, University of Toronto, and the Philosophy of Science Association.
 

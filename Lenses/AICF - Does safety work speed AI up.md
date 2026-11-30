@@ -39,10 +39,10 @@ feedback-instructions:: One turn, 50 to 100 words. Say whether each of the two r
 content::
 If you have time, we highly recommend reading Richard Ngo's whole series. The parts published so far:
 
-::card[[../Lenses/AICF - Ngo - A retrospective of AI alignment]]
+<card>[[../Lenses/AICF - Ngo - A retrospective of AI alignment]]</card>
 
 > Post 1: the whole post you read the opening of, about how early alignment thinking and its engagement with Silicon Valley backfired.
 
-::card[[../Lenses/AICF - Ngo - Pragmatism and pessimization]]
+<card>[[../Lenses/AICF - Ngo - Pragmatism and pessimization]]</card>
 
 > Post 2: how alignment research at OpenAI, DeepMind and Anthropic pushed AI capabilities forward, and what he thinks the field should do instead.

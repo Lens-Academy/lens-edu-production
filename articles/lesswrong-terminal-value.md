@@ -53,8 +53,8 @@ An intelligence can work towards any terminal value, not just human-like ones. [
 
 For an artificial general intelligence to have a positive and not a negative effect on humanity, its terminal value must be [benevolent](https://www.lesswrong.com/w/benevolence) to humans. It must seek the maximization of the [full set of human values](https://www.lesswrong.com/w/complexity-of-value) (for the humans' benefit, not for itself).
 
-:::hide
+<hide>
 ## Links ^links
 
 -   Eliezer Yudkowsky, [Terminal Values and Instrumental Values](https://www.lesswrong.com/lw/l4/terminal_values_and_instrumental_values)
-:::
+</hide>

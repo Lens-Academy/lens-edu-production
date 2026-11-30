@@ -113,13 +113,13 @@ For this, we have to remember that all three statements are true at the same tim
 
 ![A summary chart that shows all three previous charts at once — and says at the top 'All three statements are true at the same time'](https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/c422a6d2-9fb0-49ea-1ac8-31d9e48f2300/w=5178)
 
-:::callout
+<callout>
 This is a revised and updated version published in February 2024. The last previous revision I had done in July 2022. The first version of this article was published in October 2018.
-:::
+</callout>
 
-:::hide
+<hide>
 **Acknowledgments:** I would like to thank Hannah Ritchie and Toby Ord for their feedback on this article.
-:::
+</hide>
 
 [^note-roser-1]: In a number of fundamental aspects – obviously [not all](https://ourworldindata.org/obesity) – we achieved very substantial progress. These aspects include [education](https://ourworldindata.org/global-rise-of-education), [political freedom](https://ourworldindata.org/democracy), [violence](https://ourworldindata.org/homicides), [poverty](https://ourworldindata.org/extreme-poverty), [nutrition](https://ourworldindata.org/hunger-and-undernourishment), and [some](https://ourworldindata.org/ozone-layer) [aspects](https://ourworldindata.org/natural-catastrophes) of environmental change. See also [my short history of global living conditions](https://ourworldindata.org/a-history-of-global-living-conditions-in-5-charts).
 

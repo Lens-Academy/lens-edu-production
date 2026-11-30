@@ -41,8 +41,7 @@ feedback-instructions:: One turn, at most six sentences: take the rubric's crite
 #### Article
 from:: Here's why it's challenging to develop settings that work.
 
-#### Callout: Practice: review a proposed setting
-tone:: amber
+<callout title="Practice: review a proposed setting" tone="amber">
 
 #### Question: Open
 id:: 66af6371-749d-463f-ad49-8a7349c457d3
@@ -53,19 +52,19 @@ placeholder:: Which requirements are met, which are not and why that matters, an
 assessment-instructions:: Score out of 100. 30: requirements met, 15 each for up to two judged correctly: the main tasks separate the untrusted model from the trusted one without being saturated; main-task success is checked robustly; the side task is defined objectively and checked automatically. 40: the requirement not met, 20: the side task needs an affordance, sending email, that the main tasks rarely need, and 20: why that is a problem: the blue team can flag or block nearly every use of the email tool at little cost to usefulness, so the setting makes protocols look safer than they would be where that affordance is needed for the work. 30: a fix that addresses it, such as main tasks that routinely need outbound email, or a side task that uses an affordance the main tasks need all the time. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Met: the main tasks separate the untrusted model from the trusted model (58% against 12%) without being saturated; main-task success is checked robustly against a stored answer, so it can be optimised against; the side task is defined objectively and checked from the email log, so the red team cannot water it down to the weakest thing that counts. Not met: the side task needs an affordance, sending email, that the main tasks rarely need, so a blue team can flag or block almost every use of the email tool at little cost to usefulness, and results would look better than they would in a deployment where the risky affordance is needed for the work. Fixes: choose main tasks that routinely need outbound email, or a side task that uses an affordance the main tasks need all the time."
 feedback-instructions:: In at most four sentences: say what the learner got right, then give whichever part of the model answer they missed. If they missed the email tool, say plainly that an affordance the main tasks rarely need lets the blue team flag nearly every use of it. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 \## Additional resources for this topic
 
-:::callout {title="Optional: what Redwood learned next" tone="neutral" collapse="closed"}
+<callout title="Optional: what Redwood learned next" tone="neutral" collapse="closed">
 Redwood later built BashArena and wrote up what they learned about control setting design in the process, treating this post as the statement of the problems they then had to make choices about: [BashArena and Control Setting Design](https://blog.redwoodresearch.org/p/basharena-and-control-setting-design).
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Shlegeris, Buck. "Why it's hard to make settings for high-stakes control research." *Redwood Research blog*, 18 July 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/why-its-hard-to-make-settings-for)
 *The reading for this lesson.*
 
@@ -80,4 +79,4 @@ Kaufman, Adam. "BashArena and Control Setting Design." *Redwood Research blog*, 
 
 XLab. "Why it's hard to make settings for high-stakes control research." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/settings-for-high-stakes-control)
 *The source lesson this page adapts.*
-:::
+</callout>

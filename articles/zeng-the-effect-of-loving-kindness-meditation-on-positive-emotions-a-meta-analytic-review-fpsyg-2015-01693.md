@@ -238,7 +238,7 @@ The following limitations should be noted. First, the present review only includ
 
 The present meta-analytic review confirmed that LKM interventions could enhance positive emotions in daily life and that the on-going practice of LKM could provide short-term positive emotions. Further analysis implied that (1) interventions focused on loving-kindness were more effective than interventions focused on compassion; and (2) didactic components were necessary while more intensive meditation did not enhance the effect. However, the mechanisms of LKM on positive emotions are still unclear, and potential limitations of applicability among people with different backgrounds should be considered in practice.
 
-:::hide
+<hide>
 
 ## Statements ^statements
 
@@ -612,4 +612,4 @@ The Supplementary Material for this article can be found online at: [http://jour
     -   [CrossRef](https://doi.org/10.3724/SP.J.1042.2013.01466)
     -   [Google Scholar](http://scholar.google.com/scholar_lookup?author=X..%2BZeng&author=S..%2BLiu&author=X..%2BLiu&publication_year=2013&title=The%2Bapplication%2Bof%2Bloving-kindness%2Bmeditation%2Bfrom%2Bpsychological%2Bperspective.&journal=Adv.+Psychol.+Sci.&volume=21&pages=1466-1472)
 
-:::
+</hide>

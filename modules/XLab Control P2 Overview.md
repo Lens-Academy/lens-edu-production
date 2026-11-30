@@ -17,9 +17,9 @@ content::
 
 AI Control 1 made the case for deploying a model that may be scheming while making sure it cannot cause a catastrophe, took apart the founding paper's protocols, and asked whether control is worth what it costs. This is AI Control 2, the second of our three AI Control courses, and it is about doing control in a real deployment. It surveys the toolkit and where Ryan Greenblatt thinks effort should go, follows how a catastrophe would actually happen in a high-stakes deployment and what monitoring and resampling can do about it, puts you in both seats of the collusion problem, and ends on failures that only matter in aggregate and models that quietly underperform. All three courses are built on the open-source [AI Control track](https://aisafetytracks.com/tracks/control) of [XLab](https://xrisk.uchicago.edu/), the Existential Risk Laboratory at the University of Chicago, and follow its order.
 
-:::callout {title="This course continues another one" tone="blue"}
+<callout title="This course continues another one" tone="blue">
 AI Control 1 is a prerequisite. This course picks up where it stopped and does not restate it: the case for control, the founding paper's protocols and vocabulary (trusted and untrusted models, monitoring, deferral, safety and usefulness), catching schemers, the ranking of threats, concentrated versus diffuse failures, and Plans A to D are assumed.
-:::
+</callout>
 
 \## What you will learn
 
@@ -40,25 +40,25 @@ Five units. Each unit is about three and a half hours of reading and exercises o
 
 \## The five units
 
-:::callout {title="Unit 1: The control toolkit and where to invest" tone="blue"}
+<callout title="Unit 1: The control toolkit and where to invest" tone="blue">
 The catalogue of control measures: detection (monitors on every action, probes on the model's internals, honeypots, paraphrasers), then prevention and response, from sandboxing to a shutdown process. How a control evaluation runs as a game between red, blue and green teams, and the five environments where such evaluations are run today. Ryan Greenblatt's eight areas of control work, from which you pick one and trace its theory of change. The unit closes with Aryan Bhatt's talk on high-stakes control: what labs have shipped and what will not get built by default.
-:::
+</callout>
 
-:::callout {title="Unit 2: High stakes: how a catastrophe happens" tone="blue"}
+<callout title="Unit 2: High stakes: how a catastrophe happens" tone="blue">
 What "high stakes" means, as a region on a graph of how incriminating each action is against how many actions a catastrophe takes; you label that graph yourself. Then the three outcomes of an attack (win, continue, lose) and the three decisions of a protocol (execute, replace, audit); catastrophes that happen with every safety measure running versus those that begin by escaping them; a rogue deployment that runs through a company's own public API; and the three servers behind "the machine the agent runs on", and where an escape would cut in.
-:::
+</callout>
 
-:::callout {title="Unit 3: Monitoring and resampling in real deployments" tone="blue"}
+<callout title="Unit 3: Monitoring and resampling in real deployments" tone="blue">
 Aryan Bhatt's talk on resampling, the idea behind the Ctrl-Z paper: when a command looks suspicious, ask the model again. Then a paper on what changes when monitoring runs at deployment scale: many instances in parallel, reviewers who answer late, attacks spread over many steps. The Ctrl-Z paper in two parts: asking the same model again instead of running a suspicious command or handing the task to a weaker model, how repeated suspicion becomes evidence, and what changes when the monitor is a copy of the model. Optional: Kaufman and Lucassen on monitors that block an action before it runs.
-:::
+</callout>
 
-:::callout {title="Unit 4: Building the test, and designing against collusion" tone="blue"}
+<callout title="Unit 4: Building the test, and designing against collusion" tone="blue">
 Why building a control setting can be harder than developing the protocols and attacks tested in it: a short talk on attacks spread across several pull requests, and Buck Shlegeris on what a good setting needs. Then two guided readings where you write your answer before the authors give theirs. In the first you design untrusted monitoring and then take the red team's seat to find a monitor that passes validation and still lets real attacks through. In the second you predict whether making the untrusted model comment its code helps the weak monitor or the attacker more.
-:::
+</callout>
 
-:::callout {title="Unit 5: Low stakes: diffuse failures and sandbagging" tone="blue"}
+<callout title="Unit 5: Low stakes: diffuse failures and sandbagging" tone="blue">
 Vivek Hebbar's talk on control when catching one bad action buys you almost nothing, then Ryan Greenblatt's notes on non-concentrated failures: what you can do with and without training the model online, a race between detection and damage, debate, and penalties that keep the model close to human behaviour. You place four failures on the concentrated-to-diffuse spectrum. The unit ends with the post that defines sandbagging and exploration hacking: a model that could do the task and quietly does not.
-:::
+</callout>
 
 \## What comes after
 

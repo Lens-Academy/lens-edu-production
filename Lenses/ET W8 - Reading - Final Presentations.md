@@ -15,7 +15,7 @@ You started with potentially a vague set of questions and perhaps a lot of uncer
 
 And hopefully, along the way, you’ve learned a little more about how you think, what you care about, what you’re capable of, and what you still want to figure out. We’re so grateful that you have been on this journey with us and for your continued desire for making an impact in the world.
 
-:::callout {title="🗺️ What's in this reading (click a section to jump to it)" tone="neutral"}
+<callout title="🗺️ What's in this reading (click a section to jump to it)" tone="neutral">
 
 1. [[#^this-week|**1. This Week: Presenting and Learning From Each Other**]]
    - [[#^takeaways|Key Takeaways from the Accelerator]]
@@ -23,7 +23,7 @@ And hopefully, along the way, you’ve learned a little more about how you think
 3. [[#^next-steps|**3. Next Steps for Week 8 Meeting**]]
 4. [[#^thanks|**A Big Thank You!**]]
 
-:::
+</callout>
 
 ***
 
@@ -93,8 +93,7 @@ We hope that you take the time to celebrate what you've done and be proud of how
 
 **We’re so excited to see what you do next and to continue to support your journey! 🚀💛**
 
-#### Callout: ⭐ Quick check-in on this week's readings
-tone:: purple
+<callout title="⭐ Quick check-in on this week's readings" tone="purple">
 
 #### Question: Rating
 id:: c82af9ab-4a89-4917-8943-7f62a126fdd1
@@ -102,9 +101,7 @@ content:: How valuable were this week's readings for you?
 low-label:: Not valuable
 high-label:: Very valuable
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: ba088a5f-7883-47e9-97d8-2f100a7c08af
@@ -112,6 +109,6 @@ content:: Anything you'd like to share about this week's readings? What landed, 
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

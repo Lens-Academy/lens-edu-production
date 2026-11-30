@@ -1170,7 +1170,7 @@ As people begin to work on the psychological difficulties they often realise tha
 
 **Stage five:** We recognise this is a developmental journey that we are on and that some days it goes better than others; all of us can get blown off course from time to time. However we have learnt that self-criticism serves little purpose in comparison to compassionate self-improvement. We increasingly make our home in a sense of compassion. After all, remember you did not design your brain, it's a tricky, difficult mind at the best times; you did not choose to have the early life experiences you had that have shaped your memories and feelings. However today you can choose to set sail to develop you compassionate mind.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## **Appendix** ^appendix
 
 ![Figure 10](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/martin-clarke-written-by-fig10-1ad2eac1.jpg)
@@ -1262,7 +1262,7 @@ A white daisy with a yellow center, tilted at an angle, positioned above a blue 
 | **WEDNESDAY**                      |                                               |                                        |
 | **Comments on<br/>weeks practice** |                                               |                                        |
 
-:::
+</callout>
 
 ### Recommended Reading and Further Information ^recommended-reading-and-further
 

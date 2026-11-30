@@ -384,7 +384,7 @@ As we have emphasized throughout this paper, alteration has the potential to res
 [^note-47]: For more information on One Welfare, see Pinillos ([2018](https://link.springer.com/article/10.1007/s11098-025-02302-2#ref-CR117 "Pinillos, R. G. (2018). One welfare: A framework to improve animal welfare and human well-being. CAB International.  https://doi.org/10.1079/9781786393845.0049 ")).
 [^note-48]: For more information on One Rights, see Stucki ([2023](https://link.springer.com/article/10.1007/s11098-025-02302-2#ref-CR147 "Stucki, S. (2023). One rights: Human and animal rights in the Anthropocene. Springer International Publishing.  https://doi.org/10.1007/978-3-031-19201-2 ")).
 
-:::hide
+<hide>
 
 ## References ^references
 
@@ -937,5 +937,5 @@ As we have emphasized throughout this paper, alteration has the potential to res
 
 For helpful feedback and discussion, we would like to thank the following people: Nick Bostrom, Patrick Butlin, Lucius Caviola, Adrià Rodríguez Moret, Brad Saad, Derek Schiller, Carl Shulman, Jonathan Simon, and the participants of the Future of Humanity Institute reading group.
 
-:::
+</hide>
  &
