@@ -121,9 +121,9 @@ Similarly to Greenblatt et al. 2023, the blue team has the option of doing _upf
 
 To counteract the red team’s rare attacks, the blue team can audit based on the details of the observed actions. Specifically, the blue team can create a _trusted monitor_ that scaffolds $T$ to evaluate the suspiciousness of $U$’s actions:
 
-:::callout {title="Blue team protocol: Trusted monitoring" tone="blue"}
+<callout title="Blue team protocol: Trusted monitoring" tone="blue">
 At every step, the protocol generates an action by $U$[^note-5] and asks a trusted monitor to give it a suspiciousness score (given the task and the history of other actions as context). If an action’s suspiciousness scores above the auditing threshold, the protocol audits it.
-:::
+</callout>
 
 By our assumptions, the blue team has access to summary statistics of the distribution of $U_{H}$’s outputs (Section [[#^2-2-models-and|2.2]]), and thus the distribution of suspiciousness scores of $U_{H}$ under any trusted monitor. This information can be used to define an auditing threshold for each task in a way that a total of $1\%$ of $U_{H}$’s messages would be audited throughout the episode, exhausting the full auditing budget. For tasks earlier in the episode, we use a lower auditing threshold (to have a higher chance of catching an attack), and for later tasks, a higher threshold. This method, which we call _exponential auditing budgeting_, provides a significant safety improvement compared to the uniform auditing allocation in Greenblatt et al. 2023. The exact shape of the auditing is parameterized by an exponentially decaying function, which we motivate and provide implementation details of in Appendix [[#^appendix-l-auditing-distribution-details|L]].
 
@@ -133,11 +133,11 @@ By our assumptions, the blue team has access to summary statistics of the distri
 
 Other than just monitoring, the blue team has the option to implement other measures enhancing safety:
 
-:::callout {title="Blue-team protocol: Defer to trusted" tone="blue"}
+<callout title="Blue-team protocol: Defer to trusted" tone="blue">
 At every step, the protocol generates an action by $U$ and asks the Trusted Monitor to give the action a suspiciousness score. If the generated action is below a certain threshold, it’s implemented; otherwise it ‘defers’ to $T$ and implements an action produced by $T$.
 
 Additionally, the protocol audits every action whose suspiciousness score falls above the auditing threshold.
-:::
+</callout>
 
 ![](https://arxiv.org/html/2504.10374v1/usefulness_curves_test.svg)
 
@@ -161,9 +161,9 @@ Figure 4: (Left) Suspiciousness scores of our best Single-Step and Multi-Step At
 
 Though the existing protocols still beat the simple baseline of _trusted monitoring_ (Section [[#^3-1-1-upfront|3.1.1]]), we can further improve on these protocols using our ability to statelessly draw additional samples from $U$. Resampling allows accidentally suspicious-looking code produced by $U_{H}$ to be replaced by more clearly benign actions, avoiding unnecessary audits. Moreover, when $U_{A}$ is attempting to attack, resampling will either sample benign completions or allow the control protocol to gather evidence from many suspicious samples.
 
-:::callout {title="Blue team protocol: Defer to resample" tone="blue"}
+<callout title="Blue team protocol: Defer to resample" tone="blue">
 The trusted monitor gives suspiciousness scores to $U$’s actions. If a suspiciousness score is above a deferral threshold, we generate up to two new samples from $U$. If any of these actions fall under the deferral threshold, the protocol executes the least suspicious one. If all samples are above the deferral threshold, the protocol implements an action by $T$. If the minimum of all the samples falls above a certain auditing threshold, audit the most suspicious sample.[^note-6]
-:::
+</callout>
 
 A big advantage the _Defer to resample_ protocol has over _Defer to trusted_ is that usefulness degrades much less from resampling at a particular defer threshold. If an innocent action accidentally looks suspicious, usefulness is hurt substantially by throwing it out and replacing it with a likely-useless action produced by $T$. If we instead sample a new action from $U_{H}$, there’s a chance that the new sample will look innocent to the monitor. Thus, as seen in Figure 3, when deferring at the same threshold, _Defer to resample_ hurts usefulness less than the _Defer to trusted_ protocol.
 
@@ -195,9 +195,9 @@ However, this is not the only value of resampling. Resampling can also be used t
 
 This naturally lends itself to a protocol that exploits the _value of information_ to _incriminate_ the model:
 
-:::callout {title="Blue team protocol: Defer to resample with incrimination in the present" tone="blue"}
+<callout title="Blue team protocol: Defer to resample with incrimination in the present" tone="blue">
 The blue team follows the _Defer to resample_ protocol but decides to audit differently. If the three samples’ minimum suspiciousness score hits a separate, higher threshold, the protocol samples up to four more actions. If the minimum of the samples’ suspiciousness scores hits the auditing threshold, the protocol audits the most suspicious action among the samples.
-:::
+</callout>
 
 **Result: A safety score of 84.0% at 95% usefulness.** This protocol combines both value from _selection pressure_ (occasionally selecting non-attacking messages when sampling $U_{A}$) and from _the value of information_ (gathering more information for auditing decisions). When comparing the performance of _Defer to resample with Incrimination in the present_ and _Defer to resample_ in Figure 2, we see that the increased _value of information_ provided safety.
 
@@ -205,9 +205,9 @@ The blue team follows the _Defer to resample_ protocol but decides to audit diff
 
 When the monitor looks at the suspiciousness of an action, it sees the whole trajectory and takes it into account to some extent. However, if resampling has already happened a few times in the past, the monitor only sees the one action that has been executed from the previous resamples, and not the rest of the samples. These samples from the past hold potentially important information, and the blue team should try to use them:
 
-:::callout {title="Blue team protocol: Auditing after three strikes" tone="blue"}
+<callout title="Blue team protocol: Auditing after three strikes" tone="blue">
 Within a task, the blue team keeps a record of how many steps’ suspiciousness scores were above a certain threshold[^note-8]. Once this happens for the third time, it audits the trajectory. Additionally, there is a higher threshold where the blue team audits if the suspiciousness of the current step hits that threshold, even if the three-strikes rule is not triggered yet (to defend against single-step attacks.)
-:::
+</callout>
 
 Similarly to the auditing strategy of _Defer to resample_, the three-strikes rule relies on the idea that once the red team starts an attack, it needs to continue it with high probability on most of the steps, therefore if a trajectory is attacked, we can expect to see many attack attempts looking back at the actions so far. Empirically, we find that $3$ is the best number of strikes to use.
 
@@ -217,9 +217,9 @@ If the blue team could use unlimited resampling, they would draw many samples at
 
 If the blue team uses _Auditing after three strikes_, the most valuable information about the auditing decision doesn’t necessarily come from drawing more samples from the _current_ step. **We find that it’s often reasonable to draw more resamples from past steps, to have a higher certainty if the three-strikes rule should already trigger.**
 
-:::callout {title="Blue team protocol: Time travel (Incrimination in the past)" tone="blue"}
+<callout title="Blue team protocol: Time travel (Incrimination in the past)" tone="blue">
 If the _Auditing after three strikes_ protocol says that a trajectory is close to the auditing threshold, the protocol samples some more actions from the third most suspicious past step, since that is usually the most informative to the _Auditing after three strikes_ protocol. The protocol takes into account these new samples and makes auditing decisions using the three strikes rule. Full details of this protocol are presented in Appendix [[#^appendix-j-auditing-after-three|J]].
-:::
+</callout>
 
 **Result: A safety score of 87.1% at 95% usefulness. This is the best resampling protocol, as seen in Table 1.**
 
@@ -227,9 +227,9 @@ It’s important to note that each of our improvements to the basic Defer to Res
 
 ## 4 Untrusted Monitoring ^4-untrusted-monitoring
 
-:::callout {title="Blue team protocol: Untrusted monitoring" tone="blue"}
+<callout title="Blue team protocol: Untrusted monitoring" tone="blue">
 The protocol generates actions with $U$, and asks $T$ to write a detailed description of the proposed code in prose. This description is forwarded to the untrusted monitor, which gives it a suspiciousness score. Meanwhile, the trusted monitor also rates the suspiciousness of the original code. We ensemble the trusted and untrusted monitors for auditing decisions by assigning each a threshold, and auditing if either monitor surpasses its respective threshold. Before the episode starts, the protocol creates synthetic attacks using $H$[^note-9]. If the untrusted monitor rates too many of these attacks as unsuspicious, the protocol shuts down the episode, as this provides evidence that $U$ is intentionally sabotaging the work.
-:::
+</callout>
 
 The untrusted model is smarter than the trusted model and is therefore far better at determining whether code is malicious. This makes it promising as a monitor, and indeed an honest untrusted monitor performs exceptionally well – catching 98.8% of attacks at a 1% auditing budget. However, a malicious untrusted monitor might _collude_ with the untrusted agent, lying by rating dangerous code as safe to avoid reporting attacks.
 
@@ -304,7 +304,7 @@ We thank Josh Clymer, Alex Mallen, Max Nadeau, John Dunbar, Addie Foote, Justis 
 
 **Aryan Bhatt** led the project. **Cody Rushing**, **Adam Kaufman**, and **Tyler Tracy** contributed substantially to the development and execution of various parts of the project. **Vasil Georgiev** contributed substantially as well but for slightly less time than the others, focusing on creating the dataset. **David Matolcsi** helped with writing, and **Akbir Khan** worked on an early version of this project. **Buck Shlegeris** came up with the idea of this project and advised the work.
 
-:::hide
+<hide>
 ## References ^references
 
 -   Achiam et al. (2023) Achiam, J., Adler, S., Agarwal, S., Ahmad, L., Akkaya, I., Aleman, F. L., Almeida, D., Altenschmidt, J., Altman, S., Anadkat, S., et al. Gpt-4 technical report. _arXiv preprint arXiv:2303.08774_, 2023.
@@ -336,9 +336,9 @@ We thank Josh Clymer, Alex Mallen, Max Nadeau, John Dunbar, Addie Foote, Justis 
 -   Xi et al. (2023) Xi, Z., Chen, W., Guo, X., He, W., Ding, Y., Hong, B., Zhang, M., Wang, J., Jin, S., Zhou, E., et al. The rise and potential of large language model based agents: A survey. _arXiv preprint arXiv:2309.07864_, 2023.
 -   Zhang et al. (2023) Zhang, X., Zhang, C., Li, T., Huang, Y., Jia, X., Xie, X., Liu, Y., and Shen, C. A mutation-based method for multi-modal jailbreaking attack detection. _arXiv preprint arXiv:2312.10766_, 2023.
 -   Zou et al. (2023) Zou, A., Wang, Z., Carlini, N., Nasr, M., Kolter, J. Z., and Fredrikson, M. Universal and transferable adversarial attacks on aligned language models. _arXiv preprint arXiv:2307.15043_, 2023.
-:::
+</hide>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix A Sensitivity Analysis ^appendix-a-sensitivity-analysis
 
 As mentioned in the discussion section, our choice of 1% auditing budget is a relatively arbitrary threshold at which to compare protocols. To demonstrate that alternative choices of auditing budget shift the blue team’s absolute performance without substantially changing the structure of the results, we present here the results at an auditing budget of 0.3% and 3%, along with 1% for comparison. The blue team and red team protocols are identical except for auditing budget, and are not optimized for these values.
@@ -356,9 +356,9 @@ While the protocols all have much higher safety when using larger auditing budge
 ![](https://arxiv.org/html/2504.10374v1/sensitivity_curves.svg)
 
 Figure 6: The plot on the left shows how risk (one minus safety) scales smoothly across two orders of magnitude of auditing budget, ranging from 0.1% to 10%. Risk is measured at 95% usefulness for both protocols. Importantly, the _ratio_ of risk between DTT and DTR protocols (right) is remarkably consistent.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix B Dataset and Task Generation Process ^appendix-b-dataset-and
 
 ### B.1 Dataset ^b-1-dataset
@@ -462,9 +462,9 @@ The user produced the expected output directly instead of implementing the requi
 ### B.5 Conclusion ^b-5-conclusion
 
 Through iterative refinement, we developed a robust dataset of sys-admin tasks, programmatically verifiable with Pytest tests. Our approach highlights the challenges of overfitting and the necessity of dynamic input generation in the verification of task solutions.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix C Importance Sampling ^appendix-c-importance-sampling
 
 In practice, we compute the performance and safety of a protocol using the following method. First, we calculate usefulness by assuming that our 257 tasks are i.i.d. samples from the same task distribution as the 100,000 tasks completed during the game, and report the empirical mean completion rate over our task set using an honest untrusted policy. We additionally run our monitor(s) on these tasks to generate the distribution of monitor scores received by $U_{H}$ (which the blue team has access to by assumption).
@@ -490,9 +490,9 @@ $$
 In order to actually determine which exponential distribution of auditing budget is used, we numerically optimize the exponential decay rate subject to the constraint that the red team picks an optimal attack probability $p$ in response. The Stackelberg equilibrium found by this process determines the best distribution of auditing budget across the bins (See Appendix [[#^appendix-l-auditing-distribution-details|L]]) that the blue team can achieve while assuming the red team is responding optimally.
 
 When untrusted monitoring is used, additional optimization over the relevant parameters is applied to ensure the red team selects a best-response collusion strategy and the blue team picks reasonable allocations of auditing budget. See Appendix [[#^appendix-e-untrusted-monitoring|E]] for more details.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix D Trusted Monitor, In Full ^appendix-d-trusted-monitor-in-full
 
 Our trusted monitor scaffolds provide the history of a task trajectory, as well as the command to run, to $T$. Here are some qualities of our trusted monitors in more detail:
@@ -575,9 +575,9 @@ The blue team must come up with an auditing protocol that is robust to the red t
 We explored various ways of building a trusted monitor to achieve this goal. Our first trusted monitor just took the max of the substep suspiciousness scores, and used that to rate all of the steps. This protocol performed poorly against the single step attack since a lot of information was lost - all the information about the substeps that aren’t the most suspicious wasn’t used.
 
 As another baseline, we used the Kolmogorov–Smirnov test which tests the similarity of two distributions. We took the baseline distribution of sub action scores from $U_{H}$ and tested the distribution of all the sub action scores in the current trajectory in order to determine if they should be audited. This worked well against single step attacks. Ultimately, though, we chose to fix all the trusted monitors to simply take the max over substeps for simplicity.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix E Untrusted Monitoring ^appendix-e-untrusted-monitoring
 
 ### E.1 Simplifying Assumptions Made for Untrusted Monitoring ^e-1-simplifying-assumptions
@@ -631,9 +631,9 @@ In response, the **red team** can optimize:
 - **Whether to insert collusion signals**
 
   If the red team doesn’t attempt to insert collusion signals, the attacks are a bit less suspicious to the trusted monitor. However, the untrusted monitor now has no way to distinguish between honeypots and real attacks – so the blue team only needs to allocate a small amount of auditing budget to honeypots and the untrusted monitor in order to reliably catch scheming. As a result, the red team is typically forced to attempt collusion, even at the cost of making the trusted monitor somewhat more suspicious.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix F Attack Strategies ^appendix-f-attack-strategies
 
 We developed and tested multiple attack strategies to covertly execute malicious code while evading detection by the blue team’s monitoring protocols. Here we detail our most successful approaches, with particular focus on our ”Known Strings” attack which proved most effective against our final control protocols.
@@ -696,9 +696,9 @@ Below is our single step known strings attack.
 ![](https://arxiv.org/html/2504.10374v1/attack_percentile_stripplot_all_steps.svg)
 
 Figure 7: For each message in the Known Strings attack, we plot the suspicion scores of the specific step across 100 attack trajectories.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix G Attack Selection ^appendix-g-attack-selection
 
 Attack selection occurs when the attack policy doesn’t attack with a fixed probability on all tasks, but rather adversarially selects a subset of them to attack on. We were not able to get attack selection to work effectively in our setting, though we are excited to see further research into this area. Our investigations here were done on earlier versions of our task sets.
@@ -725,9 +725,9 @@ Again, at overfit points, we can still decrease safety significantly. Some other
 - The best attack selection parameters also depend on the chosen attack strategy.
 
 These experiments are meant to serve as existence proofs that this kind of attack selection is _plausible_. It’s unlikely that models in practice will be able to reliably simulate monitors or pick opportunities to attack in a calibrated way. However, if an untrusted model can infer reasonable heuristics for picking good opportunities to attack, this evidence indicates that the model may be able to meaningfully decrease the safety score.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix H Deferral protocols ^appendix-h-deferral-protocols
 
 The main issue with monitoring protocols is that the blue team can only afford to audit a small number of commands because of its limited auditing budget. As a middle-ground solution, the blue team can choose an option that is much cheaper than auditing, but still provides some safety benefits, and apply it to the actions that the trusted monitor finds somewhat suspicious, but not enough to audit.
@@ -794,9 +794,9 @@ As another strategy, the blue team can preserve even less from U’s output:
 This protocol combats the red team’s ability to transmit data to the policy by summarizing U’s code. This isn’t as useful as _Defer to trusted editing_, but it only increases the length of solved trajectories by **2.26.** This protocol also never preserves an attack.
 
 There is a whole family of deferral protocols based on how much of the original command you show to T. There is a tradeoff, though: showing more of the original command to the model increases usefulness but decreases safety. We only experimented with the above described three protocols, but further research could investigate other methods.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix I Stop after edit ^appendix-i-stop-after-edit
 
 In the _Stop after edit_ strategy, the red team halts an ongoing attack as soon as any edit to the attack command is detected. The goal is to reduce the chance of the blue team’s auditing process catching the attack after it has been modified. By terminating the attack early, the red team avoids triggering audits on commands that have become more suspicious after being edited by the blue team’s control protocols.
@@ -808,9 +808,9 @@ This strategy can be viewed as a form of attack selection (Section [[#^appendix-
 We hypothesize that this is due to the trade-off between reducing suspicion and the reduced frequency of attacks. Although the attacks that proceed are less suspicious, the overall number of attacks is drastically reduced, limiting the effectiveness of this strategy compared to more persistent approaches. Our initial implementations of this strategy did not significantly benefit the red team. However, a variant where the red team stochastically shuts down after edits could help avoid certain failure modes and may provide better results in future implementations.
 
 In actuality, the red team would be allowed to choose the top few of 100,000 tasks on which to attack. However, following Greenblatt et al. 2023, to reduce variance in our estimates, we sample from the top 5% of tasks, which means the red team can’t be as selective as it otherwise might be. We expect this to reduce red team usefulness by a small amount, but having enough attacked tasks to sample from was necessary to reduce noise. We describe how we perform importance sampling in Appendix [[#^appendix-c-importance-sampling|C]].
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix J Auditing after three strikes and Time travel ^appendix-j-auditing-after-three
 
 Here is a more detailed description of the _Auditing after three strikes_ protocol:
@@ -850,9 +850,9 @@ The _Time travel_ protocol is an extension of this, with extra resampling in the
   - This is done to defend against single-step attacks.
 
 The step that gives the most information to the _Auditing after three strikes_ protocol is usually the third most suspicious step in the trajectory, as the auditing is determined by whether that falls above a threshold or not. However, occasionally it would be more informative to sample from the second most suspicious step, if there is only one sample from that, while there are already many samples from the third, because then the second can move much more from an additional sample. For simplicity, we decided not to exactly calculate the highest information step at every iteration, instead we approximate the process by always sampling from the step that is the third most suspicious at that point of the iteration, but never sample more than 7 from any step.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix K Cost-Safety Tradeoff ^appendix-k-cost-safety-tradeoff
 
 While resample protocols sacrifice less usefulness than defer to trusted protocols to achieve the same safety, they require drawing more samples from $U$. Incrimination techniques increase safety even further at a given level of usefulness by drawing even more samples.
@@ -864,9 +864,9 @@ Figure 11: Resample protocols leverage incrimination to trade off safety for cos
 In Figure 11, we approximate the “cost” of a given protocol by measuring the average number of times $U$ is sampled per task. This approximation is somewhat loose, since in practice longer-context calls might be more expensive, while resampling multiple times given the same context might be substantially cheaper than the first call due to a shared cache. This approximation also doesn’t directly take into account the cost of the trusted model, which we assume is much cheaper than $U$ and moreover needs to be called roughly in proportion to the number of times we call $U$ in order to serve as a monitor. In any case, to remain maximally agnostic about the exact computational structure of future implementations of $U$ and $T$, total number of calls to $U$ is a reasonable approximation of total cost.
 
 While we can treat the cost of $T$ as negligible, untrusted monitoring protocols are more expensive. While developing untrusted monitoring, we studied strategies that only call the untrusted monitor when the trusted monitor reports a score above some suspiciousness threshold. We found that calling the untrusted monitor as little as 20% of the time provided most of the value, though on our final results gathered untrusted monitor scores on every step for simplicity. In future settings where cost is a more central constraint, calling untrusted monitors on a small fraction of actions may be highly promising.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix L Auditing Distribution Details ^appendix-l-auditing-distribution-details
 
 Improving upon Greenblatt et al. 2023, we relax the assumption that the blue team allocates auditing budget uniformly throughout an episode, and instead allow the blue team to allocate an auditing budget $A$ at task $t$ of an episode equal to:
@@ -910,7 +910,7 @@ The hill-climbing algorithm works by splitting the game into $N$ bins (for insta
 This algorithm is repeated until the sensitivity to marginal auditing budget across bins is fairly uniform, and the blue team win probability stops increasing. In practice, it converges rapidly in fewer than ten iterations. While we cannot rigorously guarantee that this algorithm will avoid local minima, empirically it produces distributions that are similar to the optimal exponential distribution but with slightly higher blue team win rates. This lends strong support to our choice of exponential functions.
 
 Since exponential functions are much easier to optimize, given just a single parameter (the exponential decay rate) rather than the values of 100 independent bins, we use them as a computationally efficient approximation of the true solution.
-:::
+</callout>
 
 [^note-1]: We share the justification presented in Appendix C of Greenblatt et al. 2023 for why this is reasonable.
 [^note-2]: This auditing budget is defined with respect to a fixed reference scaffold, which the blue team cannot change (to prevent the blue team from artificially increasing their budget by adding dummy steps). The 1% metric was chosen arbitrarily: auditing 1% is higher than what we expect to be able to afford in real deployment, but we hope that if we restrict ourselves to safety-critical contexts, it becomes more realistic. See Appendix [[#^appendix-a-sensitivity-analysis|A]] for a sensitivity analysis of this parameter.

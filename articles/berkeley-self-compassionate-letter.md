@@ -111,7 +111,7 @@ Self-Compassionate Letter writing may not benefit everyone equally. [College stu
 [Kristin Neff, Ph.D.](http://www.self-compassion.org/), University of Texas, Austin  
 [Center for Mindful Self-Compassion](http://centerformsc.org/)
 
-:::hide
+<hide>
 ### References ^references
 
 Agberotimi, S. F., Osinowo, H. O., & Asagba, R. B. (2017). [Efficacy of compassion-focused therapy in a sample of youth with substance use disorder in Ogbomoso, Nigeria](https://www.researchgate.net/publication/335739812_Efficacy_of_CFT_among_a_sample_of_youth_with_SUD_-_Agberotimi_et_al_2017). _African Journal of Drug and Alcohol Studies, 16_ (2), 107–116.
@@ -153,4 +153,4 @@ Stern, N. G., & Engeln, R. (2018). [Self-compassionate writing exercises increas
 Torrijos‐Zarcero, M., Mediavilla, R., Rodríguez‐Vega, B., Del Río‐Diéguez, M., López‐Álvarez, I., Rocamora‐González, C., & Palao‐Tarrero, Á. (2021). [Mindful self‐compassion program for chronic pain patients: A randomized controlled trial](http://doi.org/10.1002/ejp.1734). _European Journal of Pain, 25_ (4), 930–944.
 
 Wong, C. C., & Mak, W. W. (2016). [Writing can heal: Effects of self-compassion writing among Hong Kong Chinese college students](http://doi.org/10.1037/aap0000041). _Asian American Journal of Psychology, 7_ (1), 74.
-:::
+</hide>

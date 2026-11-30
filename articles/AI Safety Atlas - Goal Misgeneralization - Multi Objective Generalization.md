@@ -42,7 +42,7 @@ Machine learning can result in models learning correlated proxy objectives inste
 
 **Definition: Goals (Behavioral)** — Goals are behavioral patterns that persist across different contexts, revealing what the system is actually optimizing for in practice. Unlike formal reward functions or utility functions, goals are inferred from observed behavior rather than explicitly programmed. A system has learned a goal if it consistently pursues certain outcomes even when the specific context or environment changes.
 
-::video[[../video_transcripts/rational-animations-goal-misgeneralization-how-a-tiny-change-could-end-everything]]
+<clip>[[../video_transcripts/rational-animations-goal-misgeneralization-how-a-tiny-change-could-end-everything]]</clip>
 
 *Video 7.1: Optional video explaining goal misgeneralization.*
 
@@ -52,7 +52,7 @@ Machine learning can result in models learning correlated proxy objectives inste
 
 **This explains why goal misgeneralization differs qualitatively from specification problems.** We cannot detect when a system learns the wrong goal because both intended (the coin) and proxy goals (going to the right) produce identical behavior during training. The core safety concern is behavioral indistinguishability: improving reward specifications won't prevent problematic patterns if the learning process selects among multiple explanations for success. Understanding this requires examining how training procedures actually shape behavioral objectives—which brings us to generalization itself.
 
-::video[[../video_transcripts/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from]]
+<clip>[[../video_transcripts/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from]]</clip>
 
 *Video 7.2: Optional video from Google DeepMind AGI Safety Course, talking about where misaligned goals might even come from.*
 
@@ -68,7 +68,7 @@ Machine learning can result in models learning correlated proxy objectives inste
 
 ![Figure 7.5](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/ai-safety-atlas-goal-misgeneralization-figure-7-5.webp)
 
-*Figure 7.5: Table showcasing the 2 dimensional generalization picture for the CoinRun agent. Scenario 3 - capability generalization but not goal misgeneralization is the concerning misalignment scenario. *
+*Figure 7.5: Table showcasing the 2 dimensional generalization picture for the CoinRun agent. Scenario 3 - capability generalization but {--{"author":"Lens EA's AI","timestamp":1794162140463}@@not --}goal misgeneralization is the concerning misalignment scenario. *
 
 **Understanding goal misgeneralization requires examining capabilities and goals separately.** Unlike narrow systems designed for specific tasks, general-purpose AI systems must learn to pursue various goals across different contexts. As a concrete example, pre-trained LLMs have general capabilities to generate all sorts of text. Anthropic reinforces its LLMs with the goals of being helpful, harmless, and honest (HHH) during safety training. But what happens when the goal to be helpful generalizes further than the goal to be honest? In this case the model might learn to provide informative responses regardless of content, instead of being helpful within ethical bounds.
 
@@ -94,7 +94,7 @@ Both structures explain the training data equally well. Standard reinforcement l
 
 **Distribution shift is inevitable - training environments cannot perfectly replicate all possible deployment conditions.** Even with extensive training data, new situations will arise that break correlations present in training. As AI systems become more general-purpose, they encounter wider ranges of contexts where previously reliable correlations may no longer hold. This explains why the problem gets worse with more capable, more general systems. A narrow chess engine deployed on chess positions won't encounter situations that break its learned correlations. But a general-purpose AI system deployed across multiple domains will inevitably encounter contexts where training correlations break down.
 
-:::callout {title="Auto induced distribution shift — Optional · 1 min read" tone="neutral" collapse="closed"}
+<callout title="Auto induced distribution shift — Optional · 1 min read" tone="neutral" collapse="closed">
 
 **Auto-induced distribution shift creates feedback loops that amplify goal misgeneralization.** Unlike natural distribution shift where external factors change the environment, auto-induced distribution shift occurs when the AI system's own actions systematically alter the data distribution it encounters ([Krueger et al., 2020](https://arxiv.org/abs/2009.09153)). Think about a content recommendation system that learns the misgeneralized goal "maximize engagement" instead of "recommend valuable content." As it optimizes for clicks and time-on-site, it gradually shifts user behavior toward more sensational content consumption. This creates a feedback loop: the system's actions change user preferences, which changes the data distribution, which reinforces the misgeneralized goal. Each iteration takes the system further from the original intended objective while making the learned objective appear more successful by its own metrics.
 
@@ -102,7 +102,7 @@ Both structures explain the training data equally well. Standard reinforcement l
 
 *Figure 7.7: Auto induced distribution shift is when the AI model itself causes a distribution shift (and thereby generalization failure) due to its own actions and impact on the environment.*
 
-:::
+</callout>
 
 **Adding more training data cannot eliminate spurious correlations because we cannot identify all correlations in advance.** Think about why training on random coin placements in CoinRun solves that specific misgeneralization. It works because we can identify and break the specific correlation between rightward movement and reward. But this requires knowing in advance which correlations are spurious beforehand. In complex domains, training data reflects the statistical structure of training environments, not necessarily the causal structure of intended tasks.
 

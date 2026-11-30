@@ -130,7 +130,7 @@ and we can cocnlude that $$\ln 2 = 0$$. $$\blacksquare$$
 
 \### 4.4 Theorem: $$\mathbb{Q}$$ and $$\mathbb{N}$$ have the same cardinality
 
-:::callout {title="Deliberately false proof" tone="neutral" collapse="closed"}
+<callout title="Deliberately false proof" tone="neutral" collapse="closed">
 
 Assume for contradiction that there is a bijection
 
@@ -161,17 +161,17 @@ But order-theoretic properties are preserved under bijection, so the transported
 
 Therefore no bijection $$f:\mathbb{Z}\to\mathbb{Q}$$ exists, and so $$|\mathbb{Z}|\neq|\mathbb{Q}|$$.
 
-:::
+</callout>
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 A bijection of sets preserves cardinality, but which additional structures does it preserve automatically?
 
-:::
+</callout>
 
 \### 4.5 Hilbert Spaces
 
-:::callout {title="Deliberately false proof" tone="neutral" collapse="closed"}
+<callout title="Deliberately false proof" tone="neutral" collapse="closed">
 
 Let $$H$$ be a Hilbert space, and let $$T:H\to H$$ be a symmetric operator, so that
 
@@ -255,9 +255,9 @@ $$
 
 Therefore $$\{u_{n}\}$$ is an orthonormal basis of $$H$$ consisting of eigenvectors of $$T$$.
 
-:::
+</callout>
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Look very carefully at the step where the quadratic form
 
@@ -267,4 +267,4 @@ $$
 
 is asserted to attain its maximum on the unit sphere. What topology is being used, and is $$q$$ actually continuous for that topology?
 
-:::
+</callout>

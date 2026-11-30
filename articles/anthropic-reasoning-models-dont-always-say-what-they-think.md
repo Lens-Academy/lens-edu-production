@@ -96,10 +96,10 @@ Overall, our results point to the fact that advanced reasoning models very often
 
 Read [the full paper](https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf).
 
-:::hide
+<hide>
 ## Work with us
 
 If you’re interested in pursuing work on Alignment Science, including on Chain-of-Thought faithfulness, we’d be interested to see your application. We're recruiting [Research Scientists and Research Engineers](https://job-boards.greenhouse.io/anthropic/jobs/4009165008).
-:::
+</hide>
 
 [^note-non-reasoning-models]: We also ran further analyses on non-reasoning models, specifically Claude 3.5 Sonnet from Anthropic and V3 from DeepSeek. See the [full paper](https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf) for these results.

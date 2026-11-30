@@ -21,7 +21,7 @@ content::
 
 Given a policy $$\pi$$, define the **improved policy** $$\pi'$$ greedily with respect to $$V_{\pi}$$:
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Policy Improvement**
 
@@ -29,13 +29,13 @@ $$
 \pi'(s) \in \operatorname*{arg\,max}_{a \in {\mathcal{A}}}\sum_{s' \in {\mathcal{S}}}T(s' \mid s, a)\bigl(R(s,a,s') + \gamma\, V_{\pi}(s')\bigr).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.1.** In proving Exercise 3.7, we already saw that for all $$s \in {\mathcal{S}}$$, we have $$(\mathcal{B}V_{\pi})(s) \ge V_{\pi}(s)$$. When does equality hold for all states?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We have
 
@@ -45,19 +45,19 @@ $$
 
 where we used the Bellman equation in the last step. If equality holds at every state $$s$$, then $$V_{\pi}$$ is a fixed point of $$\mathcal{B}$$, which by uniqueness (Exercise 3.3) means $$V_{\pi} = V^{*} = V_{\pi^*}$$, i.e. $$\pi$$ is already optimal by Exercise 3.7.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.2.** Show that $$V_{\pi'}(s) \ge V_{\pi}(s)$$ for all $$s \in {\mathcal{S}}$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Show that $$\mathcal{B}_{\pi'}V_{\pi} \ge V_{\pi}$$ pointwise using Exercise 3.5, then iterate $$\mathcal{B}_{\pi'}$$ and take the limit.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By Exercise 3.5, $$\mathcal{B}_{\pi'}V_{\pi} = \mathcal{B}V_{\pi} \ge V_{\pi}$$ pointwise, where the inequality is from Exercise 4.1. Note that $$\mathcal{B}_{\pi'}$$ is monotone: if $$V(s) \ge W(s)$$ for all $$s$$, then $$(\mathcal{B}_{\pi'}V)(s) \ge (\mathcal{B}_{\pi'}W)(s)$$. Applying $$\mathcal{B}_{\pi'}$$ to both sides and iterating:
 
@@ -67,22 +67,22 @@ $$
 
 By Exercise 3.4, $$\mathcal{B}_{\pi'}^{n} V_{\pi} \to V_{\pi'}$$ as $$n \to \infty$$. Taking the limit gives $$V_{\pi'}(s) \ge V_{\pi}(s)$$ for all $$s \in {\mathcal{S}}$$.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.3.** The **policy iteration** algorithm generates a sequence of policies $$\pi_{0}, \pi_{1}, \pi_{2}, \ldots$$ where each $$\pi_{k+1}$$ is the greedy policy with respect to $$V_{\pi_k}$$. Show that this sequence converges to an optimal policy $$\pi^{*}$$ in a finite number of steps.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 How many deterministic policies are there?
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By Exercise 4.2, the sequence of value functions is monotonically improving: $$V_{\pi_{k+1}}(s) \ge V_{\pi_k}(s)$$ for all $$s$$ and all $$k$$. Since each $$\pi_{k}$$ is a deterministic policy and there are only $$|{\mathcal{A}}|^{|{\mathcal{S}}|}$$ deterministic policies, the sequence must eventually revisit a policy. If $$\pi_{k+1}= \pi_{j}$$ for some $$j \le k$$, then $$V_{\pi_{k+1}}= V_{\pi_j}$$, and by monotonicity $$V_{\pi_j}= V_{\pi_{j+1}}= \cdots = V_{\pi_{k+1}}$$. In particular $$V_{\pi_k}= V_{\pi_{k+1}}$$.
 
 It remains to show this implies optimality. Since $$\pi_{k+1}$$ is greedy with respect to $$V_{\pi_k}$$, Exercise 3.5 gives $$\mathcal{B}V_{\pi_k}= \mathcal{B}_{\pi_{k+1}}V_{\pi_k}$$. Since $$V_{\pi_{k+1}}$$ is the fixed point of $$\mathcal{B}_{\pi_{k+1}}$$ and $$V_{\pi_k}= V_{\pi_{k+1}}$$, we get $$\mathcal{B}_{\pi_{k+1}}V_{\pi_k}= V_{\pi_k}$$. Combining: $$\mathcal{B}V_{\pi_k}= V_{\pi_k}$$, so $$\pi_{k}$$ is optimal by Exercise 4.1.
 
-:::
+</callout>

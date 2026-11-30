@@ -81,7 +81,7 @@ As you take a break from one activity, there is a risk of compensating with anot
 
 There is also a risk of withdrawal if you are using this practice for certain substances. People who regularly consume [caffeine](https://doi.org/10.1007/s00213-009-1489-4), [cannabis](https://doi.org/10.1016/j.drugalcdep.2009.08.008), and [nicotine](https://doi.org/10.1037/1064-1297.5.1.54) [products](https://doi.org/10.1016/j.addbeh.2014.01.029) tend to experience physical and mental health disturbances during periods of abstinence.
 
-:::hide
+<hide>
 ### References ^references
 
 Allen, S. S., Allen, A. M., Tosun, N., Lunos, S., al'Absi, M., & Hatsukami, D. (2014). [Smoking- and menstrual-related symptomatology during short-term smoking abstinence by menstrual phase and depressive symptoms](https://doi.org/10.1016/j.addbeh.2014.01.029). _Addictive Behaviors, 39_ (5), 901–906.
@@ -103,4 +103,4 @@ Poor, M., Duhachek, A., & Krishnan, S. (2012). [The moderating role of emotional
 Preuss, U. W., Watzke, A. B., Zimmermann, J., Wong, J. W. M., & Schmidt, C. O. (2010). [Cannabis withdrawal severity and short-term course among cannabis-dependent adolescent and young adult inpatients](https://doi.org/10.1016/j.drugalcdep.2009.08.008). _Drug and Alcohol Dependence, 106_ (2–3), 133–141.
 
 Sigmon, S. C., Herning, R. I., Better, W., Cadet, J. L., & Griffiths, R. R. (2009). [Caffeine withdrawal, acute effects, tolerance, and absence of net beneficial effects of chronic administration: Cerebral blood flow velocity, quantitative EEG, and subjective effects](https://doi.org/10.1007/s00213-009-1489-4). _Psychopharmacology, 204_ (4), 573–585.
-:::
+</hide>

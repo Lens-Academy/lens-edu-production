@@ -71,7 +71,7 @@ $$
 
 The prefactor $$1/\sqrt{N_{\ell-1}}$$, the square root of the number of inputs (the "fan-in") feeding each neuron, is exactly what keeps the preactivations of order one at large width. We call this the *fan-in normalization*; it goes back to LeCun and collaborators in the 90's (LeCun et al. 1998). In Section 4 it will also be called the *NTK normalization*, and in Section 5 we will meet the alternative *mean-field normalization*, in which the output layer carries $$1/N$$ instead of $$1/\sqrt{N}$$.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (other conventions).** Common practice, and the convention of much of the literature, is to put no explicit prefactors in the network and instead to initialize with width-dependent variances,
 
@@ -81,7 +81,7 @@ $$
 
 At initialization the two conventions describe *exactly* the same distribution of network functions: (3.5) is a change of variables on parameter space, and the network function is the same function of $$x$$. Everything in this section, which concerns initialization only, is insensitive to the choice. During training, however, the two conventions are *not* equivalent: gradient descent is not invariant under rescaling coordinates on parameter space, as we will explain in Section 4.3. Keeping every parameter of order one, with the factors of $$N$$ displayed explicitly in the network function, makes the comparison between different scaling limits transparent, and it is the convention we use throughout these notes. When reading the literature, expect the factors of $$N$$ to sit in the variances instead, and translate with (3.5).
 
-:::
+</callout>
 
 \### 3.3 Gaussian processes
 
@@ -137,15 +137,15 @@ $$
 
 The sum is over partitions of $$\{1,...,p\}$$ into pairs, and vanishes if $$p$$ is odd. Eqn. (3.14) is called Wick's Theorem in QFT, Isserlis's Theorem in probability (and it's correct, despite the non-rigorous derivation here).
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (Wick's theorem).** If you haven't seen this before, derive (3.12) by completing the square in (3.11), and then derive (3.14) by differentiating. Check the first two cases explicitly: $${\mathbb{E}}[f(x^{1})f(x^{2})] = K(x^{1},x^{2})$$, and $${\mathbb{E}}[f(x^{1})f(x^{2})f(x^{3})f(x^{4})] = K^{12}K^{34}+K^{13}K^{24}+K^{14}K^{23}$$ (with $$K^{ij}=K(x^{i},x^{j})$$). How many terms appear at $$p=6$$?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Complete the square: shifting $$f \to f + K J$$ (schematically, $$f(x) \to f(x) + \int dx' K(x,x')J(x')$$) decouples the source, leaving $$Z[J] = Z[0]\, e^{\frac{1}{2} \int J K J}$$. Each derivative $$\delta/\delta J(x^{i})$$ acting on the exponential either brings down a factor $$\int K(x^{i},\cdot)J$$ (which must later be hit by another derivative, else it dies at $$J=0$$) or closes a pair by hitting a previously produced factor, contributing $$K(x^{i},x^{j})$$. Every surviving term therefore corresponds to a perfect pairing of $$\{1,\dots,p\}$$. For $$p=2$$ this gives $$K(x^{1},x^{2})$$; for $$p=4$$, the three pairings $$K^{12}K^{34}+K^{13}K^{24}+K^{14}K^{23}$$; for $$p=6$$ there are $$5!! = 15$$ terms; in general $$(p-1)!!$$.
 
-:::
+</callout>
 
 Another virtue of the physics formalism is that it neatly connects *higher cumulants* to *deviations from Gaussianity*. In general, the $$p$$-th cumulant $$\kappa_{p}(X_{1},...,X_{p})$$ of random variables $$X_{1},...,X_{p}$$ is defined recursively via
 

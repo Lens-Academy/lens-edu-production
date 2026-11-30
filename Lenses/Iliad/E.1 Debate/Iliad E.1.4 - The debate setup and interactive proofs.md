@@ -45,19 +45,19 @@ Interactive proofs are a model of computation consisting of a message exchange b
 1. A computationally powerful but untrustworthy prover, in many cases assumed to have no computational constraints whatsoever.
 2. The computationally-bounded but honest verifier, often to polynomial-time algorithms.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 9.1 (Graph Isomorphism).** Suppose question is whether two given graphs, $$G_{1}$$, $$G_{2}$$ are isomorphic. This is a problem in $${\mathsf{NP}}$$, so the prover can always convince the verifier by sending him the $${\mathsf{NP}}$$-certificate, in this case the permutation $$\pi$$ on the vertices that transforms $$G_{1}$$ into $$G_{2}$$. The verifier can checking if $$\pi(G_{1}) = G_{2}$$, which is easily done in polynomial time. If the graphs are non-isomorphic, then nothing the prover says can convince the verifier.
 
-:::
+</callout>
 
 So, does that mean that interactive proofs are basically a fancy way of defining $${\mathsf{NP}}$$? No, they are actually much more powerful! Consider the following example of a problem not believed to be in $${\mathsf{NP}}$$.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 9.2 (Graph Non-Isomorphism).** Now, the prover wants to convince the verifier that two graphs $$G_{1}$$ and $$G_{2}$$ are not isomorphic. The verifier randomly permutes one of the two graphs and sends the result to the prover. If the graphs are truly non-isomorphic, the prover can always tell which original graph it came from, while if they are isomorphic, no prover can do better than guessing. This is a standard example of an interactive proof that uses randomness in an essential way.
 
-:::
+</callout>
 
 The quality of an interactive proof protocol is generally measured with two values
 
@@ -78,7 +78,7 @@ We can take our guidance for Ai safety via debate from complexity theory. Let us
 
 \### 9.1 One-Round Interactive Proofs: The Merlin-Arthur Protocol
 
-The most base-case scenario for a
+The most base-case scenario for {++{"author":"Lens EA's AI","timestamp":1794231608278}@@an interactive proof has ++}a{++{"author":"Lens EA's AI","timestamp":1794231608278}@@ single round: the prover sends one message, and the verifier decides on its own whether to accept.++}
 
 Consider a polynomially-bounded verifier, called Arthur, that decides if a word $${\mathbf{x}}$$ belongs to a language $$L$$. He gets help from an all-powerful but unreliable prover, Merlin, who always wants to convince Arthur that $${\mathbf{x}} \in L$$. Merlin can send a polynomially long certificate to Arthur to convince him.
 
@@ -87,21 +87,21 @@ A language L belongs to the complexity class MA, if there exists an Arthur $$A: 
 1. Completeness Criterion: If $$x \in L$$, then there exists a certificate $$w \in \{0,1\}^{\mathrm{poly}(n)}$$ such that Arthur accepts with high probability:
 
 $$
-x \in L \implies \exists\, w \in \{0,1\}^{\mathrm{poly}(n)}: \Pr\bigl[V(x, w) = 1\bigr] \;\geq\; \frac{2}{3}.
+x \in L \implies \exists\, w \in \{0,1\}^{\mathrm{poly}(n)}: {--{"author":"Lens EA's AI","timestamp":1794231690449}@@\Pr\bigl[V(x,--}{++{"author":"Lens EA's AI","timestamp":1794231690449}@@\Pr\bigl[A(x,++} w) = 1\bigr] \;\geq\; \frac{2}{3}.
 $$
 2. Soundness criterion: If $$x \notin L$$, then no witness — however cleverly chosen by Merlin — can convince Arthur to accept with non-negligible probability:
 
 $$
-x \notin L \implies \forall\, w \in \{0,1\}^{\mathrm{poly}(n)}: \Pr\bigl[V(x, w) = 1\bigr] \;\leq\; \frac{1}{3}.
+x \notin L \implies \forall\, w \in \{0,1\}^{\mathrm{poly}(n)}: {--{"author":"Lens EA's AI","timestamp":1794231694879}@@\Pr\bigl[V(x,--}{++{"author":"Lens EA's AI","timestamp":1794231694879}@@\Pr\bigl[A(x,++} w) = 1\bigr] \;\leq\; \frac{1}{3}.
 $$
 
 In other words, for perfect completeness and soundness, then if $$x \in L$$, then Merlin can convince Arthur that this is indeed the case, if $$x \notin L$$, there is no certificate that Merlin can produce that would fool Arthur.
 
 It is important to notice that the probabilistic aspect of the criteria enters over a random seed independently of $$x$$. This means that these criteria must hold for every $$x$$, not for a certain percentage of them. This fact allows for so called *amplification*. As long as the gap between the soundness and completeness probabilities is finite, we can run the verifier multiple times to make the gap as large as possible.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 9.1.** Show that the complexity class $${\mathsf{NP}}$$ is contained in $$\mathsf{MA}$$.
-:::
+</callout>
 
 \### 9.2 Multi-Round Interactive Proofs
 

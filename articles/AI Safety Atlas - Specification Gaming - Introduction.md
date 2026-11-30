@@ -39,8 +39,8 @@ We can tell an AI what to do, but we can’t perfectly tell it what we mean. Sma
 
 **Learning by Feedback**: The final section investigates proposals aiming to rectify reward misspecification by providing feedback to the machine learning models. The section also provides a comprehensive insight into how current large language models (LLMs) are trained. The discussion covers reward modeling, reinforcement learning from human feedback (RLHF), reinforcement learning from artificial intelligence feedback (RLAIF), and the limitations of these approaches.
 
-:::hide
+<hide>
 ### Acknowledgements
 
 We thank Jeanne Salle, Oscar Heitmann, Ram Rachum, Nicolas Guillard and Camille Berger for their valuable feedback and contributions.
-:::
+</hide>

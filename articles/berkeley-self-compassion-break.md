@@ -85,10 +85,10 @@ More research is needed to explore whether, and how, the impact of this practice
 [Kristin Neff, Ph.D.](http://self-compassion.org/), University of Texas, Austin  
 [Center for Mindful Self-Compassion](http://centerformsc.org/)
 
-:::hide
+<hide>
 ### References ^references
 
 Halamová, J., Kanovský, M., Jakubcová, K., & Kupeli, N. (2020). [Short online compassionate intervention based on mindful self-compassion program](https://discovery.ucl.ac.uk/id/eprint/10102823/). _Československá Psychologie: Časopis Pro Psychologickou Teorii a Praxi, 64_ (2), 236–250.
 
 Yang, L., Liu, Y., Shao, J., Ma, M., & Tian, K. (2015). [A pilot study on intervention effect of self-compassion group training on depressed graduates](https://psycnet.apa.org/record/2016-00198-045). _Chinese Journal of Clinical Psychology, 23_ (5), 947–950.
-:::
+</hide>

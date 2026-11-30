@@ -22,12 +22,12 @@ content::
 
 So far, we have developed the conceptual framework of computational mechanics. We now ask whether neural networks trained for next-token prediction—including transformers and recurrent architectures—learn the predictive structures identified by that framework. You will read selected sections of two papers, then discuss their evidence and limitations in small groups.
 
-:::callout {title="Session at a glance" tone="blue"}
+<callout title="Session at a glance" tone="blue">
 
 1. **Readings (75 minutes).** Begin with the main reading and use the route below. Continue to the extension if time permits.
 2. **Discussion (30 minutes).** Form groups of three or four. Compare what you found convincing, confusing, or incomplete; use the prompts on page 2 if useful.
 
-:::
+</callout>
 
 \### 5.1 Readings
 
@@ -35,7 +35,7 @@ Prioritise the main reading. If you can answer its evaluation question, you have
 
 \#### 5.1.1 [Main] [Transformers represent belief state geometry in their residual stream](https://arxiv.org/pdf/2405.15943)
 
-::card[[../../shai-transformers-represent-belief-state-geometry-in-their-residual-stream|Transformers represent belief state geometry in their residual stream]]
+<card>[[../../shai-transformers-represent-belief-state-geometry-in-their-residual-stream|Transformers represent belief state geometry in their residual stream]]</card>
 
 **Reading route**
 
@@ -47,7 +47,7 @@ Prioritise the main reading. If you can answer its evaluation question, you have
 
 \#### 5.1.2 [Extension] [Neural networks leverage nominally quantum and post-quantum representations](https://arxiv.org/pdf/2507.07432)
 
-::card[[../../riechers-neural-networks-leverage-nominally-quantum-and-post-quantum-representations|Neural networks leverage nominally quantum and post-quantum representations]]
+<card>[[../../riechers-neural-networks-leverage-nominally-quantum-and-post-quantum-representations|Neural networks leverage nominally quantum and post-quantum representations]]</card>
 
 **Reading route**
 

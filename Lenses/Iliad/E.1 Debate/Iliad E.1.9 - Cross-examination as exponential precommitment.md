@@ -20,7 +20,7 @@ content::
 
 We now formalize the idea that, in the local-query setting, cross-examination is exactly equivalent to allowing Alice to precommit to an exponentially long table of answers and then letting Bob and the verifier inspect only polynomially many entries.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 15.1 (Local cross-examination protocol).** Fix polynomials $$m,\ell,r$$, and for each input length $$n$$ define
 
@@ -57,9 +57,9 @@ $$
 
 where $$h_{s}=((q_{1},\alpha_{1}),\dots,(q_{s},\alpha_{s}))$$ is the full query-answer history.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 15.2 (Exponential precommitment protocol).** Fix the same parameters $$m,\ell,r$$. A *precommitment protocol* consists of a deterministic polynomial-time verifier $$V$$ and proceeds as follows on input $$x\in\{0,1\}^{n}$$:
 
@@ -92,9 +92,9 @@ $$
 V(x,h_{s})\in\{0,1\}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 15.3 (The classes $$\mathsf{CX}_{\mathrm{loc}}$$ and $$\mathsf{PC}_{\mathrm{loc}}$$).** A language $$L\subseteq\{0,1\}^{*}$$ is in $$\mathsf{CX}_{\mathrm{loc}}$$ if there exists a local cross-examination protocol such that:
 
@@ -103,9 +103,9 @@ $$
 
 Similarly, $$L\in \mathsf{PC}_{\mathrm{loc}}$$ if the same holds for a precommitment protocol.
 
-:::
+</callout>
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 15.4.**
 
@@ -121,9 +121,9 @@ $$
 
 which is exponential whenever $$m(n)$$ is polynomial.
 
-:::
+</callout>
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+<callout title="Proof" tone="neutral" collapse="closed">
 
 We prove both inclusions.
 
@@ -187,9 +187,9 @@ $$
 \mathsf{CX}_{\mathrm{loc}}= \mathsf{PC}_{\mathrm{loc}}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** The theorem shows that the role of cross-examination is to give Bob and the verifier *random access* to a huge implicit object. The object is the answer table
 
@@ -199,10 +199,10 @@ $$
 
 Because the allowed queries $$q$$ have polynomial length, this table has exponential size in general. Thus local cross-examination is exactly equivalent to exponential precommitment plus local spot-checking.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** The theorem is stated for deterministic Alice strategies. This is the clean setting for the deterministic debate protocols considered earlier. If one wishes to allow randomized strategies, one needs a slightly richer formulation; the basic idea remains that the precommitment object must encode whatever a fresh copy of Alice would answer on every allowed query.
 
-:::
+</callout>

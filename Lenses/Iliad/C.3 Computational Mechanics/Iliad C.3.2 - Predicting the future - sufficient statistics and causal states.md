@@ -20,23 +20,23 @@ synced_from:
 content::
 \## 3. Predicting the future
 
-:::callout {title="Instructions" tone="blue"}
+<callout title="Instructions" tone="blue">
 
 Give a clear justification for each answer. You may use results proved in the lecture unless an exercise asks you to establish them. Questions marked **Extension** are optional.
 
-:::
+</callout>
 
 %% iliad:solutionsonly:start %%
 
-:::callout {title="Instructions" tone="blue"}
+<callout title="Instructions" tone="blue">
 
 These notes reproduce each exercise before its solution. Equivalent arguments and notation should receive full credit when the mathematical reasoning is correct.
 
-:::
+</callout>
 
 %% iliad:solutionsonly:end %%
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (From statistics to partitions).** Let $$u_{1},\ldots,u_{6}\in\mathcal{X}_{+}^{*}$$ be six possible histories. Suppose that they induce the following conditional distributions over the entire future:
 
 $$
@@ -70,9 +70,9 @@ $$
 $$
 
 Show that $$\Pi_{A}$$ and $$\Pi_{D}$$ are both sufficient but that neither refines the other. How can both nevertheless refine the same minimal sufficient partition?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Two histories belong to the same cell when they receive the same summary value. In particular, $$R_{A}(u_{1})=R_{A}(u_{2})$$.
 
@@ -96,9 +96,9 @@ In the example, $$\Pi_{A}$$ refines $$\Pi_{B}$$, and both are sufficient. A coar
 
 The cell $$\{u_{1},u_{2}\}$$ of $$\Pi_{A}$$ is split between $$\{u_{1}\}$$ and $$\{u_{2},u_{3}\}$$ in $$\Pi_{D}$$, so $$\Pi_{A}$$ does not refine $$\Pi_{D}$$. Conversely, $$\{u_{2},u_{3}\}$$ in $$\Pi_{D}$$ is split between $$\{u_{1},u_{2}\}$$ and $$\{u_{3}\}$$ in $$\Pi_{A}$$, so $$\Pi_{D}$$ does not refine $$\Pi_{A}$$. Both partitions nevertheless refine $$\Pi_{B}$$, because every one of their cells is contained in one of the three predictive classes represented by $$P$$, $$Q$$, and $$S$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.2 (Causal states are minimal sufficient statistics).** For $$x,x'\in\mathcal{X}_{+}^{*}$$, define the relation $$\sim$$ by
 
 $$
@@ -137,9 +137,9 @@ $$
 $$
 
 satisfying $$T=\psi\circ\epsilon$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)**
 1. For every $$x\in\mathcal{X}_{+}^{*}$$ and every continuation $$y$$, the conditional probability after $$x$$ equals itself. Hence $$x\sim x$$, so $$\sim$$ is reflexive.
@@ -160,4 +160,4 @@ Thus any two histories in the same cell induced by $$R$$ also lie in the same ca
 
 Define $$\psi(\epsilon(x)):=T(x)$$. Equality of the two partitions shows that this definition is independent of the representative $$x$$ and that distinct causal states receive distinct $$T$$-values. It also reaches every value in $$\operatorname{im}(T)$$. Hence $$\psi$$ is a bijection.
 
-:::
+</callout>

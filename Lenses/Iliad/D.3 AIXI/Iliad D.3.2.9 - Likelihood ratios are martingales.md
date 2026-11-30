@@ -24,21 +24,21 @@ We now prove: if *any* policy can learn to act optimally, $$\pi_{\xi}^{*}$$ also
 
 The following definition and theorem state the main goal of Sections 9–11.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 9.1 (Self-optimizing).** Fix a historic policy $$\pi$$. A policy $$\tilde\pi$$ is **self-optimizing** for $${\mathcal{M}}$$ with respect to $$\pi$$ if for every $$\nu \in {\mathcal{M}}$$: $$V_{\nu}^{*}({\text{\ae}}_{<t}) - V_{\nu}^{\tilde\pi}({\text{\ae}}_{<t}) \to 0$$ as $$t \to \infty$$, $$\nu^{\pi}$$-almost surely.
 
 The percepts $$e_{1:\infty}$$ are sampled from $$\nu$$; the historic actions $$a_{<t}$$ come from $$\pi$$, which may differ from $$\tilde\pi$$.
 
-:::
+</callout>
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 9.2 (Self-optimizing; (Hutter et al. 2024, Theorem 7.5.2)).** Let $${\mathcal{M}}$$ be finite and fix a historic policy $$\pi$$. If there exists a $$\tilde\pi$$ self-optimizing for $${\mathcal{M}}$$ with respect to $$\pi$$, then $$\pi_{\xi}^{*}$$ is also self-optimizing for $${\mathcal{M}}$$ with respect to $$\pi$$: for any $$\mu \in {\mathcal{M}}$$, $$V_{\mu}^{*}({\text{\ae}}_{<t}) - V_{\mu}^{\pi_\xi^*}({\text{\ae}}_{<t}) \to 0$$ $$\mu^{\pi}$$-almost surely.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 9.3 (Supermartingale).** A sequence of functions $$X_{t} : {\mathcal{H}}^{t}\to \mathbb{R}_{\geq 0}$$ (each depending on the history $${\text{\ae}}_{1:t}$$) is a $$\mu^{\pi}$$-**supermartingale** if $${\mathbb{E}}_{\mu^\pi}[X_{t} \mid {\text{\ae}}_{<t}] \leq X_{t-1}$$ for all $$t$$; that is,
 
@@ -48,11 +48,11 @@ $$
 
 If equality holds, it is a $$\mu^{\pi}$$-**martingale**.
 
-:::
+</callout>
 
 **Intuition.** A supermartingale is a quantity whose expected future value, given the present, is no larger than its current value: it cannot "drift upward on average." A martingale is the equality case: expected future value equals current value. The key example is the **likelihood ratio** $$X_{\nu,t}({\text{\ae}}_{1:t}) := \nu({\text{\ae}}_{1:t})/\mu({\text{\ae}}_{1:t})$$: how much more (or less) likely the observed history is under $$\nu$$ than under the true environment $$\mu$$. Under $$\mu$$, this ratio is a martingale: the true environment does not, on average, favour any alternative $$\nu$$ over itself. Non-negativity plus the (super)martingale structure forces $$X_{\nu,t}$$ to converge (by Doob's theorem below), which is the engine behind the self-optimizing proof: it lets us separate environments that remain plausible ($$X_{\nu,\infty}> 0$$) from those that are eventually ruled out ($$X_{\nu,\infty}= 0$$), and handle each case differently in Section 11.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Fact 9.4 (Doob's supermartingale convergence).** If $$(X_{t})_{t \geq 0}$$ is a non-negative $$\mu^{\pi}$$-supermartingale, then there exists a function $$X_{\infty} : {\mathcal{H}}^{\infty} \to \mathbb{R}_{\geq 0}$$ of the infinite history such that $$X_{t}({\text{\ae}}_{1:t}) \to X_{\infty}({\text{\ae}}_{1:\infty})$$ as $$t \to \infty$$, with $$X_{\infty}({\text{\ae}}_{1:\infty}) < \infty$$, for $$\mu^{\pi}$$-almost every infinite history $${\text{\ae}}_{1:\infty}$$. That is:
 
@@ -60,7 +60,7 @@ $$
 \mu^{\pi}\!\Big(\Big\{{\text{\ae}}_{1:\infty}\in ({\mathcal{A}} \times {\mathcal{E}})^{\infty} : X_{t}({\text{\ae}}_{1:t}) \not\to X_{\infty}({\text{\ae}}_{1:\infty})\Big\}\Big) ~=~ 0.
 $$
 
-:::
+</callout>
 
 For each $$\nu \in {\mathcal{M}}$$, define the likelihood ratio
 
@@ -70,17 +70,17 @@ $$
 
 $$X_{\nu,t}$$ is a *function* of the history $${\text{\ae}}_{1:t}$$, not a number: different histories give different values. Throughout this section and the next, any unqualified statement of the form "$$X_{\nu,t}\geq c$$" or "$$X_{\nu,t}\to X_{\nu,\infty}$$" is shorthand for "$$X_{\nu,t}({\text{\ae}}_{1:t}) \geq c$$" or "$$X_{\nu,t}({\text{\ae}}_{1:t}) \to X_{\nu,\infty}({\text{\ae}}_{1:\infty})$$" holding $$\mu^{\pi}$$-almost surely, i.e. on every infinite history outside a set of $$\mu^{\pi}$$-measure zero. We will not track these null sets explicitly; their countable union over all claims is still a $$\mu^{\pi}$$-null set.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 9.1 [15].** Show that $$X_{\nu,t}$$ is a $$\mu^{\pi}$$-martingale: $${\mathbb{E}}_{\mu^\pi}[X_{\nu,t}\mid {\text{\ae}}_{<t}] = X_{\nu,t-1}$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Write $$X_{\nu,t}({\text{\ae}}_{1:t}) = X_{\nu,t-1}({\text{\ae}}_{<t}) \cdot \nu(e_{t} \mid {\text{\ae}}_{<t}a_{t})/\mu(e_{t} \mid {\text{\ae}}_{<t}a_{t})$$. Sum over $$a_{t}, e_{t}$$; $$\mu$$ cancels, leaving $$\sum_{e_t}\nu(e_{t} \mid {\text{\ae}}_{<t}a_{t}) = 1$$.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We need to compute $${\mathbb{E}}_{\mu^\pi}[X_{\nu,t}\mid {\text{\ae}}_{<t}]$$. Conditioning on $${\text{\ae}}_{<t}$$ means $$a_{t}$$ and $$e_{t}$$ are the random quantities (sampled from $$\pi$$ and $$\mu$$ respectively). First, write $$X_{\nu,t}$$ pointwise as a function of history in terms of $$X_{\nu,t-1}$$:
 
@@ -102,23 +102,23 @@ $$
 
 Since $$X_{\nu,t}\geq 0$$ (a ratio of non-negative quantities), $$(X_{\nu,t})_{t \geq 0}$$ is a non-negative $$\mu^{\pi}$$-martingale, in particular, a non-negative $$\mu^{\pi}$$-supermartingale.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 9.2 [05].** Apply Fact 9.4 to conclude $$X_{\nu,t}\to X_{\nu,\infty}< \infty$$ $$\mu^{\pi}$$-a.s.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 $$X_{\nu,t}$$ is a non-negative $$\mu^{\pi}$$-supermartingale by Exercise 9.1. By Fact 9.4 (Doob's convergence theorem), $$X_{\nu,t}$$ converges $$\mu^{\pi}$$-a.s. to a finite limit: $$X_{\nu,t}\to X_{\nu,\infty}< \infty$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 9.3 [10].** Define $$X_{\xi,t}:= \xi({\text{\ae}}_{1:t})/\mu({\text{\ae}}_{1:t})$$. Show $$X_{\xi,t}= \sum_{\nu} w_{\nu} X_{\nu,t}$$ and $$X_{\xi,t}\geq w_{\mu} > 0$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From the definition:
 
@@ -130,4 +130,4 @@ By Section 3: $$\xi({\text{\ae}}_{1:t}) \geq w_{\mu} \cdot \mu({\text{\ae}}_{1:t
 
 Since $${\mathcal{M}}$$ is finite, $$X_{\xi,t}= \sum_{\nu} w_{\nu} X_{\nu,t}$$ is a finite sum of convergent sequences, so $$X_{\xi,t}\to X_{\xi,\infty}:= \sum_{\nu} w_{\nu} X_{\nu,\infty}< \infty$$ $$\mu^{\pi}$$-a.s., with $$X_{\xi,\infty}\geq w_{\mu} > 0$$.
 
-:::
+</callout>

@@ -14,29 +14,29 @@ content::
 
 A major theme of the Sequences is the ways in which human reasoning goes astray. This sample of essays describes a number of failure modes and invokes us to do better.
 
-::card[[../Lenses/HftS - The Bottom Line]]
+<card>[[../Lenses/HftS - The Bottom Line]]</card>
 
-::card[[../Lenses/HftS - Rationalization]]
+<card>[[../Lenses/HftS - Rationalization]]</card>
 
-::card[[../Lenses/HftS - You Can Face Reality]]
+<card>[[../Lenses/HftS - You Can Face Reality]]</card>
 
-::card[[../Lenses/HftS - Is That Your True Rejection]]
+<card>[[../Lenses/HftS - Is That Your True Rejection]]</card>
 
-::card[[../Lenses/HftS - Avoiding Your Belief's Real Weak Points]]
+<card>[[../Lenses/HftS - Avoiding Your Belief's Real Weak Points]]</card>
 
-::card[[../Lenses/HftS - Belief as Attire]]
+<card>[[../Lenses/HftS - Belief as Attire]]</card>
 
-::card[[../Lenses/HftS - Cached Thoughts]]
+<card>[[../Lenses/HftS - Cached Thoughts]]</card>
 
-::card[[../Lenses/HftS - The Fallacy of Gray]]
+<card>[[../Lenses/HftS - The Fallacy of Gray]]</card>
 
-::card[[../Lenses/HftS - Lonely Dissent]]
+<card>[[../Lenses/HftS - Lonely Dissent]]</card>
 
-::card[[../Lenses/HftS - Positive Bias - Look Into the Dark]]
+<card>[[../Lenses/HftS - Positive Bias - Look Into the Dark]]</card>
 
-::card[[../Lenses/HftS - Knowing About Biases Can Hurt People]]
+<card>[[../Lenses/HftS - Knowing About Biases Can Hurt People]]</card>
 
-::card[[../Lenses/HftS - Politics is the Mind-Killer]]
+<card>[[../Lenses/HftS - Politics is the Mind-Killer]]</card>
 
 # Lens: The Bottom Line
 source:: [[../Lenses/HftS - The Bottom Line]]

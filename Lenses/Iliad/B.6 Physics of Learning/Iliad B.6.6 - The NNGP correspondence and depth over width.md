@@ -81,7 +81,7 @@ $$
 
 with $$\bar K^{L+1}(x,x')$$ ultimately governing a GP for the network function $$f(x)$$.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (exact kernels).** For a few special activation functions, the Gaussian expectation in (3.30) can be evaluated in closed form, giving explicit NNGP kernels. Write $$K_{11}=\bar K^{(\ell-1)}(x,x)$$, $$K_{22}=\bar K^{(\ell-1)}(x',x')$$ and $$K_{12}=\bar K^{(\ell-1)}(x,x')$$ for the previous layer's kernel values. For ReLU, $$\phi(u)=\max(u,0)$$, one finds the *arc-cosine kernel* of Cho and Saul (Cho & Saul 2009),
 
@@ -97,11 +97,11 @@ $$
 
 Iterating either formula through the layers gives the exact infinite-width kernel of a deep ReLU or erf network in a few lines of code. (Deriving (3.31)–(3.32) is a pleasant but somewhat lengthy Gaussian-integral workout.)
 
-:::
+</callout>
 
 [^2]: For transformers, the limit analogous to "large width" that leads to a Gaussian process is a large number of attention heads.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.2 (The NNGP correspondence, empirically (lab)).** Fix two unit-norm inputs $$x, x'\in{\mathbb{R}}^{d}$$ with, say, $$d=8$$ and $$x\cdot x' = 0.5$$. For widths $$N \in \{3, 30, 300\}$$, sample $$M = 10^{4}$$ independent initializations of the one-hidden-layer erf network $$f(x) = \frac{1}{\sqrt{N}}\sum_{i=1}^{N} c_{i}\, \mathrm{erf}\big(a_{i}\cdot x/\sqrt{d}\big)$$ with $$c_{i}, a_{ij}\sim{{\mathcal N}}(0,1)$$ (that is, $$\sigma_{w} = 1$$).
 
 **(a)** Make a histogram of the values $$f(x)$$ across the ensemble, and overlay the Gaussian density with the variance $$\bar K^{(2)}(x,x)$$ predicted by (3.32); watch the visibly non-Gaussian $$N=3$$ histogram converge.
@@ -109,9 +109,9 @@ Iterating either formula through the layers gives the exact infinite-width kerne
 **(b)** Make a scatter plot of the pairs $$\big(f(x), f(x')\big)$$ and compare the sample $$2\times2$$ covariance with the predicted kernel matrix.
 
 **(c)** For each initialization, record the stochastic kernel $$K^{(2)}$$ of (3.26), and verify that its variance across initializations decays like $$1/N$$ (that's the mechanism by which the kernel becomes deterministic).
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Everything is closed-form thanks to the erf kernel (3.32), which is the point of choosing erf. Expected observations:
 
@@ -121,7 +121,7 @@ Everything is closed-form thanks to the erf kernel (3.32), which is the point of
 
 **(c)** A log–log plot of $$\mathrm{Var}(K^{(2)})$$ against $$N$$ has slope $$-1$$, as in the variance computation of Section 3.4. The whole lab is $$\sim$$20 lines of NumPy; the one subtlety is to histogram over *initializations* at fixed inputs, not over inputs.
 
-:::
+</callout>
 
 \### 3.5 NNGP via functional integrals
 
@@ -229,15 +229,15 @@ The lesson once again is
 - $$N,L\to \infty$$, $$L/N$$ small: controlled correlations, trainable network (and, as we'll see, feature learning during training). In open-weight LLM's today, $$L/N\approx 0.005$$–$$0.01$$; see Exercise 3.3.
 - $$N,L\to\infty$$, $$L/N$$ large: chaotic and untrainable.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.3 (★) (Depth-to-width ratios in the wild).** Look up the depth $$L$$ (number of transformer blocks) and the width $$N$$ (model/embedding dimension) for a few families of open-weight language models — *e.g.* GPT-2, the Llama family, the Qwen family — and compute $$L/N$$ for each. How much does the ratio vary across families, across sizes within a family, and across the years? Is everyone training in the "controlled correlations" window?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Representative numbers at the time of writing (take the width $$N$$ to be the model/embedding dimension): GPT-2 small has $$L/N = 12/768 \approx 0.016$$ and GPT-2 XL $$48/1600 = 0.030$$; Llama-2-7B has $$32/4096 \approx 0.008$$; Llama-2-70B, $$80/8192 \approx 0.010$$; Llama-3-405B, $$126/16384 \approx 0.008$$. The striking finding is how *stable* the ratio is: modern open-weight families cluster around $$L/N \sim 0.005$$–$$0.01$$ across two orders of magnitude in parameter count, comfortably inside the "controlled correlations" window, with the earliest (GPT-2-era) models running noticeably deeper for their width. Whether this stability reflects tuned wisdom or copied convention is a fair discussion question.
 
-:::
+</callout>
 
 \### 3.7 Edge of chaos
 

@@ -75,7 +75,7 @@ D/acc can be understood by thinking about the question - if AI takes over the wo
 
 **The effectiveness of d/acc depends on maintaining favorable offense-defense balances.** The feasibility of d/acc as a strategy hinges on whether defensive technologies can outpace offensive capabilities across domains. Historical precedents are mixed - some fields like traditional cybersecurity often favor defenders who can patch vulnerabilities, while others like biosecurity traditionally favor attackers who need fewer resources to create threats than defenders need to counter them. The key challenge for d/acc implementation lies in identifying and supporting technologies that shift these balances toward defense ([Bernardi, 2024](https://airesilience.substack.com/p/a-policy-agenda-for-defensive-acceleration); [Buterin, 2023](https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html)).
 
-:::callout {title="A concrete example: AI for Cyberdefense — Optional · 1 min read" tone="neutral" collapse="closed"}
+<callout title="A concrete example: AI for Cyberdefense — Optional · 1 min read" tone="neutral" collapse="closed">
 
 A key application is using AI to improve cybersecurity. Powerful AI could potentially automate vulnerability detection, monitor systems for intrusions, manage fine-grained permissions more effectively than humans, or displace human operators from security-critical tasks ([Shlegeris, 2024](https://www.alignmentforum.org/posts/2wxufQWK8rXcDGbyL/access-to-powerful-ai-might-make-computer-security-radically)). While current models may not yet be reliable enough, the potential exists for AI to significantly bolster cyber defenses against both conventional and AI-driven attacks ([Hill, 2024](https://abnormalsecurity.com/blog/offensive-ai-defensive-ai); [Schlegeris, 2024](https://www.alignmentforum.org/posts/2wxufQWK8rXcDGbyL/access-to-powerful-ai-might-make-computer-security-radically)). Four promising strategies for using AI to enhance security are outlined:
 
@@ -86,9 +86,9 @@ A key application is using AI to improve cybersecurity. Powerful AI could potent
 
 These approaches could dramatically reduce insider threats and data exfiltration risks, potentially making computer security "radically easier" when powerful AI becomes available, even if there is substantial uncertainty on the robustness of such techniques.
 
-:::
+</callout>
 
-:::callout {title="Actionable strategies aligned with the d/acc philosophy — Optional · 2 min read" tone="neutral" collapse="closed"}
+<callout title="Actionable strategies aligned with the d/acc philosophy — Optional · 2 min read" tone="neutral" collapse="closed">
 
 **D/acc complements rather than replaces other safety approaches.** Unlike competing frameworks that may view restrictions and safeguards as impediments to progress, d/acc recognizes their value while addressing their limitations. Model safeguards remain essential first-line defenses, but d/acc builds additional safety layers when those safeguards fail or are circumvented. Similarly, governance frameworks provide necessary oversight, but d/acc reduces dependency on perfect regulation by building technical resilience that functions even during governance gaps.
 
@@ -106,7 +106,7 @@ These approaches could dramatically reduce insider threats and data exfiltration
 - **Resilient infrastructure:** Create decentralized, self-sufficient systems for energy, communication, and supply chains that can operate during disruptions. This includes technologies like mesh networks, localized manufacturing, and distributed energy generation that maintain critical functions even when centralized systems fail ([Buterin, 2023](https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html);[ Buterin, 2025](https://vitalik.eth.limo/general/2025/01/05/dacc2.html)).
 - **Collaborative verification systems:** Implement cross-spectrum information validation platforms similar to Community Notes that identify misinformation through consensus across viewpoint diversity. These systems enable communities to self-regulate information quality without centralized arbiters of truth ([Buterin, 2023](https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html)).
 
-:::
+</callout>
 
 ## AI Governance
 
@@ -136,7 +136,7 @@ Aligning economic incentives with safety goals is a key challenge. Currently, st
 
 For more information on these topics, please read the next chapter on AI governance.
 
-:::callout {title="Is AI Governance useful, desirable and possible? — Optional · 4 min read" tone="neutral" collapse="closed"}
+<callout title="Is AI Governance useful, desirable and possible? — Optional · 4 min read" tone="neutral" collapse="closed">
 
 **Historically, the field of AI safety predominantly focused on technical research, influenced partly by views like Eliezer Yudkowsky's assertion that "Politics is the mind killer."** ([Yudkowsky, 2007](https://www.lesswrong.com/posts/9weLK2AJ9JEt2Tt8f/politics-is-the-mind-killer)) For many years, the field thought that engaging with policy and politics was ineffective or even counterproductive compared to directly solving the technical alignment problem, leading many early researchers concerned about AGI to prioritize engineering solutions over governance efforts. Surprisingly, in the beginning, it was almost discouraged to talk about those risks publicly to avoid the race and avoid bringing in people with "poor epistemic" to the community.
 
@@ -154,7 +154,7 @@ Additionally, there are fundamental concerns that governance structures capable 
 
 **AI regulation could inadvertently increase existential risk through several pathways** ([1a3orn, 2023](https://www.lesswrong.com/posts/6untaSPpsocmkS7Z3/ways-i-expect-ai-regulation-to-increase-extinction-risk)). Regulations might misdirect safety efforts towards outdated or less relevant compliance issues, diverting attention from more important emerging risks (Misdirected Regulations); bureaucratic processes tend to favor large, established players, potentially hindering smaller, innovative safety research efforts; overly stringent national regulations could drive AI development to less safety-conscious international actors, weakening the initial regulator's influence (Disempowering the Countries Regulating); and regulations, particularly those restricting open-source models or setting high compliance costs, could consolidate power in the hands of the largest capability-pushing companies, potentially stifling alternative safety approaches and accelerating risk (Empowering Dominant Players). But the existence of these arguments is not sufficient for saying that AI regulation is net negative; this is mainly a reminder that we need to be cautious in how to regulate. The devil is in the details.
 
-:::
+</callout>
 
 ## Risk Management
 

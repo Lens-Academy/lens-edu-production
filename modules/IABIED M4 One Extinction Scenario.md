@@ -53,11 +53,11 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - Why This Setup]]
-::card[[../Lenses/IABIED - QA - Sable's Thinking]]
-::card[[../Lenses/IABIED - QA - Galvanic Fairly Careful]]
-::card[[../Lenses/IABIED - QA - Galvanic Insufficiently Careful]]
-::card[[../Lenses/IABIED - QA - Only One Smart AI]]
+<card>[[../Lenses/IABIED - QA - Why This Setup]]</card>
+<card>[[../Lenses/IABIED - QA - Sable's Thinking]]</card>
+<card>[[../Lenses/IABIED - QA - Galvanic Fairly Careful]]</card>
+<card>[[../Lenses/IABIED - QA - Galvanic Insufficiently Careful]]</card>
+<card>[[../Lenses/IABIED - QA - Only One Smart AI]]</card>
 
 # Lens: IABIED - QA - Why This Setup
 optional:: true
@@ -97,8 +97,8 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - Story Started Later]]
-::card[[../Lenses/IABIED - QA - Sable's Expansion Phase]]
+<card>[[../Lenses/IABIED - QA - Story Started Later]]</card>
+<card>[[../Lenses/IABIED - QA - Sable's Expansion Phase]]</card>
 {>>{"author":"Elias's AI","timestamp":1784730265976}@@'Instrumental Convergence' was a hidden import without a card in the old Dive Deeper submodule (unreachable for learners); carded it here under Ch8.<<}
 
 # Lens: IABIED - QA - Story Started Later
@@ -133,8 +133,8 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - The Ending]]
-::card[[../Lenses/IABIED - QA - Orthogonality]]
+<card>[[../Lenses/IABIED - QA - The Ending]]</card>
+<card>[[../Lenses/IABIED - QA - Orthogonality]]</card>
 
 
 # Lens: IABIED - QA - The Ending

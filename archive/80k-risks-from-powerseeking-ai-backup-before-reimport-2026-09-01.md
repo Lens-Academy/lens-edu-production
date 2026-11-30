@@ -276,7 +276,7 @@ Some have suggested that this might not be a bad thing. Perhaps AI systems would
 
 But we’re not comforted by the idea that an AI system that actively chose to undermine humanity would have control of the future because its developers failed to figure out how to control it. We think humanity can do much better than accidentally driving ourselves extinct. We should have a choice in how the future goes, and we should improve our ability to make good choices rather than falling prey to uncontrolled technology.
 
-:::hide
+<hide>
 #### How likely is an existential catastrophe from power-seeking AI?
 
 We feel very uncertain about this question, and the range of opinions from AI researchers is wide.
@@ -296,7 +296,7 @@ We’ve also seen:
 It’s also important to note that since all of the above surveys were gathered, we have seen more [evidence](https://80000hours.org/agi/guide/when-will-agi-arrive/) that humanity is significantly closer to producing very powerful AI systems than it previously seemed. We think this likely raises the level of risk, since we might have less time to solve the problems.
 
 We’ve reviewed many arguments and literature on a range of potentially existential threats, and we’ve consistently found that an AI-caused existential catastrophe seems most likely. And we think that even a relatively small likelihood of an extremely bad outcome like human extinction — such as a 1% chance — is worth taking very seriously.
-:::
+</hide>
 ### 4. People might create power-seeking AI systems without enough safeguards, despite the risks
 
 Given the above arguments, creating and deploying powerful AI systems could be extremely dangerous. But if it is so dangerous, shouldn’t we expect companies and others in charge of the technology to refrain from developing advanced AI systems unless they are confident it’s safe?
@@ -596,7 +596,7 @@ For example, you could:
 - Become a [grantmaker](https://80000hours.org/career-reviews/grantmaker/) to fund promising projects aiming to address this problem.
 - [Earn to give](https://80000hours.org/articles/earning-to-give/), since there are many great organisations in need of funding.
 
-:::hide
+<hide>
 For advice on how you can use your career to help the future of AI go well *more broadly*, take a look at our [summary](https://80000hours.org/agi/guide/summary/), which includes tips for gaining the skills that are most in demand and choosing between different career paths.
 
 You can also see our [list of organisations](https://jobs.80000hours.org/organisations?refinementList[problem_areas][0]=AI+safety+%26+policy&refinementList[problem_areas][1]=Biosecurity+%26+pandemic+preparedness&refinementList[problem_areas][1]=AI+technical+safety&refinementList[problem_areas][2]=China-Western+relations&refinementList[problem_areas][2]=AI+safety+%26+policy&refinementList[problem_areas][3]=Forecastinghttps://jobs.80000hours.org/organisations?refinementList[problem_areas][0]=AI+policy+%26+governance&refinementList[problem_areas][3]=Forecasting&refinementList[problem_areas][4]=China-Western+relations) doing high impact work to address AI risks.
@@ -638,7 +638,7 @@ We’ve also provided a more general argument [here](https://80000hours.org/prob
 ## Acknowledgements
 
 *We thank Neel Nanda, Ryan Greenblatt, Alex Lawsen, and Arden Koehler for providing feedback on a draft of this article. Benjamin Hilton wrote a previous version of this article, some of which was incorporated here.*
-:::
+</hide>
 
 [^note-80k-1]: All this really happened in a controlled evaluation conducted by researchers at METR, who were testing whether advanced AI systems might engage in deceptive behavior when pursuing their objectives. METR develops evaluations that determine whether AI systems are potentially dangerous — perhaps catastrophically so.
     

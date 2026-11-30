@@ -20,9 +20,9 @@ The two taught Compute Verification courses gave you the mechanisms, the evidenc
 
 We built this course on the open-source verification curriculum of [XLab](https://xrisk.uchicago.edu/) at the University of Chicago. The feasibility lessons, the research tips, the capstone bank, and the closing page are XLab's. The scaffolding around the project (proposal, method check, draft handoff, peer review, definition of done) is ours, added so that a 16-hour independent project survives contact with a four-week calendar and a cohort.
 
-:::callout {title="Alpha version" tone="amber"}
+<callout title="Alpha version" tone="amber">
 XLab is testing and calibrating this material with a small cohort before official launch, and the curriculum will likely change after that. Treat sequence, framing, and exercises as provisional. If you find something unclear, wrong, missing, or especially useful, please send feedback through [XLab's feedback form](https://forms.gle/KkWcHkKh87pygDzw9).
-:::
+</callout>
 
 \## Prerequisites
 
@@ -40,25 +40,25 @@ Meetings are where your proposal gets challenged, your decision gets checked, yo
 
 \## The path
 
-:::callout {title="Week 1: Feasibility judgment" tone="blue"}
+<callout title="Week 1: Feasibility judgment" tone="blue">
 Taught content. Check the bets you placed on twelve mechanisms against a reference map, learn the four metrics that turn "is it feasible?" into an answer, survive three drill benches, and write the defended-ranking memo: a recommended portfolio for one policy goal with its blind spots named. Then a working researcher's notes on doing research well. Meeting 1: memos presented, blind spots hunted.
-:::
+</callout>
 
-:::callout {title="Week 2: Scope" tone="blue"}
+<callout title="Week 2: Scope" tone="blue">
 Read the bank, sign up for a brief or propose your own. Write the proposal: question, reader, deliverable, crappy version, hours. Two sessions: build the crappy version, then chase the two unknowns that could sink the project. Meeting 2: two-minute pitches, review partners assigned.
-:::
+</callout>
 
-:::callout {title="Week 3: Decide and draft" tone="blue"}
+<callout title="Week 3: Decide and draft" tone="blue">
 Method check, right after meeting 2: what the first version taught you, and the decision: continue, re-scope, or switch brief. This is the last point at which switching is allowed. Then build toward a draft a stranger can read start to end, holes labelled, and hand it to your review partner with a reader's guide. Meeting 3: partners read each other's drafts live.
-:::
+</callout>
 
-:::callout {title="Week 4: Review and revise" tone="blue"}
+<callout title="Week 4: Review and revise" tone="blue">
 Write a structured review of your partner's draft; six lenses, a strength, a fix, and a question each. Respond to the review you received: accept, reject with reason, defer. Revise. Meeting 4: the group red-teams the review point you rejected.
-:::
+</callout>
 
-:::callout {title="Week 5: Finish and showcase" tone="blue"}
+<callout title="Week 5: Finish and showcase" tone="blue">
 Run the done checklist for your deliverable type. Submit with an abstract, limitations, and a ten-more-hours note. Meeting 5: three minutes each, then questions. Then the closing page: what to work on next, and where.
-:::
+</callout>
 
 \## How your work is read
 
@@ -126,11 +126,11 @@ options::
 
 #### Text
 content::
-:::callout {title="Sharing your data with other AI safety organisations" tone="blue"}
+<callout title="Sharing your data with other AI safety organisations" tone="blue">
 If you opt in, we may share parts of your course participation, such as your capstone submission, discussion contributions and attendance, with organisations we trust and think are making a positive contribution to the field. Those organisations sometimes email people about jobs and other opportunities that could be a good next step after this course.
 
 We will only share it if you say yes below. **It does not affect anything in this course**, and you can opt out at any time.
-:::
+</callout>
 
 #### Question: Choice
 id:: 431c0f53-814c-497b-b7b3-e260cb7f432c

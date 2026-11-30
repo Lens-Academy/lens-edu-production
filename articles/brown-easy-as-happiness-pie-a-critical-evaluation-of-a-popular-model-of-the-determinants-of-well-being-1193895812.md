@@ -172,7 +172,7 @@ Although our analyses in the present article have been focused on the “happine
 
 Several writers (e.g., Di Martino et al. 2017; Ehrenreich 2009; Whippman 2016) have criticized positive psychology for placing too much emphasis on the purported ability of individuals to improve their psychological well-being regardless of the social conditions under which they live. The idea that only 10% of one's happiness is due to circumstances, with four times as much “capacity” being available to people to forge their own well-being, is attractive and fits into a pervasive contemporary “feel-good” narrative in which self-improvement is claimed to be not only desirable, but also eminently achievable (see Moreau et al. 2019 for a discussion of several other current topics of psychological research where claims about the malleability of traits appear to have been overstated). At this point we take no particular view of the political questions that might be implicitly raised by such claims; our principal interest is to point out some ways in which they might not be justified by the available evidence. Indeed, it seems to us to be vital at this point for positive psychologists to critically re-examine the evidence base for their claims about the ability of people to improve their own happiness. We hope that our discussion of the conceptual limitations of Lyubomirsky et al.'s (2005) model may generate helpful insights for future research programs to ensure a solid empirical foundation of positive psychology.
 
-:::hide
+<hide>
 **Acknowledgements** The authors wish to thank Stefan C. Schmukle for providing feedback on a draft of this manuscript, Stuart Ritchie for some interesting discussions about heritability, Lian Beijers for her involvement at an early stage of the project, and the members of our Delphi panel.
 
 ## References ^references
@@ -316,4 +316,4 @@ Werner, K. [kaitlynmwerner] (2018). *Side note from Sonja Lyubomirsky: the happi
 Whippman, R. (2016). *America the anxious: How our pursuit of happiness is creating a nation of nervous wrecks*. New York, NY: St. Martin’s Press.
 
 Wise, E. H., Hersh, M. A., & Gibson, C. M. (2012). Ethics, self-care and well-being for psychologists. *Professional Psychology: Research and Practice*, 43, 487–494. <https://doi.org/10.1037/a0029446>.
-:::
+</hide>

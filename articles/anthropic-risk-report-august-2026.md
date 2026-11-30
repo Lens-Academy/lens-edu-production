@@ -2418,7 +2418,7 @@ To date, we have generally aimed to develop and deploy the most capable models w
 
 So far, we have mostly met the goals listed at our Frontier Safety Roadmap. One goal was pushed back, and another was slightly revised; we note these changes and our reasoning, and have itemized and explained goal completions, at that page. We believe we remain on track to meet currently outstanding goals.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 # 6 Appendices ^6-appendices
 
 ## 6.1 Threat model criteria ^6-1-threat-model
@@ -2566,7 +2566,7 @@ This appendix inventories the AI models we serve, externally and internally, as 
 - Claude Instant (1.1/1.2)
 - Claude 1 (1.0/1.3)
 
-:::
+</callout>
 
 [^note-89]: One relevant concept here is the idea of “expected” damages—the probability of each potential harm times the size of the harm, summed over all potential harms. We sometimes create rough estimates of expected damages, and other times simply reason informally about which threat models are most likely to have a combination of high likelihood and high potential damages that would imply high expected damages.
 

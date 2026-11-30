@@ -313,7 +313,7 @@ https://doi.org/10.1037/1089-2680.9.2.111
 [^note-same-institute]: Indeed, Andrews and Withey’s ([1976](https://link.springer.com/article/10.1007/s10902-019-00128-4#ref-CR2 "Andrews, F. M., & Withey, S. B. (1976). Social indicators of well-being: Americans’ perceptions of life quality. New York, NY: Plenum.")) book refers to the studies conducted by their colleagues Campbell et al. ([1976](https://link.springer.com/article/10.1007/s10902-019-00128-4#ref-CR8 "Campbell, A., Converse, P. E., & Rodgers, W. L. (1976). The quality of American life: Perceptions, evaluations, and satisfactions. New York, NY: Russell Sage.")) at numerous points, and even describes (p. 244) an exploratory analysis using a combination of their own data and those of Campbell et al.
 [^note-chi-square]: Although it would not be appropriate to perform an inferential test here, we note in passing that the _p_ value associated with a Chi square test of independence for these data is .057. Full details of the method used for this informal study are given in the Supplementary Information of the present article.
 
-:::hide
+<hide>
 
 ## References ^references
 
@@ -586,4 +586,4 @@ https://doi.org/10.1037/1089-2680.9.2.111
 
 The authors wish to thank Stefan C. Schmukle for providing feedback on a draft of this manuscript, Stuart Ritchie for some interesting discussions about heritability, Lian Beijers for her involvement at an early stage of the project, and the members of our Delphi panel.
 
-:::
+</hide>

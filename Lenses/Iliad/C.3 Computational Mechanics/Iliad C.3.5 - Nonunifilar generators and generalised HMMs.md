@@ -18,7 +18,7 @@ synced_from:
 
 #### Text
 content::
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.3 (Nonunifilar generators and large belief-state automata).** For a belief $$\eta$$ and a symbol $$a$$ satisfying $$\eta T^{(a)}\mathbf{1}>0$$, write
 
 $$
@@ -74,9 +74,9 @@ $$
 
 Record the number of distinct beliefs at each depth. Visualise $$\mathcal{B}_{7}$$ on the hidden-state $$2$$-simplex, colouring each point by its final symbol. Also visualise the associated next-token vectors on the symbol $$2$$-simplex. Describe the geometric structure that emerges and how the three maps $$F_{0},F_{1},F_{2}$$ generate the outgoing transitions of the belief-state automaton.
 5. Explain why the belief-state automata constructed in this exercise are unifilar even though their generators are not. Compare the ladder-with-resets structure of the Simple Nonunifilar Source with the branching structure of Mess3. Finally, explain why the set of beliefs reached by finite histories is countable even though its closure can have a much richer fractal geometry.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)**
 1. After observing $$1$$, the hidden state is $$A$$. A path emitting the following $$0^{n}$$ either remains in $$A$$ throughout or moves from $$A$$ to $$B$$ after one of the $$n$$ emissions. These $$n+1$$ paths have equal weight $$2^{-n}$$; one ends in $$A$$ and $$n$$ end in $$B$$. Thus
@@ -146,9 +146,9 @@ with no coincidences at the displayed depths. The plots show three recursively r
 At a point $$\eta$$, the three outgoing edges are obtained by applying $$F_{0},F_{1},F_{2}$$ and have probabilities given by the three coordinates of $$\eta A$$. Thus the three geometric copies visible at the next depth are also the three symbol-labelled branches of the belief-state automaton.
 5. A belief and the observed symbol determine a unique updated belief $$F_{a}(\eta)$$, so the belief-state presentation is unifilar. The original generator is nonunifilar because its current hidden state and emitted symbol can leave several possible next hidden states. For the Simple Nonunifilar Source the reachable beliefs form a one-dimensional ladder, with each $$1$$-edge resetting to $$\eta_{0}$$. For Mess3 every symbol remains possible and the three update maps generate a rapidly branching, self-similar geometry. Finally, finite words form a countable set, so their image under the belief map is countable. Taking the closure adds limiting beliefs and can produce an uncountable fractal set.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.4 (Generalised hidden Markov models and predictive vectors).** A $$d$$-dimensional generalised hidden Markov model (GHMM) consists of a finite alphabet $$\mathcal{X}$$, real $$d\times d$$ matrices $$(T^{(a)})_{a\in\mathcal{X}}$$, an initial row vector $$\eta^{(\emptyset)}$$, and a column vector $$\phi$$. Writing
 
 $$
@@ -250,9 +250,9 @@ $$
 
 for every $$d$$-dimensional GHMM realisation.
 2. For the process in part (c), take $$\mathcal{U}=\mathcal{V}=\{\emptyset,0,1\}$$. Compute $$\mathsf{P}_{\mathcal{U},\mathcal{V}}$$ and use an SVD to find its singular values. Deduce that the two-dimensional GHMM is minimal-dimensional.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)**
 1. Nonnegativity is one of the GHMM assumptions. Expanding the product of the sum of the symbol matrices gives
@@ -372,4 +372,4 @@ $$
 
 It therefore has rank two. Every GHMM realisation must have dimension at least two, while part (c) supplies a two-dimensional realisation. It is minimal-dimensional.
 
-:::
+</callout>

@@ -17,10 +17,10 @@ reading_minutes:: 3
 #### Text
 content:: Welcome to our introductory AI safety course. We're using the book *If Anyone Builds It, Everyone Dies* as our primary source for this book club.
 
-:::callout {title="The Book" tone="amber"}
+<callout title="The Book" tone="amber">
 You'll need your own copy of the book, in print, e-book, or audio format. If you don't have one yet, [see available formats and places to buy it](https://lensacademy.org/if-anyone-builds-it-everyone-dies). We use the word "book-club" lightly in this context. The author of this module (Chris) has been a long-time member of a book club and has been told that his book club is unusual in that they focus on the books, whereas most book clubs (apparently) serve as an excuse to drink wine and socialize. This book club (read: course) will push in the opposite direction: we'll ask you to interact with our AI tutor and do tests for each unit in order to help the material stick.{>>{"author":"Luc","timestamp":1782498312986}@@Request/suggestion to nolonger brand this course as a bookclub.<<}
 
-:::
+</callout>
 
 We cover roughly 40 pages of the book per unit (one unit swaps most of its reading for a 30-minute film). For each unit, expect roughly:
 - 90 minutes of reading
@@ -43,25 +43,25 @@ Our target flow for reading the book looks like:
 
 \### The path
 
-:::callout {title="Unit 1: Nonhuman Minds, Part 1" tone="blue"}
+<callout title="Unit 1: Nonhuman Minds, Part 1" tone="blue">
 The Introduction, then three chapters that work as one argument: what intelligence is, how these systems come to exist, and where their wants come from.
-:::
+</callout>
 
-:::callout {title="Unit 2: Nonhuman Minds, Part 2" tone="blue"}
+<callout title="Unit 2: Nonhuman Minds, Part 2" tone="blue">
 Three of the biggest questions the book asks in sequence: whether what a system wants is what you trained for, what it is likely to want instead, and what happens if we try to stop it.
-:::
+</callout>
 
-:::callout {title="Unit 3: One Extinction Scenario" tone="blue"}
+<callout title="Unit 3: One Extinction Scenario" tone="blue">
 Two short extension readings, then most of the book's own extinction scenario as a thirty-minute film rather than as chapters, the chapter that follows it, and the Coda. It ends by asking where your own leverage on the problem might be.
-:::
+</callout>
 
-:::callout {title="Unit 4: Facing the Challenge, Part 1" tone="blue"}
+<callout title="Unit 4: Facing the Challenge, Part 1" tone="blue">
 Whether the engineering problem behind that scenario can actually be solved, and what state the field working on it is in. This unit ends by asking you to talk to one person about what you have been reading.
-:::
+</callout>
 
-:::callout {title="Unit 5: Facing the Challenge, Part 2" tone="blue"}
+<callout title="Unit 5: Facing the Challenge, Part 2" tone="blue">
 Why the response so far has been inadequate, what the authors think should happen instead, and why they do not think it is hopeless. The course then closes by asking you to make the whole argument in your own words, and to choose one thing you will keep doing afterwards.
-:::
+</callout>
 
 \### Community 
 We hope this course will also help grow the AI safety community. Some of these topics are counterintuitive, scary, and maybe even depressing. We hope working through this material with a group of like-minded individuals will give you the opportunity to give and receive support in working through this challenging problem. We also notice that it takes most people time to find their niche for contributing to AI safety. An important part of that exploration process is meeting others in the community, having conversations, and learning what different groups and organizations are up to. Take the opportunity to start building your network during this course by staying active between meetings.
@@ -93,15 +93,15 @@ Want to go deeper on the Introduction's ideas? These optional resources were gat
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - Why Write This Book]]
-::card[[../Lenses/IABIED - QA - Could ChatGPT Kill Us]]
-::card[[../Lenses/IABIED - QA - Panicking and Overreacting]]
-::card[[../Lenses/IABIED - QA - When Will Worrisome AI Arrive]]
-::card[[../Lenses/IABIED - QA - Extrapolating AI Progress]]
-::card[[../Lenses/IABIED - QA - Author Incentives and Conflicts]]
-::card[[../Lenses/IABIED - QA - Just Science Fiction]]
-::card[[../Lenses/IABIED - QA - AI Experts on Catastrophe]]
-::card[[../Lenses/IABIED - QA - Leo Szilard Saw the Future]]
+<card>[[../Lenses/IABIED - QA - Why Write This Book]]</card>
+<card>[[../Lenses/IABIED - QA - Could ChatGPT Kill Us]]</card>
+<card>[[../Lenses/IABIED - QA - Panicking and Overreacting]]</card>
+<card>[[../Lenses/IABIED - QA - When Will Worrisome AI Arrive]]</card>
+<card>[[../Lenses/IABIED - QA - Extrapolating AI Progress]]</card>
+<card>[[../Lenses/IABIED - QA - Author Incentives and Conflicts]]</card>
+<card>[[../Lenses/IABIED - QA - Just Science Fiction]]</card>
+<card>[[../Lenses/IABIED - QA - AI Experts on Catastrophe]]</card>
+<card>[[../Lenses/IABIED - QA - Leo Szilard Saw the Future]]</card>
 
 # Lens: IABIED - QA - Why Write This Book
 optional:: true

@@ -14,27 +14,27 @@ content::
 
 While beliefs are subjective, that doesn't mean that one gets to choose their beliefs willy-nilly. There are laws that theoretically determine the correct belief given the evidence, and it's towards such beliefs that we should aspire.
 
-::card[[../Lenses/HftS - Making Beliefs Pay Rent (in Anticipated Experiences)]]
+<card>[[../Lenses/HftS - Making Beliefs Pay Rent (in Anticipated Experiences)]]</card>
 
-::card[[../Lenses/HftS - What is Evidence]]
+<card>[[../Lenses/HftS - What is Evidence]]</card>
 
-::card[[../Lenses/HftS - Scientific Evidence, Legal Evidence, Rational Evidence]]
+<card>[[../Lenses/HftS - Scientific Evidence, Legal Evidence, Rational Evidence]]</card>
 
-::card[[../Lenses/HftS - How Much Evidence Does It Take]]
+<card>[[../Lenses/HftS - How Much Evidence Does It Take]]</card>
 
-::card[[../Lenses/HftS - Absence of Evidence Is Evidence of Absence]]
+<card>[[../Lenses/HftS - Absence of Evidence Is Evidence of Absence]]</card>
 
-::card[[../Lenses/HftS - Conservation of Expected Evidence]]
+<card>[[../Lenses/HftS - Conservation of Expected Evidence]]</card>
 
-::card[[../Lenses/HftS - Argument Screens Off Authority]]
+<card>[[../Lenses/HftS - Argument Screens Off Authority]]</card>
 
-::card[[../Lenses/HftS - An Intuitive Explanation of Bayes's Theorem]]
+<card>[[../Lenses/HftS - An Intuitive Explanation of Bayes's Theorem]]</card>
 
-::card[[../Lenses/HftS - The Second Law of Thermodynamics, and Engines of Cognition]]
+<card>[[../Lenses/HftS - The Second Law of Thermodynamics, and Engines of Cognition]]</card>
 
-::card[[../Lenses/HftS - Toolbox-thinking and Law-thinking]]
+<card>[[../Lenses/HftS - Toolbox-thinking and Law-thinking]]</card>
 
-::card[[../Lenses/HftS - Local Validity as a Key to Sanity and Civilization]]
+<card>[[../Lenses/HftS - Local Validity as a Key to Sanity and Civilization]]</card>
 
 # Lens: Making Beliefs Pay Rent (in Anticipated Experiences)
 source:: [[../Lenses/HftS - Making Beliefs Pay Rent (in Anticipated Experiences)]]

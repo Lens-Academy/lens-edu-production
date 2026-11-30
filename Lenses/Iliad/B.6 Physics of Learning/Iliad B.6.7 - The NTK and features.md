@@ -117,11 +117,11 @@ $$
 \Delta^{\mu}(t) = \bigg(P\exp\bigg[-\eta\int \Theta(t)\,dt\bigg]\bigg)^{\mu}_{\;\nu}\Delta^{\nu}(0)\,.  \tag{4.13}
 $$
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.1 (The NTK from the chain rule).** Derive the flow equation (4.10) for the function values $$f^{\mu}$$ directly, using only the chain rule — no geometry required. (The geometric derivation explains *why* an object like $$\Theta^{\mu\nu}$$ had to appear; the chain rule shows it appears in three lines.)
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By the chain rule and the gradient-flow equation,
 
@@ -131,9 +131,9 @@ $$
 
 using in the middle step that $${{\mathcal L}}$$ depends on $$\theta$$ only through the function values $$f^{\nu}$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.2 (How fast does the kernel move?).** Show that the time derivative of the NTK satisfies
 
 $$
@@ -141,10 +141,10 @@ $$
 $$
 
 where $$\nabla_{\theta}^{2} f^{\nu} = \nabla_{\theta}^{2} f_{\theta}(x^{\nu})$$ is the Hessian. Bounding the Hessian ultimately leads to the constant-NTK theorem in Section 4.3 below.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Differentiate $$\Theta^{\mu\nu}= \nabla_{\theta} f^{\mu}\cdot\nabla_{\theta} f^{\nu}$$ along the flow: $$\frac{d}{dt}\Theta^{\mu\nu}= \dot\theta\cdot\nabla^{2}_{\theta} f^{\mu}\cdot \nabla_{\theta} f^{\nu} + \nabla_{\theta} f^{\mu} \cdot \nabla^{2}_{\theta} f^{\nu}\cdot\dot\theta$$. Substituting $$\dot\theta = -\eta\,\nabla_{\theta} f^{\rho}\, \partial{{\mathcal L}}^{(f)}/\partial f^{\rho}$$ gives the stated formula. Taking operator norms, $$\|\dot\Theta\| \lesssim \eta\, \|\nabla^{2}_{\theta} f\|\,\|\nabla_{\theta} f\|^{2}\, |\partial{{\mathcal L}}/\partial f| \sim \eta\,\|\nabla^{2}_{\theta} f\|\, \|\Theta\|\,|\Delta|$$: the kernel can only move as fast as the Hessian of the *network function* (not of the loss) allows — which is why bounding that Hessian at large width freezes the kernel.
 
-:::
+</callout>

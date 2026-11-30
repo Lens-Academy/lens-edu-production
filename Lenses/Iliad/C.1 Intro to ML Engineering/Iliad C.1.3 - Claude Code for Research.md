@@ -25,7 +25,7 @@ Material:
 
 [Claude Code cheat sheet](https://www.alignment-hive.com/cheatsheet)
 
-::card[[../../alignment-hive-claude-code-cheat-sheet|Claude Code cheat sheet]]
+<card>[[../../alignment-hive-claude-code-cheat-sheet|Claude Code cheat sheet]]</card>
 
 \[optionally\] get a good [Terminal Claude Code setup](https://github.com/wusche1/dotfiles)
 

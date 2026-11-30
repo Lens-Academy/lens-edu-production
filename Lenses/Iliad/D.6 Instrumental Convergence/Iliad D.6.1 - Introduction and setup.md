@@ -20,11 +20,11 @@ content::
 
 A basic familiarity with reinforcement learning is sufficient.
 
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 The students understand the proofs for power-seeking tendencies based on Alex Turner's work, and can critically examine the weaknesses and implications of this work. This work is important since power-seeking behavior is one of the most severe risks that AI may pose, and this may be the most rigorous work to date establishing it under clear assumptions and definitions. The goals are achieved through an initial presentation, by working through an exercise sheet, and by reading and discussing the original papers.
 
-:::
+</callout>
 
 %% Facilitator logistics (hidden from learners):
 **Roadmap for today.**
@@ -67,11 +67,11 @@ Suppose we build an AI and give it a goal. A long-standing worry — *instrument
 
 This worksheet attempts to model such claims mathematically and establish proofs for them. We study the following question.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **The question.** We train an AI in some environment (a Markov decision process) to perform well according to a reward function. **Will it seek power, or not?**
 
-:::
+</callout>
 
 The central claim we will build up to is the following.
 
@@ -95,7 +95,7 @@ Throughout the worksheet we fix a discount factor $$\gamma \in (0,1)$$ once and 
 
 We separate the *environment* (its states and dynamics) from the *goal* (a reward function) since we want to make claims about the whole set of reward functions.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.1 (Rewardless MDP).** A **rewardless Markov decision process (MDP)** is a tuple $$\langle {\mathcal{S}}, {\mathcal{A}}, T\rangle$$ consisting of
 
@@ -105,9 +105,9 @@ We separate the *environment* (its states and dynamics) from the *goal* (a rewar
 
 A **policy** $$\pi : {\mathcal{S}} \to {\mathcal{A}}$$ specifies which action the agent takes in each state.[^1] We write $$e_{s} \in {\mathbb{R}}^{d}$$ for the indicator vector of state $$s$$.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.2 (Reward function).** A **reward function** assigns a real number $$r(s)$$ to each state $$s\in{\mathcal{S}}$$. Since $${\mathcal{S}}$$ has $$d$$ elements, a reward function is simply a vector
 
@@ -117,6 +117,6 @@ $$
 
 so we take the **space of goals to be all of $${\mathbb{R}}^{d}$$**.
 
-:::
+</callout>
 
 [^1]: We restrict to deterministic policies since many of our analyses expect a finite set of policies.

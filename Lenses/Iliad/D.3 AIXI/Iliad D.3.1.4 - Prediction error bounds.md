@@ -21,7 +21,7 @@ content::
 
 The next ingredient relates squared prediction error to KL divergence (Cover & Thomas 2006, Lemma 11.6.1). We require the following inequality:
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 4.1 (Pinsker's inequality).** Let $$P$$ and $$Q$$ be probability distributions over $$\mathbb{B}= \{\texttt{0}, \texttt{1}\}$$, i.e., $$p_{0}, p_{1}, q_{0}, q_{1} \geq 0$$ with $$p_{0} + p_{1} = 1$$ and $$q_{0} + q_{1} = 1$$. Write $$p_{x} = P(x)$$ and $$q_{x} = Q(x)$$. Then
 
@@ -29,10 +29,10 @@ $$
 \sum_{x \in \mathbb{B}}\big( q_{x} - p_{x} \big)^{2} \;\leq\; \sum_{x \in \mathbb{B}}p_{x} \ln \frac{p_{x}}{q_{x}}. \tag{$\star$}
 $$
 
-:::
+</callout>
 The proof of this inequality is mostly tedious algebra but is included in Appendix A.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 4.2 (Cumulative expected and per-step squared prediction error).** For environments / predictors $$\nu, \rho$$ and horizon $$n \geq 1$$, the **cumulative expected squared error** and the **per-step squared error at step $$t$$** are
 
@@ -42,23 +42,23 @@ $$
 
 Write $$S_{\infty}(\nu \parallel \rho) := \lim_{n \to \infty}S_{n}(\nu \parallel \rho)$$ and $$S_{\infty}^{\mu} := S_{\infty}(\mu \parallel \xi)$$.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.1 (Cumulative prediction bound) [15].** Show that
 
 $$
 S_{\infty}^{\mu}\leq - \ln w_{\mu}.
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 You need Theorem 4.1, Exercise 2.1 and Exercise 3.1.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The proof is a three-step chain:
 
@@ -78,17 +78,17 @@ Multiplying by $$\mu(x_{<t}) \geq 0$$ and summing over $$x_{<t}$$ gives $$s_{t}(
 
 *Step (3): Total mass.* Pull the constant out and use $$\sum_{x_{1:n}}\mu(x_{1:n}) = 1$$ ($$\mu$$ is an environment).
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.2 (Explicit complexity bound) [05].** Specialize Section 4 to the **Solomonoff prior** $$w_{\nu} = 2^{-K(\nu)}$$ (where $$K(\nu)$$ is the length of the shortest program computing $$\nu$$) to show
 
 $$
 S_{\infty}^{\mu}\leq K(\mu) \ln 2.
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By Section 4, for *any* prior, $$S_{\infty}^{\mu}\leq -\ln w_{\mu}$$. The Solomonoff prior assigns $$\mu$$ the weight $$w_{\mu} = 2^{-K(\mu)}$$, so
 
@@ -96,9 +96,9 @@ $$
 S_{\infty}^{\mu}~\leq~ -\ln w_{\mu} ~=~ -\ln 2^{-K(\mu)}~=~ K(\mu) \ln 2.
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.3 (Per-step error) [05].** Hence prove that the per-step expected prediction error
 
 $$
@@ -106,13 +106,13 @@ s_{t} := \sum_{x_{<t} \in \mathbb{B}^{t-1}}\mu(x_{<t}) \sum_{x_t \in \mathbb{B}}
 $$
 
 converges to zero as $$t \to \infty$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Follows immediately as $$\sum_{t=1}^{\infty} s_{t} \leq -\ln w_{\mu} < \infty$$ implies $$s_{t} \to 0$$.
 
-:::
+</callout>
 
 \## 5. Bounded number of prediction mistakes
 
@@ -126,21 +126,21 @@ $$
 
 We say the mixture makes a **mistake** at time $$t$$ if $$\hat{x}_{t} \neq x_{t}^{*}$$.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.1 (Bounded prediction mistakes) [15].** Show that the number of mistakes made by the threshold predictor on the $$\mu$$-trajectory is at most
 
 $$
 {}\#\{\, t \geq 1 \;:\; \hat{x}_{t} \neq x_{t}^{*} \,\} ~\leq~ -2 \ln w_{\mu}.
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 At a mistake step, $$\xi(x_{t}^{*} \mid x_{<t}) \leq \tfrac{1}{2}$$ (why?). The per-step squared error along the deterministic $$\mu$$-trajectory simplifies dramatically; bound it from below, then sum.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **Step 1: per-step squared error along the $$\mu$$-trajectory.** Because $$\mu$$ is deterministic, the outer sum over $$x_{<t}$$ in $$s_{t}$$ collapses onto the unique trajectory $$x_{<t}^{*} := x_{1}^{*} \cdots x_{t-1}^{*}$$, with weight $$\mu(x_{<t}^{*}) = 1$$. Write $$\xi_{t} := \xi(x_{t}^{*} \mid x_{<t}^{*}) \in [0,1]$$ for the mass the mixture places on the *correct* bit. Since $$\mu$$ assigns mass $$1$$ to $$x_{t}^{*}$$ and $$0$$ to the other bit,
 
@@ -162,9 +162,9 @@ $$
 
 where the last step is Section 4. Rearranging, $$N \leq -2 \ln w_{\mu}$$.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Solomonoff specialization).** Under the Solomonoff prior $$w_{\mu} = 2^{-K(\mu)}$$, so $$-\ln w_{\mu} = K(\mu)\ln 2$$ and the bound becomes
 
@@ -174,4 +174,4 @@ $$
 
 With $$\ln 2 \approx 0.693$$ the constant is just under $$1.4$$, so if the true environment $$\mu$$ is computable, and can be described by a program at most $$k$$ bits long, then the predictor $$\xi$$ will make at worst $$\approx 1.4 k$$ mistakes over predicting the entire sequence $$x^{*}_{1:\infty}$$. Note that the bound is purely existence-style: it does not say *when* the mistakes happen. They could all occur at the start, or be arbitrarily far into the future.
 
-:::
+</callout>

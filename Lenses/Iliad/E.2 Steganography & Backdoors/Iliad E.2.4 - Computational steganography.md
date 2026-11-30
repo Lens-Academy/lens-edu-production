@@ -6,8 +6,9 @@ summary_for_tutor: "Sections 9 to 14 of Iliad worksheet E.2: Definition 9.1 (com
 authors:
   - Stephan Wäldchen (Independent)
   - Louis Jaburi (EleutherAI)
+  - Julian Schulz (Meridian Research)
 source_url: https://iliad-intensive.org/safety/steganography/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: 'f56fd72df9b0046aabc5123f84123a7a636fd6fc'
 upstream_key: "steganography#9-computational-steganography"
 upstream_fingerprint: "b2FXjVVpKS4hM2AXpQ/634/1/03Bq03xH0AWu0DuU0EYx0Hzw0K780V3z0bD31O5e1YFV1jze1vOd2DzH2OtN2YkZ2bVM3Ffk3GCf3H3I3J6G3PyV3cyT3mhk3mja49RC49xa4kLc4uhf528Q5Gfq5cXB"
 synced_from:
@@ -19,7 +20,7 @@ synced_from:
 content::
 \## 9. Computational steganography
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 9.1 (Computational steganography).** In computational steganography, the requirement is weakened.
 
@@ -31,7 +32,7 @@ $$
 
 against all adversaries, we demand that no efficient adversary can distinguish $$P$$ from $$Q$$.
 
-:::
+</callout>
 
 So the guarantee is not:
 
@@ -41,15 +42,15 @@ It is:
 
 > no polynomial-time adversary can distinguish them with non-negligible advantage.
 
-:::callout {title="Warning" tone="amber"}
+<callout title="Warning" tone="amber">
 
 An unbounded adversary may still break the scheme.
 
-:::
+</callout>
 
 \## 10. Pseudorandom functions
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 10.1 (Pseudorandom function).** A **pseudorandom function** (PRF) is a family of keyed functions
 
@@ -68,9 +69,9 @@ $$
 
 where $$f$$ is a truly random function with the same domain and range.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** Intuitively:
 
@@ -78,11 +79,11 @@ where $$f$$ is a truly random function with the same domain and range.
 - a PRF uses only a short key,
 - but to efficient algorithms, it looks like a truly random function.
 
-:::
+</callout>
 
 \## 11. How the paper uses this idea
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 11.1 (PRF-driven token sampling).** The LLM normally samples from a next-token distribution. For example, if the model predicts
 
@@ -98,7 +99,7 @@ then ordinary sampling draws a uniform random number $$u\in[0,1]$$ and chooses:
 
 The steganographic scheme does the same thing, except $$u$$ is generated from a secret-keyed PRF.
 
-:::
+</callout>
 
 Because the PRF output behaves like a uniform random number to efficient observers, the marginal token distribution is unchanged. The model still outputs cat, dog, and fox with probabilities $$0.5,0.3,0.2$$.
 
@@ -128,7 +129,7 @@ More carefully:
 
 \## 13. Relation to assumptions
 
-:::callout {title="Warning" tone="amber"}
+<callout title="Warning" tone="amber">
 
 The relevant assumption is not simply
 
@@ -138,7 +139,7 @@ $$
 
 That is too weak for modern cryptography.
 
-:::
+</callout>
 
 A more standard assumption is the existence of **one-way functions**, which implies the existence of PRFs.
 

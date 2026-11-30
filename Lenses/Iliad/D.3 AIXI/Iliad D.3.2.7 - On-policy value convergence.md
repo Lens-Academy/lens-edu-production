@@ -22,31 +22,31 @@ The following problems prove the first two main results: on-policy value converg
 
 \## 6. Bounding Expectation Differences by Total Variation
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 6.1 (Total variation distance).** The **total variation distance** between probability measures $$P$$ and $$Q$$ on a countable set $$\Omega$$ is $${\mathrm{TV}}[\Omega](P, Q) := \sup_{S \subseteq \Omega}|P(S) - Q(S)|$$, where $$P(S) := \sum_{\omega \in S}P(\omega)$$.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 6.2 (Expectation under $$P$$).** For a probability measure $$P$$ on a countable set $$\Omega$$ and a function $$f : \Omega \to \mathbb{R}$$, the **expectation** of $$f$$ under $$P$$ is $${\mathbb{E}}_{P}[f] := \sum_{\omega \in \Omega}f(\omega)\, P(\omega)$$.
 
-:::
+</callout>
 
 The following technical lemma is needed for the on-policy value convergence proof.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.1 (∗) [15].** Let $$f : \Omega \to [0, c]$$. Show that $$\big|{\mathbb{E}}_{P}[f] - {\mathbb{E}}_{Q}[f]\big| \leq c \cdot {\mathrm{TV}}[\Omega](P, Q)$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Define $$A^{+} = \{\omega \in \Omega : P(\omega) \geq Q(\omega)\}$$ and decompose the expectation difference as a sum over $$A^{+}$$ and its complement $$A^{-} = \Omega \setminus A^{+}$$.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Write out the expectation difference using Definition 6.2:
 
@@ -78,13 +78,13 @@ $$
 
 Therefore $$|{\mathbb{E}}_{P}[f] - {\mathbb{E}}_{Q}[f]| \leq c \cdot {\mathrm{TV}}[\Omega](P, Q)$$.
 
-:::
+</callout>
 
 \## 7. On-Policy Value Convergence of Bayes
 
 The following definitions are needed for the on-policy value convergence theorem.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 7.1 (Probability of events).** A **finite-length event** is a set $$A \subseteq ({\mathcal{A}} \times {\mathcal{E}})^{t}$$ of histories of fixed length $$t$$. Its probability under $$\nu^{\pi}$$ is
 
@@ -110,9 +110,9 @@ $$
 \nu^{\pi}(A \mid {\text{\ae}}_{<t}) ~:=~ \frac{\nu^{\pi}(\{{\text{\ae}}_{<t}h : h \in A\})}{\nu^{\pi}({\text{\ae}}_{<t})}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 7.2 (A fair coin shows 1 infinitely often).** Let $${\mathcal{A}} = {\mathcal{O}} = \{0,1\}$$, $${\mathcal{R}} = \{0\}$$, and let $$\nu$$ be a fair coin that ignores the action: $$\nu(o_{t} = 1 \mid {\text{\ae}}_{<t}\, a_{t}) = \tfrac{1}{2}$$ for all $${\text{\ae}}_{<t}, a_{t}$$. Consider the event $$F := \text{``}o_{t} = 1\text{ for infinitely many }t\text{''}$$.
 
@@ -130,15 +130,15 @@ $$
 
 As such, $$F^{c}$$ (the set of all infinite histories containing only finitely many 1s) is a $$\nu^{\pi}$$-measure-zero set. Such histories "exist" as infinite sequences, but occur with probability zero.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 7.3 (Covering[^4]).** We say $$Q$$ **covers** $$P$$ if $$Q$$ is positive everywhere $$P$$ is: $$P(A) > 0 \implies Q(A) > 0$$ for all events $$A$$. Equivalently: any event that $$Q$$ rules out, $$P$$ also rules out. By Section 3, $$\xi^{\pi}$$ covers $$\mu^{\pi}$$.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 7.4 (Convergence $$\nu^{\pi}$$-almost surely).** Let $$f_{t} : {\mathcal{H}}^{t-1}\to \mathbb{R}$$ be a sequence of functions, where $$f_{t}$$ depends on the history $${\text{\ae}}_{<t}$$ of length $$t-1$$. We write $$f_{t}({\text{\ae}}_{<t}) \to 0$$ $$\nu^{\pi}$$**-almost surely** ($$\nu^{\pi}$$-a.s.) if
 
@@ -148,9 +148,9 @@ $$
 
 This set is built from finite-prefix conditions: $$\{f_{t} \not\to 0\} = \bigcup_{n=1}^{\infty} \bigcap_{N=1}^{\infty} \bigcup_{t=N}^{\infty} \big\{|f_{t}({\text{\ae}}_{<t})| > \tfrac{1}{n}\big\}$$, so its probability is well-defined (Definition 7.1).
 
-:::
+</callout>
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 7.5 (Unpacking "$$f_{t}\not\to 0$$").** The set $$\{f_{t} \not\to 0\}$$ looks intimidating, but it reads naturally from the inside out:
 
@@ -163,11 +163,11 @@ This last condition is exactly $$\{f_{t} \not\to 0\}$$: convergence $$f_{t} \to 
 
 Each layer is a countable union or intersection of the previous, so the whole set is a well-defined event on infinite histories.
 
-:::
+</callout>
 
 The Bayesian agent uses the mixture $$\xi$$ because the true environment $$\mu$$ is unknown. A natural question: does planning with $$\xi$$ eventually become as good as planning with $$\mu$$? The following theorem says *yes*: the value of any fixed policy $$\pi$$, as evaluated by $$\xi$$, converges to the value under the true environment $$\mu$$, along histories that $$\mu^{\pi}$$ actually generates.[^5] This tells us that the Bayesian mixture "learns" to predict the true environment's value, on policy.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 7.6 (On-policy value convergence; (Hutter et al. 2024, Theorem 7.3.1)).** For any $$\mu \in {\mathcal{M}}$$ and any policy $$\pi$$: $$V_{\xi}^{\pi}({\text{\ae}}_{<t}) - V_{\mu}^{\pi}({\text{\ae}}_{<t}) \to 0$$ as $$t \to \infty$$, $$\mu^{\pi}$$-almost surely. That is, the set of infinite histories along which the value difference does not vanish has $$\mu^{\pi}$$-probability zero:
 
@@ -175,7 +175,7 @@ $$
 \mu^{\pi}\!\Big(\Big\{{\text{\ae}}_{1:\infty}: V_{\xi}^{\pi}({\text{\ae}}_{<t}) - V_{\mu}^{\pi}({\text{\ae}}_{<t}) \not\to 0\Big\}\Big) = 0.
 $$
 
-:::
+</callout>
 
 The proof reduces to a finite-horizon TV bound (Exercise 7.1), a covering argument (Exercise 7.2), and the Blackwell–Dubins theorem (Exercise 7.3). The only ingredient we do not prove is Blackwell–Dubins itself, which we state as a given fact.
 
@@ -183,7 +183,7 @@ The proof reduces to a finite-horizon TV bound (Exercise 7.1), a covering argume
 [^4]: The standard name is *absolute continuity* of $$P$$ with respect to $$Q$$, written $$P \ll Q$$.
 [^5]: If the true environment is $$\mu$$ then we don't care about the behaviour of the Bayesian agent on histories that have $$\mu^{\pi}$$-probability zero: such histories will never be observed anyway.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.1 (Finite-horizon TV bound on value difference) [10].** Using Section 6, show that for finite $$m$$:
 
 $$
@@ -191,9 +191,9 @@ $$
 $$
 
 where $${\mathcal{H}}^{m-t+1}:= ({\mathcal{A}} \times {\mathcal{E}})^{m-t+1}$$ is the set of all future history segments $${\text{\ae}}_{t:m}$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We want to apply Section 6. Identify:
 
@@ -207,39 +207,39 @@ $$
 \big|V_{\xi}^{\pi,m}({\text{\ae}}_{<t}) - V_{\mu}^{\pi,m}({\text{\ae}}_{<t})\big| ~=~ \big|{\mathbb{E}}_{Q}[f] - {\mathbb{E}}_{P}[f]\big| ~\leq~ 1 \cdot {\mathrm{TV}}[{\mathcal{H}}^{m-t+1}](P, Q).
 $$
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.2 (Covering) [05].** Show that $$\xi^{\pi}$$ covers $$\mu^{\pi}$$ (Definition 7.3).
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use Section 3.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By Section 3, $$\xi^{\pi}({\text{\ae}}_{1:m}) \geq w_{\mu} \cdot \mu^{\pi}({\text{\ae}}_{1:m})$$ for all histories and all $$m$$. So for any event $$A$$: $$\mu^{\pi}(A) > 0 \implies \xi^{\pi}(A) \geq w_{\mu} \cdot \mu^{\pi}(A) > 0$$. Hence $$\xi^{\pi}$$ covers $$\mu^{\pi}$$.
 
-:::
+</callout>
 
 To complete the proof, we need the TV distance on finite segments to vanish $$\mu^{\pi}$$-a.s. as $$t \to \infty$$. This follows from the following deep result, which we state without proof:
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Fact 7.7 (Blackwell–Dubins merging of opinions (Blackwell & Dubins 1962)).** If $$Q$$ covers $$P$$, then $$\sup_{S} |P(S \mid {\text{\ae}}_{<t}) - Q(S \mid {\text{\ae}}_{<t})| \to 0$$ $$P$$-almost surely, where the supremum ranges over all measurable events $$S$$ (including events on infinite histories).
 
-:::
+</callout>
 
 The proof of Blackwell–Dubins requires the Radon–Nikodym derivative and Levy's martingale convergence theorem: tools from measure theory that are beyond the scope of this sheet. See (Hutter et al. 2024, Chapter 3.9) for discussion.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.3 (On-policy convergence) [15].** Using Fact 7.7, Exercise 7.1 and Exercise 7.2, prove Theorem 7.6.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *Step 1: Finite-horizon bound.* By Exercise 7.1, for each finite $$m$$:
 
@@ -261,14 +261,14 @@ $$
 \big|V_{\xi}^{\pi}({\text{\ae}}_{<t}) - V_{\mu}^{\pi}({\text{\ae}}_{<t})\big| ~\to~ 0 \qquad \mu^{\pi}\text{-a.s.}
 $$
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.4 (∗) [40].** Prove Fact 7.7.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 See (Blackwell & Dubins 1962). The proof uses the Radon–Nikodym derivative $$dP/dQ$$, Levy's martingale convergence theorem, and the Lebesgue decomposition. No elementary proof is known that avoids graduate-level measure theory.
 
-:::
-::::
+</callout>
+</callout>

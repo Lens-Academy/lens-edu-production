@@ -24,12 +24,12 @@ Add discussion note here:
 ...
 
 %%
-:::hide
+<hide>
 Artificial agents should have several advantages over humans.
 ## Details ^details
 
 The following is an excerpt from [Superintelligence](https://en.wikipedia.org/wiki/Superintelligence:_Paths,_Dangers,_Strategies) (Bostrom, 2014), reproduced with permission. It outlines ten advantages Bostrom expects digital intelligences to have over human intelligences.
-:::
+</hide>
 
 > **Sources of advantage for digital intelligence**
 >  

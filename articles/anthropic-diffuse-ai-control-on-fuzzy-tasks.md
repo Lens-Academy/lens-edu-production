@@ -171,10 +171,10 @@ AI models deployed in critical scenarios might cause catastrophically bad outcom
 
 ---
 
-:::hide
+<hide>
 ## Acknowledgements ^acknowledgements
 
 We thank the [Anthropic Fellows Program](https://alignment.anthropic.com/2024/anthropic-fellows-program/), [MATS](https://www.matsprogram.org/), and [Constellation](https://constellation.org/) for providing support, compute, and funding. We are grateful to Jonathan Michala and Buck Shlegeris for productive discussions and support. We also thank Karin Gétaz for administrative assistance. This project relied on the arXiv API; thank you to arXiv for its open access interoperability.
-:::
+</hide>
 
 [^note-goodharting-prompts]: The prompts on the Goodharting Pareto frontier form a proper Pareto frontier when evaluated on the training set, but, on the validation set, a single prompt dominates all others. We show the suboptimal prompts for completeness.

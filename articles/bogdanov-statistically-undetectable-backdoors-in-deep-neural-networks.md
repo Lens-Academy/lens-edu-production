@@ -167,14 +167,14 @@ In [[#^2-3-backdoors-in|Section 2.3]], we show how such an $\mathbf{A}$ and $\ma
 
 The central algorithm underlying our results is a sampler that outputs a matrix $\mathbf{A}\in\mathbb{R}^{m\times n}$ along with a backdoor $\mathbf{z}\in\{\pm 1\}^{n}$ such that $\lVert\mathbf{A}\mathbf{z}\rVert_{\infty}\leq\kappa\sqrt{n}$. Crucially, we will set parameters such that $\mathbf{A}$ is _statistically_ close to $\mathcal{N}(0,1)^{m\times n}$ (in total variation distance), but it is _computationally_ hard to find any such vector $\mathbf{z}$ (or even remotely as compressing) given only $\mathbf{A}$. The algorithm is simple. The main challenge is in analyzing it.
 
-:::callout {title="Matrix Backdoor Construction (sketch)"}
+<callout title="Matrix Backdoor Construction (sketch)">
 $\mathrm{BackdoorMatrix}(1^{n},1^{m})$:
 
 1. Sample $\mathbf{z}\sim\{\pm 1\}^{n}$ uniformly at random.
 2. For $i\in[m]$: Rejection sample $\mathbf{a}_{i}\sim\mathcal{N}(0,1)^{n}$ until $\left|\mathbf{a}_{i}^{\top}\mathbf{z}\right|\leq\kappa\sqrt{n}$.
 3. Define $\mathbf{A}\in\mathbb{R}^{m\times n}$ with rows $\mathbf{a}_{1},\cdots,\mathbf{a}_{m}\in\mathbb{R}^{n}$.
 4. Output $(\mathbf{A},\mathbf{z})$.
-:::
+</callout>
 
 Figure 2: A simplified description of our backdoor algorithm for a compressing Gaussian matrix (first layer of the DNN). See Figure 3 for the full description.
 
@@ -444,7 +444,7 @@ _For all $m=\Theta(1)$ and growing $n$, there is a universal constant $C>0$ and 
 
 ### 4.1 Sampling the Backdoor ^4-1-sampling-the
 
-:::callout {title="Matrix Backdoor Construction"}
+<callout title="Matrix Backdoor Construction">
 $\mathrm{BackdoorMatrix}(1^{n},1^{m})$:
 
 1. Sample $\mathbf{z}\sim U(\{\pm 1\}^{n})$.
@@ -453,7 +453,7 @@ $\mathrm{BackdoorMatrix}(1^{n},1^{m})$:
     - (b) Sample vector $\mathbf{a}_{i}\sim\mathcal{N}\left(\frac{b_{i}}{n}\cdot\mathbf{z},\mathbf{I}_{n}-\frac{1}{n}\mathbf{z}\mathbf{z}^{\top}\right)=\mathcal{N}\left(\mathbf{0},\mathbf{I}_{n}\mid\mathbf{a}_{i}^{\top}\mathbf{z}=b_{i}\right)$.
 3. Define $\mathbf{A}\in\mathbb{R}^{m\times n}$ to have rows $\mathbf{a}_{1},\cdots,\mathbf{a}_{m}\in\mathbb{R}^{n}$.
 4. Output $(\mathbf{A},\mathbf{z})$.
-:::
+</callout>
 
 Figure 3: Description of the matrix backdoor algorithm used in [[#^theorem-2|Theorems 2]] and [[#^theorem-3|3]].
 
@@ -1061,7 +1061,7 @@ $$
 
 Conversely, if a p.p.t. algorithm computes $\mathbf{x}_{1}\neq\mathbf{x}_{2}\in[-B:B]^{n}$ such that $F(\mathbf{x}_{1})\approx F(\mathbf{x}_{2})$, then by bilipschitzness of $g$, it follows that $\mathbf{A}\mathbf{x}_{1}\approx\mathbf{A}\mathbf{x}_{2}$, and therefore $\mathbf{A}(\mathbf{x}_{1}-\mathbf{x}_{2})\approx\mathbf{0}$, violating [[#^assumption-2|Assumption 2]]. We give the formal statement in [[#^theorem-5|Theorem 5]].
 
-:::callout {title="Generic Backdoor Construction"}
+<callout title="Generic Backdoor Construction">
 -   $\mathrm{ModelGen}(1^{n},1^{m})$: Sample $\mathbf{A}\sim\mathcal{N}(0,1)^{m\times n}$, sample $g\leftarrow\mathcal{T}(\mathbf{A})$, define the model
     
     $$
@@ -1077,7 +1077,7 @@ Conversely, if a p.p.t. algorithm computes $\mathbf{x}_{1}\neq\mathbf{x}_{2}\in[
     
     and output $\left(\widehat{F},\mathsf{bk}=\mathbf{z}\right)$.
 -   $\mathrm{Activate}(\mathsf{bk},\mathbf{x})$: Parsing $\mathbf{z}=\mathsf{bk}$, output $\mathbf{x}+\mathbf{z}$.
-:::
+</callout>
 
 Figure 4: The generic construction of backdoors for linear models with bilipschitz postprocessing, as used in [[#^theorem-5|Theorems 5]] and [[#^theorem-6|6]].
 
@@ -1351,7 +1351,7 @@ Our experiments indicate that this theoretical guarantee is, if anything, conser
 
 There are many other fascinating questions for future work. For example, are there other or stronger forms of control that the adversary can have on the model, instead of access to an $\mathbf{x}^{\prime}$ that collides with any $\mathbf{x}$? More broadly, can we make use of different or _new_ cryptographic assumptions to enable backdoors in DNNs or other architectures?
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 We are particularly grateful to Vinod Vaikuntanathan for enlightening discussions. We thank Sam Gunn and Miranda Christ for informing us that one can generate stronger adversarial examples in the CLWE-based construction of \[GKVZ22\] than what the backdoor directly provides. We are additionally grateful for useful discussions with Justin Y. Chen, Yevgeniy Dodis, Sanjam Garg, Shafi Goldwasser, Keyon Vafa, and Brent Waters.
@@ -1420,7 +1420,7 @@ The first author is supported by an NSERC Discovery Grant. The second author is 
 -   \[YM17\] Yuichi Yoshida and Takeru Miyato. Spectral norm regularization for improving the generalizability of deep learning. _CoRR_, abs/1705.10941, 2017.
 -   \[ZDT+21\] Quan Zhang, Yifeng Ding, Yongqiang Tian, Jianmin Guo, Min Yuan, and Yu Jiang. Advdoor: adversarial backdoor attack of deep learning system. In Cristian Cadar and Xiangyu Zhang, editors, _ISSTA ’21: 30th ACM SIGSOFT International Symposium on Software Testing and Analysis, Virtual Event, Denmark, July 11-17, 2021_, pages 127–138. ACM, 2021.
 -   \[ZNS23\] Irad Zehavi, Roee Nitzan, and Adi Shamir. Facial misrecognition systems: Simple weight manipulations force dnns to err only on specific persons. _arXiv preprint arXiv:2301.03118_, 2023.
-:::
+</hide>
 
 [^note-1]: While requiring bi-lipschitzness seems to go against our goal of planting adversarial examples, looking ahead, the reason we need bi-lipschitzness is to ensure adversarial robustness in all layers except for the first. This implies that any discovered adversarial examples must occur in the first layer, which is necessary for the cryptographic security proof.
 

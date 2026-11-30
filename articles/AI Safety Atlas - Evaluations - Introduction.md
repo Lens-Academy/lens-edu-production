@@ -54,8 +54,8 @@ AI models are advancing so fast that our tests for their abilities become outdat
 
 This introduction gave you the general overview of many of the concepts that we will be talking about throughout this chapter. The sections will largely proceed in the order that we introduced the ideas above. We begin by exploring how benchmarks have shaped AI development.
 
-:::hide
+<hide>
 ### Acknowledgements
 
 We thank Maxime Riché, Martin, Fabien Roger, Jeanne Salle, Camille Berger and Leo Karoubi for their valuable feedback and contributions.
-:::
+</hide>

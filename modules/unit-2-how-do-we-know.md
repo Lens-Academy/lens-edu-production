@@ -170,6 +170,6 @@ Maximum 2 tutor turns. Keep an internal turn counter. Close by telling them this
 content::
 \## Additional resources for this topic
 
-::card[[../Lenses/U2 - Reference Classes And Their Denominators]]
+<card>[[../Lenses/U2 - Reference Classes And Their Denominators]]</card>
 
 > The shortest high-value thing in the unit, and step two of the decomposition loop is close to unusable without it.

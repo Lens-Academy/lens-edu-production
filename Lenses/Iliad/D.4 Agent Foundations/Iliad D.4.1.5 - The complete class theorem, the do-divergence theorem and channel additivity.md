@@ -17,10 +17,10 @@ synced_from:
 
 #### Text
 content::
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.3 (The Complete Class Theorem).** **The setup: decision-making under uncertainty.** Imagine you must choose an action, but you don't know which *environment* you are in. There are finitely many actions $$\mathcal{A}= \{a_{1}, \ldots, a_{k}\}$$ and finitely many possible environments $$\Omega = \{\omega_{1}, \ldots, \omega_{n}\}$$. If you take action $$a$$ and the true environment turns out to be $$\omega$$, you receive a reward $$u(a, \omega) \in \mathbb{R}$$.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 3.1.** You are deciding whether to carry an umbrella ($$a_{1}$$) or not ($$a_{2}$$). The environment is either "rainy" ($$\omega_{1}$$) or "sunny" ($$\omega_{2}$$). The rewards might be:
 
@@ -28,7 +28,7 @@ $$
 \begin{array}{c|cc}& \omega_1 \text{ (rain)} & \omega_2 \text{ (sun)} \\ \hline a_1 \text{ (umbrella)} & 8 & 5 \\ a_2 \text{ (no umbrella)} & 2 & 10\end{array}
 $$
 
-:::
+</callout>
 
 **Decision rules.** A *decision rule* $$\delta = (\lambda_{1}, \ldots, \lambda_{k})$$ is a (possibly randomized) strategy: you play action $$a_{j}$$ with probability $$\lambda_{j}$$, where $$\lambda_{j} \geq 0$$ and $$\sum_{j=1}^{k} \lambda_{j} = 1$$. A *pure* decision rule puts all its weight on a single action (e.g. "always carry the umbrella"). A *mixed* rule randomizes (e.g. "carry the umbrella with probability $$0.7$$").
 
@@ -68,28 +68,28 @@ A decision rule $$\delta$$ is *Bayes-optimal* under $$\pi$$ if it achieves the h
 
 **The theorem.** These two approaches to rational decision-making — admissibility ("never use a dominated strategy") and Bayesian expected utility maximization ("assign beliefs and maximize average reward") — turn out to characterize exactly the same set of decision rules:
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 3.2 (Complete Class).** Every admissible decision rule is Bayes-optimal under some prior $$\pi$$ with $$\pi_{i} > 0$$ for all $$i$$. Conversely, every Bayes-optimal rule under such a prior is admissible.
 
-:::
+</callout>
 
 In other words: the decision rules that survive the "no domination" criterion are precisely those that arise from maximizing expected utility under some set of beliefs that doesn't rule out any environment entirely. This is significant because admissibility is an extremely weak rationality requirement — it says only that you shouldn't use a strategy when a strictly better one is available — yet it already forces expected utility maximization.
 
 **(a)** Show the following two facts:
 **(i)** Any admissible decision rule $$\delta = \sum_{j} \lambda_{j}\, a_{j}$$ places zero weight on dominated pure actions: $$\lambda_{j} = 0$$ whenever $$a_{j}$$ is not Pareto-optimal. (In other words, the Pareto frontier $$\mathcal{F}$$ is contained in the convex hull of the Pareto-optimal pure actions alone.)
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 If $$\delta$$ places positive weight on a dominated pure action $$a_{j}$$, replace $$a_{j}$$ with the action that dominates it. Does the resulting rule dominate $$\delta$$?
 
-:::
+</callout>
 
 **(ii)** Every Bayes-optimal rule under a prior $$\pi$$ with $$\pi_{i} > 0$$ for all $$i$$ is admissible.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 If some $$\delta'$$ dominated $$\delta$$, compare their expected utilities. What does $$\pi_{i} > 0$$ ensure?
 
-:::
+</callout>
 
 **(b)** A *face* $$F$$ of the Pareto frontier is a maximal convex subset of $$\mathcal{F}$$ of the form
 
@@ -105,9 +105,9 @@ for some subset of Pareto-optimal pure actions $$\{a_{i_1}, \ldots, a_{i_p}\}$$.
 **(ii)** Every rule on the face $$F$$ is Bayes-optimal under $$\pi$$.
 
 Conclude the Complete Class Theorem: every admissible rule lies on some face of $$\mathcal{F}$$, and the prior $$\pi$$ constructed from that face makes it Bayes-optimal.
-::::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Higher reward is better; $$\delta'$$ *dominates* $$\delta$$ if $$r(\delta')\ge{r(\delta)}$$ coordinatewise with strict inequality in some coordinate. $${r(\delta)}$$ is linear in the mixing weights, $$R=\operatorname{conv}\{r(a_{1}),\dots,r(a_{k})\}$$, and $$\operatorname{EU}(\delta,\pi)=\pi\cdot{r(\delta)}$$.
 
@@ -155,9 +155,9 @@ Since this holds for every $$\delta'$$, each rule with $${r(\delta)}\in\mathcal{
 
 *Conclusion.* If $$\delta$$ is admissible then $${r(\delta)}\in F$$ lies on some face $$\mathcal{F}$$; the prior $$\pi$$ built from $$\mathcal{F}$$ has all $$\pi_{i}>0$$ and, by (ii), makes $$\delta$$ Bayes-optimal. Conversely, by part (ii) of Exercise 3.3(a) every Bayes-optimal rule under a strictly positive prior is admissible. The two classes coincide. $$\square$$
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.4 (The Do-Divergence Theorem).** **Motivation: optimization as steering.** A useful way to think about what it means for an agent to be *optimizing* is that it reliably steers the world into a narrow set of outcomes — outcomes that would be extremely unlikely to arise out of any random process . A thermostat keeps a room at 20 ∘ C despite varying weather; a chess player steers toward checkmate despite the opponent's moves. In each case, the actual outcome is concentrated in a small region of possibility space, whereas without the agent's intervention, outcomes would be spread broadly.
 
 This exercise makes that intuition precise in an information-theoretic setting. We will show that an agent's ability to concentrate outcomes ("steer") is bounded by the amount of information the agent extracts from its observations.
@@ -206,22 +206,22 @@ The left side measures how much the sighted demon's outcome distribution differs
 
 - **Monotonicity of KL divergence.** For any two joint distributions $$p(x,y)$$ and $$q(x,y)$$, marginalizing out $$y$$ can only decrease KL divergence: $$D_{\mathrm{KL}}(p(x) \,\|\, q(x)) \leq D_{\mathrm{KL}}(p(x,y) \,\|\, q(x,y))$$. (Intuitively: forgetting information can only make two distributions look more similar, never less.)
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Compute $$D_{\mathrm{KL}}(P[X, A, O] \,\|\, P[X, A, O \mid do(A)])$$ by expanding the log ratio using the factorizations above
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Maxwell's demon and the thermodynamics of optimization).** Maxwell's demon is a thought experiment in which a tiny intelligent being controls a door between two halves of a box of gas. By observing each molecule's position and selectively opening the door, the demon can sort all molecules to one side, creating a highly ordered (low-entropy) state from an initially disordered one. In our notation: the outcome $$X$$ is the final configuration of molecules, the observations $$O$$ are the demon's measurements of molecular positions, and the actions $$A$$ are its door openings.
 
 Under the blind baseline (opening the door at random), molecules are roughly equally likely to be on either side, so $$P[X \mid do(A)]$$ is spread broadly. If the demon perfectly sorts all $$n$$ molecules to the right, $$P[X]$$ is concentrated on a single configuration, and the KL divergence between these distributions is $$n \log 2$$ (i.e. $$n$$ bits). The theorem therefore says that perfectly sorting $$n$$ molecules requires $$\mathrm{MI}(A; O) \geq n$$ bits: the demon must gather at least $$n$$ bits of information about the molecules to reduce the gas's entropy by $$n$$ bits. This illustrates the idea that any agent that steers a system into a narrow, unlikely region of outcome space (low entropy) must pay for this steering with mutual information.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Write $$\Pr[X,A,O]=\Pr[X\mid A,O]\Pr[A\mid O]\Pr[O]$$ and the blind baseline $$\Pr[X,A,O\mid\mathrm{do}(A)]=\Pr[X\mid A,O]\Pr[A]\Pr[O]$$.
 
@@ -245,9 +245,9 @@ $$
 \begin{aligned}{D_{\mathrm{KL}}}\!\big(\Pr[X]\,\big\|\,\Pr[X\mid\mathrm{do}(A)]\big)&\le{D_{\mathrm{KL}}}\!\big(\Pr[X,A,O]\,\big\|\,\Pr[X,A,O\mid\mathrm{do}(A)]\big)\\&=\operatorname{MI}(A;O). \end{aligned}
 $$
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.5 (Channel Additivity).** Consider two independent channels $$X_{1} \to Y_{1}$$ and $$X_{2} \to Y_{2}$$ with a fixed joint channel
 
 $$
@@ -262,11 +262,11 @@ $$
 \mathrm{MI}(X;\, Y) \;=\; \mathrm{MI}(X_{1};\, Y_{1}) \;+\; \mathrm{MI}(X_{2};\, Y_{2}) \;-\; \mathrm{MI}(Y_{1};\, Y_{2}).
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Write each mutual information as a KL divergence between the joint and the product of marginals, expand the log ratios using the channel factorization, and collect terms.
 
-:::
+</callout>
 
 **(b)** Given any input distribution $$P[X_{1}, X_{2}]$$, define
 
@@ -276,22 +276,22 @@ $$
 
 i.e. the product of the marginals. Show that $$\mathrm{MI}_{Q}(X;\, Y) \geq \mathrm{MI}_{P}(X;\, Y)$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Under $$Q$$, the inputs are independent. What happens to $$\mathrm{MI}(Y_{1};\, Y_{2})$$ when $$X_{1} \perp\!\!\!\perp X_{2}$$, given the channel factorization? Use Exercise 3.5(a).
 
-:::
+</callout>
 
 **(c)** Use Exercise 3.5(b) to conclude that there always exists a throughput-maximizing input distribution under which $$X_{1} \perp\!\!\!\perp X_{2}$$.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** This result has a natural interpretation in terms of optimization and agency. Think of $$X$$ as the actions of an agent and $$Y$$ as the outcomes it cares about. The channel $$P[Y \mid X]$$ — how actions influence outcomes — is fixed by the environment and outside the agent's control; the agent only gets to choose its policy $$P[X]$$. The factorization condition on $$P[Y \mid X]$$ says that the environment is *modular*: the two groups of outcomes $$Y_{1}$$ and $$Y_{2}$$ are each influenced only by their respective actions $$X_{1}$$ and $$X_{2}$$. Our theorem says that if the environment is modular in this sense, then the agent can always find an optimal policy that is modular in a corresponding sense — specifically, the two groups of actions need not be coordinated at all and can be chosen independently.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The channel factorizes as $$P[Y\mid X]=P[Y_{1}\mid X_{1}]P[Y_{2}\mid X_{2}]$$, and $$P[Y,X]=P[Y\mid X]P[X]$$.
 
@@ -339,4 +339,4 @@ the last step using $$\operatorname{MI}_{P}(Y_{1};Y_{2})\ge0$$. $$\square$$
 
 *Solution.*  The input simplex is compact and $$\operatorname{MI}(X;Y)$$ continuous, so a maximizer $$P^{*}$$ exists. Let $$Q^{*}:=P^{*}[X_{1}]P^{*}[X_{2}]$$. By Exercise 3.5(b), $$\operatorname{MI}_{Q^*}(X;Y)\ge\operatorname{MI}_{P^*}(X;Y)=\max$$, so $$Q^{*}$$ is also a maximizer, and under $$Q^{*}$$ the inputs are independent. $$\square$$
 
-:::
+</callout>
