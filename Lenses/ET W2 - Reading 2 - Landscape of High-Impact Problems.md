@@ -13,11 +13,11 @@ In this week’s worksheet, we’ll work on ranking high-impact problems that *y
 
 This section gives you an overview of the landscape of high-impact problems. Please look through it to consider problem areas you may not have thought about yet! To begin with, here's an overview of some cause area clusters: see if there's anything you haven't considered before that you're interested in.
 
-:::callout {title="🔭 Expansion before committing at this early research stage" tone="blue"}
+<callout title="🔭 Expansion before committing at this early research stage" tone="blue">
 
 One of the most common pitfalls we see is NOT considering enough options in the first place. Oftentimes, we may quickly feel biased towards our initial ideas - a form of **confirmation bias** where you stop looking once something feels good enough. At the beginning stages of creating your research project, we strongly recommend considering more options than you may initially think first. This is because the cost of considering (and then discarding) a bad idea is low, since you're not committing any real time to it yet. But, the cost of missing a really impactful idea is high, since you’ll never spend your hundreds of hours working on it.
 
-:::
+</callout>
 
 \### Overview map of cause area clusters
 
@@ -39,7 +39,7 @@ Source: [List of pressing world problems](https://80000hours.org/problem-profile
 
 \### ✅ Action: Choose at least one on the list below to read through
 
-:::callout {title="Action: Choose at least one on the list below to read through" tone="amber"}
+<callout title="Action: Choose at least one on the list below to read through" tone="amber">
 
 As a next step, please pick at least one of the readings below to look through - to help expand your current set of potential impactful problems that you could work on. Remember that none of these lists can tell you exactly what to work on. As you read, it's just as important to notice how *you* relate to a given problem (does it energise you? How does it relate to your Ikigai?) as it is to notice how the problem scores on paper. We'll come back to that in the worksheet!
 
@@ -64,7 +64,7 @@ As a next step, please pick at least one of the readings below to look through -
 - Profile on [nuclear security by 80,000 hours](https://80000hours.org/problem-profiles/nuclear-security/)
 - [Global health and development cause area profiles by Probably Good](https://probablygood.org/cause-areas/)
 
-:::
+</callout>
 
 ---
 
@@ -80,8 +80,7 @@ By connecting ITN to your Ikigai, the intersection of what the world needs, what
 
 Having a strong personal fit (i.e. skills) and a strong sense of meaning and purpose doesn't just make the work more enjoyable, it can substantially increase your impact. When you're genuinely engaged and well-suited to your work, you're more likely to develop real expertise, notice opportunities others miss, persist through the inevitable setbacks, and sustain your impact well beyond this thesis!
 
-#### Callout: Additional resources on personal fit
-tone:: neutral
+<callout title="Additional resources on personal fit" tone="neutral">
 
 #### Text
 content::
@@ -96,7 +95,7 @@ content::
 - [Importance, Neglectedness, and Tractability Framework by Probably Good.](https://probablygood.org/core-concepts/itn-framework/)
 - [A framework for comparing global problems in terms of expected impact by 80,000 hours](https://80000hours.org/articles/problem-framework/)
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -110,10 +109,9 @@ content::
 
 👉 **Ready? Head to this week's worksheet:**
 
-::card[[../Lenses/ET W2 - Worksheet - Selecting Your High-Impact Problem|Week 2 Worksheet: Selecting Your High-Impact Problem]]
+<card>[[../Lenses/ET W2 - Worksheet - Selecting Your High-Impact Problem|Week 2 Worksheet: Selecting Your High-Impact Problem]]</card>
 
-#### Callout: ⭐ Quick check-in on this week's readings
-tone:: purple
+<callout title="⭐ Quick check-in on this week's readings" tone="purple">
 
 #### Question: Rating
 id:: 62465351-7079-4b0b-914b-59d160c88713
@@ -121,9 +119,7 @@ content:: How valuable were this week's readings for you?
 low-label:: Not valuable
 high-label:: Very valuable
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 624154bb-e1e1-48e9-bf91-4724850b58c0
@@ -131,6 +127,6 @@ content:: Anything you'd like to share about this week's readings? What landed, 
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

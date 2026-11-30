@@ -148,7 +148,7 @@ So even though we are enthusiastic about compassion as a therapy, as an educatio
 
 **Publisher's Note** Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
 
-:::hide
+<hide>
 
 ## References ^references
 
@@ -344,4 +344,4 @@ Wilson, A. C., Mackintosh, K., Power, K., & Chan, S. W. Y. (2018). Effectiveness
 
 Yadavaia, J. E., Hayes, S. C., & Vilardaga, R. (2014). Using acceptance and commitment therapy to increase self-compassion: a randomized controlled trial. *Journal of Contextual Behavioral Science*, 3, 248–257. <https://doi.org/10.1016/j.jcbs.2014.09.002>.
 
-:::
+</hide>

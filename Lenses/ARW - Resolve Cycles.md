@@ -22,23 +22,21 @@ source:: [[../articles/cfar-duncan-resolve-cycles]]
 from:: "**Epistemic status**: Anecdotally strong"
 to:: "and you’ve successfully exercised your Try Things muscles."
 
-#### Callout: Why might five minutes help? One theory (optional)
-collapse:: closed
+<callout title="Why might five minutes help? One theory (optional)" collapse="closed">
 #### Article
 from:: "## **Less, not more**"
 to:: "but they’re an excellent tool to have in the toolkit."
-#### End Callout
+</callout>
 
 #### Article
 from:: "## **The Resolve Cycle technique**"
 to:: "you’ve done real work and should pat your brain on the back)."
 
-#### Callout: A sample grimoire of prompts (optional)
-collapse:: closed
+<callout title="A sample grimoire of prompts (optional)" collapse="closed">
 #### Article
 from:: "Over time, you may find that you develop a standard set of prompts"
 to:: "Decide that I’m _just not going to fail_."
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -46,7 +44,7 @@ content::
 
 Here is your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Pick any problem you have been putting off, big or small."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Pick any problem you have been putting off, big or small.</answer>
 
 Pick one bug you have been putting off, or one you have tried to solve for a long time. Big is fine and small is fine. Have a timer ready (your phone works) and something to write on.
 

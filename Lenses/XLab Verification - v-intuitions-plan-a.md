@@ -8,6 +8,9 @@ tutor_minutes: 0
 tags: [wip]
 add_to_ai_context:
   - "[[../articles/dean-ai-2040-verification-plan]]"
+glossary_terms:
+  - "[[../glossary/H100-equivalent]]"
+  - "[[../glossary/SL5]]"
 ---
 #### Text
 content::
@@ -22,7 +25,7 @@ from:: ## Summary of the Plan
 to:: **Phase 3. Improve robustness.** Over time the US and China improve the stability and durability of the verification regime, especially through hardware security, verification robustness, and more.
 
 #### Article
-from:: :::callout {title="Concrete inference-only retrofitting proposal." tone="neutral" collapse="open"}
+from:: <callout title="Concrete inference-only retrofitting proposal." tone="neutral" collapse="open">
 to:: Removing major scale out interconnect and e.g., installing some simple sensors and other physical security mechanisms might also suffice for verifying inference-only for an initial phase of a deal (e.g., 1 year) until higher assurance measures are ready for larger amounts of compute and higher stakes workloads.
 :::
 
@@ -32,4 +35,4 @@ to:: Also by the end of 2030, the US and China have set up hardened cold storage
 
 #### Text
 content::
-Continue with [[../Lenses/XLab Verification - v-intuitions-a1|Option A: Stress-test Plan A]] or [[../Lenses/XLab Verification - v-intuitions-b1|Option B: Compare Plan A and Plan S]].
+Continue with [[../Lenses/XLab Verification - v-intuitions-a1|Option A: Stress-Test Plan A]] or [[../Lenses/XLab Verification - v-intuitions-b1|Option B: Compare Plan A and Plan S]] if you want to keep exploring Plan A.

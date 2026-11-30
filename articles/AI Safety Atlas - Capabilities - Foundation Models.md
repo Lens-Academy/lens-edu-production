@@ -31,7 +31,7 @@ We have seen a paradigm shift from narrow AI to adaptable general-purpose system
 
 **Foundation models represent a fundamental shift in how we develop AI.** Rather than building specialized models for many small specific tasks, we can now train large-scale models that serve as a "foundation" for many different applications. These models are then specialized later by a process called fine-tuning to perform specific tasks. Think of this as similar to how we can build many different types of buildings using the same base structure ([Bommasani et al., 2022](https://arxiv.org/abs/2108.07258)). We can build banks, restaurants, or housing but the underlying foundation remains largely the same. This is just a very quick intuitive definition. We will get more into the details in the next few subsections on training, properties and risks.
 
-::video[[../video_transcripts/stanford-hai-foundation-models-an-explainer-for-non-experts]]
+<clip>[[../video_transcripts/stanford-hai-foundation-models-an-explainer-for-non-experts]]</clip>
 
 {>>{"author":"Elias's AI","timestamp":1787563985459}@@Superseded note removed: an earlier comment here claimed the video had been moved into the lens as a `#### Video` segment. That change was reverted on purpose. `::video` in the article body is the intended approach, supported by a platform feature built for it.<<}
 

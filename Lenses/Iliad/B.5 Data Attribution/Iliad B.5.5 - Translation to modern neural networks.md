@@ -56,19 +56,19 @@ $$
 
 the same expression that the modern literature uses. This is effectively the counterfactual it approximates. As Bae et al. 2022 put it: *if influence functions are the answer, the question is the PBRF, not LOO retraining*. We refer to their paper for a detailed decomposition of the remaining gap between the PBRF and the original LOO counterfactual.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Connection to the SLT day).** A central obstacle to the application of influence functions to modern neural networks is *degeneracy*: the set of minimizers of an overparameterized model is singular and the Hessian has a large null space. In Section 3 we will see a degeneracy-aware alternative: Bayesian influence functions, which replace inverse-Hessian computations with covariances over a localized posterior.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Scaling and EK-FAC).** Even with the PBRF reframing, computing $$(G + \lambda I)^{-1}$$ for a billion-parameter model is not directly feasible. Grosse et al. 2023 scale influence functions to large language models by approximating $$G$$ with EK-FAC (a Kronecker-factored approximation to layerwise curvature).
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.3 (Failure of the first-order approximation in a degenerate model).** Consider the toy two-parameter model from the SLT lecture day in which $$w = (a,b)$$ enters the loss only through the product $$u = ab$$, with squared loss $$L(w,z) = \tfrac{1}{2}(z - ab)^{2}$$ on training data $$\{z_{1},\dots,z_{n}\}\subset\mathbb{R}$$.
 
 **(a)** Write down the Hessian of the training loss at any minimizer $$(a^{*},b^{*})$$ with $$a^{*} b^{*} = \bar z := \tfrac{1}{n}\sum_{i} z_{i}$$. Show that it has rank one, and identify the one-dimensional null space geometrically.
@@ -76,9 +76,9 @@ the same expression that the modern literature uses. This is effectively the cou
 **(b)** Compute the influence function $$\mathcal{I}(z_{i},\phi)$$ for the observable $$\phi(w) = ab$$, treating $$H^{-1}$$ as a Moore–Penrose pseudoinverse[^3]. How does it compare with the exact LOO change in $$\phi$$?
 
 **(c)** Repeat (b) using the damped inverse $$(H + \lambda I)^{-1}$$ for a small $$\lambda > 0$$. Discuss how the answer depends on $$\lambda$$, on the choice of minimizer $$(a^{*},b^{*})$$ along the singular set, and on $$n$$. What does this say about the proximity gap?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *(a)* The per-example loss is $$\ell_{i} = \tfrac{1}{2}(z_{i} - ab)^{2}$$. Its second derivatives are
 
@@ -150,6 +150,6 @@ $$
 
 The punchline: for this particular observable ($$\phi = ab$$, which is constant along the orbit), the pseudoinverse gives a clean, minimizer-independent answer and the damping only introduces a spurious dependence. But for an observable that *does* vary along the orbit — say $$\phi(w) = a^{2}$$ — $$\nabla\phi$$ would have a component in the null direction $$(a^{*},-b^{*})$$, the $$1/\lambda$$ term would contribute, and the IF would *diverge* as $$\lambda\to 0$$. In that case damping is not a nuisance but a necessity, and the choice of minimizer genuinely matters. This is the core tension of the proximity gap: it is a distortion for orbit-invariant queries, but a regularizer for orbit-dependent ones.
 
-:::
+</callout>
 
 [^3]: Concretely you can take the eigendecomposition of $$H$$ and only invert the non-zero eigenvalues.

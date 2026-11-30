@@ -16,16 +16,14 @@ Each experiment below comes with the instructions the Modern Stoicism team wrote
 
 The easiest way to run the whole package is to join Stoic Week itself, which is free. The 2026 edition starts on 26 October 2026 and includes the questionnaires ([Modern Stoicism courses](https://learn.modernstoicism.com/)).
 
-#### Callout: Before you start
-tone:: amber
+<callout title="Before you start" tone="amber">
 #### Article
 source:: [[../articles/modernstoicism-the-stoic-week-2014-handbook]]
 from:: The contents of this handbook are not intended as a substitute for medical advice or treatment.
 to:: in relation to the foregoing.
-#### End Callout
+</callout>
 
-#### Callout: 1. Live like a Stoic for a week
-collapse:: closed
+<callout title="1. Live like a Stoic for a week" collapse="closed">
 #### Text
 content::
 **Claim tested:** a week of Stoic practice raises well-being. **Dose:** about 15 minutes in the morning, at midday and in the evening, for seven days, though the handbook says five or ten minutes is fine. **Measure:** the two questionnaires above, before and after.
@@ -33,10 +31,9 @@ content::
 #### Article
 from:: Q: How do I know that living like a Stoic will benefit me?
 to:: If you can only spare five or ten minutes, that’s fine.
-#### End Callout
+</callout>
 
-#### Callout: 2. What is in your power?
-collapse:: closed
+<callout title="2. What is in your power?" collapse="closed">
 #### Text
 content::
 **Claim tested:** you are upset by your judgements about things you cannot control, and sorting what is up to you changes how you feel (Epictetus, *Handbook* 1 and 5, which you read in module 2). **Dose:** a few minutes on one upsetting situation, then the question "What aspects of this situation are up to me?" through the day. **Measure:** note how strong the feeling is (0 to 100) before and after you answer the questions.
@@ -44,10 +41,9 @@ content::
 #### Article
 from:: Today’s Lunchtime Exercise: What is in our Power?
 to:: implications for your attitude toward events.
-#### End Callout
+</callout>
 
-#### Callout: 3. Morning preparation and evening review
-collapse:: closed
+<callout title="3. Morning preparation and evening review" collapse="closed">
 #### Text
 content::
 **Claim tested:** a daily cycle of planning and review makes you act more in line with your values and react less to events. **Dose:** 5 to 10 minutes each morning and evening for at least a week. **Measure:** in the evening, rate how far your actions matched your values (0 to 100), as the handbook's self-monitoring record suggests, and track the questionnaires.
@@ -64,10 +60,9 @@ The evening review comes from Seneca, who describes doing it himself in *On Ange
 source:: [[../articles/seneca-of-angerbook-iii-wikisource-the-free-online-library]]
 from:: The spirit ought to be brought up for examination daily.
 to:: whether the person to whom you speak can bear to be told the truth."
-#### End Callout
+</callout>
 
-#### Callout: 4. Premeditation of adversity
-collapse:: closed
+<callout title="4. Premeditation of adversity" collapse="closed">
 #### Text
 content::
 **Premeditation of adversity** (Latin *premeditatio malorum*) means imagining a misfortune in advance. **Claim tested:** picturing a feared event calmly and for long enough reduces the distress it causes. **Dose:** 20 to 30 minutes a day, starting with small things. **Measure:** the handbook's record: how strong the feeling is at the start and at the end (0 to 100%), and for how many minutes you stayed with it.
@@ -76,10 +71,9 @@ content::
 source:: [[../articles/modernstoicism-the-stoic-week-2014-handbook]]
 from:: Today’s Lunchtime Exercise: Preparation for Adversity
 to:: down what you can learn from this experience.
-#### End Callout
+</callout>
 
-#### Callout: 5. The view from above
-collapse:: closed
+<callout title="5. The view from above" collapse="closed">
 #### Text
 content::
 **Claim tested:** picturing your life from far above, within the whole of space and time, makes everyday troubles matter less to you. **Dose:** once a day, for example at midday, using the handbook's text or its audio recording. **Measure:** in the evening, note whether the day's irritations felt smaller, and rate the strongest one (0 to 100).
@@ -96,10 +90,9 @@ Marcus Aurelius returns to this image several times in the *Meditations*. Here i
 source:: [[../articles/aurelius-the-meditations-book-nine]]
 from:: Look down from above on the countless herds of men
 to:: and that neither a posthumous name is of any value, nor reputation, nor anything else.
-#### End Callout
+</callout>
 
-#### Callout: 6. Voluntary discomfort
-collapse:: closed
+<callout title="6. Voluntary discomfort" collapse="closed">
 #### Text
 content::
 **Claim tested:** losing comforts is less bad than you fear, and practising it makes you less dependent on them. **Dose:** the handbook's small version is to give up something like coffee or snacks for the rest of the week. Seneca's version is three or four days at a time of the cheapest food and rough clothes. **Measure:** before you start, rate how bad you expect it to be (0 to 100). Afterwards, rate how bad it was.
@@ -117,7 +110,7 @@ Seneca, writing to his friend Lucilius:
 source:: [[../articles/seneca-moral-letters-to-luciliusletter-18]]
 from:: I am so firmly determined, however, to test the constancy of your mind
 to:: We shall be rich with all the more comfort, if we once learn how far poverty is from being a burden.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 911434fd-7899-4d76-a33b-887f6f691c16

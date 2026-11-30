@@ -12,7 +12,7 @@ tags: [work-in-progress]
 content::
 At the end of last week's module you planned one experiment with an inner work technique. Here it is:
 
-::answer{id="973e1c14-bff3-4905-97fa-43380a7a3633" fallback="No plan from last week's module yet. That's fine: below, write about anything you tried since then to work on a bug."}
+<answer id="973e1c14-bff3-4905-97fa-43380a7a3633">No plan from last week's module yet. That's fine: below, write about anything you tried since then to work on a bug.</answer>
 
 The test is the same as every week: did it change anything on a real problem of yours? An experiment that never happened counts as data too. Last week's techniques work with feelings and inner conflicts, so you can describe what you did and what changed without saying what came up.
 
@@ -51,7 +51,7 @@ content::
 
 Your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Go back to the bugs list page in the opening module and write one: the last page of this module looks back at it."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Go back to the bugs list page in the opening module and write one: the last page of this module looks back at it.</answer>
 
 Bring it up to date. Cross off what is solved or no longer matters. Add bugs you noticed this week, including whatever got in the way of your experiment. Rewrite vague ones as something that actually happens. The last page of this module looks back at the whole list, so this is the version you will review.
 

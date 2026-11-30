@@ -165,7 +165,7 @@ One obvious strategy to adopt in defence of morality is to claim that a person�
 
 His primary argument is the notorious and perfectionist ‘function argument’, according to which the good for some being is to be identified through attention to its ‘function’ or characteristic activity. The characteristic activity of human beings is to exercise reason, and the good will lie in exercising reason well—that is, in accordance with the virtues. This argument, which is stated by Aristotle very briefly and relies on assumptions from elsewhere in his philosophy and indeed that of Plato, appears to conflate the two ideas of what is good for a person, and what is morally good. I may agree that a ‘good’ example of humanity will be virtuous, but deny that this person is doing what is best for them. Rather, I may insist, reason requires one to advance one’s own good, and this good consists in, for example, pleasure, power, or honour. But much of Aristotle’s _Nicomachean Ethics_ is taken up with portraits of the life of the virtuous and the vicious, which supply independent support for the claim that well-being is constituted by virtue. In particular, it is worth noting the emphasis placed by Aristotle on the value to a person of ‘nobility’ (_to kalon_), a quasi-aesthetic value which those sensitive to such qualities might not implausibly see as a constituent of well-being of more worth than any other. In this respect, the good of virtue is, in the Kantian sense, ‘unconditional’. Yet, for Aristotle, virtue or the ‘good will’ is not only morally good, but good for the individual.
 
-:::hide
+<hide>
 ## Bibliography ^bibliography
 
 Fletcher 2016 and Lin 2022a and 2022b are excellent introductions to the philosophy of well-being; for a very clear overview, see Hooker 2015. Some significant recent works are Griffin 1986 and Finnis 2011, which present different objective lists; Goldman 2018, which develops a view of well-being as consisting in the fulfilment of rational desire; Sobel 2016, which defends a broadly subjective view of well-being; Feldman 2004 and Crisp 2006, which defend hedonism; Sumner 1996, which rejects many current options and advocates a theory of well-being based on the idea of ‘life-satisfaction’; Kraut 2007, which develops a broadly Aristotelian account; and Haybron 2008, Tiberius 2008, and Alexandrova 2017 which address issues that arise in contemporary psychological research on happiness. A collection of extremely useful essays is Fletcher 2016b. See also Nussbaum and Sen 1993.
@@ -272,4 +272,4 @@ Fletcher 2016 and Lin 2022a and 2022b are excellent introductions to the philoso
 [https://www.utilitarianism.net/theories-of-wellbeing](https://www.utilitarianism.net/theories-of-wellbeing)
 
 \[Please contact the author with suggestions.\]
-:::
+</hide>

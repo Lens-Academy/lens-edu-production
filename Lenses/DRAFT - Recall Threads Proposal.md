@@ -144,19 +144,19 @@ Recording these so the same ground does not get re-argued.
 content::
 \## Two worked examples
 
-::card[[DRAFT - Ch4 with Connection]]
+<card>[[DRAFT - Ch4 with Connection]]</card>
 
 > The smallest version. One retrieval beat inserted into an existing five-beat reading lens, everything else untouched, so the diff is the proposal.
 
 ---
 
-::card[[../Lenses/DRAFT - Ch9 Cosmic Stakes (from film lens)]]
+<card>[[../Lenses/DRAFT - Ch9 Cosmic Stakes (from film lens)]]</card>
 
 > The other kind. A new lens for material the film leaves out, built as a pair with the film lens. Takes a prediction before the reading and returns the learner to it afterwards, so the chapter meets a committed prior instead of a blank page.
 
 ---
 
-::card[[../Learning Outcomes/DRAFT - Cosmic stakes]]
+<card>[[../Learning Outcomes/DRAFT - Cosmic stakes]]</card>
 
 > The outcome those two lenses teach toward. Its test question is written to pass B1, which none of the course's existing questions currently do.
 

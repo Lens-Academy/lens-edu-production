@@ -23,8 +23,7 @@ By the end of the program, participants should be able to:
 - Ideally, engage relevant real-world stakeholders in their research, helping move their work out of abstraction.
 - Use their thesis as a stepping stone toward a high-impact career path.
 
-#### Callout: 💛 Support
-tone:: amber
+<callout title="💛 Support" tone="amber">
 
 #### Text
 content::
@@ -37,7 +36,7 @@ We’re committed to making sure you feel supported, confident, and connected th
 
 You can always reach out to Alex (alex@effectivethesis.org)
 
-#### End Callout
+</callout>
 
 #### Text
 content::

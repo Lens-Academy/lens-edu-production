@@ -575,7 +575,7 @@ We are extremely grateful to our professional and public stakeholder groups for 
 
 **Writing – review & editing:** Julieta Galante, Claire Friedrich, Anna F Dawson, Marta Modrego-Alarcón, Pia Gebbing, Irene Delgado-Suárez, Radhika Gupta, Lydia Dean, Tim Dalgleish, Ian R White, Peter B Jones.
 
-:::hide
+<hide>
 ## References ^references
 
 1. Vos T, Barber RM, Bell B, Bertozzi-Villa A, Biryukov S, Bolliger I, et al. Global, regional, and national incidence, prevalence, and years lived with disability for 301 acute and chronic diseases and injuries in 188 countries, 1990–2013: a systematic analysis for the Global Burden of Disease Study 2013. *Lancet*. 2015; 386 (9995):743–800. [https://doi.org/10.1016/S0140-6736\(15\)60692-4](https://doi.org/10.1016/S0140-6736(15)60692-4) PMID: 26063472
@@ -901,4 +901,4 @@ We are extremely grateful to our professional and public stakeholder groups for 
 - 302. Perez S. Meditation and mindfulness apps continue their surge amid pandemic: Tech Crunch; 2020 [09–11–2020]. Available from: <https://techcrunch.com/2020/05/28/meditation-and-mindfulness-apps-continue-their-surge-amid-pandemic/>.
 - 303. Campion J. Public mental health commissioning guidance: Embedding mental health in local public health work. *Perspect Public Health*. 2013; 133:87–9. <https://doi.org/10.1177/1757913913476631> PMID: 23467527
 
-:::
+</hide>

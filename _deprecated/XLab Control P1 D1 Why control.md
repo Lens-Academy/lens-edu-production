@@ -61,7 +61,7 @@ feedback-instructions:: This is an ungraded, optional pre-course reflection. Ack
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, and Buck Shlegeris. "The case for ensuring that powerful AIs are controlled." *Redwood Research blog*, 24 Jan. 2024. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/the-case-for-ensuring-that-powerful)
 *The source of the control-versus-alignment framing and of the argument that control is easier to evaluate. It is the next lesson in this module.*
 
@@ -73,7 +73,7 @@ Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control:
 
 XLab. "AI Control." *Tracks*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control)
 *The curriculum this course adapts. XLab's track has no welcome lesson of its own; this page is ours.*
-:::
+</callout>
 
 
 

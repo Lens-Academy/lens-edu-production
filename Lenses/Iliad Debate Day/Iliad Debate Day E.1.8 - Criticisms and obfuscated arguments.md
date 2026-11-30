@@ -24,7 +24,7 @@ A series of criticisms and caveats have been leveled at the whole idea of AI saf
 
 One problem that arises when the provers Alice and Bob are restricted in their computational power is *Obfuscated Arguments*.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 17.1 (Obfuscation in naive recursive debate).** An argument is *obfuscated* if a dishonest debater can decompose a top-level claim into subclaims $$q_{1},\dots,q_{m}$$ with claimed answers $$a_{1},\dots,a_{m}$$ such that:
 
@@ -32,9 +32,9 @@ One problem that arises when the provers Alice and Bob are restricted in their c
 2. only a small number of the claimed answers $$a_{i}$$ are false (in the paper's idealized model, exactly one),
 3. but it is computationally intractable for the debaters to determine which subclaim is false.
 
-:::
+</callout>
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 17.2 (Prime-checking as obfuscation).** Suppose Alice claims that a number $$n$$ is prime, while it is in fact composite. This is easy to disprove through primality testing. But Alice partitions the interval of possible divisors
 
@@ -68,4 +68,4 @@ $$
 
 So Alice's overall argument is false, but the error is localized to a single interval. If there are many such intervals and locating the bad one is computationally difficult, then Alice's argument is an example of an obfuscated argument.
 
-:::
+</callout>

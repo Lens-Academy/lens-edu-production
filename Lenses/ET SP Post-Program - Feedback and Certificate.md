@@ -19,8 +19,7 @@ This program is shaped by the people who go through it. Your honest reflections,
 
 It takes around 10-15 minutes, and there are no right or wrong answers. We read every response!
 
-#### Callout: Post-Program Feedback Form
-tone:: amber
+<callout title="Post-Program Feedback Form" tone="amber">
 
 #### Text
 content::
@@ -34,7 +33,7 @@ If the form doesn't load for you, you can [open it in a new tab](https://airtabl
 source:: [[../articles/airtable-offboarding-form-self-directed]]
 inline:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::

@@ -29,19 +29,19 @@ Reinforcement learning teaches AI agents through trial and error to maximize a r
 
 ---
 
-:::callout {title="Warning" tone="amber"}
+<callout title="Warning" tone="amber">
 This is meant as a recap. If you are already familiar with the basics you can skip directly to the next section.
-:::
+</callout>
 
 The section provides a succinct reminder of several concepts in reinforcement learning (RL). It also disambiguates various often conflated terms such as rewards, values and utilities. The section ends with a discussion around distinguishing the concept of objectives that a reinforcement learning system might pursue from what it is being rewarded for. 
 
 ## Primer
 
-:::callout {title="Definition: Reinforcement Learning (RL)" tone="blue"}
+<callout title="Definition: Reinforcement Learning (RL)" tone="blue">
 Reinforcement Learning (RL) focuses on developing agents that can learn from interactive experiences. RL is based on the concept of an agent learning through interaction with an environment and altering its behavior based on the feedback it receives through rewards after each action.
-:::
+</callout>
 
-::video[[../video_transcripts/openai-learning-dexterity]]
+<clip>[[../video_transcripts/openai-learning-dexterity]]</clip>
 
 *Video 6.1: Optional video showcasing robotic hand trained using reinforcement learning.*
 
@@ -57,7 +57,7 @@ RL is different from supervised learning as it begins with a high-level descript
 
 ## Core Loop
 
-The overall functioning of RL is relatively straightforward. The two main components are the agent itself, and the environment within which the agent lives and operates. At each time step :
+The overall functioning of RL is relatively straightforward. The two main components are the agent itself, and the environment within which the agent lives and operates. At each time step $t$:
 
 1. The agent then takes some action $a_t$
 2. The environment state $s_t$ changes depending upon the action $a_t$.
@@ -75,9 +75,9 @@ This loop continues until a terminal condition is reached or can run indefinitel
 
 ## Policies 
 
-:::callout {title="Definition: Reinforcement Learning Policy" tone="blue"}
+<callout title="Definition: Reinforcement Learning Policy" tone="blue">
 A policy helps the agent determine what action to take once it has received an observation. It is a function mapping from states to actions specifying what action to take in each state. Policies can be both deterministic or stochastic.
-:::
+</callout>
 
 The goal of RL is to learn a policy (often denoted by $\pi$) that recommends the best action to take at any given moment in order to maximize total cumulative reward over time. The policy defines the mapping from states to actions and guides the agent's decision-making process.
 
@@ -99,19 +99,19 @@ In order to determine whether an action is better than another, the actions (or 
 
 ## Reward
 
-:::callout {title="Definition: Reward" tone="blue"}
+<callout title="Definition: Reward" tone="blue">
 Reward refers to any signal or feedback mechanism used to guide the learning process and optimize the behavior of the model.
-:::
+</callout>
 
 The reward signal from the environment is a number that tells the agent how good or bad the current world state is. It is a way to provide an evaluation or measure of performance for the model's outputs or actions. The reward can be defined based on a specific task or objective, such as maximizing a score in a game or achieving a desired outcome in a real-world scenario. The training process for RL involves optimizing the model's parameters to maximize the expected reward. The model learns to generate actions or outputs that are more likely to receive higher rewards, leading to improved performance over time. Where does the reward come from? It is generated through a reward function.
 
-:::callout {title="Definition: Reward function" tone="blue"}
+<callout title="Definition: Reward function" tone="blue">
 A reward function defines the goal or objective in a reinforcement learning problem. It maps perceived states or state-action pairs of the environment to a single number.
 
 $$
 R: (S \times A) \to \mathbb{R}; \quad r_t = R(s_t, a_t)
 $$
-:::
+</callout>
 
 The reward function provides immediate feedback to the agent, indicating the goodness or badness of a particular state or action. It is a mathematical function that maps the state-action pairs of an agent's environment to a scalar value, representing the desirability of being in that state and taking that action. It provides a measure of immediate feedback to the agent, indicating how well it is performing at each step.
 
@@ -119,7 +119,7 @@ The reward function provides immediate feedback to the agent, indicating the goo
 
 The reward indicates the immediate desirability of states or actions, while a value function represents the long-term desirability of states, taking into account future rewards and states. The value is the expected return if you start in a state or state-action pair, and then act according to a particular policy forever after. 
 
-There are many different ways of choosing value functions. They can also be discounted over time, i.e. future rewards are worth less by some factor .
+There are many different ways of choosing value functions. They can also be discounted over time, i.e. future rewards are worth less by some factor $\gamma$.
 
 Following is one simple formulation is the discounted sum of future rewards given some policy. The cumulative discounted rewards are given by:
 

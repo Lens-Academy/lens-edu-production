@@ -32,7 +32,7 @@ Prover-Estimator debate does not fully resolve obfuscated arguments in its curre
 
 Schematic explaining the PE debate.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 18.1 (Prover-estimator debate).** Fix:
 
@@ -106,4 +106,4 @@ $$
 (q_{t+1}, a_{t+1}, p_{t+1}) := (q_{t,i^\star}, a_{t,i^\star}, p_{t,i^\star}).
 $$
 
-:::
+</callout>

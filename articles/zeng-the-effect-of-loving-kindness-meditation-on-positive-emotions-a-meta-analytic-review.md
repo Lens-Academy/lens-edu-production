@@ -252,7 +252,7 @@ XZ, TO, and FL designed the study. XZ and CC reviewed articles, XZ, CC, and RW a
 
 The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 TO is now an Emeritus Professor of UQ and also a visiting Professor of James Cook University, Singapore and Nanjing University, PR China. We thank Prof. Patrick Leung and Prof. Winnie Mak for their valuable comments on the original manuscript.
@@ -317,4 +317,4 @@ The Supplementary Material for this article can be found online at: [http://jour
 - Wheeler, Lenick (2014). Brief compassion meditation and recall of positive-emotion words. _J. Artic. Support Null Hypothesis_ 11 12–20. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=J.%20Artic.%20Support%20Null%20Hypothesis&title=Brief%20compassion%20meditation%20and%20recall%20of%20positive-emotion%20words.&volume=11&publication_year=2014&pages=12-20&) \]
 - Zeng, Liu, Liu (2013). The application of loving-kindness meditation from psychological perspective. _Adv. Psychol. Sci._ 21 1466–1472. doi: 10.3724/SP.J.1042.2013.01466 \[[DOI](https://doi.org/10.3724/SP.J.1042.2013.01466)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Adv.%20Psychol.%20Sci.&title=The%20application%20of%20loving-kindness%20meditation%20from%20psychological%20perspective.&volume=21&publication_year=2013&pages=1466-1472&doi=10.3724/SP.J.1042.2013.01466&) \]
 
-:::
+</hide>

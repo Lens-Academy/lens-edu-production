@@ -35,15 +35,15 @@ A treaty-grade accounting rule must define:
 
 Existing performance counters and management telemetry can measure useful quantities, but ordinary counters are not automatically suitable for adversarial verification. Hardware-mechanism surveys note that some existing counters can be reset or controlled by users. A stronger design needs a protected measurement path, secure state, authenticated reporting, freshness, and aggregation rules that the operator cannot silently rewrite.
 
-:::callout {title="Source" tone="neutral" collapse="closed"}
+<callout title="Source" tone="neutral" collapse="closed">
 O’Gara et al., *Hardware-Enabled Mechanisms for Verifying Responsible AI Development*, [arXiv 2505.03742](https://arxiv.org/abs/2505.03742), 2025; the sections on compute accounting, workload classification, cluster configuration, location verification, and offline licensing.
-:::
+</callout>
 
 Even perfect accounting verifies the threshold, not the policy goal. Algorithmic, architectural, and data improvements can produce more capability at the same counted compute. A fixed threshold therefore needs rules that would trigger a revision.
 
-:::callout {title="Question to keep visible" tone="blue"}
+<callout title="Question to keep visible" tone="blue">
 What quantity did the meter record, and how closely does that quantity match the legal rule?
-:::
+</callout>
 
 Read the proposal for verifiable training and inference and its open research questions.
 
@@ -65,9 +65,9 @@ A compute counter cannot determine whether the operations were training, inferen
 
 A June 2026 preprint by Rahman and Tajdari tested whether temporal GPU telemetry could detect hidden machine-learning training. Across its full corpus, the study reported 98.2 percent binary classification accuracy over nine NVIDIA GPU models and twenty evasion families. The result is important evidence that training leaves detectable temporal patterns under tested conditions.
 
-:::callout {title="Source" tone="neutral" collapse="closed"}
+<callout title="Source" tone="neutral" collapse="closed">
 Robi Rahman and Sabiha Tajdari, *Detecting Hidden ML Training With Zero-Overhead Telemetry*, [arXiv 2606.19262](https://arxiv.org/abs/2606.19262), June 2026. A preprint, to be presented as a component demonstration.
-:::
+</callout>
 
 Read what the study measured, what it found, and what the authors say it does and does not establish.
 
@@ -121,7 +121,7 @@ feedback-instructions:: The learner has just read about the telemetry study and 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 O'Gara, Aidan, Gabriel Kulp, Will Hodgkins, et al. "Hardware-Enabled Mechanisms for Verifying Responsible AI Development." *arXiv*, Apr. 2025. [arxiv.org](https://arxiv.org/abs/2505.03742)
 *A study of hardware-enabled mechanisms for verifiable reporting of AI training activity: compute usage, cluster configuration, and workload claims.*
 
@@ -130,4 +130,4 @@ Rahman, Robi, and Sabiha Tajdari. "Detecting Hidden ML Training With Zero-Overhe
 
 XLab. "2.1.4 Measuring and Classifying Use." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/hardware-measuring-use)
 *The source lesson this page adapts.*
-:::
+</callout>

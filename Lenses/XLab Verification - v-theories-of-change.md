@@ -1,17 +1,17 @@
 ---
 id: 'b9bf7a86-0221-4b6e-8980-29e23fa7f435'
 title: "We Need More Theories of Change"
-tldr: "Congress cancelled an $11B collider because nobody could articulate why it mattered. A theory of change is the chain of if-then claims from what you do to what changes in the world. If you cannot state it, then neither can the people deciding whether to fund or act on your work."
-summary_for_tutor: "Imported from XLab's canonical Verification curriculum. Preserve source framing. The optional exercise is an interactive widget: the learner names a real AI safety organization, fills its eight-box theory-of-change chain (inputs, outputs, outcomes, assumptions, external factors) and presses Get feedback, which submits the chain and requests written feedback from you; check outputs vs outcomes and if-then links."
+tldr: "Congress canceled an $11B collider because nobody could articulate why it mattered. A theory of change is the chain of if-then claims from what you do to what changes in the world. If you cannot state it, then neither can the people deciding whether to fund or act on your work."
+summary_for_tutor: "Adapted from the source lesson. Preserve its framing. The exercise is an interactive widget: the learner names a real AI safety organization, fills its eight-box theory-of-change chain (inputs, outputs, outcomes, assumptions, external factors) and presses Get feedback, which submits the chain and requests written feedback from you; check outputs vs outcomes and if-then links."
 tags: [wip]
-reading_minutes: 7
+reading_minutes: 20
 tutor_minutes: 4
 ---
 #### Text
 content::
-:::callout {title="By the end of this module, you will be able to:" tone="blue"}
-Judge whether a stated theory of change is good and workable: where its outputs are mislabelled as outcomes, where a link is not an if-then claim, and which unstated assumptions the chain depends on.
-:::
+<callout title="By the end of this module, you will be able to:" tone="blue">
+Judge whether a stated theory of change is good and workable: where its outputs are mislabeled as outcomes, where a link is not an if-then claim, and which unstated assumptions the chain depends on.
+</callout>
 
 \## Why are theories of change important?
 
@@ -53,11 +53,11 @@ So, what does a good AI safety theory of change actually look like? This table m
 
 A useful strategy is backchaining: start by specifying the long-term goal, then work backwards. What has to change for this outcome to be possible? How does your project contribute to creating those conditions? Each link in the chain should be an if-then claim. If we publish this benchmark, then labs will adopt it. If labs adopt it, then training procedures will incorporate the findings. If training procedures change, then deployed models will be safer, and “safer” here has to mean something specific: reward hacking rates, deception probes, behavior under distribution shift.
 
-:::callout {title="Strategy: LLM Clarity Check" tone="blue"}
-A simple test to check if you are clear enough is to try explaining the project to an LLM. If, after your pitch, it still makes basic assumptions about what you are doing or why it matters wrong, your explanation is probably too fuzzy. And if the model is confused, people will likely be confused too.
-:::
+<callout title="Strategy: LLM Clarity Check" tone="blue">
+A simple test to check if you are clear enough is to try explaining the project to an LLM. If, after your pitch, it still gets basic assumptions about what you are doing or why it matters wrong, your explanation is probably too fuzzy. And if the model is confused, people will likely be confused too.
+</callout>
 
-:::callout {title="Strong Theories of Change" tone="neutral" collapse="closed"}
+<callout title="Strong Theories of Change" tone="neutral" collapse="closed">
 - [Apollo Research theory of change for AI auditing](https://www.apolloresearch.ai/blog/theories-of-change-for-ai-auditing/) is a good example of what this looks like in practice. It names specific causal mechanisms, states explicit assumptions, and acknowledges failure modes.
 - Another good example is the [Center on Long Term Risk Measurement Research Agenda](https://longtermrisk.org/measurement-research-agenda/#3_Theory_of_change), which runs two parallel theories of change: a product model (the work produces useful operationalizations and measurement methods) and a field-building model (the work develops skills and positions the team to take advantage of future opportunities).
 - Conceptual AI Safety research may seem difficult to write a cohesive and tractable theory of change about, but it’s possible! See [this example by John Wentworth](https://www.lesswrong.com/posts/vh5ZjdmJYJgnbpq8C/the-plan-2025-update).
@@ -65,17 +65,18 @@ A simple test to check if you are clear enough is to try explaining the project 
 
 ![Slow Food USA's one-page theory of change: assumptions and purpose at the top feed a mission, three pillars, and a tree whose canopy holds the future and vision, with values at the roots and roles and strategies beneath.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/xlab-v-theories-of-change-slow-food.png)
 
-Image: [Our Theory of Change](https://slowfoodusa.org/theory-of-change/), Slow Food USA.{>>{"author":"Elias's AI","timestamp":1788009459586}@@Proposed: the image hotlinks XLab's asset server; link the original page instead. Alternative: copy the image into Lens.<<}
-:::
+Image: [Our Theory of Change](https://slowfoodusa.org/theory-of-change/), Slow Food USA.
+</callout>
 
 A common failure mode is conflating **outputs** with **outcomes**. Outputs are tangible products you produced: a paper, a benchmark, an eval, a workshop, a policy memo. They are easy to qualify and quantify. Outcomes are what changed because of those outputs: a lab altered a training procedure, a policymaker incorporated a threat model into a draft bill, a researcher updated their estimates. It’s more difficult but much more important to recognize and attribute outcomes. A project can generate impressive outputs, such as a well-cited paper, a popular benchmark, or a successful conference, without any clarity as to how it actually creates change in the world.
 
-:::callout {title="Optional: Theory of Change for Your Favorite AI Safety Organization" tone="neutral"}
+<callout title="Theory of Change for Your Favorite AI Safety Organization" tone="neutral">
 Now that you’ve seen some exemplary examples of robust theories of change, try building your own! Pick your favorite AI safety organization and fill out the table below based on publicly available information, reports, and testimonials.
-:::
+</callout>
 
 #### Widget
 source:: [[../widgets/theories-of-change]]
+required:: true
 
 #### Text
 content::
@@ -83,7 +84,7 @@ Theories of change are probabilistic, not deterministic: they depend on assumpti
 
 In sum: when someone asks you how your work changes the world, in a field that supposedly works towards saving it, you should have a ready, clear answer for them.
 
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 LiquiSearch. "Superconducting Super Collider: Cancellation." [liquisearch.com](https://www.liquisearch.com/superconducting_super_collider/cancellation)
 *A reference page on the SSC's 1993 cancellation, mirroring the Wikipedia article's Cancellation section under Creative Commons.*
 
@@ -104,4 +105,4 @@ Slow Food USA. "Our Theory of Change." [slowfoodusa.org](https://slowfoodusa.org
 
 XLab. "0.1.2 We Need More Theories of Change." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/theories-of-change)
 *The source lesson this page adapts.*
-:::{>>{"author":"Elias's AI","timestamp":1788009456054}@@Proposed: drop per-lesson XLab source footer.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788009456054}@@Proposed: drop per-lesson XLab source footer.<<}

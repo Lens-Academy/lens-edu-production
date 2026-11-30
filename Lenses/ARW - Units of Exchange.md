@@ -52,7 +52,7 @@ content::
 
 Your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You haven't written a bugs list yet. Pick any part of your life where you always feel short of time, money, energy or attention."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You haven't written a bugs list yet. Pick any part of your life where you always feel short of time, money, energy or attention.</answer>
 
 Pick one bug where you keep **running short of something**: time, money, sleep, focus, energy, or time with people. Or pick a trade you make every day without thinking about it, like a commute, a recurring meeting, or how you read. The tutor will help you list what it costs and earns, look for a rate that doesn't match your other choices, and find one change that leaves you better off overall.
 

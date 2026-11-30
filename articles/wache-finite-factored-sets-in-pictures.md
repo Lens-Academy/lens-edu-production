@@ -67,7 +67,7 @@ Consider these two partitions X and Y on the set S. What would it look like to 
 
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/PfcQguFpT8CDHcozj/uma0xebxvbcm9tau7wv8)
 
-:::callout {title="Spoiler" collapse="closed"}
+<callout title="Spoiler" collapse="closed">
 
   
   
@@ -81,7 +81,7 @@ It could look something like this:
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/PfcQguFpT8CDHcozj/gox2hbxpscng0vshbpzs)
 
 Here $X$ = shape = $\{x_1, x_2, x_3\}$ = {star, circle, square}, and $Y$ = color =$\{y_1, y_2\}$ = {green, orange}.
-:::
+</callout>
 
 I hope you can see how partitions and properties are basically the same thing. In the rest of this post, I will use “partitions” and “properties” interchangeably. Sometimes I will use the ring-style visualization of partitions, and sometimes the property style, depending on what I find more intuitive in any given example. 
 
@@ -130,7 +130,7 @@ What about this? Is B = {X, Y} a factorization here? (take a moment to think for
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/PfcQguFpT8CDHcozj/uma0xebxvbcm9tau7wv8)
 
   
-:::callout {title="Spoiler" collapse="closed"}
+<callout title="Spoiler" collapse="closed">
   
   
   
@@ -147,14 +147,14 @@ Why not? Let’s look at it in terms of properties again:
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/PfcQguFpT8CDHcozj/hyaidr4jbyugzhmd2bjy)
 
 We can see that there is not a unique element for every combination of properties. For example, there is no orange star, and also no orange circle (i.e. $x_1 \cap y_2$ and $x_2\cap y_2$ are empty).
-:::
+</callout>
  
 
 What about this one? Is B = {V} a factorization?
 
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/PfcQguFpT8CDHcozj/mlfgyofxeeayhhrw7php)
 
-:::callout {title="Spoiler" collapse="closed"}
+<callout title="Spoiler" collapse="closed">
   
   
  
@@ -168,7 +168,7 @@ What about this one? Is B = {V} a factorization?
  
 
 … yes it is. This one is called _trivial factorization_. Each set can be factorized as $B = \{b_1\}$ with $b_1$ being the maximally separating partition.
-:::
+</callout>
 
 If you play around a bit with sets of different sizes, you will see that the possible set factorizations correspond to the integer factorizations of the set’s size [^note-factorization-count]:  
  
@@ -223,7 +223,7 @@ The history $h^F(A)$ of a property A is the set of properties we need in order
 
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/PfcQguFpT8CDHcozj/o1zqknmlffkv7qilla8o)
 
-:::callout {title="Spoiler" collapse="closed"}
+<callout title="Spoiler" collapse="closed">
   
   
   
@@ -242,7 +242,7 @@ $h^F(A)$ = {color}
 
 You only need to know the color in order to tell if an element is in $a_1$ or in $a_2$.
 
-:::
+</callout>
 
 Notice that in this case, A = color. So $h^F(A)$ = {color} is the same as $h^F$(color) = {color}. Which is basically just saying that you just need to know the color in order to find out the color. In general, for every factor b in our factorization, it holds that $h^F(b) = \{b\}.$
 
@@ -250,7 +250,7 @@ Another exercise: What if A is the trivial partition? What is $h^F(A)$ here?
 
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/PfcQguFpT8CDHcozj/bkapa0hennwwubmxb3m4)
 
-:::callout {title="Spoiler" collapse="closed"}
+<callout title="Spoiler" collapse="closed">
   
   
   
@@ -266,7 +266,7 @@ Another exercise: What if A is the trivial partition? What is $h^F(A)$ here?
   
 Here, the history is empty! ($h^F(A) = \emptyset$) We don’t need to know any properties, because we _already_ _know_ that every $s$ is in $a_1$.
 
-:::
+</callout>
 
 ### Orthogonality ^orthogonality
 
@@ -280,7 +280,7 @@ Are A and B orthogonal here? 
 
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/PfcQguFpT8CDHcozj/pdb3r6pmutdyjq81s4pc)
 
-:::callout {title="Spoiler" collapse="closed"}
+<callout title="Spoiler" collapse="closed">
   
   
   
@@ -295,7 +295,7 @@ Are A and B orthogonal here? 
  
 
 No. The history of A is $h^F(A)$ = {color, shape}. The history of B is $h^F(B)$ = {color, fill}, so the histories overlap.
-:::
+</callout>
 
 In the Pearl-paradigm we know that two variables X and Y have no common ancestors if and only if they are independent. Analogously, Scott Garrabrant proved that when we use a factored set to model causal structure (I’ll explain how to do that in section 3), then two variables are **orthogonal if and only if they are independent**. [^note-orthogonality-independence]
 
@@ -326,7 +326,7 @@ Is A or B weakly or strictly before the other here? (i.e. is one of the historie
 
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/PfcQguFpT8CDHcozj/vtq7rexzxtc5hpingujf)
 
-:::callout {title="Spoiler" collapse="closed"}
+<callout title="Spoiler" collapse="closed">
  
 
   
@@ -345,7 +345,7 @@ Is A or B weakly or strictly before the other here? (i.e. is one of the historie
 
 A is strictly before B! $h^F(A)$ = {color, shape} and $h^F(B)$ = {color, shape, fill}, so $h^F(A) \subsetneq h^F(B)$.
 
-:::
+</callout>
 
 Now we have the building blocks to use factored sets for causal inference! 
 
@@ -543,10 +543,10 @@ I haven’t looked closely into AI alignment specific applications of factored s
 
 ---
 
-:::hide
+<hide>
 
 _This post is a result of a_ [_distillation_](https://www.lesswrong.com/posts/zo9zKcz47JxDErFzQ/call-for-distillers) _workshop led by John Wentworth at_ [_SERI MATS_](http://serimats.org/)_. I’d like to thank Leon Lang, Scott Garrabrant, Matt MacDermott, Jesse Hoogland, and Marius Hobbhahn for feedback and discussions on this post._
-:::
+</hide>
 
 [^note-factorization-count]: Note that the number of set factorizations of an n-element set is not the same as the number of integer factorizations of n, because elements are distinguishable, so for example these two factorizations do not count as the same factorization: _![](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/PfcQguFpT8CDHcozj/x0hi59qoolsvezgsgjnl)_
 [^note-orthogonality-independence]: Actually, it’s somewhat more complicated than “X and Y are (conditionally) orthogonal if and only if they are independent”. The full version is more like “If $X_S$ and $Y_S$ are partitions on a set S, which has a mapping $f: S\to \Omega$ to the sample space, then $X_S$ and $Y_S$ are (conditionally) orthogonal if and only if the images X and Y of $X_S$ and $Y_S$ are (conditionally) independent”. But for the sake of this explanation, if you just remember that “orthogonality $\Leftrightarrow$ independence”, that's enough.

@@ -64,6 +64,6 @@ We don't know whether that threshold will in fact be hit in the near future, or 
 
 [^note-poaching]: *poaching:* From [Bloomberg](https://www.bloomberg.com/news/articles/2025-07-09/meta-poached-apple-s-pang-with-pay-package-over-200-million), July 2025: "Meta CEO Mark Zuckerberg has now successfully hired more than ten OpenAI researchers, as well as top researchers and engineers from Anthropic, Google and other startups."
 
-:::hide
+<hide>
 [Aren't people always panicking and overreacting to things? →](https://ifanyonebuildsit.com/intro/arent-people-always-panicking-and-overreacting-to-things)
-:::
+</hide>

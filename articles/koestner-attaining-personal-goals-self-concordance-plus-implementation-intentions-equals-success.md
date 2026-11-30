@@ -426,7 +426,7 @@ The present article is the first to report meta-analyses of the relation of self
 
 The unique contribution of our empirical studies is the demonstration that the combination of self-concordance and implementation intentions is especially potent in the prediction of goal progress. Thus, goal progress was maximized when people selected goals that were self-concordant and then furnished these goals with well-elaborated implementation intentions. The implication of this finding is that goal setters must simultaneously provide compelling answers to the questions “Why are you pursuing these goals?” and “How do you plan to initiate and maintain your goal-directed behaviors in the face of competing goals and other distractions?” That is, goal setters optimize their progress when they align their goals with personal interests and values and buttress their goals with specific plans that allow them to automatize their goal-directed behavior. This finding may have important implications for clinical, corporate, and educational settings, in which goal-setting is currently viewed as an essential mechanism responsible for successful growth and adaptation, but often without a recognition of the complex volitional challenges that arise on the way to goal attainment.
 
-:::hide
+<hide>
 
 ## References ^references
 
@@ -531,7 +531,7 @@ Verplanken, B., & Faes, S. (1999). Goal intentions, bad habits, and the effects 
 
 Watson, D., Clark, L., & Tellegen, A. (1988). Development and validation of brief measures of positive and negative affect: The PANAS scales. *Journal of Personality and Social Psychology*, 54, 1063–1070.
 
-:::
+</hide>
 
 Received August 23, 2001
 

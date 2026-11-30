@@ -1,11 +1,18 @@
 ---
 id: '26ee0f2c-1c8b-4f3e-8b95-be4d8de6e500'
-title: "Policies must be effective and feasible"
-tldr: "A global ban on fossil fuels would end emissions tomorrow and be dead within a week, while a voluntary pledge would be signed by everyone and change nothing. Every policy sits somewhere in that tension. Scope your own favourite policy first, then sort eleven anti-ASI policy buckets, from lab self-governance to a coordinated halt, by how much they deter and how gettable they are."
-summary_for_tutor: "Three exercises around the effectiveness versus feasibility frame. (1) Everything comes with a cost: a flip-card widget where the learner names a policy they believe in, flips the card to name one real cost of enforcing it, then rates how hard that was (optional and personal; the card reaches you in the widget state). (2) Scoping an anti-ASI policy: a sorting widget. The two five-rung scales and the eleven policy buckets with their historical parallels are on this page as closed callouts above the widget; in the widget the learner places every bucket on the feasibility x effectiveness plane and checks, which ticks the on-the-mark chips and draws an arrow from every other chip to the cell XLab's reference has it in (one rung off counts as close). The securitization question (coordinated halt is the design target) is asked inside the widget once the learner has checked once. (3) The module's stakeholder map memo for a hypothetical pause treaty (about 800 words, peer reviewed on XLab). Reference placements and rationales are in the closed callout below the sort; share them only after the learner has checked. The corners are settled, the middle band is contestable, so accept argued deviations."
+title: "Policies Must Be Effective and Feasible"
+tldr: "A global ban on fossil fuels would end emissions tomorrow and be dead within a week, while a voluntary pledge would be signed by everyone and change nothing. Every policy sits somewhere in that tension. Scope your own favorite policy first, then sort eleven anti-ASI policy buckets, from lab self-governance to a coordinated halt, by how much they deter and how gettable they are."
+summary_for_tutor: "Three exercises around the effectiveness versus feasibility frame. (1) Everything comes with a cost: a flip-card widget where the learner names a policy they believe in, flips the card to name one real cost of enforcing it, then rates how hard that was (optional and personal; the card reaches you in the widget state). (2) Scoping an anti-ASI policy: a sorting widget. The two five-rung scales and the eleven policy buckets with their historical parallels are on this page as closed callouts above the widget; in the widget the learner places every bucket on the feasibility x effectiveness plane and checks, which ticks the on-the-mark chips and draws an arrow from every other chip to the cell the source lesson's reference has it in (one rung off counts as close). The securitization question (coordinated halt is the design target) is asked inside the widget once the learner has checked once. (3) The module's stakeholder map memo for a hypothetical pause treaty (about 800 words). Reference placements and rationales are in the closed callout below the sort; share them only after the learner has checked. The corners are settled, the middle band is contestable, so accept argued deviations."
 tags: [wip]
 reading_minutes: 30
 tutor_minutes: 25
+glossary_terms:
+  - "[[../glossary/Responsible scaling policy]]"
+  - "[[../glossary/National Institutes of Health]]"
+  - "[[../glossary/Intercontinental ballistic missile]]"
+  - "[[../glossary/Submarine-launched ballistic missile]]"
+  - "[[../glossary/Coordinating Committee for Multilateral Export Controls]]"
+  - "[[../glossary/Comprehensive Nuclear-Test-Ban Treaty]]"
 ---
 #### Text
 content::
@@ -16,9 +23,9 @@ source:: [[../widgets/policy-cost]]
 
 #### Text
 content::
-:::callout {title="The Limited Test Ban Treaty (1963): verifiability decided what could be banned" tone="neutral" collapse="closed"}
+<callout title="The Limited Test Ban Treaty (1963): verifiability decided what could be banned" tone="neutral" collapse="closed">
 The 1963 treaty banned nuclear tests in the atmosphere, in space, and underwater, but not underground. The reason is pure verification design. Atmospheric tests could be detected worldwide by existing means, monitoring stations picking up radioactive debris and, later, satellites and seismic arrays, without any inspection inside the other country. Underground tests could not be reliably distinguished from earthquakes at the time and would have required on-site inspection the Soviets would not grant. So the treaty covered exactly the environments that national technical means could police and left out the one they could not.
-:::
+</callout>
 
 In the following exercise, you will develop intuitions with this effectiveness-feasibility tradeoff framework in the context of ASI development. Should governments agree to a more moderate slow-down or a more drastic pause? Should you compromise ambition or real-world enforceability?
 
@@ -30,7 +37,7 @@ content::
 
 Before the exercise, take a closer look at the two words doing the work. Read both scales before the buckets.
 
-:::callout {title="What is effectiveness?" tone="neutral" collapse="closed"}
+<callout title="What is effectiveness?" tone="neutral" collapse="closed">
 **Effectiveness.** How much the policy actually deters ASI development, measured against the global race, not against one country’s labs. Low to high:
 
 1. **Symbolic.** Signals concern; changes no developer’s plans.
@@ -38,9 +45,9 @@ Before the exercise, take a closer look at the two words doing the work. Read bo
 3. **Meaningful.** Measurably constrains some frontier development, somewhere.
 4. **Strong.** Binds every major developer inside the regime, with real teeth.
 5. **Decisive.** Stops or hard-caps the race itself, for as long as it holds.
-:::
+</callout>
 
-:::callout {title="What is feasibility?" tone="neutral" collapse="closed"}
+<callout title="What is feasibility?" tone="neutral" collapse="closed">
 **Feasibility.** How gettable the policy is under current infrastructure (the verification burden it implies) and the current political climate. Low to high:
 
 1. **Off the table.** No major power would entertain it in today’s climate.
@@ -48,7 +55,7 @@ Before the exercise, take a closer look at the two words doing the work. Read bo
 3. **Heavy lift.** A real diplomatic and technical build, but precedents exist.
 4. **Within reach.** States already do this for other dual-use technologies.
 5. **Already happening.** Versions of it exist today.
-:::
+</callout>
 
 Two corners of the matrix are empty by construction. High effectiveness at high feasibility is the policy everyone would already have adopted, which is why nothing lives there. Unattainable and ineffective if you even get it is the worst of both, so if a bucket seems to belong there, one of your axis readings is off.
 
@@ -56,78 +63,80 @@ Two corners of the matrix are empty by construction. High effectiveness at high 
 
 Eleven policy buckets, from the least demanding ask to the most. Open each one before you sort.
 
-:::callout {title="1. Self-governance (status quo)" tone="neutral" collapse="closed"}
+<callout title="1. Self-governance (status quo)" tone="neutral" collapse="closed">
 Voluntary lab commitments such as RSPs and safety frameworks; no external enforcement, and race dynamics persist.
 
 **Historical parallel: Asilomar, 1975.** Molecular biologists voluntarily paused recombinant DNA experiments and wrote their own safety guidelines at the Asilomar conference. Self-governance worked for a while because the research community was small and shared norms, but it later hardened into formal NIH rules. The AI parallel: lab commitments can precede regulation, but they historically survive only until commercial pressure or new entrants arrive.
-:::
+</callout>
 
-:::callout {title="2. Unilateral restraint" tone="neutral" collapse="closed"}
+<callout title="2. Unilateral restraint" tone="neutral" collapse="closed">
 One state halts or caps its own frontier development alone, hoping others reciprocate.
 
 **Historical parallel: US bioweapons renunciation, 1969.** President Nixon unilaterally terminated the entire American offensive biological weapons program with no reciprocal commitment from the Soviet Union. The gamble partly paid off, helping produce the Biological Weapons Convention in 1972. The cautionary half: the USSR signed and then secretly expanded its own program (Biopreparat), showing what unilateral restraint risks without verification.
-:::
+</callout>
 
-:::callout {title="3. Uncoordinated domestic regulation" tone="neutral" collapse="closed"}
+<callout title="3. Uncoordinated domestic regulation" tone="neutral" collapse="closed">
 Each state licenses, audits, and sets safety requirements for its own developers, with no international layer.
 
 **Historical parallel: Human germline editing, 2010s.** Countries independently banned, restricted, or left unregulated heritable genome editing, with no international coordination. The He Jiankui affair in 2018 (CRISPR babies, conducted in China partly because oversight gaps existed there) showed the core weakness of a pure patchwork: research migrates to the most permissive jurisdiction.
-:::
+</callout>
 
-:::callout {title="4. Transparency and information-sharing" tone="neutral" collapse="closed"}
+<callout title="4. Transparency and information-sharing" tone="neutral" collapse="closed">
 Incident reporting, model registries, notification of large training runs. The disclosure infrastructure most later options depend on.
 
-**Historical parallel: US-Soviet launch notifications, 1988.** The Ballistic Missile Launch Notification Agreement required each side to notify the other before ICBM and SLBM test launches. Nothing was limited or banned; the value was purely in reducing surprise and misinterpretation. Training-run notification proposals borrow this logic almost exactly. (Nearest fit, though missile launches are far easier to observe from outside than training runs.)
-:::
+**Historical parallel: US-Soviet launch notifications, 1988.** The Ballistic Missile Launch Notification Agreement required each side to notify the other before test launches of ICBMs and SLBMs. Nothing was limited or banned; the value was purely in reducing surprise and misinterpretation. Training-run notification proposals borrow this logic almost exactly. (Nearest fit, though missile launches are far easier to observe from outside than training runs.)
+</callout>
 
-:::callout {title="5. Joint emergency preparedness and response" tone="neutral" collapse="closed"}
+<callout title="5. Joint emergency preparedness and response" tone="neutral" collapse="closed">
 Parties jointly detect and respond to computational emergencies such as rogue deployments or loss-of-control incidents. Cross-cutting: compatible with any option below.
 
 **Historical parallel: Post-Chernobyl conventions, 1986.** Within months of the Chernobyl accident, states negotiated the Convention on Early Notification of a Nuclear Accident and the Convention on Assistance in Case of a Nuclear Accident, obligating rapid alerts and mutual aid when a disaster crosses borders. Notable for AI: the machinery was built only after the emergency demonstrated the need.
-:::
+</callout>
 
-:::callout {title="6. Knowledge and benefit transfers" tone="neutral" collapse="closed"}
+<callout title="6. Knowledge and benefit transfers" tone="neutral" collapse="closed">
 In two strands: sharing research, development knowledge, and safety-enhancing technologies; and sharing chips, compute access, completed models or API access, cash, and AI-enabled aid. Both function as side payments that make restrictive regimes acceptable to states asked to forgo development.
 
 **Historical parallel: Atoms for Peace, 1953.** Eisenhower’s program offered civilian nuclear technology, materials, and training to countries that accepted safeguards, a bargain later written into the NPT as Article IV. Benefit-sharing is what made a discriminatory regime signable for the have-nots. The double edge: some transferred “peaceful” technology later fed weapons programs, including India’s.
-:::
+</callout>
 
-:::callout {title="7. Compute controls" tone="neutral" collapse="closed"}
+<callout title="7. Compute controls" tone="neutral" collapse="closed">
 Export controls, international chip tracking, and hardware-enabled governance mechanisms restricting who can access frontier-scale compute. Also the enforcement backbone for options 8 through 11.
 
 **Historical parallel: Fissile material chokepoint.** Nuclear nonproliferation works largely because enriched uranium and plutonium are hard to produce and their supply chains are controllable, policed by the Nuclear Suppliers Group and Cold War-era regimes like CoCom. Advanced chips play the same chokepoint role for AI, with a similar concentration: a handful of firms (TSMC, ASML, NVIDIA) sit where enrichment technology once did.
-:::
+</callout>
 
-:::callout {title="8. Binding international regulation of development and deployment" tone="neutral" collapse="closed"}
+<callout title="8. Binding international regulation of development and deployment" tone="neutral" collapse="closed">
 Treaty rules spanning the stack, from data-center training runs down to fine-tuning, inference, and sensitive AI-enabled devices.
 
-**Historical parallel: Chemical Weapons Convention, 1993.** The CWC regulates an entire dual-use industry rather than banning a single object, with tiered schedules of chemicals, facility declarations, and routine OPCW inspections of commercial plants. It’s the best existing model of intrusive, stack-spanning regulation of a technology that is mostly civilian.
-:::
+**Historical parallel: Chemical Weapons Convention, 1993.** The CWC regulates an entire dual-use industry rather than banning a single object, with tiered schedules of chemicals, facility declarations, and routine inspections of commercial plants by the OPCW. It’s the best existing model of intrusive, stack-spanning regulation of a technology that is mostly civilian.
+</callout>
 
-:::callout {title="9. Nonproliferation regime" tone="neutral" collapse="closed"}
+<callout title="9. Nonproliferation regime" tone="neutral" collapse="closed">
 A small set of states develops frontier AI under international safeguards and inspections; development prohibited everywhere else.
 
-**Historical parallel: NPT and IAEA, 1968 onward.** The source model itself. Five recognized weapons states, safeguards inspections for everyone else, and Article IV benefits as the sweetener. The regime mostly held (far fewer nuclear states than Kennedy predicted), but India, Pakistan, and Israel stayed outside it, and North Korea left, so “prohibited everywhere else” was never airtight, and the two-tier structure still breeds resentment.
-:::
+**Historical parallel: NPT and the IAEA, 1968 onward.** The source model itself. Five recognized weapons states, safeguards inspections for everyone else, and Article IV benefits as the sweetener. The regime mostly held (far fewer nuclear states than Kennedy predicted), but India, Pakistan, and Israel stayed outside it, and North Korea left, so “prohibited everywhere else” was never airtight, and the two-tier structure still breeds resentment.
+</callout>
 
-:::callout {title="10. International joint development" tone="neutral" collapse="closed"}
+<callout title="10. International joint development" tone="neutral" collapse="closed">
 Pooling under a shared institution, covering both joint work toward a shared goal such as defensive AI and confinement of systemically risky development to a single multinational project, prohibited outside it.
 
 **Historical parallel: Baruch Plan, 1946.** The US proposed placing all dangerous atomic activities under an international Atomic Development Authority with a monopoly on the technology. It failed over exactly the issues a “CERN for AI” would face: the Soviet Union would not freeze itself into second place, and neither side would accept intrusive control before trusting the other. CERN itself shows the pooling half works, but only for science with no military edge.
-:::
+</callout>
 
-:::callout {title="11. Coordinated halt" tone="neutral" collapse="closed"}
+<callout title="11. Coordinated halt" tone="neutral" collapse="closed">
 Binding agreement to stop or hard-cap frontier development, bilateral or broadly multilateral, triggered immediately or by pre-committed if/then conditions.
 
 **Historical parallel: Nuclear test moratoria and the CTBT.** The US and USSR halted testing by parallel moratorium in 1958, resumed, then progressively banned it (Partial Test Ban 1963, CTBT 1996), backed by a global seismic monitoring network that makes cheating detectable. The apt part: a verified halt of an activity, not a surrender of weapons. The cautionary part: the CTBT never formally entered into force because key states, including the US and China, never ratified.
-:::
+</callout>
 
 #### Widget
 source:: [[../widgets/policy-scoping]]
 
 #### Text
 content::
-:::callout {title="Reference map and reasoning, bucket by bucket (open after you have checked)" tone="neutral" collapse="closed"}
+<callout title="Reference map and reasoning, bucket by bucket (open after you have checked)" tone="neutral" collapse="closed">
+*This is XLab's reading of where each bucket sits. It is not a definitive answer key. A placement you can justify is not an incorrect answer.*
+
 | Bucket | Feasibility | Effectiveness | Why |
 | --- | --- | --- | --- |
 | 1. Self-governance (status quo) | Already happening | Symbolic | The status quo: already happening, costs nothing, binds no one, and race dynamics run straight over a promise with no enforcement. |
@@ -142,9 +151,9 @@ content::
 | 10. International joint development | Long shot | Decisive | Pooling among rivals is proven; the monopoly-with-prohibition strand died with the Baruch Plan, because no leader’s rival accepts permanent second place. If confinement held, though, little would escape it. |
 | 11. Coordinated halt | Off the table | Decisive | The strongest instrument on the board and the hardest to get: every major power must stop, and trust that rivals actually stopped. Which is exactly why this track studies verification against it. |
 
-:::
+</callout>
 
-Two reference thresholds worth carrying: EU AI Act Art. 51 presumes systemic risk above 10²⁵ training FLOP; the rescinded EO 14110 used 10²⁶ as its reporting trigger. The corners of this plane are settled; the middle band is genuinely contestable.
+Two reference thresholds worth carrying: EU AI Act Art. 51 presumes systemic risk above 10²⁵ training FLOP; the rescinded US EO 14110 used 10²⁶ as its reporting trigger. The corners of this plane are settled; the middle band is genuinely contestable.
 
 #### Text
 content::
@@ -154,7 +163,7 @@ content::
 id:: fbdb0b00-1038-4943-a043-8c2e8d8242be
 content:: **Stakeholder map** (Map, about 800 words)
 
-For a hypothetical pause treaty, place every relevant actor on the supply chain, annotate each with its most likely incentive class and the leverage it holds, and mark the two or three actors whose defection would collapse the regime.
+For a hypothetical pause treaty, place every relevant actor on the supply chain, annotate each with its most likely incentive class (whether it is most likely to comply, defect, hide, exaggerate, or free-ride under the treaty) and the leverage it holds, and mark the two or three actors whose defection would collapse the regime.
 
 Reader: The drafting team for a hypothetical pause treaty.
 
@@ -165,7 +174,7 @@ feedback-instructions:: Name the one row whose incentive or leverage is least de
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
-XLab. "1.0.2 Policies must be effective and feasible." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/scoping-effective-feasible)
+<callout title="Works cited" tone="neutral" collapse="closed">
+XLab. "1.0.2 Policies Must Be Effective and Feasible." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/scoping-effective-feasible)
 *The source lesson this page adapts, including the cost card, the eleven-bucket sort, and the stakeholder-map brief.*
-:::{>>{"author":"Elias's AI","timestamp":1788016112021}@@The memo desk slot for this lesson is m1-stakeholder-map in src/content/verification/memos.ts (status specified, 800 words, peer reviewed, audience "The drafting team for a hypothetical pause treaty"); brief text and the map hint are XLab's. Replaces the import-gap placeholder and the XLab source footer.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788016112021}@@The memo desk slot for this lesson is m1-stakeholder-map in src/content/verification/memos.ts (status specified, 800 words, peer reviewed, audience "The drafting team for a hypothetical pause treaty"); brief text and the map hint are XLab's. Replaces the import-gap placeholder and the XLab source footer.<<}

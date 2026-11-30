@@ -249,7 +249,7 @@ We are entering the period of history when technology will allow us to control o
 
 Our growing knowledge about the evolutionary functions of happiness and the situations in which it gives advantages also provides a scientific foundation for individual and social interventions. People imagine that because acquiring things causes joy, having things will cause happiness. Although most people will be unable to use such insights, it is possible that some people will make good use of them, in the same way that some people now use information to modify their diets in ways that decrease immediate pleasure but increase long-term health and vigour. Perhaps most hopeful of all is the possibility that these findings can be used to structure human organizations, or perhaps even societies, in ways that offer people achievable goals that satisfy our deep human needs. We have used science and technology to protect ourselves from want and many diseases. It seems quite possible that we will be able to use our growing knowledge to make similar advances in promoting human happiness.
 
-:::hide
+<hide>
 ## REFERENCES ^references-2
 
 Alcock, J. 2001 *The triumph of sociobiology*. New York: Oxford University Press.
@@ -396,7 +396,7 @@ Ellsworth, P. C. & Smith, C. A. 1988a From appraisal to emotion: differences amo
 - Williams, G. W. & Nesse, R. M. 1991 The dawn of Darwinian medicine. *Q. Rev. Biol.* **66**, 1–22.
 - Wrosch, C. & Heckhausen, J. 2002 Perceived control of life regrets: good for young and bad for old adults. *Psychol. Aging* **17**, 340–350.
 - Wrosch, C., Scheier, M. F. & Carver, C. S. 2003 The importance of goal disengagement in adaptive self-regulation: when giving up is beneficial. *Self Ident.* **2**, 1–20.
-:::
+</hide>
 
 ## GLOSSARY ^glossary
 

@@ -52,7 +52,7 @@ Now run the algorithm on a real bug of your own. The tutor is your partner. It a
 
 Your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You haven't written a bugs list yet. Pick any action in your life that costs you a lot, or a choice you keep going back and forth on."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You haven't written a bugs list yet. Pick any action in your life that costs you a lot, or a choice you keep going back and forth on.</answer>
 
 Pick one bug that involves an **action**: something you do that costs more than it seems worth, something you keep doing without being sure why, or a choice you've framed as "this or that". Goal factoring works best on an action you can name in a few words ("going to the Thursday meetup", "checking Slack in the evening", "applying for a PhD"). We suggest starting with a small one.
 

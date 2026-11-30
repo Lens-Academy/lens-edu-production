@@ -20,11 +20,11 @@ content::
 
 Recall that $$V_{\nu}^{*}({\text{\ae}}_{<t}) := \sup_{\pi} V_{\nu}^{\pi}({\text{\ae}}_{<t})$$ is defined as a supremum over all policies. In general, a supremum need not be achieved: for example, $$\sup_{x \in (0,1)}x = 1$$, but no $$x \in (0,1)$$ attains this value. This problem shows that in our setting, the supremum *is* attained, so an optimal policy $$\pi_{\nu}^{*}$$ with $$V_{\nu}^{\pi_\nu^*}= V_{\nu}^{*}$$ exists.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.1 [05].** Consider a single time step. Given history $${\text{\ae}}_{<t}$$ and a function $$Q : {\mathcal{A}} \to \mathbb{R}$$, show that $$\sup_{\pi} \sum_{a \in {\mathcal{A}}}\pi(a \mid {\text{\ae}}_{<t})\, Q(a) = \max_{a \in {\mathcal{A}}}Q(a)$$, and that the supremum is attained by the deterministic policy that places all probability on an action achieving the maximum.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Let $$a^{*} \in \operatorname*{arg\,max}_{a' \in {\mathcal{A}}}Q(a')$$, which exists because $${\mathcal{A}}$$ is finite. So $$Q(a^{*}) = \max_{a'}Q(a')$$.
 
@@ -34,16 +34,16 @@ Let $$a^{*} \in \operatorname*{arg\,max}_{a' \in {\mathcal{A}}}Q(a')$$, which ex
 
 Combining: $$\sup_{\pi} \sum_{a} \pi(a) Q(a) = Q(a^{*}) = \max_{a'}Q(a')$$, attained by $$\pi^{*}$$.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.2 (Bellman equation) [15].** Show that for finite $$m$$ and $$t \leq m$$:
 
 $$
 V_{\nu}^{\pi,m}({\text{\ae}}_{<t}) ~=~ \sum_{{\text{\ae}}'_t}\nu^{\pi}({\text{\ae}}'_{t} \mid {\text{\ae}}_{<t}) \Big[(1-\gamma)\, r'_{t} ~+~ \gamma\, V_{\nu}^{\pi,m}({\text{\ae}}_{<t}\, {\text{\ae}}'_{t})\Big],
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use the general chain rule (Exercise 0.5) to peel off the *first* step,
 
@@ -53,10 +53,10 @@ $$
 
 Break up the sum $$\sum_{{\text{\ae}}_{t:m}}= \sum_{{\text{\ae}}_t}\sum_{{\text{\ae}}_{t+1:m}}$$, and factor out $$r'_{t}$$ using $$\sum_{{\text{\ae}}'_{t+1:m}}\nu^{\pi}({\text{\ae}}'_{t+1:m}\mid {\text{\ae}}) = 1$$ for any history $${\text{\ae}}$$.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *Step 1: Factor the future.* Write $${\text{\ae}}'_{t:m}= {\text{\ae}}'_{t}\, {\text{\ae}}'_{t+1:m}$$: $$\nu^{\pi}({\text{\ae}}'_{t:m}\mid {\text{\ae}}_{<t}) = \nu^{\pi}({\text{\ae}}'_{t} \mid {\text{\ae}}_{<t}) \cdot \nu^{\pi}({\text{\ae}}'_{t+1:m}\mid {\text{\ae}}_{<t}\, {\text{\ae}}'_{t})$$.
 
@@ -80,13 +80,13 @@ $$
 \begin{aligned}V_{\nu}^{\pi,m}({\text{\ae}}_{<t})&= \sum_{{\text{\ae}}'_t}\nu^{\pi}({\text{\ae}}'_{t} \mid {\text{\ae}}_{<t}) \bigg[ (1-\gamma)\, r'_{t} \\&\qquad + \gamma\, \underbrace{(1-\gamma) \sum_{{\text{\ae}}'_{t+1:m}} \nu^\pi({\text{\ae}}'_{t+1:m} \mid {\text{\ae}}_{<t}\, {\text{\ae}}'_t)G_{t:m}}_{=\; V_\nu^{\pi,m}({\text{\ae}}_{<t}\, {\text{\ae}}'_t)}\bigg].\end{aligned}
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.3 (∗) (Backward induction) [20].** Using the Bellman equation from Exercise 2.2 and Exercise 2.1, show by backward induction on $$t = m, m-1, \ldots, 1$$ that for each finite $$m$$, a deterministic optimal policy exists.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We induct on $$t = m, m-1, \ldots, 1$$, showing that for every history $${\text{\ae}}_{<t}$$, a deterministic policy achieves $$V_{\nu}^{*,m}({\text{\ae}}_{<t})$$.
 
@@ -106,9 +106,9 @@ $$
 
 where $$Q(a'_{t}) := \sum_{e'_t}\nu(e'_{t} \mid {\text{\ae}}_{<t}a'_{t}) [(1-\gamma)\, r'_{t} + \gamma\, V_{\nu}^{*,m}({\text{\ae}}_{<t}\, a'_{t}\, e'_{t})]$$ is independent of $$\pi$$ (the continuation value $$V_{\nu}^{*,m}$$ is fixed by the inductive hypothesis). By Exercise 2.1, $$\sup_{\pi} \sum_{a'_t}\pi(a'_{t})\, Q(a'_{t}) = \max_{a'_t}Q(a'_{t})$$, attained by the deterministic policy playing $$a^{*}_{t} \in \operatorname*{arg\,max}_{a'_t}Q(a'_{t})$$ at time $$t$$, then following $$\pi^{*}_{t+1}$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.4 (Bellman optimality equation) [10].** Using Exercise 2.3, show that for finite $$m$$:
 
 $$
@@ -116,9 +116,9 @@ V_{\nu}^{*,m}({\text{\ae}}_{<t}) ~=~ \max_{a'_t}\sum_{e'_t}\nu(e'_{t} \mid {\tex
 $$
 
 where $$e_{t}' = o_{t}' r_{t}'$$ and $${\text{\ae}}'_{t} = a'_{t} e'_{t}$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By Exercise 2.3, a deterministic optimal policy $$\pi^{*}_{\nu}$$ exists with $$V_{\nu}^{\pi^*_\nu,m}= V_{\nu}^{*,m}$$. Substituting $$\pi = \pi^{*}_{\nu}$$ into the Bellman equation from Exercise 2.2 (using $$V_{\nu}^{\pi^*_\nu,m}= V_{\nu}^{*,m}$$ on both sides):
 
@@ -144,19 +144,19 @@ $$
 V_{\nu}^{*,m}({\text{\ae}}_{<t}) ~=~ \max_{a'_t}\sum_{e'_t}\nu(e'_{t} \mid {\text{\ae}}_{<t}a'_{t}) \Big[(1-\gamma)\, r'_{t} + \gamma\, V_{\nu}^{*,m}({\text{\ae}}_{<t}\, a'_{t}\, e'_{t})\Big].
 $$
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.5 (∗) [15].** (Existence of $$V_{\nu}^{*}$$) Show that the pointwise limit $$V_{\nu}^{*}({\text{\ae}}_{<t}) := \lim_{m \to \infty}V_{\nu}^{*,m}({\text{\ae}}_{<t})$$ exists for all histories $${\text{\ae}}_{<t}$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Show $$V_{\nu}^{*,m+1}({\text{\ae}}_{<t}) \geq V_{\nu}^{*,m}({\text{\ae}}_{<t})$$ by expanding $$V_{\nu}^{*,m+1}$$. Use this and Exercise 1.3 and [Monotone Convergence Theorem](https://en.wikipedia.org/wiki/Monotone_convergence_theorem) to obtain the result.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We show $$V_{\nu}^{*,m+1}({\text{\ae}}_{<t}) \geq V_{\nu}^{*,m}({\text{\ae}}_{<t})$$ for all $${\text{\ae}}_{<t}$$. Since $$V_{\nu}^{*,m+1}= \sup_{\pi} V_{\nu}^{\pi,m+1}$$, it suffices to show $$V_{\nu}^{\pi,m+1}({\text{\ae}}_{<t}) \geq V_{\nu}^{\pi,m}({\text{\ae}}_{<t})$$ for every $$\pi$$. Expanding the definition:
 
@@ -174,17 +174,17 @@ So $$V_{\nu}^{\pi,m+1}({\text{\ae}}_{<t}) \geq (1-\gamma) \sum_{{\text{\ae}}_{t:
 
 Since $$V_{\nu}^{*,m}({\text{\ae}}_{<t})$$ is non-decreasing in $$m$$ and bounded in $$[0,1]$$ by Exercise 1.3, the monotone convergence theorem gives that $$V_{\nu}^{*}({\text{\ae}}_{<t}) := \lim_{m \to \infty}V_{\nu}^{*,m}({\text{\ae}}_{<t})$$ exists for each $${\text{\ae}}_{<t}$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.6 (Infinite-horizon Bellman optimality equation) [10].** Show that the Bellman optimality equation (Exercise 2.4) extends to $$m = \infty$$:
 
 $$
 V_{\nu}^{*}({\text{\ae}}_{<t}) ~=~ \max_{a'_t}\sum_{e'_t}\nu(e'_{t} \mid {\text{\ae}}_{<t}a'_{t}) \Big[(1-\gamma)\, r'_{t} ~+~ \gamma\, V_{\nu}^{*}({\text{\ae}}_{<t}\, a'_{t}\, e'_{t})\Big].
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By Exercise 2.4, for every finite $$m$$:
 
@@ -198,9 +198,9 @@ $$
 V_{\nu}^{*}({\text{\ae}}_{<t}) ~=~ \max_{a'_t}\sum_{e'_t}\nu(e'_{t} \mid {\text{\ae}}_{<t}a'_{t}) \Big[(1-\gamma)\, r'_{t} + \gamma\, V_{\nu}^{*}({\text{\ae}}_{<t}\, a'_{t}\, e'_{t})\Big].
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.7 (∗) (Optimal policy for infinite horizon) [25].** Show that a deterministic policy $$\pi_{\nu}^{*}$$ exists achieving $$V_{\nu}^{\pi_\nu^*}({\text{\ae}}_{<t}) = V_{\nu}^{*}({\text{\ae}}_{<t})$$ for all $${\text{\ae}}_{<t}$$.
 
 *Approach:*
@@ -214,9 +214,9 @@ $$
 **(d)** Iterate out to the finite horizon, noting $$V_{\nu}^{\pi_\nu^*, m}({\text{\ae}}_{1:m}) = 0$$ (why?)
 
 **(e)** Bound the tail, take $$m \to \infty$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *Step 1: Define the greedy policy.* For each history $${\text{\ae}}_{<t}$$, let
 
@@ -274,4 +274,4 @@ $$
 
 *Step 4: Take $$m \to \infty$$.* Since $$0 \leq V_{\nu}^{*}({\text{\ae}}_{<t}) - V_{\nu}^{\pi_\nu^*,m}({\text{\ae}}_{<t}) \leq \gamma^{m-t+1}\to 0$$, we have $$V_{\nu}^{\pi_\nu^*,m}({\text{\ae}}_{<t}) \to V_{\nu}^{*}({\text{\ae}}_{<t})$$, i.e. $$V_{\nu}^{\pi_\nu^*}= V_{\nu}^{*}$$.
 
-:::
+</callout>

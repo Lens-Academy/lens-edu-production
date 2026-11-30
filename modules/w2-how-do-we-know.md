@@ -140,5 +140,5 @@ Push on whichever weakness their answer actually shows. Do not grade. Do not pra
 content::
 \## Going further
 
-::card[[../modules/forecasting-methods]]
+<card>[[../modules/forecasting-methods]]</card>
 > The methods themselves: decomposition, reference classes, when a curve stops being licensed, aggregating estimates that share a source. Optional, with three tests in foreign domains.

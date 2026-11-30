@@ -672,7 +672,7 @@ A risk-conscious strategy is one that tackles the wicked problems of deterrence,
 
 States that act with pragmatism instead of fatalism or denial may find themselves beneficiaries of a great surge in wealth. As AI diffuses across countless sectors, societies can raise living standards and individuals can improve their wellbeing however they see fit. Meanwhile leaders, enriched by AI’s economic dividends, see even more to gain from economic interdependence and a spirit of détente could take root. During a period of economic growth and détente, a slow, multilaterally supervised intelligence recursion—marked by a low risk tolerance and negotiated benefit-sharing—could slowly proceed to develop a superintelligence and further increase human wellbeing. By methodically constraining the most destabilizing moves, states can guide AI toward unprecedented benefits rather than risk it becoming a catalyst of ruin.
 
-:::hide
+<hide>
 
 #### Acknowledgements ^acknowledgements
 
@@ -733,9 +733,9 @@ We would like to specially thank Adam Khoja for his close involvement in the cre
 -   \[51\] Leopold Aschenbrenner “Situational Awareness: The Decade Ahead”, 2024 URL: [https://situational-awareness.ai/](https://situational-awareness.ai/)
 -   \[52\] Eliezer Yudkowsky and Richard Ngo “Ngo and Yudkowsky on Scientific Reasoning and Pivotal Acts”, 2022 URL: [https://intelligence.org/2022/03/01/ngo-and-yudkowsky-on-scientific-reasoning-and-pivotal-acts/](https://intelligence.org/2022/03/01/ngo-and-yudkowsky-on-scientific-reasoning-and-pivotal-acts/)
 
-:::
+</hide>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 
 ## Appendix A Appendix ^appendix-a-appendix
 
@@ -851,4 +851,4 @@ _Intelligence Recursion_: fraction of compute spent on safeguards upgrades; omni
 Improve relative power over other states (competitiveness)  
 _Economic Strength_: percent of high-end AI chips manufactured domestically; percent of GDP from AI
 
-:::
+</callout>

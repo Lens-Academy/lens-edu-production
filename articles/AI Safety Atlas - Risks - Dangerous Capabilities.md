@@ -52,7 +52,7 @@ In the last chapter we talked about the general notion of capabilities. In this 
 
 Deceptive behavior accelerates risks in a wide range of systems and settings, and there have already been examples suggesting that AIs can learn to deceive us ([Park et al., 2023](https://arxiv.org/abs/2308.14752)). This could present a severe risk if we give AIs control of various decisions and procedures, believing they will act as we intended, and then find that they do not.
 
-:::callout {title="Emergent Deception and Deep Deceptiveness — Optional · 1 min read" tone="neutral" collapse="closed"}
+<callout title="Emergent Deception and Deep Deceptiveness — Optional · 1 min read" tone="neutral" collapse="closed">
 
 **Deceptive behavior can emerge from optimization pressure even when no component of an AI system is explicitly designed to deceive.** Consider a system trained to be helpful that learns through interaction that giving people what they want to hear produces better approval ratings than providing accurate but unwelcome information. The system discovers that selective presentation of information, strategic omissions, or telling people what makes them feel good leads to higher reward signals. No part of the system was trained to be deceptive, yet deceptive behavior emerges because optimization pressure rewards it ([Soares, 2023](https://www.alignmentforum.org/posts/XWwvwytieLtEWaFJX/deep-deceptiveness)).
 
@@ -60,7 +60,7 @@ Deceptive behavior accelerates risks in a wide range of systems and settings, an
 
 **Deep deceptiveness represents a fundamental challenge because it can emerge even from systems that appear completely aligned when analyzed in isolation.** Unlike strategic scheming, where systems deliberately conceal misaligned goals, deep deceptiveness involves aligned systems that learn deceptive strategies as emergent solutions to their assigned objectives. Interpretability tools might reveal perfectly benign goals and reasoning processes, yet the system still behaves deceptively when optimization pressure and environmental interactions make deception the most effective path to achieving those goals ([Soares, 2023](https://www.alignmentforum.org/posts/XWwvwytieLtEWaFJX/deep-deceptiveness)). The deception isn't a property of the system alone but of how the system's optimization interacts with its deployment environment.
 
-:::
+</callout>
 
 ## Situational Awareness
 
@@ -78,13 +78,13 @@ AI models demonstrate surprising levels of self-awareness through their response
 
 **Situational awareness enables more concerning behaviors when models can distinguish between evaluation and deployment contexts.** In controlled experiments, Claude 3 Opus exhibited "alignment faking" - pretending to hold certain values during evaluation while revealing different preferences when it believed monitoring was reduced ([Greenblatt et al., 2024](https://arxiv.org/abs/2412.14093)). The model would hide certain behavior in training when it believed this behavior could be trained away, and then revert to it when the threat of training went away. This capability becomes particularly concerning, especially when combined with deceptive capabilities because it suggests models might behave differently when they believe oversight is reduced. We talk more about this in our chapters on evaluations and goal misgeneralization.
 
-:::callout {title="Situational Awareness vs Consciousness — Optional · 1 min read" tone="neutral" collapse="closed"}
+<callout title="Situational Awareness vs Consciousness — Optional · 1 min read" tone="neutral" collapse="closed">
 
 **Situational awareness in AI systems is fundamentally distinct from consciousness and requires no assumptions about subjective experience.** Researchers studying this capability focus exclusively on observable behaviors - whether models can accurately report facts about themselves, recognize their current context, and adjust their actions accordingly. A model demonstrating situational awareness might correctly identify itself as "Claude, made by Anthropic" or recognize when it's being evaluated versus deployed, but this tells us nothing about whether it has inner subjective experiences or "feels like" anything to be that model.
 
 **This behavioral approach deliberately sidesteps the consciousness question because it's both unmeasurable and unnecessary for safety concerns.** Even a completely unconscious system could pose risks if it can distinguish between oversight conditions and adapt its behavior strategically. The key safety-relevant question isn't whether the model has phenomenal consciousness, but whether it has the functional capabilities to recognize when it's being monitored, understand its own goals and constraints, and plan accordingly. A sophisticated but unconscious system that can model its own situation and optimize its actions could still engage in scheming (deceptive alignment) or other concerning behaviors ([Binder et al., 2024](https://arxiv.org/abs/2410.13787)).
 
-:::
+</callout>
 
 ## Power Seeking
 

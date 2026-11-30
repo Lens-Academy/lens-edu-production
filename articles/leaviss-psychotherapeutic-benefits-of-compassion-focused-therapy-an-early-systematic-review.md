@@ -241,13 +241,13 @@ Larger-scale clinical trials are needed and they will need to address issues sur
 
 There is increasing interest in CFT as a psychotherapeutic intervention. CFT is novel in that it focuses on the evolution of human affiliative behaviour. CFT is proposed as a multi-modal therapy, incorporating aspects of other evidence-based therapies. Therapists from a range of disciplines can use knowledge and understanding of the biological basis of the affect regulation systems, and how these may be affected by early development as a framework within which to deliver effective psychotherapy. This early systematic review of the current evidence suggests that CFT may be more effective than no treatment or as effective as TAU in treating psychological disorders. Specifically, CFT shows promise as an intervention for individuals high in self-criticism. However, the evidence is currently insufficient to show that CFT is more effective when compared to current standard treatments such as CBT or other imagery-based interventions. This conclusion is based on a lack of large-scale, high-quality trials, and is not an indication of the existence of negative evidence. Future trials are therefore needed that retain intervention fidelity while including a design that is appropriate to the evaluation of complex, individually tailored interventions.
 
-:::hide
+<hide>
 ## Acknowledgements ^acknowledgements
 
 This project was funded by the School of Health and Related Research at the University of Sheffield. We thank Professor G. Hardy for her advice on the scope of the project and her comments on the preliminary draft of the paper.
 
 ## References ^references
-:::
+</hide>
 
 [^cite-1]: . Ashworth, Gracey, Gilbert (2011). Compassion focused therapy after traumatic brain injury: theoretical foundations and a case illustration. _Brain Impairment_ 12, 128–139. \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Brain%20Impairment&title=Compassion%20focused%20therapy%20after%20traumatic%20brain%20injury%3A%20theoretical%20foundations%20and%20a%20case%20illustration&author=%20Ashworth&author=%20Gracey&author=%20Gilbert&volume=12&publication_year=2011&pages=128-139&) \]
 [^cite-2]: . Atkins, Best, Briss, Eccles, Falck-Ytter, Flottorp, Guyatt, Harbour, Haugh, Henry, Hill, Jaeschke, Leng, Liberati, Magrini, Mason, Middleton, Mrukowicz, O'Connell, Oxman, Phillips, Schünemann, Edejer, Varonen, Vist, Williams, Zaza; GRADE Working Group (2004). Grading quality of evidence and strength of recommendations. _British Medical Journal_ 328, 1490. doi: 10.1136/bmj.328.7454.1490 \[[DOI](https://doi.org/10.1136/bmj.328.7454.1490)\] \[[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC428525/)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/15205295/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=British%20Medical%20Journal&title=Grading%20quality%20of%20evidence%20and%20strength%20of%20recommendations&author=%20Atkins&author=%20Best&author=%20Briss&author=%20Eccles&author=%20Falck-Ytter&volume=328&publication_year=2004&pages=1490&pmid=15205295&doi=10.1136/bmj.328.7454.1490&) \]

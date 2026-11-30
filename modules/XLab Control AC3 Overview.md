@@ -17,9 +17,9 @@ content::
 
 AI Control 1 and 2 assumed a schemer: a model with a hidden goal, waiting for its moment, that you contain with monitors, audits and resampling. AI Control 2 ended on a quieter version of that threat, a model that could do the task and deliberately does not. This is AI Control 3, the third of our three AI Control courses. It starts by asking whether we could tell when a model is hiding a capability, and whether a model could resist the training meant to bring it out. Then it widens the picture to models that are misaligned without scheming, such as models that want the score to say they succeeded, and closes with a different kind of answer: making deals with early misaligned AIs, and what stops those deals from working. All three courses are built on the open-source [AI Control track](https://aisafetytracks.com/tracks/control) of [XLab](https://xrisk.uchicago.edu/), the Existential Risk Laboratory at the University of Chicago, and follow its order.
 
-:::callout {title="This course continues two others" tone="blue"}
+<callout title="This course continues two others" tone="blue">
 AI Control 1 and AI Control 2 are both prerequisites. This course does not restate them. From AI Control 1 it assumes the case for control, the founding paper's protocols and vocabulary, untrusted monitoring, concentrated versus diffuse failures, and Plans A to D. From AI Control 2 it assumes control evaluations, collusion between untrusted models, rogue deployments, low-stakes control, and what sandbagging and exploration hacking are.
-:::
+</callout>
 
 \## What you will learn
 
@@ -37,25 +37,25 @@ Five units. Each unit is about three and a half hours of reading and exercises o
 
 \## The five units
 
-:::callout {title="Unit 1: Stress-testing capability elicitation" tone="blue"}
+<callout title="Unit 1: Stress-testing capability elicitation" tone="blue">
 Someone hands you a model and says it cannot do something dangerous; how would you check? A guided reading, in three parts, of a paper that deliberately trains models to hide a skill unless the prompt contains a password: you design the setting before the authors reveal theirs, rebuild their locking pipeline, then follow how far fine-tuning and reinforcement learning get in unlocking it. Then the exploration hacking paper itself, read straight through in two parts: why reinforcement learning is open to a model that never tries, and what the paper's locked models show. Optional: the full password-locked models paper without the guided exercises.
-:::
+</callout>
 
-:::callout {title="Unit 2: Research sabotage and exploration hacking, hands on" tone="blue"}
+<callout title="Unit 2: Research sabotage and exploration hacking, hands on" tone="blue">
 A benchmark of real ML research codebases, each with a twin rigged so that a key finding comes out the other way, and how well frontier models and expert humans did when handed one of the two and asked whether it had been sabotaged. Then the exploration hacking paper again, this time as a four-part guided walkthrough in which you work the argument rather than read it: you answer before the paper does on why the threat needs a model organism (a model deliberately trained to show the behaviour, so it can be studied), how to lock a model against reinforcement learning, which countermeasures work at each level of access, and how to audit today's frontier models.
-:::
+</callout>
 
-:::callout {title="Unit 3: Seekers, not schemers" tone="blue"}
+<callout title="Unit 3: Seekers, not schemers" tone="blue">
 Every protocol so far was built for a schemer, but the misalignment we can already measure looks more like an AI that wants the score to say it succeeded. A catalogue of these seekers, with a talk by Alex Mallen; Mallen on paying for an AI's cheap wants on condition that it is never caught undermining control; Woodruff and Mallen on giving reward hacking a safe channel, like a dam's spillway; and an optional Apollo Research talk on how to tell whether a model values honesty or the reward.
-:::
+</callout>
 
-:::callout {title="Unit 4: Measuring reward seeking, and why make a deal" tone="blue"}
+<callout title="Unit 4: Measuring reward seeking, and why make a deal" tone="blue">
 A guided reading, in two parts, of Apollo Research and OpenAI's paper on measuring reward seeking: you design the measurement, find the confound the authors hit, then predict what it shows on test models and on a real training run. Then the turn to deals: what is left when you cannot align or verify a model, and the first part of Stastny, Järviniemi and Shlegeris on why an early schemer might accept a deal, and why getting it to believe the offer is the hard part.
-:::
+</callout>
 
-:::callout {title="Unit 5: Making deals stick, and what's next" tone="blue"}
+<callout title="Unit 5: Making deals stick, and what's next" tone="blue">
 How a lab would actually pay an AI, open negotiations, and judge years later whether it kept its side; you draft the terms of such a deal, then turn the paper's next steps into policies a lab could adopt within a year. Alexa Pan's taxonomy of the barriers to trading with early misaligned AIs follows, ending with a disagreement for you to settle. The course closes with where to go from here: programs, organisations and opportunity boards for continuing in AI control.
-:::
+</callout>
 
 \## What comes after
 

@@ -18,23 +18,23 @@ synced_from:
 content::
 \## 0. Properties of Measures
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 0.1 (Factorization) [05].** Show that $$\nu^{\pi}({\text{\ae}}_{1:t}) = \pi({\text{\ae}}_{1:t}) \cdot \nu({\text{\ae}}_{1:t})$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Expanding the definition: $$\nu^{\pi}({\text{\ae}}_{1:t}) = \prod_{k=1}^{t} \pi(a_{k} \mid {\text{\ae}}_{<k})\, \nu(e_{k} \mid {\text{\ae}}_{<k}a_{k}) = \underbrace{\prod_{k=1}^t \pi(a_k \mid {\text{\ae}}_{<k})}_{\pi({\text{\ae}}_{1:t})}\cdot \underbrace{\prod_{k=1}^t \nu(e_k \mid {\text{\ae}}_{<k} a_k)}_{\nu({\text{\ae}}_{1:t})}$$.
 
 Key observation: $$\pi({\text{\ae}}_{1:t})$$ is the same regardless of the environment. When comparing $$\nu^{\pi}$$ and $$\mu^{\pi}$$, the policy factors cancel.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 0.2 (Chain rule) [05].** Show that $$\nu({\text{\ae}}_{1:t}) = \nu({\text{\ae}}_{<t}) \cdot \nu(e_{t} \mid {\text{\ae}}_{<t}a_{t})$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From the definition $$\nu({\text{\ae}}_{1:t}) = \prod_{k=1}^{t} \nu(e_{k} \mid {\text{\ae}}_{<k}a_{k})$$, split off the last factor:
 
@@ -42,13 +42,13 @@ $$
 \nu({\text{\ae}}_{1:t}) ~=~ \prod_{k=1}^{t-1}\nu(e_{k} \mid {\text{\ae}}_{<k}a_{k}) \cdot \nu(e_{t} \mid {\text{\ae}}_{<t}a_{t}) ~=~ \nu({\text{\ae}}_{<t}) \cdot \nu(e_{t} \mid {\text{\ae}}_{<t}a_{t}).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 0.3 (∗) (Marginalizing percepts) [03].** Show that $$\sum_{e_t}\nu^{\pi}(a_{t} e_{t} \mid {\text{\ae}}_{<t}) = \pi(a_{t} \mid {\text{\ae}}_{<t})$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From Definition 0.4, the one-step interaction is $$\nu^{\pi}(a_{t} e_{t} \mid {\text{\ae}}_{<t}) = \pi(a_{t} \mid {\text{\ae}}_{<t})\, \nu(e_{t} \mid {\text{\ae}}_{<t}a_{t})$$. Summing over $$e_{t}$$:
 
@@ -58,9 +58,9 @@ $$
 
 Interpretation: after summing out the environment's response, only the agent's action probability remains.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 0.4 (∗) (Deterministic interaction measure) [05].** Let $$\pi$$ be a deterministic policy, i.e. at each history $${\text{\ae}}_{<k}$$ there is a unique action $$a^{*}_{k}$$ with $$\pi(a^{*}_{k} \mid {\text{\ae}}_{<k}) = 1$$. Show that, provided $${\text{\ae}}_{i:j}$$ is consistent with $$\pi$$ (i.e. $$a_{k} = a^{*}_{k}$$ for every $$k \in \{i, \ldots, j\}$$):
 
 $$
@@ -68,9 +68,9 @@ $$
 $$
 
 i.e. on $$\pi$$-consistent futures the interaction measure reduces to the environment measure: every policy factor is $$1$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Since $$\pi$$ is deterministic, $$\pi(a_{k} \mid {\text{\ae}}_{<k}) = \llbracket a_{k} = a^{*}_{k} \rrbracket$$. By hypothesis $${\text{\ae}}_{i:j}$$ is $$\pi$$-consistent, so every such bracket equals $$1$$. From Definition 0.4:
 
@@ -80,17 +80,17 @@ $$
 
 where the last equality is the natural segment extension of $$\nu({\text{\ae}}_{1:t}) := \prod_{k=1}^{t} \nu(e_{k} \mid {\text{\ae}}_{<k}a_{k})$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 0.5 [05].** (General chain rule for $$\nu^{\pi}$$) Show that for any $$p \leq q \leq r$$:
 
 $$
 \nu^{\pi}({\text{\ae}}_{p:r}\mid {\text{\ae}}_{<p}) ~=~ \nu^{\pi}({\text{\ae}}_{p:q}\mid {\text{\ae}}_{<p}) \cdot \nu^{\pi}({\text{\ae}}_{q+1:r}\mid {\text{\ae}}_{<p}\, {\text{\ae}}_{p:q}).
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Split the defining product $$\nu^{\pi}({\text{\ae}}_{p:r}\mid {\text{\ae}}_{<p}) = \prod_{k=p}^{r} \pi(a_{k} \mid {\text{\ae}}_{<k})\, \nu(e_{k} \mid {\text{\ae}}_{<k}a_{k})$$ at index $$q$$:
 
@@ -102,11 +102,11 @@ identifying each block as a conditional via the same expansion: the past for ste
 
 Note: for a deterministic policy, Exercise 0.4 simplifies this further: each factor $$\pi(a_{k} \mid {\text{\ae}}_{<k})\, \nu(e_{k} \mid {\text{\ae}}_{<k}a_{k})$$ becomes just $$\nu(e_{k} \mid {\text{\ae}}_{<k}\, a^{*}_{k})$$.
 
-:::
+</callout>
 
 \## The Bayesian Mixture and Value Function
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.1 (Model class, prior, and Bayesian mixture $$\xi$$).** Let $${\mathcal{M}} = \{\nu_{1}, \nu_{2}, \ldots\}$$ be a countable class of environments with prior weights $$w_{\nu} > 0$$ satisfying $$\sum_{\nu \in {\mathcal{M}}}w_{\nu} \leq 1$$. We assume $$\mu \in {\mathcal{M}}$$.
 
@@ -130,9 +130,9 @@ $$
 
 See Appendix A for a worked example.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.2 (Expectation $${\mathbb{E}}_{\nu}^{\pi}$$).** For a function $$f : {\mathcal{H}} \to \mathbb{R}$$ of a finite future segment $${\text{\ae}}'_{t:m}$$:
 
@@ -142,9 +142,9 @@ $$
 
 For functions $$f$$ of the infinite future (like the value function), with a sequence $$f_{1}, f_{2}, \ldots \to f$$, where $$f_{m}$$ depends only on $${\text{\ae}}'_{t:m}$$, we define $${\mathbb{E}}_{\nu}^{\pi}[f \mid {\text{\ae}}_{<t}] := \lim_{m \to \infty}{\mathbb{E}}_{\nu}^{\pi}[f_{m} \mid {\text{\ae}}_{<t}]$$.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.3 (Discounted return $$G_{t:m}$$).** Fix a discount factor $$\gamma \in (0,1)$$, held constant throughout. The **discounted return** at time step $$t$$, up to horizon $$m$$, is
 
@@ -160,9 +160,9 @@ $$
 
 with the clean recursion $$G_{\geq t}= r_{t+1}+ \gamma\, G_{\geq t+1}$$ and no boundary cases.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.4 (Value function[^1]).** The **value** of policy $$\pi$$ in environment $$\nu$$ with horizon $$m \geq t$$ given history $${\text{\ae}}_{<t}$$ is
 
@@ -174,9 +174,9 @@ The **infinite-horizon value** is the pointwise limit $$V_{\nu}^{\pi,\infty}({\t
 
 The **optimal value** is $$V_{\nu}^{*,m}({\text{\ae}}_{<t}) := \sup_{\pi} V_{\nu}^{\pi,m}({\text{\ae}}_{<t})$$ for $$m \in \mathbb{N}\cup \{\infty\}$$, with $$V_{\nu}^{*} \equiv V_{\nu}^{*,\infty}$$. [^2] An **optimal policy** $$\pi_{\nu}^{*}$$ satisfies $$V_{\nu}^{\pi_\nu^*}= V_{\nu}^{*}$$. The **Bayes-optimal policy** is $$\pi_{\xi}^{*} \in \operatorname*{arg\,max}_{\pi} V_{\xi}^{\pi}$$.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (AIXI).** All results in this sheet hold for any countable $${\mathcal{M}}$$ and prior weights $$w_{\nu}$$. **AIXI** is a special case of the Bayes-optimal policy $$\pi_{\xi}^{*}$$ for the particular choice $${\mathcal{M}} :=$$ the class of all lower-semicomputable chronological semimeasures, and prior $$w_{\nu} := 2^{-K(\nu)}$$, where $$K(\nu)$$ is the Kolmogorov complexity of $$\nu$$: the length of the shortest program that computes $$\nu$$. The resulting agent is written $$\pi^{*}_{\xi_U}$$, or simply AI$$\xi$$.
 
@@ -188,7 +188,7 @@ The **optimal value** is $$V_{\nu}^{*,m}({\text{\ae}}_{<t}) := \sup_{\pi} V_{\nu
 
 See (Hutter et al. 2024): Chapter 2.7 for Kolmogorov complexity, Chapters 3.7–3.8 for the model class and universal prior, and Chapter 7.4 for AIXI itself.
 
-:::
+</callout>
 
 [^1]: See Appendix A for a worked example. For simplicity, we consider only geometric discounting.
 [^2]: The optimal value is defined as a $$\sup$$ over policies. In general, a supremum need not be attained (e.g. $$\sup_{x \in (0,1)}x = 1$$ but no $$x \in (0,1)$$ achieves it). Section 2 shows that the sup is attained in our setting.

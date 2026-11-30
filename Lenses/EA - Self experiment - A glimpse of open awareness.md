@@ -14,12 +14,11 @@ Loch Kelly is a meditation teacher who teaches what he calls **effortless mindfu
 
 The guided glimpse below is the second part of an episode of his own podcast. It is done with eyes open and takes about 15 minutes.
 
-#### Callout: Before you start
-tone:: amber
+<callout title="Before you start" tone="amber">
 #### Text
 content::
 Stop if you feel frightened, unreal or detached from your body or feelings, and do not repeat the experiment if that feeling lasts after you stop. The method page lists what to do then.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 4ce039f7-121a-41dd-ae0e-445804822a32

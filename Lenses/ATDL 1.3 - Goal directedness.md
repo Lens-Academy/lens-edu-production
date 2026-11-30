@@ -13,17 +13,17 @@ tutor_minutes: 15
 
 #### Text
 content::
-:::callout {title="What this session is for (Leon Lang)" tone="neutral"}
+<callout title="What this session is for (Leon Lang)" tone="neutral">
 
 The participants understand that the worst outcomes of AI misalignment are predicted to come with very goal-directed AI systems as they develop convergent instrumental subgoals, and can reason about whether to expect such systems to emerge. This is important as it helps to focus the students on the potentially most difficult and consequential aspects of AI alignment.
 
-:::
+</callout>
 
 Spend about **20 minutes** reading the following texts, concentrating on the one most interesting to you.
 
-::card[[../Lenses/shah-will-humans-build-goal-directed-agents|Will humans build goal-directed agents?]]
+<card>[[../Lenses/shah-will-humans-build-goal-directed-agents|Will humans build goal-directed agents?]]</card>
 
-::card[[../Lenses/omohundro-the-basic-ai-drives|Basic AI drives]]
+<card>[[../Lenses/omohundro-the-basic-ai-drives|Basic AI drives]]</card>
 
 > Most important: abstract, intro, conclusion, and understanding every heading and a basic argument for its underlying AI drive.
 

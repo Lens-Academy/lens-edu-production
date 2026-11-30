@@ -9,9 +9,9 @@ tags: []
 ---
 #### Text
 content::
-:::callout {title="In development" tone="amber"}
+<callout title="In development" tone="amber">
 This lesson is an outline rather than a finished treatment: the plan for this section, not the finished lesson.
-:::
+</callout>
 
 \## Exposition
 
@@ -186,7 +186,7 @@ feedback-instructions:: In at most five sentences: say what the learner got righ
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Mallen, Alex. "Control for non-schemers." *ControlConf 2026*, FAR.AI and Redwood Research, published 12 June 2026. [youtube.com](https://www.youtube.com/watch?v=w5wwXGwklaI)
 *The 24-minute talk at the top of this lesson, and the source of its fitness-seeker vocabulary: what fitness seekers are, how they are safer than schemers, how they still pose catastrophic risk, and how control mitigations change for them. A copy of the recording is mirrored at [pub-6aa497758c494e29857d4dd613e4ac39.r2.dev](https://pub-6aa497758c494e29857d4dd613e4ac39.r2.dev/control-for-non-schemers-mallen.mp4).*
 
@@ -204,4 +204,4 @@ Greenblatt, Ryan, and Buck Shlegeris. "The case for ensuring that powerful AIs a
 
 XLab. "Alternatives to Schemers." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-5/alternatives-to-schemers)
 *The source lesson this page adapts.*
-:::
+</callout>

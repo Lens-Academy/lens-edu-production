@@ -924,7 +924,7 @@ As people begin to work on the psychological difficulties they often realise tha
 
 **Stage five:** We recognise this is a developmental journey that we are on and that some days it goes better than others; all of us can get blown off course from time to time. However we have learnt that self-criticism serves little purpose in comparison to compassionate self-improvement. We increasingly make our home in a sense of compassion. After all, remember you did not design your brain, it's a tricky, difficult mind at the best times; you did not choose to have the early life experiences you had that have shaped your memories and feelings. However today you can choose to set sail to develop you compassionate mind.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## **Appendix** ^appendix
 
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/martin-clarke-written-by-fig10-1ad2eac1.jpg)
@@ -1102,4 +1102,4 @@ There are also many websites you can explore if you go to the website section on
 #### Internal Threat and Soothing ^internal-threat-and-soothing
 
 ![A hand-drawn brain outline. On the left, Threat is linked by two-way arrows to Self-Criticism, Worry and Rumination. On the right, Affiliative/Soothing is linked by two-way arrows to Compassionate Re-focusing and Compassionate imagery. An arrow labelled Calms points from Affiliative/Soothing towards Threat.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/martin-clarke-written-by-fig19-58a32f30.jpg)
-:::
+</callout>

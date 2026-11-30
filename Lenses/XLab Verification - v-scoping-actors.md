@@ -156,7 +156,7 @@ You now have three questions to ask of any actor you meet in a proposal, a news 
 
 Study the roster, then close it. Everything after it is answered from memory.
 
-:::callout {title="The roster: seventeen actors" tone="neutral" collapse="closed"}
+<callout title="The roster: seventeen actors" tone="neutral" collapse="closed">
 **States and rule-writers**
 
 - **United States.** Jurisdiction over chip design, the largest frontier labs and cloud providers, and export-control law. Roles: capability holder, chokepoint controller, information holder, enforcement authority. Postures: comply, hide. Its export rules are the closest thing to a working compute-control regime today; its intelligence collection is difficult to share.
@@ -185,7 +185,7 @@ Study the roster, then close it. Everything after it is answered from memory.
 - **Frontier labs.** Model training. Roles: capability holder, information holder, victim. Postures: comply, hide, exaggerate, free-ride. They hold the most detailed private information in the system: what was trained, on what data, and what evaluations showed.
 - **Front companies, resellers, straw buyers** (proxies). Distribution, across every stage. Role: evasion pathway. Posture: defect. They exist to break the link between a name and an activity.
 - **Product builders and deployers.** Deployment, most downstream. Role: victim. Posture: free-ride. A diffuse downstream signal of what models can do.
-:::
+</callout>
 
 \### 2. Recall
 
@@ -197,14 +197,14 @@ feedback-instructions:: One-turn mirror: name which of the six the learner got, 
 
 #### Text
 content::
-:::callout {title="What a cloud provider can do, and wants (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="What a cloud provider can do, and wants (open after you have answered)" tone="neutral" collapse="closed">
 - **Chokepoint controller.** It can suspend a customer’s access this afternoon.
 - **Information holder.** Its logs and billing records are the richest picture anywhere of who is computing what.
 - **Enforcement authority.** Give it know-your-customer duties and it becomes the regime’s front-line cop.
 - **Evasion pathway.** Its reseller chains and mislabeled workloads are precisely how a determined actor reaches compute it should not have.
 - **Comply.** Table 4’s cloud row: “Comply and hide at once. Natural monitors, reluctant police.”
 - **Hide.** The same row: a natural monitor that is a reluctant police force since its targets are also its clients.
-:::
+</callout>
 
 \### 3. The center
 
@@ -223,7 +223,7 @@ feedback-instructions:: Give the source lesson's reasoning for the option chosen
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 **The regulated activity itself.** The map is of a rule, and a rule is about an act. It is also what the verification literature centers: Baker's framework takes the approach of compute accounting, which is the same act said in compute. Put it in the center and every ring becomes an answer to one question: what part do you play in accounting for this run? Baker et al., §3.1, AI compute accounting: “it seeks to verify compliance on the basis that all large-scale AI compute use is accounted for in compliant activities.”
 
 **The states that signed the agreement.** “Not the people who signed. Governments do not train frontier models.” Center them and the map says the treaty regulates its own signatories rather than an activity. Then watch for what looks like a contradiction two steps from now: the signatories do end up on the innermost RING, because in an international agreement the party that owes the declaration is the government. Owing a declaration and performing the act are different things, and the center is the act.
@@ -233,7 +233,7 @@ content::
 **The chips themselves, the hardware the run is counted on.** The chips are what makes the act countable from outside, which is a property of the mechanism rather than of the rule. Center the map here and every institution on it becomes an afterthought.
 
 ![The actor map with its center filled in: a training run above the threshold, with four rings around it. From the inside out: 1, Declares; 2, Holds the evidence; 3, Verifies; 4, Outside the declaration.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/cv1-actor-map-empty-601ccce8.svg)
-:::
+</callout>
 
 \### 4. Place
 
@@ -252,7 +252,7 @@ feedback-instructions:: For every actor placed on the wrong ring, give the key r
 
 #### Text
 content::
-:::callout {title="Placement key, actor by actor (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Placement key, actor by actor (open after you have answered)" tone="neutral" collapse="closed">
 ![The finished actor map, as in the placement key. At the center, a training run above the threshold. Ring 1, Declares: United States, China, cloud providers, frontier labs. Ring 2, Holds the evidence: Taiwan, Netherlands, Japan, South Korea, ASML, TSMC, NVIDIA. Ring 3, Verifies: BIS, intelligence community, California, and the verification body that does not exist. Ring 4, Outside the declaration: proxies, deployers. Six small squares under each actor mark its roles, in the order of the legend.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/cv1-actor-map-finished-ed1ae61f.svg)
 
 **Declares**
@@ -283,7 +283,7 @@ content::
 
 - **Proxies.** A declaration cannot cover a name that exists to “break the link between a name and an activity”. They are the case Subgoal 2.B covers: an undeclared cluster, which the second half of the framework is built to find.
 - **Deployers.** Outside every declaration for the opposite reason: below the threshold. Baker defines large-scale in thousands of chips over months, so millions of actors who “benefit from safety and bear none of its costs” are outside the regime by construction rather than by evasion.
-:::
+</callout>
 
 \### 5. What the finished map says
 
@@ -312,7 +312,7 @@ Supply-chain structure: Sastry, Heim, Belfield et al., [“Computing Power and t
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Scher, Aaron, David Abecassis, Peter Barnett, et al. "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence." *arXiv*, Nov. 2025. [arxiv.org](https://arxiv.org/abs/2511.10783)
 *MIRI's draft international agreement to prevent the premature creation of artificial superintelligence, the treaty text several lessons read against.*
 
@@ -335,4 +335,4 @@ XLab. "1.2 Actors: Who Does the Treaty Rely Upon, Apply to, and Constrain?" *Ver
 *The source lesson this page adapts, including the five tables and the Actor Map Workshop.*
 
 The SB 53 bill text, the SB 53 reference site, METR's guide, the Future of Privacy Forum and White & Case summaries, the UN panel and Global Dialogue pages, and NIST CAISI are cited inline in Notes and sources.
-:::
+</callout>

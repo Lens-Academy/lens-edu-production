@@ -15,8 +15,7 @@ If you feel stuck on your career direction right now, it's worth asking: is this
 - A **Heart** blocker responds to reflection, and sometimes simply to naming a feeling out loud rather than trying to solve it. Ask: *what do I need to reflect on? What emotion am I avoiding?*
 - **A Hand** blocker responds to actually doing something - rather than purely thinking or feeling alone. This may be actions that can give you more information that you lack, and can’t gain from your desk.
 
-#### Callout: Head
-tone:: green
+<callout title="Head" tone="green">
 
 #### Text
 content::
@@ -32,10 +31,9 @@ Uncertainties here are things you can discover **with more analysis and research
 
 →  Does this approach target the right bottleneck?
 
-#### End Callout
+</callout>
 
-#### Callout: Heart
-tone:: green
+<callout title="Heart" tone="green">
 
 #### Text
 content::
@@ -51,10 +49,9 @@ Uncertainties here about things you need to **reflect on yourself** to understan
 
 →  What belief about myself might be limiting my options?
 
-#### End Callout
+</callout>
 
-#### Callout: Hand
-tone:: green
+<callout title="Hand" tone="green">
 
 #### Text
 content::
@@ -70,7 +67,7 @@ These are things you **haven’t yet tested in reality** - i.e. people you haven
 
 →  What would a real mini experiment of this look like?
 
-#### End Callout
+</callout>
 
 #### Text
 content::

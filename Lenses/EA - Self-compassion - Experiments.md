@@ -16,8 +16,7 @@ For two of the experiments the measure is the **Self-Compassion Scale Short Form
 
 Pick one experiment, or two that do not overlap in time.
 
-#### Callout: 1. The self-compassion break
-tone:: blue
+<callout title="1. The self-compassion break" tone="blue">
 #### Text
 content::
 **Claim.** Neff: responding to a stressful moment with mindfulness, common humanity and kindness toward yourself helps you cope better than self-criticism ([Greater Good in Action](https://ggia.berkeley.edu/practice/self_compassion_break)). The break was one of the practices in the eight-week Mindful Self-Compassion course, whose first trial is on the evidence page.
@@ -34,10 +33,9 @@ content::
 **Dose.** About 5 minutes. The source suggests at least once a week to start and lists it as once a day ([Greater Good in Action](https://ggia.berkeley.edu/practice/self_compassion_break)). We suggest once a day for two weeks, plus whenever a real difficulty comes up.
 
 **Measure.** Fill in the Self-Compassion Scale Short Form before day 1 and after day 14. Each time you do the break, note before and after how distressed you feel about the situation, from 0 to 10 (our suggestion).
-#### End Callout
+</callout>
 
-#### Callout: 2. A week of self-compassionate letters
-tone:: blue
+<callout title="2. A week of self-compassionate letters" tone="blue">
 #### Text
 content::
 **Claim.** Writing to yourself with kindness about something you dislike in yourself makes you happier and less depressed, and the effect lasts.
@@ -54,10 +52,9 @@ content::
 **Dose.** 5 to 15 minutes a day for one week ([Greater Good in Action](https://ggia.berkeley.edu/practice/self_compassionate_letter)). This is the dose of the study the page cites: people who wrote such a letter every day for a week reported less depression and more happiness three months later than people who wrote about early memories, and their gain in happiness held at six months ([Shapira and Mongrain 2010](https://www.tandfonline.com/doi/abs/10.1080/17439760.2010.516763)). The same page reports a study where it did not go well: Hong Kong students who wrote three letters reported more negative emotion and no drop in depression ([Wong and Mak 2016](https://doi.org/10.1037/aap0000041)).
 
 **Measure.** Before day 1, after day 7 and again a month later, fill in the Self-Compassion Scale Short Form. Also rate, from 0 to 10, how bad you feel about the thing you wrote about (our suggestion). A month later is our suggestion. The study measured at three and six months.
-#### End Callout
+</callout>
 
-#### Callout: 3. Does kindness make you lazy?
-tone:: blue
+<callout title="3. Does kindness make you lazy?" tone="blue">
 #### Text
 content::
 **Claim.** The most common fear about self-compassion is that it will undermine the motivation to improve. Neff says it does the opposite ([Neff 2023](https://self-compassion.org/wp-content/uploads/2023/01/Neff-2023.pdf)). Gilbert says the same about self-criticism, which he calls focused on punishing past errors rather than on improving ([Gilbert 2010](https://www.getselfhelp.co.uk/docs/gilbert-compassion-handout.pdf), page 55).
@@ -76,10 +73,9 @@ content::
 **What to do.** Our own design, built on their two prompts. For the next three weeks, each time you notice a real setback or a weakness that bothers you, toss a coin. Heads: write for 3 minutes using the compassion prompt. Tails: write for 3 minutes using the self-esteem prompt.
 
 **Measure.** Right after writing, rate from 0 to 10 how much you want to work on the problem. The next day, write down what you actually did about it, if anything. After three weeks, compare the heads entries with the tails entries. The coin matters: it stops you from choosing the kind prompt on the days you already feel better.
-#### End Callout
+</callout>
 
-#### Callout: 4. Soothing rhythm breathing and the three systems
-tone:: blue
+<callout title="4. Soothing rhythm breathing and the three systems" tone="blue">
 #### Text
 content::
 **Claim.** Gilbert: the threat system is easy to trigger and hard to calm, and practices that engage the soothing system can rebalance the three systems ([Gilbert 2010](https://www.getselfhelp.co.uk/docs/gilbert-compassion-handout.pdf), pages 16 to 19 and 28). His first exercise is soothing rhythm breathing.
@@ -89,14 +85,13 @@ content::
 **Dose.** Gilbert sets no length ("for as long as we wish"). We suggest 5 minutes a day for two weeks.
 
 **Measure.** Before and after each session, rate from 0 to 10 how much you feel each of the three: threat (anxious, angry, on guard), drive (wanting, striving, excited) and soothing (content, safe, not wanting). This is our simplification of Gilbert's diagram. A 2026 study had 88 adults rate the three systems on a digital scale while their heart rate variability was recorded, and found that the ratings moved as the model predicts across rest, rumination and recovery ([University of Queensland summary](https://learning-lab.uq.edu.au/article/2026/06/new-research-puts-physiology-behind-three-circles-compassion)).
-#### End Callout
+</callout>
 
-#### Callout: If it goes badly
-tone:: amber
+<callout title="If it goes badly" tone="amber">
 #### Text
 content::
 Gilbert writes that for very self-critical people, kindness toward themselves can at first feel strange or threatening, and that some people find focusing on the breath makes them more anxious. His advice is to do only what helps and to try other exercises if one does not ([Gilbert 2010](https://www.getselfhelp.co.uk/docs/gilbert-compassion-handout.pdf), pages 28 and 37). If a practice brings up strong distress, stop it and talk to someone you trust or a professional. If you have thoughts of harming yourself, contact a doctor or a crisis line.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: e65bb229-249d-4c19-8434-ddd306d19089

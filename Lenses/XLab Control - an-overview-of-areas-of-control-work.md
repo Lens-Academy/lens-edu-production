@@ -24,10 +24,10 @@ to:: but doing decentralized research on this seems reasonable for now.
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan. "An overview of areas of control work." *Redwood Research blog*, 9 Apr. 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/an-overview-of-areas-of-control-work)
 *The reading for this lens and the next: a map of eight areas of control research and implementation, roughly ordered by how much investment the author thinks each warrants. This part covers the introduction and the first three areas.*
 
 XLab. "An overview of areas of control work." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/areas-of-control-work/an-overview-of-areas-of-control-work)
 *The source lesson this page adapts.*
-:::
+</callout>

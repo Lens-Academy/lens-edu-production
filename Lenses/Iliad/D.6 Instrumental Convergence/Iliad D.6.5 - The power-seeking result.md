@@ -24,7 +24,7 @@ $$
 A(r) := p\bigl({\mathcal{F}}(s\mid a)\mid s,r\bigr), \qquad A'(r) := p\bigl({\mathcal{F}}(s\mid a')\mid s,r\bigr).
 $$
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.2.** Let $$p$$ be a score rule, and let $$\phi$$ be an involution that
 
 **1.** embeds $$a'$$ into $$a$$: $$\ \phi\cdot{\mathcal{F}}(s\mid a') \subseteq {\mathcal{F}}(s\mid a)$$; and
@@ -33,7 +33,7 @@ $$
 
 Show that
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Keeping options open is favoured.**
 
@@ -41,18 +41,18 @@ $$
 {\mathbb{P}}_{r\sim{\mathcal{D}}}\bigl[\, A(r) \ge A'(r) \,\bigr] \;\ge\; \tfrac{1}{2}.
 $$
 
-:::
+</callout>
 
 That is: for $${\mathcal{D}}$$-most reward functions, $$p$$ is at least as likely to act through the option-richer action $$a$$ as through $$a'$$.
-::::
+</callout>
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 write $$N_{r}(X) := \sum_{f\in X}\nu(f^{\top} r)$$, so $$A = N_{r}({\mathcal{F}}(s\mid a))/N_{r}({\mathcal{F}}(s))$$ and likewise $$A'$$. From Exercise 2.3, $$N_{\phi\cdot r}(\phi\cdot Y) = N_{r}(Y)$$ for every $$Y$$. Compare $$A, A'$$ at $$r$$ and at $$\phi\cdot r$$; the denominators cancel.
 
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Write $$N_{r}(X) = \sum_{f\in X}\nu(f^{\top} r)$$, so $$p(X\mid s,r) = N_{r}(X)/N_{r}({\mathcal{F}}(s))$$, and put $$G := \phi\cdot{\mathcal{F}}(s\mid a') \subseteq {\mathcal{F}}(s\mid a)$$ — a copy of $${\mathcal{F}}(s\mid a')$$ inside $${\mathcal{F}}(s\mid a)$$, as $$\phi$$ is injective. Termwise, Exercise 2.3 gives the **swap identity**
 
@@ -70,7 +70,7 @@ the inequality because $$G\subseteq{\mathcal{F}}(s\mid a)$$. As $$N_{r}({\mathca
 
 *Pairing.* Thus $$\phi$$ maps $$\{A' > A\}$$ into the disjoint set $$\{A > A'\}$$. As $$\phi$$ is an involution with $$\phi_{*}{\mathcal{D}} = {\mathcal{D}}$$, the map $$r\mapsto\phi\cdot r$$ is a $${\mathcal{D}}$$-preserving bijection, so $${\mathcal{D}}\{A' > A\} = {\mathcal{D}}(\phi\cdot\{A' > A\}) \le {\mathcal{D}}\{A > A'\}$$. These are disjoint, so $${\mathcal{D}}\{A' > A\}\le\tfrac{1}{2}$$, and $${\mathbb{P}}_{{\mathcal{D}}}[A\ge A'] = 1 - {\mathcal{D}}\{A' > A\}\ge\tfrac{1}{2}$$.
 
-:::
+</callout>
 
 \### An example: gaining resources
 

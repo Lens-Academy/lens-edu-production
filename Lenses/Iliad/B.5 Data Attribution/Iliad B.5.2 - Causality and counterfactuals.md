@@ -32,20 +32,20 @@ Now, before developing such data attribution methods, we should be aware of the 
 
 The classical notion of causation is due to Lewis 1973: $$A$$ caused $$B$$ iff, had $$A$$ not occurred, $$B$$ would not have occurred. Applied to data attribution, this says that a training example "causes" a behaviour when removing it would have altered the behaviour, also known as the *leave-one-out (LOO) counterfactual*. We relax this definition from a binary to a gradual one.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 1.1 (Counterfactual attribution).** We attribute an action $$A$$ to a behaviour $$B$$ iff
 
 1. had $$A$$ occurred, $$B$$ would have occurred to a higher degree;
 2. had $$A$$ not occurred, $$B$$ would have occurred to a lesser degree (or not at all).
 
-:::
+</callout>
 
 Definition 1.1 is the simplest formalisation of cause. But as Mueller 2024 emphasises, it breaks in at least two cases.
 
 **Overdetermination: redundant causes are missed.**  When two training examples are each *sufficient* to produce a behaviour, removing either one leaves the behaviour intact, and LOO attributes credit to neither.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 1.2 (Overdetermination in the bakery).** OpenCroissant, a bakery, sources four ingredients: flour, butter, yeast, and sugar. Each can come from a standard or premium supplier. The bakery has observed that using all premium ingredients produces exceptionally fluffy croissants and wishes to identify which upgrades are responsible.
 
@@ -56,13 +56,13 @@ Unbeknownst to the bakery, exceptional fluffiness depends on two independent lea
 
 Either mechanism alone causes exceptional fluffiness: puff pastry rises from steam alone, and bread rises from yeast alone. Downgrading premium butter to standard therefore has negligible effect on fluffiness (the threshold is still met), and likewise for yeast. Counterfactual attribution (Definition 1.1) concludes that neither butter nor yeast was a cause albeit both were.
 
-:::
+</callout>
 
 The same pattern may arise in learning, where once a behaviour is learned, i.e. has hit saturation, additional examples will not affect it and appear as causally irrelevant.
 
 **Non-transitivity: counterfactuals do not chain.**  Direct ablation will not capture *how* an action causes a behaviour.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 1.3 (Non-transitivity of counterfactuals).** The following scenario is due to Ned Hall, as reported in Hitchcock 2001.
 
@@ -74,7 +74,7 @@ The same pattern may arise in learning, where once a behaviour is learned, i.e. 
 
 Counterfactually, (A) caused (B): had the boulder not rolled, the hiker would not have dodged. And (B) caused (C): had the hiker not dodged, she would have been crushed. But (A) did not cause (C): whether or not the boulder rolled, she ends up unharmed.
 
-:::
+</callout>
 
 In the data-attribution setting this corresponds to chains of mediation. A training example may induce an intermediate feature, and that feature may drive a downstream capability, without the datapoint itself passing the counterfactual test against the capability end-to-end. Methods that look only at marginal effects miss the mediation.
 
@@ -82,7 +82,7 @@ In the data-attribution setting this corresponds to chains of mediation. A train
 
 A natural response to overdetermination is to stop looking only at the LOO swap and instead ask how a training example contributes across *all* subsets of the training set it could be part of. This is the idea behind *Shapley values* (Shapley 1953).
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 1.4 (Shapley value).** Let $$v: 2^{[n]}\to \mathbb{R}$$ be a set function (a "game"). The Shapley value of element $$i$$ is
 
@@ -90,16 +90,16 @@ $$
 \varphi_{i}(v) \;:=\; \frac{1}{n}\sum_{S \subseteq [n] \setminus \{i\}}\binom{n-1}{|S|}^{-1}\bigl(v(S \cup \{i\}) - v(S)\bigr).
 $$
 
-:::
+</callout>
 We can think of $$[n]$$ as a set of players and $$v(S)$$ as the value of the coalition. In our previous example, the players are the premium ingredients and the value is the resulting fluffiness. Then $$v(S)$$ will measure the fluffiness of the croissant when the ingredients in $$S$$ are premium and the rest are standard.
 
 Shapley values partially address overdetermination. Returning to the baker example: in coalitions $$S\subset [n]$$ where neither butter nor yeast is premium, upgrading one has a large marginal effect; in coalitions where the other leavener is already premium, the marginal effect is small. Averaging gives each ingredient roughly half the credit.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Shapley still dilutes credit).** Shapley values redistribute credit more fairly but do not fully solve overdetermination. Each of butter and yeast receives roughly half the credit for fluffiness, yet each *alone* is sufficient, so one could argue each deserves the full credit. Furthermore, Shapley values over a training set of size $$n$$ require evaluating $$v(S)$$ on $$2^{n}$$ coalitions, each demanding a retraining. This is hopeless for realistic models.
 
-:::
+</callout>
 
 \### 1.4 Notation and goals
 

@@ -20,17 +20,17 @@ content::
 
 [Deep Learning as Program Synthesis](https://www.lesswrong.com/posts/Dw8mskAvBX37MxvXo/deep-learning-as-program-synthesis-1)
 
-::card[[../../furman-deep-learning-as-program-synthesis|Deep Learning as Program Synthesis]]
+<card>[[../../furman-deep-learning-as-program-synthesis|Deep Learning as Program Synthesis]]</card>
 
 (Note that this post presents an opinionated hypothesis (deep learning is performing something analogous to Solomonoff induction) alongside relatively consensus discussion of empirical mysteries. The post is largely being shared for the latter, though students may find the hypothesis itself useful pedagogically.)
 
 *Discussion questions:*
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 Intuitively, what is Solomonoff induction and why do we care about it?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
@@ -38,11 +38,11 @@ Answer: people should mention the universality hypothesis class, the simplicity 
 
 ::: %%
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 One can trivially say that a neural network "learns programs" because a neural network runs on a computer. Then one could say that e.g. linear regression "learns programs" too. What distinguishes the author's hypothesis from this more trivial fact?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
@@ -50,11 +50,11 @@ Answer: this is answered in the post under the "Clarifying the hypothesis" expan
 
 ::: %%
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 Where in the post do the three theoretical mysteries from the opening lecture (approximation, generalization, optimization) appear? Why does the post put the section related to "optimization" in a separate place from the other two mysteries?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
@@ -62,11 +62,11 @@ Answer: they map to the "paradox of approximation" section, the "paradox of gene
 
 ::: %%
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 The post insists on maintaining the distinction between "functions" and "programs" - why? Why would we care to distinguish two networks that implement the same function by different means?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 

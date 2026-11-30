@@ -25,14 +25,14 @@ Pan argues these combine roughly multiplicatively, so any single term hitting ze
 
 \## What you are reading next
 
-::card[[../Lenses/XLab Control - making-deals-with-early-schemers]]
+<card>[[../Lenses/XLab Control - making-deals-with-early-schemers]]</card>
 > The constructive case: the vignette that motivates it, why an early schemer's alternatives are bad, and the practical mechanics of paying an AI.
 
 Then, in Unit 5, [[../Lenses/XLab Control - barriers-to-trading|A taxonomy of barriers to trading with early misaligned AIs]]: the stress test. Every factor that could jointly prevent these deals, how tractable each looks, and which interventions to try first.
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Stastny, Julian, Olli Järviniemi, and Buck Shlegeris. "Making deals with early schemers." *AI Alignment Forum*, June 2025. [alignmentforum.org](https://www.alignmentforum.org/posts/psqkwsKrKHCfkhrQx/making-deals-with-early-schemers)
 *The source of the deal proposal described on this page: what an early schemer is, why its alternatives are poor, and the escrowed-donation structure.*
 
@@ -41,4 +41,4 @@ Pan, Alexa. "A taxonomy of barriers to trading with early misaligned AIs." *AI A
 
 XLab. "Trading with AIs." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-5/trading-with-ais)
 *The source lesson this page adapts. It is a section divider with no content of its own, so the framing above is ours.*
-:::
+</callout>

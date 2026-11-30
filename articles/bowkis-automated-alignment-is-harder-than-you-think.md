@@ -305,7 +305,7 @@ Scalable oversight
 
 Successfully resolving the open problems we identify in this paper would increase the likelihood that automated alignment programs are able to provide effective and trustworthy alignment solutions.
 
-:::hide
+<hide>
 ## Acknowledgments ^acknowledgments
 
 Charlie Griffin and Martin Soto contributed substantially to the core content of this paper. We are also grateful to David Africa, Joshua Clymer, Benjamin Hilton, Evan Hubinger, Daniel Kokotajlo, Jan Leike, Simon Marshall, and Konstantinos Voudouris for valuable review and discussions.
@@ -347,7 +347,7 @@ Charlie Griffin and Martin Soto contributed substantially to the core content of
 -   OpenAI (2026) OpenAI GPT-5.5 system card. Note: Accessed: 2026-05-12 External Links: [Link](https://deploymentsafety.openai.com/gpt-5-5) Cited by: [§3.3.1](#S3.SS3.SSS1.p2.1 "3.3.1 Output-level failures ‣ 3.3 Hard-to-supervise fuzzy tasks lead to undetected errors ‣ 3 The ‘undetected errors’ failure mode ‣ Automated Alignment is Harder Than You Think").
 -   Panickssery et al. (2024) A. Panickssery, S. R. Bowman, and S. Feng LLM evaluators recognize and favor their own generations. External Links: 2404.13076, [Link](https://arxiv.org/abs/2404.13076) Cited by: [1st item](#S3.I2.i1.p1.1 "In 3.3.1 Output-level failures ‣ 3.3 Hard-to-supervise fuzzy tasks lead to undetected errors ‣ 3 The ‘undetected errors’ failure mode ‣ Automated Alignment is Harder Than You Think").
 -   Wen et al. (2026) J. Wen, L. Qiu, J. Benton, J. H. Kirchner, and J. Leike Automated weak-to-strong researcher. Note: [https://alignment.anthropic.com/2026/automated-w2s-researcher/](https://alignment.anthropic.com/2026/automated-w2s-researcher/). Anthropic Alignment Science Blog. Cited by: [§3.1.1](#S3.SS1.SSS1.p2.1 "3.1.1 Early Stages of Automation ‣ 3.1 Alignment research involves important fuzzy tasks ‣ 3 The ‘undetected errors’ failure mode ‣ Automated Alignment is Harder Than You Think"), [§3.3.1](#S3.SS3.SSS1.p7.1 "3.3.1 Output-level failures ‣ 3.3 Hard-to-supervise fuzzy tasks lead to undetected errors ‣ 3 The ‘undetected errors’ failure mode ‣ Automated Alignment is Harder Than You Think").
-:::
+</hide>
 
 [^note-1]: The definition of what constitutes ASI, and the degree to which misaligned ASI poses a significant risk, is contested.
 [^note-2]: We consider an agent to be scheming if it covertly and strategically pursues a hidden objective ([Meinke et al., 2025](#bib.bib6)). This definition permits isolated misaligned behaviours such as reward hacking. Unlike other common definitions (e.g., [Carlsmith (2023)](#bib.bib30)), our definition is not restricted to behaving well in training in order to gain power later.

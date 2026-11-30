@@ -745,7 +745,7 @@ _Thanks to Markus Anderljung, Haydn Belfield, Joseph Carlsmith, Joshua Clymer, O
 
 _Tom and Lukas did most of the research while employed at Open Philanthropy. The views expressed do not represent the views of Open Philanthropy or any of the reviewers._
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix: Candidate rules for legitimate use of AI ^appendix-candidate-rules-for
 
 We have significant uncertainty about which specific rules would be most effective at preventing AI systems from enabling coups. However, we will discuss some preliminary recommendations in this appendix, as well as what capabilities are appropriate to share more or less widely.
@@ -890,9 +890,9 @@ A third approach could be to let the model spec (and law) stand on its own, and 
 
 Ultimately, the most robust recommendation we can make is to not leave the interpretation of ambiguous cases to chance, but to put in an extremely large amount of effort and compute into finding all manners of edge cases — including ones that are absurd, unrealistic, or controversial. We could then test both models and model specs against all those edge cases, looking for principles[^note-edge-cases] that catastrophically fail as rarely as possible. Not every edge case will be discovered, but if the model spec behaves acceptably on the edge cases that we and our AI assistants can think of, then they’ll also be more likely to do well on the ones we didn’t anticipate.
 
-:::
+</callout>
 
-:::hide
+<hide>
 ## References ^references
 
 Allen, R.C. (2009) _The British Industrial Revolution in Global Perspective_. Cambridge University Press. Available at: [https://doi.org/10.1017/CBO9780511816680](https://doi.org/10.1017/CBO9780511816680).
@@ -1137,7 +1137,7 @@ Zeff, M. (2024) ‘Meta’s AI chief says world models are key to “human-level
 
 Zeff, M. and Wiggers, K. (2024) ‘OpenAI announces new o3 models’, _TechCrunch_, 20 December. Available at: [https://techcrunch.com/2024/12/20/openai-announces-new-o3-model/](https://techcrunch.com/2024/12/20/openai-announces-new-o3-model/) (Accessed: 11 March 2025).
 
-:::
+</hide>
 
 [^note-seek-power-motivations]: They needn’t be explicitly aiming to seize power – indeed the most plausible scenarios are ones where a power-seeking actor initially seeks much more moderate amounts of power. There are many possible motivations for a power-seeking actor, including personal aggrandisement, furthering a particular ideology, or the belief that not seizing power would lead to unacceptable outcomes (like a global catastrophe or extreme misuse of AI).
 

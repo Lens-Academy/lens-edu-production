@@ -14,8 +14,7 @@ Psychologists' "hedonic treadmill" model says that good and bad events affect ha
 
 The quiz you just took is a version of the one at the start of Dan Gilbert's TED talk "The surprising science of happiness". After the quiz he says that "a year after losing the use of their legs, and a year after winning the lotto, lottery winners and paraplegics are equally happy with their lives." He then describes the "impact bias": we expect events to affect us more, and for longer, than they do. The whole talk (21 minutes) is an optional page after this one.
 
-#### Callout: What the lottery study actually found
-tone:: amber
+<callout title="What the lottery study actually found" tone="amber">
 #### Text
 content::
 The study usually cited for Gilbert's sentence is [Brickman, Coates and Janoff-Bulman (1978)](https://doi.org/10.1037/0022-3514.36.8.917) ([free copy](https://gwern.net/doc/psychology/1978-brickman.pdf)). It asked 22 lottery winners, 22 controls and 29 people paralysed in accidents how happy they were now, on a scale from 0 to 5. Its own Table 1 reports:
@@ -27,7 +26,7 @@ The study usually cited for Gilbert's sentence is [Brickman, Coates and Janoff-B
 | Accident victims | 2.96 |
 
 Winners were not significantly happier than controls. Accident victims were significantly less happy than controls, though still above the midpoint of the scale. The accident victims were interviewed between one month and one year after the accident, and each group was measured once (they were also asked to recall how happy they had been before), so the study cannot show how anyone changed over time. In our reading, the talk's point that we overestimate how much events affect us still stands. The sentence "equally happy" does not match the paper.
-#### End Callout
+</callout>
 
 #### Text
 content::

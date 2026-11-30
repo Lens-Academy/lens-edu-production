@@ -42,31 +42,31 @@ By the end of this course you will be able to:
 
 Five units. Each unit is about three and a half to four hours of reading, videos and exercises on your own, with an AI tutor you can talk to. Each unit ends with a short test on what it taught and a group meeting where you discuss the questions the readings leave open.
 
-:::callout {title="Before you start" tone="blue"}
+<callout title="Before you start" tone="blue">
 You need a basic understanding of AI safety: you have taken our [AI Risk Fundamentals](https://lensacademy.org/courses/ai-risk-fundamentals) course or something similar. If you haven't, we recommend doing that first.
-:::
+</callout>
 
 \## The five units
 
-:::callout {title="Unit 1: What control is" tone="blue"}
+<callout title="Unit 1: What control is" tone="blue">
 The core idea of control and the words you need for it, how it differs from alignment, what AI companies already run, trusted and untrusted models, and how a control evaluation tests whether safety measures hold against a model that is trying to get past them. It ends with a first criticism, Jan Kulveit's argument that control may make things worse. You start by writing down your gut view on control, which you come back to in Unit 5.
-:::
+</callout>
 
-:::callout {title="Unit 2: The key ideas and the field" tone="blue"}
+<callout title="Unit 2: The key ideas and the field" tone="blue">
 High-stakes and low-stakes threats, the main research areas in control, and the field itself: which organisations and people work on it, and how big it is compared with the rest of AI safety.
-:::
+</callout>
 
-:::callout {title="Unit 3: Why people work on control" tone="blue"}
+<callout title="Unit 3: Why people work on control" tone="blue">
 Control's theory of change: the routes by which it is supposed to reduce risk, and how each depends on how much political will there is to act on AI risk.
-:::
+</callout>
 
-:::callout {title="Unit 4: Criticisms of control" tone="blue"}
+<callout title="Unit 4: Criticisms of control" tone="blue">
 The main criticisms of control, one at a time: does control work, is it worth the effort, and could it make things worse?
-:::
+</callout>
 
-:::callout {title="Unit 5: Debates, and your own view" tone="blue"}
+<callout title="Unit 5: Debates, and your own view" tone="blue">
 Real debates between people who disagree about control, including those that followed the 2026 Hugging Face incident. You find the cruxes, then state and defend your own view, and compare it with the gut view you wrote down in Unit 1.
-:::
+</callout>
 
 \## What comes after
 

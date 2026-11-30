@@ -236,7 +236,7 @@ Perhaps the biggest challenge in studying the effects of meditation on cortical 
 
 A follow-up study would test naïve participants, provided with a minimal training, to determine if our results are the effect of long-term learning/practice, or if similar results could be produced in a shorter time as well.
 
-:::hide
+<hide>
 
 ## ACKNOWLEDGMENTS ^acknowledgments
 
@@ -314,7 +314,7 @@ Vincent, J. L., Kahn, I., Snyder, A. Z., Raichle, M. E., and Buckner, R. L. (200
 
 Wang, H., Freeman, J., Merriam, E. P., Hasson, U., and Heeger, D. J. (2010). Temporal scramble disrupts eye movements to naturalistic videos. *J. Vis.* 10, 528.
 
-:::
+</hide>
 
 **Conflict of Interest Statement:** The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
 

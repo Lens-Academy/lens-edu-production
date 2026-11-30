@@ -14,9 +14,9 @@ content::
 
 In the first week you wrote a bugs list and named your most important problem. Here they are, in their latest version:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You haven't written a bugs list. You can still do this page: think back to what bothered you six weeks ago."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You haven't written a bugs list. You can still do this page: think back to what bothered you six weeks ago.</answer>
 
-::answer{id="14efcb57-d1ec-4575-ad88-0484a2d47264" fallback="You haven't answered the Hamming question. You can still do this page: what felt like your most important problem six weeks ago?"}
+<answer id="14efcb57-d1ec-4575-ad88-0484a2d47264">You haven't answered the Hamming question. You can still do this page: what felt like your most important problem six weeks ago?</answer>
 
 Read both slowly before you answer. The question below is about what changed in your life, not about what you now understand.
 
@@ -121,7 +121,7 @@ If you want more, here is what exists.
 
 On evidence: CFAR's 2015 study surveyed 135 alumni, 69% of those asked, about a year after their workshop. On many measures they reported improvements of up to 0.45 standard deviations, for example 0.19 in happiness, 0.36 in satisfaction with work or study and 0.24 in conscientiousness, while others, such as income and hours worked, did not change. The measures were mostly self-reports and there was no control group, so the study cannot easily separate the workshop's effect from change that would have happened anyway, though its authors think that unlikely to explain most of it.[^cite-cfar-2015] We think the evidence that matters most for you is your own: what changed on your list over these six weeks.
 
-::card[[../modules/Applied Rationality Workshop Library]]
+<card>[[../modules/Applied Rationality Workshop Library]]</card>
 
 [^cite-cfar-handbook]: CFAR!Duncan (2022), *CFAR Handbook: Introduction*. [LessWrong](https://www.lesswrong.com/posts/dbDHEQyKqnMDDqq2G/cfar-handbook-introduction). The full sequence: [CFAR Handbook](https://www.lesswrong.com/s/KAv8z6oJCTxjR8vdR)
 [^cite-alkjash-2018b]: alkjash (2018), *Hammertime Day 1: Bug Hunt*. [LessWrong](https://www.lesswrong.com/posts/rFjhz5Ks685xHbMXW/hammertime-day-1-bug-hunt)

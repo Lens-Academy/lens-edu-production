@@ -27,13 +27,13 @@ source:: [[../widgets/xlab-control-high-stakes-graph]]
 content::
 It is intuitive to think that incrimination and number of actions are inversely correlated, since as the number of actions decrease while the catastrophic occurrences remains the same, the size and impact of each action must grow proportionally. High impact actions may require breaking more safeguards, cost more reasoning expenditure and overall require the model to try harder to do a bad thing in less actions. These high impact actions are therefore more incriminable, since it would be harder to produce reasons against a model not scheming when it does incredibly large actions.
 
-:::callout {title="Terms used on this page" tone="neutral" collapse="closed"}
+<callout title="Terms used on this page" tone="neutral" collapse="closed">
 **Scheming.** Schemers are AIs that eventually take substantial material action (control subversion, research sabotage) and manipulate their training procedures (alignment faking, sandbagging) to gain long-term power over their developers in service of pursuing their misaligned goals. Definition from [[../Lenses/XLab Control - the-case-for-controlling-powerful-ais|The case for ensuring that powerful AIs are controlled]].
 
 **Rogue deployment.** A deployment of an AI in which the intended safety measures are absent, like after the model escalates its own permissions inside the lab, or when it runs on exfiltrated weights outside the lab.
 
 **Exfiltration.** An AI getting a copy of its own weights out of the developer's control so it can run and act without the lab's safety measures. Also called self-exfiltration or weight exfiltration.
-:::
+</callout>
 
 #### Text
 content::
@@ -48,7 +48,7 @@ By the end of this section you will be able to:
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Phuong, Mary. "AI Control: Addressing Risks from Agentic Internal Deployments." *Technical AI Policy*, FAR.AI. [youtube.com](https://www.youtube.com/watch?v=RS6UyRXKnqs)
 *A fifteen-minute overview of AI control: the misalignment threat model, the shift to agentic internal deployments, and the four components of a control system.*
 
@@ -57,4 +57,4 @@ Greenblatt, Ryan, and Buck Shlegeris. "The case for ensuring that powerful AIs a
 
 XLab. "What is High Stakes?" *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/what-is-high-stakes)
 *The source lesson this page adapts.*
-:::
+</callout>

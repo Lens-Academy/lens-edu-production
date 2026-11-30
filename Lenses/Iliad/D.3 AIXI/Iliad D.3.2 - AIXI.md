@@ -22,14 +22,14 @@ content::
 - Comfort with discrete probability (conditional distributions, chain rule, expectations).
 - Familiarity with sequential decision-making / reinforcement learning (agents, rewards, discounting, value functions) is useful but not assumed.
 
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 - Formalize the agent-environment interaction, value functions, and the Bayes-optimal policy that defines AIXI.
 - Derive the explicit expectimax form of AIXI.
 - Prove on-policy value convergence and that AIXI cannot be fooled in deterministic environments.
 - Prove the self-optimizing property via likelihood-ratio martingales and change of measure.
 
-:::
+</callout>
 
 Much of this material is drawn from (Hutter et al. 2024). The book provides fuller explanations, additional context, and proofs omitted here.
 
@@ -67,7 +67,7 @@ A good target is to complete Sections 7 and 8. The self-optimizing property (Sec
 
 An **agent** interacts with an **environment** in discrete time steps $$t = 1, 2, \ldots$$.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.1 (Spaces and notation).** - $${\mathcal{A}}$$: finite set of **actions**
 - $${\mathcal{O}}$$: finite set of **observations**
@@ -86,9 +86,9 @@ An **agent** interacts with an **environment** in discrete time steps $$t = 1, 2
 - $${\text{\ae}}_{i:j}:= a_{i} e_{i}\, a_{i+1}e_{i+1}\,\cdots\, a_{j} e_{j}$$: history segment from time $$i$$ to $$j$$
 - $${\text{\ae}}_{<t}:= a_{1} e_{1}\, a_{2} e_{2} \,\cdots\, a_{t-1}e_{t-1}$$: history up to (but not including) time $$t$$
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.2 (Policy $$\pi$$).** A **policy** $$\pi : {\mathcal{H}} \to \Delta {\mathcal{A}}$$ maps each history to a probability distribution over actions. Given history $${\text{\ae}}_{<t}$$:
 
@@ -98,9 +98,9 @@ An **agent** interacts with an **environment** in discrete time steps $$t = 1, 2
 
 A policy is **deterministic** if $$\pi(a \mid {\text{\ae}}_{<t}) \in \{0,1\}$$ for all $$a, {\text{\ae}}_{<t}$$. We write $$\pi({\text{\ae}}_{i:j}) := \prod_{k=i}^{j} \pi(a_{k} \mid {\text{\ae}}_{<k})$$.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.3 (Environment $$\nu$$).** An **environment** $$\nu : {\mathcal{H}} \times {\mathcal{A}} \to \Delta {\mathcal{E}}$$ maps each history–action pair to a distribution over percepts. Given history $${\text{\ae}}_{<t}$$ and action $$a_{t}$$:
 
@@ -110,9 +110,9 @@ A policy is **deterministic** if $$\pi(a \mid {\text{\ae}}_{<t}) \in \{0,1\}$$ f
 
 We write $$\nu({\text{\ae}}_{i:j}) := \prod_{k=i}^{j} \nu(e_{k} \mid {\text{\ae}}_{<k}a_{k})$$. This satisfies the chain rule: $$\nu({\text{\ae}}_{i:j}) = \nu({\text{\ae}}_{i:j-1}) \cdot \nu(e_{j} \mid {\text{\ae}}_{i:j-1}a_{j})$$ or in the form we will usually use, $$\nu({\text{\ae}}_{1:t}) = \nu({\text{\ae}}_{<t}) \cdot \nu(e_{t} \mid {\text{\ae}}_{<t}a_{t})$$. An environment is **deterministic** if $$\nu(e_{t} \mid {\text{\ae}}_{<t}a_{t}) \in \{0,1\}$$ for all $$e_{t}, {\text{\ae}}_{<t}, a_{t}$$ (each percept is produced with certainty). We denote the true (unknown) environment by $$\mu$$.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.4 (Interaction measure $$\nu^{\pi}$$).** When policy $$\pi$$ interacts with environment $$\nu$$, the joint probability of a history segment $${\text{\ae}}_{i:j}$$ given past $${\text{\ae}}_{<i}$$ is
 
@@ -120,4 +120,4 @@ $$
 \nu^{\pi}({\text{\ae}}_{i:j}\mid {\text{\ae}}_{<i}) ~:=~ \prod_{k=i}^{j} \pi(a_{k} \mid {\text{\ae}}_{<k})\, \nu(e_{k} \mid {\text{\ae}}_{<k}a_{k}).
 $$
 
-:::
+</callout>

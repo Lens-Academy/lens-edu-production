@@ -1,23 +1,24 @@
 ---
 id: '5991339a-c9ea-48cd-8b62-ded2834a0792'
-title: "Who can prove what"
+title: "Who Can Prove What"
 tldr: "Verification is not simply something a single actor has. It is a connection between two of them. A can put a fact in front of a verifier about B that B did not volunteer. Draw the arrows on the board you built in the opening lens of this module, key them against Baker et al.'s four subgoals, count which actors have no arrow at all, and find out who is holding up three of the four subgoals."
-summary_for_tutor: "The learner draws directed evidence edges on the 17-actor board from 1.2 in the widget, then reads what the finished map says. An edge A to B means A can produce evidence about B, for a verifier, that B did not volunteer. Committing the edges grades them against XLab's seven-edge key and completes the widget: Cloud providers to Frontier labs (1.A declared uses are accurate), NVIDIA to Frontier labs (1.B declared uses have the required properties), NVIDIA to Cloud providers (2.A no undeclared use of a declared cluster), TSMC to Proxies, NVIDIA to Proxies, Intelligence community to China and Intelligence community to Proxies (all 2.B no undeclared clusters at all). A reversed edge is reported as reversed, not as a miss; extras cost nothing but get named. Committing also prints, inside the widget, each key edge's full mechanism with its Baker quotes and the ten actors with no edge and why, as XLab does. The page carries the rest: the brief and the board before the widget, the four Baker et al. subgoals with their quotes, and a roster callout the learner may open at any time; after the widget, a closed callout holds the reading of the map (2.B has four edges, the other subgoals one each, NVIDIA on three of seven, six of seven arrowheads point at a company or a shell), then a multiple-choice question on whose removal stops a frontier training run soonest (the key says the cloud providers) and three optional written questions marked against XLab's key (Taiwan's roles, information holders in order of completeness, an actor that is capability holder and enforcement authority at once). Do not reveal the key before the learner has committed their edges. Every quoted mechanism is from Baker et al. 2025 (arXiv 2507.15916)."
+summary_for_tutor: "The learner draws directed evidence edges on the 17-actor board from the actors page in the widget, then reads what the finished map says. An edge A to B means A can produce evidence about B, for a verifier, that B did not volunteer. Committing the edges grades them against the source lesson's seven-edge key and completes the widget: Cloud providers to Frontier labs (1.A declared uses are accurate), NVIDIA to Frontier labs (1.B declared uses have the required properties), NVIDIA to Cloud providers (2.A no undeclared use of a declared cluster), TSMC to Proxies, NVIDIA to Proxies, Intelligence community to China and Intelligence community to Proxies (all 2.B no undeclared clusters at all). A reversed edge is reported as reversed, not as a miss; extras cost nothing but get named. Committing also prints, inside the widget, each key edge's full mechanism with its Baker quotes and the ten actors with no edge and why, as the source lesson does. The page carries the rest: the brief and the board before the widget, the four Baker et al. subgoals with their quotes, and a roster callout the learner may open at any time; after the widget, a closed callout holds the reading of the map (2.B has four edges, the other subgoals one each, NVIDIA on three of seven, six of seven arrowheads point at a company or a shell), then a multiple-choice question on whose removal stops a frontier training run soonest (the key says the cloud providers) and three optional written questions marked against the source lesson's key (Taiwan's roles, information holders in order of completeness, an actor that is capability holder and enforcement authority at once). Do not reveal the key before the learner has committed their edges. Every quoted mechanism is from Baker et al. 2025 (arXiv 2507.15916)."
 tags: [wip]
 reading_minutes: 30
 tutor_minutes: 9
 ---
 #### Text
 content::
-[[../Lenses/XLab Verification - v-scoping-actors|1.2]] asked what part each actor plays in a declaration: who owes one, who holds
+[[../Lenses/XLab Verification - v-scoping-actors|The actors page]] asked what part each actor plays in a declaration: who owes one, who holds
 evidence about one, who checks one, and who no declaration covers. That map is
 a description. This is what you do with it.
 
 Verification is not a property an actor has. It is a relation between two of
 them: somebody can put a fact in front of a verifier about somebody else, and
-that fact settles one of the four things a verifier has to establish. Drawing
+that fact settles one of the four things a verifier has to establish (Baker et
+al.'s four subgoals, 1.A to 2.B, listed after the brief below). Drawing
 those relations is the exercise below, and the key for it is Baker et al.'s,
-the same report Week 5 assigns when it gets to hardware.
+the same report Unit 5 assigns when it gets to hardware.
 
 Two things worth knowing before you start. Actors with no edge at all are a
 real answer and there are more of them than you would guess. And the point of
@@ -26,11 +27,11 @@ holding the whole regime up.
 
 #### Text
 content::
-\## Who can prove what
+\## Who Can Prove What
 
-**The brief.** Same agreement, same board: no training runs above a compute threshold for three months. 1.2 asked what part each actor plays in a declaration. This asks what a verifier could actually do with them: who can produce evidence about whom, and which of the four things a verifier has to establish that evidence would settle.
+**The brief.** Same agreement, same board: no training runs above a compute threshold for three months. The actors page asked what part each actor plays in a declaration. This asks what a verifier could actually do with them: who can produce evidence about whom, and which of the four things a verifier has to establish that evidence would settle.
 
-**The board.** If you have not placed this board yourself, the rings below are the key, not your answer. Placing it is [[../Lenses/XLab Verification - v-scoping-actors|the workshop in 1.2]], and it is worth doing first. Nothing here is gated on it.
+**The board.** If you have not placed this board yourself, the rings below are the key, not your answer. Placing it is [[../Lenses/XLab Verification - v-scoping-actors|the workshop on the actors page]], and it is worth doing first. Nothing here is gated on it.
 
 #### Text
 content::
@@ -45,8 +46,8 @@ Baker et al. decompose it this way, and the key tags every edge with the part it
 
 #### Text
 content::
-:::callout {title="The 17 actors (open any time)" tone="neutral" collapse="closed"}
-Reference for the exercises below: the actors from 1.2, the ring each one sits on in the key placement, what it does on the chain, and the functional roles and postures 1.2 tagged it with. The rings run outward from the compute use the agreement forbids, starting with who has to declare it, who holds evidence about the declaration, who checks it, and extending to what no declaration covers. At the centre is the paper’s own scope: “it seeks to verify compliance on the basis that all large-scale AI compute use is accounted for in compliant activities” (Baker et al., §3.1, AI compute accounting).
+<callout title="The 17 actors (open any time)" tone="neutral" collapse="closed">
+Reference for the exercises below: the actors from the actors page, the ring each one sits on in the key placement, what it does on the chain, and the functional roles and postures that page tagged it with. The rings run outward from the compute use the agreement forbids, starting with who has to declare it, who holds evidence about the declaration, who checks it, and extending to what no declaration covers. At the center is the paper’s own scope: “it seeks to verify compliance on the basis that all large-scale AI compute use is accounted for in compliant activities” (Baker et al., §3.1, AI compute accounting).
 
 **Declares.** You own or use large-scale compute, or you signed the agreement and answer for what happens inside your territory. Either way the regime wants a declaration from you: you are the Prover.
 
@@ -93,7 +94,7 @@ Reference for the exercises below: the actors from 1.2, the ring each one sits o
 - **Hide:** obscure assets or activities from view, whether or not a rule is being broken.
 - **Exaggerate:** overstate compliance, safety, or capability.
 - **Free-ride:** enjoy the stability produced by others’ restraint without bearing its costs.
-:::
+</callout>
 
 #### Text
 content::
@@ -110,7 +111,7 @@ source:: [[../widgets/actor-edges]]
 content::
 \### 2. Read the map
 
-:::callout {title="Where this regime is weakest (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Where this regime is weakest (open after you have answered)" tone="neutral" collapse="closed">
 **What the finished map says.** Read your rings from the inside out. Exactly two actors on this board owe anybody a declaration; everything outside them either holds evidence about that declaration, or checks it, or is not covered by any declaration at all. A verification regime is a much smaller object than the map of who matters: most of this board it does not reach, and half of it cannot help.
 
 Now read the roles across the rings instead of around them. Roles do not stay in their band: the cloud provider holds four of them at once, and the ring it sits on tells you none of the four. The section gives you three questions to ask of any actor: where does it sit on the chain (position), what can it do inside a regime (roles), what does it want today (posture). These rings are a fourth, and a narrower one: not where an actor sits, but what part it plays in checking a declaration. All four cut across each other, which is why no single one of them is the map.
@@ -123,14 +124,14 @@ The paper calls the least robust subgoal the weak link and says the regime is on
 
 Now count arrowheads. Six of the seven edges point at a company or at a shell. Exactly one points at a party to the agreement, and it runs one way, out of one signatory’s intelligence service. Nothing on this board produces evidence about the United States, and the reason is not that the United States is transparent: it is that the counterparty’s institutions are not on the roster and the neutral body that would be is the hollow ring on the third band. This is a map of a two-party agreement in which one party’s bureaus do all the checking, including of themselves.
 
-Then read the third ring on its own, since that is where the last paragraph comes from. The export-control bureau, the intelligence community, the state legislature: one country’s, all three. 1.2 already told you the shelf marked “AI verification body” is empty; here it is, drawn empty, on the ring where the alternative would have gone.
+Then read the third ring on its own, since that is where the last paragraph comes from. The export-control bureau, the intelligence community, the state legislature: one country’s, all three. The actors page already told you the shelf marked “AI verification body” is empty; here it is, drawn empty, on the ring where the alternative would have gone.
 
 Then read what has no edge at all: ten of the seventeen. Some of those absences are the paper’s scope (enforcement is not verification), some are the roster’s (China brought no bureaus), and one is the whole problem stated as a hole: four states hold the jurisdiction that makes the chain’s records producible, and not one of them signed anything.
 
-Then read what has no node. The paper’s simplest and most implementation-ready layer runs on people: whistleblowers, interviews, intelligence. One of those three is on this board, because it happens to be an institution. The other two are not organisations, so a map of organisations has nowhere to put them, and you would never find them by drawing one.
+Then read what has no node. The paper’s simplest and most implementation-ready layer runs on people: whistleblowers, interviews, intelligence. One of those three is on this board, because it happens to be an institution. The other two are not organizations, so a map of organizations has nowhere to put them, and you would never find them by drawing one.
 
 Baker §3.2, the weak link: “identify the subgoal whose mechanisms are collectively least robust. This subgoal is the ‘weak link’ of the regime: its robustness determines the regime’s overall robustness.” Baker §4, defining a verification layer: “three verification layers can be stacked together to achieve three layers of redundancy, for example.”
-:::{>>{"author":"Elias's AI","timestamp":1788016696939}@@Native reproduction of XLab's actor-edges widget (src/lib/verification/data/actor-workshop.ts: SUBGOALS, EDGE_KEY, EDGE_NOTES, EDGE_FINDING; brief from widgets/actor-edges.tsx). The widget above holds the drag-to-draw ring map and, on commit, XLab's own reveal: the seven key edges with their full mechanism and Baker quotes, and the ten actors with no edge. This callout holds EDGE_FINDING and MAP_FINDING, which XLab shows in a further widget step our port does not have. "Module 2.1" in the intro refers to the hardware module lens set, outside this module; left unlinked.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788016696939}@@Native reproduction of XLab's actor-edges widget (src/lib/verification/data/actor-workshop.ts: SUBGOALS, EDGE_KEY, EDGE_NOTES, EDGE_FINDING; brief from widgets/actor-edges.tsx). The widget above holds the drag-to-draw ring map and, on commit, XLab's own reveal: the seven key edges with their full mechanism and Baker quotes, and the ten actors with no edge. This callout holds EDGE_FINDING and MAP_FINDING, which XLab shows in a further widget step our port does not have. "Module 2.1" in the intro refers to the hardware module lens set, outside this module; left unlinked.<<}
 
 #### Question: Choice
 id:: 9f2573e0-1f40-40be-85f1-ba9107156979
@@ -145,7 +146,7 @@ feedback-instructions:: Give the source lesson's reasoning for the option chosen
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 **The cloud providers.** The run happens on their machines. Access can be suspended this afternoon, and they are the other actor the regime asks for a declaration, because the cluster it happens on is theirs.
 
 **ASML.** The most consequential removal on this board and the slowest. ASML is 100% of EUV lithography, so taking it away eventually takes leading-edge fabrication with it, but no training run stops this week, because the chips already exist.
@@ -155,7 +156,7 @@ content::
 **The Bureau of Industry and Security.** It writes and enforces export controls and trains nothing. Remove it and the rules stop being enforced, which loosens the regime rather than stopping the activity.
 
 That gap is the thing a ring map is drawn to show. The removal that bites soonest and the removal that matters most are different actors, on different rings, and a regime that reaches only for the second one buys nothing this year. Ask both questions of any chokepoint you are offered.
-:::
+</callout>
 
 **Three questions to take away (optional).** Written answers, about fifteen minutes, with the criteria a marker would use. The exercise is finished without them; they are here for the reader who wants to argue with the board rather than read it.
 
@@ -179,7 +180,7 @@ feedback-instructions:: First say whether the answer is an ordering with a claim
 id:: 160e3cec-7fa2-4d1f-bb4f-d7140e91f58d
 content:: Optional: Name one actor that is a capability holder and an enforcement authority at the same time, and say why that pairing should make you uneasy.
 optional:: true
-assessment-instructions:: Score out of 100. 35: the actor named really holds both roles at once; on this roster that is a state with a frontier programme of its own, the United States or China. 65: the unease is stated as a mechanism: the same actor builds the thing and judges whether the rules about it were broken, so a finding against the rules would be a finding against itself, and it has a reason not to look hard or not to report; a bare "conflict of interest" with no account of what the conflict leads the actor to do earns 15 of these 65. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The United States (or China). It is a capability holder, home to frontier labs and chip designers, and an enforcement authority, through export controls, courts and regulators. That should make you uneasy because the same actor builds the thing and judges whether the rules about it were broken: an unfavourable finding costs it twice, since it would be a finding against its own programme, so it has a standing reason not to look hard or not to report. In practice the state is several institutions that do not want the same thing, so the useful next question is which institution inside it would make the finding."
+assessment-instructions:: Score out of 100. 35: the actor named really holds both roles at once; on this roster that is a state with a frontier program of its own, the United States or China. 65: the unease is stated as a mechanism: the same actor builds the thing and judges whether the rules about it were broken, so a finding against the rules would be a finding against itself, and it has a reason not to look hard or not to report; a bare "conflict of interest" with no account of what the conflict leads the actor to do earns 15 of these 65. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The United States (or China). It is a capability holder, home to frontier labs and chip designers, and an enforcement authority, through export controls, courts and regulators. That should make you uneasy because the same actor builds the thing and judges whether the rules about it were broken: an unfavourable finding costs it twice, since it would be a finding against its own program, so it has a standing reason not to look hard or not to report. In practice the state is several institutions that do not want the same thing, so the useful next question is which institution inside it would make the finding."
 force-feedback:: first
 feedback-instructions:: Say whether the actor named really holds both roles at once on this roster, and whether the unease was put as a mechanism or as a label. If the answer stops at conflict of interest, name the cost: the same actor builds the thing and judges whether the rules about it were broken, so an unfavourable finding costs it twice. Then ask which institution inside that actor would make the finding, which is Table 3's point. No praise.
 
@@ -191,18 +192,18 @@ The framework, the four subgoals and every mechanism quoted in the key:
 M. Baker, G. Kulp, O. Marks, M. Brundage & L. Heim,
 [“Verifying International Agreements on AI: Six Layers of Verification for
 Rules on Large-Scale AI Development and Deployment”](https://arxiv.org/abs/2507.15916)
-(2025). Week 5 assigns the same report for its layers; this section uses its
+(2025). Unit 5 assigns the same report for its layers; this section uses its
 subgoals.
 
-The cast, the rings and the sentences that place each actor on one are 1.2's,
+The cast, the rings and the sentences that place each actor on one come from the actors page,
 and the workshop above opens on that board in its key placement.
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Baker, Mauricio, Gabriel Kulp, Oliver Marks, et al. "Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment." *arXiv*, July 2025. [arxiv.org](https://arxiv.org/abs/2507.15916)
 *A six-layer verification framework whose personnel-based layers map which workers can observe different violations and why disclosures still need independent confirmation. Every mechanism quoted in the key is from it.*
 
-XLab. "1.2.2 Who can prove what." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/actor-edges)
+XLab. "1.2.2 Who Can Prove What." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/actor-edges)
 *The source lesson this page adapts, including the edge exercise and its key.*
-:::
+</callout>

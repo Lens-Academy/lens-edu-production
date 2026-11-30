@@ -47,8 +47,8 @@ Let's start with what these systems can actually do—and how quickly that list 
 
 *Figure 1.1: We first explain foundation models, which have been continuously showing improved capabilities due to scale. Then examine empirically observed scaling laws. Based on these trends we look at some techniques that researchers use to try and forecast future AI progress.*
 
-:::hide
+<hide>
 ### Acknowledgements
 
 We thank Jeanne Salle, Charles Martinet, Vincent Corruble, Diego Dorn, Josh Thorsteinson, Jonathan Claybrough, Alejandro Acelas, Jamie Raldua Veuthey, Alexandre Variengien, Léo Dana, Angélina Gentaz, Nicolas Guillard and Leo Karoubi for their valuable feedback and contributions.
-:::
+</hide>

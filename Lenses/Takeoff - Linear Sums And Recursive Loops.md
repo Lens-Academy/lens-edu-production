@@ -14,18 +14,30 @@ Three readings. The first two are an argument; the third takes something apart.
 
 **First, read Paul Christiano's *Takeoff speeds*.** This is the foundational slow-takeoff text, and much of the later literature is a reply to it. His claim is not that AI progress will be slow in calendar time. Watch carefully for what he is actually claiming, because it is easy to misread.
 
+#### Article
+source:: [[../articles/paul-christiano-takeoff-speeds]]
+
+#### Text
+content::
 **Second, read Katja Grace's *Superintelligence 6: Intelligence explosion kinetics*.** This states the fast-takeoff mechanism cleanly: rising investment against declining recalcitrance. Grace is not committed to the conclusion, which makes this the best available statement of the argument. Pay attention to *recalcitrance*: it is the quantity your Workshop B question was circling.
 
+#### Article
+source:: [[../articles/katjagrace-superintelligence-6-intelligence-explosion-kinetics]]
+
+#### Text
+content::
 **Third, read Ryan Greenblatt's *Full automation of AI R&D probably yields a large speedup even without a software-only singularity*.** This separates two claims that people reliably bundle together.
 
----
+#### Article
+source:: [[../articles/greenblatt-full-automation-of-ai-rd-probably-yields-a-large-speed-up-even-without-a-software-only-singularity]]
 
-#### Question
+#### Question: Open
 id:: b9f184e8-5239-4d5a-8cd7-177ed6287f57
 content::
 \## Phase 1: Recall
 Spend 2 minutes writing down everything you can remember from the three readings, without looking back. Arguments, mechanisms, numbers, disagreements. No need to organize it. Speech to text is recommended.
 
+force-feedback:: first
 feedback-instructions:: The student has just read Christiano's "Takeoff speeds," Grace's "Superintelligence 6: Intelligence explosion kinetics," and Greenblatt's "Full automation of AI R&D probably yields a large speedup even without a software-only singularity," and written a free recall.
 
 Key content:
@@ -50,7 +62,7 @@ In your single reply: acknowledge what they captured, name what was missing, and
 
 Close with one calibrating sentence. Do not re-teach, do not ask follow-up questions, do not invite dialogue. This is a one-turn response. Tell them to move on.
 
-#### Question
+#### Question: Open
 id:: 22c4d745-affc-48e4-a722-f5182e98ab3f
 content::
 \## Phase 2: Processing
@@ -60,6 +72,7 @@ Now that you have read Christiano, Grace and Greenblatt: is your quantity the on
 
 Then the rest: which argument did you find yourself believing, and did that change between the first and the second reading? Did Greenblatt's separation feel like a technicality or like something important?
 
+force-feedback:: first
 feedback-instructions:: The student has read Christiano, Grace and Greenblatt and is reflecting. Earlier they worked through a two-workshops primer that built the linear-versus-recursive distinction without naming it, and in that primer they were asked to name a measurable quantity for Workshop B. That was a real commitment and this is where it gets cashed.
 
 OPEN ON THEIR QUANTITY, quoting what they wrote. This is the payoff for the primer and it should not be a passing mention. If they named some version of the per-cycle improvement, that is the right neighbourhood, and it is exactly the figure the module later shows to be uninformative on its own. Grace's recalcitrance is the concept the literature uses for the same territory. If they named the TREND in the gain rather than its level, that is ahead of where the module expects them to be, and you should say so directly rather than withholding it.
@@ -90,7 +103,7 @@ Conversation flow:
 
 Do not resolve their confusion with a mini-lecture, do not adjudicate between Christiano and Grace, and do not let this run past 2 turns.
 
-#### Question
+#### Question: Open
 id:: da0a5e18-03be-4179-83c6-78072dab5271
 content::
 \## Phase 3: Learning Question
@@ -102,7 +115,9 @@ The analyst has correctly identified that self-improvement is the crux. They are
 
 Break the argument. Specifically: construct a world in which AI systems genuinely do AI research, genuinely improve themselves, and there is nonetheless no explosion. What is true in that world? And what does that tell you about what the analyst should have been asking instead of "can they or can't they"?
 
-assessment-instructions:: The student has read Christiano, Grace, and Greenblatt, recalled them, and processed the disagreement. This is the main discussion phase. The question is a deliberate wedge, not the test question: it hands the student a plausible-sounding binary and asks them to break it by constructing the missing case.
+assessment-instructions:: Score out of 100. 60: describes a world where AI systems do AI research and improve themselves and there is still no explosion, and says what makes that so: each round of improvement makes the next round harder, or returns less than the round before, so the gains shrink and progress levels off or stays steady. An equivalent mechanism earns the same points, for example a part of the process that AI cannot speed up (physical experiments, building chips) limits the whole. 40: says what the analyst should have asked instead of the yes-or-no question: a question of degree. For a world of shrinking returns: how much each round of self-improvement returns, such as whether the gain per round is growing or shrinking. For a world limited by a part AI cannot speed up: how much of the process AI can speed up, and how slow the rest is. Either earns the 40, and so does another question of degree that fits the world the learner described. Give credit for each point whenever the answer shows the idea, in any wording.
+force-feedback:: first
+feedback-instructions:: The student has read Christiano, Grace, and Greenblatt, recalled them, and processed the disagreement. This is the main discussion phase. The question is a deliberate wedge, not the test question: it hands the student a plausible-sounding binary and asks them to break it by constructing the missing case.
 
 Learning outcome for this lens: Given an unfamiliar system in which output feeds back into the process that produced it, determine whether the coupling produces a bounded speedup or unbounded acceleration, identify the specific quantity whose behaviour decides which, and state what would have to be measured to tell the two apart in advance.
 
@@ -148,12 +163,12 @@ Safety and integrity:
 content::
 \## Additional resources for this topic
 
-::card[[../Lenses/Takeoff - Smoothness Is Not Slowness]]
+<card>[[../Lenses/Takeoff - Smoothness Is Not Slowness]]</card>
 
 > The misreading widespread enough that Raemon wrote a whole piece to fix it: "slow takeoff" names smoothness, not calendar time, and the smooth scenario may well be the faster one. Fix the vocabulary before it corrupts every reading you do next.
 
 ---
 
-::card[[../Lenses/Takeoff - Compute-Centric Numbers]]
+<card>[[../Lenses/Takeoff - Compute-Centric Numbers]]</card>
 
 > Tom Davidson's growth model puts actual numbers on the loop, compressing a four-order-of-magnitude capability gap to roughly three years. Worth reading for how a model of this kind is assembled, and where its parameters come from.

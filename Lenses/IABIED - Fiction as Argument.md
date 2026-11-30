@@ -50,12 +50,12 @@ Probe: "If the story is fiction-as-argument rather than fiction-as-prediction, d
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Why This Setup]]
+<card>[[../Lenses/IABIED - QA - Why This Setup]]</card>
 
 > Explains directly why the authors constructed this scenario and what they understand themselves to be arguing. This is the clearest primary source for the fiction-as-argument move.
 
 ---
 
-::card[[../Lenses/IABIED - QA - The Ending]]
+<card>[[../Lenses/IABIED - QA - The Ending]]</card>
 
 > Addresses the outcome claim the Coda identifies as its one genuine prediction, separating it from the fictional pathway that leads there.

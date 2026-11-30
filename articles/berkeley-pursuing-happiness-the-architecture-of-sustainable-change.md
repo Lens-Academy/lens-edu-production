@@ -236,7 +236,7 @@ Received September 25, 2004
 
 Accepted September 28, 2004 ■
 
-:::hide
+<hide>
 ## References ^references
 
 - Argyle, M. (1999). Causes and correlates of happiness. In D. Kahneman, E. Diener, & N. Schwarz (Eds.), *Well-being: The foundations of hedonic psychology* (pp. 353–373). New York: Russell Sage Foundation.
@@ -372,4 +372,4 @@ Accepted September 28, 2004 ■
 - Warr, P., & Payne, R. (1982). Experience of strain and pleasure among British adults. *Social Science and Medicine, 16*, 1691–1697.
 - Williams, S., & Shiaw, W. T. (1999). Mood and organizational citizenship behavior: The effects of positive affect on employee organizational citizenship behavior intentions. *Journal of Psychology, 133*, 656–668.
 
-:::
+</hide>

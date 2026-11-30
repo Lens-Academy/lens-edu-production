@@ -40,7 +40,7 @@ content::
 
 The essay's bathroom scale is a made-up example. In your life it can be any check you have stopped making because looking hurts a little each time. Examples: a bank balance, an inbox folder, a draft you abandoned, the feedback form from your last talk, the metrics of a project that is not going well. By the essay's account, a blind spot like this may not be on your bugs list at all, because you do not see it. Here is your list anyway:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. That's fine for this exercise."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. That's fine for this exercise.</answer>
 
 Look for something that should be on it and isn't, or a bug on it that you keep not looking at. Then talk it through with the tutor.
 

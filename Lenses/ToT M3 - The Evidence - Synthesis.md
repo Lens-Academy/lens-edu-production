@@ -33,11 +33,11 @@ The skeptical case you read points the same way. It limits the claim to specific
 #### Text
 content::
 If you'd like to do more reading, take a look at the optional lenses here.
-::card[[../Lenses/ToT M3 - Paper - Gerlich]]
+<card>[[../Lenses/ToT M3 - Paper - Gerlich]]</card>
 
-::card[[../Lenses/ToT M3 - Paper - Seifer]]
+<card>[[../Lenses/ToT M3 - Paper - Seifer]]</card>
 
-::card[[../Lenses/ToT M3 - Paper - Gutoreva (Counterargument)]]
+<card>[[../Lenses/ToT M3 - Paper - Gutoreva (Counterargument)]]</card>
 
 #### Question
 id:: 3fd95207-f023-4cb0-ba5e-1b4d5299557d

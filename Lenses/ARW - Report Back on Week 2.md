@@ -15,7 +15,7 @@ content::
 
 At the end of week 2 you planned one experiment in your real life. This is what you wrote:
 
-::answer{id="6f1f87af-f6df-4760-bf72-b2faba7e4152" fallback="You haven't planned a week 2 experiment yet. That's fine: think of anything you tried last week to make progress on a problem in your life, and use that."}
+<answer id="6f1f87af-f6df-4760-bf72-b2faba7e4152">You haven't planned a week 2 experiment yet. That's fine: think of anything you tried last week to make progress on a problem in your life, and use that.</answer>
 
 This week is about motivation: the times you know what to do, remember to do it, and still don't. Before you start, look honestly at how last week's experiment went. Whatever happened is useful, including "I forgot about it on day one". This course judges a technique by whether it changed something on a real problem, not by whether it felt good to learn.
 
@@ -51,7 +51,7 @@ content::
 
 Here is your bugs list from week 1:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You haven't written a bugs list yet. You can write one in the week 1 module, or keep a list of problems you notice in a note and use that."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You haven't written a bugs list yet. You can write one in the week 1 module, or keep a list of problems you notice in a note and use that.</answer>
 
 Click your list, choose "Go to question", and submit the updated version with "Answer again":
 - Cross off bugs that are solved, or no longer matter to you.

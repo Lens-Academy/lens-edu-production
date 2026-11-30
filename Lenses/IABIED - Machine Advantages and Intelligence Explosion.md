@@ -168,24 +168,24 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - How Smart Could Superintelligence Get]]
+<card>[[../Lenses/IABIED - QA - How Smart Could Superintelligence Get]]</card>
 
 > Examines which practical tasks still leave room above human performance and what it would mean for a machine to exceed us across them.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Predicting Superintelligence]]
+<card>[[../Lenses/IABIED - QA - Predicting Superintelligence]]</card>
 
 > Separates uncertainty about the route and timing from the physical and technological case that machine intelligence can eventually surpass us.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Obstacles to Superintelligence]]
+<card>[[../Lenses/IABIED - QA - Obstacles to Superintelligence]]</card>
 
 > Takes the bottlenecks seriously and asks which ones could slow, redirect, or prevent the feedback process described in the chapter.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Power of Intelligence]]
+<card>[[../Lenses/IABIED - QA - Power of Intelligence]]</card>
 
 > Connects cross-domain intelligence to the power gap between species and explains why exceeding humanity on that axis would matter.

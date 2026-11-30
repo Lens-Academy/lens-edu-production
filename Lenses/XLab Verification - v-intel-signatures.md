@@ -78,7 +78,7 @@ feasibility, their sole non-High intelligence mechanism. Three reasons:
 Real-world color: the xAI Memphis behind-the-meter gas turbines were surfaced
 by aerial thermal imaging: the signature and the workaround in one case.
 
-:::callout {title="Architecture changes the picture" tone="blue"}
+<callout title="Architecture changes the picture" tone="blue">
 Power consumption is architecture-dependent, so the same facility can change
 signature without changing size. Scaling an existing architecture by adding
 layers and shifting to a new architecture with a different compute profile
@@ -86,7 +86,7 @@ produce different curves, and inference and training draw differently again.
 See Scher et al., *An International Agreement to Prevent the Premature Creation
 of Artificial Superintelligence*, Appendix D, and connect it back to the
 development picture from earlier in the course.
-:::
+</callout>
 
 \### Procurement, customs, and financial intelligence
 
@@ -175,7 +175,7 @@ source:: [[../widgets/wasil-method-explorer]]
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Scher, Aaron, David Abecassis, Peter Barnett, et al. "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence." *arXiv*, Nov. 2025. [arxiv.org](https://arxiv.org/abs/2511.10783)
 *MIRI's draft international agreement to prevent the premature creation of artificial superintelligence, the treaty text several lessons read against.*
 
@@ -199,4 +199,4 @@ Shavit, Yonadav. "What Does It Take to Catch a Chinchilla? Verifying Rules on La
 
 XLab. "2.3.1 Observable Signatures of Undeclared AI Development." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/intelligence-signatures)
 *The source lesson this page adapts, including the collection map.*
-:::
+</callout>

@@ -27,8 +27,7 @@ The goal is practice and mindset-building, not perfection. By the end of the wee
 
 \### Overview of Week 6 Responsibilities
 
-#### Callout: Overview of Week 6 Responsibilities
-tone:: amber
+<callout title="Overview of Week 6 Responsibilities" tone="amber">
 
 #### Text
 content::
@@ -39,14 +38,13 @@ content::
 - **Prepare and lead** the 1.5h weekly discussion using the Weekly Facilitation Guide below
 - **Use the CD Whatsapp Group** for support and shared learnings ♥️
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 \### Facilitation Guide for Week 6
 
-#### Callout: Facilitation Guide for Week 6
-tone:: neutral
+<callout title="Facilitation Guide for Week 6" tone="neutral">
 
 #### Text
 content::
@@ -54,7 +52,7 @@ content::
 
 *If you have a larger group (>4 participants), please see [[../Lenses/ET FG Resources - Group Size Recommendations|Recommendations on Group Size]] for alternative formats.*
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -67,11 +65,9 @@ content::
 
 *This is the flow we recommend for your 1.5h session, split into parts. Tap each stage to open it. Feel free to adapt the structure to your group - if you have a larger group (>4 participants) or worksheets are still early, see [[../Lenses/ET FG Resources - Group Size Recommendations|Recommendations on Group Size]] for alternative formats.*
 
-#### Callout: Part 1: Welcome & Connection
-tone:: neutral
+<callout title="Part 1: Welcome & Connection" tone="neutral">
 
-#### Callout: 1. 3m · Welcome & Group Check-In
-collapse:: closed
+<callout title="1. 3m · Welcome & Group Check-In" collapse="closed">
 
 #### Text
 content::
@@ -85,10 +81,9 @@ content::
    - Two 20m Mastermind Sessions
    - Whole group discussion to synthesise
 
-#### End Callout
+</callout>
 
-#### Callout: 2. 7m · 1:1 Speed Friending
-collapse:: closed
+<callout title="2. 7m · 1:1 Speed Friending" collapse="closed">
 
 #### Text
 content::
@@ -100,15 +95,13 @@ content::
 
 **If you would like to do a group activity/game instead, see the [[../Lenses/ET FG Resources - Icebreaker Speed Friending Question List|Icebreaker/ Speed Friending Question List]] for some ideas.**
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: Part 2: Worksheet
-tone:: neutral
+<callout title="Part 2: Worksheet" tone="neutral">
 
-#### Callout: 3. 15m · Working on Worksheet Live
-collapse:: closed
+<callout title="3. 15m · Working on Worksheet Live" collapse="closed">
 
 #### Text
 content::
@@ -120,19 +113,17 @@ Ask participants to open the Week 6 Worksheet: "This worksheet is designed to he
 
 - Set aside 10-15 minutes for each person to work on their worksheet independently (if already completed, learners can fine-tune and/or discuss their thinking)
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: Part 3: Mastermind for Two Participants
-tone:: neutral
+<callout title="Part 3: Mastermind for Two Participants" tone="neutral">
 
 #### Text
 content::
 *If you have a larger group (>4 participants), please see [[../Lenses/ET FG Resources - Group Size Recommendations|Recommendations on Group Size]] for alternative formats.*
 
-#### Callout: 4. 20m · Mastermind Session 1
-collapse:: closed
+<callout title="4. 20m · Mastermind Session 1" collapse="closed">
 
 #### Text
 content::
@@ -164,24 +155,21 @@ content::
    - What questions remain that you want to explore further?
    - Goal: Try to support the participant in leaving with clear, actionable takeaways or next steps, and ending with an encouraging note.
 
-#### End Callout
+</callout>
 
-#### Callout: 5. 20m · Mastermind Session 2
-collapse:: closed
+<callout title="5. 20m · Mastermind Session 2" collapse="closed">
 
 #### Text
 content::
 **Repeat the structure above for the second Mastermind participant.**
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: Part 4: Group Discussion & Close
-tone:: neutral
+<callout title="Part 4: Group Discussion & Close" tone="neutral">
 
-#### Callout: 6. 20m · Group Discussion and Synthesis
-collapse:: closed
+<callout title="6. 20m · Group Discussion and Synthesis" collapse="closed">
 
 #### Text
 content::
@@ -209,10 +197,9 @@ content::
    - What might you do differently moving forward? What’s one area you might explore further to increase potential impact?
    - What are your next steps for your thesis or project this week?
 
-#### End Callout
+</callout>
 
-#### Callout: 7. 10m · Outro: Intro to Next Week
-collapse:: closed
+<callout title="7. 10m · Outro: Intro to Next Week" collapse="closed">
 
 #### Text
 content::
@@ -224,13 +211,11 @@ content::
    - Explore this week’s Journaling prompts in their own time, which focus on personal reflection prompts for their life, not just academics
    - Weekly survey on Lens platform to share their feedback
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>
 
-#### Callout: ⭐ Weekly facilitator check-in (click to open)
-tone:: purple
-collapse:: closed
+<callout title="⭐ Weekly facilitator check-in (click to open)" tone="purple" collapse="closed">
 
 #### Text
 content:: A quick check-in to fill in after your session. All questions are optional, and your answers help us improve the guides and support you better!
@@ -267,10 +252,10 @@ content:: Anything else you'd like to share?
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: ✅ Mark attendance for this week
+<callout title="✅ Mark attendance for this week">
 #### Text
 content::
 Ran this week's session? Tick who came on [Your groups](https://lensacademy.org/collab/groups). Open your group, pick this week's session and tick each participant who attended. Sessions nobody has marked yet are flagged there, so you can catch up on earlier weeks too.
-#### End Callout
+</callout>

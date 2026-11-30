@@ -21,7 +21,7 @@ content::
 
 We first prove the following lemma:
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Lemma A.1 (Pinsker's binary inequality).** For $$0 \leq p \leq 1$$ and $$0 < q < 1$$ we have
 
@@ -29,7 +29,7 @@ $$
 2(p-q)^{2} ~\leq~ p \ln \frac{p}{q}+ (1-p) \ln \frac{1-p}{1-q}.
 $$
 
-:::
+</callout>
 
 Define $$f(x) := p \ln x + (1-p) \ln (1-x)$$, so that
 
@@ -63,7 +63,7 @@ $$
 \begin{aligned}\int_{q}^{p} \frac{p-x}{x(1-x)}\, dx&= \int_{p}^{q} \frac{x-p}{x(1-x)}\, dx \\&\geq 4 \int_{p}^{q} (x-p)\, dx = 4 \int_{q}^{p} (p-x)\, dx = 2(p-q)^{2}\end{aligned}
 $$
 
-:::callout {title="Proof of Theorem 4.1" tone="neutral" collapse="closed"}
+<callout title="Proof of Theorem 4.1" tone="neutral" collapse="closed">
 
 We now reduce Theorem 4.1 to the binary inequality Lemma A.1. Recall $$p_{0} + p_{1} = 1$$ and $$q_{0} + q_{1} = 1$$. We handle the boundary case $$q_{x} = 0$$ first, then reduce the interior case directly to Lemma A.1.
 
@@ -81,7 +81,7 @@ $$
 
 So $$(\star)$$ is exactly $$2(p_{0} - q_{0})^{2} \leq p_{0} \ln \tfrac{p_0}{q_0}+ (1 - p_{0}) \ln \tfrac{1 - p_0}{1 - q_0}$$, which is Lemma A.1 with $$p = p_{0}$$ and $$q = q_{0}$$ (here $$0 < q_{0} < 1$$, since $$q_{0}, q_{1} > 0$$).
 
-:::
+</callout>
 
 \## B. Proof of KL non-negativity
 
@@ -93,7 +93,7 @@ $$
 
 (Let $$f(x) := (x - 1) - \ln x$$; then $$f'(x) = 1 - 1/x$$, vanishing only at $$x = 1$$, with $$f''(x) = 1/x^{2} > 0$$, so $$f$$ is strictly convex and attains its unique minimum $$f(1) = 0$$ at $$x = 1$$.)
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Lemma B.1 (Gibbs' inequality).** Let $$P, Q$$ be probability distributions over a finite set $$\mathcal{X}$$, with the conventions $$0 \ln \tfrac{0}{q}:= 0$$ and $$p \ln \tfrac{p}{0}:= \infty$$. Then
 
@@ -103,9 +103,9 @@ $$
 
 with equality iff $$P(x) = Q(x)$$ for every $$x$$ with $$P(x) > 0$$.
 
-:::
+</callout>
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+<callout title="Proof" tone="neutral" collapse="closed">
 
 If $$Q(x) = 0$$ for some $$x$$ with $$P(x) > 0$$, the LHS is $$+\infty$$ and the inequality is strict. Otherwise restrict the sum to $$\{x : P(x) > 0\}$$ (terms with $$P(x) = 0$$ contribute $$0$$ by convention), where every ratio $$Q(x)/P(x)$$ is in $$(0, \infty)$$. Apply $$\ln y \leq y - 1$$ to $$y = Q(x)/P(x)$$:
 
@@ -115,9 +115,9 @@ $$
 
 where the last step uses $$\sum_{x} Q(x) \leq 1 = \sum_{x} P(x)$$ (the sum over $$\{x : P(x) > 0\}$$ may miss some $$Q$$-mass). Negating gives the claim. Equality in $$\ln y \leq y - 1$$ requires $$y = 1$$ for every $$x$$ with $$P(x) > 0$$, i.e. $$Q(x) = P(x)$$ there; equality in $$\sum Q \leq \sum P$$ then forces $$Q$$ to have no mass outside $$\mathrm{supp}\,P$$. Both together give $$P = Q$$ on all of $$\mathcal{X}$$.
 
-:::
+</callout>
 
-:::callout {title="Proof of Theorem 2.2" tone="neutral" collapse="closed"}
+<callout title="Proof of Theorem 2.2" tone="neutral" collapse="closed">
 
 *Part (a).* Apply Lemma B.1 with $$\mathcal{X}= \mathbb{B}^{n}$$, $$P(x_{1:n}) = \nu(x_{1:n})$$, $$Q(x_{1:n}) = \rho(x_{1:n})$$. Both are probability distributions on $$\mathbb{B}^{n}$$ since $$\nu$$ and $$\rho$$ are environments. The lemma gives $$D_{n}(\nu \parallel \rho) \geq 0$$ with the stated equality condition.
 
@@ -129,7 +129,7 @@ $$
 
 with equality iff $$\nu(\cdot \mid x_{<t}) = \rho(\cdot \mid x_{<t})$$. Multiply by $$\nu(x_{<t}) \geq 0$$ and sum over $$x_{<t}$$: this gives $$d_{t}(\nu \parallel \rho) \geq 0$$, as a sum of non-negative terms. Equality forces every $$x_{<t}$$ with $$\nu(x_{<t}) > 0$$ to contribute a vanishing inner sum, which is exactly the stated condition.
 
-:::
+</callout>
 
 \## C. Model Class $${\mathcal{M}}$$
 

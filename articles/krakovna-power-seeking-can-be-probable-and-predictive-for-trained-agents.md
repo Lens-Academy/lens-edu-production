@@ -311,7 +311,7 @@ We made various simplifying assumptions, and we would like to see future work re
     Significant distributional shift: no training states are reachable from the new state $s_{\text{new}}$
     
 
-:::hide
+<hide>
 ### Acknowledgements. ^acknowledgements
 
 Thanks to Rohin Shah, Mary Phuong, Ramana Kumar, Geoffrey Irving, and Alex Turner for helpful feedback.
@@ -327,4 +327,4 @@ Thanks to Rohin Shah, Mary Phuong, Ramana Kumar, Geoffrey Irving, and Alex Turne
 -   Turner (2022) Alexander Matt Turner. Reward is not the optimization target. Alignment Forum, 2022. URL [https://www.alignmentforum.org/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target](https://www.alignmentforum.org/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target).
 -   Turner and Tadepalli (2022) Alexander Matt Turner and Prasad Tadepalli. Parametrically retargetable decision-makers tend to seek power. _Neural Information Processing Systems_, 2022. URL [https://arxiv.org/abs/2206.13477](https://arxiv.org/abs/2206.13477).
 -   Turner et al. (2021) Alexander Matt Turner, Logan Smith, Rohin Shah, Andrew Critch, and Prasad Tadepalli. Optimal policies tend to seek power. _Neural Information Processing Systems_, 2021. URL [https://arxiv.org/abs/1912.01683](https://arxiv.org/abs/1912.01683).
-:::
+</hide>

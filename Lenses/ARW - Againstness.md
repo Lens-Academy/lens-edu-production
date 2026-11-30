@@ -51,7 +51,7 @@ content::
 
 Here is your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Think of a recent moment when stress made you say or decide something you regretted."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Think of a recent moment when stress made you say or decide something you regretted.</answer>
 
 Pick a bug where stress makes you think or act worse than you would like. Typical moments are getting feedback on your work, a disagreement with a colleague, a rejection, or a deadline. A mild one is fine, and a code word is enough.
 

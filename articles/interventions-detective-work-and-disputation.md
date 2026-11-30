@@ -165,7 +165,7 @@ Do you recognise any unhelpful thinking styles you might have been using?
 
 In the next module, we will discuss how you can develop balanced thoughts to replace any unhelpful thoughts, and ultimately improve your mood.
 
-:::hide
+<hide>
 ## **About The Modules** ^about-the-modules
 
 ## **BACKGROUND** ^background
@@ -198,4 +198,4 @@ This module forms part of:
 
 Nathan, P., Rees, C., Lim, L., & Correia, H. (2003). *Back from the Bluez*. Perth, Western Australia: Centre for Clinical Interventions
 
-:::
+</hide>

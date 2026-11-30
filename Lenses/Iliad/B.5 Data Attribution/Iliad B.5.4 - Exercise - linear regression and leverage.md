@@ -16,7 +16,7 @@ synced_from:
 
 #### Text
 content::
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.2 (Linear regression).** Consider linear regression with training data $$\{(x_{i},y_{i})\}_{i=1}^{n}$$, $$x_{i}\in\mathbb{R}^{p}$$, and squared loss $$L(w,(x_{i},y_{i})) = \tfrac{1}{2}(y_{i} - w^{\top} x_{i})^{2}$$. Write $$A := \sum_{i} x_{i} x_{i}^{\top}$$. In this case the minimizer, the influence function, and the exact LOO update all have closed-form solutions. We will see that in general the influence functions can diverge in extreme cases.
 
 **(a)** Derive the minimizer $$w^{*}$$ by setting $$\nabla_{w} L(w) = 0$$. Show that $$w^{*} = A^{-1}\sum_{i} x_{i} y_{i}$$.
@@ -46,9 +46,9 @@ w^{*}_{(-j)}- w^{*} \;=\; -\,A^{-1}x_{j}\,r_{j}\,\bigl(1 + h_{j} + h_{j}^{2}+ h_
 $$
 
 The IF prediction is the $$h_{j}^{0}$$ leading term. Discuss the two regimes $$h_{j} \to 0$$ and $$h_{j} \to 1$$: when does keeping only the linear term suffice, and when do all the higher-order corrections matter?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *(a)* The gradient of the training loss is $$\nabla_{w} L(w) = -\sum_{i} x_{i}(y_{i} - x_{i}^{\top} w) = -\sum_{i} x_{i} y_{i} + Aw$$. Setting this to zero gives $$Aw^{*} = \sum_{i} x_{i} y_{i}$$, hence $$w^{*} = A^{-1}\sum_{i} x_{i} y_{i}$$.
 
@@ -107,9 +107,9 @@ In the two limiting regimes:
 
 This is a clean demonstration that even in a strictly convex, fully-converged setting the linearization in Definition 2.2 loses control over precisely the points one most wants to attribute — the ones the model could not fit without them. The lesson generalizes: high-leverage / outlier examples are exactly where IF approximations should be distrusted, and the modern fixes from Section 2.2 (damping, GNH, PBRF) all address related but more severe versions of the same issue.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (What is leverage?).** The quantity $$h_{j} = x_{j}^{\top} A^{-1}x_{j}$$ that appeared in Exercise 2.2 measures how *unusual* the input $$x_{j}$$ is relative to the bulk of the design. To see this, observe that $$\widehat\Sigma_{xx}:= A/n = \tfrac{1}{n}\sum_{i} x_{i} x_{i}^{\top}$$ is the empirical second-moment matrix of the inputs, so
 
@@ -121,7 +121,7 @@ is $$1/n$$ times a *Mahalanobis-style* squared norm of $$x_{j}$$, taken in the m
 
 Figure 1 illustrates the effect on a simple linear regression: removing a low-leverage point (A, near the bulk of the data) barely changes the fit, and the IF approximation is accurate. Removing a high-leverage point (B, an outlier on the $$x$$-axis) changes the fit dramatically, and the IF underestimates the true LOO effect.
 
-:::
+</callout>
 
 ![Influence approximation vs. LOO ground truth for a linear regression. Left: the full dataset. Centre: removing the low-leverage point A () barely perturbs the fit; the IF prediction closely matches LOO. Right: removing the high-leverage point B () moves the regression line substantially; the IF underestimates the true change. Note that both points have the same parameter influence.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/iliad-b5-if-vs-loo.png)
 

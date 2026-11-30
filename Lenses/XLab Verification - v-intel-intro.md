@@ -21,17 +21,17 @@ The real problem here is ambiguity. A hundred-megawatt building full of accelera
 
 The goal is that by the end you should be able to take signals, whether they’re thermal plumes, an import spike, a suspicious hiring wave, and say three things about it: what it establishes, what else would explain it, and what it justifies doing next.
 
-:::callout {title="“National technical means”" tone="neutral" collapse="closed"}
+<callout title="“National technical means”" tone="neutral" collapse="closed">
 The treaty term for a state’s own collection: reconnaissance satellites, signals interception, remote sensors. The phrase entered treaty law with SALT I and the ABM Treaty in 1972, chosen because neither superpower would write “spy satellites” into a legal document. When the readings say NTM, read: our own intelligence, which we decline to describe.
-:::
+</callout>
 
-:::callout {title="One vocabulary note" tone="neutral" collapse="closed"}
+<callout title="One vocabulary note" tone="neutral" collapse="closed">
 Wasil and coauthors, whose [[../Lenses/XLab Verification - v-intel-signatures|taxonomy]] you’ll read next, count whistleblowers among national technical means. This course teaches the whistleblower in Unit 8 instead, because a tip’s content and the person who risks carrying it raise different questions. When the two carve differently, follow the course’s grouping and cite the paper’s.
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "2.3 Intelligence: Watching Without Permission." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/intelligence-intro)
 *The source lesson this page adapts.*
-:::
+</callout>

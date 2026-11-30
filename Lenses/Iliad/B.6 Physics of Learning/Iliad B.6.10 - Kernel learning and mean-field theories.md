@@ -45,7 +45,7 @@ $$
 
 Note that the action here is quadratic in function values, so this is still a Gaussian process!
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.5 (★) (Bayesian lazy learning: kernel ridge regression from the Gaussian posterior).** Lazy gradient flow at large width solved itself in Section 4.3: the NTK froze, and the $$k$$-th kernel eigenmode of the residual decayed as $$e^{-\eta s_k^2t}$$, so that it is learned at the characteristic time $$t_{k} = 1/(\eta s_{k}^{2})$$. Here you derive the Bayesian-learning version of the same statement, with $$\beta$$ in the role of training time. Restricted to the training values $$\mathbf{f} = (f(x^{1}),\ldots,f(x^{n}))$$, the prior is Gaussian with covariance the kernel matrix $$\hat K^{\mu\nu}:= K(x^{\mu},x^{\nu})$$, so the posterior on training values is
 
 $$
@@ -77,9 +77,9 @@ $$
 $$
 
 The posterior mean is *kernel ridge regression* with ridge $$\beta^{-1}$$ (Appendix B.4), and $$\beta\to\infty$$ interpolates the data exactly. [*Hint:* the exponent is quadratic in $$f$$; complete the square, and use the Woodbury identity to relate the two natural forms of the answer.]
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Completing the square, the exponent is $$-\frac{1}{2}\mathbf{f}^{T}A^{-1}\mathbf{f} + \beta\,\mathbf{y}^{T}\mathbf{f} + \mathrm{const}$$ with $$A^{-1}= \hat K^{-1}+\beta I_{n}$$, so the posterior is Gaussian with covariance $$A$$ and mean $$\boldsymbol\mu = \beta A\mathbf{y} = \beta(\hat K^{-1}+\beta I_{n})^{-1}\mathbf{y} = \hat K(\hat K+\beta^{-1}I_{n})^{-1}\mathbf{y}$$ (multiply through by $$\hat K$$).
 
@@ -89,7 +89,7 @@ The posterior mean is *kernel ridge regression* with ridge $$\beta^{-1}$$ (Appen
 
 **(d)** Varying the exponent of $$P[f]$$ with respect to $$f(x)$$ gives the stationarity equation $$\int dx'\,K^{-1}(x,x')\mu(x') + \beta\sum_{\mu}(\mu(x^{\mu})-y^{\mu})\,\delta(x-x^{\mu}) = 0$$, that is $$\mu(x) = -\beta\sum_{\mu} K(x,x^{\mu})(\mu(x^{\mu})-y^{\mu})$$. Evaluating at the training points gives a closed linear system whose solution is (a), and substituting back yields the stated $$\mu(x)$$. The covariance is the inverse of the quadratic form, $$\Sigma = (K^{-1}+\beta\,\delta_{\rm data})^{-1}$$, which the Woodbury identity converts into the stated form. As $$\beta\to\infty$$ this pins $$\mu(x^{\mu}) = y^{\mu}$$: noiseless GP interpolation; finite $$\beta$$ is ridge regularization with ridge $$\beta^{-1}$$.
 
-:::
+</callout>
 
 These equations embody what's sometimes known as *kernel regression*, with *ridge parameter* $$\beta^{-1}=T$$. (Appendix B.4 derives the same formula for a finite linear model, with no Bayesian input.) If the training samples are sufficiently dense, the mean can be an approximated by an integral in terms of the untrained kernel
 
@@ -143,15 +143,15 @@ The reason mean-field theory is exact here is worth stating in a form that carri
 
 For a finite-dimensional lattice, where each spin has a few strongly coupled neighbors, steps 1–2 are approximations. For the $$1/N$$ all-to-all model they become exact as $$N\to\infty$$: the mean field is an average of $$N$$ weakly correlated terms, and the law of large numbers kills its fluctuations. Networks in mean-field scaling will turn out to be models of exactly this kind.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.1 (Curie–Weiss by fixed-point iteration).** Solve (5.2) numerically by the fixed-point iteration $$m^{(k+1)}= \tanh\big(\beta(m^{(k)}+B)\big)$$, for $$\beta$$ below and above $$1$$ and for a few values of $$B$$, and watch the iteration converge. Which fixed points are stable? Keep this iteration in mind: we will meet its infinite-dimensional cousin below.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The iteration converges geometrically to a stable fixed point, at rate set by the slope $$\beta\,(1-m^{2})$$ of the right-hand side there. For $$\beta<1$$ the only fixed point is $$m=0$$ and it is stable. For $$\beta>1$$ the fixed point $$m=0$$ has slope $$\beta>1$$ and is unstable: any seed away from it flows to one of the two nonzero fixed points $$\pm m^{*}$$, which are stable, and a small $$B$$ selects the one with the sign of $$B$$ (the other survives as a stable fixed point too, the metastable state of Section 2.5). Its infinite-dimensional cousin is the fixed-point iteration for the McKean–Vlasov equation in Section 5.2.
 
-:::
+</callout>
 
 \#### 5.1.2 The general shape of a mean-field model
 

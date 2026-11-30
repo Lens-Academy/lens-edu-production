@@ -21,52 +21,52 @@ We think a capstone is done when its named reader could pick it up, act on it, a
 
 The bank labels each brief with a type. Find yours. If your project is a hybrid, take the checklist of the type your reader would name.
 
-:::callout {title="Spec (regime spec, reporting rules, attestation spec, security baseline, channel or hotline design)" tone="blue" collapse="closed"}
+<callout title="Spec (regime spec, reporting rules, attestation spec, security baseline, channel or hotline design)" tone="blue" collapse="closed">
 - Every rule names who does what, when, and what evidence it produces.
 - At least one claim in the spec is checkable by a named verifier, and the spec says how.
 - Each rule, or an annex, states the cheapest evasion it leaves open.
 - The cost or burden on the complying party is stated, even roughly.
 - What the spec does not cover is stated in one place, not scattered.
-:::
+</callout>
 
-:::callout {title="Analysis (threat model, scenario or sensitivity analysis, signature analysis, feasibility assessment, costing)" tone="blue" collapse="closed"}
+<callout title="Analysis (threat model, scenario or sensitivity analysis, signature analysis, feasibility assessment, costing)" tone="blue" collapse="closed">
 - The question is stated in one sentence at the top and answered in the conclusion.
 - The method is described so a reader could repeat it with the same sources.
 - Every number has a source or a shown calculation; estimates are labelled as yours.
 - The adversary's cheapest counter to your conclusion is named.
 - There is a "what would change my answer" section: the inputs the conclusion is most sensitive to.
-:::
+</callout>
 
-:::callout {title="Design (protocol, attack tree, custody chain, decision framework)" tone="blue" collapse="closed"}
+<callout title="Design (protocol, attack tree, custody chain, decision framework)" tone="blue" collapse="closed">
 - The claim the design establishes is stated: what a verifier can conclude when it works.
 - Each step names its prover, verifier, and the evidence that passes between them.
 - Trust assumptions are listed in one place.
 - The strongest bypass is described, with the step it exploits.
 - The residual trust, what still has to be taken on faith, is named.
-:::
+</callout>
 
-:::callout {title="Dossier or case study (chokepoint dossier, custody regime case study, stock-and-flow cases)" tone="blue" collapse="closed"}
+<callout title="Dossier or case study (chokepoint dossier, custody regime case study, stock-and-flow cases)" tone="blue" collapse="closed">
 - Each load-bearing fact comes from more than one source, or is flagged single-source.
 - The comparison or ranking uses stated criteria a reader could apply to a new case.
 - What transfers to compute verification, and what does not, gets its own section.
 - There is a confidence-and-gaps section: what you could not find, and where you looked.
-:::
+</callout>
 
-:::callout {title="Memo or decision rubric (evidentiary rubric, decision memo)" tone="blue" collapse="closed"}
+<callout title="Memo or decision rubric (evidentiary rubric, decision memo)" tone="blue" collapse="closed">
 - It is written to the named reader, in their vocabulary, at their length.
 - The recommendation is in the first paragraph.
 - The rubric or decision rule is usable by someone who has not read the memo.
 - The case against the recommendation is stated fairly, in a paragraph the opponent would recognise.
 - The trigger for revisiting the recommendation is named.
-:::
+</callout>
 
-:::callout {title="Notebook or dataset (reproducible chart, dataset with methods note)" tone="blue" collapse="closed"}
+<callout title="Notebook or dataset (reproducible chart, dataset with methods note)" tone="blue" collapse="closed">
 - Someone else can run it from the repository with the instructions given.
 - Every data source is named with its date and where it was retrieved.
 - Normalisation and exclusion choices are documented, with the alternative you did not take.
 - The chart and its caveat travel together: no figure without the sentence that limits it.
 - A short methods note says what the figure can and cannot support.
-:::
+</callout>
 
 \## Three things every submission carries
 

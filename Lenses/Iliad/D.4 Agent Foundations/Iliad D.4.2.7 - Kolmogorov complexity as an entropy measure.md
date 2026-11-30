@@ -25,7 +25,7 @@ Algorithmic thermodynamics, developed by Ebtekar and Hutter on foundations laid 
 
 We begin by fixing a universal computer $$U$$, which may concretely be regarded as an interpreter for a general-purpose programming language. Every coarse-grained state $$x$$ of a physical system is identified, via the coarse-graining's encoding, with a finite binary string, so that the notion of a program that outputs $$x$$ is well defined.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 7.1 (Description Complexity).** The *Kolmogorov complexity* (or description complexity) $$K(x)$$ of a string $$x$$ is the length, in bits, of the shortest program that outputs $$x$$ when run on $$U$$. The *conditional complexity* $$K(x \mid y)$$ is the length of the shortest program that outputs $$x$$ when given $$y$$ as auxiliary input. The *algorithmic mutual information* between two strings is
 
@@ -35,7 +35,7 @@ $$
 
 the number of bits that a description of one saves in describing the other.[^2]
 
-:::
+</callout>
 
 The appropriate interpretation of $$K(x)$$ is *optimal lossless compression*: the size of the smallest self-contained representation from which $$x$$ can be regenerated exactly. Several examples serve to calibrate the scale of this quantity. A string of one million zeros has negligible complexity, since a fifteen-byte program suffices to print it. The first million digits of $$\pi$$ likewise have negligible complexity, despite passing every statistical test for randomness, because a short program computes them. A string of one million bits obtained directly from a quantum random-number generator has complexity close to one million bits: almost surely there is no structure to exploit, and the shortest "program" is essentially the string quoted verbatim. A state of $$10^{23}$$ particles confined to one corner of a box has low complexity, since a short loop prints the repeated coordinates, whereas a generic thermalized state has complexity near the full length of its encoding. These examples support a crisp characterization of the algorithmic notion: low entropy corresponds precisely to compressibility, a property of the individual state $$x$$ that makes no reference to any ensemble.
 

@@ -186,7 +186,7 @@ with $\beta_{0i}$ reflecting the intercept for the reference group (MA) at pre-i
 
 Within-group effect sizes were calculated by dividing the prepost mean difference in each condition by that condition's preintervention SD (53) adjusted to account for the overall prepost correlation for each outcome (see equation 8 in refs. 54 and 55). Between-group effect sizes for each contrast were calculated by subtracting within-group effect sizes (56, 57).
 
-:::hide
+<hide>
 **ACKNOWLEDGMENTS.** This research was supported by the Yoga Science Foundation; the Mind & Life Institute Varela and 1440 award programs; the American Psychological Association; and the National Institutes of Health (NIH) National Center for Complementary and Integrative Health Grants F32AT009508, R21AT008493, and R01AT008685 and National Center for Advancing Translational Sciences Grant UL1TR000005. The content is solely the responsibility of the authors and does not necessarily represent the official views of the NIH or the foundation funders.
 
 1. Holt-Lunstad J, Smith TB, Baker M, Harris T, Stephenson D (2015) Loneliness and social isolation as risk factors for mortality: A meta-analytic review. *Perspect Psychol Sci* 10:227–237.
@@ -246,4 +246,4 @@ Within-group effect sizes were calculated by dividing the prepost mean differenc
 55. Wiseheart M (2014) Effect size calculator. Available at <https://www.yorku.ca/ncepeda/effsize.html>. Accessed July 5, 2018.
 56. Klauer KJ (2001) *Handbuch Kognitives Training* (Hogrefe, Boston). German.
 57. Lenhard W, Lenhard A (2016) Calculation of effect sizes. *Psychometrika*. Available at [https://www.psychometrica.de/effect\\_size.html](https://www.psychometrica.de/effect_size.html). Accessed May 16, 2018.
-:::
+</hide>

@@ -57,8 +57,8 @@ feedback-instructions:: Same case: Martin's PNSE study. A good answer picks evid
 content::
 \## Going further
 
-::card[[../Lenses/EA - When a whole literature misleads]]
+<card>[[../Lenses/EA - When a whole literature misleads]]</card>
 > How even a large set of positive studies and meta-analyses can confirm something false, the critical review of meditation research by insiders, and Ioannidis's famous argument.
 
-::card[[../Lenses/EA - Describing experience carefully]]
+<card>[[../Lenses/EA - Describing experience carefully]]</card>
 > A psychologist's method for getting more trustworthy reports of inner experience, and its limits.

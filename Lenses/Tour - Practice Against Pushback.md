@@ -9,13 +9,13 @@ tutor_minutes: 6
 
 #### Text
 content::
-:::callout {title="What this page demonstrates" tone="blue"}
+<callout title="What this page demonstrates" tone="blue">
 A **Roleplay segment**: a conversation with a character the author wrote, which the learner can hold by typing or by speaking. The learner can also edit the scenario before starting, so the practice matches the argument they actually expect to have.
 
 On a real course this is where a learner argues the subject matter against a persona the author built for it: a policymaker who wants a one-line answer, a participant who is confidently wrong, a colleague who disagrees. Here the topic is this platform, because you have just used it and therefore have something to say about it.
 
 About five minutes. Jordan will wind down on their own, and will end by telling you what would change their mind.
-:::
+</callout>
 
 #### Roleplay
 id:: 871ac1d9-69d9-4021-a013-9b2b450df736
@@ -62,6 +62,6 @@ In the feedback, spend at most two sentences on the assessment itself. Then, in 
 
 #### Text
 content::
-:::callout {title="Where this goes" tone="neutral" collapse="closed"}
+<callout title="Where this goes" tone="neutral" collapse="closed">
 Roleplay transcripts are assessed the same way written answers are, against a rubric the author wrote, and the result feeds the same progress record. For courses that run in cohorts, the pattern across a group is what a facilitator reads before the weekly meeting: not who finished, but where the argument broke.
-:::
+</callout>

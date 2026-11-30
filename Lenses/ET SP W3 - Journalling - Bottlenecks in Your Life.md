@@ -35,8 +35,7 @@ content::
 Which bottlenecks could you influence, even a little, this week? What small experiments, changes, or actions could help you move past one of these blocks? What support might you need from yourself (i.e., more kindness) or from loved ones to work on this?
 optional:: true
 
-#### Callout: ⭐ Quick check-in on this week's journalling
-tone:: purple
+<callout title="⭐ Quick check-in on this week's journalling" tone="purple">
 
 #### Question: Rating
 id:: a94df7b6-5b05-4f11-a6b3-59a4e2fe5c9d
@@ -45,9 +44,7 @@ low-label:: Not meaningful
 high-label:: Very meaningful
 optional:: true
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 94d0fb97-0adf-4b2c-b0be-0183e4dde221
@@ -55,6 +52,6 @@ content:: Anything you'd like to share about this week's journalling prompts? Wh
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

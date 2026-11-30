@@ -47,13 +47,13 @@ Training stories are not an intervention per se, but rather a way of thinking ab
 
 **Curriculum learning provides a systematic framework for structuring training to prevent goal misgeneralization by controlling how complexity increases over time.** Traditional approaches to goal misgeneralization often treat training data as static—either you have diverse environments or you don't, either you break correlations or you don't. Curriculum learning changes this by recognizing that the order and progression of training experiences fundamentally shapes what algorithms emerge. Instead of hoping that random sampling from diverse data will prevent proxy goals, curriculum approaches deliberately sequence training to build robust causal understanding while systematically undermining spurious correlations (Bengio et al., 2009, Curriculum Learning).
 
-:::callout {title="Definition 7.11 — Curriculum Learning" tone="neutral" collapse="closed"}
+<callout title="Definition 7.11 — Curriculum Learning" tone="neutral" collapse="closed">
 
 Curriculum learning is a training strategy that presents data to machine learning models in a meaningful order, typically progressing from easier to harder examples, to improve learning efficiency and generalization performance.
 
 (Wang et al., 2021, A Survey on Curriculum Learning)
 
-:::
+</callout>
 
 The basic point connects to the things we talked about in the learning dynamics section. Rather than leaving the search through algorithm space to chance, curriculum learning shapes which solutions become discoverable by controlling the sequence of optimization pressures the system encounters.
 
@@ -205,7 +205,7 @@ Classical learning theory assumes each parameter setting corresponds to a unique
 
 **Classical learning theory's tools fail completely when applied to these "singular" models.** The mathematical techniques that work for linear regression—counting parameters, using standard approximations, making clean theoretical predictions—all assume each parameter contributes independently to algorithmic complexity. In neural networks, parameters interact in complex ways where massive numbers of parameters might collaborate to implement simple computational patterns, while other parameters might be completely redundant. This breakdown is called "singularity" in mathematical terms. The parameter-to-function mapping develops degeneracies and redundancies that violate the assumptions underlying classical statistical tools. Standard approximations like the Laplace approximation become invalid. Parameter counting becomes meaningless as a complexity measure. The neat relationship between parameter count and generalization completely disappears (Murfet et al., 2020, Deep Learning is Singular, and That's Good).
 
-:::callout {title="Free energy minimization for machine learning — Optional · 1 min read" tone="neutral" collapse="closed"}
+<callout title="Free energy minimization for machine learning — Optional · 1 min read" tone="neutral" collapse="closed">
 
 Sumio Watanabe's Free Energy Formula makes this intuitive tradeoff mathematically precise:
 
@@ -219,7 +219,7 @@ The second term penalizes complexity: $\lambda \log n$ measures the algorithmic 
 
 The balance between accuracy and complexity changes as training progresses. Early in training (small $n$), the complexity penalty dominates, so simple algorithms are preferred even if they have higher loss. Later in training, the accuracy term dominates, so complex but accurate algorithms become preferred. This creates "phase transitions" where the preferred algorithmic solution suddenly switches.
 
-:::
+</callout>
 
 **Empirical Evidence: Opposing Staircases.** Researchers tracking both loss and estimated complexity during training observe "opposing staircases" - each sudden drop in loss is accompanied by a jump in algorithmic complexity. This validates SLT's prediction that learning proceeds through discrete phase transitions from simple, high-loss solutions to complex, low-loss solutions rather than gradual refinement of a single algorithm.
 

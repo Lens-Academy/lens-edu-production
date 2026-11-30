@@ -83,7 +83,7 @@ which is the $$g$$-orthogonal projection of $$Y$$ onto $$\mathrm{col}(X)$$ ("wei
 
 **More parameters than data, $$P>n$$.**  If $$d>n$$, or more generally if the columns of $$X$$ are linearly dependent, then $$X^{T}X$$ is singular. The normal equations still have solutions (Exercise B.1(b)), but now infinitely many: an affine subspace of $${\mathbb{R}}^{P}$$ of dimension $$P-\mathrm{rank}(X)$$. If moreover $$X$$ has full row rank $$n$$, then $$Y\in\mathrm{col}(X)$$ and *every* solution interpolates the data exactly, $$X\theta = Y$$, with zero loss. The loss has no way to prefer one of them. Something else must make the choice; that is the subject of Appendix B.3, and it is where kernels come from. Far from being an edge case, $$P>n$$ is the normal situation for neural networks.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise B.1 (Least squares by hand).** **(a)** Differentiate $${{\mathcal L}}_{\theta} = \frac{1}{2}|X\theta-Y|^{2}$$ with respect to a single coordinate $$\theta^{j}$$, assemble the components into (B.4), and derive the normal equations (B.5). Explain geometrically why they say that the residual is orthogonal to every column of $$X$$.
 
 **(b)** Show that if $$X$$ has full column rank then $$X^{T}X$$ is positive definite, so that (B.6) is the unique minimizer. Show that the normal equations are always consistent (*i.e.* $$X^{T}Y\in\mathrm{col}(X^{T}X)$$), and that if $$P>n$$ they have infinitely many solutions.
@@ -97,9 +97,9 @@ $$
 Find $$\theta_{*}$$, the predictions, the residual, and the loss. Is the remaining error a failure of optimization or of representation?
 
 **(d)** Repeat (c) with the weighted loss (B.7) for $$g = \mathrm{diag}(1,4,1)$$, which trusts the middle data point four times as much as the others. Check that the fitted function changes.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** $$\partial{{\mathcal L}}/\partial\theta^{j} = \sum_{\mu} X^{\mu}{}_{j}\big(\sum_{k} X^{\mu}{}_{k}\theta^{k} - y^{\mu}\big) = [X^{T}(X\theta-Y)]_{j}$$. The $$j$$-th normal equation sets the inner product of the $$j$$-th column of $$X$$ with the residual to zero, so $$\Delta_{*}\perp\mathrm{col}(X)$$; hence $$X\theta_{*}$$ is the orthogonal projection of $$Y$$ onto $$\mathrm{col}(X)$$.
 
@@ -109,7 +109,7 @@ Find $$\theta_{*}$$, the predictions, the residual, and the loss. Is the remaini
 
 **(d)** $$X^{T}gX = \mathrm{diag}(6,2)$$ and $$X^{T}gY = (2,0)^{T}$$, so $$\theta^{g}_{*} = (1/3,0)^{T}$$: the constant function $$1/3$$, pulled toward the heavily weighted middle label $$y=0$$. Residual $$(-2/3,1/3,-2/3)^{T}$$. A different metric on $${\mathbb{R}}^{n}$$ gives a different fit.
 
-:::
+</callout>
 
 \### B.2 Linear regression with nonlinear features
 
@@ -147,7 +147,7 @@ One fixed extra feature can make a hard problem linear. Left: two classes of poi
 
 Why would one ever want a very large $$P$$? Figure 12 gives the classic answer. Two classes of points on concentric rings cannot be separated by a line in the plane. Append one fixed feature, $$\psi(u,v) = (u,\,v,\,c\,(u^{2}+v^{2}))$$, and the classes become separable by a plane in $${\mathbb{R}}^{3}$$: a model that is linear in the lifted coordinates is a circle in the original ones. The price is that $$P$$ grows fast. All monomials of degree $$3$$ in $$d=1000$$ input coordinates already give $$P = \binom{1002}{3}\approx 1.7\times 10^{8}$$, and Gaussian bumps centered at every point of a continuum give $$P=\infty$$. Yet there are only $$n$$ data points, and the fit is determined by $$n$$ numbers. Nothing about the problem should require a $$P\times P$$ inverse — so where does $$P$$ actually enter? Answering that question honestly is the content of the next two sections.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise B.2 (A three-point feature calculation).** Take the same three points $$x\in\{-1,0,1\}$$ with labels $$y=x^{2}$$ as in Exercise B.1(c), but now the feature map $$\psi(x) = (1,\,\sqrt{2}\,x,\,x^{2})$$.
 
 **(a)** Form the feature matrix $$\Psi$$ and find coefficients $$\theta$$ that interpolate all three labels. The representational failure of Exercise B.1(c) is gone: what changed?
@@ -157,9 +157,9 @@ Why would one ever want a very large $$P$$? Figure 12 gives the classic answer. 
 **(c)** If the last feature is replaced by $$c\,x^{2}$$ for some $$c\neq 0$$, what changes: the fitted function, its coefficient, or both?
 
 **(d)** Write the inner product $$K(x,z) := \psi(x)\cdot\psi(z)$$ in closed form, without vector notation. This is a preview of Appendix B.3.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** $$\Psi = \begin{pmatrix}1 & -\sqrt{2} & 1 \\ 1 & 0 & 0 \\ 1 & \sqrt{2} & 1\end{pmatrix}$$, which is invertible ($$P=n=3$$), so exactly one $$\theta$$ interpolates: $$\theta = (0,0,1)^{T}$$, giving $$f_{\theta}(x) = x^{2}$$ and predictions $$(1,0,1)^{T}$$. What changed is that $$Y$$ now lies in $$\mathrm{col}(\Psi) = {\mathbb{R}}^{3}$$.
 
@@ -169,4 +169,4 @@ Why would one ever want a very large $$P$$? Figure 12 gives the classic answer. 
 
 **(d)** $$K(x,z) = 1+2xz+x^{2}z^{2} = (1+xz)^{2}$$.
 
-:::
+</callout>

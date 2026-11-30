@@ -59,9 +59,9 @@ feedback-instructions:: Reply in 60 to 120 words, short paragraphs, no lists. Sa
 
 #### Text
 content::
-:::callout {tone="neutral"}
+<callout tone="neutral">
 The authors want a setting where U and T differ in *reasoning power*, creating a scenario where T may not be able to follow the reasoning steps of U without explanation. Competitive programming is a field where solutions can be hard to find but easy to explain, making it a great fit for this evaluation.
-:::
+</callout>
 {>>{"author":"Elias's AI","timestamp":1789040126953}@@XLab's own note, inserted at this point in the paper. Two typos in XLab's text ("explanantion", "makingit") corrected.<<}
 
 #### Article
@@ -87,10 +87,10 @@ feedback-instructions:: Reply in 60 to 120 words, short paragraphs, no lists. Sa
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Sreevatsa, Ashwin, Sebastian Prasanna, and Cody Rushing. "Basic Legibility Protocols Improve Trusted Monitoring." *arXiv*, 9 Feb. 2026. [arxiv.org](https://arxiv.org/abs/2602.10153)
 *The reading this lesson is built around: a control evaluation in the APPS backdooring setting testing whether letting the untrusted model explain its code helps the blue team more than the red team. This part covers the introduction and the experimental setting.*
 
 XLab. "Basic legibility protocols improve trusted monitoring (guided)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/legibility-guided)
 *The source lesson this page adapts.*
-:::
+</callout>

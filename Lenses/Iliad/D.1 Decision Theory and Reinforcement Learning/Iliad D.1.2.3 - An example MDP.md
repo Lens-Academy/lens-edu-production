@@ -27,15 +27,15 @@ From $$s_{0}$$, action $$a_{L}$$ leads deterministically to $$s_{L}$$ with rewar
 
 Let $$\pi_{L}$$ denote the policy that always selects $$a_{L}$$, and $$\pi_{R}$$ the policy that always selects $$a_{R}$$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.1.** Using the Bellman equation from Exercise 1.1, verify that
 
 $$
 V_{\pi_L}(s_{0}) = \frac{1}{1-\gamma^{2}}, \qquad V_{\pi_R}(s_{0}) = \frac{2\gamma}{1-\gamma^{2}}.
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Under $$\pi_{L}$$ all transitions are deterministic, so the Bellman equation collapses to
 
@@ -61,13 +61,13 @@ $$
 V_{\pi_R}(s_{0}) = \frac{2\gamma}{1-\gamma^{2}}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.2.** Determine the best action from state $$s_{0}$$ as a function of the discount factor $$\gamma \in (0, 1)$$. Show that the breakeven point is $$\gamma = \tfrac{1}{2}$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Since any action from $$s_{L}$$ or $$s_{R}$$ deterministically returns to $$s_{0}$$ with the same reward, the value of any policy at $$s_{0}$$ is determined entirely by the action chosen at $$s_{0}$$. Hence comparing $$V_{\pi_L}(s_{0})$$ and $$V_{\pi_R}(s_{0})$$ suffices:
 
@@ -81,4 +81,4 @@ Since $$1 - \gamma^{2} > 0$$ for $$\gamma \in (0,1)$$, the sign is determined by
 - $$\gamma > \tfrac{1}{2}$$: $$a_{R}$$ is optimal — the agent is patient enough to wait one step for the larger reward.
 - $$\gamma = \tfrac{1}{2}$$: both actions are equally good (breakeven), and each gives $$V^{*}(s_{0}) = \tfrac{4}{3}$$.
 
-:::
+</callout>

@@ -20,19 +20,19 @@ content::
 
 [The paper that killed deep learning theory](https://www.lesswrong.com/posts/ZvQfcLbcNHYqmvWyo/the-paper-that-killed-deep-learning-theory)
 
-::card[[../../lawrencec-the-paper-that-killed-deep-learning-theory|The paper that killed deep learning theory]]
+<card>[[../../lawrencec-the-paper-that-killed-deep-learning-theory|The paper that killed deep learning theory]]</card>
 
 [Deep Learning is Not So Mysterious or Different](https://arxiv.org/abs/2503.02113)
 
-::card[[../../wilson-deep-learning-is-not-so-mysterious-or-different|On soft inductive biases]]
+<card>[[../../wilson-deep-learning-is-not-so-mysterious-or-different|On soft inductive biases]]</card>
 
 *Discussion questions:*
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 There are different notions of "generalization" that aren't equivalent. What precisely do these resources mean by the word "generalization"? How does it differ from out-of-distribution (OOD) generalization?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
@@ -42,11 +42,11 @@ Answer: The resources here deliberately refer to *in-distribution generalization
 
 ::: %%
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 Why are the experimental results of Zhang et al. fatal to capacity-based generalization bounds (VC dimension, Rademacher complexity, etc)? What does this imply for explanations about generalization and what they must depend on?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
@@ -54,11 +54,11 @@ Answer: the architecture and algorithm are *fixed* across the two runs, so any c
 
 ::: %%
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 The first post is rather pessimistic in tone, declaring deep learning theory (or at least the theory surrounding generalization) to have been "killed." Meanwhile "Deep Learning is Not So Mysterious or Different" seems to take precisely the opposite attitude, that such empirical results are not too surprising under preexisting theoretical frameworks. Despite the difference in tone, how compatible are these results on the object level? What common picture do they paint?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 

@@ -79,11 +79,11 @@ $$
 
 (See (Tong 2012, Chapter 3) for a physics-focused discussion of this convergence.) A prior can be included by training on the modified loss $${{\mathcal L}}(\theta) - \beta^{-1}\log\pi(\theta)$$, which reproduces (2.3). Thus one can *engineer* the Bayesian posterior by Langevin training, and this is how theoretical predictions derived from (2.3) are usually tested. Note that the Langevin route gives a different Bayes-to-gradient connection from the first: here training time $$t\to\infty$$ at fixed $$T$$ gives the posterior at $$\beta = 1/T$$, while $$T\to 0$$ at fixed $$t$$ gives gradient flow.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** SGD itself is more complicated than Langevin dynamics. The covariance $$\Sigma(\theta)$$ of its effective noise depends on the position in the loss landscape, and at late times SGD need not converge to any stationary distribution. Despite many qualitative and empirical similarities between Bayesian learning and SGD/Adam training, the precise relation between them remains an open problem. We will compare the two repeatedly: for wide networks in Section 4 (gradient flow) versus Section 4.6 (Bayesian); for toy models of grokking in Section 5 (Rubin et al. 2024); and, for toy models of superposition (Elhage et al. 2022) through the lens of singular learning theory, in (Chen et al. 2023).
 
-:::
+</callout>
 
 \### 2.2 Why the exponential of a loss is a likelihood
 
@@ -174,7 +174,7 @@ We will meet these derivatives again shortly: discontinuities in them are how ph
 
 [^1]: A physicist's free energy is $$-\beta^{-1}\log Z$$; we absorb the factor of $$\beta$$ throughout, so that $$F$$ is dimensionless.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.1 (★) (Partition functions, sources, and cumulants).** Take a Boltzmann distribution $$p_{\beta}(\theta)\propto e^{-\beta E(\theta)}$$, an observable $${{\mathcal O}}(\theta)$$, and the sourced partition function $$Z(\beta,J) = \int d\theta\, e^{-\beta E(\theta)+J{{\mathcal O}}(\theta)}$$, with $$F = -\log Z$$. All expectations are in $$p_{\beta}$$, that is, at $$J=0$$.
 
 **(a)** Show that $${\mathbb{E}}({{\mathcal O}}) = -\partial_{J}F|_{J=0}$$ and $$\mathrm{Var}({{\mathcal O}}) = -\partial_{J}^{2}F|_{J=0}$$.
@@ -184,9 +184,9 @@ We will meet these derivatives again shortly: discontinuities in them are how ph
 **(c)** Show that for a Gaussian $${{\mathcal O}}$$, $$\log Z(J)$$ is exactly quadratic in $$J$$, so that all cumulants with $$p\geq 3$$ vanish. Compute $$\kappa_{4}$$ in terms of centered moments and check that it is *not* the fourth centered moment. (Moral: cumulants measure the failure of higher moments to be determined by lower ones in the Gaussian pattern.)
 
 **(d)** Verify (2.16).
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Differentiating under the integral, $$\partial_{J}\log Z = \frac{1}{Z}\int d\theta\,{{\mathcal O}}\,e^{-\beta E+J{{\mathcal O}}}= {\mathbb{E}}_{J}({{\mathcal O}})$$, which at $$J=0$$ is $${\mathbb{E}}({{\mathcal O}})$$; since $$F=-\log Z$$, this is $$-\partial_{J}F|_{0}$$. Once more, $$\partial_{J}^{2}\log Z = {\mathbb{E}}_{J}({{\mathcal O}}^{2})-{\mathbb{E}}_{J}({{\mathcal O}})^{2} = \mathrm{Var}_{J}({{\mathcal O}})$$.
 
@@ -196,7 +196,7 @@ We will meet these derivatives again shortly: discontinuities in them are how ph
 
 **(d)** $$\partial_{\beta}\log Z = -\frac{1}{Z}\int E\,e^{-\beta E}= -{\mathbb{E}}(E)$$, so $$\partial_{\beta} F = {\mathbb{E}}(E)$$; $$\partial_{\beta}^{2}\log Z = {\mathbb{E}}(E^{2})-{\mathbb{E}}(E)^{2}$$, so $$-\partial_{\beta}^{2}F = \mathrm{Var}(E)$$; and $$\partial_{\beta}^{3}\log Z = -\kappa_{3}(E)$$ by the same computation as (b) with $$J\to-\beta$$, so $$\kappa_{3}(E) = \partial_{\beta}^{3}F$$.
 
-:::
+</callout>
 
 *Quenched averages.* In a learning problem there is a second source of randomness besides the posterior: the training set itself. Quantities like the free energy depend on which $$n$$ samples were drawn, and at large $$n$$ one expects them to concentrate around their average over draws. Physicists call randomness that is fixed before the system equilibrates *quenched disorder*, by analogy with impurities frozen into an alloy when it is quenched in water; the training data are quenched disorder for the posterior. The *quenched free energy* is
 

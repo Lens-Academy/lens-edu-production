@@ -44,11 +44,11 @@ content::
 
 Here is the list you just wrote:
 
-::answer{id="e2394e29-4f66-458d-80d7-1d0cc255a98b" fallback="You haven't written a list yet. Scroll up and do that first."}
+<answer id="e2394e29-4f66-458d-80d7-1d0cc255a98b">You haven't written a list yet. Scroll up and do that first.</answer>
 
 And your bugs list from week 1, in case one of your bugs is really a fence:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet.</answer>
 
 Pick one item to explore this week. Leave out anything dangerous, illegal or at someone else's expense. CoZE is for the gray area. We also don't see it as a treatment: if a fear disrupts your daily life, we think that is a conversation for a doctor or therapist, not a weekly experiment.
 

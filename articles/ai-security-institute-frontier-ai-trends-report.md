@@ -566,7 +566,7 @@ Going forward, we aim to publish regular editions of this report to provide up-t
 
 **Wet lab**: A laboratory designed for the handling of chemicals or other potential “wet” hazards.
 
-:::hide
+<hide>
 ## References ^references
 
 1.  “Artificial Analysis Intelligence Index.” _Artificial Analysis_, [artificialanalysis.ai](https://artificialanalysis.ai/)
@@ -601,4 +601,4 @@ Going forward, we aim to publish regular editions of this report to provide up-t
 30.  Van der Weij, Teun, et al. “AI Sandbagging: Language Models Can Strategically Underperform on Evaluations.” _arXiv.Org_, 6 Feb. 2025, [arxiv.org/abs/2406.07358](https://arxiv.org/abs/2406.07358)
 31.  Volkov, Dmitrii. _Badllama 3: Removing Safety Finetuning from Llama 3 in Minutes_, [arxiv.org/html/2407.01376v1](https://arxiv.org/html/2407.01376v1)
 32.  Zou, Andy, et al. “Security Challenges in AI Agent Deployment: Insights from a Large Scale Public Competition.” _arXiv.Org_, 28 July 2025, [arxiv.org/abs/2507.20526](https://arxiv.org/abs/2507.20526)
-:::
+</hide>

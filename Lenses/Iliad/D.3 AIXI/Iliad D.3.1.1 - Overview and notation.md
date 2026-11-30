@@ -22,14 +22,14 @@ content::
 - Comfort with discrete probability: conditional distributions, the chain rule, expectations.
 - Kullback–Leibler divergence and basic information theory (helpful, developed as needed).
 
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 - Define the Bayesian mixture over a class of environments and prove it is a proper predictor whose posterior updates multiplicatively.
 - Prove the cumulative prediction-error bound and specialize it to the Solomonoff prior to recover the Occam bound.
 - Show the mixture makes boundedly many mistakes and is Pareto-optimal under KL and squared loss.
 - Bound the misspecified case when the truth lies outside the model class.
 
-:::
+</callout>
 
 Much of this material is drawn from (Hutter et al. 2024, Chapter 3) and the earlier (Hutter 2005); both books provide fuller explanations, additional context, and proofs that we gloss over here.
 
@@ -64,7 +64,7 @@ How to construct a predictor $$P$$ such that $$S^{\mu}_{\infty}$$ is small (or a
 
 For more background, see [the corresponding post on Solomonoff induction](https://www.lesswrong.com/posts/HSDumToH57nSRdLST/a-technical-introduction-to-solomonoff-induction-without-k).
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Symbols used throughout.**
 
@@ -78,4 +78,4 @@ For more background, see [the corresponding post on Solomonoff induction](https:
 - $$w_{\nu} > 0$$ with $$\sum_{\nu \in {\mathcal{M}}}w_{\nu} = 1$$: the prior over $${\mathcal{M}}$$. $$w(\nu \mid x_{<t})$$: the posterior after observing $$x_{<t}$$.
 - $$\Delta \mathcal{X}$$: the set of probability distributions over a finite set $$\mathcal{X}$$.
 
-:::
+</callout>

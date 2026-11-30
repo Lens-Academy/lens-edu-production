@@ -150,7 +150,7 @@ This paper was supported by the Russian Academic Excellence Project ‘5-100’
 
 Sonja Lyubomirsky http://orcid.org/0000-0003-0727-5595
 
-:::hide
+<hide>
 
 ## References ^references
 
@@ -252,4 +252,4 @@ White, C. A., Uttl, B., & Holder, M. D. (2019). Meta-analyses of positive psycho
 
 Wilson, T. D., & Gilbert, D. T. (2008). Explaining away: A model of affective adaptation. Perspectives on Psychological Science, 3(5), 370–386.
 
-:::
+</hide>

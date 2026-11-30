@@ -23,14 +23,13 @@ Britton's non-profit Cheetah House lists these as signs of dissociation ([Cheeta
 - loss of sense of self, sense of embodiment, agency or identity
 - the world looking dreamlike, unreal or two-dimensional
 
-#### Callout: Stop rule
-tone:: amber
+<callout title="Stop rule" tone="amber">
 #### Text
 content::
 Stop an experiment if you feel frightened, unreal, or detached from your body or your feelings. If any of the signs above lasts after you stop, do not repeat the experiment. Britton says that when meditators notice their own warning signs, the response should be "don't keep doing what you're doing that's making this happen, let's dial it back" ([interview, 2023](https://tim.blog/2023/11/23/dr-willoughby-britton-transcript/)).
 
 If it lasts more than a day or two or worries you, talk to a doctor or therapist, or use Cheetah House's [help options](https://www.cheetahhouse.org/meditator-consultations-1), which include consultations and support groups for meditators. If you are in acute distress, their [crisis page](https://www.cheetahhouse.org/crisishelp) lists emergency lines.
-#### End Callout
+</callout>
 
 #### Text
 content::

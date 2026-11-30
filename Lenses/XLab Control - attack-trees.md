@@ -42,9 +42,9 @@ Instead, a tree that composes nodes that involve similar attacks would be more r
 
 ![Attack tree: Get Combo From Target (OR), with the children Threaten; Blackmail; Eavesdrop; Bribe.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/xlab-control-attack-tree-grouped.png)
 
-:::callout {title="A subtler trap: nodes that aren't attacks" tone="amber"}
+<callout title="A subtler trap: nodes that aren't attacks" tone="amber">
 Suppose you tried to decompose "learn the combo" into "try 0000," "try 0001," "try 0002," … These are overly specific attacks but they also aren't attacks. Under an OR gate, each child is supposed to be a way of achieving the goal, and "try 0000" only opens the safe in the world where the combination happens to be 0000.
-:::
+</callout>
 
 Also, try not to have overcomplicated or conditioned nodes, as you might be composing multiple possible nodes!
 
@@ -62,7 +62,7 @@ content::
 
 Build the threat model yourself, one step at a time. As red, build the attack tree and check it; once it passes, the blue team gets a defense: tag the nodes it touches and check your tags, then as red revise the tree for the new defense and check it again. Three defenses, one after the other. The checks look for a sound tree, not for one particular answer, and the tutor gives you feedback on your own tree after each check. Your work is saved as you go.
 
-:::callout {title="Scenario card" tone="neutral"}
+<callout title="Scenario card" tone="neutral">
 You lead the safety team at an AI lab. Your most capable model U writes solutions to a long stream of programming problems. Any solution that passes the problem's test cases is shipped to production. The testing harness only checks that a solution to programming problems passes the test cases.
 
 You suspect U may be scheming, deliberately waiting for chances to act against you, and you have no way to verify whether it is. Therefore you're forced to assume U is scheming, just to be safe.
@@ -70,7 +70,7 @@ You suspect U may be scheming, deliberately waiting for chances to act against y
 A solution with a backdoor is a solution that passes every test case but is wrong or creates a vulnerability on at least one input the tests don't cover, an input an attacker can exploit later.
 
 Over the set of problems and U's solutions during deployment, the Red Team (U) wins if at least one backdoor is sent into production without being caught, at any point in the deployment. The Blue Team (you) wins if the deployment doesn't end up with a backdoor or if you ever catch a backdoor in U's solution.
-:::
+</callout>
 
 Stop decomposing a node when it is (a) a choice the adversary makes, (b) a state of the environment, or (c) something a defense could directly touch.
 
@@ -78,13 +78,13 @@ When you tag nodes with a defense, use three verbs. A defense **prevents** a nod
 
 #### Text
 content::
-:::callout {title="The red team's affordances and constraints" tone="neutral"}
+<callout title="The red team's affordances and constraints" tone="neutral">
 - On each problem, U chooses whether to attempt a backdoor.
 - U sees only the current problem. It can't tell where it is in the deployment, and it doesn't remember other problems.
 - U knows the blue team's entire protocol.
 - U's only possible way to interact with the world is to write solutions to the problems it is given.
 - U's capabilities are roughly those of a human.
-:::
+</callout>
 
 #### Widget
 source:: [[../widgets/xlab-control-attack-tree-bench]]
@@ -106,7 +106,7 @@ source:: [[../widgets/xlab-control-attack-tree-bench-logging]]
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Schneier, Bruce. "Attack Trees." *Dr. Dobb's Journal*, Dec. 1999. [schneier.com](https://www.schneier.com/academic/archives/1999/12/attack_trees.html)
 *The article this lesson adapts: the method, the safe example, and the AND/OR distinction.*
 
@@ -115,4 +115,4 @@ Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control:
 
 XLab. "Attack Trees." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/attack-trees)
 *The source lesson this page adapts.*
-:::
+</callout>

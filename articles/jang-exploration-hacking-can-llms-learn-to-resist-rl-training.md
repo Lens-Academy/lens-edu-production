@@ -80,9 +80,9 @@ Our work also connects to _alignment faking_ ([[#^bib1|Greenblatt et al., 2024a
 
 ## 2 Conceptual Framework ^2-conceptual-framework
 
-:::callout {tone="neutral"}
+<callout tone="neutral">
 **Definition.** _Exploration hacking_ is when an agent strategically alters its exploration during RL training in order to influence the subsequent training outcome.
-:::
+</callout>
 
 ##### Role of exploration. ^role-of-exploration
 

@@ -18,9 +18,7 @@ Jared Lindahl and Willoughby Britton interviewed Western Buddhist meditators who
 
 The study chose people who had had difficulties, so it cannot tell you how often these changes happen to meditators in general. It does show that the same kind of experience a teacher calls awakening can, for some people, be frightening and disabling.
 
-#### Callout: Depersonalisation and selflessness, compared
-tone:: neutral
-collapse:: closed
+<callout title="Depersonalisation and selflessness, compared" tone="neutral" collapse="closed">
 #### Text
 content::
 Three researchers in philosophy and cognitive science argue that depersonalisation and the selflessness meditators seek feel alike on the surface but are opposite states. Their argument is theoretical and has not been tested. Below are their abstract and the passage from their conclusion on when meditation might cause depersonalisation.
@@ -31,7 +29,7 @@ to:: elucidate both the therapeutic potential, and possible dangers, of meditati
 #### Article
 from:: In terms of control, depersonalization and selfless experiences sought after by meditators are, computationally speaking, polar opposites.
 to:: rather than toward the liberating states of self-understanding it is meant to.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 8063303a-1478-43fb-919c-b6f21dbd6f2e

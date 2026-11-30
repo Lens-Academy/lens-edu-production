@@ -254,7 +254,7 @@ Third, given that materialism is not likely to disappear from the human psyche, 
 
 The author is not aware of any funding or financial holdings that might be perceived as affecting the objectivity of this review. That said, the author does sit on the boards of directors of two not-for-profit organizations (the Campaign for a Commercial-Free Childhood and the Center for a New American Dream) whose work is directly relevant to reducing materialism in society.
 
-:::hide
+<hide>
 ## LITERATURE CITED ^literature-cited
 
 - Abramson PR, Inglehart R. 1995. *Value Change in Global Perspective*. Ann Arbor: Univ. Mich. Press
@@ -414,6 +414,6 @@ The author is not aware of any funding or financial holdings that might be perce
 - Zhang JW, Howell R, Howell C. 2014. Living in wealthy neighborhoods increases material desires and maladaptive consumption. *J. Consum. Cult.* doi: 10.1177/1469540514521085
 - Zhou X, Vohs KD, Baumeister RF. 2009. The symbolic power of money: reminders of money alter social distress and physical pain. *Psychol. Sci.* 20:700–6
 
-:::
+</hide>
 
 [^note-materialism-meaning]: Materialism has another standard meaning in philosophy, i.e., the belief that all of the world can be explained through recourse to tangible matter and objective laws. The current review does not consider this form of materialism, nor does it focus on the distinction between "having" and "being" (Van Boven & Gilovich 2003), a conceptualization focused on how one chooses to spend one's money rather than on the desire for money and possessions per se.

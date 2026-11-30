@@ -22,11 +22,11 @@ content::
 
 *Discussion questions:*
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 These cryptographic hardness arguments apply to neural networks, since neural networks can implement one-way functions. What does this imply about how long SGD will take to learn such functions? By contrast, how will Bayesian learning behave in such a scenario (and why are hardness arguments vacuous for Bayes)? What does this imply about how approximation and generalization come apart from optimization?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
@@ -34,11 +34,11 @@ Answer: the hardness argument means that (under cryptographic assumptions) SGD c
 
 ::: %%
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 Despite the fact that neural networks can realize worst-case targets, neural networks train well in practice. Why care about these pathological examples, then? What makes the takeaway different from the obvious "algorithms can have typical-case performance which is much better than their worst-case performance"?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 

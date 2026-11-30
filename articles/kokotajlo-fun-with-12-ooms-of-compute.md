@@ -37,7 +37,7 @@ I describe a hypothetical scenario that concretizes the question *"what could be
 *In 2016 the Compute Fairy visits Earth and bestows a blessing: Computers are magically 12 orders of magnitude faster! Over the next five years, what happens? The Deep Learning AI Boom still happens, only much crazier: Instead of making AlphaStar for 10^23 floating point operations, DeepMind makes something for 10^35. Instead of making GPT-3 for 10^23 FLOPs, OpenAI makes something for 10^35. Instead of industry and academia making a cornucopia of things for 10^20 FLOPs or so, they make a cornucopia of things for 10^32 FLOPs or so. When random grad students and hackers spin up neural nets on their laptops, they have a trillion times more compute to work with. [EDIT: Also assume magic +12 OOMs of memory, bandwidth, etc. All the ingredients of compute.]*
 
 For context on how big a deal +12 OOMs is, consider the graph below, from [ARK](https://ark-invest.com/analyst-research/ai-training/). It's measuring petaflop-days, which are about 10^20 FLOP each. So 10^35 FLOP is 1e+15 on this graph. GPT-3 and AlphaStar are not on this graph, but if they were they would be in the very top-right corner.
-::note[If the graph below does not load, the text above carries the point: training compute for headline AI systems has been growing explosively, and 10^35 FLOP sits far above the top of any 2020 chart.]
+<note>If the graph below does not load, the text above carries the point: training compute for headline AI systems has been growing explosively, and 10^35 FLOP sits far above the top of any 2020 chart.</note>
 
 ![The cost of training AI models, measured in petaflop-days, plotted over time](https://res.cloudinary.com/lesswrong-2-0/image/upload/v1673381412/mirroredImages/rzqACeBGycZtqCfaX/mvmihwy2wtgxwy5giqwl.png)
 
@@ -160,6 +160,6 @@ There are lots of minor nitpicks I have with Ajeya's report, but I'm not talking
 
 I hope this post helps focus the general discussion about timelines. As far as I can tell, the biggest crux for most people is something like "Can we get TAI just by throwing more compute at the problem?" Now, obviously we *can* get TAI just by throwing more compute at the problem, there are theorems about how neural nets are universal function approximators etc., and we can always do architecture search to find the right architectures. So the crux is really about whether we can get TAI just by throwing *a large but not too large* amount of compute at the problem... and I propose we operationalize "large but not too large" as "10^35 FLOP or less." I'd like to hear people with long timelines explain why OmegaStar, Amp(GPT-7), Crystal Nights, SkunkWorks, and Neuromorph wouldn't be transformative (or more generally, wouldn't cause [an AI-induced PONR](https://www.alignmentforum.org/posts/aFaKhG86tTrKvtAnT/against-gdp-as-a-metric-for-timelines-and-takeoff-speeds)). I'd rest easier at night if I had some hope along those lines.
 
-:::collapse
+<hide>
 *This is part of my larger investigation into timelines commissioned by [CLR](https://longtermrisk.org/). Many thanks to Tegan McCaslin, Lukas Finnveden, Anthony DiGiovanni, Connor Leahy, and Carl Shulman for comments on drafts. Kudos to Connor for pointing out the Skunkworks and Neuromorph ideas. Thanks to the LW team (esp. Raemon) for helping me with the formatting.*
-:::
+</hide>

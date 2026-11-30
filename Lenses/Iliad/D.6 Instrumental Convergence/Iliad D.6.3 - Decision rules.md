@@ -20,7 +20,7 @@ content::
 
 A decision rule describes the selection of an option from $${\mathcal{F}}(s)$$ given a reward function, with potential randomness in the selection procedure.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.4 (Decision rule).** A **decision rule** assigns, to each state $$s$$ and reward $$r \in {\mathbb{R}}^{d}$$, a probability distribution $$p(\cdot \mid s, r)$$ over the accessible options $${\mathcal{F}}(s)$$: for each subset $$X \subseteq {\mathcal{F}}(s)$$,
 
@@ -30,9 +30,9 @@ $$
 
 is the probability that the agent's selected option lies in $$X$$ (options outside $${\mathcal{F}}(s)$$ receive zero probability by construction). The **quality** of an option $$f \in {\mathcal{F}}(s)$$ under $$r$$ is its value $$f^{\top} r$$ (Exercise 2.1).
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.5 (Expected-utility-determined rule).** For a finite set $$Y \subseteq {\mathbb{R}}^{d}$$ of options, write
 
@@ -48,11 +48,11 @@ $$
 
 Because $$g$$ takes *multisets* as inputs, it cannot depend on any ordering of the options — only on which qualities occur and with what multiplicity. Thus $$p$$ sees the options only through the two multisets of qualities, those of the chosen set $$X$$ and of the full menu $${\mathcal{F}}(s)$$. These are the rules we call **suitable** in point (2) of the introduction.
 
-:::
+</callout>
 
 The basic example is exact optimization, with ties broken uniformly; but noisy and threshold-based rules qualify just as well. We record three options here, but there are many others.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.6 (Three EU-determined decision rules).** Fix a state $$s$$ and a reward $$r$$, and write $$M(r) := \max_{f \in {\mathcal{F}}(s)}f^{\top} r$$ for the maximal quality. For $$X \subseteq {\mathcal{F}}(s)$$:
 
@@ -74,13 +74,13 @@ $$
 
 This is only defined if $${\mathcal{F}}_{\ge t}(s) \neq \emptyset$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.2.** Verify that $$\mathrm{FracOpt}$$, $$\mathrm{Bz}_{T}$$, and $$\mathrm{Sat}_{t}$$ are each EU-determined.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Each rule is, by inspection, a function of the two quality-multisets $$\mathrm{EU}_{r}(X)$$ and $$\mathrm{EU}_{r}({\mathcal{F}}(s))$$ alone — that is, of the form $$g\bigl(\mathrm{EU}_{r}(X), \mathrm{EU}_{r}({\mathcal{F}}(s))\bigr)$$:
 
@@ -90,11 +90,11 @@ Each rule is, by inspection, a function of the two quality-multisets $$\mathrm{E
 
 None refers to an option $$f$$ except through its quality $$f^{\top} r$$, so each is EU-determined.
 
-:::
+</callout>
 
 A further family will carry the main result: rules that weight each option by a fixed transform of its quality and normalize.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.7 (Score rule).** A decision rule $$p$$ is a **score rule** if there is a nondecreasing $$\nu : {\mathbb{R}} \to [0,\infty)$$ with
 
@@ -104,4 +104,4 @@ $$
 
 so that $$p(X\mid s,r) = \sum_{f\in X}\nu(f^{\top} r)\big/\sum_{h\in{\mathcal{F}}(s)}\nu(h^{\top} r)$$ (defined when the normalizer is positive). Both $$\mathrm{Bz}_{T}$$ (with $$\nu(q) = e^{q/T}$$) and $$\mathrm{Sat}_{t}$$ (with $$\nu(q) = \mathbf{1}[q\ge t]$$) are score rules. ($$\mathrm{FracOpt}$$ is *not* a score rule: its cutoff is not fixed.)
 
-:::
+</callout>

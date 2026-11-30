@@ -65,9 +65,7 @@ to:: before we do.
 content::
 So when you try a new technique in this course, start it on a small bug if you can. Once it works on something small, take it to the bigger ones.
 
-#### Callout: Three more tips, if you are curious
-collapse:: closed
-tone:: neutral
+<callout title="Three more tips, if you are curious" collapse="closed" tone="neutral">
 
 #### Article
 from:: ## **Adjust your seat**
@@ -80,4 +78,4 @@ to:: room in their toolkit for both.
 #### Article
 from:: ## **Boggle!**
 
-#### End Callout
+</callout>

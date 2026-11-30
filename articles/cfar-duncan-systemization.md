@@ -189,7 +189,7 @@ Because meta-systems are themselves systems, they should be self-reflective—th
 
 ---
 
-:::hide
+<hide>
 ## **Systemization—Further Resources** ^systemization-further-resources
 
 People tend to underestimate how long it will take to complete a task, an error known as the planning fallacy (Buehler et al., 2010). People focus on what they plan on doing, which is a best-case scenario, and do not adjust sufficiently for the many ways in which things could fail to go according to plan. People tend to make more accurate predictions when they take the “outside view” by considering how long it has typically taken to complete similar tasks in the past.
@@ -245,4 +245,4 @@ Kahneman, D., & Tversky, A. (1979). _Prospect theory: An analysis of decision un
 The book The Design of Everyday Things illustrates principles of design that are often valuable to integrate into the design of one’s systems.
 
 Norman, D. A. (2013). _The Design of Everyday Things (revised and expanded edition)_. Basic books. [http://goo.gl/jiN1JJ](http://goo.gl/jiN1JJ)
-:::
+</hide>

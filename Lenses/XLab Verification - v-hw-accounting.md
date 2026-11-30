@@ -41,9 +41,9 @@ Identity is a useful anchor for evidence from other mechanisms. It does not esta
 
 Location-verification proposals often use network timing or challenge-response measurements. A verifier sends unpredictable challenges and checks whether response times are consistent with the claimed region. Such protocols may make some forms of remote spoofing costly, but they depend on secure time, protected processing, network conditions, calibration, and a tolerable false-positive rate. Hardware-governance surveys continue to treat robust, scalable location verification as an open research area rather than a fielded treaty capability.
 
-:::callout {title="Source" tone="neutral" collapse="closed"}
+<callout title="Source" tone="neutral" collapse="closed">
 O’Gara et al., *Hardware-Enabled Mechanisms for Verifying Responsible AI Development*, [arXiv 2505.03742](https://arxiv.org/abs/2505.03742), 2025.
-:::
+</callout>
 
 A location claim should therefore state its resolution and error model. “Inside Country A,” “inside this data center,” and “inside this rack” are different claims.
 
@@ -85,6 +85,14 @@ to:: How can this protocol be made compatible with desires for strong cybersecur
 
 #### Text
 content::
+<callout title="Optional: Tracking AI Chips (CSET, 2026)" tone="neutral">
+[Tracking AI Chips: Assessing Location Verification as an Export Control Enforcement Tool](https://cset.georgetown.edu/publication/tracking-ai-chips/), CSET (2026)
+
+Feldgoise, Miller and Dohmen compare seven location-verification methods as tools for enforcing export controls. They find a combination of two methods works best: ping-based location verification, which is the delay-timing method in the widget above, and physical inspections as a supplement. The brief also discusses the Chip Security Act, a US bill that would require location verification for covered chips.
+</callout>
+
+#### Text
+content::
 \#### Completeness
 
 The hardest claim is often negative: no relevant compute existed outside the declared system.
@@ -114,10 +122,13 @@ feedback-instructions:: The learner has just read this page and chosen three evi
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 O'Gara, Aidan, Gabriel Kulp, Will Hodgkins, et al. "Hardware-Enabled Mechanisms for Verifying Responsible AI Development." *arXiv*, Apr. 2025. [arxiv.org](https://arxiv.org/abs/2505.03742)
 *A study of hardware-enabled mechanisms for verifiable reporting of AI training activity: compute usage, cluster configuration, and workload claims.*
 
+Feldgoise, Jacob, Kyle Miller, and Hanna Dohmen. "Tracking AI Chips: Assessing Location Verification as an Export Control Enforcement Tool." Issue brief, Center for Security and Emerging Technology, Sept. 2026. [cset.georgetown.edu](https://cset.georgetown.edu/publication/tracking-ai-chips/)
+*Compares seven location-verification methods for enforcing export controls on AI chips.*
+
 XLab. "2.1.3 Accounting for Hardware: Identity, Location, Topology, and Completeness." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/hardware-accounting)
 *The source lesson this page adapts.*
-:::
+</callout>

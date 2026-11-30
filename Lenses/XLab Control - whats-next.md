@@ -40,7 +40,7 @@ Congratulations on completing the AI Control track! We've attached a couple of r
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "Next Steps." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/next-steps/whats-next)
 *The source lesson this page adapts.*
-:::
+</callout>

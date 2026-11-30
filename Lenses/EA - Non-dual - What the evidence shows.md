@@ -48,8 +48,7 @@ Two things to keep in mind. Bliss is one of the questionnaire's two dimensions, 
 
 **Who earns from it.** Several teachers in this module sell teaching. Eckhart Tolle sells an online membership ([Eckhart Tolle Now](https://members.eckharttolle.com/preview-eckhart-tolle-h83hcfbe/)). Sam Harris, whose guided session is in the experiments, runs the paid app Waking Up ([Waking Up](https://www.wakingup.com/)). Rupert Spira's and Loch Kelly's sites sell their books and courses ([Spira](https://rupertspira.com/store), [Kelly](https://lochkelly.org/effortless-mindfulness-self-paced-online-retreat)). Ramana's ashram gives *Who am I?* away free ([gururamana.org](https://www.gururamana.org/Teachings/who_am_I.pdf)).
 
-#### Callout: Our view of strengths and weaknesses
-tone:: neutral
+<callout title="Our view of strengths and weaknesses" tone="neutral">
 #### Text
 content::
 This is our own assessment, not a source's.
@@ -57,7 +56,7 @@ This is our own assessment, not a source's.
 Strengths: the claim is clear and bold, the practices are cheap and quick, most take minutes, and you can test them on yourself. Several independent traditions report similar findings (module 3 discusses what that agreement is worth).
 
 Weaknesses: the evidence is mostly testimony from people who already teach or practise the view. If you look and do not find what the teachers describe, the usual answer is that you have not looked properly, which makes the claim hard to refute. "Happiness" in "happiness is your nature" may mean an unchanging peace, not the feeling most people want. The research measures states and brain activity, not lasting change in how people live.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: a9f50c4f-7593-4a85-a0ca-9e9ec9c3581c

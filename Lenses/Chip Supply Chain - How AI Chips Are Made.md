@@ -19,7 +19,7 @@ to:: 62. [Investor Relations / April 30, 2026](https://www.tel.com/ir/library/re
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Sharma, Yashvardhan, with Claude. *Chip Supply Chain: How AI Chips Are Made*. Updated 27 September 2026. [chipsupplychain.org](https://chipsupplychain.org/)
 *The source this lens imports: fifteen stage chapters, the economics of AI chips and the geopolitics of export controls, each chapter with its own list of sources.*
-:::
+</callout>

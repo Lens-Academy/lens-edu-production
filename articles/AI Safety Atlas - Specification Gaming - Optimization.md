@@ -39,9 +39,9 @@ Optimization power plays a crucial role in reward hacking. Reward hacking occurs
 
 ## Goodhart's Law ^goodharts-law
 
-:::callout {title="Definition 6.5 — Goodhart's Law" tone="blue"}
+<callout title="Definition 6.5 — Goodhart's Law" tone="blue">
 When a measure becomes a target, it ceases to be a good measure.
-:::
+</callout>
 
 This notion initially stems from the work of Charles Goodhart in economic theory. However, it has emerged as one of the primary challenges in many different fields including AI alignment today.
 

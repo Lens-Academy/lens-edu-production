@@ -116,7 +116,7 @@ feedback-instructions:: Say plainly what the learner got right and, if anything 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Stastny, Julian, Olli Järviniemi, and Buck Shlegeris. "Making deals with early schemers." *Redwood Research blog*, 20 June 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/making-deals-with-early-schemers)
 *The reading for this lesson: the proposal that a lab pay an early misaligned AI, through a foundation and mostly in escrow, for help making its successors safe.*
 
@@ -125,4 +125,4 @@ Finnveden, Lukas. "Notes on cooperating with unaligned AIs." *LessWrong*, 24 Aug
 
 XLab. "Making deals with early schemers." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-5/making-deals-with-early-schemers)
 *The source lesson this page adapts.*
-:::
+</callout>

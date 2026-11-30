@@ -30,9 +30,9 @@ A marker on its own line labels whole block immediately above it. This works for
 
 \### Callout targets
 
-:::callout {title="A target callout" tone="blue"}
+<callout title="A target callout" tone="blue">
 This whole callout is destination. [[#^top|Return to top]]
-:::
+</callout>
 
 ^callout-target
 

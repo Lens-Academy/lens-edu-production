@@ -37,7 +37,7 @@ $$
 
 with eigenvectors = the feature vectors, and eigenvalues = $$\{s_{i}^{2}\}$$ . Thus feature learning happens when the NTK changes during training.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** A closely related "dual" object that appears in other parts of learning theory is the Fisher information metric on parameter space $${\mathbb{R}}^{P}$$. Its empirical version is
 
@@ -49,7 +49,7 @@ the pull-back (via the network function) of constant Euclidean metric on the spa
 
 The Fisher metric has eigenvalues $$(s_{1}^{2},...,s_{n}^{2},\overbrace{0,...,0}^{P-n})$$, and is automatically degenerate when $$P>n$$ (more parameters than training data points). This is one of the starting points of singular learning theory.
 
-:::
+</callout>
 
 \### 4.3 Constant NTK at large width
 
@@ -106,13 +106,13 @@ $$
 
 an average of $$N$$ order-one terms. (Here and below we absorb the first-layer factor $$1/\sqrt{d}$$ into the inputs $$x$$, since $$d$$ is fixed.)
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **How to scale the learning rate.** The rule just used is general, and we will use it again in Section 5. What must stay of order one as $$N\to\infty$$ is the *motion of the network values*, $$\frac{d}{dt}f^{\mu} = -\eta\,\Theta^{\mu\nu}\,\partial{{\mathcal L}}^{(f)}/\partial f^{\nu}$$, since those are what fit the data. So: work out how the NTK scales with $$N$$, and choose $$\eta$$ so that $$\eta\,\Theta = O(1)$$. In the fan-in normalization $$\Theta = O(1)$$ and $$\eta = O(1)$$. In the mean-field normalization of Section 5, $$\Theta = O(1/N)$$ and $$\eta$$ must grow like $$N$$.
 
 Other conventions for the parameters are changes of variables, and they can be compared through the same rule. Suppose one puts no prefactors in the network and initializes $$\tilde w^{(\ell)}= w^{(\ell)}/\sqrt{N_{\ell-1}}\sim{{\mathcal N}}(0,\sigma_{w}/N_{\ell-1})$$ as in (3.5). Gradient flow with respect to the Euclidean metric $$\sum(d\tilde w)^{2}$$ is *not* the same flow as gradient flow with respect to $$\sum(dw)^{2}$$. Under the change of variables, the inverse metric $$\delta^{ij}$$ of Section 4.1.1 picks up a factor $$N_{\ell-1}$$ in every layer-$$\ell$$ block, so that in the original coordinates the flow reads $$\dot w^{(\ell)}= -\eta\,N_{\ell-1}\,\partial{{\mathcal L}}/\partial w^{(\ell)}$$. The NTK computed in the $$\tilde w$$ coordinates is correspondingly larger, $$\tilde\Theta = \sum_{\ell} N_{\ell-1}\,\Theta_{(\ell)}$$ in terms of the layer contributions of (4.21), and an order-one motion of $$f$$ then requires $$\tilde\eta\sim 1/N$$. A rescaling of the parameters is thus equivalent to a layer-dependent rescaling of the learning rate, and two conventions define the same training dynamics only if their learning rates are matched layer by layer. With a *single* learning rate $$\tilde\eta\sim1/N$$ in the $$\tilde w$$ convention, for instance, the hidden layers move as in the fan-in normalization, but the first layer, whose fan-in $$d$$ does not grow with $$N$$, is effectively frozen. When comparing learning rates across papers, first translate the parametrizations into one another; for a systematic treatment, see (Yang & Hu 2021).
 
-:::
+</callout>
 
 **Caution**: the estimate (4.23) is at fixed depth $$L$$ and fixed data size $$n$$. The NTK grows like $$L$$ with depth, and the operator norm of the $$n\times n$$ matrix $$\Theta$$ grows with $$n$$, so for deep networks or large datasets the learning rate must shrink accordingly, and the constant-NTK statements below need $$n$$ and $$L$$ to stay small compared with $$N$$.
 

@@ -61,8 +61,7 @@ content::
 What's one small, realistic way you'll actually get some of that this week? Name it specifically enough that you'd know if you did it, and notice anything that might get in the way, is there a belief underneath, like "I haven't earned rest yet," worth gently questioning?
 optional:: true
 
-#### Callout: ⭐ Quick check-in on this week's journalling
-tone:: purple
+<callout title="⭐ Quick check-in on this week's journalling" tone="purple">
 
 #### Question: Rating
 id:: b78538df-fa5e-4bb3-8d77-2cca91528ff5
@@ -71,9 +70,7 @@ low-label:: Not meaningful
 high-label:: Very meaningful
 optional:: true
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 669e866c-7a70-4af6-9ca9-43943ed784b8
@@ -81,6 +78,6 @@ content:: Anything you'd like to share about this week's journalling prompts? Wh
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

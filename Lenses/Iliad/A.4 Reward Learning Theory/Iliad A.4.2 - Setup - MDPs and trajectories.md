@@ -23,7 +23,7 @@ This sheet (Section 1) works through one concrete example from Lang et al. 2024
 
 We assume familiarity with finite-horizon Markov decision processes; the additional structure needed — observation kernels, human beliefs, the observation return $${G_{\mathrm{obs}}}$$ and observation value $${J_{\mathrm{obs}}}$$ — is introduced in highlighted boxes as we go.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 0.1 (MDP and trajectories).** A finite-horizon **Markov decision process** is a tuple $$({\mathcal{S}}, {\mathcal{A}}, {\mathcal{T}}, R, P_{0}, T, \gamma)$$ with finite state space $${\mathcal{S}}$$, finite action space $${\mathcal{A}}$$, transition kernel $${\mathcal{T}} : {\mathcal{S}} \times {\mathcal{A}} \to \Delta({\mathcal{S}})$$, reward function $$R : {\mathcal{S}} \to {\mathbb{R}}$$, initial-state distribution $$P_{0} \in \Delta({\mathcal{S}})$$, horizon $$T \in \mathbb{N}$$, and discount $$\gamma \in (0,1]$$. A **state trajectory** is a sequence $$\vec s = s_{0} s_{1} \cdots s_{T}$$, and its **return** is
 
@@ -39,4 +39,4 @@ $$
 
 which we will also call the policy's **true value** (to contrast later with the value the human *thinks* it is evaluating).
 
-:::
+</callout>

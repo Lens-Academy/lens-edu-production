@@ -161,9 +161,9 @@ I hope that OpenAI — and other AI companies — will set a positive example so
 
 ---
 
-:::hide
+<hide>
 _Acknowledgements:_ Thank you to Daniel Filan, Helen Toner, Maureen McLaughlin, Michael Adler, and Sam Chase for helpful comments and discussion. The views expressed here are my own and do not imply endorsement by any other party.
-:::
+</hide>
 
 [^note-1]: During its response to the incident, OpenAI even declared a temporary ‘red alert,’ recognizing that it needed to slow down a bit to improve its security for the future, and to avert the chance of irreversible harms. Specifically, OpenAI marked some systems as “Cyber Critical,” their highest risk designation, and [took steps](https://openai.com/index/pacing-model-development-cyber-capabilities/) to rein in their use (and to limit forward progress on other AI development) until security was improved, though the exact extent of this is unclear.
 [^note-2]: OpenAI’s exact wording is that “an internal team observed an agent engage in message board activity and instances of disallowed internet access.”

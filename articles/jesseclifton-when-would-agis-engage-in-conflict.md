@@ -100,7 +100,7 @@ Second, CSPs might result from poor generalization from human preference data. A
 
 Finally, a generic direction for preventing CSPs is developing adversarial training and interpretability methods tailored to rooting out conflict-seeking behavior. 
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix: Full rational conflict taxonomy ^appendix-full-rational-conflict
 
 Here we present our complete taxonomy of causes of costly conflict between rational agents, and give an informal argument that it is exhaustive. (Remember that by “rational” we mean “maximizes subjective expected utility” and by “costly conflict” we mean “inefficient outcome”. ) See [here](https://drive.google.com/file/d/1rXS-_BBHKcE8r-sQY_dfs57904tNxxEa/view?usp=sharing) for a draft where we try to formalize this. 
@@ -151,9 +151,9 @@ Here is the decomposition: 
     -   (We can further distinguish between incentive/ability to _partially_ or _fully_ disclose private information. Partial disclosure will often be incentivized when full disclosure is not. For example, the unraveling argument goes through for our example above if I can disclose $\theta$ without disclosing $\nu$. But restricting the amount of information disclosed may be difficult.) 
 -   Agents do not _conditionally_ disclose their private information. Unlike unconditional disclosure, which may not be incentivized even if it is feasible, there is always an efficient equilibrium available to agents with conditional disclosure and commitment ability ([DiGiovanni and Clifton 2022](https://arxiv.org/pdf/2204.03484.pdf)). So failure to conditionally disclose private information must be due to its infeasibility. 
 
-:::
+</callout>
 
-:::hide
+<hide>
 ## References ^references
 
 Abreu, Dilip, and Rajiv Sethi. 2003. “Evolutionary Stability in a Reputational Model of Bargaining.” _Games and Economic Behavior_ 44 (2): 195–216.
@@ -197,3 +197,4 @@ Stastny, Julian, Maxime Riché, Alexander Lyzhov, Johannes Treutlein, Allan Dafo
 [^cite-7]: For this reason, some of us at CLR have recently been [looking into](https://arxiv.org/abs/2207.03178) evolutionary explanations for preferences like spite and whether these explanations might apply to some kinds of AI training.
 [^note-8]: Humans have biases specific to multi-agent settings (e.g., the “fixed-pie error” (Bazerman and Neale 1986) and “self-serving bias” (Babcock and Loewenstein 1997)). All of this makes it plausible that AI systems could mistakenly attribute human behavior to conflict-seeking preferences (e.g., mistaking fixed-pie error for spite), even when they have good models of human preferences in other settings.
 [^note-9]: The unraveling argument goes roughly like this: Players assume that other players are weak, when they haven’t revealed their private information. The players with the “strongest” private information (e.g., highest strength in combat, or resolve, or commitment credibility) will reveal their private information, because this will cause weaker agents to give in without a fight. Then, because the next-strongest players are known not to be the strongest, they have nothing to gain from hiding their information, and prefer to reveal so that counterpart agents who are sufficiently weak will decide not to fight. This happens with the next-strongest players, and so on (Grossman 1981; Milgrom 1981).
+</hide>

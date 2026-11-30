@@ -33,13 +33,13 @@ Read top to bottom, this section runs: the unifying threads (the morning lecture
 
 \#### 2.2.2 Fundamental reading
 
-::card[[../../garrabrant+demski--embedded-agency|Embedded agency]]
+<card>[[../../garrabrant+demski--embedded-agency|Embedded agency]]</card>
 
-::card[[../../johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why agent foundations]]
+<card>[[../../johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why agent foundations]]</card>
 
-::card[[../../lesswrong-reflectively-consistent-degree-of-freedom|Reflectively consistent degree of freedom]]
+<card>[[../../lesswrong-reflectively-consistent-degree-of-freedom|Reflectively consistent degree of freedom]]</card>
 
-::card[[../../johnswentworth-whats-general-purpose-search-and-why-might-we-expect-to-see-it-in-trained-ml-systems|General purpose search]]
+<card>[[../../johnswentworth-whats-general-purpose-search-and-why-might-we-expect-to-see-it-in-trained-ml-systems|General purpose search]]</card>
 
 - [Embedded agency](https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version): read up to and including section 3.3, then section 4.1. The canonical statement of the embedded-agency problem cluster (the Alexei/Emmy framing the lecture uses).
 - [Why agent foundations](https://www.lesswrong.com/posts/FWvzwCDRgcjb9sigb/why-agent-foundations-an-overly-abstract-explanation): read entirely. Why this abstract, theory-first approach is worth pursuing.

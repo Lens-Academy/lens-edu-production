@@ -49,7 +49,7 @@ Finally, we consider long-term outcomes of experiences of self-loss induced by m
 
 Meditation refers to a set of cognitive training techniques and practices that aim to monitor and regulate attention, perception, emotion and homeostasis (e.g., breathing rate) (Fox and Cahn, forthcoming; Tang et al., [^cite-300]). Such techniques and practices have been developed in many different cultures and spiritual traditions, yielding more than a 100 varieties of meditation. Most scientific research on the topic has focused on techniques originating in the Buddhist tradition from China, Tibet, India and Southeast Asia, with a particular focus on practices often subsumed under the loose category of mindfulness meditation (see Box 1; on the limitations of the notion of mindfulness, see Dam et al., [^cite-93]). Nonetheless, there are a growing number of studies on meditative practices from other contemplative traditions – including yogic, Hindu, Christian, Sufi, shamanic and transcendental practices.
 
-:::callout {title="Box 1 Glossary"}
+<callout title="Box 1 Glossary">
 **Drug-induced Ego Dissolution (DIED)**. A family of acute effects produced by high doses of psychedelic drugs, typically reported as a loss of one's sense of self and self-world boundary.
 
 **Focused Attention (FA)**. A common style of meditation that involves sustaining one's attentional focus on a particular object, either internal (e.g., breathing) or external (e.g., a candle flame). The practitioner is instructed to monitor their attention, notice episodes of distraction (mind-wandering), and bring their attention back to the object. FA is usually the starting point for novice meditators.
@@ -69,7 +69,7 @@ Meditation refers to a set of cognitive training techniques and practices that a
 **Psychedelic Drugs**. A family of psychoactive compounds whose complex effects on the quality of conscious experience are mainly mediated by their action on serotonin receptors in the brain (and specifically their binding to and stimulation of serotonin 2A receptor subtype). Psychedelic substances include mescaline, psilocybin (so-called “magic mushrooms”), Lysergic Acid Diethylamide (LSD), N,N-Dimethyltryptamine (DMT), and the DMT-containing brew Ayahuasca.
 
 **Pure Consciousness (PC)**. A state of consciousness described as “objectless” or entirely devoid of phenomenal content. While the possibility of such states is very controversial, certain conscious states induced by some meditative practices and classical psychedelics might lack at least _ordinary_ phenomenal content. In the Hindu and Buddhist traditions, the practice of _Samadhi_ is often described as leading to the experience of PC.
-:::
+</callout>
 
 To address this remarkable diversity of traditions, researchers have also sought to categorize the main styles of meditation across cultural, geographical and historical contexts, based on the core goals and principles of the mental techniques involved (Lutz et al., [^cite-201]; Travis and Shear, [^cite-306]; Nash and Newberg, [^cite-223]). Common styles of meditation include focused attention meditation (FA)—which requires sustaining one's attention on a particular object or sensation such as the breath—, open monitoring meditation (OM)—which involves a non-judgmental, non-selective awareness of the present moment—, loving-kindness and compassion meditation (LK)—which involves the cultivation of compassion toward oneself and others—, and mantra recitation (MR)—which involves the repetition of a sound, word or sentence (see Box 1). The subjective effects of meditation are multifaceted, including enhanced attention and sensory processing (Brown, [^cite-68]; Jha et al., [^cite-169]), largely positive emotions and mood (Ortner et al., [^cite-236]; Davidson and Lutz, [^cite-102]; Lutz et al., [^cite-201]), increased cognitive flexibility and creativity (Horan, [^cite-164]; Capurso et al., [^cite-71]; Ding et al., [^cite-109]; Berkovich-Ohana et al., [^cite-47]), and, in some cases (usually with increasing expertise) dramatic disruptions of one's sense of self (Austin, [^cite-31]; Dorjee, [^cite-110]; Berkovich-Ohana and Wittmann, [^cite-51]).
 
@@ -332,7 +332,7 @@ The authors would like to thank Martin Davies, Link Swanson and Christopher Timm
 
 The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. The reviewer MC and handling Editor declared their shared affiliation.
 
-:::hide
+<hide>
 ## References ^references
 
 -   1
@@ -2717,7 +2717,7 @@ The authors declare that the research was conducted in the absence of any commer
     ZahorikP.BrungartD. S.BronkhorstA. W. (2005). Auditory distance perception in humans: a summary of past and present research. _Acta Acust. United Acust._ 91, 409–420.
     
     -   [Google Scholar](http://scholar.google.com/scholar_lookup?author=P..%2BZahorik&author=D.%2BS..%2BBrungart&author=A.%2BW..%2BBronkhorst&publication_year=2005&title=Auditory%2Bdistance%2Bperception%2Bin%2Bhumans%3A%2Ba%2Bsummary%2Bof%2Bpast%2Band%2Bpresent%2Bresearch&journal=Acta+Acust.+United+Acust.&volume=91&pages=409-420)
-:::
+</hide>
 
 [^note-5]: By “self-consciousness,” we refer in this article to a subject's consciousness of themselves – also called “sense of self,” “self-awareness,” “phenomenal selfhood,” or “self-experience.” Importantly, “self-consciousness” does not refer here to the social awareness of being the object of the observation of others.
 [^note-6]: From a methodological perspective, disruptions of self-consciousness induced by meditation might be more challenging in terms of laboratory production, while disruptions of self-consciousness following the administration of psychedelic drugs might be more strictly dose-dependent and therefore easier to produce in a controlled setting. In a similar vein, the choice of baseline conditions and control groups is a multi-faceted issue in meditation research, often limiting interpretability, whereas placebo-controlled designs are the default for studies on psychedelics. Nonetheless, true placebo control is difficult to achieve with psychedelics, given their vivid and characteristic subjective effects.

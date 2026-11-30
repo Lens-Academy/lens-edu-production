@@ -194,7 +194,7 @@ Finally, _happiness_ itself is a multifaceted term that can mean different thing
 
 The present results suggest that although people across the world consider “happiness” one of their most important goals, “happiness” holds different meanings depending on individuals’ cultural context. Critically, these culturally-bound meanings shape whether individuals’ pursuit of happiness is likely to result in more or – paradoxically – _less_ actual happiness and well-being.
 
-:::hide
+<hide>
 
 ## Acknowledgments ^acknowledgments
 
@@ -253,4 +253,4 @@ B.Q. Ford, V. Floerke, and I.B. Mauss designed the research. B.Q. Ford, Y. Chent
 -   .Varnum ME, Grossmann I, Kitayama S, Nisbett RE. The origin of cultural differences in cognition: Evidence for the social orientation hypothesis. _Current Directions in Psychological Science_. 2010. 19(1):9-13. doi: 10.1177/0963721409359301 \[[DOI](https://doi.org/10.1177/0963721409359301)\] \[[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC2838233/)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/20234850/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Current%20Directions%20in%20Psychological%20Science&title=The%20origin%20of%20cultural%20differences%20in%20cognition%3A%20Evidence%20for%20the%20social%20orientation%20hypothesis&author=Varnum%20ME&author=Grossmann%20I&author=Kitayama%20S&author=Nisbett%20RE&volume=19&issue=1&publication_year=2010&pages=9-13&pmid=20234850&doi=10.1177/0963721409359301&) \]
 -   .Watson D, Clark LA, Tellegen A. Development and validation of brief measures of positive and negative affect: The PANAS scales. _Journal of Personality and Social Psychology_. 1988. 54(6):1063-1070. doi: 10.1037//0022-3514.54.6.1063 \[[DOI](https://doi.org/10.1037//0022-3514.54.6.1063)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/3397865/)\] \[ [Google Scholar](https://scholar.google.com/scholar_lookup?journal=Journal%20of%20Personality%20and%20Social%20Psychology&title=Development%20and%20validation%20of%20brief%20measures%20of%20positive%20and%20negative%20affect%3A%20The%20PANAS%20scales&author=Watson%20D&author=Clark%20LA&author=Tellegen%20A&volume=54&issue=6&publication_year=1988&pages=1063-1070&pmid=3397865&doi=10.1037//0022-3514.54.6.1063&) \]
 
-:::
+</hide>

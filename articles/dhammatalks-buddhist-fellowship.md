@@ -584,7 +584,7 @@ Dhp 373
 
 [^note-sound-first-jhana]: Although sound can disturb the first jhana, the fact is that when one perceives the sound, one is no longer in jhana.
 
-:::hide
+<hide>
 
 ### Back piece ^back-piece
 
@@ -654,4 +654,4 @@ As a service to the Dhamma, the Great Western Vehicle makes this ebook available
 
 <http://www.greatwesternvehicle.org/thejhanas.pdf>
 
-:::
+</hide>

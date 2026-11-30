@@ -98,15 +98,15 @@ $$
 
 This expression avoids charging for unrelated observations. It need not be smaller than the other scores for every block. In particular, for $$B=I$$ it exceeds $$H(X_{I})$$ by the remaining parameter uncertainty, whereas both baseline constructions attain $$H(X_{I})$$. Fitting the observable law does not by itself settle which organization is preferable across queries.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (The three organizations and the conditions; optional, 10 minutes).** **(a)** Show that the global and chain models satisfy the Markov condition. Why is it automatic for the chain?
 
 **(b)** For a single point $$X_{i}$$, describe the reconstruction error $$H(Z_{{\mathord{\supseteq}}\{i\}}\mid X_{i})$$ in each of the three models. How does it depend on $$i$$ in the chain, and on the number of observations in each model?
 
 **(c)** None of the three models is a perfect condensation. Which comes closest to satisfying the conditions with a small tolerance?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** In the global model every nonempty upward-closed family contains the top address, whose latent is the only nonconstant one, so every Markov term conditions on everything, as in Exercise 2.2. In the chain, the nonconstant addresses $$\{j,\ldots,36\}$$ are nested, so an upward-closed family contains exactly those with $$j$$ up to some bound: its nonconstant latents are $$X_{1},\ldots,X_{a}$$ for some $$a$$. Of two such families, one's nonconstant latents are then those of the intersection, and the Markov term vanishes.
 
@@ -114,7 +114,7 @@ This expression avoids charging for unrelated observations. It need not be small
 
 **(c)** The structured model. It satisfies the Markov condition exactly, and its reconstruction errors are bounded by the parameter uncertainty one point leaves, uniformly in $$i$$ and in the number of points. With a tolerance of that size, or a smaller one using block witnesses (Section 2.5), it satisfies the approximate conditions; the other two models' errors grow with the number of points.
 
-:::
+</callout>
 
 \### 3.5 Why blocks help recover parameters
 

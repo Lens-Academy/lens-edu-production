@@ -54,8 +54,8 @@ If you’re good at something that not many others are, and which can be applied
 
 However, when you aren’t even able to know where different skills are needed most, it might not be helpful to think in terms of comparative advantage. Instead, see our [career guide](https://probablygood.org/career-guide/) for an overview of the more general considerations you should consider when choosing an impactful career.
 
-:::callout {title="Additional resources" collapse="closed"}
+<callout title="Additional resources" collapse="closed">
 - [Wikipedia entry on comparative advantage](https://en.wikipedia.org/wiki/Comparative_advantage)
 - [Comparative advantage does not mean doing the thing you’re best at](https://forum.effectivealtruism.org/posts/T2jLCYHZxNq8iFTTg/comparative-advantage-does-not-mean-doing-the-thing-you-re)
 - [Khan Academy lesson on comparative advantage](https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/scarcity-and-growth/a/lesson-summary-comparative-advantage-and-gains-from-trade)
-:::
+</callout>

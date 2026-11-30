@@ -170,18 +170,18 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Pull the Plug]]
+<card>[[../Lenses/IABIED - QA - Pull the Plug]]</card>
 
 > Examines whether humans could simply shut down a dangerous AI before it poses a threat, and why the capability gap makes this harder than it sounds.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Intelligent Implies Incorrigible]]
+<card>[[../Lenses/IABIED - QA - Intelligent Implies Incorrigible]]</card>
 
 > Argues that a sufficiently capable AI would resist correction or shutdown as a side effect of competent goal pursuit, not out of rebellion but out of instrumental necessity.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Keep AI in a Box]]
+<card>[[../Lenses/IABIED - QA - Keep AI in a Box]]</card>
 
 > Explores whether containment strategies (air-gaps, restricted environments, physical isolation) could prevent a superintelligence from affecting the outside world.

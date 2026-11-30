@@ -18,7 +18,7 @@ synced_from:
 
 #### Text
 content::
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.3 (From finite generators to causal states).** In this exercise, $$S_{t}$$ denotes the hidden state immediately before the transition that emits $$X_{t+1}$$. All parameters lie strictly between $$0$$ and $$1$$.
 
 **(a)** **The Zero–One–Random Process.** Let $$S_{0}$$ be uniformly distributed over $$\{s_{0},s_{1},s_{R}\}$$. The process has transitions
@@ -78,9 +78,9 @@ $$
 $$
 
 belong to distinct causal states and that the process has infinitely many causal states.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)**
 1. All four length-two histories are possible. Their resulting hidden phases are
@@ -147,9 +147,9 @@ $$
 
 this probability is strictly increasing with $$n$$. Hence every pair of histories $$10^{n}$$ and $$10^{m}$$, with $$n\neq m$$, already has a different next-token distribution. They must lie in different causal states. The source consequently has infinitely many causal states despite its two-state generator.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.4 (Why next-token prediction is enough).** Recall that
 
 $$
@@ -221,9 +221,9 @@ $$
 $$
 
 Hence $$R(x_{1:n})=(h_{n-1},x_{n})$$ is a sufficient statistic for predicting the entire future.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Appending one symbol $$a$$ gives
 
@@ -273,4 +273,4 @@ $$
 
 is a sufficient statistic for predicting the entire future.
 
-:::
+</callout>

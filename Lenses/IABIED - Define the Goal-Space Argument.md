@@ -34,7 +34,7 @@ Learning outcome for this Lens: Define the goal-space argument: explain why a su
 Key concepts:
 - The Correct-Nest aliens: a civilization that cares deeply about the "correct" (prime) number of stones in their nests, a goal that makes sense from the inside but looks arbitrary from the outside
 - The girl-bird's argument: most alien species wouldn't share this value, because the space of all possible goals is vast and correct-nest-caring is a tiny sliver
-- Prediction vs. steering: the aliens can predict which nests we'd call correct, but they steer toward a different destination; they aren't even asking our inner question
+- Prediction vs. steering: we can predict which nests the aliens would call correct (those with a prime number of stones) without caring about it, because we aren't asking their inner question; in the same way, an AI could predict what we would call good without steering toward it
 - Intelligence is direction-agnostic: getting smarter makes you better at pursuing your goals, but doesn't steer you toward any particular goals
 - Applied to AI: human-compatible goals are a tiny fraction of the vast space of possible AI goals, so a powerful AI built by current methods is overwhelmingly unlikely to have them by default
 
@@ -129,18 +129,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Orthogonality]]
+<card>[[../Lenses/IABIED - QA - Orthogonality]]</card>
 
 > The orthogonality thesis, that any level of intelligence can be combined with virtually any goal, gives the goal-space argument its formal foundation in decision theory.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Boring Goals]]
+<card>[[../Lenses/IABIED - QA - Boring Goals]]</card>
 
 > Explores whether a superintelligence with simple, unambitious goals would be less dangerous, and why the motive problem doesn't disappear even if the AI isn't trying to be dramatic.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Non-Human Entities]]
+<card>[[../Lenses/IABIED - QA - Non-Human Entities]]</card>
 
 > What actual non-human minds on Earth (evolution, ant colonies, ecosystems) suggest about how intelligence distributes across goal-spaces without converging on human values.

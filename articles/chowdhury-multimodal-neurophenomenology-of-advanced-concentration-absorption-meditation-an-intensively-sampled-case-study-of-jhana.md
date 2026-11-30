@@ -743,7 +743,7 @@ Supplementary material associated with this article can be found, in the online 
 
 Data will be made available on request.
 
-:::hide
+<hide>
 ## References ^references
 
 - Abhang, P.A., Gawali, B.W., Mehrotra, S.C., 2016. Technical aspects of brain rhythms and speech parameters. *Introd. EEG-Speech-Based Emot. Recogn.* 1 51–79.
@@ -984,4 +984,4 @@ Yang, W.F.Z., Sparby, T., Wright, M., Kim, E., Sacchet, M.D., 2024b. Volitional 
 
 Yeo, B.T.T., Krienen, F.M., Sepulcre, J., Sabuncu, M.R., Lashkari, D., Hollinshead, M., Roffman, J.L., Smoller, J.W., Zöllei, L., Polimeni, J.R., Fischl, B., Liu, H., Buckner, R. L., 2011. The organization of the human cerebral cortex estimated by intrinsic functional connectivity. *J Neurophysiol* 1125–1165. <https://doi.org/10.1152/jn.00338.2011>.
 
-:::
+</hide>

@@ -52,12 +52,11 @@ to:: This allowed them to be more accepting not only of their own experiences bu
 from:: Despite an overwhelming change in how it felt to experience both themselves and the world after the onset of PNSE
 to:: Project Implicit uses physiology to test these responses.
 
-#### Callout: A correction
-tone:: amber
+<callout title="A correction" tone="amber">
 #### Text
 content::
 Martin writes that Project Implicit "uses physiology". Project Implicit itself says its score "is based on how long it takes a person, on average, to sort the words" in two parts of the test ([Project Implicit, IAT details](https://implicit.harvard.edu/implicit/iatdetails.html)). It measures sorting speed, not physiology.
-#### End Callout
+</callout>
 
 #### Article
 from:: Not everyone welcomed non-symbolic experience (NSE).
@@ -121,5 +120,5 @@ Per reply: if the learner asks a direct question, answer it. Otherwise restate t
 #### Text
 content::
 \## Going further
-::card[[../Lenses/EA - Fundamental wellbeing - Scott Alexander reads the PNSE paper]]
+<card>[[../Lenses/EA - Fundamental wellbeing - Scott Alexander reads the PNSE paper]]</card>
 > Scott Alexander's 2019 reading of the same paper on Slate Star Codex: what he finds convincing, what he finds strange, and how he would explain it.

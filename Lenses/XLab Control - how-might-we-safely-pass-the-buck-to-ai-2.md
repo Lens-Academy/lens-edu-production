@@ -19,8 +19,7 @@ Control is argument #2: that M_1 agents cannot subvert autonomous control measur
 source:: [[../articles/clymer-how-might-we-safely-pass-the-buck-to-ai]]
 from:: ## 8\. Argument #1: M\_1 agents are approximately aligned and will maintain their alignment until they have completed their deferred task
 
-#### Callout: Practice: which condition does the evidence speak to?
-tone:: amber
+<callout title="Practice: which condition does the evidence speak to?" tone="amber">
 
 #### Question: Open
 id:: 746ca427-8a8e-4b0d-9709-b53ab0e1bff4
@@ -33,14 +32,14 @@ placeholder:: Answer (a) and (b)
 assessment-instructions:: Score out of 100. 60: (a), 20: what would have to be true: the agents are at least as capable and at least as trustworthy at this task as the human red team they replace; 10: the trial's evidence speaks to capability; 10: it leaves trust open; 20: a concrete way it could go wrong, such as misaligned agents finding a bypass and not reporting it, or reporting only the ones they do not plan to use, which a monthly summary would not reveal. 40: (b), 10: one of the four kinds of argument for trust (the agents are aligned and will stay so; they cannot subvert the control measures around them; earlier AI-assisted work under control shows more human checking would add little; they have incentives to behave as safely as the humans would), and 30: a specific thing the lab would need to show to make that argument for this task, such as planting known bypasses and checking that the agents report them. Give credit for each point whenever the answer shows the idea, in any wording. Cap at 40 if the answer treats the agents' better trial performance as settling whether the handoff is safe. Model answer, for the feedback, not a grading checklist: "(a) The handoff is clearly safer than keeping the human red team if the agents are at least as capable and at least as trustworthy as the humans they replace at this task, and better on at least one, for the whole year. The trial speaks to the capability condition: the agents are better than the humans they would replace at finding ways past the monitors. It leaves the trust condition open: whether the agents are at least as trustworthy as the human red team for the whole year. What could go wrong: agents that are misaligned could find a bypass and not report it, or report only the ones they do not plan to use, and a monthly summary would not reveal this. (b) Any one of the four, with what it needs: that the agents are not hiding misalignment and will stay that way through the year (for example evidence that rules out alignment faking, plus ways they keep checking each other); that they could not subvert control measures around them (for example the lab plants known bypasses and checks that the agents report them, or cross-checks between agents that would raise an alarm, tested by a strong red team); that earlier AI-assisted work under control measures shows more human-supervised checking would add little; or that the agents have incentives to behave as safely as the humans would."
 feedback-instructions:: In at most four sentences: say what the learner got right, then give whichever part of the model answer they missed, in one or two sentences. If they treated better performance as settling the question, say plainly that it speaks to capability, not trust. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Clymer, Josh. "How might we safely pass the buck to AI?" *Redwood Research blog*, 19 Feb. 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/how-might-we-safely-pass-the-buck)
 *The reading for this lesson, sections 8 to 12: four arguments that AI agents trusted with a deferred task will stay as safe as the humans they replace, through alignment, autonomous control, controlled earlier research, and incentives.*
 
 XLab. "How might we safely pass the buck to AI?" *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/how-might-we-safely-pass-the-buck-to-ai)
 *The source lesson this page adapts.*
-:::
+</callout>

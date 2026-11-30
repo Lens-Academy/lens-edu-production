@@ -313,7 +313,7 @@ We acknowledge that much of the research reviewed in this article did not direct
 
 Some readers may believe we have ignored many benefits of pursuing self-esteem, and we acknowledge that these benefits exist; in addition to the immediate emotional benefits of validating one's worth and value by succeeding in domains of self-worth contingency, research suggests that under some circumstances, some people are driven to accomplish great things in the pursuit of the recognition, acknowledgement, or fame that shores up their self-esteem. Although chasing after self-esteem can motivate excellent performance, performance itself is not a fundamental human need, and it can be achieved through other less destructive sources of motivation. Recognition and acknowledgement are not the same as love and acceptance, and they do not create the safety and security people desire. People cannot protect themselves from dangers they experienced in childhood by proving that they are smart, strong, beautiful, rich, or admired or that they satisfy some other contingency of self-worth. In the words of Claire Nuer (1997), a Holocaust survivor and leadership development trainer, "The only way to create love, safety, and acceptance is by giving them."
 
-:::hide
+<hide>
 ## References ^references
 
 - Aberson, C. L., Healy, M., & Romero, V. (2000). Ingroup bias and self-esteem: A meta-analysis. *Personality and Social Psychology Review, 4*, 157–173.
@@ -604,4 +604,4 @@ We thank Elizabeth Bartmess, Amara Brook, Julie Exline, Steven Heine, Jason Lawr
 
 Correspondence concerning this article should be addressed to Jennifer Crocker, Research Center for Group Dynamics, Institute for Social Research, University of Michigan, 426 Thompson Street, Ann Arbor, MI 48106, or to Lora E. Park, Department of Psychology, University of Michigan, 525 East University Avenue, Ann Arbor, MI 48109-1109. E-mail: jcrocker@umich.edu or lepark@umich.edu
 
-:::
+</hide>

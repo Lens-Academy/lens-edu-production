@@ -20,7 +20,7 @@ content::
 
 Take two latent models of the same observable tuple $$X$$. To compare them, put $$(X,Y,Z)$$ on one probability space while retaining both specified laws $$(X,Y)$$ and $$(X,Z)$$. For finite variables this is always possible: for example, use $$p(x,y,z)=p(x)p(y\mid x)p(z\mid x)$$. The theorem holds for any such coupling.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 2.6 (Correspondence).** For two latent models $$Y,Z$$ of $$X$$ and any nonempty $$A\subseteq I$$, let $$k=|A|$$. Then
 
@@ -30,9 +30,9 @@ $$
 
 If each term in the sum is at most $$\delta$$ and $$\eta_{Z}\le\eta$$, the bound is $$k\delta+(k-1)\eta$$. If both budgets are $$\varepsilon$$, it is $$(2k-1)\varepsilon$$. Interchanging $$Y,Z$$ gives the reverse bound.
 
-:::
+</callout>
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Corollary 2.7 (Exact correspondence).** If $$Y$$ and $$Z$$ are perfect condensations, their towers above every nonempty address $$A$$ determine one another almost surely:
 
@@ -40,7 +40,7 @@ $$
 H(Y_{{\mathord{\supseteq}} A}\mid Z_{{\mathord{\supseteq}} A})=H(Z_{{\mathord{\supseteq}} A}\mid Y_{{\mathord{\supseteq}} A})=0.
 $$
 
-:::
+</callout>
 
 The forward bound uses reconstruction in $$Y$$, LVM in $$Z$$, and the Markov defect of $$Z$$. It does not use the Markov condition of $$Y$$ until we reverse the argument. The result concerns corresponding families. Exercise 2.4 shows why we cannot simply replace those families by individual latents.
 
@@ -56,7 +56,7 @@ The theorem has three steps.
 
 The word "witness" below means a variable or tuple from which the target is recoverable.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Lemma 2.8 (Two witnesses).** For any finite-valued variables $$U,M,P,Q$$,
 
@@ -64,23 +64,23 @@ $$
 H(U\mid M)\le H(U\mid M,P)+H(U\mid M,Q)+I(P;Q\mid M).  \tag{3}
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.5 (★) (Prove the two-witness lemma; 20 minutes).** **(a)** Prove Lemma 2.8 by expanding conditional entropies using the chain rule. Find an expression for the difference between the right and left sides that is a sum of nonnegative quantities.
 
 **(b)** Deduce the exact statement when the three terms on the right are zero.
 
 **(c)** Explain the three error terms. Which measure failures of reconstruction, and which measures dependence that remains after revealing $$M$$?
-:::
+</callout>
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Try expanding $$I(P;Q\mid M)-I(P;Q\mid U,M)$$, then rearranging with the chain rule, which is stated in Section 1.1. The desired difference contains a conditional mutual information and a conditional entropy.
 
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 For arbitrary finite $$U,M,P,Q$$, expand the two conditional mutual informations in entropies and regroup the terms in pairs:
 
@@ -100,13 +100,13 @@ If $$H(U\mid M,P)=H(U\mid M,Q)=I(P;Q\mid M)=0$$, the inequality and nonnegativit
 
 The first two terms measure what each witness, together with $$M$$, still fails to determine about $$U$$. The third measures dependence between $$P,Q$$ not accounted for by $$M$$. No independence assumption is needed for the inequality itself; exact independence is the case where the third error is zero.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.6 (★) (The dependence term is needed; 5 minutes).** Let $$U=P=Q$$ be a fair bit and let $$M$$ be constant. Evaluate every term in (3). What would go wrong if the mutual-information term were omitted? How does this example resemble the singleton-copy model in Exercise 2.2?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 With $$U=P=Q$$ a fair bit and $$M$$ constant,
 
@@ -116,9 +116,9 @@ $$
 
 The inequality is the equality $$1\le0+0+1$$. Without its mutual-information term it would assert $$1\le0$$. The two witnesses each determine the same bit while the designated common variable is constant, as in the singleton-copy model of Exercise 2.2.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.7 (★) (Transfer through an observable; 10 minutes).** Let $$U$$ be any finite-valued target and suppose $$X_{i}$$ is determined by $$Z_{{\mathord{\supseteq}}\{i\}}$$. Prove
 
 $$
@@ -126,9 +126,9 @@ H(U\mid Z_{{\mathord{\supseteq}}\{i\}})\le H(U\mid X_{i}).
 $$
 
 State the equality obtained by adding $$X_{i}$$ to the conditioning tuple, then apply the conditioning inequality. Does this argument assume that $$U$$ and $$Z_{{\mathord{\supseteq}}\{i\}}$$ are conditionally independent given $$X_{i}$$?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 If $$X_{i}$$ is a function of $$Z_{{\mathord{\supseteq}}\{i\}}$$ almost surely, adding $$X_{i}$$ to that conditioning tuple changes no information. Hence
 
@@ -138,9 +138,9 @@ $$
 
 The inequality is conditioning monotonicity. It does not assume that $$U$$ and $$Z_{{\mathord{\supseteq}}\{i\}}$$ are conditionally independent given $$X_{i}$$. They can share additional information beyond $$X_{i}$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.8 (★) (Intersect the address families; 15 minutes).** **(a)** For $$I=\{1,2,3\}$$, list $${\mathord{\supseteq}}\{1\}$$, $${\mathord{\supseteq}}\{2\}$$, and $${\mathord{\supseteq}}\{3\}$$. Compute $${\mathord{\supseteq}}\{1\}\cap{\mathord{\supseteq}}\{2\}$$ and then its intersection with $${\mathord{\supseteq}}\{3\}$$.
 
 **(b)** Show that an intersection of upward-closed families is upward closed.
@@ -148,9 +148,9 @@ The inequality is conditioning monotonicity. It does not assume that $$U$$ and $
 **(c)** For general nonempty $$A\subseteq I$$, prove $$\bigcap_{i\in A}{\mathord{\supseteq}}\{i\}={\mathord{\supseteq}} A$$ by checking membership of an address $$C$$ on both sides.
 
 **(d)** If $$\mathcal{F},\mathcal{G}$$ are upward closed, apply the two-witness lemma with $$M=Z_{\mathcal{F}\cap\mathcal{G}}$$, $$P=Z_{\mathcal{F}}$$, and $$Q=Z_{\mathcal{G}}$$. Why can the extra conditioning on $$M$$ be dropped from each reconstruction term? Write the resulting bound using $$\eta_{Z}$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The first two families are listed in Exercise 2.1, and
 
@@ -176,9 +176,9 @@ $$
 
 Upward closure is needed to invoke the bound $$\eta_{Z}$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.9 (★) (Complete the correspondence proof; 25 minutes).** Fix $$A=\{i_{1},\ldots,i_{k}\}$$ and set $$\mathcal{G}_{j}=\bigcap_{\ell=1}^{j}{\mathord{\supseteq}}\{i_{\ell}\}$$. We prove, for $$1\le j\le k$$,
 
 $$
@@ -198,9 +198,9 @@ $$
 **(d)** Deduce Corollary 2.7, including the reverse direction. Name the assumption used at each step of the proof.
 
 **(e)** Suppose instead that $$H(Y_{C}\mid X_{i})\le\varepsilon$$ separately for all relevant addresses $$C$$. Why does this not by itself supply the tower error budget $$H(Y_{{\mathord{\supseteq}} A}\mid X_{i})\le\varepsilon$$?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Fix a nonempty $$A=\{i_{1},\ldots,i_{k}\}$$, put $$\mathcal{G}_{j}=\bigcap_{\ell=1}^{j}{\mathord{\supseteq}}\{i_{\ell}\}$$. Every $${\mathord{\supseteq}}\{i\}$$ is upward closed, as is every $$\mathcal{G}_{j}$$ by Exercise 2.8. We prove (4) for $$1\le j\le k$$.
 
@@ -226,4 +226,4 @@ The proof uses LVM in $$Z$$ for Exercise 2.7, reconstruction in $$Y$$ to bound t
 
 Finally, approximate errors for individual latents do not directly give the same error for a tuple. For example, if two independent fair bits $$R,T$$ remain unknown given a constant observation, each conditional entropy is one bit but the tuple's is two bits. Conditional subadditivity gives a sum of the individual budgets, not a single budget. The theorem states its hypothesis in terms of tower errors to avoid this ambiguity.
 
-:::
+</callout>

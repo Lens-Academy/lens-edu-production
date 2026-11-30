@@ -16,19 +16,19 @@ The second part matters most for what comes next. Evidence that would change you
 
 If you want to reread the main pages before you answer:
 
-:::callout {title="Pages to reread" tone="neutral" collapse="closed"}
-::card[[../Lenses/EA - Can circumstances give lasting peace]]{allow-external}
+<callout title="Pages to reread" tone="neutral" collapse="closed">
+<card allow-external>[[../Lenses/EA - Can circumstances give lasting peace]]</card>
 > The four positions on circumstances from module 2, with the texts behind them.
 
-::card[[../Lenses/EA - Does seeing clearly make you happier]]{allow-external}
+<card allow-external>[[../Lenses/EA - Does seeing clearly make you happier]]</card>
 > Parfit's relief at a new view of the self, set against research on positive illusions.
 
-::card[[../Lenses/EA - Views of the self compared]]{allow-external}
+<card allow-external>[[../Lenses/EA - Views of the self compared]]</card>
 > The views of the self from module 6 in one table.
 
-::card[[../Lenses/EA - The map of the schools]]{allow-external}
+<card allow-external>[[../Lenses/EA - The map of the schools]]</card>
 > All the schools on one page, with what each claims and its kind of evidence.
-:::
+</callout>
 
 #### Question: Open
 id:: b9b17222-8b93-4c13-b2d4-e29b3400dfef

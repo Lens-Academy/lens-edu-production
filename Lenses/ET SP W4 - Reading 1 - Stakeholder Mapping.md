@@ -9,14 +9,13 @@ tags: [wip]
 content::
 \# Week 4 Reading: Stakeholder Mapping and Outreach
 
-#### Callout: Stakeholder Mapping and Outreach
-tone:: purple
+<callout title="Stakeholder Mapping and Outreach" tone="purple">
 
 #### Text
 content::
 Last week, you landed on your top 1-2 research questions and named the bottleneck they target. This week is about figuring out who actually needs those questions answered, and starting a real conversation with them. We'll map out the relevant real-world actors for your specific questions, walk through how to reach out to them, spend a moment on the part of this that tends to feel hardest (yes, the emails!), and then cover how to run a genuinely useful interview. By the end of the week, your thesis should have started moving from just a document to reaching out to others in the real world!
 
-#### End Callout
+</callout>
 
 #### Text
 content::

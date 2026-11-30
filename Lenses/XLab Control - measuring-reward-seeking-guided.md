@@ -15,9 +15,9 @@ Part 1 of 2. [[../Lenses/XLab Control - reward-seeker-empirics|Reward Seeker Emp
 
 The problem it takes on was set up in [[../Lenses/XLab Control - alternatives-to-schemers|Alternatives to Schemers]]. A model that pursues what its grader rewards and a model that pursues what its developers intended behave identically for as long as the grader rewards the intended behaviour. So you cannot tell them apart by watching. The paper's move is to stop watching and start intervening: change what the model believes its grader wants, and measure how much its behaviour moves.
 
-:::callout {title="About this version" tone="blue"}
+<callout title="About this version" tone="blue">
 This is a guided walkthrough: the abstract's findings, the introduction's statement of the method and results, and the headline figures are hidden & are revealed as you answer questions about the paper.
-:::
+</callout>
 
 Five checkpoints are spread through the paper, two in this part and three in Part 2. Each one asks you to commit to a design, a prediction or a diagnosis before the section that explains it. The abstract states some of the results up front, so for those the question is why they come out that way. They are worth the minutes: the questions are the places where the authors themselves had to choose, and a prediction you wrote down is much harder to un-remember than one you only thought.
 
@@ -48,9 +48,9 @@ to:: Either way, the contrastive method we introduce in the next section removes
 
 #### Text
 content::
-:::callout {title="The Confound" tone="green"}
+<callout title="The Confound" tone="green">
 Belief transfer: the model generalizes one authority's implanted preference into beliefs about what *other* authorities want, so the single-authority rate shift no longer isolates grader-sensitivity. If your answer pointed at the model inferring more than the stated preference, you had it. The contrastive design in the next subsection is built to cancel exactly this.
-:::
+</callout>
 
 #### Article
 from:: ### 3.5 Contrastive beliefs
@@ -64,10 +64,10 @@ feedback-instructions:: 50 to 120 words. Short paragraphs, no lists. Do not over
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Højmark, Axel, Jérémy Scheurer, Evgenia Nitishinskaya, Felix Hofstätter, Jason Wolfe, Theodore Ehrenborg, Bronson Schoen, and Alexander Meinke. "Measuring Reward-Seeking via Contrastive Belief Updates." *arXiv*, 21 July 2026. [arxiv.org](https://arxiv.org/abs/2607.18966v1)
 *The paper this lesson walks through (abstract to the end of section 3 in this part): a contrastive synthetic-document-finetuning instrument for measuring how far a model's behaviour tracks what it believes its grader rewards.*
 
 XLab. "Measuring Reward-Seeking via Contrastive Belief Updates (guided)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-5/measuring-reward-seeking-guided)
 *The source lesson this page adapts.*
-:::
+</callout>

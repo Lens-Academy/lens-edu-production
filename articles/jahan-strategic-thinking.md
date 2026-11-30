@@ -50,7 +50,7 @@ If Robber A confesses, then it is better for Robber B to confess and receive 5 y
 
 Sometimes there is more than one equilibrium in a game. Take the following example: A couple is planning a night out. Above all, they value spending time together, but the husband likes boxing while the wife prefers the ballet. They both must decide independently of the other what they will do, that is they must decide simultaneously. If they choose the same activity, they will be together. If they choose different activities, they will be separate. Spouses get a value of 1 if they get their favorite entertainment; the value 2 is assigned to being together. This leads to a payoff matrix that maximizes satisfaction when both pick the same activity (see chart, left panel).
 
-![The Game](https://www.imf.org/external/Pubs/FT/fandd/basics/images/jahan-strategic-thinking-lg.jpg)
+![The Game: payoff matrix for simultaneous moves (left) and game tree for sequential moves (right), redrawn from the article's chart](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/jahan-strategic-thinking-the-game.svg)
 
 If players sacrifice for their partners, they obtain the worst outcome: each goes to the undesired event, but alone, and the payoff is zero. If both choose the event they like, the outcome is better, but neither has the pleasure of the other’s company, so the payoff is 1 for each. If the wife chooses ballet, the optimal result occurs when the husband also chooses ballet. Hence going to the ballet is an equilibrium with a payoff of 3 for the wife and 2 for the husband. By similar logic, when both attend the boxing match, there is also an equilibrium—in which the husband’s payoff is 3 and the wife’s 2. Therefore, this game has two equilibriums.
 
@@ -64,6 +64,6 @@ Game theory has been used to analyze market power and how to regulate monopolies
 
 Game theory has even been applied in evolutionary biology, where the players (in this case animals) are not necessarily rational beings. The hawk-dove game developed by John Maynard Smith in 1982 involves aggressive and nonaggressive behavior and provides insight into the survival of species. Game theory is being used by some to forecast the fate of the European Union. As long as there are interactive decisions to be made, game theory will be applied to inform them.
 
-:::callout {title="About the authors"}
+<callout title="About the authors">
 **SARWAT JAHAN** is a senior economist in the IMF’s Asia and Pacific Department. **AHMED SABER MAHMUD** is the associate director of the Applied Economics Program at Johns Hopkins University.
-:::
+</callout>

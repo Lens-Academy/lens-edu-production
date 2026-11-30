@@ -51,7 +51,7 @@ content::
 
 Here is your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Think of a topic you avoid, or feedback you tend to argue with."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Think of a topic you avoid, or feedback you tend to argue with.</answer>
 
 Look for a bug where you flinch away from some piece of information: a topic you avoid thinking about, feedback you argue with, a number you don't check, a question you change the subject on. We think a bug that looks like plain procrastination sometimes has one underneath. Pick a small or medium one. A code word is fine.
 

@@ -39,16 +39,15 @@ optional:: true
 
 #### Text
 content::
-:::callout {title="📚 Additional Readings on Ikigai" tone="green"}
+<callout title="📚 Additional Readings on Ikigai" tone="green">
 
 - [IKIGAI | A Japanese Philosophy for Finding Purpose](https://www.youtube.com/watch?v=4LE5bel_GvU)
 - **[Ikigai: what it is and how to use ikigai to find your purpose - Calm Blog](https://www.calm.com/blog/ikigai)**
 - **[An Introduction To Ikigai: Your Reason For Being | Medium](https://medium.com/@terrayou/an-introduction-to-ikigai-your-reason-for-being-3c9e850392d8)**
 
-:::
+</callout>
 
-#### Callout: ⭐ Quick check-in on this week's journalling
-tone:: purple
+<callout title="⭐ Quick check-in on this week's journalling" tone="purple">
 
 #### Question: Rating
 id:: 5f5e7d78-d854-4b9b-9595-d5394b2f7f04
@@ -57,9 +56,7 @@ low-label:: Not meaningful
 high-label:: Very meaningful
 optional:: true
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: d12f8454-d531-45ae-91bc-212f3f41dc1b
@@ -67,6 +64,6 @@ content:: Anything you'd like to share about this week's journalling prompts? Wh
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

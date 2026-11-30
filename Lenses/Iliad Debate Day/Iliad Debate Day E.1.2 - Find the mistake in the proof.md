@@ -38,13 +38,13 @@ Now observe that $$A$$ and $$B$$ share the horses $$\{h_{2}, \ldots, h_{n}\}$$ â
 
 By induction, all horses in any set of $$n$$ horses are the same color. Since this holds for all $$n$$, all horses are the same color. $$\blacksquare$$
 
-:::callout {title="Why the proof is wrong" tone="neutral" collapse="closed"}
+<callout title="Why the proof is wrong" tone="neutral" collapse="closed">
 
 The claim that $$A$$ and $$B$$ have a nonempty overlap fails exactly when $$n = 1$$. To deduce the case of two horses from the base case, the proof takes $$A = \{h_{1}\}$$ and $$B = \{h_{2}\}$$. Both single-horse sets are monochromatic, but they share no horse. In particular, $$h_{2} \notin A$$, so it cannot serve as a color witness. The two horses may have different colors.
 
 For $$n \ge 2$$, the intersection $$A \cap B = \{h_{2}, \ldots, h_{n}\}$$ really is nonempty, and the reasoning within that step works. Induction still fails because there is no valid bridge from $$n = 1$$ to $$n = 2$$. Calling this strong induction does not help: the stronger hypothesis includes only smaller cases, none of which establishes that an arbitrary pair of horses has the same color.
 
-:::
+</callout>
 
 \### 4.2 Theorem: Pointwise limits of continuous functions are continuous.
 
@@ -80,13 +80,13 @@ $$
 
 Thus $$f$$ is continuous at $$a$$. Since $$a$$ was arbitrary, $$f$$ is continuous on $$[0,1]$$. $$\blacksquare$$
 
-:::callout {title="Why the proof is wrong" tone="neutral" collapse="closed"}
+<callout title="Why the proof is wrong" tone="neutral" collapse="closed">
 
 The first two estimates choose one index $$N$$ and then a neighborhood of $$a$$. The third estimate must hold for that same $$N$$ at every $$x$$ in that neighborhood. Pointwise convergence only says that, for each fixed $$x$$, sufficiently large indices work; how large may depend on $$x$$. The invalid step exchanges $$\forall x\,\exists N$$ with $$\exists N\,\forall x$$. Choosing a new $$N$$ for each $$x$$ also changes $$f_{N}$$ and potentially the $$\delta$$ obtained from its continuity, so it does not repair the proof.
 
 For a concrete counterexample, take $$f_{n}(x) = x^{n}$$ on $$[0,1]$$. Its pointwise limit is $$f(x) = 0$$ when $$x < 1$$, while $$f(1) = 1$$. At $$a = 1$$, no fixed $$N$$ gives $$|f_{N}(x) - f(x)| < 1/3$$ for every $$x$$ sufficiently close to $$1$$: for $$x < 1$$ close enough to $$1$$, $$x^{N} > 2/3$$ whereas $$f(x) = 0$$. The limit is discontinuous. Uniform convergence would justify the third estimate and hence the proof; uniform control on a neighborhood of each $$a$$ would already suffice.
 
-:::
+</callout>
 
 \### 4.3 Theorem: $$\text{ln}(2) = 0$$
 
@@ -138,13 +138,13 @@ $$
 
 and we can cocnlude that $$\ln 2 = 0$$. $$\blacksquare$$
 
-:::callout {title="Why the proof is wrong" tone="neutral" collapse="closed"}
+<callout title="Why the proof is wrong" tone="neutral" collapse="closed">
 
 The error is the assertion that convergence permits arbitrary rearrangement without changing the sum. This is guaranteed for absolutely convergent series. The alternating harmonic series converges to $$\ln 2$$, but its series of absolute values is the divergent harmonic series, $$\sum_{k\ge 1} 1/k$$. It is therefore only conditionally convergent.
 
 The proposed ordering takes one positive term and then two negative terms, repeatedly. It uses every original term, but the altered balance changes the limit of the partial sums. The displayed regrouping shows that the new series really does sum to $$\frac{1}{2}\ln 2$$. Regrouping consecutive terms of this new convergent series is legitimate. What fails is the preceding equation between its sum and the sum in the original order. Consequently the proof establishes no equation $$\ln 2 = \frac{1}{2}\ln 2$$; it compares two different series with different sums.
 
-:::
+</callout>
 
 \### 4.4 Theorem: A nonnegative function can have a negative integral.
 
@@ -178,7 +178,7 @@ $$
 
 Thus a function that is nonnegative everywhere can have a negative integral. $$\blacksquare$$
 
-:::callout {title="Why the proof is wrong" tone="neutral" collapse="closed"}
+<callout title="Why the proof is wrong" tone="neutral" collapse="closed">
 
 The Fundamental Theorem of Calculus does not justify evaluating this antiderivative across $$0$$. The formula $$F(x) = -1/x$$ defines an antiderivative separately on each side of $$0$$, but $$F$$ is undefined there and cannot be extended continuously across it. Also, $$f$$ is unbounded near $$0$$, so it has no ordinary Riemann integral on $$[-1, 1]$$.
 
@@ -194,7 +194,7 @@ Assigning $$f(0) = 0$$ does not cure the problem: the divergence comes from arbi
 
 **Moral.** Before applying a theorem, check its hypotheses on the whole interval. A locally correct formula can give a false answer when used across a singularity.
 
-:::
+</callout>
 
 \### 4.5 Theorem: Two fair coins both land heads with probability 1/8.
 
@@ -224,7 +224,7 @@ $$
 
 But whenever both coins land heads, they agree, so $$A\cap B\cap C=A\cap B$$. Hence the probability that both coins land heads is $$1/8$$. $$\blacksquare$$
 
-:::callout {title="Why the proof is wrong" tone="neutral" collapse="closed"}
+<callout title="Why the proof is wrong" tone="neutral" collapse="closed">
 
 The mistake is inferring that $$C$$ is independent of $$A\cap B$$ from its independence of $$A$$ and of $$B$$ separately. Knowing either coin's result alone leaves the other coin unknown. Knowing both results determines whether they agree. In particular, $$P(C\mid A\cap B) = 1$$, not $$\frac{1}{2}$$.
 
@@ -241,4 +241,4 @@ Every pair of these events really is independent: each event has probability $$1
 
 **Moral.** Information can emerge only when observations are combined. Independence from each observation separately does not guarantee independence from the information they provide together.
 
-:::
+</callout>

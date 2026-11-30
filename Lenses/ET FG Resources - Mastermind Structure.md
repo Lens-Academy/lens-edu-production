@@ -9,14 +9,13 @@ tags: [wip]
 content::
 \## Overview of Mastermind Structure (Weeks 2-7)
 
-#### Callout
-tone:: amber
+<callout tone="amber">
 
 #### Text
 content::
 **Use this guide if you're running the mastermind (hot seat) format.** This is our recommended default for peer groups of 4-5, but it's not the only way to run Weeks 2-7! If you have a larger group, or your participants' worksheets are still early, see [[../Lenses/ET FG Resources - Group Size Recommendations|Recommendations on Group Size]] for other formats, like pods of 3 or a discussion-focused session.
 
-#### End Callout
+</callout>
 
 #### Text
 content::

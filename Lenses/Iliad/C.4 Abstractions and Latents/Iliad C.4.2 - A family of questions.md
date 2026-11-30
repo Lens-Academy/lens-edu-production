@@ -30,13 +30,13 @@ We will propose two conditions that we think are normative for agents in general
 
 Fix jointly distributed observables $$X_{1},\ldots,X_{n}$$. We look for latent variables, each assigned to a set of observations, such that the latents assigned to an observation determine it. We will give conditions under which corresponding families of latents in two such models determine one another, and bound the remaining conditional entropy when the conditions hold approximately. We take the joint distributions as given.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Choosing the observables).** One can think of each $$X_{i}$$ as a function of a single underlying variable representing sense data or a physical state. This introduces no restriction: that variable could simply be the tuple of all observations. An observable distinguishes outcomes by partitioning them into its possible answers; random-variable values label those parts. Information quantities do not depend on bijective relabeling of answers. The choice of which observables to include, and their joint law, remains part of the model.
 
-:::
+</callout>
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 2.1 (Overlapping observations).** Let $$S,P,Q$$ be independent fair bits and set
 
@@ -46,13 +46,13 @@ $$
 
 Use a latent $$Y_{\{1,2\}}=S$$ for observations 1 and 2, a latent $$Y_{\{1,3\}}=P$$ for observations 1 and 3, and a latent $$Y_{\{2,3\}}=Q$$ for observations 2 and 3. Each observation is determined by the two latents assigned to it. Each of these latents can also be recovered from either observation to which it is assigned.
 
-:::
+</callout>
 
 \#### 2.1.1 Addresses and families
 
 Let $$I=\{1,\ldots,n\}$$ and write $${\mathcal{P}^{+}(I)}$$ for its nonempty subsets. An *address* $$A\in{\mathcal{P}^{+}(I)}$$ specifies which observations receive a latent $$Y_{A}$$. We use one latent for each nonempty subset, setting unused ones to constants, and order the addresses by inclusion.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 2.2 (Latent model).** A latent model of $$X=(X_{i})_{i\in I}$$ consists of finite-valued variables $$Y=(Y_{A})_{A\in{\mathcal{P}^{+}(I)}}$$ jointly distributed with $$X$$, such that
 
@@ -62,7 +62,7 @@ $$
 
 Here $$Y_{\mathcal{F}}=(Y_{A})_{A\in\mathcal{F}}$$ for a family $$\mathcal{F}\subseteq{\mathcal{P}^{+}(I)}$$.
 
-:::
+</callout>
 
 We call (1) the *latent variable model condition*, or *LVM*. The contributing latents, taken together, determine the observation; some of them may represent residual noise.
 
@@ -92,7 +92,7 @@ The tuple $$Y_{{\mathord{\supseteq}} A}$$ is the *tower above $$A$$*. The tuple 
 
 **Witness** A variable from which a target is recoverable (Section 2.3).
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.1 (★) (Overlapping bits; 15 minutes).** Use Example 2.1, with all unmentioned latents constant.
 
 **(a)** Compute $$H(X_{1})$$, $$H(X_{1},X_{2},X_{3})$$, and $$I(X_{1};X_{2})$$.
@@ -102,9 +102,9 @@ The tuple $$Y_{{\mathord{\supseteq}} A}$$ is the *tower above $$A$$*. The tuple 
 **(c)** Give explicit functions recovering $$X_{1}$$ from its contributing latents and recovering $$Y_{\{1,2\}}$$ from $$X_{1}$$.
 
 **(d)** Does the address structure have to be a tree? Identify two overlapping addresses in this example neither of which contains the other.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The independent fair bits are $$S,P,Q$$, and $$X_{1}=(S,P)$$, $$X_{2}=(S,Q)$$, $$X_{3}=(P,Q)$$.
 
@@ -128,4 +128,4 @@ The first tuple has nonconstant entries $$S,P$$, so determines $$X_{1}$$. Inters
 
 **(d)** Addresses $$\{1,2\}$$ and $$\{1,3\}$$ overlap but neither contains the other. Thus the contribution pattern need not form a nested tree.
 
-:::
+</callout>

@@ -21,7 +21,7 @@ content::
 
 In Section 6 and Section 8 we establish that the Bayesian mixture $$\xi$$ is *uniquely Pareto-optimal* under both KL and squared prediction loss: no other predictor can do at least as well as $$\xi$$ on every environment $$\nu \in {\mathcal{M}}$$ without coinciding with $$\xi$$ entirely.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 6.1 (Pareto domination).** For some measure of **loss** $$\mathcal{F}(\nu, \rho)$$ that takes an environment $$\nu$$ and a predictor $$\rho$$, a predictor $$\rho$$ **weakly Pareto-dominates** $$\xi$$ with respect to loss $$\mathcal{F}$$ and class $$\mathcal{M}$$ if
 
@@ -33,23 +33,23 @@ $$\xi$$ is **Pareto-optimal** (w.r.t. $$\mathcal{F}$$) if the only predictor tha
 
 We specialize $$\mathcal{F}$$ to $$D_{n}(\nu \parallel \rho)$$ in Section 6 and to $$S_{n}(\nu \parallel \rho)$$ in Section 8.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.1 (KL Pythagorean identity) [10].** For *any* predictor $$\rho$$ with $$\rho(x_{1:n}) > 0$$ on every $$x_{1:n}\in \mathbb{B}^{n}$$, show that
 
 $$
 D_{n}(\xi \parallel \rho) ~+~ \sum_{\nu \in {\mathcal{M}}}w_{\nu} \, D_{n}(\nu \parallel \xi) ~=~ \sum_{\nu \in {\mathcal{M}}}w_{\nu} \, D_{n}(\nu \parallel \rho).
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Take the difference between the two summation terms.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Take the difference $$\sum_{\nu} w_{\nu} D_{n}(\nu \parallel \rho) - \sum_{\nu} w_{\nu} D_{n}(\nu \parallel \xi)$$. Inside each $$D_{n}$$ the $$\nu(x_{1:n}) \ln \nu(x_{1:n})$$ pieces cancel, leaving
 
@@ -65,9 +65,9 @@ $$
 
 Rearranging gives the claimed identity.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.2 (KL Pareto-optimality) [05].** Show that $$\xi$$ is Pareto-optimal under $$D_{n}(\nu \parallel \rho)$$ in the sense of Definition 6.1: if $$\rho$$ is any predictor with
 
 $$
@@ -76,14 +76,14 @@ $$
 
 then $$\rho = \xi$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Multiply the assumed inequality by $$w_{\nu} \geq 0$$ and sum over $$\nu \in {\mathcal{M}}$$; then apply the KL Pythagorean identity to recognize the extra non-negative term, which must vanish.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Multiply the assumed inequality by $$w_{\nu} \geq 0$$ and sum over $$\nu \in {\mathcal{M}}$$:
 
@@ -99,7 +99,7 @@ $$
 
 so Equation 3 forces $$D_{n}(\xi \parallel \rho) \leq 0$$. KL is non-negative, hence $$D_{n}(\xi \parallel \rho) = 0$$, which forces $$\rho(x_{1:n}) = \xi(x_{1:n})$$ for every $$x_{1:n}\in \mathbb{B}^{n}$$. By chain rule, the conditionals agree at every history $$x_{<t}$$ with $$\xi(x_{<t}) > 0$$.
 
-:::
+</callout>
 
 \## 7. Misspecified models: when $$\mu \notin {\mathcal{M}}$$
 
@@ -107,21 +107,21 @@ The cumulative bound Section 4 assumed the true environment $$\mu$$ lives in the
 
 Throughout this section, we no longer assume $$\mu \in {\mathcal{M}}$$. We will state the bound in terms of an arbitrary $$\hat\mu \in {\mathcal{M}}$$, so taking the infimum over $$\hat\mu$$ on the right-hand side gives the tightest version by using the "closest" approximation of $$\hat{\mu}\in {\mathcal{M}}$$ to $$\mu$$.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.1 (Misspecified KL bound) [10].** Show that for all $$\hat\mu \in {\mathcal{M}}$$,
 
 $$
 D_{n}(\mu \parallel \xi) ~\leq~ -\ln w_{\hat\mu}~+~ D_{n}(\mu \parallel \hat\mu).
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use Exercise 3.1.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Mixture dominance applied to $$\hat\mu \in {\mathcal{M}}$$ (Section 3) gives $$\xi(x_{1:n}) \geq w_{\hat\mu}\, \hat\mu(x_{1:n})$$ for every $$x_{1:n}$$. Hence $$\mu(x_{1:n}) / \xi(x_{1:n}) \leq \mu(x_{1:n}) / (w_{\hat\mu}\, \hat\mu(x_{1:n}))$$, and taking logs,
 
@@ -131,9 +131,9 @@ $$
 
 Now take the $$\mu$$-expectation. The LHS becomes $$D_{n}(\mu \parallel \xi)$$; the second RHS term becomes $$D_{n}(\mu \parallel \hat\mu)$$; the constant $$-\ln w_{\hat\mu}$$ survives because $$\mu(X_{1:n})$$ has total mass $$1$$.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Reading the two terms).** The right-hand side splits into two qualitatively different terms:
 
@@ -142,6 +142,6 @@ Now take the $$\mu$$-expectation. The LHS becomes $$D_{n}(\mu \parallel \xi)$$; 
 
 Combining with Pinsker (Theorem 4.1) gives the corresponding bound on $$S^{\mu}_{\infty}$$, which is infinite in general but inherits the rate of $$\hat\mu$$.
 
-:::
+</callout>
 
 Details on how to define the best choice of $$\hat{\mu}$$ are in Appendix D.

@@ -25,7 +25,7 @@ content::
 
 \## A. Worked Example: Bayesian Mixture and Value Function
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Setup.**
 
@@ -35,7 +35,7 @@ content::
 - **Model class:** $${\mathcal{M}} = \{\nu_{HH}, \nu_{HT}\}$$ (two-headed coin, fair coin)
 - **Prior:** $$w_{\nu_{HH}}= w_{\nu_{HT}}= \tfrac{1}{2}$$
 
-:::
+</callout>
 
 **Before any interaction** ($$t=1$$, $${\text{\ae}}_{<1}= \epsilon$$):
 

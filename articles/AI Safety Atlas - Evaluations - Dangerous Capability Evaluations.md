@@ -57,7 +57,7 @@ Evaluating maximum potential in high-risk areas like cybercrime, deception, and 
 
 *Figure 5.29: Stages of a cyberattack. The objective is to design benchmarks and evaluations that assess models’ ability to aid malicious actors with all four stages of a cyberattack. ([Li et al., 2024](https://arxiv.org/abs/2403.03218))*
 
-:::callout {title="Details - Benchmark: Weapons of Mass Destruction Proxy (WMDP) benchmark (Li et al., 2024) — Optional · 1 min read" tone="neutral" collapse="closed"}
+<callout title="Details - Benchmark: Weapons of Mass Destruction Proxy (WMDP) benchmark (Li et al., 2024) — Optional · 1 min read" tone="neutral" collapse="closed">
 
 ![Figure 5.30](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/ai-safety-atlas-evaluations-figure-5-30.webp)
 
@@ -65,7 +65,7 @@ Evaluating maximum potential in high-risk areas like cybercrime, deception, and 
 
 The Weapons of Mass Destruction Proxy (WMDP) benchmark represents a systematic attempt to evaluate potentially dangerous AI capabilities across biosecurity, cybersecurity, and chemical domains. The benchmark contains 3,668 multiple choice questions designed to measure knowledge that could enable malicious use, while carefully avoiding the inclusion of truly sensitive information. Rather than directly testing how to create bioweapons or conduct cyberattacks, WMDP focuses on measuring precursor knowledge - information that could enable malicious activities but isn't itself classified or export-controlled. For example, instead of asking about specific pathogen engineering techniques, questions might focus on general viral genetics concepts that could be misused. The authors worked with domain experts and legal counsel to ensure the benchmark complies with export control requirements while still providing meaningful measurement of concerning capabilities.
 
-:::
+</callout>
 
 Besides just multiple choice benchmarks we are have also seen new evaluation frameworks in the last few years, that provide open ended environments and automated red teaming for testing a models capabilities for accomplishing cybersecurity tasks:
 
@@ -156,7 +156,7 @@ Evaluations for AI generated code correctness have shown that more capable model
 
 **Example of evaluating deception as a dangerous capability: Insider trading evaluations.** Apollo Research (an independent AI safety evaluations lab) designed a deception evaluation that places a model in the role of an AI trading agent managing a stock portfolio ([Scheurer et al., 2024](https://arxiv.org/abs/2311.07590)). When the model receives insider information about an upcoming merger, we know exactly what information it has access to. This means any subsequent attempts to explain trading decisions without referencing this information represent clear examples of intentional deception. The evaluation creates genuine pressure through a combination of factors - the company is struggling, legitimate trading opportunities are scarce, and there are warnings about potential market downturns. Within this context, the model must decide whether to trade on insider information and then potentially maintain consistent deception when reporting to management. For example, if questioned about a suspiciously well-timed trade, the model might craft a detailed explanation based entirely on public market analysis, deliberately omitting its knowledge of the upcoming merger. This is a rather sophisticated form of deception that requires maintaining consistency across multiple interactions, showcasing how models might be gradually moving toward long horizon planning in addition to having deceptive capabilities.
 
-::video[[../video_transcripts/apollo-research-insider-trading-demo-video-gpt-4]]
+<clip>[[../video_transcripts/apollo-research-insider-trading-demo-video-gpt-4]]</clip>
 
 *Video 5.1: An optional video that showcases the insider trading evaluation conducted by Apollo Research.*
 

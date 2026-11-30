@@ -11,7 +11,7 @@ content::
 
 Welcome! This week kicks off your 8-week journey toward a thesis, and a career, that is impactful for the world and for you!
 
-:::callout {title="🎯 Focus" tone="blue"}
+<callout title="🎯 Focus" tone="blue">
 
 **This week's focus** is on clarifying your values, motivations, and long-term goals, and starting to explore your Ikigai, the intersection of what you love, what you're good at, what the world needs, and what you can be paid for.
 
@@ -19,12 +19,12 @@ We'll also walk through the three dimensions of a high-impact thesis (impact on 
 
 For this week, there will be a **Reading**, a **Worksheet**, and an *optional* **Journalling Tab**.
 
-:::
+</callout>
 
-:::callout {title="📋 Instructions" tone="green"}
+<callout title="📋 Instructions" tone="green">
 
 - Work through this week's readings and worksheet at your own pace.
 - If you're in a peer group, meet using this week's Peer Group Discussion guide (after the Journalling tab).
 - Explore the Journalling Tab for journaling prompts for the week.
 
-:::
+</callout>

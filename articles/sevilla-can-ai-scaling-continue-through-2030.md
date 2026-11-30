@@ -291,7 +291,7 @@ Inter-data-center bandwidth growth
 
 Factor by which achievable bandwidth is expected to grow yearly. Corresponding to a [bootstrap](https://colab.research.google.com/drive/14ixx63lTw8sPfkWh_VXlqwhwq-LKkb78#scrollTo=BYeVEPOgVvcn) of the growth trend on a sample of ASIC Ethernet Switches sourced from [here](https://people.ucsc.edu/~warner/Bufs/buf-hist.html) and [here](https://www.wheelersnetwork.com/2023/03/marvell-teralynx-leapfrogs-to-512t.html).
 
-:::callout {title="How much further could power supply be scaled?" collapse="closed"}
+<callout title="How much further could power supply be scaled?" collapse="closed">
 At this point, it is unclear to us how far power provision for data centers could scale if pursued aggressively. So far, we have grounded our discussion in the existing power supply for data centers as well as growth projections from utilities, and the results of our model reflect these estimates. How could these numbers change if there is an unprecedented investment in growing the power supply?[^note-47]
 
 Building new power plants seems reasonably affordable and scalable, but there are also important constraints at the grid level (more below). Natural gas and solar plants can be built [relatively](https://blog.parker.com/site/usa/details-home-page/natural-gas-combined-cycle-power-plants-history-trends-and-outlook-us#:~:text=a%20large%20NGCC%20plant%20can%20be%20built%20in%20less%20than%2024%20months.%C2%A0) [quickly](https://uslightenergy.com/how-long-does-it-take-to-build-a-solar-farm/#:~:text=Solar%20farms%20generally%20take%20eight,equipment%2C%20and%20power%20grid%20capacity.), in under two years,[^note-48] while other types of power, such as nuclear and hydroelectricity, require longer timeframes,[^note-49] and there are no full-scale nuclear plants currently in progress in the US.[^note-50]
@@ -313,7 +313,7 @@ Scaling up AI training power through natural gas presents its own set of challen
 Finally, there is a tension between massive power growth and the US government’s goal of switching to [100% carbon pollution-free energy by 2035](https://web.archive.org/web/20230427003146/https://www.whitehouse.gov/climate/#:~:text=Reaching%20100%25%20carbon%20pollution%2Dfree%20electricity%20by%202035), as well as pledges from the three largest cloud compute providers—[Google](https://sustainability.google/operating-sustainably/net-zero-carbon/), [Microsoft](https://blogs.microsoft.com/blog/2020/01/16/microsoft-will-be-carbon-negative-by-2030/), and [Amazon](https://sustainability.aboutamazon.com/climate-solutions/carbon-free-energy?energyType=true)—to become carbon neutral by 2030. This could limit what types of energy sources could be considered[^note-56] (though these commitments may not prove to be binding if there is sufficient economic pressure to scale up AI). For instance, fossil fuel plants may need to be equipped with carbon capture to hold to these commitments, and carbon capture has not yet been tested at scale and may not be ready for widespread deployment by 2030. This tension is especially acute for coal. Coal power may be a source of slack in the power supply, since coal plants are running at [~50% capacity](https://www.eia.gov/electricity/annual/html/epa_04_08_a.html), down from [~70% in 2008](https://www.spglobal.com/marketintelligence/en/news-insights/trending/XoNzLzWA63RKYX9Xn7pG5w2), despite many being designed to provide reliable [“baseload”](https://en.wikipedia.org/wiki/Base_load) power.[^note-57] However, coal is [much more carbon-intensive than gas](https://www.eia.gov/tools/faqs/faq.php?id=74&t=11).
 
 Given these potential bottlenecks, **it is unclear to what degree US power supply can be scaled up arbitrarily by 2030 at a cost resembling the current margin**. For this reason, we conservatively assume that power supply will not be scaled beyond the levels forecasted by utilities and independent analysts.
-:::
+</callout>
 
 ## Chip manufacturing capacity ^chip-manufacturing-capacity
 
@@ -571,7 +571,7 @@ The verification-easier-than-generation principle may extend beyond coding to v
 
 There are additional mechanisms which can be used to generate high-quality synthetic data. For example, it is often the case that a model cannot produce high-quality outputs directly, but it can produce them by combining several smaller steps. This is the key idea behind [chain-of-thought prompting](https://arxiv.org/abs/2201.11903), which can be used to [teach models increasingly complex arithmetic](https://arxiv.org/abs/2309.08589) by bootstrapping from simpler examples.
 
-:::callout {title="Generating endless data" collapse="closed"}
+<callout title="Generating endless data" collapse="closed">
 Even if it is technically possible to generate useful synthetic data for a wide range of tasks, the computational overhead of generation might preclude its usage in practice. We can try to estimate how much additional compute would be needed to scale models using synthetic data, compared to a baseline of scaling natural datasets.
 
 Suppose that we have access to a frontier model which we will use as a data generator, and want to train a target model with 10x more compute than the generator. We want the new model to achieve a similar quality than would be obtained by training it on natural data. In previous work, we quantified the extent to which [spending more compute at inference time](https://epoch.ai/blog/trading-off-compute-in-training-and-inference) improves the quality of outputs that models can achieve. Concretely, [chain-of-thought](https://epoch.ai/blog/ai-capabilities-can-be-significantly-improved-without-expensive-retraining) was found to lead to a compute-equivalent-gain of 10x while increasing inference costs by 10x.
@@ -581,7 +581,7 @@ This means that increasing the compute usage of the generator during inference b
 Assuming the new model is trained in a compute-optimal fashion, the computational cost of generating the new training dataset would be similar to the cost of training the new model.[^note-89] So using synthetic data would double the compute requirements to train a model, compared to using natural data.
 
 Spending so much compute on synthetic data generation for training would not be unprecedented: DeepMind spent roughly 100x more compute on game simulations to generate data for [AlphaGo Zero](https://deepmind.google/discover/blog/alphago-zero-starting-from-scratch/) than in training the underlying model. However, this is very speculative; for example we haven’t yet seen such a technique applied successfully at scale to frontier model pretraining.
-:::
+</callout>
 
 There are several obstacles for using synthetic data. The first is the possibility of [model collapse](https://en.wikipedia.org/wiki/Model_collapse): over-reliance on synthetic data might cause a [degeneration](https://arxiv.org/abs/2305.17493) or [stagnation](https://arxiv.org/abs/2402.07043) of capabilities. It’s unclear if the self-correction mechanisms we have introduced are enough to avoid this outcome, although there are [promising signs](https://arxiv.org/abs/2406.07515).
 
@@ -1119,7 +1119,7 @@ _We thank Anson Ho, David Owen, Konstantin Pilz, Benjamin Todd, Romeo Dean, Mich
 
 ## Appendices ^appendices
 
-:::callout {title="Appendix A: Summary of the extrapolative model" collapse="closed"}
+<callout title="Appendix A: Summary of the extrapolative model" collapse="closed">
 ### Appendix A: Summary of the extrapolative model ^appendix-a-summary-of
 
 Our simple extrapolative model of bottlenecks has four components, modeling each of the main bottlenecks we discuss in the article. The code for the model can be found [here](https://epoch.ai/code/can-ai-scaling-continue-through-2030), and the default model parameters with sources can be found in the parameter tables throughout this article.
@@ -1147,9 +1147,9 @@ Table 1: Induced correlations between model parameters.
 | Stock of internet text data | Stock of internet image data | 0.7 | If a large stock of data exists in a modality, it also likely is available in other modalities. |
 | Stock of internet image data | Stock of internet video data | 0.7 | See above. |
 | Stock of internet video data | Stock of internet text data | 0.7 | See above. |
-:::
+</callout>
 
-:::callout {title="Appendix B: Fraction of total resources allocated to the largest training run" collapse="closed"}
+<callout title="Appendix B: Fraction of total resources allocated to the largest training run" collapse="closed">
 ### Appendix B: Fraction of total resources allocated to the largest training run ^appendix-b-fraction-of
 
 When modeling electrical power and chip manufacturing capacity, we must consider how competition between AI labs affects the fraction of these resources that a lab can secure to perform the largest training run. To estimate this fraction, we consider the stock of AI chips available to each of the most well-resourced firms at the beginning of 2024. We then divide each firm's stock by the total stock of AI chips available. Finally, we adjust this fraction down to account for some chips being allocated to inference. For convenience, we measure the stock of AI chips in terms of H100-equivalents: the number of Nvidia H100 GPUs that would match the total FLOP/s of the stock, at 16-bit precision. Full calculations are available [here](https://www.squiggle-language.com/playground?v=0.9.5).
@@ -1171,9 +1171,9 @@ Other GPUs likely make up between 200,000 and 1 million H100 equivalents. The pe
 **Training allocation:** Available computing resources are split between training new models and running inference on existing ones. [A simple analysis](https://epoch.ai/blog/optimally-allocating-compute-between-inference-and-training) suggests AI labs should allocate comparable resources to both tasks. Assuming this balance, we can estimate future resource allocation. If in 2029 training and inference compute are equal, and training compute continues to grow [at 4x per year](https://epoch.ai/blog/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year), one-quarter of total compute (equal to 2029's training) will run inference on 2029 models, while three-quarters will train 2030 models. This suggests that 80% of 2030's compute would be used for training new models, while 20% would be used for inference on previous models.
 
 **Result:** Adding the stock of actual H100s, other GPUs, and TPUs together results in an estimate of 1.5 to 3.5 million H100-equivalents in total by the beginning of 2024. Since Google has the highest stock estimate of 400,000 to 1.4 million H100-equivalents, we use this stock to estimate the allocation of total resources. After adjusting for 80% of a company's compute being spent on training, our final result is that the largest training run can be allocated 26% (somewhere between 16% to 40%) of the total available chip stock.
-:::
+</callout>
 
-:::callout {title="Appendix C: Bandwidth constraints" collapse="closed"}
+<callout title="Appendix C: Bandwidth constraints" collapse="closed">
 ### Appendix C: Bandwidth constraints ^appendix-c-bandwidth-constraints
 
 Suppose we have a ring all-reduce setup involving $M$ data centers, with fiber optic bandwidth $F$ bps between every data pair and $t_L$ seconds of latency for a round trip across the network.
@@ -1189,9 +1189,9 @@ $$
 Following a logic similar to what is explained in the section [[#^feasibility-of-geographically-distribute|Feasibility of distributed training runs]] when talking about latencies, this would lead to a maximum of $U = \frac{T}{t_{\text{AR}}}$ gradient updates, allowing for a dataset size of $D = U \times B$, where $B$ is the maximum achievable batch size.
 
 We assume the usual Chinchilla relation between model size and number of parameters ($D = 20 \times N$), and numerically solve for the largest model that can be trained using the [fsolve](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.fsolve.html) facility in scipy.
-:::
+</callout>
 
-:::callout {title="Appendix D: Equivalence between multimodal and text data" collapse="closed"}
+<callout title="Appendix D: Equivalence between multimodal and text data" collapse="closed">
 ### Appendix D: Equivalence between multimodal and text data ^appendix-d-equivalence-between
 
 Here we set out to estimate how many tokens an image or second of video would be encoded as, in relation to one token of text.
@@ -1203,9 +1203,9 @@ Establishing an equivalence rate between data of different modalities is complex
 For video, we speculate that one second of video content would be the equivalent of 2-10 words of content based on typical speech speeds, i.e. 2-13 text tokens. The information in a video is highly redundant compared to images—for instance, typical high res images take up 2MB of space, while 720p/1080p videos take up [1GB of space per hour of video](https://www.goanywhere.com/blog/how-big-are-movie-files), ie 0.2MB per second of video, which would suggest there is less information per second of video than in ten images. So we take as lower bound the 2 tokens per second of speech and as an upper bound the same 290 tokens per second that we assigned to an image, as a generous upper bound of the image content in the video.
 
 Thus we arrive at a rate of 2 to 290 tokens per image or second of video. We consider this an extremely rough guess, and acknowledge there is significant room for disagreement.
-:::
+</callout>
 
-:::callout {title="Appendix E: Computing the largest possible training run given variable communication latency restrictions" collapse="closed"}
+<callout title="Appendix E: Computing the largest possible training run given variable communication latency restrictions" collapse="closed">
 ### Appendix E: Computing the largest possible training run given variable communication latency restrictions ^appendix-e-computing-the
 
 In this appendix we explain how we estimate the largest model that can be trained using a tree topology setup without running into latency constraints.
@@ -1233,9 +1233,9 @@ For the H100 at FP8 precision, the minimum batch size per GPU would then corresp
 The number of GPUs is approximated by the model compute $C$ divided by the training duration $T$ and the utilization-adjusted hardware performance $H$ (this is an underestimate, as utilization worsens with scale): $N_{\text{GPU}} = C(T \times H)$. The model compute $C$, dataset size $D$ and model size $N$ obey [the usual relation](https://epoch.ai/blog/estimating-training-compute), $C = 6DN$. Dataset size $D$ is assumed to scale in relation to model size $N$ following the [Chinchilla rule](https://epoch.ai/blog/chinchilla-scaling-a-replication-attempt), $D = 20 \times N$. The batch size $B$ and the layer depth $L$ are assumed to grow exponentially with respect to model size: $B = B_0 \times N^{\alpha_B}$, $L = L_0 \times N^{\alpha_L}$.
 
 The minimum training time $T$ is then bounded by time per layer and batch size $t_L$ times the number of layers $L$ times the number of gradient updates ($U = D/B$): $T = t_L \times L \times D/B$. In the point where scale is maximized, this limit will be taut. We solve this system of equations numerically using the [fsolve](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.fsolve.html) facility in scipy.
-:::
+</callout>
 
-:::callout {title="Appendix F: Unprecedented economic growth could drive massive AI investment" collapse="closed"}
+<callout title="Appendix F: Unprecedented economic growth could drive massive AI investment" collapse="closed">
 ### Appendix F: Unprecedented economic growth could drive massive AI investment ^appendix-f-unprecedented-economic
 
 In the section “[[#^will-labs-attempt-to|Will labs attempt to scale to these new heights?]]”, we argued that the unprecedented economic growth from AI automation could drive massive AI investments. While this is far from guaranteed, in this appendix we outline a rough calculation to illustrate this dynamic.
@@ -1247,7 +1247,7 @@ The next step is to relate this to AI investment: we consider how much flow cons
 With this expression, we can plug in some plausible numbers for illustration. Suppose we want to move the point of massive automation from $T_2 = 30$ years to $T_1 = 20$ years, with a discount rate of 2% (i.e. $\beta = 0.98$) and $\gamma = 1$ ([Havránek et al. 2015](https://www.sciencedirect.com/science/article/abs/pii/S002219961500032X)). Then we have $\frac{c_1}{c_2} \approx 0.74$, implying that it is worth giving up 26% of flow consumption each year!
 
 In the US, around 70-80% of GDP is dedicated to consumption ([World Bank, 2022](https://data.worldbank.org/indicator/NY.GDS.TOTL.ZS?locations=US)), amounting to around $18.75T each year. If we believe the above calculation, this suggests forfeiting around $4.7T worth of consumption annually to hasten the arrival of massive automation. Of course, this calculation is based on aggressive assumptions, but at the very least it illustrates why massive upfront investments in AI infrastructure might make sense.
-:::
+</callout>
 
 Notes
 

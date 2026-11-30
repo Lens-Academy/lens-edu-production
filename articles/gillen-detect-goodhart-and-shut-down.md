@@ -72,7 +72,7 @@ To continue the example, we could set aside 1c, 2b, and 3b to be the validation 
 
 So we put (1a,1b,1d,2a,2c and 3a) into the optimizer, and it produces a plan which is expected to achieve all of those outcomes and conditions. Then we can take that plan, and check whether it also satisfies 1c, 2b, and 3b. If it does, this is good news! The plan passed validation, without having been _optimized_ to pass validation. If it doesn’t, the objective is unsafe and needs to be reworked.
 
-:::callout {title="Another simpler example for the goal “bring me some coffee”" collapse="closed"}
+<callout title="Another simpler example for the goal “bring me some coffee”" collapse="closed">
 We could specify the goal with:
 
 1.  In 5 minutes, user has hot coffee on desk.
@@ -146,3 +146,4 @@ _Thanks to harfe and Justis for feedback on this post._
 [^note-3]: As in [quantilizing](https://intelligence.org/files/QuantilizersSaferAlternative.pdf).
 [^note-4]: E.g. in playing any adversarial game, an agent needs to predict its opponent’s moves. Current game-playing AIs do this all the time, as do humans. This is done without any galaxy-brained stuff involving the simulated agent gaining awareness of its situation. Perhaps this kind of simulation isn’t trivial to implement in more powerful agents, but I don’t expect it to be a major hurdle.
 [^note-5]: In particular, [world model stability](https://arbital.greaterwrong.com/p/ontology_identification?l=5c) is ignored.
+</callout>

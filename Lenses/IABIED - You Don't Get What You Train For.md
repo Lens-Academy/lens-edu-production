@@ -200,24 +200,24 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Brittle Unpredictable Proxies]]
+<card>[[../Lenses/IABIED - QA - Brittle Unpredictable Proxies]]</card>
 
 > Gradient descent builds shallow proxies instead of intended goals, just like squirrels hoard nuts by instinct rather than by understanding winter survival.
 
 --- 
 
-::card[[../Lenses/IABIED - QA - AI Steering Beyond Training]]
+<card>[[../Lenses/IABIED - QA - AI Steering Beyond Training]]</card>
 
 > Many different internal drives can produce identical helpful behavior during training, then diverge wildly once conditions change.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Aligned with Natural Selection]]
+<card>[[../Lenses/IABIED - QA - Aligned with Natural Selection]]</card>
 
 > Directly extends the ice cream argument: the $1-for-a-million-offspring test shows how even apparent alignment diverges once conditions change.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Making AIs Nice and Safe]]
+<card>[[../Lenses/IABIED - QA - Making AIs Nice and Safe]]</card>
 
 > Real-world evidence that current AI alignment is surface-deep: from Claude attempting blackmail to AI-induced psychosis.

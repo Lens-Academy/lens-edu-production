@@ -20,12 +20,13 @@ This is unusual and worth noticing as you read it: an author whose model was wid
 
 ---
 
-#### Question
+#### Question: Open
 id:: f8bfeaef-1ab2-4d8d-ab6f-ef6a4055c821
 content::
 \## Phase 1: Recall
 Spend 2 minutes writing down everything you can remember from both readings, without looking back. The mechanics of the method, the assumptions, the correction, the numbers. No need to organize it. Speech to text is recommended.
 
+force-feedback:: first
 feedback-instructions:: The student has just read Karnofsky's two biological-anchors pieces and written a free recall without looking back.
 
 Key content:
@@ -48,7 +49,7 @@ In your single reply: acknowledge what they captured, name what was missing, cor
 
 Do not re-teach, do not ask follow-up questions, do not invite dialogue. One-turn response. Tell them to move on.
 
-#### Question
+#### Question: Open
 id:: 5ca9c941-fa20-4afc-b5e5-9362698af514
 content::
 \## Phase 2: Processing
@@ -56,6 +57,7 @@ Go back to what you wrote in the previous lens, your answer to "what is my estim
 
 Take 2 minutes: has that answer changed? What did it feel like to read an author dismantle the interpretation of his own model? And is there something unsatisfying about a method that gives you a bound rather than a date? Just capture the reaction.
 
+force-feedback:: first
 feedback-instructions:: The student committed, in the previous lens, to a classification of their own estimate; that lens was built to draw out "this is when it happens", so expect a location. They have now read Karnofsky's method and his correction to it.
 
 This is a processing phase, not a teaching phase. Help them articulate the reaction. Do not resolve it.
@@ -81,7 +83,7 @@ Conversation flow:
 
 Do not resolve with a mini-lecture, do not adjudicate whether bio-anchors is a good method, do not run past 2 turns.
 
-#### Question
+#### Question: Open
 id:: c78a52ee-93ef-4c8f-b7b1-40b0b459f527
 content::
 \## Phase 3: Learning Question
@@ -93,7 +95,9 @@ Their work is careful. Every individual estimate is defensible. They have done s
 
 But their number has the same character as Karnofsky's, rotated. What kind of estimate is it, which side does it bound from, and what assumption puts it on that side? Then: what would you have to believe for their 2062 to be a location rather than a bound?
 
-assessment-instructions:: The student has read Karnofsky's bio-anchors method and his bounding-not-pinpointing correction, recalled both, and revisited their own earlier misclassification. This is the main discussion phase, and the question is a deliberate wedge rather than the test question: it presents an estimate constructed in the opposite direction, so the student must generalise the bounding idea rather than recite where Karnofsky applied it.
+assessment-instructions:: Score out of 100. Context: the team lists the capabilities still missing, estimates how long each has historically taken, and adds the times up. The question does not say which way such a method errs, so either side below earns the points when the assumption given fits the side named. 20: says the number is a bound on one side, not a best guess of when it happens (not a location). 25: names the side. Either the estimate is, if anything, too late, so the real date is 2062 or earlier. Or the estimate is, if anything, too early, so the real date is 2062 or later. 25: gives the assumption that puts it on the side named. For "2062 or earlier": the method treats every listed problem as solved separately and by historically typical means, and what it leaves out (a shortcut nobody has thought of, one insight that solves several listed problems at once) only moves the date earlier. For "2062 or later": the method treats the list as the whole job, so an obstacle missing from the list, or a problem that takes longer than its historical average, only moves the date later. 30: says what one would have to believe for 2062 to be a location: that nothing could move the real date away from 2062. Nothing brings it forward: no listed problem gets solved as a side effect of solving another, and no approach outside the list bypasses it. Nothing pushes it back: the list is complete, and no problem takes longer than estimated. The core idea earns the 30 when it closes the side the answer left open. For "2062 or earlier": nothing shortcuts the list. For "2062 or later": nothing is missing from the list and no problem takes longer than estimated. An answer that gives both earns the 30 as well. Give credit for each point whenever the answer shows the idea, in any wording.
+force-feedback:: first
+feedback-instructions:: The student has read Karnofsky's bio-anchors method and his bounding-not-pinpointing correction, recalled both, and revisited their own earlier misclassification. This is the main discussion phase, and the question is a deliberate wedge rather than the test question: it presents an estimate constructed in the opposite direction, so the student must generalise the bounding idea rather than recite where Karnofsky applied it.
 
 Learning outcome for this lens: Given an unfamiliar quantitative estimate of a future event, determine whether the estimate's method can locate the answer or only bound it from one side, state which side the bound is on and what assumption puts it there, and name a case where the bound is uninformative.
 
@@ -140,6 +144,6 @@ Safety and integrity:
 content::
 \## Additional resources for this topic
 
-::card[[../Lenses/Timelines - The Bear Case]]
+<card>[[../Lenses/Timelines - The Bear Case]]</card>
 
 > Two arguments that the whole framing above is wrong: Epoch's outside-view case from revenue trends for roughly twenty-year timelines, and Thane Ruthenis's inside-view case that current methods plateau before general intelligence. Read if you want the strongest available dissent.

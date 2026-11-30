@@ -162,7 +162,7 @@ The orthogonality thesis suggests that we cannot blithely assume that a superint
 
 The instrumental convergence thesis suggests that we cannot blithely assume that a superintelligence with the final goal of calculating the decimals of pi (or making paperclips, or counting grains of sand) would limit its activities in such a way as to not materially infringe on human interests. An agent with such a final goal would have a convergent instrumental reason, in many situations, to acquire an unlimited amount of physical resources and, if possible, to eliminate potential threats to itself and its goal system.[^note-human-threats] It might be possible to set up a situation in which the optimal way for the agent to pursue these instrumental values (and thereby its final goals) is by promoting human welfare, acting morally, or serving some beneficial purpose as intended by its creators. However, if and when such an agent finds itself in a different situation, one in which it expects a greater number of decimals of pi to be calculated if it destroys the human species than if it continues to act cooperatively, its behavior would instantly take a sinister turn. This indicates a danger in relying on instrumental values as a guarantor of safe conduct in future artificial agents that are intended to become superintelligent and that might be able to leverage their superintelligence into extreme levels power and influence.[^note-acknowledgements]
 
-:::hide
+<hide>
 ## References ^references
 
 Bostrom, N. (2003). Are You Living in a Computer Simulation? *Philosophical Quarterly*, 53(211), 243-255.
@@ -208,7 +208,7 @@ Weizenbaum, J. (1976). *Computer Power and Human Reason: From Judgment to Calcul
 Yudkowsky, E. (2008). *Artificial Intelligence as a Positive and Negative Factor in Global Risk*. In Bostrom, N. and Cirkovic, M. (eds.). Global Catastrophic Risks. (pp. 308-345; quote from p. 310). Oxford: Oxford University Press.
 
 Yudkowsky, E. (2011). Complex Value Systems Are Required to Realize Valuable Futures. In Schmidhuber, J., Thorisson, K. R., Looks, M. (eds.). *Proceedings of the 4th Conference on Artificial General Intelligence*, AGI 2011 (pp. 388-393). Heidelberg: Springer.
-:::
+</hide>
 
 [^note-small-differences]: This is of course not to deny that differences that appear small visually can be functionally profound.
 

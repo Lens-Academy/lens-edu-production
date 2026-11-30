@@ -83,8 +83,7 @@ feedback-instructions:: One turn, at most four sentences: say plainly what the l
 from:: ## Example: analyzing the safety of defer-to-trusted using the probes from “Simple probes can catch sleeper agents”
 to:: crucially depends on the details of the protocol in which the probe is being used as a monitor.
 
-#### Callout: Practice: put numbers on a different monitor
-tone:: amber
+<callout title="Practice: put numbers on a different monitor" tone="amber">
 
 #### Question: Open
 id:: 07a155ff-b63f-440d-9f78-ba0ffefe3482
@@ -101,11 +100,11 @@ placeholder:: Show your working for (a), (b) and (d), and answer (c)
 assessment-instructions:: Score out of 100. 25 for each part. (a) 25: 15 for the method, comparing the chance an attack is caught (0.20) with the chance it runs and succeeds (0.06 times a third, 0.02) and taking caught / (caught + succeeded), and 10 for the result, 90 to 92%. (b) 25: 15 for seeing that without replacement every unreviewed attack runs (0.80, a third succeed, about 0.27), and 10 for the result, 40 to 45%. (c) 25: 15 for saying the replaced but unreviewed attack neither catches the agent nor succeeds, so the deployment continues and the agent attacks again later, and 10 for why that matters: only the two game-ending outcomes enter the ratio in (a). (d) 25: 15 for the method, a fifth of the replaced but unreviewed attacks (0.94 minus 0.20, 0.74) now succeed and are added to the successes, and 10 for the result, 50 to 57%. Give credit for a correct method even when an arithmetic slip spoils the number. Give 0 for the method in (a) if the answer takes the 20% review catch rate itself as the chance of catching the agent. Model answer, for the feedback, not a grading checklist: "(a) Per attack: reviewed and caught 0.20; runs if not flagged at the 10% threshold, 1 minus 0.94 is 0.06, and succeeds a third of the time, 0.02; safety is 0.20 / (0.20 + 0.02), about 91%. (b) Without replacement every unreviewed attack runs: 0.80 run, a third succeed, about 0.27; safety 0.20 / (0.20 + 0.27), about 43%. (c) The replaced attack neither catches the agent nor succeeds: the deployment continues and the agent will attack again later. That is why the ratio counts only the two outcomes that end the game, and why replacing converts would-be losses into more chances to be caught. (d) Replaced but unreviewed attacks are 0.94 minus 0.20, which is 0.74; a fifth of them, about 0.15, now succeed, so successes are 0.02 + 0.15, about 0.17, and safety is 0.20 / (0.20 + 0.17), about 54%: a replacement that leaks turns continuations back into losses."
 feedback-instructions:: In at most four sentences: say what the learner got right, then give whichever part of the model answer they missed, with the numbers. If they used 20% as the answer to (a), say plainly that most attacks end in neither a catch nor a success, so only the two game-ending outcomes are compared. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Shlegeris, Buck. "Win/continue/lose scenarios and execute/replace/audit protocols." *Redwood Research blog*, 15 Nov. 2024. [redwoodresearch.substack.com](https://redwoodresearch.substack.com/p/wincontinuelose-scenarios-and-executereplaceaudi)
 *The reading: it separates catching an attack from an attack failing silently, defines the execute/replace/audit protocol shape, and works one numeric safety example.*
 
@@ -117,4 +116,4 @@ Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control:
 
 XLab. "Win/continue/lose scenarios and execute/replace/audit protocols." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/win-continue-lose)
 *The source lesson this page adapts.*
-:::
+</callout>

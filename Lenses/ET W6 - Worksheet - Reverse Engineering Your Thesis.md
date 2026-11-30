@@ -9,29 +9,28 @@ tags: [wip]
 content::
 \# Week 6 Worksheet: Reverse Engineering Your Thesis
 
-#### Callout: Instructions
-tone:: blue
+<callout title="Instructions" tone="blue">
 
 #### Text
 content::
 This worksheet is designed to help you reverse engineer your thesis focus and research questions based on your Theory of Change.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 📖 **Recommended additional read:** our guide on using AI tools well as you work through your worksheets and thesis.
 
-::card[[../Lenses/ET Additional - Using AI Tools Well|Using AI Tools Well]]{allow-external}
+<card allow-external>[[../Lenses/ET Additional - Using AI Tools Well|Using AI Tools Well]]</card>
 
-:::callout {title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral"}
+<callout title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral">
 
 1. [[#^part-1|**Part 1. Reverse Engineer Your Thesis!**]]: work backwards from your Theory of Change to your thesis outputs, deliverables and research question
 2. [[#^part-2|**Part 2. Continue Stakeholder Outreach**]]: keep updating your Stakeholder Outreach Tracker
 3. [[#^part-3|**Part 3. (Optional) Prepare for Week 8 Presentations**]]: get a head start on your final presentation
 4. [[#^part-4|**Part 4. Next Steps**]]: note your open questions to bring to your discussion
 
-:::
+</callout>
 
 ---
 
@@ -75,9 +74,7 @@ content::
 
 Based on stakeholder insights and your drafted ToC above, what can your thesis produce to contribute to this pathway? **Examples:** reports, datasets, policy briefs, presentations, intervention pilots, or advocacy materials.
 
-#### Callout: 💡 Example: thesis outputs & deliverables (click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💡 Example: thesis outputs & deliverables (click to open)" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -89,7 +86,7 @@ content::
 | 2 | *Tailored report and presentation of the findings for Charity Y's leadership* | *Charity Y's leadership team and their funders* | *Positive findings help them scale the programme or secure additional funding; negative findings help them reallocate limited resources to what works* |
 | 3 | *Short policy brief summarising the key findings and recommendations* | *Health officials in Country X working on national health programmes* | *They consider the intervention (or lessons from it) when designing or updating national health programmes* |
 
-#### End Callout
+</callout>
 
 #### Widget
 source:: [[../widgets/et-w6-thesis-outputs]]
@@ -120,7 +117,7 @@ content::
 
 **Instructions**: Please continue your stakeholder mapping and outreach in your Stakeholder Outreach Tracker from Week 4’s worksheet. It's the same tracker that lives in the **📇 My Stakeholder Outreach Tracker** tab, so anything you add here also shows up there and in Week 4 (and vice versa)! We recommend identifying and reaching out to >20 stakeholders. If you haven’t received any replies from your Week 4 outreach, we encourage you to reach out to additional stakeholders - this is completely normal and expected. Many professionals are busy or respond slowly, and lack of replies is not a reflection of the quality or relevance of your work. The goal of this exercise is to practice reaching out to people whose work you are interested in and increase the chances of meaningful conversations over time.
 
-::card[[../Lenses/ET Tool - My Stakeholder Outreach Tracker|📇 My Stakeholder Outreach Tracker (the same tracker, in its own tab)]]{allow-external}
+<card allow-external>[[../Lenses/ET Tool - My Stakeholder Outreach Tracker|📇 My Stakeholder Outreach Tracker (the same tracker, in its own tab)]]</card>
 
 #### Widget
 source:: [[../widgets/et-w4-stakeholder-tracker]]
@@ -154,10 +151,9 @@ You've just connected the dots between the change you want to see in the world a
 
 **Next up: this week's Journalling prompts** 👇 Take a few minutes to reflect on the balance between process and outcomes in your work.
 
-::card[[../Lenses/ET W6 - Journalling - Process vs Outcomes|Week 6 Journalling: Process vs. Outcomes]]
+<card>[[../Lenses/ET W6 - Journalling - Process vs Outcomes|Week 6 Journalling: Process vs. Outcomes]]</card>
 
-#### Callout: 🪞 After your group discussion: reflection
-tone:: green
+<callout title="🪞 After your group discussion: reflection" tone="green">
 
 #### Text
 content::
@@ -174,10 +170,9 @@ content::
 placeholder:: e.g. something I will do differently in my project is...
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: ⭐ Quick check-in on this week's worksheet
-tone:: purple
+<callout title="⭐ Quick check-in on this week's worksheet" tone="purple">
 
 #### Question: Rating
 id:: bb5a851e-e7ad-4638-8a1e-f2afed8ad639
@@ -185,9 +180,7 @@ content:: How useful was this week's worksheet for you?
 low-label:: Not useful
 high-label:: Very useful
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 320fc92f-352f-4e4f-b022-6fee59a8853c
@@ -195,6 +188,6 @@ content:: Anything you'd like to share about this week's worksheet? What helped,
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

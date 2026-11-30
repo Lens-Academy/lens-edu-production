@@ -11,9 +11,7 @@ content::
 
 Click a template below to open it, then copy it and fill in the details in square brackets.
 
-#### Callout: 1) Template for Expert Interview Request
-tone:: neutral
-collapse:: closed
+<callout title="1) Template for Expert Interview Request" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -35,14 +33,11 @@ Best regards,
 
 \[University/Institution Name\]
 
-#### End Callout
+</callout>
 
-#### Callout: 2) Template for Collaboration without a specific idea
-tone:: neutral
-collapse:: closed
+<callout title="2) Template for Collaboration without a specific idea" tone="neutral" collapse="closed">
 
-#### Callout: ⭐ Recommended:
-tone:: amber
+<callout title="⭐ Recommended:" tone="amber">
 
 #### Text
 content::
@@ -52,7 +47,7 @@ If there is an org/person that you’re interested in working with, we recommend
 - (b) options to intern or volunteer for their organisation/research project for your thesis; or
 - (c) if they are open to external thesis mentorship/supervision.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -76,20 +71,17 @@ Best regards,
 
 \[University/Institution Name\]
 
-#### End Callout
+</callout>
 
-#### Callout: 3) Template for Collaboration on a Specific Idea
-tone:: neutral
-collapse:: closed
+<callout title="3) Template for Collaboration on a Specific Idea" tone="neutral" collapse="closed">
 
-#### Callout: ⭐ Recommended:
-tone:: amber
+<callout title="⭐ Recommended:" tone="amber">
 
 #### Text
 content::
 If you have a specific idea in mind to collaborate on: we recommend sharing your specific research idea and tailoring it as much as possible to their current research needs and priorities. If you can, reference their work to show that your ideas are grounded in a deep understanding of what they do and why.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -115,10 +107,9 @@ Best regards,
 
 \[University/Institution Name\]
 
-#### End Callout
+</callout>
 
-#### Callout: ⭐ Quick check-in on this week's readings
-tone:: purple
+<callout title="⭐ Quick check-in on this week's readings" tone="purple">
 
 #### Question: Rating
 id:: 3af213ab-8f5f-40eb-87c6-feb139a93f7c
@@ -126,9 +117,7 @@ content:: How valuable were this week's readings for you?
 low-label:: Not valuable
 high-label:: Very valuable
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 36ad632a-1080-4ec9-9cde-f3bd04e5edc7
@@ -136,6 +125,6 @@ content:: Anything you'd like to share about this week's readings? What landed, 
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

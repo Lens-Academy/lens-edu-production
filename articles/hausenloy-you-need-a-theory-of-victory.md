@@ -27,7 +27,7 @@ Okay so split this into two lenses:
 
 _Note: The majority of this post is adapted from a talk I gave recently. These do not represent the views of my employer._
 
-::note[Many of the talk's slides were added to this article as pictures but contained mostly text. Lens Academy replaced those pictures with actual text]
+<note>Many of the talk's slides were added to this article as pictures but contained mostly text. Lens Academy replaced those pictures with actual text</note>
 
 Scroll around the organizations on this cute [AI safety map](https://aisafety.com/map). Think about, or ask, how does their work help with AI safety?
 

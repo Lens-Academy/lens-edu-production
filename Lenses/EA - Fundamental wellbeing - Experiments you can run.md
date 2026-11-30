@@ -67,12 +67,11 @@ What this can show: whether your scores, your partner's ratings and your recover
 \## 4. The course itself
 Martin's six-week course, 45 Days to Awakening, costs 497 US dollars ([Finders Course FAQ](https://finderscourse.com/faq.php)). The study version asked for at least 1.5 hours a day, including the hour of practice and morning and evening positive psychology exercises ([Martin et al., preprint](http://www.nonsymbolic.org/Effects_of_Two_Online_Positive_Psychology_and_Meditation_Programs_on_Persistent_Self-Transcendence-Pre-Print_Draft_Full.pdf), "Program 2"). If you take it, measure it with the protocol above, so you are not relying only on the course's own end-of-course question.
 
-#### Callout: Safety
-tone:: amber
+<callout title="Safety" tone="amber">
 #### Text
 content::
 In Martin's own slides on the early course runs, scores on a dissociation scale rose by about 31% from before to after the course, and scores on its depersonalisation and derealisation factor rose by about 73% on average across three runs, more in those who reported the transition ([Martin, "The Finders Course Experiments", slides](http://nonsymbolic.org/Yale-Presentation3-StatsVer.pdf)). The study screened applicants with a single question about serious psychiatric conditions ([Martin et al., preprint](http://www.nonsymbolic.org/Effects_of_Two_Online_Positive_Psychology_and_Meditation_Programs_on_Persistent_Self-Transcendence-Pre-Print_Draft_Full.pdf), "Participants"). If changes in your sense of self become distressing, for example you feel unreal, detached from your body or unable to function, stop the practice and get help. [Cheetah House](https://www.cheetahhouse.org/) is a nonprofit that supports people with meditation-related difficulties.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 7d510b14-3f5f-47e1-88d1-d43dadf0bdc8

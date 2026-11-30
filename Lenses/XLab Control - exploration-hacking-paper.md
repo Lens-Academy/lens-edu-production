@@ -30,22 +30,20 @@ source:: [[../articles/jang-exploration-hacking-can-llms-learn-to-resist-rl-trai
 from:: ###### Abstract
 to:: We study this setting using AI R&D coding benchmarks.
 
-#### Callout: Appendix A.1 to A.4: Exploration Hacking Framework
-tone:: neutral
-collapse:: open
+<callout title="Appendix A.1 to A.4: Exploration Hacking Framework" tone="neutral" collapse="open">
 
 #### Article
 from:: ## Appendix A Exploration Hacking Framework
 to:: In this paper, we investigate exploration hacking in the case of latent capability elicitation but expect our approach and findings to generalize to other threat models.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Jang, Eyon, Damon Falck, Joschka Braun, Nathalie Kirch, Achu Menon, Perusha Moodley, et al. "Exploration Hacking: Can LLMs Learn to Resist RL Training?" *arXiv*, Apr. 2026. [arxiv.org](https://arxiv.org/abs/2604.28182v1)
 *The reading for this part: the paper's motivation, formal definition and taxonomy of exploration hacking, its threat models, and Appendix A.1 to A.4.*
 
 XLab. "Exploration Hacking: Can LLMs Learn to Resist RL Training?" *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/exploration-hacking-paper)
 *The source lesson this page adapts.*
-:::
+</callout>

@@ -49,11 +49,11 @@ the number of bits by which the final state is more predictable than the initial
 
 \### B.3 Blind and sighted policies
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition B.1 (Blind and Sighted Policies).** A policy is *blind* if the action is statistically independent of the initial state, that is, if $$P(A \mid X) = P(A)$$, or equivalently $$I(X; A) = 0$$. A policy is *sighted* if $$I(X; A) > 0$$.
 
-:::
+</callout>
 
 Blind policies include every deterministic rule of the form "always take action $$a_{1}$$", and also every randomized rule whose randomness is independent of the environment, such as "flip a private coin; on heads take action $$a_{1}$$, on tails take action $$a_{2}$$". What blindness excludes is precisely any flow of information from the environment's state into the choice of action. Sightedness is a matter of degree, and the degree is measured by $$I(X;A)$$: a policy that conditions on one observed bit of the state has $$I(X;A) \le 1$$, while a policy that observes everything can have $$I(X;A)$$ as large as $$H(X)$$. The entire repertoire of transformations available in the coin world (Appendix A) consisted of blind policies: the "no-peeking" rule was exactly the requirement $$I(X;A) = 0$$, with the "action" being the choice of transformation.
 

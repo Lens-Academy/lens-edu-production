@@ -20,7 +20,7 @@ content::
 
 Two structural conditions are especially important.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 4.1 (Completeness).** A preference relation $$\succcurlyeq$$ on $${\mathcal{H}}^{*}$$ is *complete* if for every pair $$h,h'\in {\mathcal{H}}^{*}$$,
 
@@ -28,9 +28,9 @@ $$
 h\succcurlyeq h' \quad \text{or}\quad h'\succcurlyeq h \quad \text{(or both)}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 4.2 (Transitivity).** A preference relation $$\succcurlyeq$$ on $${\mathcal{H}}^{*}$$ is *transitive* if for every $$h,h',h''\in {\mathcal{H}}^{*}$$,
 
@@ -38,13 +38,13 @@ $$
 h\succcurlyeq h' \quad \text{and}\quad h'\succcurlyeq h'' \quad \Longrightarrow \quad h\succcurlyeq h''.
 $$
 
-:::
+</callout>
 
 Completeness says that the agent can compare any two trajectories. This is a claim about *comparability*, not about certainty: it says that the preference relation returns a verdict on every pair, not that the agent knows everything about the consequences of those trajectories. Transitivity says that these verdicts fit together consistently across chains of comparison. For example, if $$h_{1}\succcurlyeq h_{2}$$ and $$h_{2}\succcurlyeq h_{3}$$, then transitivity requires $$h_{1}\succcurlyeq h_{3}$$ as well.
 
 A preference relation satisfying both conditions is often called a *weak order* in economics and decision theory (Fishburn 1970; Kreps 1988; Mas-Colell et al. 1995). On a countable domain such as $${\mathcal{H}}^{*}$$, weak orders admit an ordinal utility representation. More general representation theorems on richer domains go back to the classic work of Debreu 1954.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Proposition 4.3 (Ordinal representation on the trajectory space).** A preference relation $$\succcurlyeq$$ on $${\mathcal{H}}^{*}$$ is complete and transitive if and only if there exists a function $$u\colon {\mathcal{H}}^{*} \to {\mathbb{R}}$$ such that
 
@@ -52,13 +52,13 @@ $$
 h \succcurlyeq h' \iff u(h)\geq u(h') \qquad \text{for all }h,h'\in{\mathcal{H}}^{*}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+<callout title="Proof" tone="neutral" collapse="closed">
 
 If such a function $$u$$ exists, then completeness and transitivity are inherited from the total order on $${\mathbb{R}}$$. Conversely, if $$\succcurlyeq$$ is complete and transitive, then trajectories can be grouped into indifference classes, where each class contains all trajectories tied with one another. The quotient $${\mathcal{H}}^{*}/{\sim}$$ of these classes is a countable total order. Any countable total order can be embedded in $${\mathbb{R}}$$, so we may assign real numbers to the indifference classes in a way that preserves their order. Composing that assignment with the quotient map gives the desired utility function on trajectories.
 
-:::
+</callout>
 
 This utility is *ordinal*: only the ranking matters. Any strictly increasing transformation of $$u$$ represents the same preference relation. So ordinal utility lets us encode the order of deterministic trajectories, but it does not yet tell us how to compare risky mixtures of them. The numbers themselves have no independent meaning beyond the order they induce. If $$u$$ represents a preference relation, then so does $$2u+17$$, or $$\exp(u)$$, provided the transformation remains strictly increasing. This is why ordinal utility is best thought of as a numerical *labeling of ranks*, not yet as a measure of how much one trajectory is preferred to another (Fishburn 1970).
 

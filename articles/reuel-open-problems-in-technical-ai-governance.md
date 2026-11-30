@@ -777,7 +777,7 @@ We also showed that TAIG is not a monolithic problem – instead, it comprises i
 
 Our work further highlights that technical work does not exist in isolation. Instead, addressing many of these problems will require cross-disciplinary collaboration among technical researchers, policymakers, industry stakeholders, and civil society. No single discipline can fully resolve AI governance challenges, necessitating integrated expertise across computer science, law, political science, ethics, and economics. As AI systems become more capable and widely deployed, governance strategies must develop alongside technical advances, making TAIG an evolving field and ongoing priority.  
 
-:::hide
+<hide>
 #### Acknowledgements ^acknowledgements
 
 LHa acknowledges the support of an EPSRC Doctoral Training Partnership studentship (Reference: 2218880). RS acknowledges support from Stanford Data Science, and an OpenAI Superalignment grant. NG acknowledges support from a Stanford Interdisciplinary Graduate Fellowship. YB acknowledges funding from CIFAR. AP acknowledges a the support of gift from Project Liberty. SK acknowledges support by NSF 2046795 and 2205329, NIFA award 2020-67021-32799, the Alfred P. Sloan Foundation, and Google Inc. DB and PB acknowledge funding from Open Philanthropy, and AR acknowledges funding from Open Philanthropy and the Stanford Interdisciplinary Graduate Fellowship.
@@ -785,9 +785,9 @@ LHa acknowledges the support of an EPSRC Doctoral Training Partnership studentsh
 The authors would also like to acknowledge the early feedback received as part of a _Work-In-Progress_ meeting, hosted by the Centre for the Governance of AI. We would particularly like to thank Jamie Bernardi, Ben Clifford, Augustin Godinot, John Halstead, Leonie Koessler, Patrick Levermore, Sam Manning, Matthew van der Merwe, Aidan Peppin, James Petrie, and Christopher Phenicie for detailed comments and insightful conversations. We further thank Dewey Murdick for his thoughtful and constructive feedback, which significantly improved the paper’s rigor.
 
 Finally, the authors would like to thank Beth Eakman and José Luis León Medina for support with copy-editing and typesetting, respectively.
-:::
+</hide>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix A Appendix: Policy Brief ^appendix-a-appendix-policy
 
 The increasing adoption of artificial intelligence (AI) has prompted governance actions from the public sector, academia, civil society, and industry. However, policymakers often have insufficient information for identifying the need for intervention and assessing the efficacy of different policy options. Furthermore, the technical tools necessary for successfully implementing policy proposals are often lacking. We introduce the field of technical AI governance, which seeks to address these challenges.
@@ -854,9 +854,9 @@ Based on the above takeaways, we recommend:
     
 
 Please have a low bar for reaching out to Anka Reuel (anka.reuel@stanford.edu) and Ben Bucknall (bucknall@robots.ox.ac.uk) with any questions or comments.
-:::
+</callout>
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## Appendix B Appendix: Methodology ^appendix-b-appendix-methodology
 
 We grounded our methodology in established practices from governance and policy research. Taxonomies are widely used in these fields to organize complex domains into structured categories ([Smith, 2002](#bib.bib468)). A taxonomy is essentially a “formal system for classifying multifaceted, complex phenomena according to common conceptual domains and dimensions” ([Bradley et al. (2007)](#bib.bib61), based on [Patton (2002)](#bib.bib392)). Typologies and taxonomies can help bring clarity to ill-defined problem spaces ([Sofaer, 1999](#bib.bib469); [Smith, 2002](#bib.bib468)). Following this previous literature and work, we adopted a taxonomy-based approach to systematically map the landscape of technical AI governance challenges.
@@ -871,9 +871,9 @@ We validated our final taxonomy’s relevance by comparing it with previous clas
 
 Finally, we acknowledge our taxonomy’s limitations. It is expert-defined and thus subject to unique perspectives and experiences. Furthermore, validation is challenging, given that there is no ground truth for our taxonomy to test against. It is further constrained to technical challenge areas by design, meaning it leaves out many important socio-technical or institutional governance issues (e.g. labor impacts, international dynamics) highlighted by others ([Dafoe, 2018](#bib.bib117); [Lobel, 2024](#bib.bib305); [Shelby et al., 2023](#bib.bib454); [Raji et al., 2022a](#bib.bib414); [Critch & Russell, 2023](#bib.bib114); [Weidinger et al., 2022](#bib.bib530)).
 
-:::
+</callout>
 
-:::hide
+<hide>
 ## References ^references
 
 -   Aarne et al. (2024) Onni Aarne, Tim Fist, and Caleb Withers. Secure, governable chips: Using On-Chip mechanisms to manage national security risks from AI & advanced computing. Technical report, Center for a New American Security, 2024. URL [https://s3.us-east-1.amazonaws.com/files.cnas.org/documents/CNAS-Report-Tech-Secure-Chips-Jan-24-finalb.pdf](https://s3.us-east-1.amazonaws.com/files.cnas.org/documents/CNAS-Report-Tech-Secure-Chips-Jan-24-finalb.pdf).
@@ -1445,7 +1445,7 @@ Finally, we acknowledge our taxonomy’s limitations. It is expert-defined and t
 -   Zou et al. (2023a) Andy Zou, Long Phan, Sarah Chen, James Campbell, Phillip Guo, Richard Ren, Alexander Pan, Xuwang Yin, Mantas Mazeika, Ann-Kathrin Dombrowski, Shashwat Goel, Nathaniel Li, Michael J Byun, Zifan Wang, Alex Mallen, Steven Basart, Sanmi Koyejo, Dawn Song, Matt Fredrikson, J Zico Kolter, and Dan Hendrycks. Representation engineering: A Top-Down approach to AI transparency. _arXiv: 2310.01405 \[cs.LG\]_, October 2023a. doi: 10.48550/arXiv.2310.01405.
 -   Zou et al. (2023b) Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J Zico Kolter, and Matt Fredrikson. Universal and transferable adversarial attacks on aligned language models. _arXiv: 2307.15043 \[cs.CL\]_, July 2023b. doi: 10.48550/arXiv.2307.15043.
 -   国家互联网信息办公室 国家发展和改革委员会 教育部等 (2023) 国家互联网信息办公室 国家发展和改革委员会 教育部等. Interim measures for the management of generative artificial intelligence services, 2023. URL [https://www.chinalawtranslate.com/en/generative-ai-interim/](https://www.chinalawtranslate.com/en/generative-ai-interim/).
-:::
+</hide>
 
 [^note-ai-systems-definition]: Our understanding of AI systems follows that of ([Basdevant et al., 2024](#bib.bib37)), encompassing infrastructure such as compilers, model components such as datasets, code, and weights, as well as UX considerations.
 [^cite-public-sector-ai-governance-actions]: See, for example, ([The White House, 2023a](#bib.bib492); [The White House Office of Science and Technology Policy, 2023](#bib.bib494); [Presidency of the Council of the European Union, 2024](#bib.bib403); [Department for Science, Innovation and Technology et al., 2023a](#bib.bib130); [Department for Science, Innovation and Technology & Office for Artificial Intelligence, 2023](#bib.bib129); [Advisory Body on Artificial Intelligence, 2023](#bib.bib7); [European Commission, 2023](#bib.bib153); [国家互联网信息办公室 国家发展和改革委员会 教育部等, 2023](#bib.bib569))

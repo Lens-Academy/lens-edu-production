@@ -14,8 +14,7 @@ On the first page you picked a negative thought about yourself and rated how muc
 
 A lab version of this comparison exists. Andreas Larsson and colleagues asked people to handle a personal negative thought for five days with either a cognitive restructuring technique, a defusion technique, or no instructions. Defusion lowered how believable the thought was and raised comfort and willingness to have it more than both other conditions. Restructuring also improved discomfort and willingness, though less ([Larsson et al. 2016](https://pubmed.ncbi.nlm.nih.gov/26685210/)). That was one brief study, in people who were not patients, so your result is a real test and not a formality.
 
-#### Callout: Week A: a thought record
-tone:: blue
+<callout title="Week A: a thought record" tone="blue">
 #### Text
 content::
 **What to do.** Use the Thought Diary from the free self-help modules of the Centre for Clinical Interventions, a public mental health service in Western Australia. Module 6 explains the evidence and disputation steps ([CCI module 6](https://www.cci.health.wa.gov.au/-/media/CCI/Consumer-Modules/Back-from-The-Bluez/Back-from-the-Bluez---06---Detective-Work-and-Disputation.pdf)) and module 7 the last step ([CCI module 7](https://www.cci.health.wa.gov.au/~/media/CCI/Consumer-Modules/Back-from-The-Bluez/Back-from-the-Bluez---07---The-End-Result.pdf)). When the thought shows up, or once a day if it does not, write:
@@ -29,10 +28,9 @@ content::
 7. how much you now believe the original thought, and how strong the feeling is now
 
 **Dose.** Seven days (our choice, close to the five days in Larsson's study). Each diary takes about 10 to 15 minutes (our estimate).
-#### End Callout
+</callout>
 
-#### Callout: Week B: defusion
-tone:: blue
+<callout title="Week B: defusion" tone="blue">
 #### Text
 content::
 **What to do.** Follow the homework from a small trial of defusion with students who had distress and low self-esteem ([Hinton and Gaynor 2010](https://files.eric.ed.gov/fulltext/EJ913509.pdf)):
@@ -44,10 +42,9 @@ content::
 You can also put "I am having the thought that" in front of the thought, which is another defusion technique ACT uses ([ACBS](https://contextualscience.org/the_six_core_processes_of_act)). In one lab study this prefix made negative self-statements less uncomfortable but, against the authors' prediction, more believable ([Healy et al. 2008](https://mural.maynoothuniversity.ie/id/eprint/4954/1/YBH_experimental%20test.pdf)). So rate both numbers if you use it.
 
 **Dose.** Seven days, three short practices a day, about 2 minutes each (our estimate).
-#### End Callout
+</callout>
 
-#### Callout: Measure and compare
-tone:: blue
+<callout title="Measure and compare" tone="blue">
 #### Text
 content::
 **Every evening of both weeks**, at about the same time, rate two numbers from 0 to 100, as on the first page: how much you believe the thought right now, and how uncomfortable it makes you when you think it. These are the two ratings the defusion studies use ([Masuda et al. 2004](https://pubmed.ncbi.nlm.nih.gov/14998740/), [Larsson et al. 2016](https://pubmed.ncbi.nlm.nih.gov/26685210/)). Also keep a rough tally of how often the thought came that day, because Larsson's study found its frequency fell with defusion and not with restructuring.
@@ -57,14 +54,13 @@ content::
 **Compare.** At the end, plot or list the 14 pairs of ratings. Look at the change within each week, not just the final numbers. Before you start, write down what result would count against your prediction.
 
 **Limits.** You know which method you are using and what you expect, and expectations alone can move self-ratings. One person over two weeks cannot show which method works better in general. It can show which one moved this thought for you.
-#### End Callout
+</callout>
 
-#### Callout: Safety
-tone:: amber
+<callout title="Safety" tone="amber">
 #### Text
 content::
 These are self-help exercises, not treatment. If the thought is tied to very low mood that lasts for weeks, or to thoughts of harming yourself, stop the experiment and talk to a doctor or therapist, or a crisis line if it is urgent (our advice).
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: be6d4c9e-c2cc-4c51-8cf4-7cf6f9c9880f

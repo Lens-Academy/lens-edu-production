@@ -37,9 +37,9 @@ In contrast, even everyday products like shoes undergo extensive testing, such a
 
 We think model evaluations should aim to get into a similar stage to close the gap between what evals need to do and what they are currently capable of.
 
-:::hide
+<hide>
 This post is a call for action and coordination and not a solution outline. We are interested in collaborating with academics, industry, other third-party auditors, lawmakers, funders, individual contributors, and others to build up the field of Science of Evals and have concrete projects to suggest. If you’re interested, please [reach out](https://www.apolloresearch.ai/contact).
-:::
+</hide>
 
 ## What do we mean by “Science of Evals”?
 

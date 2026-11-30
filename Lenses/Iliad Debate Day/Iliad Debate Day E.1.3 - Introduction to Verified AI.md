@@ -41,15 +41,15 @@ Examples of Verified AI:
 
 **Math/Code - Lean:**
 
-::card[[../kim-do-llms-game-formalization-evaluating-faithfulness-in-logical-reasoning|Do LLMs Game Formalization? Evaluating Faithfulness in Logical Reasoning]]
+<card>[[../kim-do-llms-game-formalization-evaluating-faithfulness-in-logical-reasoning|Do LLMs Game Formalization? Evaluating Faithfulness in Logical Reasoning]]</card>
 
-::card[[../klaus-a-rust-to-lean-verification-pipeline-with-ai-provers-an-experience-report|A Rust-to-Lean Verification Pipeline with AI Provers: An Experience Report]]
+<card>[[../klaus-a-rust-to-lean-verification-pipeline-with-ai-provers-an-experience-report|A Rust-to-Lean Verification Pipeline with AI Provers: An Experience Report]]</card>
 
 **Physics/Experiment Design:**
 
-::card[[../deng-towards-verifiable-and-self-correcting-ai-physicists-for-quantum-many-body-simulations|Towards Verifiable and Self-Correcting AI Physicists for Quantum Many-Body Simulations]]
+<card>[[../deng-towards-verifiable-and-self-correcting-ai-physicists-for-quantum-many-body-simulations|Towards Verifiable and Self-Correcting AI Physicists for Quantum Many-Body Simulations]]</card>
 
-::card[[../song-your-simulation-runs-but-solves-the-wrong-physics-pde-grounded-intent-verification-for-llm-generated-multiphysics-simulation-code|Your Simulation Runs but Solves the Wrong Physics: PDE-Grounded Intent Verification for LLM-Generated Multiphysics Simulation Code]]
+<card>[[../song-your-simulation-runs-but-solves-the-wrong-physics-pde-grounded-intent-verification-for-llm-generated-multiphysics-simulation-code|Your Simulation Runs but Solves the Wrong Physics: PDE-Grounded Intent Verification for LLM-Generated Multiphysics Simulation Code]]</card>
 
 **Discussion Prompts:**
 

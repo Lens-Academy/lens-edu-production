@@ -509,7 +509,7 @@ Because the claims in this risk report rely in significant part on evidence abou
 
 **Table 7.A** Summary of criteria under which we expect the argumentation in this risk report to apply to future models.
 
-:::callout {title="Appendix" collapse="closed"}
+<callout title="Appendix" collapse="closed">
 ## 8 Appendix ^8-appendix
 
 ### 8.1 Claude Opus 4.6’s continuity with past models ^8-1-claude-opus
@@ -627,7 +627,7 @@ Our threat model explicitly scopes ASL-3 protections against non-state actors an
 8. Network segmentation: Isolation between environments of different sensitivity levels, limiting lateral movement if an attacker compromises a less-sensitive system.
 9. Centralized security monitoring: Aggregated logging with automated anomaly detection, enabling rapid identification of suspicious patterns across our infrastructure.
 10. Network source policies on privileged resources: Even if an attacker steals valid credentials, operations on sensitive resources are rejected if the request originates from outside approved network locations. The goal is to render stolen tokens useless from an attacker's own infrastructure.
-:::
+</callout>
 
 [^note-rl-environment-narrowness]: We are not aware of a satisfactory crisp definition of narrowness in this sense that we can check our RL environments against. To try to quantify our researcher-intuition-driven claim about narrowness in spite of this, we gave Claude Opus 4.5 extensive information about the implementation of each of our RL environments (including our full training codebase) and asked it to assign a score against the below rubric. It did not assign a score above 18/100 to any environment (excluding a small minority of environments where the grader failed to run), with the highest-scoring environments involving solving math problems with a prompt that uses inoculation prompting.
 

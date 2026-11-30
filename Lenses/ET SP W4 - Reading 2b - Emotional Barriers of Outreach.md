@@ -9,13 +9,12 @@ tags: [wip]
 content::
 \## 3. The Emotional Barriers of Outreach
 
-#### Callout: 🎥 Video: The Emotional Barriers of Outreach
-tone:: purple
+<callout title="🎥 Video: The Emotional Barriers of Outreach" tone="purple">
 
 #### Widget
 source:: [[../widgets/et-w4-emotional-barriers-video]]
 
-#### End Callout
+</callout>
 
 #### Text
 content::

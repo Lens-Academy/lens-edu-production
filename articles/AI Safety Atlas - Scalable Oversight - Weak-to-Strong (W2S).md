@@ -21,7 +21,7 @@ Add discussion note here:
 
 We can potentially train a more powerful AI using supervision or feedback from a weaker but more reliable and human-aligned model. This can be a path to aligning superhuman AI with human-level oversight.
 
-::video[[../video_transcripts/rational-animations-the-dumbest-ai-taught-the-smartest-ai-heres-how-that-went]]
+<clip>[[../video_transcripts/rational-animations-the-dumbest-ai-taught-the-smartest-ai-heres-how-that-went]]</clip>
 
 ---
 
@@ -75,7 +75,7 @@ Evaluating these techniques in different settings helps understand their strengt
 
 ## Sandwiching Evaluations
 
-::video[[../video_transcripts/rational-animations-how-to-align-ai-put-it-in-a-sandwich]]
+<clip>[[../video_transcripts/rational-animations-how-to-align-ai-put-it-in-a-sandwich]]</clip>
 
 *Video 8.2: Optional video explaining the concept of sandwiching ([Rational Animations, 2025](https://youtu.be/5mco9zAamRk)).*
 

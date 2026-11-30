@@ -175,7 +175,7 @@ If the evader has more than one account, it can choose the sequencing of algorit
 
 The detection game we use for the rest of this report is defined in the box.
 
-:::callout {title="Detection Game"}
+<callout title="Detection Game">
 **Players**
 
 - CSP
@@ -190,7 +190,7 @@ The detection game we use for the rest of this report is defined in the box.
 **Outcomes**
 
 If the CSP finds at least one account that ran a training algorithm out of the set of accounts that exceeded any of the thresholds, and the CSP does not mistakenly pick any account that did not run a training algorithm, the CSP wins. Otherwise, the evader wins.
-:::
+</callout>
 
 See the section on data transfers and cluster sizes (“Large Data Transfers and Number of Graphics Processing Units”) for a discussion of a variant of the detection game involving more than one CSP.
 

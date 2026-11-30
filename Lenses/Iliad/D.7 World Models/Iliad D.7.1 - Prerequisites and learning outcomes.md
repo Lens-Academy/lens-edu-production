@@ -21,7 +21,7 @@ content::
 * Basic understanding of learning theory (as provided by eg. session B.1) and reinforcement learning (as provided e.g. by Session D.1), and familiarity with the corresponding terminology.
 * Having some knowledge of statistical physics would help to more easily internalise the contents related with abstraction, although this is not mandatory.
 
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 * Obtain a theoretical understanding of how world models are understood and used in AI, and also in other disciplines including control theory, neuroscience, and cognitive science.
 * Develop a conceptual understanding of how world models are used in modern AI systems, including Ha & Schmidhuber, Dreamer, Genie, and JEPA.
@@ -30,7 +30,7 @@ content::
 * Reason about how agents can build abstractions as coarse-grainings of world models
 * Understand the role of symmetries in the construction of abstractions in world models.
 
-:::
+</callout>
 
 %% Facilitator logistics (hidden from learners):
 \## Roadmap for today

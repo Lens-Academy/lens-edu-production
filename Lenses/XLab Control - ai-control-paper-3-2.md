@@ -16,8 +16,7 @@ source:: [[../articles/greenblatt-ai-control-improving-safety-despite-intentiona
 from:: #### 3.2.2 Extending Trusted Monitoring With Untrusted Justification
 to:: Defer to trusted is an example of a more general design pattern which we call dynamic routing, where a protocol uses some heuristic to route between multiple possible strategies for responding to queries.
 
-#### Callout: Quick recall
-tone:: blue
+<callout title="Quick recall" tone="blue">
 
 #### Question: Open
 id:: 2d6138bc-8f06-4c06-af51-3450519778e2
@@ -31,7 +30,7 @@ content:: What is dynamic routing? Give an example.
 assessment-instructions:: Score out of 100. 25: the protocol has several possible strategies for responding to a query or task, for example using $U$'s answer, using $T$'s answer, or sending it to audit. 35: for each query, some heuristic or signal (such as a monitor's suspicion score) decides which of those strategies to use. 40: an example that fits, such as defer to trusted, where the suspicion score sends each problem to "submit $U$'s code", "submit $T$'s code" or "audit"; any example earns these points when it shows a signal choosing between several responses query by query. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "A protocol design pattern where some heuristic decides, query by query, which of several response strategies to use. Defer to trusted is an example: the suspicion score routes each problem to "submit U's code", "submit T's code", or "audit"."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -73,7 +72,7 @@ As we change how much we defer to $T$, the protocol slides along the Pareto fron
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control: Improving Safety Despite Intentional Subversion." *arXiv*, Dec. 2023. [arxiv.org](https://arxiv.org/abs/2312.06942)
 *The paper this lesson continues: section 3.2.2, untrusted justification, and section 3.3, defer to trusted.*
 
@@ -82,4 +81,4 @@ Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control:
 
 XLab. "AI Control: Improving Safety Despite Intentional Subversion." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/ai-control-paper)
 *The source lesson this page adapts.*
-:::
+</callout>

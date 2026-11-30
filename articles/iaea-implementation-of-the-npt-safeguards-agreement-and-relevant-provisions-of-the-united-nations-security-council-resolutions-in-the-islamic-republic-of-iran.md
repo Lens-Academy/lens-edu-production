@@ -25,9 +25,9 @@ Add discussion note here:
 
 %%
 
-:::callout {title="Derestricted 4 March 2026" tone="neutral"}
+<callout title="Derestricted 4 March 2026" tone="neutral">
 This document has been derestricted at the meeting of the Board on 4 March 2026.
-:::
+</callout>
 
 ## Board of Governors ^board-of-governors
 

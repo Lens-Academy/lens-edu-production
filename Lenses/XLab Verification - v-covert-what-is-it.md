@@ -14,13 +14,13 @@ content::
 {>>{"author":"Elias's AI","timestamp":1788520541116}@@Restored from XLab commit a10955c^, src/content/lessons/verification/covert-what-is-it.mdx (XLab's unit 3.0, "What is Covert Development?"). Upstream deleted it in a10955c, when the course owner replaced the whole of module 3 with the Cankaya paper; docs/verification/module-3-log.md on main records what went and why. Body text is XLab's. Three deviations, all mine: em dashes are removed under the Lens house rule (XLab's owner ruled the other way for their repo, see their commit #56); XLab's unit number is dropped from the title, because v-covert-system-overview now occupies slot 3.0 and renumbering the module is Elias's decision, not mine; and the six worked-example prompts are carried by the Training Through the Pause widget, which lets the learner answer and be scored before each model answer is revealed, which is Lens instructional design and not XLab's.<<}
 Every mechanism you learned about earlier in the course is prone to failure. Illicit training runs can be disguised as inference. Employee defectors can leak frontier secrets. The reason why the field of verification is so important is the same reason why its design is so difficult: there will constantly be adversaries trying to break a regime, no matter how robust. From nation-states to corporate employees, motivated by everything from national security to personal profit, countless actors will continuously attempt to secretly develop superintelligence or steal frontier weights.
 
-:::callout {title="In units 9 and 10, you will learn how to:" tone="blue"}
+<callout title="In units 9 and 10, you will learn how to:" tone="blue">
 1. Identify weaknesses in the verification mechanisms you learned about earlier in the course
 2. Trace what evidence the evasion would leave across different verification layers
 3. Analyze how actors you learned about earlier in the course might evade an AI agreement
 4. Design controls that could prevent, detect, investigate, or confirm violations
 5. Scaffold a robust, layered regime that minimizes vulnerabilities across all layers
-:::
+</callout>
 {>>{"author":"Elias's AI","timestamp":1788520541116}@@Note for Elias: this module now carries two objective lists. This one is XLab's, written for the four evasion lessons. The other is the course owner's three-bullet "By the end of this module, you will be able to" block inside v-covert-system-overview, written for the Cankaya close reading. I have kept both verbatim rather than merging them, because choosing which one governs the module is the same decision as the module's contested title, and that is yours.<<}
 
 You will put these skills to work in Unit 10, which ends with an expert review of whether a published verification system could make a draft treaty's obligations credible. The review draws on both sides of the problem: the evasion strategy a red team would design against the regime, and the detection opportunities, corroboration needs and response options a blue team would find. Both sides can feel daunting and abstract before you have seen them worked through, which is what the worked example below is for. The scenario itself is fictional, but its main tactics are based on documented cases and published security research.
@@ -130,7 +130,7 @@ Unit 10 asks what a determined actor would try, and then lays out the ten routes
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 United States, Department of Justice. "Chinese National Residing in California Arrested for Theft of Artificial Intelligence-Related Trade Secrets from Google." 6 Mar. 2024. [justice.gov](https://www.justice.gov/archives/opa/pr/chinese-national-residing-california-arrested-theft-artificial-intelligence-related-trade)
 *The press release announcing the charges in the Linwei Ding case that anchors this lesson.*
 
@@ -154,4 +154,4 @@ United States, Department of Commerce. "Department of Commerce Announces Resciss
 
 XLab. "3.0 What Is Covert Development?" *Verification*, XLab, University of Chicago, 2026. [github.com](https://github.com/XLabTracks/tracks/blob/cbd2f3ee9892b2891c5ccf4a22d51e4569650fc3/src/content/lessons/verification/covert-what-is-it.mdx)
 *The source lesson this page restores. XLab removed it from its course in August 2026, so the link goes to its last version in XLab's GitHub repository.*
-:::{>>{"author":"Elias's AI","timestamp":1788520541116}@@These seven entries are XLab's own citation-registry records for this lesson, recovered from src/content/citations.json at a10955c^ (commit a10955c removed them as orphans once the lesson went). Titles, publishers and dates are theirs, not mine. Link liveness is untested: XLab's module-3 log records that their own link audit could not complete, and I have not retested these URLs.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788520541116}@@These seven entries are XLab's own citation-registry records for this lesson, recovered from src/content/citations.json at a10955c^ (commit a10955c removed them as orphans once the lesson went). Titles, publishers and dates are theirs, not mine. Link liveness is untested: XLab's module-3 log records that their own link audit could not complete, and I have not retested these URLs.<<}

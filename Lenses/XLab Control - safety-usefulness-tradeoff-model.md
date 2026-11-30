@@ -45,8 +45,7 @@ Reply in at most four sentences: name the intervention and cost they gave, say w
 #### Article
 from:: ## Limited political will
 
-#### Callout: Practice: does the model apply?
-tone:: amber
+<callout title="Practice: does the model apply?" tone="amber">
 
 #### Question: Open
 id:: ca067b2f-14d8-4e3f-a9f9-780ef3ee7153
@@ -59,14 +58,14 @@ placeholder:: Answer (a), then (b)
 assessment-instructions:: Score out of 100. (a) 50: 15: the model fits poorly; 15: why: this developer picks measures by how much they calm staff for their cost to product work, not by safety as the researcher judges it, so a measure's real safety value is only loosely tied to whether it is adopted; 20: a strategy that works through what actually gets this developer to adopt a measure, for example making the case for trusted monitoring legible to staff so their concern goes to it, framing it in terms staff already care about, or choosing asks that are both valuable and easy to explain. (b) 50: 15: the model now applies; 15: why: the safety team chooses the measures and the developer concedes up to a fixed cost, so measures are picked by safety per unit of cost; 20: at least one kind of work that helps: techniques that buy more safety for the same slowdown, or making the case, for example with evidence of risk, for a larger allowance than 5%. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "(a) The model fits poorly. It assumes the developer adopts whichever measures give the best tradeoff between safety, judged by the person who wants safety, and usefulness. Here the developer adopts the measures with the best tradeoff between calming staff and cost to product work, so a measure's real safety value is only loosely connected to whether it is adopted. The researcher should therefore rate her options by how likely they are to be adopted, not only by safety per unit of cost: for example, make the case for trusted monitoring legible to staff so that their concern is channelled toward it (an indirect route that may be clumsy), frame it in terms staff already care about, or choose asks that are both valuable and easy to explain. (b) Now the model applies: the safety team chooses the measures and the developer concedes up to a fixed cost, so the team will pick the measures with the best safety per unit of cost. Two kinds of work help: techniques that buy more safety for the same slowdown, which will be adopted because they are efficient, and making the case for a larger allowance than 5%, for example with evidence of risk."
 feedback-instructions:: In at most four sentences: say what the learner got right, then give whichever part of the model answer they missed. If they got either verdict wrong, say plainly who is choosing the measures and by what criterion. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Shlegeris, Buck. "Efficient tradeoffs and the safety-usefulness tradeoff model." *Redwood Research blog*, 8 June 2026. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/efficient-tradeoffs-and-the-safety)
 *The whole of this lesson's reading: the safety-usefulness tradeoff model, the two levers it implies, and the argument about the conditions under which it stops applying.*
 
 XLab. "Efficient tradeoffs and the safety-usefulness tradeoff model." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/how-useful-is-ai-control/safety-usefulness-tradeoff-model)
 *The source lesson this page adapts.*
-:::
+</callout>

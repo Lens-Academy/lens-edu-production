@@ -77,7 +77,7 @@ From the perspective of sequential choice, independence also matters because it 
 
 So the two failures have different meanings. Failure of continuity says that some priorities are infinitely sharp, leading naturally to lexicographic or infinitesimal utility scales. Failure of independence says that uncertainty is evaluated holistically rather than by linear averaging, leading to models in which background risk, certainty, or reference dependence affect choice.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.3 (Failures of the vNM axioms).** Here we will study the consequences of different axioms.
 
 **(a)** Construct a simple incomplete preference relation on three trajectories. Why can it not be represented by a single real-valued ordinal utility?
@@ -87,9 +87,9 @@ So the two failures have different meanings. Failure of continuity says that som
 **(c)** Give an example of a lexicographic preference over three outcomes and show that it violates continuity.
 
 **(d)** Write down the Allais pattern from Section 5 and explain which axiom it violates.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Let $$x\succ y$$, $$x\succ z$$, with $$y$$ and $$z$$ incomparable (neither $$y\succcurlyeq z$$ nor $$z\succcurlyeq y$$). Any $$u\colon\{x,y,z\}\to{\mathbb{R}}$$ satisfies $$u(y)\geq u(z)$$ or $$u(z)\geq u(y)$$ because the reals are totally ordered, so the relation it represents is complete; incomparability cannot be encoded by a single real-valued function.
 
@@ -109,4 +109,4 @@ $$
 
 with $$A\succ B$$ but $$D\succ C$$. Both pairs differ only by a *common consequence*: replacing $$0.89$$ of $$h_{1}$$ by $$0.89$$ of $$h_{0}$$ turns $$A$$ into $$C$$ and $$B$$ into $$D$$. Independence says a ranking is unchanged when the same consequence is mixed into both sides with the same weight, so the pattern violates independence (completeness, transitivity, and continuity are all consistent with it).
 
-:::
+</callout>

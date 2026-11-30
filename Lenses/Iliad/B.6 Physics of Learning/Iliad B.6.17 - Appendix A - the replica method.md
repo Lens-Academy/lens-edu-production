@@ -29,11 +29,11 @@ Jensen's inequality gives $$\log{\mathbb{E}} Z\geq{\mathbb{E}}\log Z$$, so the a
 
 For the Ising perceptron the direction of the error follows. The datasets that dominate $${\mathbb{E}} Z$$ are those that constrain the student unusually weakly, and weakly constrained students sit at low overlap. The annealed average therefore overweights poorly aligned students, and overestimates the amount of data needed to learn: it puts the transition to perfect generalization at $$\alpha_{c}^{\rm ann}\approx1.45$$, where the exact calculation sketched below gives $$\alpha_{c}\approx1.245$$ (Gy"orgyi 1990). The structure of the transition, two basins exchanging dominance, is the same in both.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** Annealing does not always err so gently. Here the model is realizable (a teacher exists) and the fluctuations of $$\varphi$$ are tame, so annealing shifts a number without changing the picture. In general the annealed computation can fail qualitatively, most famously for models with discrete weights at large load, where it can predict negative entropies (fewer than one consistent student, nonsense for a count) and spurious transition points.
 
-:::
+</callout>
 
 \### A.2 Replicas
 
@@ -75,7 +75,7 @@ Compare the annealed approximation, which is $$\min_{R} s_{1}(R)$$: the annealed
 
 *The result.* For the Ising perceptron, the replica-symmetric calculation (Gy"orgyi 1990) reproduces the two-basin structure found in Exercise 2.3: an interior solution with $$R^{*}(\alpha)<1$$ that drifts toward the teacher as data accumulate, and the teacher solution $$R=1$$, which exchange dominance in a first-order transition. Only the number moves, from $$\alpha_{c}^{\rm ann}\approx1.45$$ to $$\alpha_{c}\approx1.245$$. A guided walk through the calculation follows.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise A.1 (The quenched calculation, via replicas).** Work through the following program for the Ising perceptron, in as much detail as your appetite allows; full details are in (Engel & Van den Broeck 2001, chs. 2 and 7).
 
 **(a)** *Replicate.* For integer $$Q$$, write $${\mathbb{E}} Z^{Q}$$ as in (A.2): a $$Q$$-fold copy of the system, coupled only through the shared data.
@@ -89,13 +89,13 @@ Compare the annealed approximation, which is $$\min_{R} s_{1}(R)$$: the annealed
 **(e)** *Use the symmetry of Gibbs learning.* A student drawn uniformly from the consistent set is statistically indistinguishable from the teacher, since the teacher is itself a uniformly random binary vector consistent with the data. Argue that this forces $$q = R$$ at the saddle: the overlap between two Gibbs students equals their overlap with the teacher. One scalar remains, with one conjugate.
 
 **(f)** *Solve.* The saddle-point equations for $$R(\alpha)$$ are transcendental. Solve them numerically and show that there are two competing solutions, an interior one and $$R=1$$, whose free energies cross at $$\alpha_{c}\approx1.245$$. Compare with the annealed $$\alpha_{c}^{\rm ann}\approx1.45$$ of Exercise 2.3(g), and explain the direction of the shift using Appendix A.1.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The six steps are their own outline; we record only the checkpoints. (Step 2) Conditioned on the $$\theta^{a}$$ and $$\theta^{*}$$, the $$u^{a}$$ and $$v$$ are linear in the Gaussian vector $$x$$, hence exactly Gaussian, with the covariances (A.3); independence over examples gives the $$n$$-th power, so the per-example factor is $$e^{-e(q,R)}$$ with $$e = -\log P[\text{all }Q\text{ replicas agree with the teacher}]$$, a $$(Q{+}1)$$-dimensional Gaussian orthant probability. At $$Q=1$$ the orthant is the double wedge of Exercise 2.3(b), of probability $$1-\varepsilon(R)$$. (Step 3) With $$\delta(Nq^{ab}-\theta^{a}\cdot\theta^{b}) = \int\frac{d\hat q^{ab}}{2\pi}e^{i\hat q^{ab}(Nq^{ab}-\sum_i\theta^a_i\theta^b_i)}$$ and likewise for $$R^{a}$$, the exponent is a sum over sites of identical terms, so $$\sum_{\{\theta\}}= \big(\sum_{\theta^1_i,\ldots,\theta^Q_i=\pm1}e^{-i\sum_{a<b}\hat q^{ab}\theta^a\theta^b - i\sum_a\hat R^a\theta^a\theta^*}\big)^{N}$$; the saddle point over the conjugates then defines $$h(q,R)$$. At $$Q=1$$ only $$\hat R$$ survives and the site sum is $$2\cosh\hat R$$, reproducing the binomial entropy after the saddle in $$\hat R$$. (Step 4) Under replica symmetry, the $$Q$$ correlated Gaussians $$u^{a}$$ can be written as $$\sqrt{q}\,t + \sqrt{1-q}\,z^{a}$$ with $$t$$ shared and the $$z^{a}$$ independent, and $$v$$ correlated with $$t$$ through $$R$$; integrating out the $$z^{a}$$ gives the orthant probability as $$2\int Dt\,H(\cdot)^{Q}$$, where the argument of $$H$$ is linear in $$t$$ with coefficients built from $$q$$ and $$R$$. The site sum becomes $$\int Dz\,\big(2\cosh(\sqrt{\hat q}\,z+\hat R)\big)^{Q}$$ after decoupling the $$\hat q\,\theta^{a}\theta^{b}$$ term by the same trick. Both are analytic in $$Q$$, and $$\frac{1}{Q}\log\int(\cdots)^{Q}\to\int(\cdots)\log(\cdots)$$ as $$Q\to0$$. (Step 5) The teacher is a uniformly random binary vector consistent with every example, exactly as a Gibbs student is, so the two are exchangeable, and $${\mathbb{E}}[\theta^{a}\cdot\theta^{b}] = {\mathbb{E}}[\theta^{a}\cdot\theta^{*}]$$ at the saddle: $$q = R$$. (Step 6) Solving the remaining pair of equations numerically, the interior solution exists for all $$\alpha$$ up to a spinodal and the teacher solution $$R=1$$ always exists; their free energies cross at $$\alpha_{c}\approx1.245$$ (Gy"orgyi 1990), below the annealed $$1.45$$. The annealed average is dominated by rare, weakly constraining datasets, which overweight poorly aligned students and so require more data before the teacher basin wins; removing that bias moves the transition earlier.
 
-:::
+</callout>
 
 \### A.3 A variant: the spherical perceptron
 
@@ -149,7 +149,7 @@ $$
 
 the same exponent, with a different constant. As in Appendix A.1, the annealed average overweights poorly aligned students and overestimates the error, $$1/\alpha>0.625/\alpha$$; and since the model is realizable, the exponent survives the approximation even though the constant does not.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise A.2 (The annealed learning curve of the spherical perceptron).** **(a)** Derive the slice entropy (A.7), and assemble the annealed action (A.8) by repeating the steps of Exercise 2.3(d).
 
 **(b)** Derive the saddle-point condition for (A.9), and show that $$R=1$$ is never a minimum, in contrast with Exercise 2.3(f).
@@ -157,9 +157,9 @@ the same exponent, with a different constant. As in Appendix A.1, the annealed a
 **(c)** Verify the large-$$\alpha$$ learning curve (A.11), and show that at small $$\alpha$$ the annealed theory predicts $$R\propto\alpha$$. Sketch the full learning curve $$\varepsilon(\alpha)$$.
 
 **(d)** Which steps of Exercise A.1 change when the count of binary students is replaced by the volume (A.7), and which do not?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Decompose $$\theta = R\,\theta^{*} + \theta_{\perp}$$. The spherical constraint $$|\theta|^{2} = N$$ forces $$|\theta_{\perp}|^{2} = N(1-R^{2})$$, so the slice at fixed $$R$$ is a sphere of radius $$\sqrt{N(1-R^{2})}$$ in the $$(N-1)$$-dimensional orthogonal complement, of volume $$\propto\big(N(1-R^{2})\big)^{(N-2)/2}= e^{\frac{N}{2}\log(1-R^2)+O(\log N)}$$, giving $$h(R) = \frac{1}{2}\log(1-R^{2})$$ up to constants. The data factor $$(1-\varepsilon(R))^{n} = e^{N\alpha\log(1-\varepsilon)}$$ is as in Exercise 2.3(d), and collecting exponents gives (A.8).
 
@@ -175,4 +175,4 @@ As $$R\to1$$ the entropy term $$-\frac{1}{2}\log(1-R^{2})\to+\infty$$ while the 
 
 **(d)** Steps 1, 2, 5, and 6 are unchanged: the data average sees only the overlaps, and the Gibbs-symmetry argument holds for any prior invariant under the symmetries of the problem. Step 3 changes: the sum over binary vectors becomes an integral over $$Q$$ points of the sphere, and the count $$h(q,R)$$ becomes the log-volume of the set of $$Q$$-tuples with prescribed overlaps, a Gaussian integral with a $$\log\det$$ of the overlap matrix; under replica symmetry it is $$\frac{1}{2}\big[(Q-1)\log(1-q) + \log(1-q+Qq-QR^{2})\big]$$ up to constants, whose $$Q\to0$$ derivative reproduces (A.7) at $$q=R$$. Step 4 is then the same $$H$$-function integral. The outcome differs because this entropy diverges at $$R\to1$$: no competing basin, no transition, and a learning curve $$\varepsilon\simeq0.625/\alpha$$ (Seung et al. 1992).
 
-:::
+</callout>

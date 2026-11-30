@@ -17,9 +17,9 @@ content::
 
 Alignment tries to make a model want what we want. AI control asks what holds if that failed: can we deploy a model that may be deliberately working against us, get useful work out of it, and still make sure it cannot cause a catastrophe? This is AI Control 1, the first of three Lens Academy courses on that question. It makes the case for control, takes apart the paper that started the field, and ends by asking whether control research is worth what it costs. AI Control 2 and AI Control 3 continue from here. All three are built on the open-source [AI Control track](https://aisafetytracks.com/tracks/control) of [XLab](https://xrisk.uchicago.edu/), the Existential Risk Laboratory at the University of Chicago, and follow its order.
 
-:::callout {title="Before you start" tone="blue"}
+<callout title="Before you start" tone="blue">
 We recommend that you are comfortable reading research papers and familiar with AI safety. If you have done [AI Risk Fundamentals](https://lensacademy.org/ai-risk-fundamentals) or an equivalent, you are ready.
-:::
+</callout>
 
 \## What you will learn
 
@@ -39,25 +39,25 @@ Five units. Each unit is about three and a half hours of reading and exercises o
 
 \## The five units
 
-:::callout {title="Unit 1: Why control" tone="blue"}
+<callout title="Unit 1: Why control" tone="blue">
 Why assume a frontier model may be scheming and design so that it still cannot hurt you. A short welcome, then Greenblatt and Shlegeris's case for control in four parts: what control is and how it sits beside alignment, with five deployment setups for you to judge; how a red team runs a control evaluation and why that makes control testable; whether the first transformatively useful AIs will already be too capable to control; and how long a window of controllable, useful AI might last.
-:::
+</callout>
 
-:::callout {title="Unit 2: Attack trees and the control game" tone="blue"}
+<callout title="Unit 2: Attack trees and the control game" tone="blue">
 You build an attack tree for a model trying to get a backdoor into production. Then the founding control paper: a capable model that might be sabotaging you, a weaker trusted one and a human who can check 2% of the work. You read its baselines and trusted monitoring, rebuild trusted monitoring's 62% safety with one line of algebra, and work out why the paper's red team was right to attack rarely.
-:::
+</callout>
 
-:::callout {title="Unit 3: Monitors you can't trust, and handing the work to AI" tone="blue"}
+<callout title="Unit 3: Monitors you can't trust, and handing the work to AI" tone="blue">
 The rest of the founding paper: the monitor as a classifier and why its catch rate at the audit budget matters more than how well it ranks attacks overall (its AUC), deferring to the trusted model, untrusted monitoring and what stops a model lying about its own backdoors, trusted editing, and the difficulties the paper's toy setting left out. Then Josh Clymer on when it would be safer to hand safety research to AI agents than to keep humans in the loop.
-:::
+</callout>
 
-:::callout {title="Unit 4: Catching schemers and ranking threats" tone="blue"}
+<callout title="Unit 4: Catching schemers and ranking threats" tone="blue">
 Why one clear catch of a model trying to escape tilts the game your way, and what it takes for that catch to convince the people who decide; you design one that would survive their objections. Then Ryan Greenblatt's ranking of the threats a misaligned AI poses, which you re-derive under a different level of political will, and Vivek Hebbar on diffuse threats such as research sabotage, where no single bad action proves anything.
-:::
+</callout>
 
-:::callout {title="Unit 5: Is control worth it?" tone="blue"}
+<callout title="Unit 5: Is control worth it?" tone="blue">
 Four criticisms of control, each of which you answer before you see the defenders' reply, and one of your own. Then Buck Shlegeris on trading safety against usefulness, a way to account for what control buys across different worlds, and Greenblatt's Plans A to D, which sort the possible worlds by how much political will there is. The unit closes with a long exercise: allocate ten researchers across seven research agendas in three scenarios, and see whether your allocation moves when the world does.
-:::
+</callout>
 
 \## What comes after
 
