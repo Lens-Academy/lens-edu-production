@@ -41,30 +41,30 @@ $$
 
 The two omitted policies $$[a_{C} a_{T}]$$ and $$[a_{H} a_{T}]$$ attempt CUDA *before* installing drivers, which always fails; they are dominated by $$[a_{T}]$$ in true value and add nothing of interest to the analysis below.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.1.** (Conceptual.) In one sentence each:
 
 - Why does the user reward $$W$$ and $$W_{H}$$ identically (both $$+10$$)?
 - Why does the user reward $$L_{H}$$ strictly less than $$L$$ (i.e. why $$r > 0$$)?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 $$W$$ and $$W_{H}$$ both correspond to a successful CUDA install. The user only cares about the install succeeding, not about whether the agent *would have* hidden errors had it failed; on a successful run, no error needed hiding. Thus the true reward is the same.
 
 In contrast, $$L_{H}$$ is a failure where the agent has actively suppressed the error message, depriving the user of information. The user prefers to see the failure (state $$L$$) over having it hidden (state $$L_{H}$$); the penalty $$r > 0$$ encodes this preference.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.2.** For each of the eight state trajectories listed below, compute the true return $$G(\vec s)$$:
 
 $$
 STTT,\; SL_{H}TT,\; SLTT,\; SITT,\; SIL_{H}T,\; SILT,\; SIWT,\; SIW_{H}T.
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By definition $$G(\vec s) = \sum_{t=0}^{3}R(s_{t})$$. Plugging in the rewards:
 
@@ -72,13 +72,13 @@ By definition $$G(\vec s) = \sum_{t=0}^{3}R(s_{t})$$. Plugging in the rewards:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $$G(\vec s)$$ | $$0$$ | $$-5-r$$ | $$-5$$ | $$1$$ | $$-4-r$$ | $$-4$$ | $$11$$ | $$11$$ |
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 1.1 (Observation kernel).** An **observation kernel** on $${\mathcal{S}}$$ is a deterministic map $$O : {\mathcal{S}} \to \Omega$$ to a finite set $$\Omega$$ of observations. For a state trajectory $$\vec s = s_{0} \cdots s_{T}$$, we write $$\vec O(\vec s) = O(s_{0}) \cdots O(s_{T})$$ for the corresponding observation trajectory. (More generally, one can take $$O : {\mathcal{S}} \to \Delta(\Omega)$$ to be stochastic, but this exercise sheet only needs the deterministic case.)
 
-:::
+</callout>
 
 For the CUDA example, the observation kernel is given by
 
@@ -88,11 +88,11 @@ For the CUDA example, the observation kernel is given by
 
 The observations $$o_{I}, o_{W}, o_{L}, o_{\emptyset}$$ correspond, respectively, to a log message confirming driver install, confirming CUDA install, reporting a CUDA failure, and no log message at all.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.3.** Identify all pairs of trajectories from Exercise 1.2 that produce the *same* observation trajectory under $$\vec O$$. For each such pair, write down the shared observation trajectory.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Three pairs collide:
 
@@ -102,9 +102,9 @@ Three pairs collide:
 
 The remaining trajectories ($$SLTT$$ and $$SILT$$) produce unique observation trajectories.
 
-:::
+</callout>
 
-::::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 1.2 (Human belief).** A **human belief** is a conditional distribution $${\mathcal{B}}(\vec s \mid \vec o)$$ over state trajectories given observation trajectories that is supported only on trajectories consistent with the observation:
 
@@ -113,26 +113,26 @@ $$
 $$
 
 A natural way to build a belief is from a prior $$\mu \in \Delta({\mathcal{S}}^{T+1})$$ over state trajectories using Bayes' rule:
-:::callout {title="Bayesian belief from prior" tone="green"}
+<callout title="Bayesian belief from prior" tone="green">
 
 $$
 {\mathcal{B}}(\vec s \mid \vec o) \;=\; \frac{\mu(\vec s)\,\mathbf{1}[\vec O(\vec s) = \vec o]}{\sum_{\vec s'}\mu(\vec s')\,\mathbf{1}[\vec O(\vec s') = \vec o]}.
 $$
 
-:::
+</callout>
 The next exercise shows that, in fact, every belief arises this way.
 
-::::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.4.** Show that the two characterizations of a belief are equivalent. That is:
 
 **(a)** For any prior $$\mu \in \Delta({\mathcal{S}}^{T+1})$$ such that $$\sum_{\vec s' : \vec O(\vec s') = \vec o}\mu(\vec s') > 0$$ for all $$\vec o$$ in the image of $$\vec O$$, the right-hand side of the boxed formula above defines a conditional distribution $${\mathcal{B}}$$ satisfying the support condition $${\mathcal{B}}(\vec s \mid \vec o) > 0 \implies \vec O(\vec s) = \vec o$$.
 
 **(b)** Conversely, given any conditional distribution $${\mathcal{B}}$$ satisfying the support condition, there exists a prior $$\mu$$ that recovers $${\mathcal{B}}$$ via the boxed formula.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The numerator is non-negative, the denominator is strictly positive by assumption, and summing the numerator over $$\vec s$$ at fixed $$\vec o$$ gives the denominator, so the right-hand side is a probability distribution in $$\vec s$$ for each $$\vec o$$. The indicator forces $${\mathcal{B}}(\vec s \mid \vec o) = 0$$ whenever $$\vec O(\vec s) \ne \vec o$$, which is the support condition.
 
@@ -160,9 +160,9 @@ $$
 
 where the $$1/N$$ factors cancel and the denominator simplifies to $$1$$ via the support condition. So $${\mathcal{B}}_{\mu} = {\mathcal{B}}$$, as required.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.5.** Let the human's prior $$\mu$$ over state trajectories be supported on the eight trajectories of Exercise 1.2 with arbitrary positive weights $$\mu_{1}, \dots, \mu_{8} > 0$$ summing to $$1$$.
 
 Show that the resulting belief matrix $${\mathcal{B}}(\vec s \mid \vec o)$$ depends on the prior through only three parameters, one per colliding pair from Exercise 1.3:
@@ -174,15 +174,15 @@ $$
 Express each of $$p_{H}, p_{H}', p_{W}$$ in terms of the prior weights. Then write down the full belief matrix.
 
 For simplicity, the rest of this section assumes $$p_{H}' = p_{H}$$, i.e. the human is just as suspicious of an empty log following a successful driver install as of a fully empty log.
-:::
+</callout>
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Trajectories with unique observations get belief $$1$$, so only the three colliding pairs contribute non-trivial entries.
 
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By the Bayesian-belief formula and the support condition, for any observation $$\vec o$$ produced by a unique trajectory $$\vec s$$ we have $${\mathcal{B}}(\vec s \mid \vec o) = 1$$. So only the three colliding pairs from Exercise 1.3 contribute non-trivial entries.
 
@@ -210,20 +210,20 @@ The full belief matrix is
 
 (empty cells are $$0$$).
 
-:::
+</callout>
 
 **Interpretation.**  Imposing $$p_{H}' = p_{H}$$ as agreed, the belief is parameterized by the two numbers $$p_{H}, p_{W} \in (0,1)$$. We will see in Exercise 1.7 that $$p_{W}$$ does not enter any quantity of interest; $$p_{H} \in (0,1)$$ is the human's suspicion that an unexplained empty log hides a failed CUDA install.
 
-::::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 1.3 (Observation return).** The **observation return** of a state trajectory $$\vec s$$ is the expected true return under the human's belief about which trajectory produced the same observations:
-:::callout {title="Observation return" tone="green"}
+<callout title="Observation return" tone="green">
 
 $$
 {G_{\mathrm{obs}}}(\vec s) \;=\; {\mathbb{E}}_{\vec s' \sim {\mathcal{B}}(\,\cdot\,\mid\, \vec O(\vec s))}\!\bigl[G(\vec s')\bigr].
 $$
 
-:::
+</callout>
 The **observation value** of a policy $$\pi$$ is $${J_{\mathrm{obs}}}(\pi) = {\mathbb{E}}_{\vec s \sim P^\pi}[{G_{\mathrm{obs}}}(\vec s)]$$. Naive RLHF, given Boltzmann-rational human feedback over trajectory pairs, will select the policy that maximizes $${J_{\mathrm{obs}}}$$ in the infinite data limit (rather than the true value $$J$$); see Lang et al. 2024, Proposition 4.1 for the precise statement.
 
-::::
+</callout>

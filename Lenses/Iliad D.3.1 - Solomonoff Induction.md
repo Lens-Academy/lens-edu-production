@@ -12,14 +12,14 @@ provenance_recorded_at: '2026-08-17'
 
 #### Text
 content::
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 - Define the Bayesian mixture over a class of environments and prove it is a proper predictor whose posterior updates multiplicatively.
 - Prove the cumulative prediction-error bound and specialize it to the Solomonoff prior to recover the Occam bound.
 - Show the mixture makes boundedly many mistakes and is Pareto-optimal under KL and squared loss.
 - Bound the misspecified case when the truth lies outside the model class.
 
-:::
+</callout>
 
 Much of this material is drawn from ([[#^bib-hutter-24uaibook2|Hutter et al. 2024]], Chapter 3) and the earlier ([[#^bib-hutter-04uaibook|Hutter 2005]]); both books provide fuller explanations, additional context, and proofs that we gloss over here.
 
@@ -59,7 +59,7 @@ How to construct a predictor $P$ such that $S^{\mu}_{\infty}$ is small (or at le
 
 For more background, see [the corresponding post on Solomonoff induction](https://www.lesswrong.com/posts/HSDumToH57nSRdLST/a-technical-introduction-to-solomonoff-induction-without-k).
 
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 
 **Symbols used throughout.**
 
@@ -71,11 +71,11 @@ For more background, see [the corresponding post on Solomonoff induction](https:
 - $w_{\nu} > 0$ with $\sum_{\nu \in \mathcal{M}}w_{\nu} = 1$: the prior over $\mathcal{M}$. $w(\nu \mid x_{<t})$: the posterior after observing $x_{<t}$.
 - $\Delta \mathcal{X}$: the set of probability distributions over a finite set $\mathcal{X}$.
 
-:::
+</callout>
 
 \## 1. The mixture is a predictor ^mixture-is-predictor
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 1.1 (Environment).** An **environment** $\nu$ assigns to each history $x_{<t}\in \mathbb{B}^{*}$ a predictive distribution $\nu(\cdot \mid x_{<t}) \in \Delta \mathbb{B}$ over the next symbol. The joint probability of a string is defined by the chain rule
 
@@ -85,12 +85,12 @@ $$
 
 so that $\nu(x_{1:t}) = \nu(x_{<t}) \cdot \nu(x_{t} \mid x_{<t})$ and $\nu(x) = \nu(x\texttt{0}) + \nu(x\texttt{1})$ for all $x \in \mathbb{B}^{*}$. The true (unknown) environment generating the data is denoted $\mu$.
 
-:::
+</callout>
 
 ^def-environment
 
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 1.2 (Bayesian mixture $\xi$).** Let $\mathcal{M} = \{\nu_{1}, \nu_{2}, \dots\}$ be a countable class of environments with prior weights $w_{\nu} > 0$ satisfying $\sum_{\nu \in \mathcal{M}}w_{\nu} = 1$. The **Bayesian mixture** is defined as a prior-weighted mixture over all environments $\nu$ in $\mathcal{M}$:
 
@@ -117,25 +117,25 @@ $$
 
 Here $w(\nu \mid x_{<t})$ is the *posterior* belief in $\nu$ after observing $x_{<t}$.
 
-:::
+</callout>
 
 ^def-mixture
 
 
 The mixture $\xi$ is defined as a sum of *joint* probabilities. To use it as a predictor we need its one-step conditional $\xi(x_{t} \mid x_{<t})$, and we need to know it is a genuine probability distribution (so that, later, Pinsker's inequality applies to it).
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.1 (Generalized chain rule) [05].** The two-term chain rule baked into [[#^def-environment|Theorem 1.1]] extends to arbitrary contiguous blocks. Show that for any $1 \leq p \leq q \leq r$ and any history $x_{<p}$ with $\nu(x_{<p}) > 0$,
 
 $$
 \nu(x_{p:r}\mid x_{<p}) ~=~ \nu(x_{p:q}\mid x_{<p}) \cdot \nu(x_{q+1:r}\mid x_{<p}\, x_{p:q}).
 $$
-:::
+</callout>
 
 ^prob-chain-rule-gen-ex
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Expand the conditional as a ratio of joints; the chain rule ([[#^def-environment|Theorem 1.1]]) telescopes the ratio to a product over indices $k = p, \ldots, r$:
 
@@ -149,9 +149,9 @@ $$
 \nu(x_{p:r}\mid x_{<p}) ~=~ \underbrace{\prod_{k=p}^{q} \nu(x_k \mid x_{<k})}_{=\,\nu(x_{p:q}\,\mid\,x_{<p})}\;\cdot\; \underbrace{\prod_{k=q+1}^{r} \nu(x_k \mid x_{<k})}_{=\,\nu(x_{q+1:r}\,\mid\,x_{<p}\, x_{p:q})}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.2 (Mixture is a predictor) [10].** Starting from $\xi(x_{1:t}) = \sum_{\nu \in \mathcal{M}}w_{\nu}\, \nu(x_{1:t})$, show that
 
 $$
@@ -160,17 +160,17 @@ $$
 
 and conclude that $\sum_{x_t \in \mathbb{B}}\xi(x_{t} \mid x_{<t}) = 1$, i.e. $\xi(\cdot \mid x_{<t})$ is a probability distribution over $\mathbb{B}$.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Write $\xi(x_{t} \mid x_{<t}) = \xi(x_{1:t}) / \xi(x_{<t})$, expand the numerator, and use the chain rule $\nu(x_{1:t}) = \nu(x_{<t})\, \nu(x_{t} \mid x_{<t})$ ([[#^def-environment|Theorem 1.1]]). For the last part, note that the posterior weights sum to $1$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-one-step-ex
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The one-step conditional is the ratio of joint to marginal, $\xi(x_{t} \mid x_{<t}) := \xi(x_{1:t}) / \xi(x_{<t})$. Expanding the numerator and applying the chain rule $\nu(x_{1:t}) = \nu(x_{<t})\, \nu(x_{t} \mid x_{<t})$ to each term:
 
@@ -190,9 +190,9 @@ $$
 \sum_{x_t \in \mathbb{B}}\xi(x_{t} \mid x_{<t}) ~=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid x_{<t}) \underbrace{\sum_{x_t \in \mathbb{B}} \nu(x_t \mid x_{<t})}_{=\, 1}~=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid x_{<t}) ~=~ 1.
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.3 (Posterior update) [10].** Show that the posterior weight $w(\cdot \mid \cdot)$ updates *multiplicatively* as new symbols arrive. For every $x_{1:t}\in \mathbb{B}^{*}$ with $\xi(x_{1:t}) > 0$,
 
 $$
@@ -200,12 +200,12 @@ w(\nu \mid x_{1:t}) ~=~ w(\nu \mid x_{<t}) \cdot \frac{\nu(x_{t} \mid x_{<t})}{\
 $$
 
 That is: the new posterior equals the old posterior, scaled by the **likelihood ratio** of how well $\nu$ predicted the just-observed symbol relative to the mixture's own prediction.
-:::
+</callout>
 
 ^prob-posterior-update-ex
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By [[#^def-mixture|Theorem 1.2]],
 
@@ -221,9 +221,9 @@ $$
 
 Rearranging gives the claim.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.4 (Multi-step posterior linearity) [10].** [[#^prob-one-step-ex|Exercise 1.2]] showed that $\xi$'s one-step prediction $\xi(x_{t} \mid x_{<t})$ is the posterior-weighted average of the per-model one-step predictions. The same identity extends to predictions over a *whole future segment* $x_{t:m}$: for any $t \leq m$,
 
 $$
@@ -232,17 +232,17 @@ $$
 
 That is: the *same* posterior $w(\nu \mid x_{<t})$ governs $\xi$'s predictions for arbitrarily many steps into the future, not just the next one. Show this.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Write $\xi(x_{t:m}\mid x_{<t}) = \xi(x_{1:m}) / \xi(x_{<t})$, expand the numerator using the mixture definition, and apply the generalized chain rule ([[#^prob-chain-rule-gen-ex|Exercise 1.1]] with $p=1$, $q=t-1$, $r=m$) to factor each $\nu(x_{1:m}) = \nu(x_{<t})\,\nu(x_{t:m}\mid x_{<t})$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-multi-step-xi-ex
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By definition of the conditional and the mixture form $\xi(x_{1:m}) = \sum_{\nu} w_{\nu} \nu(x_{1:m})$ ([[#^def-mixture|Theorem 1.2]]),
 
@@ -256,7 +256,7 @@ $$
 \xi(x_{t:m}\mid x_{<t}) ~=~ \sum_{\nu} \underbrace{\frac{w_{\nu}\, \nu(x_{<t})}{\xi(x_{<t})}}_{=\, w(\nu \mid x_{<t})}\, \nu(x_{t:m}\mid x_{<t}) ~=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid x_{<t})\, \nu(x_{t:m}\mid x_{<t}).
 $$
 
-:::
+</callout>
 
 \## 2. KL divergence
 
@@ -264,7 +264,7 @@ The KL divergence between two joint distributions over a length-$n$ history spli
 
 We introduce two pieces of notation that will be used throughout the rest of the worksheet:
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 2.1 (Cumulative and per-step KL).** For environments / predictors $\nu, \rho$, horizon $n \geq 1$, and $1 \leq t \leq n$, the **cumulative joint KL** and the **expected per-step KL at step $t$** are
 
@@ -276,12 +276,12 @@ with the conventions $0 \ln \tfrac{0}{q}:= 0$ for $q \geq 0$ and $p \ln \tfrac{p
 
 We write $D_{\infty}(\nu \parallel \rho) := \lim_{t \to \infty}D_{t}(\nu \parallel \rho)$ and $D^{\mu}_{\infty} := D_{\infty}(\mu \parallel \xi)$.
 
-:::
+</callout>
 
 ^def-dn
 
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Theorem 2.2 (KL divergence is non-negative).** For any environments $\nu, \rho$ and any horizon $n \geq 1$ and step $1 \leq t \leq n$:
 
@@ -290,12 +290,12 @@ We write $D_{\infty}(\nu \parallel \rho) := \lim_{t \to \infty}D_{t}(\nu \parall
 
 Proof in [[#^proof-kl-non-negativity|Section B]].
 
-:::
+</callout>
 
 ^thm-kl-nonneg
 
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.1 (Telescoping KL) [10].** Show by induction on $n$ that for all environments $\nu, \rho$,
 
 $$
@@ -304,17 +304,17 @@ $$
 
 where on the right-hand side, the $t=1$ summand uses the conventions $\nu(x_{1} \mid x_{<1}) := \nu(x_{1})$, $\rho(x_{1} \mid x_{<1}) := \rho(x_{1})$.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 For the induction step, factor $\nu(x_{1:n}) = \nu(x_{<n})\,\nu(x_{n} \mid x_{<n})$ (and likewise for $\rho$) inside the log; the log splits additively into two pieces matching $D_{n-1}(\nu \parallel \rho)$ and $d_{n}(\nu \parallel \rho)$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-telescope-ex
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By induction on $n$.
 
@@ -332,24 +332,24 @@ $$
 \begin{aligned}&D_{n}(\nu \parallel \rho) \\ ~&=~ \sum_{x_{1:n} \in \mathbb{B}^n}\nu(x_{1:n}) \,\ln \frac{\nu(x_{1:n})}{\rho(x_{1:n})}\\ ~&=~ \sum_{x_{1:n}}\nu(x_{n} \mid x_{<n}) \nu(x_{<n}) \,\ln \frac{\nu(x_{n} \mid x_{<n})\,\nu(x_{<n})}{\rho(x_{n} \mid x_{<n})\,\rho(x_{<n})}\\ ~&=~ \sum_{x_{1:n}}\nu(x_{n} \mid x_{<n}) \nu(x_{<n}) \left[\ln \frac{\nu(x_{n} \mid x_{<n})}{\rho(x_{n} \mid x_{<n})}~+~ \ln \frac{\nu(x_{<n})}{\rho(x_{<n})}\right]. \\ ~&=~ \underbrace{\sum_{x_{<n}} \nu(x_{<n}) \sum_{x_n} \nu(x_n \mid x_{<n}) \ln \frac{\nu(x_{n} \mid x_{<n})}{\rho(x_{n} \mid x_{<n})} }_{d_n(\nu \parallel \rho)}~+~ \sum_{x_{1:n}}\nu(x_{n} \mid x_{<n}) \nu(x_{<n}) \ln \frac{\nu(x_{<n})}{\rho(x_{<n})}\\ ~&=~ d_{n}(\nu \parallel \rho) ~+~ \underbrace{\sum_{x_{<n}} \nu(x_{<n}) \ln \frac{\nu(x_{<n})}{\rho(x_{<n})}}_{D_{n-1}(\nu \parallel \rho)}\cancel{\sum_{x_n} \nu(x_n \mid x_{<n})}\\ ~&=~ d_{n}(\nu \parallel \rho) + D_{n-1}(\nu \parallel \rho) ~=~ d_{n}(\nu \parallel \rho) + \sum_{t=1}^{n-1}d_{t}(\nu \parallel \rho) = \sum_{t=1}^{n}d_{t}(\nu \parallel \rho)\end{aligned}
 $$
 
-:::
+</callout>
 
 \## 3. Mixture dominance ^mixture-dominance
 
 The mixture $\xi$ never assigns much less probability than any single environment weighted by its prior. This single inequality is the engine behind the cumulative bound of [[#^cumulative-prediction-error-bound|Section 4]] below: dividing through gives $\mu(x)/\xi(x) \leq 1/w_{\mu}$, which is then fed into Pinsker and the chain rule in the proof of the main cumulative bound.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (Mixture dominance) [05].** Show that for every $\nu \in \mathcal{M}$ and every $x \in \mathbb{B}^{*}$,
 
 $$
 \xi(x) ~\geq~ w_{\nu} \cdot \nu(x).
 $$
-:::
+</callout>
 
 ^prob-dominance-ex
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By [[#^def-mixture|Theorem 1.2]], $\xi(x) = \sum_{\nu' \in \mathcal{M}}w_{\nu'}\,\nu'(x)$. Every term in this sum is non-negative, so dropping all terms except the one with $\nu' = \nu$ can only decrease the sum:
 
@@ -357,9 +357,9 @@ $$
 \xi(x) ~=~ \sum_{\nu' \in \mathcal{M}}w_{\nu'}\, \nu'(x) ~\geq~ w_{\nu}\, \nu(x).
 $$
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Solomonoff specialization).** Under the Solomonoff prior, $w_{\nu} = 2^{-K(\nu)}$, so the bound becomes
 
@@ -369,13 +369,13 @@ $$
 
 This is what makes $\xi_{U}$ *universal*: a single predictor dominates the entire computable model class up to a factor that depends only on the model's description length.
 
-:::
+</callout>
 
 \## 4. Cumulative prediction error bound (main result) ^cumulative-prediction-error-bound
 
 The next ingredient relates squared prediction error to KL divergence ([[#^bib-cover-06|Cover & Thomas 2006]], Lemma 11.6.1). We require the following inequality:
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Theorem 4.1 (Pinsker's inequality).** Let $P$ and $Q$ be probability distributions over $\mathbb{B}= \{\texttt{0}, \texttt{1}\}$, i.e., $q_{0}, q_{1} \geq 0$ with $q_{0} + q_{1} = 1$. Write $p_{x} = P(x)$ and $q_{x} = Q(x)$. Then
 
@@ -383,13 +383,13 @@ $$
 \sum_{x \in \mathbb{B}}\big( q_{x} - p_{x} \big)^{2} \;\leq\; \sum_{x \in \mathbb{B}}p_{x} \ln \frac{p_{x}}{q_{x}}. \qquad (\star)
 $$
 
-:::
+</callout>
 
 ^thm-pinsker
 
 The proof of this inequality is mostly tedious algebra but is included in [[#^proof-pinskers-inequality|Section A]].
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 4.2 (Cumulative expected and per step squared prediction error).** For environments / predictors $\nu, \rho$ and horizon $n \geq 1$, the **cumulative expected squared error** and the **per-step squared error at step $t$** are
 
@@ -399,29 +399,29 @@ $$
 
 Write $S_{\infty}(\nu \parallel \rho) := \lim_{n \to \infty}S_{n}(\nu \parallel \rho)$ and $S_{\infty}^{\mu} := S_{\infty}(\mu \parallel \xi)$.
 
-:::
+</callout>
 
 ^def-s-infty
 
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.1 (Cumulative prediction bound) [15].** Show that
 
 $$
 S_{\infty}^{\mu}\leq - \ln w_{\mu}.
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 You need [[#^thm-pinsker|Theorem 4.1]], [[#^prob-telescope-ex|Exercise 2.1]] and [[#^prob-dominance-ex|Exercise 3.1]].
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-bound-ex
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The proof is a three-step chain:
 
@@ -441,20 +441,20 @@ Multiplying by $\mu(x_{<t}) \geq 0$ and summing over $x_{<t}$ gives $s_{t}(\mu \
 
 *Step (3): Total mass.* Pull the constant out and use $\sum_{x_{1:n}}\mu(x_{1:n}) = 1$ ($\mu$ is an environment).
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.2 (Explicit complexity bound) [05].** Specialize [[#^cumulative-prediction-error-bound|Section 4]] to the **Solomonoff prior** $w_{\nu} = 2^{-K(\nu)}$ (where $K(\nu)$ is the length of the shortest program computing $\nu$) to show
 
 $$
 S_{\infty}^{\mu}\leq K(\mu) \ln 2.
 $$
-:::
+</callout>
 
 ^prob-bound-explicit-ex
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By [[#^cumulative-prediction-error-bound|Section 4]], for *any* prior, $S_{\infty}^{\mu}\leq -\ln w_{\mu}$. The Solomonoff prior assigns $\mu$ the weight $w_{\mu} = 2^{-K(\mu)}$, so
 
@@ -462,9 +462,9 @@ $$
 S_{\infty}^{\mu}~\leq~ -\ln w_{\mu} ~=~ -\ln 2^{-K(\mu)}~=~ K(\mu) \ln 2.
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.3 (Per-step error) [05].** Hence prove that the per-step expected prediction error
 
 $$
@@ -472,16 +472,16 @@ s_{t} := \sum_{x_{<t} \in \mathbb{B}^{t-1}}\mu(x_{<t}) \sum_{x_t \in \mathbb{B}}
 $$
 
 converges to zero as $t \to \infty$.
-:::
+</callout>
 
 ^prob-per-step-error
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Follows immediately as $\sum_{t=1}^{\infty} s_{t} \leq -\ln w_{\mu} < \infty$ implies $s_{t} \to 0$.
 
-:::
+</callout>
 
 \## 5. Bounded number of prediction mistakes
 
@@ -495,24 +495,24 @@ $$
 
 We say the mixture makes a **mistake** at time $t$ if $\hat{x}_{t} \neq x_{t}^{*}$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.1 (Bounded prediction mistakes) [15].** Show that the number of mistakes made by the threshold predictor on the $\mu$-trajectory is at most
 
 $$
 \#\{\, t \geq 1 \;:\; \hat{x}_{t} \neq x_{t}^{*} \,\} ~\leq~ -2 \ln w_{\mu}.
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 At a mistake step, $\xi(x_{t}^{*} \mid x_{<t}) \leq \tfrac12$ (why?). The per-step squared error along the deterministic $\mu$-trajectory simplifies dramatically; bound it from below, then sum.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-mistakes-ex
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **Step 1: per-step squared error along the $\mu$-trajectory.** Because $\mu$ is deterministic, the outer sum over $x_{<t}$ in $d_{t}$ collapses onto the unique trajectory $x_{<t}^{*} := x_{1}^{*} \cdots x_{t-1}^{*}$, with weight $\mu(x_{<t}^{*}) = 1$. Write $\xi_{t} := \xi(x_{t}^{*} \mid x_{<t}^{*}) \in [0,1]$ for the mass the mixture places on the *correct* bit. Since $\mu$ assigns mass $1$ to $x_{t}^{*}$ and $0$ to the other bit,
 
@@ -534,9 +534,9 @@ $$
 
 where the last step is [[#^cumulative-prediction-error-bound|Section 4]]. Rearranging, $N \leq -2 \ln w_{\mu}$.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Solomonoff specialization).** Under the Solomonoff prior $w_{\mu} = 2^{-K(\mu)}$, so $-\ln w_{\mu} = K(\mu)\ln 2$ and the bound becomes
 
@@ -546,13 +546,13 @@ $$
 
 With $\ln 2 \approx 0.693$ the constant is just under $1.4$, so if the true environment $\mu$ is computable, and can be described by a program at most $k$ bits long, then the predictor $\xi$ will make at worst $\approx 1.4 k$ mistakes over predicting the entire sequence $x^{*}_{1:\infty}$. Note that the bound is purely existence-style: it does not say *when* the mistakes happen. They could all occur at the start, or be arbitrarily far into the future.
 
-:::
+</callout>
 
 \## 6. Pareto optimality under KL loss ^pareto-optimality-kl-loss
 
 The final two sections establish that the Bayesian mixture $\xi$ is *uniquely Pareto-optimal* under both KL and squared prediction loss: no other predictor can do at least as well as $\xi$ on every environment $\nu \in \mathcal{M}$ without coinciding with $\xi$ entirely.
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 6.1 (Pareto domination).** For some measure of **loss** $\mathcal{F}(\nu, \rho)$ that takes an environment $\nu$ and a predictor $\rho$, a predictor $\rho$ **weakly Pareto-dominates** $\xi$ with respect to loss $\mathcal{F}$ and class $\mathcal{M}$ if
 
@@ -564,29 +564,29 @@ $\xi$ is **Pareto-optimal** (w.r.t. $\mathcal{F}$) if the only predictor that we
 
 We specialize $\mathcal{F}$ to $D_{n}(\nu \parallel \rho)$ in [[#^pareto-optimality-kl-loss|Section 6]] and to $S_{n}(\nu \parallel \rho)$ in [[#^pareto-optimality-squared-loss|Section 8]].
 
-:::
+</callout>
 
 ^def-pareto
 
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.1 (KL Pythagorean identity) [10].** For *any* predictor $\rho$ with $\rho(x_{1:n}) > 0$ on every $x_{1:n}\in \mathbb{B}^{n}$, show that
 
 $$
 D_{n}(\xi \parallel \rho) ~+~ \sum_{\nu \in \mathcal{M}}w_{\nu} \, D_{n}(\nu \parallel \xi) ~=~ \sum_{\nu \in \mathcal{M}}w_{\nu} \, D_{n}(\nu \parallel \rho).
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Take the difference between the two summation terms.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-kl-pythag
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Take the difference $\sum_{\nu} w_{\nu} D_{n}(\nu \parallel \rho) - \sum_{\nu} w_{\nu} D_{n}(\nu \parallel \xi)$. Inside each $D_{n}$ the $\nu(x_{1:n}) \ln \nu(x_{1:n})$ pieces cancel, leaving
 
@@ -602,9 +602,9 @@ $$
 
 Rearranging gives the claimed identity.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.2 (KL Pareto-optimality) [05].** Show that $\xi$ is Pareto-optimal under $D_{n}(\nu \parallel \rho)$ in the sense of [[#^def-pareto|Theorem 6.1]]: if $\rho$ is any predictor with
 
 $$
@@ -613,17 +613,17 @@ $$
 
 then $\rho = \xi$.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Multiply the assumed inequality by $w_{\nu} \geq 0$ and sum over $\nu \in \mathcal{M}$; then apply the KL Pythagorean identity to recognize the extra non-negative term, which must vanish.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-kl-pareto
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Multiply the assumed inequality by $w_{\nu} \geq 0$ and sum over $\nu \in \mathcal{M}$:
 
@@ -644,31 +644,31 @@ $$
 
 so [[#^eq-kl-weighted-dom|Equation 3]] forces $D_{n}(\xi \parallel \rho) \leq 0$. KL is non-negative, hence $D_{n}(\xi \parallel \rho) = 0$, which forces $\rho(x_{1:n}) = \xi(x_{1:n})$ for every $x_{1:n}\in \mathbb{B}^{n}$. By chain rule, the conditionals agree at every history $x_{<t}$ with $\xi(x_{<t}) > 0$.
 
-:::
+</callout>
 
 \## 7. Misspecified models: when $\mu \notin \mathcal{M}$ ^misspecified-models
 
 The cumulative bound [[#^cumulative-prediction-error-bound|Section 4]] assumed the true environment $\mu$ lives in the model class $\mathcal{M}$. What happens when it does not? We now show the bound *degrades gracefully*: it splits cleanly into a complexity term ("cost of not knowing which model is best"), exactly as before, plus a linear-in-time approximation term ("cost of no model being right"). See ([[#^bib-hutter-04uaibook|Hutter 2005]], §3.2.8) for the original treatment.
 
 Throughout this section, we no longer assume $\mu \in \mathcal{M}$. We will state the bound in terms of an arbitrary $\hat\mu \in \mathcal{M}$, so taking the infimum over $\hat\mu$ on the right-hand side gives the tightest version by using the "closest" approximation of $\hat{\mu}\in \mathcal{M}$ to $\mu$.
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.1 (Misspecified KL bound) [10].** Show that for all $\hat\mu \in \mathcal{M}$,
 
 $$
 D_{n}(\mu \parallel \xi) ~\leq~ -\ln w_{\hat\mu}~+~ D_{n}(\mu \parallel \hat\mu).
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use [[#^prob-dominance-ex|Exercise 3.1]].
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-misspec-ex
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Mixture dominance applied to $\hat\mu \in \mathcal{M}$ ([[#^mixture-dominance|Section 3]]) gives $\xi(x_{1:n}) \geq w_{\hat\mu}\, \hat\mu(x_{1:n})$ for every $x_{1:n}$. Hence $\mu(x_{1:n}) / \xi(x_{1:n}) \leq \mu(x_{1:n}) / (w_{\hat\mu}\, \hat\mu(x_{1:n}))$, and taking logs,
 
@@ -678,9 +678,9 @@ $$
 
 Now take the $\mu$-expectation. The LHS becomes $D_{n}(\mu \parallel \xi)$; the second RHS term becomes $D_{n}(\mu \parallel \hat\mu)$; the constant $-\ln w_{\hat\mu}$ survives because $\mu(X_{1:n})$ has total mass $1$.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Reading the two terms).** The right-hand side splits into two qualitatively different terms:
 
@@ -689,7 +689,7 @@ Now take the $\mu$-expectation. The LHS becomes $D_{n}(\mu \parallel \xi)$; the 
 
 Combining with Pinsker ([[#^thm-pinsker|Theorem 4.1]]) gives the corresponding bound on $S^{\mu}_{\infty}$, which is infinite in general but inherits the rate of $\hat\mu$.
 
-:::
+</callout>
 
 Details on how to define the best choice of $\hat{\mu}$ are in [[#^best-choice-model|Section D]].
 
@@ -697,24 +697,24 @@ Details on how to define the best choice of $\hat{\mu}$ are in [[#^best-choice-m
 
 The squared specialization $\mathcal{F}(\nu, \rho) = S_{n}(\nu \parallel \rho)$ ([[#^def-s-infty|Theorem 4.2]]) lives one level down from KL: at the conditional distributions $\nu(\cdot \mid x_{<t})$. The natural Pythagorean decomposition at a fixed history uses *posterior* weights $w(\nu \mid x_{<t})$: those are the weights that make $\xi(x_{t} \mid x_{<t})$ the mean of the $\nu(x_{t} \mid x_{<t})$'s (via the posterior-predictive form, [[#^def-mixture|Theorem 1.2]]). The Pareto-optimality aggregation, however, uses prior weights $w_{\nu}$. Bridging the two takes one extra Bayes-rule step.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 8.1 (Squared Pythagorean identity) [10].** Fix any $t \in \{1, \dots, n\}$ and any history $x_{<t}\in \mathbb{B}^{t-1}$: *the history is arbitrary, not sampled from any environment*. For any $x_{t} \in \mathbb{B}$ and any predictor $\rho$, show
 
 $$
 \begin{aligned}&\bigl(\xi(x_{t} \mid x_{<t}) - \rho(x_{t} \mid x_{<t})\bigr)^{2}~+~ \sum_{\nu \in \mathcal{M}}w(\nu \mid x_{<t})\,\bigl(\nu(x_{t} \mid x_{<t}) - \xi(x_{t} \mid x_{<t})\bigr)^{2}\\&=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid x_{<t})\,\bigl(\nu(x_{t} \mid x_{<t}) - \rho(x_{t} \mid x_{<t})\bigr)^{2}.\end{aligned}
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Add and subtract $\xi(x_{t} \mid x_{<t})$ inside the squared term, then expand. Use $\sum_{\nu} w(\nu \mid x_{<t}) = 1$ and the posterior-predictive form of $\xi$ ([[#^def-mixture|Theorem 1.2]]), $\sum_{\nu} w(\nu \mid x_{<t})\,\nu(x_{t} \mid x_{<t}) = \xi(x_{t} \mid x_{<t})$, to kill the cross-term. The weighting must be *posterior* weights $w(\nu \mid x_{<t})$ (not prior weights $w_{\nu}$), because $\xi(x_{t} \mid x_{<t})$ is the posterior-weighted mean of the $\nu(x_{t} \mid x_{<t})$'s, not the prior one.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-sq-pythag
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Throughout, the history $x_{<t}$ and symbol $x_{t}$ are fixed but arbitrary. Abbreviate $\nu := \nu(x_{t} \mid x_{<t})$, $\xi := \xi(x_{t} \mid x_{<t})$, $\rho := \rho(x_{t} \mid x_{<t})$, and $\tilde w_{\nu} := w(\nu \mid x_{<t})$ for the duration of the calculation.
 
@@ -742,9 +742,9 @@ $$
 (\xi - \rho)^{2} \;+\; \sum_{\nu} \tilde w_{\nu} (\nu - \xi)^{2} ~=~ \sum_{\nu} \tilde w_{\nu} (\nu - \rho)^{2}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 8.2 (Squared Pareto-optimality) [05].** Show that $\xi$ is Pareto-optimal under $S_{n}(\nu \parallel \rho)$ in the sense of [[#^def-pareto|Theorem 6.1]]: if $\rho$ is any predictor with
 
 $$
@@ -753,17 +753,17 @@ $$
 
 then $\rho(x_{t} \mid x_{<t}) = \xi(x_{t} \mid x_{<t})$ at every history $x_{<t}\in \mathbb{B}^{t-1}$ *with $\xi(x_{<t}) > 0$* (equivalently, $\xi$-almost surely) and every $x_{t} \in \mathbb{B}$. Histories that the mixture never reaches ($\xi(x_{<t}) = 0$, i.e., reached by no $\nu \in \mathcal{M}$ either) are invisible to the loss and are not pinned down.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Multiply the assumed inequality by $w_{\nu} \geq 0$ and sum over $\nu$; then for each fixed history $x_{<t}$, multiply the per-history Pythagorean identity from above by $\xi(x_{<t})$ and use the Bayes identity $w(\nu \mid x_{<t})\,\xi(x_{<t}) = w_{\nu} \,\nu(x_{<t})$ to bridge from posterior weights (inside the identity) to prior weights (in the aggregated Pareto inequality).
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-sq-pareto
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Multiply the assumed inequality by $w_{\nu} \geq 0$ and sum over $\nu \in \mathcal{M}$:
 
@@ -808,13 +808,13 @@ $$
 
 Since $\|\xi - \rho\|_{\xi}^{2}$ is a sum of non-negative terms and is itself $\leq 0$, every term vanishes: $\xi(x_{<t})\bigl(\xi(x_{t} \mid x_{<t}) - \rho(x_{t} \mid x_{<t})\bigr)^{2} = 0$ at every $(t, x_{<t}, x_{t})$. So $\rho(x_{t} \mid x_{<t}) = \xi(x_{t} \mid x_{<t})$ at every history $x_{<t}$ with $\xi(x_{<t}) > 0$.
 
-:::
+</callout>
 
 \## A. Proof of Pinsker's inequality ^proof-pinskers-inequality
 
 We first prove the following Lemma:
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Lemma A.1 (Pinsker's binary inequality).** For $0 \leq p \leq 1$ and $0 < q < 1$ we have
 
@@ -822,7 +822,7 @@ $$
 2(p-q)^{2} ~\leq~ p \ln \frac{p}{q}+ (1-p) \ln \frac{1-p}{1-q}.
 $$
 
-:::
+</callout>
 
 ^lem-pinsker-binary
 
@@ -859,7 +859,7 @@ $$
 \int_{q}^{p} \frac{p-x}{x(1-x)}\, dx = \int_{p}^{q} \frac{x-p}{x(1-x)}\, dx \geq 4 \int_{p}^{q} (x-p)\, dx = 4 \int_{q}^{p} (p-x)\, dx = 2(p-q)^{2}
 $$
 
-:::callout {title="Proof of Theorem 4.1" tone="green" collapse="closed"}
+<callout title="Proof of Theorem 4.1" tone="green" collapse="closed">
 
 We now reduce [[#^thm-pinsker|Theorem 4.1]] to the binary inequality [[#^lem-pinsker-binary|Theorem A.1]]. Recall $p_{0} + p_{1} = 1$ and $q_{0} + q_{1} = 1$. We handle the boundary case $q_{x} = 0$ first, then reduce the interior case directly to [[#^lem-pinsker-binary|Theorem A.1]].
 
@@ -877,7 +877,7 @@ $$
 
 So $(\star)$ is exactly $2(p_{0} - q_{0})^{2} \leq p_{0} \ln \tfrac{p_0}{q_0}+ (1 - p_{0}) \ln \tfrac{1 - p_0}{1 - q_0}$, which is [[#^lem-pinsker-binary|Theorem A.1]] with $p = p_{0}$ and $q = q_{0}$ (here $0 < q_{0} < 1$, since $q_{0}, q_{1} > 0$).
 
-:::
+</callout>
 
 \## B. Proof of KL non-negativity ^proof-kl-non-negativity
 
@@ -889,7 +889,7 @@ $$
 
 (Let $f(x) := (x - 1) - \ln x$; then $f'(x) = 1 - 1/x$, vanishing only at $x = 1$, with $f''(x) = 1/x^{2} > 0$, so $f$ is strictly convex and attains its unique minimum $f(1) = 0$ at $x = 1$.)
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Lemma B.1 (Gibbs' inequality).** Let $P, Q$ be probability distributions over a finite set $\mathcal{X}$, with the conventions $0 \ln \tfrac{0}{q}:= 0$ and $p \ln \tfrac{p}{0}:= \infty$. Then
 
@@ -899,12 +899,12 @@ $$
 
 with equality iff $P(x) = Q(x)$ for every $x$ with $P(x) > 0$.
 
-:::
+</callout>
 
 ^lem-gibbs
 
 
-:::callout {title="Proof" tone="green" collapse="closed"}
+<callout title="Proof" tone="green" collapse="closed">
 
 If $Q(x) = 0$ for some $x$ with $P(x) > 0$, the LHS is $+\infty$ and the inequality is strict. Otherwise restrict the sum to $\{x : P(x) > 0\}$ (terms with $P(x) = 0$ contribute $0$ by convention), where every ratio $Q(x)/P(x)$ is in $(0, \infty)$. Apply $\ln y \leq y - 1$ to $y = Q(x)/P(x)$:
 
@@ -914,9 +914,9 @@ $$
 
 where the last step uses $\sum_{x} Q(x) \leq 1 = \sum_{x} P(x)$ (the sum over $\{x : P(x) > 0\}$ may miss some $Q$-mass). Negating gives the claim. Equality in $\ln y \leq y - 1$ requires $y = 1$ for every $x$ with $P(x) > 0$, i.e. $Q(x) = P(x)$ there; equality in $\sum Q \leq \sum P$ then forces $Q$ to have no mass outside $\mathrm{supp}\,P$. Both together give $P = Q$ on all of $\mathcal{X}$.
 
-:::
+</callout>
 
-:::callout {title="Proof of Theorem 2.2" tone="green" collapse="closed"}
+<callout title="Proof of Theorem 2.2" tone="green" collapse="closed">
 
 *Part (a).* Apply [[#^lem-gibbs|Theorem B.1]] with $\mathcal{X}= \mathbb{B}^{n}$, $P(x_{1:n}) = \nu(x_{1:n})$, $Q(x_{1:n}) = \rho(x_{1:n})$. Both are probability distributions on $\mathbb{B}^{n}$ since $\nu$ and $\rho$ are environments. The lemma gives $D_{n}(\nu \parallel \rho) \geq 0$ with the stated equality condition.
 
@@ -928,7 +928,7 @@ $$
 
 with equality iff $\nu(\cdot \mid x_{<t}) = \rho(\cdot \mid x_{<t})$. Multiply by $\nu(x_{<t}) \geq 0$ and sum over $x_{<t}$: this gives $d_{t}(\nu \parallel \rho) \geq 0$, as a sum of non-negative terms. Equality forces every $x_{<t}$ with $\nu(x_{<t}) > 0$ to contribute a vanishing inner sum, which is exactly the stated condition.
 
-:::
+</callout>
 
 \## C. Model Class $\mathcal{M}$
 

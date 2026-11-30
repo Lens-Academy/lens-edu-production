@@ -45,7 +45,7 @@ feedback-instructions:: Say whether the primary was defended or merely asserted.
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "3.1.1 Evasion Scenario Taxonomy." *Verification*, XLab, University of Chicago, 2026. [github.com](https://github.com/XLabTracks/tracks/blob/cbd2f3ee9892b2891c5ccf4a22d51e4569650fc3/src/content/lessons/verification/covert-taxonomy.mdx)
 *The source lesson this page restores. XLab removed it from its course in August 2026, so the link goes to its last version in XLab's GitHub repository.*
-:::
+</callout>

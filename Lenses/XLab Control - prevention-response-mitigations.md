@@ -11,7 +11,7 @@ tags: []
 content::
 *This article was made with portions of [An overview of control measures](https://blog.redwoodresearch.org/p/an-overview-of-control-measures) from Ryan Greenblatt (Redwood Research) and the [GDM AI Control Roadmap](https://arxiv.org/abs/2607.13087) from Mary Phuong et al. at Google DeepMind.*
 
-:::callout {title="Key terms used on this page" tone="neutral" collapse="closed"}
+<callout title="Key terms used on this page" tone="neutral" collapse="closed">
 **Untrusted model.** A model powerful enough that scheming cannot be ruled out while having little evidence of aligned behavior.
 
 **Trusted model.** A weaker model trusted not to scheme that's used to monitor, edit, or stand in for the untrusted model's outputs.
@@ -25,7 +25,7 @@ content::
 **Exfiltration.** An AI getting a copy of its own weights out of the developer's control so it can run and act without the lab's safety measures. Also called self-exfiltration or weight exfiltration.
 
 **Rogue deployment.** A deployment of an AI in which the intended safety measures are absent, like after the model escalates its own permissions inside the lab, or when it runs on exfiltrated weights outside the lab.
-:::
+</callout>
 
 We roughly categorize measures to limit harm as either prevention or response. By prevention, we mean measures that limit the space of possible attack paths, such as restricting the agents' capabilities, affordances, or access; agent sandboxing, adding layers of separation between AI agents and critical systems; or security hardening of critical systems. By response we mean measures that follow up on detection to intervene on an ongoing or past attack, e.g. reverting harmful actions, resampling / blocking harmful actions before they are executed, or shutting down a rogue AI. We group prevention and response because they both contribute to the ultimate desideratum of attacks not materializing successfully.
 
@@ -129,7 +129,7 @@ feedback-instructions:: One turn, at most six sentences. Say which of the parts 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan. "An overview of control measures." *Redwood Research blog*, 6 Apr. 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/an-overview-of-control-measures)
 *One of the two sources this lesson is assembled from: Redwood's catalogue of measures a lab could deploy to keep an untrusted model under control.*
 
@@ -159,4 +159,4 @@ Stastny, Julian. "Misalignment and Strategic Underperformance: An Analysis of Sa
 
 XLab. "Prevention and Response Mitigations." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/areas-of-control-work/prevention-response-mitigations)
 *The source lesson this page adapts.*
-:::
+</callout>

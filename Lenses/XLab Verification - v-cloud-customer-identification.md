@@ -66,9 +66,9 @@ to:: Given the relatively small numbers of entities seeking to access significan
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Egan and Heim (2023), *Oversight for Frontier AI through a Know-Your-Customer Scheme for Compute Providers*, is cited inline above with its arXiv link.
 
 XLab. "2.2.2 Customer Identification and Ongoing Monitoring." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/cloud-customer-identification)
 *The source lesson this page adapts.*
-:::
+</callout>

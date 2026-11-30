@@ -2,7 +2,7 @@
 id: '83491b96-6c8a-4109-a14e-1b66b73eb028'
 title: "Option B: Compare Plan A and Plan S"
 tldr: "Compare the two plans' verification targets, evidence, monitoring burdens, and political cooperation, then defend a recommendation."
-summary_for_tutor: "One optional essay route. Complete B1–B4 as preparatory responses, then B5 as the final essay in this same lens. Final essay is intended for peer review. Respond to reasoning, not agreement with the source."
+summary_for_tutor: "One optional essay route. Complete B1–B4 as preparatory responses, then B5 as the final essay in this same lens. Respond to reasoning, not agreement with the source."
 reading_minutes: 15
 tutor_minutes: 62
 tags: [wip]
@@ -13,7 +13,7 @@ add_to_ai_context:
 ---
 #### Text
 content::
-**Choose Option A or Option B.** If you choose this option, complete all five parts below.
+**Optional, as is Option A.** If you choose this option, complete all five parts below.
 The first four responses develop the arguments for your final essay, so keep them in view as you write.
 
 #### Text
@@ -137,7 +137,9 @@ feedback-instructions:: The learner is finishing optional essay B with the final
 
 #### Text
 content::
-Keep your final essay for peer review, as specified in [XLab's assignment](https://aisafetytracks.com/tracks/verification/why-verification/building-intuitions).
-The four shorter responses prepare your argument; the final essay is the output to share.
-
 Continue to [[../Lenses/XLab Verification - v-intuitions-success|optional exercises and further reading]].
+
+<callout title="Works cited" tone="neutral" collapse="closed">
+XLab. "0.2 Building Verification Intuitions." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/building-intuitions)
+*The source lesson this page adapts, including essay B's five parts.*
+</callout>

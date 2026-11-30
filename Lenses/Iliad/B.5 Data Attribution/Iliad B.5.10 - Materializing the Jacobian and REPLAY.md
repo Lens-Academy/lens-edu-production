@@ -74,11 +74,11 @@ $$
 
 where the product is ordered with $$\ell' = L$$ on the left. With a single segment ($$L=1$$), the formula reduces to $$\nabla_{w}\phi^{\top}\,\bar{r}_{i,1}$$, which is the classical IF with $$H^{-1}$$ replaced by the filter $$F_{r}$$.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Unrolling provides a principled damping).** The crossover $$\sigma_{*} = 1/(\bar\eta K)$$ in the filter $$F_{r}$$ plays exactly the role of the damping parameter $$\lambda$$ in the PBRF formula $$(H + \lambda I)^{-1}$$ from Section 2.2, but it is not a free parameter. It is the reciprocal of $$\bar\eta K$$, the total *training effort* (learning rate $$\times$$ number of steps) in the segment. Directions that the optimizer has not had time to converge along are automatically down-weighted, because the Jacobian products have not had enough steps to amplify them. The practical consequence: the damping $$\lambda$$ that influence-function methods require careful tuning of has a natural value determined by the training process, and unrolling recovers it without any tuning.
 
-:::
+</callout>
 
 \#### 4.2.2 Implicit JVPs and the REPLAY algorithm
 

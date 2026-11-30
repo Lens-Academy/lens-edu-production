@@ -13,13 +13,13 @@ This part reads the appendices of Greenblatt and Shlegeris's "Catching AIs red-h
 
 #### Article
 source:: [[../articles/greenblatt-catching-ais-red-handed]]
-from:: :::callout {title="Appendix: Framing in terms of E[utility | scheming]"
+from:: <callout title="Appendix: Framing in terms of E[utility | scheming]">
 
 #### Text
 content::
-:::callout {title="Note" tone="amber"}
+<callout title="Note" tone="amber">
 The original control framing treats catching a scheming AI red-handed as a win condition. Once you've caught it, you either shut it down or apply few-shot catastrophe prevention and either way the AI's odds of eventual success drop a lot. However, many have argued that even a clean red-handed catch, such as a situation where a model backdoors security-critical code and separately exploits the backdoor on a given input and we spot that, still might not result in the desired actions from important AI stakeholders. Rival AI labs, the US president, and even other people inside your lab could attribute this to role-play, a one-off anomaly, sabotage by rivals, or shoddy alignment work on your part. This raises the question of whether catching is an appropriate win condition if it doesn't have a high likelihood of decreasing the global level of AI risk. To put it concisely, there are other factors which decrease the efficacy of good control work that are outside of the control evaluations themselves.
-:::
+</callout>
 
 Respond to the following discussion questions and take some time to write out your answers. A good place to look for assistance is the Redwood Research blog, although after this section's readings you should be able to begin an answer by yourself.
 
@@ -48,7 +48,7 @@ feedback-instructions:: One turn, at most six sentences: take the rubric's crite
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, and Buck Shlegeris. "Catching AIs red-handed." *Redwood Research blog*, 7 May 2024. [redwoodresearch.substack.com](https://redwoodresearch.substack.com/p/catching-ais-red-handed)
 *The reading this lesson is built around: the argument that a single caught escape attempt changes a lab's position, and eight strategies for using it.*
 
@@ -60,4 +60,4 @@ Shlegeris, Buck. "Behavioral red-teaming is unlikely to produce clear, strong ev
 
 XLab. "Catching AIs red-handed." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/catching-ais-red-handed)
 *The source lesson this page adapts.*
-:::
+</callout>

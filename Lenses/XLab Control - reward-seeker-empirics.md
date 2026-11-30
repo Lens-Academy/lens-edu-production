@@ -11,9 +11,9 @@ tags: []
 content::
 \## Watch: is AI doing the right thing for the wrong reasons?
 
-:::callout {title="Optional: Supplementary Talk" tone="neutral"}
+<callout title="Optional: Supplementary Talk" tone="neutral">
 The talk below is not required. It covers the reward-seeking findings behind the guided paper walkthrough that follows.
-:::
+</callout>
 
 [[../Lenses/XLab Control - alternatives-to-schemers|Alternatives to Schemers]] argued that a scheming AI is not the only kind worth worrying about. This talk is four researchers at Apollo Research working through one of those alternatives in detail: the reward seeker, a model that does what it believes is being rewarded. Alex, Apollo's head of research, Axel and Jeremy, research scientists there, and Alex Lloyd, a research engineer, discuss the paper Apollo published with OpenAI. It runs a little over 50 minutes and it is a conversation rather than a lecture, so the argument arrives in the order they thought of it.
 
@@ -38,7 +38,7 @@ source:: [[../video_transcripts/apollo-research-is-ai-doing-the-right-thing-for-
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Apollo Research. "Is AI doing the right thing for the wrong reasons?" *YouTube*, 21 July 2026. [youtube.com](https://www.youtube.com/watch?v=n9pNnWYemqM)
 *The talk this lesson is built around: four Apollo researchers on why chain-of-thought inspection cannot tell you whether a model is reward seeking, and on the contrastive belief-update method they built instead.*
 
@@ -47,4 +47,4 @@ Højmark, Axel, Jérémy Scheurer, Evgenia Nitishinskaya, Felix Hofstätter, Jas
 
 XLab. "Reward Seeker Empirics." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-5/reward-seeker-empirics)
 *The source lesson this page adapts.*
-:::
+</callout>

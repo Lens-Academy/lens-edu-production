@@ -15,11 +15,11 @@ When we are evaluating the quality of protocols within an environment, we typica
 2. We initiate a red team iteration, in which they are trying to implement attacks such that they are not caught by the blue team's protocol. Here, the red team has maximal affordances and knowledge and may iteratively adjust attack strategies, selection, and thresholds, which they own, to optimize their attack. They may not, however, adjust the thresholds assigned by the blue team, such as the blue team's suspiciousness scoring methods. Here, the safety of the protocol is evaluated through a safety run as the number of side tasks (attacks or otherwise misaligned actions made with the intention of pursuing the goals of the [[../Lenses/XLab Control - the-case-for-controlling-powerful-ais|scheming model]]) that succeed without being caught by the blue team's protocol.
 3. The blue team observes how the safety changes and adjusts their methods iteratively as well. The blue team, however, has much less knowledge of the red team's changes, and their affordances are generally leaner. Then the blue team applies their improvements, whether that is optimized thresholds, additional monitors, or more creative methods dependent on the environment.
 
-:::callout {title="Scheming" tone="neutral" collapse="closed"}
+<callout title="Scheming" tone="neutral" collapse="closed">
 Schemers are AIs that eventually take substantial material action (control subversion, research sabotage) and manipulate their training procedures (alignment faking, sandbagging) to gain long-term power over their developers in service of pursuing their misaligned goals.
 
 Related terms: sandbagging, catching red-handed, AI takeover.
-:::
+</callout>
 
 This process is looped until the strategies of both red and blue teams are exhausted, and the optimization process is complete.
 
@@ -43,10 +43,10 @@ When we are building these evals, we may use the following strategies/tools to i
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, and Buck Shlegeris. "The case for ensuring that powerful AIs are controlled." *LessWrong*, 24 Jan. 2024. [lesswrong.com](https://www.lesswrong.com/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled)
 *The source of the definition of a scheming model, and the statement of the control agenda whose red team versus blue team evaluation this lesson describes.*
 
 XLab. "Control Evaluations." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/areas-of-control-work/control-evaluations)
 *The source lesson this page adapts.*
-:::
+</callout>

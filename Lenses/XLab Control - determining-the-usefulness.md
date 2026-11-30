@@ -31,7 +31,7 @@ Ask safety researchers whether control is a good investment and you will hear ev
 
 By the end of this unit you will be able to answer three questions about any regime: whether you should invest in control, how much, and when. Furthermore, the same ways used to determine these answers can help make decisions about implementing any safety technique.
 
-:::callout {title="Terms used on this page" tone="neutral" collapse="closed"}
+<callout title="Terms used on this page" tone="neutral" collapse="closed">
 **schemer**: Schemers are AIs that eventually take substantial material action (control subversion, research sabotage) and manipulate their training procedures (alignment faking, sandbagging) to gain long-term power over their developers in service of pursuing their misaligned goals. (Definition from [[../Lenses/XLab Control - the-case-for-controlling-powerful-ais|The case for ensuring that powerful AIs are controlled]].)
 
 **untrusted model**: A model powerful enough that scheming cannot be ruled out while having little evidence of aligned behavior.
@@ -43,7 +43,7 @@ By the end of this unit you will be able to answer three questions about any reg
 **safety budget**: The extent to which a developer is willing to sacrifice usefulness for safety. On the cheap end this means implementing safety measures; on the expensive end, refraining from training or deploying models at all. (Definition from [[../Lenses/XLab Control - safety-usefulness-tradeoff-model|Efficient tradeoffs and the safety-usefulness tradeoff model]].)
 
 **political will**: The willingness of a developer (or government, or public) to give up usefulness, speed, or competitive position for safety. (Definition from [[../Lenses/XLab Control - safety-usefulness-tradeoff-model|Efficient tradeoffs and the safety-usefulness tradeoff model]].)
-:::
+</callout>
 
 #### Text
 content::
@@ -290,7 +290,7 @@ Reply in at most six sentences. Name which of the four criteria the response met
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan. "A breakdown of AI capability levels focused on AI R&D labor acceleration." *LessWrong*, 22 Dec. 2024. [lesswrong.com](https://www.lesswrong.com/posts/LjgcRbptarrRfJWtR/a-breakdown-of-ai-capability-levels-focused-on-ai-r-and-d)
 *The capability-stage ladder the lesson uses to index regimes, from marginally speeding up human researchers to running research autonomously.*
 
@@ -314,4 +314,4 @@ Kokotajlo, Daniel, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean. 
 
 XLab. "Determining the usefulness." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/how-useful-is-ai-control/determining-the-usefulness)
 *The source lesson this page adapts.*
-:::
+</callout>

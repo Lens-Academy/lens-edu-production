@@ -47,7 +47,7 @@ That is the entire model. Everything else is asking how $$m$$ is limited by each
 
 [^4]: Michaud's blog post [ericjmichaud.com/quanta](https://ericjmichaud.com/quanta/) is an excellent companion to the paper and can substitute for it in this exercise. But attempt Exercise 7.1 *before* reading either; the derivations are short, and they are more instructive to find than to follow.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.1 (★) (Three scaling laws from three assumptions).** **(a)** Estimate the tail sum in (7.8) to show $$L_{m} - L_{\infty} \propto m^{-\alpha}$$.
 
 **(b)** *Parameter-limited (data and training unlimited).* Suppose each quantum costs a constant capacity of $$c$$ parameters to learn. Derive $$\alpha_{P}$$ in terms of $$\alpha$$.
@@ -57,9 +57,9 @@ That is the entire model. Everything else is asking how $$m$$ is limited by each
 **(d)** *Training-limited, single epoch.* Suppose instead that learning quantum $$k$$ requires $$\tau$$ gradient updates on batches containing it. After $$S$$ steps of online training (fresh batches), derive $$\alpha_{S}$$.
 
 **(e)** *Falsifiability.* Parts (b)–(c) predict a parameter-free relation between $$\alpha_{P}$$ and $$\alpha_{n}$$: write it down, and note which of the two exponents must be larger. Compare with the measured values quoted after (7.1). Something is wrong — what? List the assumptions you used and discuss which are most suspect. (This is a discussion question with no settled answer; see the solution for candidates.)
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** $$\sum_{k>m}k^{-(\alpha+1)}\approx \int_{m}^{\infty} k^{-(\alpha+1)}dk = m^{-\alpha}/\alpha$$, so $$L_{m} - L_{\infty} \propto m^{-\alpha}$$. (The same replace-sum-by-integral move as the entropy estimates of Section 2.4.)
 
@@ -71,7 +71,7 @@ That is the entire model. Everything else is asking how $$m$$ is limited by each
 
 **(e)** Eliminating $$\alpha$$: $$\frac{1}{\alpha_{n}}= \frac{1}{\alpha_{P}}+ 1$$, hence $$\alpha_{n} < \alpha_{P}$$ always. But the measured LLM values have $$\alpha_{n} \approx 0.095 > \alpha_{P} \approx 0.076$$: the predicted *ordering* is violated, not just the numbers. Candidate culprits, roughly in order of suspicion: (i) the measured $$\alpha_{n}$$ comes from multi-epoch training with early stopping, not the clean "capacity-unlimited, data-limited" protocol assumed in (c); (ii) the threshold $$\tau$$ and per-quantum cost $$c$$ need not be $$k$$-independent (rare quanta may be intrinsically harder or easier); (iii) $$\Delta$$ constant across quanta is crude; (iv) real capabilities may not decompose into independent quanta at all — they share structure, so learning one changes the cost of others (see the lab of Section 7.6, where exactly this happens). The instructive point is not which repair is right but that the model is sharp enough to be *wrong* — compare the falsifiability discussion of Section 1.
 
-:::
+</callout>
 
 \### 7.6 Emergence: smooth laws from staggered cliffs
 
@@ -97,7 +97,7 @@ $$
 
 Exponents are small because data manifolds are high-dimensional. The formula is testable, since $$d$$ can be measured with intrinsic-dimension estimators, which is exactly what (Sharma & Kaplan 2020) do.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.2 (Exponents from the data manifold).** **(a)** Fill in the derivation of (7.9), stating precisely where smoothness of the target is used.
 
 **(b)** How does the answer change for mean-absolute-error loss?
@@ -105,9 +105,9 @@ Exponents are small because data manifolds are high-dimensional. The formula is 
 **(c)** Taking the measured $$\alpha_{P}\approx0.076$$ for language models at face value, estimate the effective dimension of the "manifold of text." Discuss whether the input dimension, the embedding dimension, or something else is being measured.
 
 **(d)** What does this mechanism predict for the *data* exponent $$\alpha_{n}$$, if $$n$$ samples are what limits the resolution of the tiling?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** As in the text; smoothness (bounded second derivatives) enters in the per-patch error $$\sim s^{2}$$.
 
@@ -117,7 +117,7 @@ Exponents are small because data manifolds are high-dimensional. The formula is 
 
 **(d)** If data limits the tiling, $$n$$ samples resolve spacing $$s\sim n^{-1/d}$$ and $$\alpha_{n} \approx 4/d \approx \alpha_{P}$$: this mechanism predicts *equal* exponents — closer to what is observed than the quanta prediction, and the same conclusion the field theory of Section 7.8 reaches from spectra.
 
-:::
+</callout>
 
 \#### 7.7.2 Spectra: scaling laws from kernel eigenvalues
 
@@ -135,15 +135,15 @@ $$
 
 giving $$L(n) \sim n^{-(b-1)/a}$$: *the scaling exponent is a ratio of spectral decay rates*. Everything about the data and the architecture enters through two measurable power laws. This is the starting point of the "eigenlearning" analyses (Bordelon et al. 2020; Canatar et al. 2021; Simon et al. 2023), which sharpen (7.11) into precise learning curves (including the overfitting factor whose divergence produces the double-descent peak of Section 6). Bahri et al. (Bahri et al. 2024) organize the possibilities into a clean $$2\times2$$ taxonomy: *resolution-limited* regimes (exponents from spectra or geometry, as here and in (7.9)) versus *variance-limited* regimes (universal exponent $$1$$), in each of $$P$$ and $$n$$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.3 (Spectral scaling laws, and quanta as eigenmodes).** **(a)** Derive (7.11) from the mode-filtering formula of Section 4.6, and check that the crossover modes $$k\sim k_{*}$$ do not change the exponent.
 
 **(b)** Show that the quantization model's data-scaling law is the special case $$b=a$$ of (7.11) under the dictionary: quanta $$=$$ eigenmodes, Zipf law $$=$$ spectrum, $$a = \alpha+1$$. (Hint: in the quanta model, $$p_{k}$$ plays *both* roles, setting the learning threshold *and* the contribution $$\Delta\,p_{k}$$ to the loss, so the two power laws coincide.)
 
 **(c)** In the quanta model, what would it mean for $$b \neq a$$? Invent a modification of QH3 that realizes it.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The learned modes contribute $$\big((n\beta)^{-1}/(\lambda_{k} + (n\beta)^{-1})\big)^{2} y_{k}^{2} \approx 0$$ for $$k\ll k_{*}$$; the unlearned ones contribute $$y_{k}^{2}$$; the crossover window contributes $$O(k_{*}^{1-b})$$ as well, so the exponent is unchanged. Hence $$L \sim n^{-(b-1)/a}$$.
 
@@ -151,7 +151,7 @@ giving $$L(n) \sim n^{-(b-1)/a}$$: *the scaling exponent is a ratio of spectral 
 
 **(c)** $$b\neq a$$ decouples how often a skill is *tested* (its loss weight) from how easy it is to *learn* (its threshold) — e.g. let quantum $$k$$ require $$\tau_{k} \propto k^{\theta}$$ occurrences. Any monotone relation between frequency and difficulty generates a two-exponent family, and (7.11) is its universal form.
 
-:::
+</callout>
 
 \### 7.8 A solvable large-N field theory
 
@@ -189,4 +189,4 @@ What does not yet exist is a joint law over all four budgets (pretraining, SFT, 
 
 That every ingredient of the pretraining synthesis — Gibbs measures, kernels, mean-field limits, MSRJD actions — appeared earlier in these notes as a physics import is, we hope, a fair summary of the state of the field. A theory of the scaling laws is not finished, but it is recognizably being built, and it is being built out of statistical physics. The post-training laws are younger still: their regularities are only now being settled, and there is no theory of them yet. For a student entering the field, that is a map of where the open territory begins.
 
-::card[[../../ericjmichaud-on-neural-scaling-and-the-quanta-hypothesis|The Quantization Model of Neural Scaling (Michaud blog post)]]
+<card>[[../../ericjmichaud-on-neural-scaling-and-the-quanta-hypothesis|The Quantization Model of Neural Scaling (Michaud blog post)]]</card>

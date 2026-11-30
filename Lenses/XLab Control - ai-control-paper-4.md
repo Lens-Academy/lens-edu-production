@@ -22,12 +22,11 @@ content:: Why does naive untrusted monitoring have 0% safety?
 assessment-instructions:: Score out of 100. 50: the monitor is the same untrusted model as the policy, so a scheming policy has a monitor on its side. 50: so the monitor can simply lie, reporting real backdoors as unsuspicious while answering honestly on everything else, and the protocol never audits the code that matters. Give credit for each point whenever the answer shows the idea, in any wording. Cap at 30 if the answer blames the failure on the monitor being bad at spotting backdoors. Model answer, for the feedback, not a grading checklist: "Because the monitor is the same untrusted model as the policy, it can simply report that real backdoors look fine while telling the truth about everything else. Until the blue team has some way to check the monitor's honesty, its reports carry no safety value."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### Callout: Practice: checking a monitor you cannot trust
-tone:: amber
+<callout title="Practice: checking a monitor you cannot trust" tone="amber">
 
 ![[../Questions/Checking a monitor you cannot trust]]
 
-#### End Callout
+</callout>
 
 #### Article
 from:: #### 3.4.3 Defer to Trusted
@@ -42,8 +41,7 @@ Table 7 gives every protocol the paper evaluates with its safety and its scaled 
 #### Widget
 source:: [[../widgets/xlab-control-safety-usefulness-frontier]]
 
-#### Callout: Frontier check
-tone:: amber
+<callout title="Frontier check" tone="amber">
 
 #### Question: Open
 id:: 072cbe2d-0316-46ba-86c2-ee565b7c144f
@@ -51,7 +49,7 @@ content:: Trusted monitoring's five rows in Table 7 all come from turning one kn
 assessment-instructions:: Score out of 100. 40: the direction: as the knob rises the point moves towards more safety and less usefulness (up and to the left on the plot). 60: the difference, 30 each: turning the knob only moves along one protocol's tradeoff curve, buying safety with usefulness; pushing the frontier out means a better method reaches points beyond the existing curve (up and to the right), with more safety at the same usefulness or more usefulness at the same safety. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "As the defer percentage rises the point moves up and to the left: safety climbs (62% → 100%) while usefulness falls (97% → 51%). Pushing the frontier out is the opposite: a better method reaches points up and to the right of the existing curve, giving more safety at the same usefulness (or more usefulness at the same safety)."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Article
 from:: ### 3.6 Comments on These Experimental Results
@@ -59,7 +57,7 @@ to:: We are excited about future work demonstrating these evaluations and techni
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control: Improving Safety Despite Intentional Subversion." *arXiv*, Dec. 2023. [arxiv.org](https://arxiv.org/abs/2312.06942)
 *The paper this lesson finishes: untrusted monitoring, trusted editing, and the authors' discussion of the limits of control evaluations.*
 
@@ -68,4 +66,4 @@ Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control:
 
 XLab. "AI Control: Improving Safety Despite Intentional Subversion." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/ai-control-paper)
 *The source lesson this page adapts.*
-:::
+</callout>

@@ -97,21 +97,21 @@ feedback-instructions:: This question is not graded. What follows was its rubric
 
 #### Text
 content::
-:::callout {title="Commentary: The finder (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Commentary: The finder (open after you have answered)" tone="neutral" collapse="closed">
 AI has candidate finders, the evidence streams from earlier in the course: chip attestation and logs, cloud records, national technical means, and the human layer earlier in this unit. What none of them supplies alone is facts that survive challenge: the finder’s access has to be agreed in advance, or every finding arrives with a provenance fight attached.
-:::
+</callout>
 
-:::callout {title="Commentary: The judge (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Commentary: The judge (open after you have answered)" tone="neutral" collapse="closed">
 This is the role that is still open. The IAEA Board’s standing took a treaty, a statute and decades of cases; nothing with comparable legitimacy exists for AI, and every candidate (a treaty conference, a new agency, a plurilateral council) trades legitimacy against capture along the lines this layer mapped: who funds it, who staffs it, who clears its reports.
-:::
+</callout>
 
-:::callout {title="Commentary: The enforcer (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Commentary: The enforcer (open after you have answered)" tone="neutral" collapse="closed">
 There is no Security Council of compute, but AI’s enforcement lever may be more usable than sanctions ever were: the supply chain narrows to a handful of chokepoints, and denial (of chips, of cloud capacity, of interconnect) is enforcement a coalition can actually deliver. The strain is the same as the UNSC’s: the likeliest violators sit inside the coalition that would have to act.
-:::
+</callout>
 
-:::callout {title="Commentary: The standard (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Commentary: The standard (open after you have answered)" tone="neutral" collapse="closed">
 Carlson’s closing argument transfers whole: a regime that decides case by case, with no announced standard, spends credibility on every decision. Whatever sentence you wrote, the test it must pass is the one his five cases failed: would two rivals, reading it in advance, predict the same verdict on the same facts?
-:::
+</callout>
 
 #### Question: Open
 id:: 96ee4f8c-1ad4-4b29-904b-5168cddeaf2d
@@ -157,9 +157,9 @@ feedback-instructions:: This question is not graded. What follows was its rubric
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Brundage et al. (2026), Frontier AI auditing: design principles, and Carlson (2009), Defining Noncompliance: NPT Safeguards Agreements, are cited inline above.
 
 XLab. "2.4.4 Institutions and Policy Judgment." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/human-institutions)
 *The source lesson this page adapts, including the From Nuclear to AI Inspections and The Standard of Proof exercises.*
-:::{>>{"author":"Elias's AI","timestamp":1788016292046}@@Widgets rebuilt from missing-board.ts and standard-of-proof.ts. Assessment instructions for the open questions are written from XLab's commentary, self-check, and 2x2 reveal; XLab itself does not grade these. Brundage and Carlson URLs are in citations.json pending, not entries.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788016292046}@@Widgets rebuilt from missing-board.ts and standard-of-proof.ts. Assessment instructions for the open questions are written from XLab's commentary, self-check, and 2x2 reveal; XLab itself does not grade these. Brundage and Carlson URLs are in citations.json pending, not entries.<<}

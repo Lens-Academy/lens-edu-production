@@ -15,15 +15,13 @@ to:: "who oppose a rush to superintelligence."
 from:: "**We call for a prohibition"
 to:: "strong public buy-in.**"
 
-#### Callout: Signatories (click to open)
-tone:: neutral
-collapse:: closed
+<callout title="Signatories (click to open)" tone="neutral" collapse="closed">
 
 #### Article
 source:: [[../articles/future-of-life-institute-statement-on-superintelligence]]
 from:: "- **Geoffrey Hinton**"
 
-#### End Callout
+</callout>
 
 #### Text
 content::

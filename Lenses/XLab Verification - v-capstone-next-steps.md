@@ -55,9 +55,9 @@ A running listing of fellowships, courses, workshops, conferences and entry-leve
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 The opportunity links above are the lesson's own pointers and have no citation entries.
 
 XLab. "Congratulations." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/capstone/capstone-next-steps)
 *The source lesson this page adapts.*
-:::
+</callout>

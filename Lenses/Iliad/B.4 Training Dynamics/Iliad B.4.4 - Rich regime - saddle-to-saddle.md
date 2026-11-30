@@ -34,7 +34,7 @@ $$
 
 where $$U, V$$ are the left/right singular vectors of $$M$$, and $$w_{\alpha}(t) \geq 0$$ are the evolving singular values of $$W$$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.1 (Aligned NTK).** Under this alignment assumption, show that the NTK operator is aligned to the task, i.e. $$K[F]$$ preserves the SVD basis. In particular, show that:
 
 $$
@@ -44,9 +44,9 @@ $$
 and that the residual is $$M - W = U\,\text{diag}(s_{1} - w_{1}, \ldots, s_{d} - w_{d})\,V^{\top}$$.
 
 *Hint*: Recall that for $$A = U\,\text{diag}(\sigma_{i})\,V^{\top}$$, we have $$AA^{\top} = U\,\text{diag}(\sigma_{i}^{2})\,U^{\top}$$, and therefore $$(AA^{\top})^{1/2}= U\,\text{diag}(|\sigma_{i}|)\,U^{\top}$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Under the alignment assumption, $$W = U\,\text{diag}(w_{\alpha})\,V^{\top}$$. Then:
 
@@ -80,9 +80,9 @@ $$
 
 So $$K[F]$$ stays in the SVD basis of $$M$$ — the NTK is aligned to the task. $$\square$$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.2 (Decoupled scalar ODEs).** Substitute into the self-consistent equation. Show that the matrix equation decouples into $$d$$ independent scalar ODEs:
 
 $$
@@ -90,9 +90,9 @@ $$
 $$
 
 *Hint*: Compute the product $$(WW^{\top})^{1/2}(M - W)$$ in the SVD basis. It is diagonal with entries $$w_{\alpha}(s_{\alpha} - w_{\alpha})$$. The second term contributes identically, giving the factor of 2.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Substitute into $$\dot{W}= (WW^{\top})^{1/2}(M-W) + (M-W)(W^{\top} W)^{1/2}$$:
 
@@ -122,9 +122,9 @@ $$
 
 The NTK perspective makes the structure transparent: the factor $$2w_{\alpha}$$ is the NTK eigenvalue for mode $$\alpha$$, which amplifies learning in directions that are already strong, while $$(s_{\alpha} - w_{\alpha})$$ is the residual. $$\square$$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.3 (Timescale of learning).** The ODE $$\dot{w}= 2w(s - w)$$ is a logistic equation whose solution is:
 
 $$
@@ -138,9 +138,9 @@ t_{\alpha} = \frac{1}{2 s_{\alpha}}\ln\left(\frac{w_{f}\,(s_{\alpha} - w_{0})}{w
 $$
 
 Deduce that modes with larger singular values $$s_{\alpha}$$ are learned faster. This is a **separation of timescales**: the network learns features in decreasing order of their singular value strength.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From the logistic solution $$w(t) = \frac{s}{1 + (s/w_{0} - 1)e^{-2st}}$$, we invert to find $$t$$ as a function of $$w$$. The derivation is equivalent to integrating $$\dot{w}= 2w(s-w)$$ by separation of variables:
 
@@ -168,9 +168,9 @@ For a fixed ratio $$w_{f}/s_{\alpha}$$ and fixed $$w_{0}$$, the learning time sc
 
 **Contrast with the lazy regime** (anticipating Section 6): in the lazy regime the NTK is frozen at $$K_{0} = 2w_{0} \gg 1$$, so $$\dot{w}_{\alpha} \approx 2w_{0}(s_{\alpha} - w_{\alpha})$$. All modes converge at the same exponential rate $$2w_{0}$$, independent of $$s_{\alpha}$$. The rich regime has state-dependent NTK ($$2w_{\alpha}$$), creating a positive feedback loop — modes that are already large learn even faster — which amplifies the differences between $$s_{\alpha}$$ into a hierarchy of timescales $$t_{1} \ll t_{2} \ll \cdots \ll t_{r}$$. $$\square$$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.4 (Incremental learning).** Consider a teacher with $$r$$ nonzero singular values and a small uniform initialization $$w_{\alpha}(0) = w_{0} \ll s_{r}$$ for all $$\alpha$$. Qualitatively, discuss:
 
 - What is the approximate distribution of singular values of $$W(t)$$ at early times?
@@ -178,9 +178,9 @@ For a fixed ratio $$w_{f}/s_{\alpha}$$ and fixed $$w_{0}$$, the learning time sc
 - What happens in the limit $$t \to \infty$$?
 
 What does this analysis tell us about the sequence of critical points visited by the gradient flow?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 With uniform initialization $$w_{\alpha}(0) = w_{0}$$ for all $$\alpha$$, the sigmoid solution shows that mode $$\alpha$$ remains near $$w_{0}$$ until time $$t \approx \frac{1}{2s_{\alpha}}\ln(s_{\alpha}/w_{0})$$, then transitions rapidly to $$w_{\alpha} \approx s_{\alpha}$$.
 
@@ -194,4 +194,4 @@ This is an **implicit bias toward low-rank (simple) solutions**: at any finite t
 
 **Connection to the saddle structure (Exercise 3.3):** The saddle points $$P_{S} M$$ with $$|S| = k$$ are exactly the best rank-$$k$$ approximations to $$M$$, with loss $$\frac{1}{2}\sum_{\alpha > k}s_{\alpha}^{2}$$. The gradient flow trajectory passes **near** these saddles as it incrementally recruits modes. The **plateaus** in the loss curve correspond to time spent near saddle points (only $$k$$ modes active), and the **sharp transitions** correspond to escaping along the unstable direction that activates the next mode. $$\square$$
 
-:::
+</callout>

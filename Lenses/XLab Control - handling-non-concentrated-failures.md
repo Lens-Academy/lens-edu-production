@@ -23,8 +23,7 @@ The organising claim of the post is that non-concentrated failures can in princi
 source:: [[../articles/greenblatt-notes-on-handling-non-concentrated-failures-with-ai-control-high-level-methods-and-different-regimes]]
 to:: so non-scheming behavior might be quite bad by default.
 
-#### Callout: Quick recall
-tone:: neutral
+<callout title="Quick recall" tone="neutral">
 
 #### Question: Open
 id:: e721d815-44f7-4be3-82fb-6a30b6ed4a84
@@ -40,7 +39,7 @@ max-words:: 100
 assessment-instructions:: Score out of 100. 50: online training: the model is trained during deployment on ratings of its actions, which constrains it to perform well on that training signal. 50: no online training, so the model is left to generalise freely, and instead its behaviour is audited during deployment and the developers respond when they find something suspicious. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "There's online training, which constrains the model to perform well according to the exact local loss of the training process, and online auditing, which can detect suspicious behavior which we can respond to."
 feedback-instructions:: Reply in at most 60 words. Say plainly what the learner got right and, if anything is missing or wrong, the most important thing. Do not over-validate. Avoid generic praise (great job, excellent recall, well done). If the learner says they do not understand, give one concrete foothold from the reading (for instance, ask what changes for the model when you train on the ratings instead of only reading them) rather than repeating the question; if their next message still does not attempt it, rephrase the whole question in different terms.
 
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: ee6c6cc2-120c-471c-9777-a1251d7334d1
@@ -89,8 +88,7 @@ feedback-instructions:: Reply in at most 120 words, short paragraphs, no lists. 
 from:: ## Recursive oversight: debate
 to:: but also on bad actions from the policy.
 
-#### Callout: Quick recall
-tone:: neutral
+<callout title="Quick recall" tone="neutral">
 
 #### Question: Open
 id:: 23b784eb-365d-4850-a4d9-66ddba298ff4
@@ -106,14 +104,14 @@ max-words:: 100
 assessment-instructions:: Score out of 100. 50: auditing notices suspicious behaviour and the developers respond, in the extreme by catching the model red-handed. 50: its systematically worse behaviour gives training enough signal that the behaviour gets updated away. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Auditing reveals suspicious activity and triggers a response (in the extreme, being caught red-handed); or its systematically worse behavior generates enough training signal to be updated away, which might also remove or reduce the scheming itself."
 feedback-instructions:: Reply in at most 60 words. Say what the learner got right and, if anything is missing or wrong, the most important thing. Do not over-validate. Avoid generic praise (great job, excellent recall, well done). If the learner says they do not understand, give one concrete foothold from the reading (for instance, ask what the two levers a deployer holds are, reviewing actions and training on the ratings) rather than repeating the question; if their next message still does not attempt it, rephrase the whole question in different terms.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan. "Notes on Handling Non-Concentrated Failures with AI Control: High Level Methods and Different Regimes." *Redwood Research Blog*, Redwood Research, 29 Mar. 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/notes-on-handling-non-concentrated)
 *The reading itself, reproduced above through the section on debate: the high level methods for handling failures that arise from many diffuse actions, and the regime each method produces. The closing sections on KL penalties and careful sabotage are in part 2.*
 
 XLab. "Notes on handling non-concentrated failures with AI control." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/handling-non-concentrated-failures)
 *The source lesson this page adapts, including the detection-race demo and the recall questions.*
-:::
+</callout>

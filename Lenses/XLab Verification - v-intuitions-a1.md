@@ -1,8 +1,8 @@
 ---
 id: '7f66b58a-83fb-483b-a41c-7e5564e40df3'
-title: "Option A: Stress-test Plan A's Verification Regime"
+title: "Option A: Stress-Test Plan A's Verification Regime"
 tldr: "Build a recommendation on Plan A from its strongest mechanism, weakest link, timeline, and covert-compute margin."
-summary_for_tutor: "One optional essay route. Complete A1–A4 as preparatory responses, then A5 as the final essay in this same lens. Final essay is intended for peer review. Respond to reasoning, not agreement with the source."
+summary_for_tutor: "One optional essay route. Complete A1–A4 as preparatory responses, then A5 as the final essay in this same lens. Respond to reasoning, not agreement with the source."
 reading_minutes: 5
 tutor_minutes: 64
 tags: [wip]
@@ -11,7 +11,7 @@ add_to_ai_context:
 ---
 #### Text
 content::
-**Choose Option A or Option B.** If you choose this option, complete all five parts below.
+**Optional, as is Option B.** If you choose this option, complete all five parts below.
 The first four responses develop the arguments for your final essay, so keep them in view as you write.
 
 Use [[../Lenses/XLab Verification - v-intuitions-plan-a|the verification supplement excerpts]] throughout this exercise.
@@ -112,7 +112,9 @@ feedback-instructions:: The learner is finishing optional essay A with the final
 
 #### Text
 content::
-Keep your final essay for peer review, as specified in [XLab's assignment](https://aisafetytracks.com/tracks/verification/why-verification/building-intuitions).
-The four shorter responses prepare your argument; the final essay is the output to share.
-
 Continue to [[../Lenses/XLab Verification - v-intuitions-success|optional exercises and further reading]].
+
+<callout title="Works cited" tone="neutral" collapse="closed">
+XLab. "0.2 Building Verification Intuitions." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/building-intuitions)
+*The source lesson this page adapts, including essay A's five parts.*
+</callout>

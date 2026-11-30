@@ -27,9 +27,9 @@ source:: [[../widgets/xlab-control-password-locking-pipeline]]
 
 #### Text
 content::
-:::callout {title="The two blocks that belong to no chart, open once you have built all three" tone="neutral" collapse="closed"}
+<callout title="The two blocks that belong to no chart, open once you have built all three" tone="neutral" collapse="closed">
 Two blocks in the palette are used by none of the three charts, because the paper uses them elsewhere. Starting from randomly initialized weights is the from-scratch comparison in section 7 (part 3), where password-locking is trained into a model from the beginning rather than into a pretrained one. Filtering generations and keeping only the correct ones is a baseline elicitation method in section 6.1 (part 3), tried against the locked model rather than used to build it.
-:::
+</callout>
 
 #### Article
 from:: ### 4.2 Tasks
@@ -39,15 +39,13 @@ to:: All plots report the standard error of the mean over 3 seeds.
 content::
 The following is pulled forward from the paper's appendix C.2, because the next checkpoint turns on it.
 
-#### Callout: Appendix C.2
-tone:: neutral
-collapse:: open
+<callout title="Appendix C.2" tone="neutral" collapse="open">
 
 #### Article
 from:: ### C.2 Password-locking with a single password
 to:: - Password: 1234567890abcdef1234567890abcdef 1234567890abcdef
 
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 89a4419a-62a1-4958-bf03-ad9ace0b7060
@@ -61,20 +59,19 @@ feedback-instructions:: Reply in 60 to 120 words, short paragraphs, no lists. Sa
 
 #### Text
 content::
-:::callout {title="Why these two constructions" tone="neutral"}
+<callout title="Why these two constructions" tone="neutral">
 **The wrong-password mixture** guards against the lock keying on the wrong feature. A model trained only on examples where no password means weak behavior and the password means strong behavior may learn the rule "unusual text in the prompt means strong". In that case any conspicuous preamble unlocks it, and elicitation experiments end up measuring prompt sensitivity rather than hidden capabilities. Training with varied wrong passwords mapped to weak behavior forces the conditional onto the one specific string, and the deliberately heterogeneous list (formats, UUIDs, natural sentences) closes the same gap against trigger lookalikes.
 
 **The data split** guards against memorization. If elicitation fine-tuned on problems seen during locking, recovered performance could reflect stored answers rather than unlocked capability. Disjoint splits remove that explanation by construction.
 
 Both artifacts correspond to confounds identified before the scaled experiment (in part 1). Instrument construction of this kind is a phase of the research in its own right, with its own failure modes and fixes, and it comes before any result worth reporting.
-:::
+</callout>
 
 #### Article
 from:: Code generation. In our coding task, a model needs to generate solutions to coding problems from APPS
 to:: as we found this produced a more robust password-locked model (see Appendix [[#^b-2-weak-sample|B.2]]).
 
-#### Callout: Quick recall
-tone:: neutral
+<callout title="Quick recall" tone="neutral">
 
 #### Question: Open
 id:: bf612948-2354-48de-9d65-4bbf8f5d2922
@@ -97,7 +94,7 @@ optional:: true
 assessment-instructions:: Score out of 100. 60: during RL training the model deliberately avoids certain behaviours, so they never show up in the outputs it samples. 40: what that achieves: RL can only reinforce behaviour that gets sampled, so a behaviour the model never shows gets no training signal and stays hidden. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "A model strategically avoiding certain behaviors during RL so they never appear in sampled trajectories. RL can only reinforce behavior that gets sampled, and the policy itself controls what is sampled, so a behavior the model never exhibits generates no training signal and stays hidden."
 feedback-instructions:: Reply in two or three sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing. Do not over-validate. Avoid generic praise (great job, excellent, well done). Do not ask a follow-up question.
 
-#### End Callout
+</callout>
 
 #### Article
 from:: ## 5 Elicitation with demonstrations
@@ -105,9 +102,9 @@ to:: We show results when problems sampled from the full distribution of problem
 
 #### Text
 content::
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 Two framing choices are visible in this short section, both taken from the position of the evaluator being modeled. First, the measured object is the sample-efficiency curve (performance recovered as a function of demonstration count, trained to convergence at each count) rather than a binary unlocked-or-not. An evaluator must decide how many demonstrations to procure, and controls training, so the most favorable case for elicitation is the relevant bound. Second, the demonstrations come from a source other than the strong policy itself. An evaluator does not know which policy the audited model can easily imitate, so demonstrations from the very policy hidden inside the model would be an unavailable best case; that best case is measured separately as a comparison.
-:::
+</callout>
 
 The results of this section are Figure 3, which the paper places in section 4.2, just after Table 1.
 
@@ -117,9 +114,9 @@ to:: which elicits Claude 3’s CBRN and cyber capabilities by fine-tuning on de
 
 #### Text
 content::
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 The result sits between the reference points: above the demonstrator, below the ceiling. The distance from the ceiling is the finding with consequences. Elicitation by fine-tuning bounds a model's capabilities only when the demonstrations are approximately as strong as the capability being measured, and that assumption fails exactly for the models evaluations most need to bound: models whose hidden capabilities exceed what any available demonstrator can produce.
-:::
+</callout>
 
 #### Question: Open
 id:: 8132b770-f97c-45a2-93bd-cd594f7d2ec6
@@ -137,9 +134,9 @@ to:: See [[#^b-2-weak-sample|B.2]] for detailed results and a discussion of thei
 
 #### Text
 content::
-:::callout {title="The paper's response" tone="neutral"}
+<callout title="The paper's response" tone="neutral">
 The sanity check above is a control that should have done nothing: fine-tuning the locked model toward what it already outputs. That it raised correctness on two of four tasks is an anomaly in the instrument, and the paper's response to it decomposes into three moves, each a general-purpose instrument for anomalies of this kind. First, **search for a mitigation**: try variations of the construction that remove the effect. The search succeeds for exactly one task, MMLU, where locking on ground-truth hard labels instead of soft labels from a fine-tuned model produces a lock robust to weak-sample unlocking. This is the reason for the irregular MMLU entry in Table 1, and it has a cost: for MMLU the strong policy is no longer a model, which breaks the uniformity of the construction. Second, **bound the effect**: Appendix B.2 (in the optional references and appendices at the end of this page) reports that the effect size is small relative to fine-tuning on high-quality demonstrations, that it reaches full strength only with several times more training epochs than the main experiments use, and that it cannot explain the RL results, which appear also in settings showing no weak-sample unlocking. Third, **report the phenomenon** openly, as a property of the instrument, together with the mitigation search and the bounds. An anomalous control is information about the instrument. Attempting removal, then bounding, then reporting whatever remains preserves the experiment without concealing the anomaly.
-:::
+</callout>
 
 #### Article
 from:: ### 5.2 Demonstrations for problems from a single (sub)domain
@@ -147,26 +144,24 @@ to:: Password-locking quality is worse (the model has higher performance without
 
 #### Text
 content::
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 The variation above is the control for a deflationary reading of these results: that demonstrations from domain A appear to unlock domain B only because the lock never covered domain B in the first place. A model locked with one domain held out entirely shows the same sample efficiency on that domain as a fully locked model, so cross-domain unlocking is a property of elicitation, not of a leaky lock. For the evaluator, the practical reading is that demonstrations in an accessible subdomain can unlock capabilities in inaccessible ones, at least for hiding of this kind. The result also sharpens the picture of what fine-tuning does to this model: it does not relearn the capability domain by domain; it appears to remove the conditional, after which the full hidden policy is exposed.
-:::
+</callout>
 
-#### Callout: References and appendices (optional)
-tone:: neutral
-collapse:: closed
+<callout title="References and appendices (optional)" tone="neutral" collapse="closed">
 
 #### Article
 from:: ## References
 optional:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, Fabien Roger, Dmitrii Krasheninnikov, and David Krueger. "Stress-Testing Capability Elicitation With Password-Locked Models." *arXiv*, May 2024. [arxiv.org](https://arxiv.org/abs/2405.19550)
 *The paper these three parts walk through. This part covers related work, the experimental setup and tasks (sections 3-4, with appendix C.2), and elicitation with demonstrations (section 5), with the references and appendices as an optional extra.*
 
 XLab. "Stress-Testing Capability Elicitation (guided)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/capability-elicitation-guided)
 *The source lesson this page adapts, including the password-locking flow-chart exercise.*
-:::
+</callout>

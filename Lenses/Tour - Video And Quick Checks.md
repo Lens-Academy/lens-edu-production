@@ -9,13 +9,13 @@ tutor_minutes: 5
 
 #### Text
 content::
-:::callout {title="What this page demonstrates" tone="blue"}
+<callout title="What this page demonstrates" tone="blue">
 A **Video segment**, clipped by timestamp to the part the author assigned and played next to its transcript, so a learner can search it and a tutor can quote it.
 
 Then the four quick response types. Multiple choice, ranking and fill in the blank are graded; the rating is not, because a self-report is data about the person rather than about the answer. Grading runs through a model reading the author's rubric, which is why a fill in the blank accepts an equivalent phrasing rather than only the exact string.
 
 The four below are about this platform rather than about AI safety, so each takes a few seconds. On a real course they carry the subject matter instead.
-:::
+</callout>
 
 #### Video
 source:: [[../video_transcripts/kurzgesagt-ai-humanitys-final-invention]]

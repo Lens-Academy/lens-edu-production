@@ -28,13 +28,13 @@ A signed statement can be authentic and still be too narrow, stale, incomplete, 
 
 \#### What you will be able to do
 
-:::callout {title="By the end of this unit, you will be able to:" tone="blue"}
+<callout title="By the end of this unit, you will be able to:" tone="blue">
 1. **Bound a hardware claim.** Distinguish what a mechanism identifies, attests, measures, classifies, restricts, or reconstructs, then state what remains outside the claim.
 2. **Trace the trust and authority chain.** Name who measures, signs, defines acceptable state, updates, revokes, appraises, decides, and enforces.
 3. **Invert the threat model.** Reassess the same mechanism when the operator is a cloud customer, a laboratory with physical control, or a state-backed owner.
 4. **Compare trust architectures.** Evaluate on-chip, off-chip, and hybrid designs for the same policy claim.
 5. **Recommend a bounded role.** State what hardware should carry in a layered regime, what it should not carry, which independent evidence must corroborate it, and what new evidence would change your recommendation.
-:::
+</callout>
 
 
 \#### A map of the unit
@@ -65,7 +65,7 @@ The rest of this unit uses one repeated method:
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Birkholz, Henk, et al. "Remote ATtestation ProcedureS (RATS) Architecture." *RFC 9334*, RFC Editor, Jan. 2023. [rfc-editor.org](https://www.rfc-editor.org/rfc/rfc9334.html)
 *The IETF architecture for remote attestation: the standard vocabulary of attesters, verifiers, and relying parties the hardware lessons use.*
 
@@ -83,4 +83,4 @@ Baker, Mauricio, Gabriel Kulp, Oliver Marks, et al. "Verifying International Agr
 
 XLab. "2.1 Hardware." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/hardware-attestation)
 *The source lesson this page adapts, including the opening claim ledger.*
-:::
+</callout>

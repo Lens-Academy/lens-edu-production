@@ -2,10 +2,12 @@
 id: '51cf347a-59cf-412c-8206-ba7e19ace234'
 title: "Why Securitizing AI Is Difficult but Necessary"
 tldr: "The Y2K bug never became a crisis because thousands of people fixed it first. Prevented catastrophes look like nothing happened, which is exactly why AI risk is easy to dismiss and why treating it as a security problem takes deliberate effort."
-summary_for_tutor: "Imported from XLab's canonical Verification curriculum. Preserve source framing. Reading only, no exercises."
+summary_for_tutor: "Adapted from the source lesson. Preserve its framing. Reading only, no exercises."
 tags: [wip]
 reading_minutes: 4
 tutor_minutes: 0
+glossary_terms:
+  - "[[../glossary/Organisation for the Prohibition of Chemical Weapons]]"
 ---
 #### Text
 content::
@@ -17,7 +19,7 @@ But such public perception, or lack thereof, can obscure how difficult the true,
 
 AI risk is especially susceptible to such public ignorance. Algorithms are invisible and intangible, unlike bombs sitting in siloes. Commercial chatbots seem helpful and benevolent. AI capabilities have been increasing exponentially, and we are notoriously terrible at internalizing hockey-stick timelines. The layman considers these and concludes that AI will probably not kill everyone.
 
-These obfuscating factors, however, undercuts the reality that AI poses real dangers to global infrastructure and safety. As you've read about in 0.1, recent cases of models breaking out of testing environments and hacking into real organizations exemplify how AI catastrophes are no longer hypothetical.
+These obfuscating factors, however, undercuts the reality that AI poses real dangers to global infrastructure and safety. As you've read about in the introduction, recent cases of models breaking out of testing environments and hacking into real organizations exemplify how AI catastrophes are no longer hypothetical.
 
 Clearly, we must stop careless development of technology with such dangerous and far-reaching capabilities. In the context of the global AI race between the U.S. and China, this means: both sides will need to pause.
 
@@ -33,14 +35,14 @@ Verification is both essential to averting global catastrophe and incredibly har
 
 But before we do any of that, we need to first securitize ASI as the existential risk it is, and that necessitates grappling with why it can be so psychologically unintuitive. We need to actively resist the instinct to view the invisible as the unreal.
 
-:::callout {title="The Risks of Securitization" tone="neutral" collapse="closed"}
+<callout title="The Risks of Securitization" tone="neutral" collapse="closed">
 It's important to recognize that securitizing AI, or treating it as an existential risk and thus a top policy priority, can have some risks in and of itself. The perception of AI as having global catastrophic capabilities inevitably triggers incentives to use this unprecedented technology for self-serving interests. Therefore, securitizing AI must be carefully and tactfully executed in public discourse to minimize militarization and maximize cooperative intent.
-:::
+</callout>
 
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Bogoed. "The World Keeps Getting Saved and You Don't Notice." *LessWrong*, 16 Feb. 2026. [lesswrong.com](https://www.lesswrong.com/posts/qnvmZCjzspceWdgjC/the-world-keeps-getting-saved-and-you-don-t-notice)
 *The post this page is written after: prevention is invisible because people notice events and not their absence, so the work that stops a catastrophe is systematically undervalued.*
 
 XLab. "0.1.1 Why Securitizing AI Is Difficult but Necessary." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/prevention-is-invisible)
 *The source lesson this page adapts.*
-:::{>>{"author":"Elias's AI","timestamp":1788009454057}@@Proposed: drop per-lesson XLab source footer.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788009454057}@@Proposed: drop per-lesson XLab source footer.<<}

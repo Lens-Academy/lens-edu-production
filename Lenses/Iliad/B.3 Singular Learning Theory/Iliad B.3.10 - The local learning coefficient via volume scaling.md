@@ -40,7 +40,7 @@ $$
 
 We will look at how this volume scales as $$\epsilon \to 0$$. It will be instructive for us to first calculate this scaling in the non-degenerate case.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (Volume scaling in the regular case).** Let $$w^{*} \in {\mathcal{W}}$$ be a local minimum of $$L$$, and suppose that the Hessian $$\nabla^{2} L(w^{*})$$ is positive definite. Show that
 
 $$
@@ -49,14 +49,14 @@ $$
 
 for some constant $$c>0$$ where $$d = \dim({\mathcal{W}})$$. You may assume that, as $$\epsilon \to 0$$, the volume of $$B(w^{*},\epsilon)$$ agrees to leading order with the volume of the quadratic approximation obtained by replacing $$L$$ with its second-order Taylor expansion at $$w^{*}$$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 The volume of the ellipsoid $$\{\boldsymbol{x}\in {\mathbb{R}}^{d} \mid \boldsymbol{x}^{\top} A \boldsymbol{x}< 1\}$$ is proportional to $$(\det A)^{-1/2}$$.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Because $$w^{*}$$ is a local minimum, the gradient $$\nabla L(w^{*})$$ is zero. By Taylor's theorem, we can write the loss function near $$w^{*}$$ exactly as:
 
@@ -92,11 +92,11 @@ $$
 V(\epsilon) = c \epsilon^{d/2}+ o(\epsilon^{d/2}) \quad \text{as }\epsilon \to 0.
 $$
 
-:::
+</callout>
 
 The key takeaway from this exercise is that the dimension of the model controls the leading order asymptotics of the volume scaling. We can investigate this further by calculating the volume scaling in an example where the Hessian is not positive definite.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.2 (Quadratic Valley Volume Scaling).** Let $${\mathcal{W}} = [-R,R]^{d}$$ for some (large) $$R\in{\mathbb{R}}$$ and let $$L(x_{1},\dots,x_{d}) = \sum\limits_{i=1}^{d'}x_{i}^{2}$$.
 
 **(a)** Sketch the loss landscape when $$d=2, \,d'=1$$.
@@ -107,14 +107,14 @@ The key takeaway from this exercise is that the dimension of the model controls 
 
 **(d)** Prove that $$V(\epsilon) \propto \epsilon^{d'/2}$$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use the volume of the ellipsoid from Exercise 3.1.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The loss is $$L(x_{1}, x_{2}) = x_{1}^{2}$$, which is a parabolic trough: a parabola in the $$x_{1}$$ direction and constant along $$x_{2}$$. The zero set is the line $$x_{1} = 0$$.
 
@@ -142,11 +142,11 @@ $$
 
 for $$R$$ sufficiently large (specifically $$\sqrt{\epsilon}< R$$). The condition $$\sum_{i=1}^{d'}x_{i}^{2} < \epsilon$$ can be rewritten as $$\mathbf{x}^{\top} A \mathbf{x}< 1$$ where $$A = \epsilon^{-1}I_{d'}$$. By the ellipsoid volume formula from Exercise 3.1, the volume of this region is proportional to $$(\det A)^{-1/2}= (\epsilon^{-d'})^{-1/2}= \epsilon^{d'/2}$$. Multiplying by the volume $$(2R)^{d-d'}$$ of the remaining coordinates gives $$V(\epsilon) \propto \epsilon^{d'/2}$$.
 
-:::
+</callout>
 
 In this example, the degenerate directions do not contribute to the leading exponent of $$V(\epsilon)$$. We see that the exponent $$\frac{d}{2}$$ from Exercise 3.1 is replaced with $$\frac{d'}{2}$$ where $$d'$$ is the codimension of $${\mathcal{W}}_{0}$$ i.e. the *effective dimension* of $$L$$ which ignores the degenerate directions. This suggests that we can capture information about the degree of degeneracy of a loss function by looking at how the volume $$V(\epsilon)$$ scales as $$\epsilon \to 0$$. (Watanabe 2009) proves a general form for this kind of volume scaling which has been adapted by (Lau et al. 2025) into the following definition.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 3.1 (Local learning coefficient).** Let $$w^{*} \in {\mathcal{W}}$$ be a local minimum of the population loss $$L$$. There exists a unique rational number $$\lambda(w^{*}) > 0$$, a positive integer $$\mu(w^{*})$$, and a constant $$c > 0$$ such that as $$\epsilon \to 0$$,
 
@@ -156,9 +156,9 @@ $$
 
 We call $$\lambda(w^{*})$$ the **local learning coefficient (LLC)** at $$w^{*}$$, and $$\mu(w^{*})$$ the **local multiplicity**.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.3 (Two equations for $$\lambda$$).** **(a)** Prove that for $$a>1$$
 
 $$
@@ -171,9 +171,9 @@ $$
 \lambda = \lim\limits_{\epsilon\to 0}\frac{\log V(\epsilon)}{\log \epsilon} \tag{39}
 $$
 
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** From Definition 3.1, as $$\epsilon \to 0$$,
 
@@ -221,13 +221,13 @@ $$
 
 completing the proof.
 
-:::
+</callout>
 
 Note that from equation (36) we already have that the LLC and local multiplicity in the regular case are $$\lambda = \frac{d}{2}$$, $$\mu=1$$.
 
 When $$\mu(w^{*}) = 1$$, the formula simplifies to $$V(\epsilon) = c\epsilon^{\lambda(w^*)}+ o(\epsilon^{\lambda(w^*)})$$ which allows us to interpret $$\lambda(w^{*})$$ as the *volume scaling exponent*: increasing the error tolerance by a factor of $$a$$ increases the volume of near-optimal parameters by a factor of $$a^{\lambda(w^*)}$$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.4 (Calculating the LLC).** Calculate the LLC and the rank of the Hessian at the global minimum in the following cases:
 
 **(a)** $$L(x)=x^{2}$$
@@ -237,9 +237,9 @@ When $$\mu(w^{*}) = 1$$, the formula simplifies to $$V(\epsilon) = c\epsilon^{\l
 **(c)** $$L(x,y) = x^{4} + y^{4}$$
 
 **(d)** $$L(x,y) = x^{2}+y^{4}$$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** $$V(\epsilon) = \operatorname{Vol}(\{x : x^{2} < \epsilon\}) = 2\sqrt{\epsilon}$$, so $$V(\epsilon) \propto \epsilon^{1/2}$$ and $$\lambda = 1/2$$. The Hessian is $$L''(0) = 2$$, which has rank $$1$$ (full rank).
 
@@ -261,9 +261,9 @@ $$
 
 so $$\lambda = 3/4$$. The Hessian is $$\nabla^{2}L(0,0) = \operatorname{diag}(2, 12y^{2})\big|_{(0,0)}= \operatorname{diag}(2, 0)$$, which has rank $$1$$.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.5 (Upper bound on the LLC).** In Exercise 3.1, we saw that $$\lambda = d/2$$ for regular models. In this exercise, you will prove directly from the volume scaling definition that for any local minimum $$w^{*}$$ of the population loss, the local learning coefficient satisfies $$\lambda(w^{*}) \leq d/2$$.
 
 **(a)** Let $$\Lambda>0$$ be an upper bound on the eigenvalues of the Hessian $$\nabla^{2} L(w)$$ for all $$w \in B(w^{*})$$. Using the Lagrange remainder form of Taylor's theorem, show that for all $$w \in B(w^{*})$$,
@@ -272,11 +272,11 @@ $$
 L(w) - L(w^{*}) \leq \frac{1}{2}\Lambda \|w - w^{*}\|^{2}.
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 For any real symmetric matrix $$H\in{\mathbb{R}}^{n\times n}$$ and vector $$v\in {\mathbb{R}}^{n}$$, $$v^{\top} H v \leq \Lambda \|v\|^{2}$$ where $$\Lambda$$ is the largest eigenvalue of $$H$$.
 
-:::
+</callout>
 
 **(b)** Consider the standard Euclidean ball of radius $$r$$ centred at $$w^{*}$$, denoted $$B_{r}(w^{*}) = \{w \in {\mathcal{W}} \mid \|w - w^{*}\| < r\}$$. Find a radius $$r$$ (as a function of $$\epsilon$$ and $$\Lambda$$) such that for sufficiently small $$\epsilon$$,
 
@@ -291,9 +291,9 @@ C \epsilon^{d/2}\leq V(\epsilon).
 $$
 
 **(d)** Conclude that $$\lambda(w^{*}) \leq d/2$$.
-::::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since $$w^{*}$$ is a local minimum of $$L$$, we have $$\nabla L(w^{*}) = 0$$. By Taylor's theorem with Lagrange remainder, for any $$w \in B(w^{*})$$ there exists $$\tilde{w}$$ on the line segment between $$w^{*}$$ and $$w$$ such that
 
@@ -343,17 +343,17 @@ $$
 \lambda(w^{*}) = \lim_{\epsilon \to 0^+}\frac{\log V(\epsilon)}{\log \epsilon}\leq \frac{d}{2}.
 $$
 
-:::
+</callout>
 
 We have now shown that the LLC satisfies $$\lambda(w^{*}) \leq d/2$$, with equality precisely in the regular (non-degenerate) case. It is also possible (although quite fiddly) to prove that $$\frac{r}{2}\leq \lambda(w^{*})$$ where $$r= {\mathrm{rank}} \nabla^{2}L(w^{*})$$ and as we will see in the next exercise, the LLC captures more information about the geometry than just the Hessian rank.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.6 (LLC vs Hessian Rank).** In this exercise we will show that the LLC can detect differences in the local geometry that are not reflected in the rank of the Hessian.
 
 Construct two loss functions $$L_{1}$$ and $$L_{2}$$ with minima $$w_{1}$$ and $$w_{2}$$ respectively such that $${\mathrm{rank}} \, \nabla^{2}L_{1}(w_{1}) = {\mathrm{rank}} \, \nabla^{2}L_{2}(w_{2})$$ but $$\lambda(w_{1}) \neq \lambda(w_{2})$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Let $$L_{1}(x,y) = x^{2}+y^{4}$$ with $$w_{1} = (0,0)$$. Then $$\nabla^{2}L_{1}(0,0) = \operatorname{diag}(2, 0)$$, so $$\operatorname{rank}\nabla^{2}L_{1}(0,0) = 1$$. By Exercise 3.4, $$\lambda(w_{1}) = \frac{3}{4}$$.
 
@@ -361,9 +361,9 @@ Let $$L_{2}(x,y) = x^{2}$$ with $$w_{2} = (0,0)$$. Then $$\nabla^{2}L_{2}(0,0) =
 
 Both Hessians have rank $$1$$, but $$\lambda(w_{1}) = \frac{3}{4}\neq \frac{1}{2}= \lambda(w_{2})$$. The difference is that the flat direction in $$L_{2}$$ is *exactly* flat (the minimisers form a line), while in $$L_{1}$$ it is only flat to second order but quartic beyond that. The LLC detects this distinction; the Hessian rank does not.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.7 (The cubically-parameterised loss).** We can make a quadratic loss degenerate by changing the parameterisation. Let the *cubically-parameterised loss* be
 
 $$
@@ -383,9 +383,9 @@ obtained from the ordinary quadratic loss $$\ell(\theta) = \frac{1}{2}(\theta - 
 **(e)** Instead of taking $$\epsilon \to 0$$ to get the learning coefficient, fix a small but nonzero value for $$\epsilon$$, such as $$\epsilon = 0.01$$. Plot $$V(\epsilon)$$ as a function of $$\mu_{0}$$. As we saw from (d), the learning coefficient changes discontinuously when $$\mu_{0} = 0$$—what happens with $$V(\epsilon)$$ as $$\mu_{0}$$ gets close to zero? What changes if you make $$\epsilon$$ smaller or larger?
 
 Even though the asymptotic *learning coefficient* ($$\epsilon \to 0$$) only changes when $$\mu_{0} = 0$$ exactly, note how the non-asymptotic *volume* ($$\epsilon$$ finite) is affected in a larger neighbourhood.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The cubically-parameterised loss $$L(\mu) = \tfrac{1}{2}(\mu^{3} - \mu_{0}^{3})^{2}$$ vanishes if and only if $$\mu^{3} = \mu_{0}^{3}$$, i.e.  $$\mu = \mu_{0}$$ (since $$t \mapsto t^{3}$$ is a bijection on $${\mathbb{R}}$$). The ordinary quadratic loss $$\ell(\theta) = \tfrac{1}{2}(\theta - \theta_{0})^{2}$$ vanishes if and only if $$\theta = \theta_{0}$$. Since for every $$\theta_{0} \in {\mathbb{R}}$$ we can write $$\theta_{0} = \mu_{0}^{3}$$ for a unique $$\mu_{0} = \theta_{0}^{1/3}$$, both losses achieve their minimum value of zero at exactly the same set of "targets" $$\theta_{0} \in {\mathbb{R}}$$, so the set of achievable minima is the same.
 
@@ -450,4 +450,4 @@ $$
 
 The function is a smooth, symmetric bump centred at $$\mu_{0} = 0$$ with no discontinuity. Making $$\epsilon$$ smaller narrows the bump and lowers the peak; making $$\epsilon$$ larger widens it. Despite the learning coefficient jumping discontinuously from $$1/2$$ to $$1/6$$ at $$\mu_{0} = 0$$ exactly, the finite-$$\epsilon$$ volume transitions smoothly, with the singularity's influence confined to a neighbourhood that shrinks as $$\epsilon \to 0$$.
 
-:::
+</callout>

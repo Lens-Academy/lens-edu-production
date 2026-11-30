@@ -11,7 +11,7 @@ tags: []
 content::
 *This article was made with portions of [An overview of control measures](https://blog.redwoodresearch.org/p/an-overview-of-control-measures) from Ryan Greenblatt (Redwood Research) and the [GDM AI Control Roadmap](https://arxiv.org/abs/2607.13087) from Mary Phuong et al. at Google DeepMind.*
 
-:::callout {title="Key terms used on this page" tone="neutral" collapse="closed"}
+<callout title="Key terms used on this page" tone="neutral" collapse="closed">
 **Scheming.** Schemers are AIs that eventually take substantial material action (control subversion, research sabotage) and manipulate their training procedures (alignment faking, sandbagging) to gain long-term power over their developers in service of pursuing their misaligned goals. ([The case for ensuring that powerful AIs are controlled](https://www.lesswrong.com/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled))
 
 **Trusted monitoring.** A basic control protocol: the untrusted model does the work while a weaker trusted model rates how suspicious each output looks, letting humans audit the most suspicious slice. ([AI Control: Improving Safety Despite Intentional Subversion](https://arxiv.org/abs/2312.06942))
@@ -23,7 +23,7 @@ content::
 **Sandbagging.** A misaligned model intentionally doing worse on a task than it could. Scenarios include slowing down safety research or hiding dangerous capabilities from evaluations. ([Misalignment and strategic underperformance](https://blog.redwoodresearch.org/p/misalignment-and-strategic-underperformance))
 
 **Situational awareness.** A model's knowledge of what it is and what situation it is in, for instance whether it is being evaluated or it is actually deployed. Hidden situational awareness can lead to behaviors like sandbagging.
-:::
+</callout>
 
 One of the scarier risk vectors for model deployment is that models might be scheming against us (pursuing goals contrary to ours), leading them to suppress or change behaviors during evaluation and only expose any misalignment during deployment. This makes confirming that a model is misaligned, i.e. model incrimination, much harder during both evaluation and deployment.
 
@@ -126,7 +126,7 @@ We could also use an untrusted monitor with an exposed chain-of-thought that is 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan. "An overview of control measures." *Redwood Research blog*, 6 Apr. 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/an-overview-of-control-measures)
 *The catalogue of control measures most of this lens is assembled from, including the black box monitoring list, the auditing hierarchy, and the collusion and redaction countermeasures.*
 
@@ -180,4 +180,4 @@ Stastny, Julian. "Misalignment and Strategic Underperformance: An Analysis of Sa
 
 XLab. "Detection Mitigations." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/areas-of-control-work/detection-mitigations)
 *The source lesson this page adapts.*
-:::
+</callout>

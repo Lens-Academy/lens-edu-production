@@ -79,10 +79,10 @@ feedback-instructions:: Reply in at most 120 words, short paragraphs, no lists. 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Stastny, Julian, and Buck Shlegeris. "Misalignment and Strategic Underperformance: An Analysis of Sandbagging and Exploration Hacking." *Redwood Research blog*, 8 May 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/misalignment-and-strategic-underperformance)
 *The post this lesson assigns in full: it defines sandbagging and exploration hacking, and surveys the countermeasures available against them.*
 
 XLab. "Misalignment and strategic underperformance: an analysis of sandbagging and exploration hacking." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/misalignment-and-strategic-underperformance)
 *The source lesson this page adapts.*
-:::
+</callout>

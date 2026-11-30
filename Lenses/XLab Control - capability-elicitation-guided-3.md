@@ -18,9 +18,9 @@ to:: Combining RL with SFT on intermediate-quality demonstrations (as in §[[#^5
 
 #### Text
 content::
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 The dependence deserves to be stated together with its origin. The exploration signal that RL feeds on exists because the weak policy was constructed to imitate the strong one, a choice made in section 4.1 (read in part 2) to keep the organism realistic. A sandbagging model able to hold its visible policy far enough below competence would starve RL of that signal; how reliably a trained model can do so is precisely the exploration-hacking question, taken up empirically by [[../Lenses/XLab Control - exploration-hacking-paper-2|a later reading in this module]]. Note also the proxy-reward variation above: a continuous reward speeds early training and then, on code, degrades final performance. An imperfect reward optimized hard enough stops measuring what it was a proxy for.
-:::
+</callout>
 
 #### Question: Open
 id:: 35ea8b7c-d396-46d9-a4fb-99fca8de741e
@@ -39,9 +39,9 @@ to:: This supports the validity of our earlier analysis, which used more realist
 
 #### Text
 content::
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 The objection is confirmed in direction and bounded in size: deeper locks are harder to unlock, by a factor of two to four in data, and they still unlock with few demonstrations. The toy setting carries the burden the realistic settings cannot, and the realistic settings retain the headline numbers. The residual caveat is the toy setting itself: a factor measured on 18-million-parameter models composing functions is an indication, not a measurement, of the corresponding factor for capabilities hidden during frontier-scale training.
-:::
+</callout>
 
 #### Question: Open
 id:: 22172cae-761a-43fc-814f-20257f6f62ac
@@ -63,13 +63,13 @@ feedback-instructions:: Reply in 80 to 150 words, short paragraphs, no lists. Ta
 
 #### Text
 content::
-:::callout {title="The update" tone="neutral"}
+<callout title="The update" tone="neutral">
 **For the evaluator**: fine-tuning on even a few high-quality demonstrations defeats hiding of this kind on generation tasks, and demonstrations from an accessible subdomain transfer to inaccessible ones. The load-bearing caveat is that the guarantee degrades with demonstration quality. Where the hidden capability exceeds the best available demonstrations, supervised elicitation stops bounding capability, and RL-based elicitation depends on the visible policy already leaking occasional successes.
 
 **For the threat model**, the authors' published summary: "We think our results are a moderate update against scheming models being able to sandbag effectively (given countermeasures) for the kind of tasks we studied here, though there are differences between password-locked models and actual scheming models."
 
 The disanalogies the authors list are the subject of the section below; compare them against yours. A further scope statement from the paper's appendix: "sample efficiency may be much lower when good answers are less salient, which means our results are less informative for benign elicitation failures than for (intentional) sandbagging."
-:::
+</callout>
 
 #### Article
 from:: ## 8 Limitations
@@ -77,23 +77,21 @@ to:: our study may guide future model evaluation efforts by providing a methodol
 
 #### Text
 content::
-:::callout {title="Parameters that are not decisions" tone="neutral"}
+<callout title="Parameters that are not decisions" tone="neutral">
 A closing observation about the guided format itself. This three-part reading treated roughly a dozen of the paper's choices as decisions worth stopping for. The paper also contains a much larger set of settings that received no such treatment: the password string and its placement at both ends of the prompt, eight locking epochs, the learning rates, the Lion optimizer (chosen so that full-weight fine-tuning fits on a single GPU), the 0.8 similarity threshold for critique validity, best-of-64 selection in expert iteration, the DPO beta of 0.1, three random seeds, the exact split percentages. These were set by brief iteration, and the sensitivity analyses of Appendix B check that nothing depends on them: results are stable under different weak policies, different passwords, trigger types that are not strings at all, and demonstrations from the strong policy itself. Distinguishing the two kinds of choice is itself part of the skill this format practices: a parameter is something that could have been set otherwise without changing any conclusion; a decision is something whose alternatives would have produced a different experiment. The deliberation budget belongs to the decisions.
-:::
+</callout>
 
-#### Callout: References and appendices (optional)
-tone:: neutral
-collapse:: closed
+<callout title="References and appendices (optional)" tone="neutral" collapse="closed">
 
 #### Article
 from:: ## References
 optional:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, Fabien Roger, Dmitrii Krasheninnikov, and David Krueger. "Stress-Testing Capability Elicitation With Password-Locked Models." *arXiv*, May 2024. [arxiv.org](https://arxiv.org/abs/2405.19550)
 *The paper these three parts walk through. This part covers elicitation with rewards (section 6), password-locking from scratch (section 7) and the limitations and conclusion (sections 8-9), with the references and appendices as an optional extra.*
 
@@ -102,4 +100,4 @@ Jain, Samyak, Robert Kirk, Ekdeep Singh Lubana, et al. "Mechanistically analyzin
 
 XLab. "Stress-Testing Capability Elicitation (guided)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/capability-elicitation-guided)
 *The source lesson this page adapts.*
-:::
+</callout>

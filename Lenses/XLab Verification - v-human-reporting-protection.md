@@ -45,7 +45,7 @@ to:: The loss of value of equity does not count as damage to or loss of property
 #### Text
 content::
 
-:::callout {title="What the contract clause covers" tone="blue"}
+<callout title="What the contract clause covers" tone="blue">
 The operative language says a developer "shall not … enter into a … contract that prevents a covered employee from disclosing" ([California Labor Code §1107.1(a)](https://www.leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?article=&chapter=5.1.&division=2.&lawCode=LAB&part=3.&title=)).
 
 Read that sentence together with the statute's definition of a covered
@@ -53,7 +53,7 @@ employee, its two protected subjects, and its named recipients. The protection
 attaches to disclosures within those conditions; it does not declare every NDA
 void for every disclosure. The separate [AIWI/CARMA analysis of SB 53](https://aiwi.org/publication-commentary-whistleblower-protections-in-sb-53/)
 also notes that public disclosure is not expressly protected by the chapter.
-:::
+</callout>
 
 \## Broader Standards in AI Whistleblowing
 
@@ -117,7 +117,7 @@ The next lens follows the report after it reaches the verifier.{>>{"author":"Eli
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 California Legislature. "Whistleblower Protections: Catastrophic Risks in AI Foundation Models, Labor Code §§ 1107–1107.2." *California Legislative Information*, effective 1 Jan. 2026. [leginfo.legislature.ca.gov](https://www.leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?article=&chapter=5.1.&division=2.&lawCode=LAB&part=3.&title=)
 *California's enacted protections for covered frontier-developer employees who disclose specified catastrophic-risk concerns or violations.*
 
@@ -143,4 +143,4 @@ The TED talk is cited inline above.
 
 XLab. "2.4.2 Reporting and Protection." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/human-reporting-protection)
 *The source lesson this page adapts, including the Mechanism to Effect exercise.*
-:::{>>{"author":"Elias's AI","timestamp":1788016058779}@@Widgets rebuilt from whistleblower-levers.ts, human-reporting-protection.ts, and human-policy-labs.ts (INSTITUTIONS_JUDGMENT_LAB). Options carry XLab's exact text; correct option listed first in the data, so shuffle is on. CIGIE and Brundage URLs are in citations.json pending, not entries, so they are noted inline rather than listed.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788016058779}@@Widgets rebuilt from whistleblower-levers.ts, human-reporting-protection.ts, and human-policy-labs.ts (INSTITUTIONS_JUDGMENT_LAB). Options carry XLab's exact text; correct option listed first in the data, so shuffle is on. CIGIE and Brundage URLs are in citations.json pending, not entries, so they are noted inline rather than listed.<<}

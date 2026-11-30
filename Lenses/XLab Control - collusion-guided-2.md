@@ -68,10 +68,10 @@ feedback-instructions:: Reply in 60 to 120 words, short paragraphs, no lists. Sa
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Shlegeris, Buck. "How to prevent collusion when using untrusted models to monitor each other." *Redwood Research blog*, 25 Sept. 2024. [redwoodresearch.substack.com](https://redwoodresearch.substack.com/p/how-to-prevent-collusion-when-using)
 *The reading this lesson and the previous one are built around: an adversarial analysis of whether untrusted monitoring survives a monitor that wants to lie about its twin, and what defenses hold up if the two can agree on a signal.*
 
 XLab. "How to prevent collusion in untrusted monitoring (guided)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/collusion-guided)
 *The source lesson this page and the previous one adapt.*
-:::
+</callout>

@@ -54,9 +54,9 @@ Current NVIDIA documentation describes an operational attestation chain for supp
 
 It also shows why implementation details matter. NVIDIA’s Blackwell multi-GPU documentation, updated August 1, 2026, states that each GPU is attested independently and that the process does **not** attest topology or switches. Supported Hopper Protected PCIe configurations can include additional multi-GPU and NVSwitch checks. A general statement such as “GPU attestation proves the cluster configuration” is therefore false. The answer depends on the product, configuration, evidence fields, and appraisal policy.
 
-:::callout {title="Sources" tone="neutral" collapse="closed"}
+<callout title="Sources" tone="neutral" collapse="closed">
 NVIDIA, “Architecture Overview,” [*Attestation Quick Start Guide*](https://docs.nvidia.com/attestation/quick-start-guide/latest/architecture.html), current August 1, 2026; [“Blackwell Multi-GPU Attestation Example”](https://docs.nvidia.com/attestation/quick-start-guide/latest/attestation-examples/blackwell_multi_gpu.html), updated August 1, 2026; [“Hopper Multi-GPU (PPCIE) Attestation Example”](https://docs.nvidia.com/attestation/quick-start-guide/latest/attestation-examples/hopper_multi_gpu.html), current August 2026. First-party implementation documentation, not an independent adversarial evaluation.
-:::
+</callout>
 
 #### Article
 source:: [[../articles/nvidia-architecture-overview-quick-start-guide]]
@@ -124,7 +124,7 @@ feedback-instructions:: The learner has just read how a chip's measurements beco
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Birkholz, Henk, et al. "Remote ATtestation ProcedureS (RATS) Architecture." *RFC 9334*, RFC Editor, Jan. 2023. [rfc-editor.org](https://www.rfc-editor.org/rfc/rfc9334.html)
 *The IETF architecture for remote attestation: the standard vocabulary of attesters, verifiers, and relying parties the hardware lessons use.*
 
@@ -133,4 +133,4 @@ NVIDIA Corporation. "Architecture Overview." *NVIDIA Attestation Suite Documenta
 
 XLab. "2.1.2 From a Chip to a Trusted Statement." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/hardware-trusted-statement)
 *The source lesson this page adapts. The Blackwell and Hopper multi-GPU attestation examples are cited inline above.*
-:::
+</callout>

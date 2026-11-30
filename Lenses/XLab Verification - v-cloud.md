@@ -17,12 +17,12 @@ stolen weights all sit outside a provider's reach. In units 6 and 7, you will
 learn what cloud providers can observe, how those observations become evidence,
 and where cloud oversight runs out.
 
-:::callout {title="By the end of this topic, you will be able to:" tone="blue"}
+<callout title="By the end of this topic, you will be able to:" tone="blue">
 1. Identify the identity, resource-use, and operational records a cloud provider can observe, and explain what each record supports and what it still does not establish.
 2. Distinguish provider-controlled evidence from customer declarations, and assess the reliability of each when determining a workload's type, scale, and operator.
 3. Analyze how customer identification, beneficial-ownership checks, reporting thresholds, ongoing monitoring, and access controls turn cloud records into a verification regime, and how an evader could route around them.
 4. Assess where cloud oversight loses coverage, and identify which claims require corroboration from hardware, intelligence, or human verification mechanisms.
-:::
+</callout>
 
 \## Provider records and workload observables
 
@@ -101,9 +101,9 @@ required:: true
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Heim et al. (2024), *Governing Through the Cloud*, is cited inline above with its arXiv link.
 
 XLab. "2.2.1 Provider Records and Workload Observables." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/cloud)
 *The source lesson this page adapts.*
-:::
+</callout>

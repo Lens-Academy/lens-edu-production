@@ -34,7 +34,7 @@ It is sometimes convenient to refer to the function $$\Phi(w) : {\mathcal{X}} \t
 
 Throughout the rest of this tutorial, we will study many different neural network architectures (parameter–function maps). The rest of this section explores some generally useful examples and some terminological points. To begin with, we have the following remark.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Parameters).** Note that the term "parameter" has two senses:
 
@@ -43,11 +43,11 @@ Throughout the rest of this tutorial, we will study many different neural networ
 
 Both senses are in common usage in the literature as in this tutorial.
 
-:::
+</callout>
 
 The simplest neural network architecture models a single "neuron" with $$d$$ inputs $$x_{1}, \ldots x_{d}$$. Each input $$x_{i}$$ is multiplied by an incoming weight $$w_{i}$$ to produce the neuron's output. We formalise this case in Example 1.1.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 1.1 (A linear neuron).** Let $${\mathcal{X}} = {\mathbb{R}}^{d}$$ for some positive integer $$d$$ and let $${\mathcal{Y}} = {\mathbb{R}}$$. Define a parameter space $${\mathcal{W}} = {\mathbb{R}}^{d}$$. Define a parameter–function map that maps a column vector $$w \in {\mathcal{W}}$$ to the function $$f_{w} : {\mathbb{R}}^{d} \to {\mathbb{R}}$$ such that for $$x \in {\mathbb{R}}^{d}$$,
 
@@ -55,11 +55,11 @@ $$
 f_{w}(x) = w^{\top} x = \sum_{i=1}^{d} w_{i} x_{i}.  \tag{1}
 $$
 
-:::
+</callout>
 
 Let us generalise this basic neural network in three ways: to add multiple outputs, "depth," and non-linearity. First, we can generalise from a scalar output to a vector output as follows.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 1.2 (Multi-linear neural network).** Let $${\mathcal{X}} = {\mathcal{Y}} = {\mathbb{R}}^{m}$$ for some positive integer $$m$$. Define a parameter space $${\mathcal{W}} = {\mathbb{R}}^{m^2}$$. Let each parameter $$w \in {\mathcal{W}}$$ encode an $$m \times m$$ matrix $$W \in {\mathbb{R}}^{m \times m}$$. The parameter–function map transforms each parameter $$w \in {\mathcal{W}}$$ to a function $$f_{w} : {\mathbb{R}}^{m} \to {\mathbb{R}}^{m}$$ such that for $$x \in {\mathbb{R}}^{m}$$,
 
@@ -67,19 +67,19 @@ $$
 f_{w}(x) = W x.  \tag{2}
 $$
 
-:::
+</callout>
 
 If we take each row of $$W$$ to encode the weight vector of a linear neuron (Example 1.1), we see that we have produced $$m$$ outputs by stacking $$m$$ independent linear neurons together. Such a group of neurons is called a **layer**.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Encodings).** In Example 1.2, the parameter space is formally $${\mathcal{W}} = {\mathbb{R}}^{m^2}$$, but we find it convenient to identify each parameter vector $$w \in {\mathbb{R}}^{m^2}$$ with the $$m \times m$$ matrix $$W$$ it encodes. We would thus write $$f_{W}$$ in place of $$f_{w}$$. More generally, whenever the parameters of an architecture naturally decompose into named matrices or vectors, we index the parameter–function map by these structured objects directly rather than by the underlying vector $$w$$. The remaining examples in this section demonstrate this convention, and we continue to use it throughout this tutorial.
 
-:::
+</callout>
 
 Next, let's add *depth* to our neural network by composing two layers together.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 1.3 (Deep linear network; DLN).** Let $${\mathcal{X}} = {\mathcal{Y}} = {\mathbb{R}}^{m}$$ for some positive integer $$m$$. Let $$h$$ be a positive integer and define the parameter space $${\mathcal{W}} = {\mathbb{R}}^{2mh}$$, with each parameter encoding a pair of matrices $$A \in {\mathbb{R}}^{h \times m}$$ and $$B \in {\mathbb{R}}^{m \times h}$$. The parameter–function map sends $$(A, B)$$ to $$f_{A,B}: {\mathbb{R}}^{m} \to {\mathbb{R}}^{m}$$ such that for $$x \in {\mathbb{R}}^{m}$$,
 
@@ -87,7 +87,7 @@ $$
 f_{A,B}(x) = B A x.  \tag{3}
 $$
 
-:::
+</callout>
 
 The above architecture is called a two-layer **deep linear network (DLN)**. The architecture can be interpreted as composing two multi-linear neural networks. The vector of outputs of the neurons of the first network becomes the vector of inputs to the second network. The intermediate output vectors are called **activations**.
 
@@ -100,7 +100,7 @@ Finally, we'll add *non-linearity* between pairs of layers. To do so, we introdu
 
 This results in the following non-linear neural network architecture.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 1.4 (Multi-layer perceptron; MLP).** Define input, output, and parameter spaces as in Example 1.3. Let $$\sigma : {\mathbb{R}} \to {\mathbb{R}}$$ be an activation function. The parameter–function map sends $$(A, B)$$ to the function $$f_{A,B}: {\mathbb{R}}^{m} \to {\mathbb{R}}^{m}$$ such that for $$x \in {\mathbb{R}}^{m}$$,
 
@@ -110,16 +110,16 @@ $$
 
 where we lift the activation function to operate element-wise over column vectors $$A x \in {\mathbb{R}}^{h}$$.
 
-:::
+</callout>
 This kind of architecture is called a **multi-layer perceptron (MLP).** Note that the two-layer DLN is recovered if we use the identity function as an activation function. However, if we use a non-linear activation function, we can index a much richer hypothesis class.
 
 The expressivity of these architectures is limited, however, by the omission of a basic detail—the inclusion of a bias parameter for each neuron. We invite the reader to correct this omission as our first exercise, which serves as a chance to familiarise oneself with the concept of a parameter–function map.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.1 (Biased neurons).** A biased neuron is a neuron with an additional parameter that is added to the weighted sum of its inputs before it produces its output. Bias parameters allow each layer to represent an *affine* transform, rather than just a linear transform. For each of Examples 1.1, 1.2, 1.3 and 1.4, extend the example to use biased neurons. Precisely define the parameter space and the parameter–function map in each case.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 For each architecture, we add a bias vector to each layer's output before the next transformation (or activation function) is applied.
 
@@ -147,7 +147,7 @@ $$
 f_{w}(x) = B \cdot \sigma(Ax + b_{A}) + b_{B}.
 $$
 
-:::
+</callout>
 
 Modern deep learning leverages more involved parameter–function maps. Neural network architectures are typically defined in a modular fashion, including linear (or affine) layers and non-linear layers like the above, along with more specialised layers (well-known examples including convolutional layers, residual layers, and attention layers).
 
@@ -187,7 +187,7 @@ $$
 L_{n}(w) = \frac{1}{n}\sum_{i=1}^{n} \left\| f_{w}(x^{(i)}) - y^{(i)}\right\|^{2}. \tag{9}
 $$
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.2 (Empirical loss and population loss).** Fix $$w \in {\mathcal{W}}$$. Prove the following properties of the relationship between the empirical loss $$L_{n}(w)$$ and the population loss $$L(w)$$.
 
 **(a)** For any $$n$$, the empirical loss is an unbiased estimator of the population loss. That is,
@@ -197,9 +197,9 @@ $$
 $$
 
 **(b)** As $$n \to \infty$$, the empirical loss converges almost surely to the population loss.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since the data pairs $$(x^{(i)}, y^{(i)})$$ are sampled independently and identically from $$q$$, each per-example loss $$L_{x^{(i)},y^{(i)}}(w)$$ is an identically distributed random variable with expectation
 
@@ -221,7 +221,7 @@ $$
 
 almost surely.
 
-:::
+</callout>
 
 Given a loss function, a **training algorithm** is a search algorithm that aims to find $$w \in {\mathcal{W}}$$ such that the loss is approximately minimised. Most modern deep learning algorithms are variants of **stochastic gradient descent (SGD)**, which implements an iterative gradient-based local search of the parameter space using empirical loss on subsamples of the data set.
 

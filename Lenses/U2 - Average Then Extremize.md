@@ -29,13 +29,14 @@ source:: [[../articles/neyman-algorithmic-bayesian-epistemology-explained]]
 from:: \* Chapter 7: Robust aggregation of substitutable signals
 to:: have only just started exploring. I’m excited!
 
-#### Question
+#### Question: Open
 id:: 92f7db72-d5b7-4edc-a027-9fc5bd694b63
 content::
 \## Phase 1: Recall
 
 Spend 2 minutes writing down everything you can remember from the reading, without looking back. Anything and everything. No need to organize it.
 
+force-feedback:: first
 feedback-instructions:: The student has just read the robust-aggregation section of Neyman's thesis summary and written a free recall.
 
 Key content:
@@ -66,7 +67,7 @@ What to do in your single reply:
 
 This is a one-turn response. Do not ask a question. Tell them to move on.
 
-#### Question
+#### Question: Open
 id:: 31b57296-55cf-40dc-9291-a6d2b9559149
 content::
 \## Phase 2: Processing
@@ -75,6 +76,7 @@ Go back to the number you wrote down one lens ago, when three people who had not
 
 If the two differ, the arithmetic is not the interesting question. The interesting question is what you believed about aggregation when you wrote your first number. Name that belief. Then say how confident you were at the time, and what that tells you about confidence as a signal.
 
+force-feedback:: first
 feedback-instructions:: The student has recalled the aggregation reading and is now reflecting. Critically, one lens ago they committed to a number for the three-people-agreeing problem (estimates of 60, 65 and 70 percent against a 10 percent base rate). The case that phase was built for is an answer inside the 60-to-70 range, reasoning that an aggregate cannot exceed what any individual believes; expect that, but read what they actually wrote.
 
 CASH THAT COMMITMENT. This is the moment the strand is built around: they made a confident, specific, checkable prediction and the reading has just contradicted it. Open by putting their number next to that direction, quoting what they wrote. If they did not commit a number, ask once what they would have said.
@@ -113,7 +115,7 @@ What to do in each reply:
 
 What not to do: mini-lectures, adjudication, more than 2 turns.
 
-#### Question
+#### Question: Open
 id:: a04b4416-9fb0-4bbb-9132-ffabe4032593
 content::
 \## Phase 3: Learning Question
@@ -124,7 +126,9 @@ A research group publishes a survey. They asked forty AI researchers for the yea
 
 Every sentence in that passage is defensible on its own. The conclusion is still probably wrong. Which step fails? And what would you need to know about the forty researchers before you could say anything at all?
 
-assessment-instructions:: The student has read, recalled, and reflected on the aggregation material. This is the main discussion phase.
+force-feedback:: first
+assessment-instructions:: Score out of 100. Context for grading: the learner read a result about combining forecasts. When forecasters who each hold different, independent information agree, the right combined estimate is more extreme than their average ("average, then extremize"). How much to extremize depends on how much the forecasters' information overlaps, and with complete overlap you should not extremize at all. 50: the step that fails is treating the forty researchers as independent. AI researchers read the same papers, attend the same conferences and have seen each other's estimates, so their information overlaps heavily and the licence to extremize does not apply. Naming this step in any wording earns the 50 (for example "they are not independent", "they all rely on the same information", "their agreement is just shared sources"). 50: what you would need to know about the forty: how much their information overlaps, in any concrete form, for example what evidence each one based the estimate on, whether they formed their views separately or after seeing the others' estimates, or whether they all rely on the same few sources. Give credit for each point whenever the answer shows the idea, in any wording.
+feedback-instructions:: The student has read, recalled, and reflected on the aggregation material. This is the main discussion phase.
 
 The question is a deliberate wedge, not the test question. It applies the reading's own result correctly in form while violating its condition, so the student must supply the condition rather than recite the conclusion.
 
@@ -173,6 +177,6 @@ Safety and integrity:
 content::
 \## Additional resources for this topic
 
-::card[[../Lenses/U2 - Nonlinear Interactions Workshop]]{allow-external}
+<card allow-external>[[../Lenses/U2 - Nonlinear Interactions Workshop]]</card>
 
 > Extremization is one case of a general fact. The way the parts of a system relate to each other decides which arithmetic applies, and that arithmetic is rarely addition. Four more cases, worked through.

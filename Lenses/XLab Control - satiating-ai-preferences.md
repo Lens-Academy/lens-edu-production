@@ -23,7 +23,7 @@ After this, [[../Lenses/XLab Control - spillway-motivation|the spillway motivati
 source:: [[../articles/mallen-the-case-for-satiating-cheaply-satisfied-ai-preferences]]
 to:: In summary, I think eliciting the AI’s preferences is a key barrier that I’d be excited for people to put a lot of effort into beyond just the basic procedure that I outlined previously.
 
-#### Callout: Quick recall
+<callout title="Quick recall">
 #### Question: Open
 id:: a79dc981-9411-427b-876b-89c08bff0be4
 content:: In Mallen's satiation proposal: why can refusing to satisfy an AI's cheaply-satisfied preferences make it more dangerous over time?
@@ -37,13 +37,13 @@ content:: In the satiation methodology, the AI chooses between two options on a 
 placeholder:: Name both options, then say what the gamble tells the developers.
 assessment-instructions:: Score out of 100. 30: option one: a guaranteed cheap satiation outcome (optionally with a bonus for doing the task well). 30: option two: a gamble that gives, with some fixed probability (the satiation fraction), whatever cheap outcome the AI wants most, and otherwise a neutral outcome. 40: what choosing the gamble reveals: the guaranteed outcome is not yet enough to satisfy the preference at that satiation fraction, so it has to be set higher. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "A guaranteed cheap satiation outcome (the cooperation analog) versus a gamble on whatever it wants most (the subversion analog). Taking the gamble reveals that the preference is not yet cheaply satisfied at that satiation fraction."
 feedback-instructions:: In at most four sentences: say what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer in full. A guaranteed cheap satiation outcome, the cooperation analog, versus a gamble on whatever it wants most, the subversion analog. Taking the gamble reveals that the preference is not yet cheaply satisfied at that satiation fraction. No follow-up questions; tell them to move on.
-#### End Callout
+</callout>
 
 #### Article
 from:: ## Incredulous, ambitious, or superintelligent AIs might take over anyways
 to:: our strategy by at least satiating some instances doing AI safety work.
 
-#### Callout: Quick recall
+<callout title="Quick recall">
 #### Question: Open
 id:: 4f03a06a-52b5-43e8-a33b-8b9d621a17f2
 content:: Beyond cutting the incentive to subvert, name two benefits claimed for satiating AIs' cheaply-satisfied preferences.
@@ -57,7 +57,7 @@ content:: When does satiation stop working as a safety measure?
 placeholder:: One or two sentences.
 assessment-instructions:: Score out of 100. 100 for a clearly stated condition under which satiation no longer keeps the AI cooperating, any one of: the AI becomes so powerful (vastly more powerful than humanity) or so confident that taking over is a better bet than what satiation offers; the AI has ambitious, hard-to-satisfy preferences that cheap payments cannot meet; the AI does not believe the developers will follow through on satiating it. Give credit whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Once AIs with unintended preferences are vastly more powerful than humanity (or too ambitious to settle for satiation), satiation no longer prevents takeover."
 feedback-instructions:: In at most four sentences: say what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer in full. Once AIs with unintended preferences are vastly more powerful than humanity, or too ambitious to settle for satiation, satiation no longer prevents takeover. No follow-up questions; tell them to move on.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 37c86c39-72cc-43b1-810a-7300b60df705
@@ -79,7 +79,7 @@ from:: # Conclusion
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Mallen, Alex. "The case for satiating cheaply-satisfied AI preferences." *LessWrong*, 10 Mar. 2026. [lesswrong.com](https://www.lesswrong.com/posts/tkLSeGeemcabAmLkv/the-case-for-satiating-cheaply-satisfied-ai-preferences)
 *The reading this lesson is built from: the proposal to pay AIs the cheap things they want while they stay uncaught, the behavioral method for finding out what those things are, and the barriers to doing it.*
 
@@ -88,4 +88,4 @@ Cotra, Ajeya. "Without specific countermeasures, the easiest path to transformat
 
 XLab. "The case for satiating cheaply-satisfied AI preferences." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-5/satiating-ai-preferences)
 *The source lesson this page adapts.*
-:::
+</callout>

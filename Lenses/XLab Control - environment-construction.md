@@ -42,7 +42,7 @@ The talk shows one setting being built and what it revealed. The next lesson is 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Cooper Stickland, Asa. "Persistent state: A new control setting." *ControlConf*, FAR.AI, published 20 May 2026. [youtube.com](https://www.youtube.com/watch?v=rStQDpQLPyg)
 *The talk this lesson assigns: why the single-trajectory assumption breaks for coding agents that keep working on the same repository, and what happens to monitors when it does.*
 
@@ -54,4 +54,4 @@ UK AI Security Institute and Redwood Research. "ControlArena." *AI Security Inst
 
 XLab. "Environment construction." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/environment-construction)
 *The source lesson this page adapts.*
-:::
+</callout>
