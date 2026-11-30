@@ -66,12 +66,11 @@ Cap at 55 if the rewrite makes the action bigger or more demanding (for example 
 Model answer, for the feedback, not a grading checklist: "The trigger isn't a moment, so it never fires: free time doesn't announce itself. The action is a whole paper, which takes willpower at the end of the day. Better: when I put my plate in the sink after dinner, I open tonight's paper on my phone and read the title and abstract."
 feedback-instructions:: The learner just answered a warm-up question that fixes a fuzzy trigger-action plan. In 60 to 120 words, name the strongest part of their answer, then the one thing that would most improve it, if anything (usually: a trigger that is still a time of day rather than a noticeable event, or an action that is still a whole task). If the score is 100, just confirm it in one or two sentences. No generic praise. If they say they don't understand, give one foothold: compare "go inside the building" with "feel the metal of the door handle". Do not invite further dialogue: the next part of the page is where they build their own TAP.
 
-#### Callout: Tips for TAPs (optional)
-collapse:: closed
+<callout title="Tips for TAPs (optional)" collapse="closed">
 #### Article
 from:: "## **Tips for TAPs**"
 to:: "if you don't teach your brain to regret mentioning things after the fact."
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -81,7 +80,7 @@ Our pick from the handbook's tips (in the box above) for a first TAP: a trigger 
 
 Here is your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Pick any situation that keeps going the way you don't want, for example opening your laptop to work and ending up somewhere else."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Pick any situation that keeps going the way you don't want, for example opening your laptop to work and ending up somewhere else.</answer>
 
 Pick one bug that happens in a situation that comes back: something you do and wish you didn't, or keep meaning to do and don't. A small one (S) is a good first choice. Good candidates sound like "I check Slack every time I get stuck on a proof" or "I never ask my supervisor the question I've been sitting on".
 

@@ -9,28 +9,27 @@ tags: [wip]
 content::
 \# Week 5 Worksheet: Developing Your Theory of Change
 
-#### Callout: Instructions
-tone:: blue
+<callout title="Instructions" tone="blue">
 
 #### Text
 content::
 This worksheet is designed to help you draft a Theory of Change for your high-impact thesis/research project.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 📖 **Recommended additional read:** our guide on using AI tools well as you work through your worksheets and thesis.
 
-::card[[../Lenses/ET Additional - Using AI Tools Well|Using AI Tools Well]]{allow-external}
+<card allow-external>[[../Lenses/ET Additional - Using AI Tools Well|Using AI Tools Well]]</card>
 
-:::callout {title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral"}
+<callout title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral">
 
 1. [[#^part-1|**Part 1. Draft a Theory of Change for Your Thesis**]]: map how your research could lead to real-world change, as a diagram, with a table naming the assumption behind each arrow
 2. [[#^part-2|**Part 2. Continue Stakeholder Outreach**]]: keep updating your Stakeholder Outreach Tracker
 3. [[#^part-3|**Part 3. Next Steps**]]: note your open questions to bring to your discussion
 
-:::
+</callout>
 
 ---
 
@@ -38,8 +37,7 @@ content::
 
 Here, you can begin to draft a Theory of Change diagram on how your research can lead to the ideal vision you’ve identified. Begin with the outputs you may create from your project (i.e., article, presentation, policy brief). Next, focus on WHO the key stakeholders are that will utilise or be impacted by your findings and what positive changes will happen when they do.
 
-#### Callout: ✨ Two ways to do this part - choose whichever works best for you!
-tone:: amber
+<callout title="✨ Two ways to do this part - choose whichever works best for you!" tone="amber">
 
 #### Text
 content::
@@ -53,7 +51,7 @@ content:: *Option B only:* Paste the link to your copy of the Google Doc here (m
 placeholder:: https://…
 optional:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -61,9 +59,7 @@ content::
 
 **Step 1: Build your diagram.** Start with your outputs → which stakeholders will integrate them → what changes happen → what larger impact results. Feel free to add as many outputs and outcomes boxes as you need, and link each box to the specific boxes it leads to!
 
-#### Callout: 💡 See example ToC diagrams (click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💡 See example ToC diagrams (click to open)" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -91,7 +87,7 @@ This example of a ToC is for a thesis that evaluates the effectiveness of a new 
 
 ![Example ToC for global health: publish thesis analysing a charity's intervention aimed at decreasing mortality rates in X country, then publish a tailored report or presentation to the charity, then charities utilise findings to improve interventions, then improved health through the charity's interventions, then improved progress on solving the world's most pressing problems](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/et-w5-toc-example-global-health-charity-31ee7d29.webp)
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -99,9 +95,7 @@ content::
 
 ✨ **Your assumptions table is synced with your diagram!** Every arrow you draw automatically becomes a row in **"My assumptions & uncertainties table"**, right underneath the diagram. Fill in the assumption, your level of certainty (Low / Med / High) and why, and how you could increase your certainty. Your certainty level also shows up on the arrow itself.
 
-#### Callout: 💡 Examples of assumptions & uncertainties (click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💡 Examples of assumptions & uncertainties (click to open)" tone="neutral" collapse="closed">
 
 #### Text
 content::
@@ -113,7 +107,7 @@ For example, if my ToC relies on a policy think tank integrating my research fin
 | 2 | *The data I need for my analysis is publicly available and good enough quality.* | *Medium uncertainty - I've found one relevant dataset, but haven't checked how complete or recent it is.* | *Spend an hour exploring the dataset, and ask my supervisor or a researcher in the field whether there are better sources* |
 | 3 | *Decision-makers will find a short policy brief more useful than a full report.* | *Medium uncertainty - this is based on what I've read, not on what the specific people I want to reach have told me.* | *Ask 2-3 stakeholders in my interviews what format they actually read and use* |
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -130,7 +124,7 @@ content::
 
 Instructions: Please continue your stakeholder mapping and outreach in your Stakeholder Outreach Tracker from Week 4’s worksheet. It's the same tracker that lives in the **📇 My Stakeholder Outreach Tracker** tab, so anything you add here also shows up there and in Week 4 (and vice versa)! We recommend identifying and reaching out to >20 stakeholders. If you haven’t received any replies from your Week 4 outreach, we encourage you to reach out to additional stakeholders - this is completely normal and expected. Many professionals are busy or respond slowly, and lack of replies is not a reflection of the quality or relevance of your work. The goal of this exercise is to practice reaching out to people whose work you are interested in and increase the chances of meaningful conversations over time.
 
-::card[[../Lenses/ET Tool - My Stakeholder Outreach Tracker|📇 My Stakeholder Outreach Tracker (the same tracker, in its own tab)]]{allow-external}
+<card allow-external>[[../Lenses/ET Tool - My Stakeholder Outreach Tracker|📇 My Stakeholder Outreach Tracker (the same tracker, in its own tab)]]</card>
 
 #### Widget
 source:: [[../widgets/et-w4-stakeholder-tracker]]
@@ -156,10 +150,9 @@ You've just done something most theses never do: mapped out, step by step, how y
 
 **Next up: this week's Journalling prompts** 👇 Take a few quiet minutes to reflect on how you're resting and sustaining yourself on your impact journey.
 
-::card[[../Lenses/ET W5 - Journalling - Resting on Your Impact Journey|Week 5 Journalling: Resting on Your Impact Journey]]
+<card>[[../Lenses/ET W5 - Journalling - Resting on Your Impact Journey|Week 5 Journalling: Resting on Your Impact Journey]]</card>
 
-#### Callout: 🪞 After your group discussion: reflection
-tone:: green
+<callout title="🪞 After your group discussion: reflection" tone="green">
 
 #### Text
 content::
@@ -176,10 +169,9 @@ content::
 placeholder:: e.g. something I will do differently in my project is...
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: ⭐ Quick check-in on this week's worksheet
-tone:: purple
+<callout title="⭐ Quick check-in on this week's worksheet" tone="purple">
 
 #### Question: Rating
 id:: ce4d3621-24a7-4106-ace3-1394d0eb0c37
@@ -187,9 +179,7 @@ content:: How useful was this week's worksheet for you?
 low-label:: Not useful
 high-label:: Very useful
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 656b3014-b305-4134-abbc-3851c7525a03
@@ -197,6 +187,6 @@ content:: Anything you'd like to share about this week's worksheet? What helped,
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

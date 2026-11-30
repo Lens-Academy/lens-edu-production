@@ -16,15 +16,15 @@ Here is what you built this week.
 
 Your TAP:
 
-::answer{id="a6546940-15b2-4309-ad58-ee2a4122dfca" fallback="No TAP written down yet."}
+<answer id="a6546940-15b2-4309-ad58-ee2a4122dfca">No TAP written down yet.</answer>
 
 What changed after your resolve cycles:
 
-::answer{id="46b39a55-37ef-40bf-ab02-dc55662dd028" fallback="No resolve-cycle result written down yet."}
+<answer id="46b39a55-37ef-40bf-ab02-dc55662dd028">No resolve-cycle result written down yet.</answer>
 
 Your system:
 
-::answer{id="7d4ed706-1d7b-4a8a-90c1-fa2d1781bb43" fallback="No system written down yet."}
+<answer id="7d4ed706-1d7b-4a8a-90c1-fa2d1781bb43">No system written down yet.</answer>
 
 Pick one technique from this week and try it on one real bug before you start next week's module:
 

@@ -57,7 +57,7 @@ Some prompts in step 3 lost their blanks in the online edition. They read "and n
 
 Here is your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Pick something small that has been bothering you a little lately."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Pick something small that has been bothering you a little lately.</answer>
 
 Pick one bug that comes with some feeling attached: something you avoid, or something that has been nagging at you. Pick a small or medium one. Something from your shelf works too, but not anything you marked as heavy. You can tell the tutor what it is, or only a code word.
 

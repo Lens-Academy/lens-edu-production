@@ -17,12 +17,11 @@ source:: [[../articles/brasington-entering-the-jhanas]]
 from:: The path to entering the jhanas begins with what is called access concentration
 to:: then patiently wait for the jhana to come find you.
 
-#### Callout: Before you start
-tone:: amber
+<callout title="Before you start" tone="amber">
 #### Text
 content::
 Strong concentration practice is not risk-free. Brasington warns above that the first piti can be very strong and can keep you awake. Jhourney, a company that runs jhana retreats, estimates that about 1% of its participants have had difficult emotions come up during a retreat, and TIME reported on a participant with a history of depression who lived "in a state of very intense alarm" for about a month afterwards. Jhourney screens participants with exclusion criteria from psychedelic research ([TIME, 2024](https://time.com/7007856/jhourney-meditation-jhanas-retreat-bliss/)). In our view, if you have a history of depression, trauma or psychosis, talk to an experienced teacher before trying an intensive. Cheetah House, a non-profit founded by meditation researcher Willoughby Britton, lists the kinds of difficulties meditators report and offers support ([Cheetah House](https://www.cheetahhouse.org/symptoms)).
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -76,5 +75,5 @@ They now write a prediction for the experiment they picked (or for Experiment 1)
 #### Text
 content::
 \## If you want more
-::card[[../Lenses/EA - Jhanas - Burbea on working with piti]]
+<card>[[../Lenses/EA - Jhanas - Burbea on working with piti]]</card>
 > A different instruction from Brasington's: once piti appears, Burbea has you spread it, probe it and soak in it.

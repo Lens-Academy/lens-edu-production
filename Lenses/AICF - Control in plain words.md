@@ -48,7 +48,7 @@ assessment-instructions:: Score out of 100. 40: alignment is the first line of d
 force-feedback:: first
 feedback-instructions:: The learner just read part of CSET's explainer on AI control and answered a question about it. In at most four sentences: say plainly what they got right and, if anything is missing or wrong, the most important thing, then give the model answer so they leave with it. If they say they do not understand, point them to the paragraph that explains it (the start of "Methods for AI Control" and the bulleted list). No follow-up question. No generic praise.
 
-#### Callout: Control claim or alignment claim?
+<callout title="Control claim or alignment claim?">
 #### Text
 content::
 A lab says each of the following about a model it wants to use. For each one, decide: is it an alignment claim (a claim that the model is not trying to cause harm), or a control claim (a claim that it would fail even if it tried)? The question is what kind of claim it is, not whether it is true.
@@ -106,10 +106,9 @@ options::
 - Alignment claim
 explanation:: It says the model could not act alone even if it wanted to. Whether one human reviewer can really catch a sneaky change is a separate question, which control evaluations test.
 feedback-instructions:: One or two sentences. Say whether the choice was right, and why: the claim is that the model cannot act alone whatever it wants, so it is a control claim. If it fits, add that whether a human reviewer would really catch a sneaky change is exactly what a test with people playing a sneaky model would check. No generic praise.
-#### End Callout
+</callout>
 
-#### Callout: Optional: how control protocols work, and control in practice
-collapse:: closed
+<callout title="Optional: how control protocols work, and control in practice" collapse="closed">
 #### Article
 optional:: true
 source:: [[../articles/moffett-ai-control-how-to-make-use-of-misbehaving-ai-agents]]
@@ -151,5 +150,5 @@ content:: Give one reason the authors say AI companies might not use control, ev
 assessment-instructions:: Score out of 100. 50: one reason companies might not use it: control adds friction to day-to-day research work, slows the agents down or uses scarce human oversight, and costs compute, and in a race where compute is precious and companies compete for the next breakthrough, any extra cost is hard to justify. 50: why it might get harder: many protocols rely on weaker trusted models overseeing stronger untrusted ones, and the gap grows as agents get more capable, because it is harder to verify that a more capable model can be trusted. Also full credit: very capable agents may get past protocols with advanced hacking or strategy skills, or it gets hard to tell when protocols stop working because control evaluations rely on human red teams. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Control slows the work down and costs compute, and in a race for the next breakthrough that cost is hard to justify. It may get harder because protocols rely on weaker trusted models watching stronger untrusted ones, and as agents get more capable, the gap grows and it gets harder to find models you can trust. Human red teams may also stop being able to tell whether the protocols still hold."
 force-feedback:: first
 feedback-instructions:: The learner just read part of CSET's explainer on AI control and answered a question about it. In at most four sentences: say plainly what they got right and, if anything is missing or wrong, the most important thing, then give the model answer so they leave with it. If they say they do not understand, point them to the paragraph that explains it ("Implementing AI Control in the Real World" and "Keeping Up with Future AI Agents"). No follow-up question. No generic praise.
-#### End Callout
+</callout>
 

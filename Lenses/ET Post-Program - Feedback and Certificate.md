@@ -19,22 +19,15 @@ This program is shaped by the people who go through it. Your honest reflections,
 
 It takes around 10-15 minutes, and there are no right or wrong answers. We read every response!
 
-#### Callout: Post-Program Feedback Form
-tone:: amber
+<callout title="Post-Program Feedback Form" tone="amber">
 
 #### Text
 content::
-**Please fill in the feedback form below to share your feedback and receive your Certificate of Participation.**
+Please check your email, you have been sent an individual link to your post-programme feedback form. Once you've filled it in you'll get a code, which you can enter below as part of your certification requirements 💚
 
-At the end of the form, you'll see a **completion code**. Copy it, then enter it in question 2 further down this page.
+Also, please note that to be eligible to receive your certificate you must have read through and engaged with roughly 75% of the course content. (Top tip: sometimes people forget to click the "mark as completed" buttons as they read content, so make sure you've done so)
 
-If the form doesn't load for you, you can [open it in a new tab](https://airtable.com/appcKo5GTmHnUaBlg/pagGHPBww4E31JabV/form).
-
-#### Embed
-source:: [[../articles/airtable-everyones-app-platform]]
-inline:: true
-
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -46,7 +39,7 @@ To receive your Certificate of Participation, please complete the questions belo
 
 #### Question: Choice
 id:: ac7efb34-616f-45ff-a297-21e028a3d934
-content:: 1. Have you completed the post-program feedback form? If not yet, you can [open it here](https://airtable.com/appcKo5GTmHnUaBlg/pagGHPBww4E31JabV/form).
+content:: 1. Have you completed the post-program feedback form?
 options::
 - ✅ Yes, I've submitted the post-program feedback form
 - Not yet (please complete it, as it's required for your certificate!)

@@ -126,18 +126,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - The Ending]]
+<card>[[../Lenses/IABIED - QA - The Ending]]</card>
 
 > Addresses the outcome of the scenario directly and unpacks the reasoning behind the chapter's closing image, a natural companion to the indifference-not-malice framing.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Why This Setup]]
+<card>[[../Lenses/IABIED - QA - Why This Setup]]</card>
 
 > Explains why the authors constructed this particular scenario and what principles it's designed to illustrate, which makes it useful for holding the chapter as a thought experiment about goal structures rather than a literal prediction.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Sable's Thinking]]
+<card>[[../Lenses/IABIED - QA - Sable's Thinking]]</card>
 
 > Connects the goal structure that produces this outcome to Part I's arguments about gradient-grown preferences, explaining why a system grown by optimization would arrive at objectives that omit human welfare by default.

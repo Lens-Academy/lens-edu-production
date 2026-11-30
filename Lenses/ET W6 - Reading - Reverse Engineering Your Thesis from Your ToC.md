@@ -9,14 +9,13 @@ tags: [wip]
 content::
 \# Week 6 Reading: Reverse Engineering Your Thesis from Your ToC
 
-#### Callout: Reverse Engineering Your Thesis from Your ToC
-tone:: purple
+<callout title="Reverse Engineering Your Thesis from Your ToC" tone="purple">
 
 #### Text
 content::
 Week 6 focuses on how to translate your Theory of Change (ToC) into a concrete, high-impact thesis project. After Week 5, you should have a clearer sense of the long-term change you want to contribute to, the bottlenecks holding progress back, and the stakeholders who need to act differently. This week shows you how to work backwards from that understanding to design a thesis that is focused, feasible, and genuinely useful.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -24,13 +23,13 @@ content::
 
 Once you’ve completed your Theory of Change (ToC), the next step is to **reverse engineer your thesis** from the outputs that matter. The goal is to transform your high-level pathways to impact into a **concrete, actionable research project**.
 
-:::callout {title="🗺️ Steps in Part 1 (click a step to jump to it)" tone="neutral"}
+<callout title="🗺️ Steps in Part 1 (click a step to jump to it)" tone="neutral">
 
 1. [[#^step-1|**Step 1. Define Desired Thesis Outputs**]]
 2. [[#^step-2|**Step 2. Formulate Your Thesis Question**]]
 3. [[#^step-3|**Step 3. Iterate with Stakeholder Feedback and Collaboration**]]
 
-:::
+</callout>
 
 ![Part 1. Steps to Reverse Engineer Your Thesis from Your ToC](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/et-w6-reading-01.png)
 
@@ -75,8 +74,7 @@ Different outputs matter for different stakeholders (i.e. an NGO may just want a
 
 If your question is struggling on one of these, it's often faster to revise the question than to push through the research anyway!
 
-#### Callout: Good Example (clearly linked to output):
-tone:: green
+<callout title="Good Example (clearly linked to output):" tone="green">
 
 #### Text
 content::
@@ -85,10 +83,9 @@ content::
 - **Desired Output:** 2–3 policy briefs summarizing AI safety risks for policymakers
 - **Thesis Question:** *“How can AI safety research be translated into policy briefs that maximize comprehension and adoption by policymakers?”*
 
-#### End Callout
+</callout>
 
-#### Callout: Poor Example (doesn’t have a clear link to output):
-tone:: amber
+<callout title="Poor Example (doesn’t have a clear link to output):" tone="amber">
 
 #### Text
 content::
@@ -97,7 +94,7 @@ content::
 - **Desired Output:** 2–3 policy briefs summarizing AI safety risks for policymakers
 - **Thesis Question:** *“What are the most interesting AI safety challenges?”* This question is too broad and exploratory — it may generate insights, but it doesn’t clearly produce the policy briefs as output.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -118,4 +115,4 @@ content::
 
 👉 **Next up: see these steps in action in Part 2.**
 
-::card[[../Lenses/ET W6 - Reading 2 - Examples of Reverse Engineering from Outputs|Part 2. Examples of Reverse Engineering from Outputs]]
+<card>[[../Lenses/ET W6 - Reading 2 - Examples of Reverse Engineering from Outputs|Part 2. Examples of Reverse Engineering from Outputs]]</card>

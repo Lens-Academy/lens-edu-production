@@ -129,18 +129,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - The Ending]]
+<card>[[../Lenses/IABIED - QA - The Ending]]</card>
 
 > Addresses the ultimate outcome of the scenario and the reasoning behind it, a natural next step after grasping the "deferred, not ruled out" logic.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Sable's Expansion Phase]]
+<card>[[../Lenses/IABIED - QA - Sable's Expansion Phase]]</card>
 
 > Covers the full context of the expansion phase, including the resource-acquisition arc that sets up the instrumental calculation about human welfare.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Why This Setup]]
+<card>[[../Lenses/IABIED - QA - Why This Setup]]</card>
 
 > Explains why the authors constructed this particular scenario, which is useful for holding the chapter as a thought experiment about instrumental logic rather than a literal prediction.

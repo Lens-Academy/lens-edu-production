@@ -2,7 +2,7 @@
 id: 'f81fb4ff-8d50-4110-9721-1341e954ba4d'
 title: "Post-Program Feedback & Certificate"
 tldr: "Fill in the post-program form to share your feedback, offboard as a Campus Director or Facilitator, and get the confirmation code for your certificate."
-summary_for_tutor: "The final lens of the Accelerator Facilitator Guide. Campus Directors and Facilitators fill in an embedded Airtable post-program form to give feedback and offboard. At the end of the form they receive a confirmation code, which they enter in the question below the form to receive their certificate. If the form does not load, they can open it directly at https://airtable.com/appwUI4Pc2NJPOfmZ/pagHeZnPA3oHwu5Zc/form"
+summary_for_tutor: "The final lens of the Accelerator Facilitator Guide. Campus Directors and Facilitators receive an individual link to the post-program feedback form by email. At the end of the form they receive a confirmation code, which they enter in the question on this page as part of their certificate process."
 reading_minutes: 2
 tutor_minutes: 0
 tags: [wip]
@@ -19,20 +19,13 @@ You did it! 🎉 Thank you so much for guiding a cohort through the Effective Th
 
 Your honest reflections, about what worked, what didn't, and what you wish had been different, help us improve the Accelerator and better support the next Campus Directors and Facilitators. There are no right or wrong answers, and we read every response!
 
-#### Callout: Post-Program Form
-tone:: amber
+<callout title="Post-Program Form" tone="amber">
 
 #### Text
 content::
-**Please fill in the post-program form to share your feedback, offboard from the program, and get your confirmation code.**
+Please check your email, you have been sent an individual link to your post-programme feedback form. Once you've filled it in you'll get a code, which you can enter below as part of your Campus Director / Facilitator certificate process 💚
 
-If the form doesn't load for you, you can [open it in a new tab](<https://airtable.com/appwUI4Pc2NJPOfmZ/pagHeZnPA3oHwu5Zc/form>).
-
-#### Embed
-source:: [[../articles/airtable-offboarding]]
-inline:: true
-
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -44,7 +37,7 @@ To receive your certificate, please confirm you've submitted the form and enter 
 
 #### Question: Choice
 id:: e2710293-e6c8-4457-a3c0-524339fd0f5e
-content:: 1. Have you submitted the post-program form? If not yet, you can [open it here](https://airtable.com/appwUI4Pc2NJPOfmZ/pagHeZnPA3oHwu5Zc/form).
+content:: 1. Have you submitted the post-program form?
 options::
 - ✅ Yes, I've submitted the post-program form
 - Not yet (please complete it, as it's required for your certificate!)

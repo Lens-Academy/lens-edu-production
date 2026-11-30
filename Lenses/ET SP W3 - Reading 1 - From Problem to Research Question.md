@@ -28,8 +28,7 @@ The worksheet follows a funnel process for discovering your research question, a
 
 **The underlying principle is simple: make a long list first, then narrow it iteratively.** Here, it is key to spend **limited, time-capped attention** on each idea in the early rounds, and progressively more time per idea as your list gets shorter. It's worth time-capping early rounds because your time has a real opportunity cost, you can't afford to deeply research every idea. But it's also worth giving every idea at least some minimal consideration before discarding it, since even researching a less-promising idea for a few minutes can surface something useful.
 
-#### Callout: A real example of this principle at scale
-tone:: blue
+<callout title="A real example of this principle at scale" tone="blue">
 
 #### Text
 content::
@@ -37,20 +36,19 @@ Ambitious Impact (AIM, formerly Charity Entrepreneurship) runs the Charity Entre
 
 - Their exact numbers are their scale, not a rule to copy, your organisation, and certainly your thesis, will have different needs and constraints: a different number of stages, a different number of ideas at each stage, different time budgets, and possibly different tools. What's worth borrowing is the underlying principle, not the specific parameters.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
 ![Principle of Iterative Depth](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/et-w3-reading-01.png)
 
-#### Callout: Learn more
-tone:: blue
+<callout title="Learn more" tone="blue">
 
 #### Text
 content::
 Filip Murar's [prioritization workshop slides from EAGxPrague 2025](https://docs.google.com/presentation/d/1lkAMg3yC-FxTV96vnCP8iuhu3y0FAxnE05SKpiltyLI/edit), and AIM's own write-up of their [research process](https://sites.google.com/charityentrepreneurship.com/ambitious-impact-research/our-research-process/prioritization).
 
-#### End Callout
+</callout>
 
 #### Text
 content::

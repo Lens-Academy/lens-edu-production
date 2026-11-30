@@ -11,9 +11,9 @@ tags:
 #### Text
 content::
 
-:::callout {tone="amber"}
+<callout tone="amber">
 Si sólo te quedas con una idea de todo el curso, quédate con el concepto de "estrategias Godzilla".
-:::
+</callout>
 
 _Adaptación de «[Godzilla Strategies](https://www.lesswrong.com/posts/DwqgLXn5qYC7GqExF/godzilla-strategies)»_
 

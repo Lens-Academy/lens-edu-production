@@ -17,8 +17,7 @@ Early Buddhism makes claims of different kinds, and research reaches some much b
 
 Keep Bhikkhu Bodhi's objection from the previous lens in mind: a practice lifted out of the path may not do what it does inside it. Almost all of the trials below test lifted practices.
 
-#### Callout: 1. Trials of practices taken from the path
-tone:: neutral
+<callout title="1. Trials of practices taken from the path" tone="neutral">
 #### Text
 content::
 The most careful review of meditation programmes so far counted only randomised trials with **active controls**: comparison groups that also did something, such as exercise or health education, so that attention and expectations were similar in both groups. **ES** in the abstract is an **effect size**, which says how far the average participant moved compared with the controls, in units of the spread of scores. By a common convention 0.2 counts as small, 0.5 as medium and 0.8 as large ([Cohen 1992](https://pubmed.ncbi.nlm.nih.gov/19565683/)).
@@ -33,10 +32,9 @@ content::
 "Moderate evidence" in the abstract describes how confident the reviewers were, not how large the effect was. By Cohen's convention the effects are small.
 
 For loving-kindness, one of the four sublime states, Julieta Galante and colleagues reviewed 22 randomised trials of **kindness-based meditation** in 2014 ([Galante et al. 2014](https://pubmed.ncbi.nlm.nih.gov/24979314/)). Compared with **passive controls** (groups that got no training), it reduced self-reported depression by a medium amount (g = 0.61). Compared with progressive relaxation it increased positive emotions (g = 0.42). Against active controls the results were mostly inconclusive. The authors rate the quality of the studies as low to moderate, note that the studies were small, and write that the practice "may initially be challenging for some people".
-#### End Callout
+</callout>
 
-#### Callout: 2. Does seeing craving clearly weaken it?
-tone:: neutral
+<callout title="2. Does seeing craving clearly weaken it?" tone="neutral">
 #### Text
 content::
 In the Arrow discourse (SN 36.6), the person who suffers less is the one who sees a feeling's "origination, passing away, allure, drawback, and escape" ([Thanissaro's translation](https://www.accesstoinsight.org/tipitaka/sn/sn36/sn36.006.than.html)). The psychiatrist Judson Brewer, then at Yale, tested something close to this on smokers ([Brewer et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3191261/)). He randomly assigned 88 adults who smoked about 20 cigarettes a day to eight group sessions of mindfulness training over four weeks, or to the same number of sessions of the American Lung Association's Freedom From Smoking programme. The mindfulness group learned to "Recognize, Accept, Investigate and Note what cravings feel like as they arise" (RAIN) instead of fighting them. At 17 weeks, 31% of the mindfulness group and 6% of the comparison group had not smoked for a week, checked with a breath test.
@@ -44,10 +42,9 @@ In the Arrow discourse (SN 36.6), the person who suffers less is the one who see
 A larger trial by the same team tested an app version, Craving to Quit, with 325 smokers who started the programme ([Garrison et al. 2020](https://pubmed.ncbi.nlm.nih.gov/29917096/)). At six months the app group did not quit more often than a control group that only logged their cravings (9.8% against 12.1%). In the app group, though, cravings were less closely tied to how much people smoked.
 
 A third kind of evidence is correlation. Bhavna Sahdra and colleagues built a questionnaire for **nonattachment**, which they define as "release from mental fixations", and report "evidence consistent with Buddhist theory that nonattachment is psychologically and socially adaptive" ([Sahdra, Shaver and Brown 2010](https://pubmed.ncbi.nlm.nih.gov/20155561/)). A correlation cannot show which comes first.
-#### End Callout
+</callout>
 
-#### Callout: 3. Can craving end completely?
-tone:: neutral
+<callout title="3. Can craving end completely?" tone="neutral">
 #### Text
 content::
 This is the tradition's central claim, and we found no study that tests it. The tradition's own check is practice and the judgement of teachers. Research can only study people who report advanced attainments, and so far it has studied very few.
@@ -60,14 +57,13 @@ The path also has costs. Jared Lindahl, Willoughby Britton and colleagues interv
 source:: [[../articles/lindahl-the-varieties-of-contemplative-experience-a-mixed-methods-study-of-meditation-related-challenges-in-western-buddhists]]
 from:: Challenges occurred during or immediately following a retreat
 to:: were practicing for 10 or more hours per day (see Table 3).
-#### End Callout
+</callout>
 
-#### Callout: Who gains
-tone:: amber
+<callout title="Who gains" tone="amber">
 #### Text
 content::
 Thanissaro Bhikkhu's translations and books, which make up most of this module, are given away. His website says that everything on it "is offered freely", with "no price tags, no advertising, no suggested donations, no memberships" ([dhammatalks.org](https://www.dhammatalks.org/)). Brewer later founded a company, MindSciences, that made the Craving to Quit, Eat Right Now and Unwinding Anxiety apps, and the health company Sharecare bought it ([Princeton Alumni Weekly, 2021](https://paw.princeton.edu/article/jud-brewer-96-helping-people-unwind-their-anxiety)). Lindahl and colleagues describe mindfulness as a major part of a "billion-dollar meditation industry" ([Lindahl et al. 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5443484/)).
-#### End Callout
+</callout>
 
 #### Text
 content::

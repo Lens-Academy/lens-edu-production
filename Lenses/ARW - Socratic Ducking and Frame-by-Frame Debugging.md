@@ -18,7 +18,7 @@ source:: [[../articles/cfar-duncan-socratic-ducking-ooda-loops-frame-by-frame-de
 content::
 Here is your bugs list, for the exercise:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Any recurring problem works."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Any recurring problem works.</answer>
 
 #### Question: Open
 id:: 78eb3301-16ec-42a5-8051-d3baae6767f6

@@ -72,11 +72,11 @@ content::
 
 Here is the disagreement you wrote down:
 
-::answer{id="e3cc5687-72f6-47ab-9f39-31d818e9d618" fallback="You haven't written one yet. Scroll up and do that first, or use the default topic below."}
+<answer id="e3cc5687-72f6-47ab-9f39-31d818e9d618">You haven't written one yet. Scroll up and do that first, or use the default topic below.</answer>
 
 And your bugs list, in case one of your bugs is a recurring disagreement with someone:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet.</answer>
 
 In the roleplay below, the tutor plays Jordan, a friend who also takes AI risk seriously and who holds the other side of your disagreement. Jordan cannot see what you wrote, so start by telling Jordan the disagreement and where you stand. If you would rather not use your own, use this one and pick a side: "People who want to reduce AI risk should work on a frontier AI lab's safety team rather than outside the labs."
 
@@ -123,11 +123,9 @@ id:: 4fea29c1-23bb-4ced-a8eb-4f69f729fd2b
 content:: Name one conversation in the coming days where you might disagree with someone: a meeting, a call, a chat thread. What will you ask, and when in the conversation?
 feedback-instructions:: The learner has learned Double Crux and named a conversation in the coming days where they might use a five-second version (asking "What would change your mind?" of the other person or themselves). Ungraded. Reply in under 60 words, one reply. If the moment is specific (a situation they will recognise when it comes), confirm in one sentence. If it is general ("whenever I argue"), ask which actual conversation they mean. No praise.
 
-#### Callout: The post's further resources
-collapse:: closed
-tone:: neutral
+<callout title="The post's further resources" collapse="closed" tone="neutral">
 
 #### Article
 from:: ## Double Crux—Further Resources
 
-#### End Callout
+</callout>

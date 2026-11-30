@@ -50,7 +50,7 @@ Pick one technique from this course that you would like to teach in the meeting.
 
 We also think the best example is one you used yourself. Here is your bugs list, in case one of your bugs makes a good story:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Any time you used a technique from the course works as an example."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Any time you used a technique from the course works as an example.</answer>
 
 You only need to share as much of the example as you are comfortable sharing. A small or made-up version works too.
 

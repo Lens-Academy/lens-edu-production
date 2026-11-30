@@ -54,15 +54,14 @@ There is a short, seven-item version, the [Nonattachment Scale NAS-7](https://jo
 content::
 In a survey of 7,884 Americans, people who scored higher on non-attachment were more satisfied with life ([Sahdra, Ciarrochi and Parker 2016](https://non-attachment.com/downloads/sahdra%20et%20al.%20nonattach%20and%20mindful.pdf)). The survey measured everything at one time, so it cannot show that non-attachment causes the satisfaction. The items are also easy to answer the way you wish you were.
 
-#### Callout: Optional: did the Stoics want to feel nothing?
-collapse:: closed
+<callout title="Optional: did the Stoics want to feel nothing?" collapse="closed">
 #### Text
 content::
 The classicist Margaret Graver on what Stoic *apatheia*, freedom from unhealthy passions ([IEP](https://iep.utm.edu/stoicism/)), meant, and what the Stoic sage still feels. Her keynote at the Stoicon conference in 2017, about 20 minutes to read.
 
 #### Article
 source:: [[../articles/stoicism-the-dispassionate-life-by-margaret-graver]]
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 2bc59c8f-0e63-46b0-9a1f-c55697522c7f

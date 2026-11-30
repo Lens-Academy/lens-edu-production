@@ -149,6 +149,6 @@ Close by sending them to the Coda, which is the piece that says how to weigh thi
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - The Ending]]
+<card>[[../Lenses/IABIED - QA - The Ending]]</card>
 
 > If you are still uncertain about why the world would likely come to an end in such a fashion, read this to hear the author's rationale.

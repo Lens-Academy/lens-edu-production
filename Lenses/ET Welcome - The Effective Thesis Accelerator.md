@@ -30,7 +30,7 @@ Most importantly, we hope these 8 weeks give you a space to **experiment, ask qu
 
 We're really looking forward to learning alongside you. 💛
 
-:::callout {title="🗺️ What's on this page (click a section to jump to it)" tone="neutral"}
+<callout title="🗺️ What's on this page (click a section to jump to it)" tone="neutral">
 
 1. [[#^key-dates|📅 Key Dates]]
 2. [[#^support|💛 Support]]
@@ -41,7 +41,7 @@ We're really looking forward to learning alongside you. 💛
 7. [[#^before|🌟 Before We Begin]]
 8. [[#^thanks|Special Thank You]]
 
-:::
+</callout>
 
 ***
 
@@ -67,15 +67,13 @@ We’re committed to making sure you feel supported, confident, and connected th
 
 **Everyone must complete this onboarding form before starting Week 1.** It helps us get to know you, your thesis plans and what you're hoping to get out of the Accelerator, so we can support you as well as possible!
 
-#### Callout: ⭐ Please complete this onboarding form before beginning the course (click to open)
-tone:: amber
-collapse:: closed
+<callout title="⭐ Please complete this onboarding form before beginning the course (click to open)" tone="amber" collapse="closed">
 
 #### Embed
 source:: [[../articles/et-onboarding-form]]
 inline:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -85,13 +83,12 @@ content::
 
 New to Lens? Before diving in, we recommend watching this short walkthrough of how to navigate the platform, from finding your weekly readings and worksheets to saving your answers along the way!
 
-#### Callout: Platform Walkthrough Video
-tone:: purple
+<callout title="Platform Walkthrough Video" tone="purple">
 
 #### Widget
 source:: [[../widgets/et-platform-walkthrough-video]]
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -127,11 +124,11 @@ The Mastermind is the core format of our weekly peer-group discussions. From Wee
 - **Worksheet:** The worksheets are your space to actively apply what you’re learning to your own thesis, interests, and career goals. They help you reflect, analyze, and make tangible progress. We encourage you to work on them before your discussion so you can get the most out of your peer group conversations.
 - **Journaling (Optional):** Journaling prompts offer a personal space to explore your thoughts, values, motivations, and challenges. This is a chance to slow down, reflect, and deepen your self-awareness, helping you integrate what you’re learning week by week into your own life.
 
-:::callout {title="👀 A quick heads-up about your answers" tone="neutral"}
+<callout title="👀 A quick heads-up about your answers" tone="neutral">
 
 Just so you know, the Effective Thesis team and your cohort facilitator can see the answers you write in both the worksheets and the journaling prompts. We use them to understand how you're getting on, support you better, and keep improving the course. Please write freely, and if there's anything you'd rather keep fully private (especially in your journaling), feel free to write it somewhere else instead!
 
-:::
+</callout>
 
 ---
 

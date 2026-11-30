@@ -151,12 +151,12 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Nations Reject Ban]]
+<card>[[../Lenses/IABIED - QA - Nations Reject Ban]]</card>
 
 > Explores the objection that major nations will refuse to participate in an AI development ban, directly extending the political-feasibility question this section raises.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Elected Officials Recognize Threat]]
+<card>[[../Lenses/IABIED - QA - Elected Officials Recognize Threat]]</card>
 
 > Addresses whether political leaders can come to understand the superintelligence threat, which is a prerequisite for the WWII analogy's motivational claim to apply.

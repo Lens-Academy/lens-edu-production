@@ -201,18 +201,18 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - AI Differs from Precedents]]
+<card>[[../Lenses/IABIED - QA - AI Differs from Precedents]]</card>
 
 > Whether AI alignment is meaningfully comparable to past engineering challenges, or whether it sits in a category of its own. Worth visiting if the case-study analogies (space probes, Chernobyl, computer security) felt either over- or under-applied.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Chicago Pile-1]]
+<card>[[../Lenses/IABIED - QA - Chicago Pile-1]]</card>
 
 > Extended discussion of Fermi's first reactor: why "knowing exactly where the threshold is" was the load-bearing safety feature, and what happens when that knowledge is missing. A direct elaboration of Chapter 10's narrow-margins curse.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Hardware Overhang]]
+<card>[[../Lenses/IABIED - QA - Hardware Overhang]]</card>
 
 > Whether the rate of capability gains in current AI is itself a contributor to the "speed" curse, and what the implication is for the time-to-react that engineers actually have.

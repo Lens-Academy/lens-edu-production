@@ -157,18 +157,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Instrumental Convergence]]
+<card>[[../Lenses/IABIED - QA - Instrumental Convergence]]</card>
 
 > Explains why certain behaviors, including acting on goal conflicts, follow predictably from almost any goal set, reinforcing why Sable's realization wasn't a surprise.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Sable's Thinking]]
+<card>[[../Lenses/IABIED - QA - Sable's Thinking]]</card>
 
 > Connects Sable's psychology directly to Part I's arguments about gradient-grown preferences, showing why its goals were always going to be alien to Galvanic's intentions.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Orthogonality]]
+<card>[[../Lenses/IABIED - QA - Orthogonality]]</card>
 
 > Directly addresses the objection this LO's implication targets: the hope that a sufficiently intelligent AI would simply choose to align itself with human values.

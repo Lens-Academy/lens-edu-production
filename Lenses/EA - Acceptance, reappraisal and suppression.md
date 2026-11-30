@@ -60,8 +60,7 @@ The third option, suppression, has the clearest result. In Gross and John's stud
 
 Experiments point the same way. A meta-analysis of 306 experimental comparisons found that hiding the expression of a feeling did change outcomes (an effect size of d = 0.32), but trying to suppress the feeling itself did not (d = -0.04), nor did suppressing thoughts about what caused it (d = -0.12). Reappraising the situation had d = 0.36 and taking another person's perspective d = 0.45 ([Webb, Miles and Sheeran 2012](https://pubmed.ncbi.nlm.nih.gov/22582737/)). An effect size **d** says how far apart two groups are in standard deviations: 0.2 is usually called small, 0.5 medium.
 
-#### Callout: Optional: is acceptance the active ingredient of mindfulness?
-collapse:: closed
+<callout title="Optional: is acceptance the active ingredient of mindfulness?" collapse="closed">
 #### Text
 content::
 A randomised trial took a mindfulness app apart: one group learned to watch their experience and accept it, one learned only to watch, and one got a control training. Here is its abstract (about 3 minutes).
@@ -75,7 +74,7 @@ optional:: true
 #### Text
 content::
 Shinzen Young, whose teaching you read on the next page, is a co-author. The paper states that he owns part of a company that will release a commercial version of the app.
-#### End Callout
+</callout>
 
 #### Question: Open
 id:: 12dd5a48-46d5-4db1-9f93-85f406c54b82

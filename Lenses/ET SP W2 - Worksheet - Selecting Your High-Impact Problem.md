@@ -9,18 +9,17 @@ tags: [wip]
 content::
 \# Week 2 Worksheet: Selecting Your High-Impact Problem
 
-:::callout {title="Instructions" tone="blue"}
+<callout title="Instructions" tone="blue">
 
 This worksheet helps you identify a high-impact problem for your thesis by combining the ITN framework (Importance, Neglectedness, Tractability) with your Ikigai (what the world needs, your skills, and what feels personally meaningful to you).
 
-:::
+</callout>
 
 📖 **Recommended additional read:** our guide on using AI tools well as you work through your worksheets and thesis.
 
-::card[[../Lenses/ET SP Additional - Using AI Tools Well|Using AI Tools Well]]{allow-external}
+<card allow-external>[[../Lenses/ET SP Additional - Using AI Tools Well|Using AI Tools Well]]</card>
 
-#### Callout: Option to do the worksheet in a spreadsheet
-tone:: amber
+<callout title="Option to do the worksheet in a spreadsheet" tone="amber">
 
 #### Text
 content::
@@ -34,17 +33,17 @@ content:: If you're using the spreadsheet, please paste the link to your copy he
 placeholder:: Paste your spreadsheet link here
 optional:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral"}
+<callout title="🗺️ What's in this worksheet (click a step to jump to it)" tone="neutral">
 
 1. [[#^part-1|**Part 1. Brainstorm a list of problems**]]: list 5-10 problems that matter to you
 2. [[#^part-2|**Part 2. Score - ITN & Ikigai**]]: shortlist 3-5 problems and score them in the scoring table
 3. [[#^part-3|**Part 3. Choose your top problem**]]: pick the problem you'll carry forward and explain why
 
-:::
+</callout>
 
 ---
 
@@ -54,7 +53,7 @@ We recommend listing **5-10 problems** in this part!
 
 Before you start, skim back through the section on the Landscape of High-Impact Problems in this week's reading if you haven't already, as it's worth having those problem areas fresh in mind as you brainstorm. Remember that a common pitfall is not considering more options before narrowing down.
 
-::card[[../Lenses/ET SP W2 - Reading 2 - Landscape of High-Impact Problems|3. Landscape of High-Impact Problems]]
+<card>[[../Lenses/ET SP W2 - Reading 2 - Landscape of High-Impact Problems|3. Landscape of High-Impact Problems]]</card>
 
 > Jump back to this week's reading on the landscape of high-impact problems.
 
@@ -62,7 +61,7 @@ Before you start, skim back through the section on the Landscape of High-Impact 
 
 In the first tab of the spreadsheet (Part 1. Brainstorm), set a timer for 15 minutes and just generate and braindump a list of different problems you would be interested in working on! Don't filter or evaluate yet, quantity over quality at this stage. If you get stuck, try any of these prompts:
 
-:::callout {title="💡 Stuck? Click to open brainstorming prompts" tone="neutral" collapse="closed"}
+<callout title="💡 Stuck? Click to open brainstorming prompts" tone="neutral" collapse="closed">
 
 1. **Positive framings**
    1. What would an ideal world look like? Which problems have simply vanished?
@@ -78,9 +77,9 @@ In the first tab of the spreadsheet (Part 1. Brainstorm), set a timer for 15 min
    1. What problems affect large populations far away from you?
    2. What problems affect beings we don't usually include in our sphere of moral concern (e.g. animals, future generations)?
 
-:::
+</callout>
 
-:::callout {title="✅ Key Recommendations when listing problems (click to open)" tone="green" collapse="closed"}
+<callout title="✅ Key Recommendations when listing problems (click to open)" tone="green" collapse="closed">
 
 1. **Getting the right level of specificity.** When adding problems to your list, aim for something neither too broad nor too narrow. Ideally, each problem identifies:
    1. What negative outcome or state you want to address
@@ -95,7 +94,7 @@ In the first tab of the spreadsheet (Part 1. Brainstorm), set a timer for 15 min
       2. "Deployment of biased AI systems in judicial decisions, increasing wrongful convictions"
       3. "Malnourishment in sub-Saharan Africa, leading to disease and underdevelopment"
 
-:::
+</callout>
 
 #### Question: Open
 id:: c7291707-dd63-4549-8f7f-c8233eda592d
@@ -114,7 +113,7 @@ Now it's time to shortlist a few problems and review them from the lens of ITN &
 
 \## Instructions for Part 2
 
-:::callout {title="1. Tidy up your list (10 min)" tone="blue" collapse="closed"}
+<callout title="1. Tidy up your list (10 min)" tone="blue" collapse="closed">
 
 Take 10 mins to clean up and tidy your list. You can tidy up your list based on:
 
@@ -122,25 +121,25 @@ Take 10 mins to clean up and tidy your list. You can tidy up your list based on:
 2. Cut ideas you have clearly no interest in pursuing
 3. Check each entry actually describes a problem, not a solution in disguise (does it name a negative outcome or state, without implying a specific fix?)
 
-:::
+</callout>
 
-:::callout {title="2. Move 3-5 ideas into Part 2 (20-25 min)" tone="blue" collapse="closed"}
+<callout title="2. Move 3-5 ideas into Part 2 (20-25 min)" tone="blue" collapse="closed">
 
 From your cleaned-up list, pick 3-5 problems that feel most promising to research further and move them into the second tab - Part 2. Score, and spend around 5 minutes on each problem:
 
 1. **ITN.** For each shortlisted problem, use the ITN table from this week's reading to make a rough call on importance, neglectedness, and tractability.
 2. **Ikigai.** Alongside that, also score how working on the problem relates to your Ikigai - your sense of purpose, enjoyment, and personal fit with your skills! Which of these do you feel most energised by, most naturally suited to, or most quietly pulled toward?
 
-:::
+</callout>
 
-:::callout {title="3. Rapid research (15-20 min)" tone="blue" collapse="closed"}
+<callout title="3. Rapid research (15-20 min)" tone="blue" collapse="closed">
 
 We recommend spending some time on your biggest uncertainties for each of your top problem choices. You can use LLMs and quick literature reviews to resolve your key uncertainties and change your scoring based on this.
 
 1. For example, if I’m highly uncertain about the **scale of beings affected by** air pollution - I can spend 5 mins researching this and then changing my initial scoring based on what I find.
 2. You can see this [list of useful resources on global problems](https://docs.google.com/document/d/1nnfKcjL3ayLTchKLiPC9fghWon6p7NuhwmF9NSxKrlQ/edit?usp=sharing).
 
-:::
+</callout>
 
 #### Text
 content::
@@ -230,10 +229,9 @@ Choosing a problem to focus on can feel like a big commitment, but remember, you
 
 **Next up: this week's Journalling prompts** 👇 Take a few minutes to reflect on the balance between exploring and exploiting in your own path.
 
-::card[[../Lenses/ET SP W2 - Journalling - Explore vs Exploit Tradeoff|Week 2 Journalling: Explore vs. Exploit Tradeoff]]
+<card>[[../Lenses/ET SP W2 - Journalling - Explore vs Exploit Tradeoff|Week 2 Journalling: Explore vs. Exploit Tradeoff]]</card>
 
-#### Callout: 🪞 After your peer group discussion: reflection
-tone:: green
+<callout title="🪞 After your peer group discussion: reflection" tone="green">
 
 #### Text
 content::
@@ -250,10 +248,9 @@ content::
 placeholder:: e.g. something I will do differently in my project is...
 optional:: true
 
-#### End Callout
+</callout>
 
-#### Callout: ⭐ Quick check-in on this week's worksheet
-tone:: purple
+<callout title="⭐ Quick check-in on this week's worksheet" tone="purple">
 
 #### Question: Rating
 id:: fa499306-4a59-4961-8bbf-2e888ba82433
@@ -261,9 +258,7 @@ content:: How useful was this week's worksheet for you?
 low-label:: Not useful
 high-label:: Very useful
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 9865e993-0b9e-4fc4-a2e1-406e6eed6593
@@ -271,6 +266,6 @@ content:: Anything you'd like to share about this week's worksheet? What helped,
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

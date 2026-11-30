@@ -24,8 +24,7 @@ assessment-instructions:: Score out of 100. 50 for part 1: the assumptions are c
 force-feedback:: first
 feedback-instructions:: In at most five sentences: say what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer in your own words. Then add that Shlegeris himself is less enthusiastic about these assumptions than a year before, because he no longer expects AI companies to make legible safety cases, which is what the assumptions are best for. No follow-up questions. Tell them to move on.
 
-#### Callout: Optional: the assumption control does not make
-collapse:: closed
+<callout title="Optional: the assumption control does not make" collapse="closed">
 #### Article
 optional:: true
 from:: ## The conservative assumption I don’t make
@@ -38,5 +37,5 @@ content:: A red team shows that some of the backdoors it writes get past every s
 assessment-instructions:: Score out of 100. 40: control work does not assume the AI is arbitrarily good at producing actions that achieve its goal. That a successful attack exists does not mean the AI would reliably produce one. 60: what the evaluation reports instead: how good the AI (or the red team's stand-in for it) actually is at producing such actions, measured as the share of its attempts that get past all the safety measures, and that share is used to estimate the risk (and as the number to improve). Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Control does not assume the AI is all-powerful. That some backdoor can get through does not mean the AI would reliably produce one. So the evaluation measures how often the red team's attacks actually get past all the safety measures, and uses that proportion as a conservative estimate of risk."
 force-feedback:: first
 feedback-instructions:: In at most four sentences: say what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer in your own words. Add that this is why Shlegeris says control is about AIs that are not strongly superintelligent: for an AI that could produce a winning attack whenever it wanted, measuring how often attacks succeed would say little. No follow-up questions. Tell them to move on.
-#### End Callout
+</callout>
 

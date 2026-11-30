@@ -10,9 +10,9 @@ tags: [work-in-progress]
 ---
 #### Text
 content::
-:::callout
+<callout>
 **This page is optional.** CFAR, which wrote the handbook, no longer teaches Internal Double Crux, the technique on this page for working through a conflict between two parts of you, at its workshops. You can skip straight to Plan your week. If you stay, the box below says why CFAR dropped it and how to use it with that in mind.
-:::
+</callout>
 
 \## When "I should" and "I don't want to" both have a point
 
@@ -25,8 +25,7 @@ source:: [[../articles/cfar-duncan-internal-double-crux]]
 from:: **Epistemic status**: Preliminary/tentative
 to:: It's an early version of a technique for turning _wanting to want_ into straightforward wanting.
 
-#### Callout: What CFAR did, and a warning from one of its co-founders
-tone:: amber
+<callout title="What CFAR did, and a warning from one of its co-founders" tone="amber">
 #### Text
 content::
 The handbook gives IDC the epistemic status "Preliminary/tentative". CFAR itself went further. It stopped teaching IDC at its main workshops a little before it paused them in 2020, and it left IDC out when it started new workshops in 2025. Anna Salamon, one of CFAR's co-founders,[^cite-handbook-bucket-errors] writes that she thinks IDC "is often harmful for growing intact who-ness".[^cite-salamon-2025-details] "Who-ness" is her word for what she also calls pride, ego, spark, self-ness or authorship.[^cite-salamon-2025-details]
@@ -42,7 +41,7 @@ We still teach it, because we think its core moves are useful: treating a "shoul
 [^cite-salamon-2025-details]: Anna Salamon (2025), *More details on CFAR's new workshops*, footnote 5 and the section on who-ness. [LessWrong](https://www.lesswrong.com/posts/Ww6Mv8bkMCMcdKDRm/more-details-on-cfar-s-new-workshops)
 [^cite-handbook-bucket-errors]: CFAR!Duncan (2022), *Bucket Errors*, author's note. [LessWrong](https://www.lesswrong.com/posts/WFEt8QHGrnSQzPa9W/bucket-errors)
 [^cite-salamon-2022]: Anna Salamon (2022), *Comment reply: my low-quality thoughts on why CFAR didn't get farther with a "real/efficacious art of rationality"*, section "Case study: the 'internal double crux' technique, used on AI risk". [LessWrong](https://www.lesswrong.com/posts/B9kP6x5rpmuCzpfWb/comment-reply-my-low-quality-thoughts-on-why-cfar-didn-t-get)
-#### End Callout
+</callout>
 
 #### Article
 from:: ## **Understanding “shoulds”**
@@ -62,7 +61,7 @@ content::
 
 Here is your bugs list:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Think of something you keep telling yourself you should do, and keep not doing."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Think of something you keep telling yourself you should do, and keep not doing.</answer>
 
 Before you start, note privately which side you hope will win. Then pick a low-stakes should: something you tell yourself you should do and keep not doing, or keep doing and feel you shouldn't. "I should go to bed earlier" or "I should clean up my notes" are good sizes. A code word is fine. If you'd rather not run IDC on yourself, run it on the chapter's running-or-Netflix example.
 

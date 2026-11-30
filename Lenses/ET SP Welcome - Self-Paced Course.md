@@ -30,7 +30,7 @@ Most importantly, we hope these 8 weeks give you a space to **experiment, ask qu
 
 We're really looking forward to learning alongside you. 💛
 
-:::callout {title="🗺️ What's on this page (click a section to jump to it)" tone="neutral"}
+<callout title="🗺️ What's on this page (click a section to jump to it)" tone="neutral">
 
 1. [[#^key-dates|📅 Key Dates & Workshops]]
 2. [[#^community|💬 Join Our WhatsApp Community]]
@@ -41,7 +41,7 @@ We're really looking forward to learning alongside you. 💛
 7. [[#^before|🌟 Before We Begin]]
 8. [[#^thanks|Special Thank You]]
 
-:::
+</callout>
 
 ***
 
@@ -61,15 +61,13 @@ Join our [WhatsApp channel](https://chat.whatsapp.com/HTDdnd89xoZ5L4wfcDhnN8?mod
 
 **Everyone must complete this onboarding form before starting Week 1.** It helps us get to know you, your thesis plans and what you're hoping to get out of the course, so we can support you as well as possible!
 
-#### Callout: ⭐ Please complete this onboarding form before beginning the course (click to open)
-tone:: amber
-collapse:: closed
+<callout title="⭐ Please complete this onboarding form before beginning the course (click to open)" tone="amber" collapse="closed">
 
 #### Embed
 source:: [[../articles/airtable-onboarding-form-self-directed]]
 inline:: true
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -79,13 +77,12 @@ content::
 
 New to Lens? Before diving in, we recommend watching this short walkthrough of how to navigate the platform, from finding your weekly readings and worksheets to saving your answers along the way!
 
-#### Callout: Platform Walkthrough Video
-tone:: purple
+<callout title="Platform Walkthrough Video" tone="purple">
 
 #### Widget
 source:: [[../widgets/et-platform-walkthrough-video]]
 
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -117,11 +114,11 @@ You can find peers through our [WhatsApp channel](https://chat.whatsapp.com/HTDd
 - **Journaling (Optional):** Journaling prompts offer a personal space to explore your thoughts, values, motivations, and challenges. This is a chance to slow down, reflect, and deepen your self-awareness, helping you integrate what you’re learning week by week into your own life.
 - **Peer Group Discussion (Optional):** A 1h structure for your peer group to discuss the week and hold each other accountable.
 
-:::callout {title="👀 A quick heads-up about your answers" tone="neutral"}
+<callout title="👀 A quick heads-up about your answers" tone="neutral">
 
 Just so you know, the Effective Thesis team can see the answers you write in both the worksheets and the journaling prompts. We use them to understand how people are getting on and to keep improving the course. Please write freely, and if there's anything you'd rather keep fully private (especially in your journaling), feel free to write it somewhere else instead!
 
-:::
+</callout>
 
 ---
 

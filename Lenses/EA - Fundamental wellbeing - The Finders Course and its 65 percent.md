@@ -14,8 +14,7 @@ In 2014 Martin turned his interview findings into an online programme of meditat
 
 This lens reads the study behind that number, then Martin answering a sceptical interviewer, then a review by one participant. One more term first. A course lasts less than a year, so nobody can reach Martin's one-year mark for PNSE during it. For the course studies he uses **ONE** (ongoing non-symbolic experience): the same state, reported before it has lasted a year.
 
-#### Callout: Who runs it and who is paid
-tone:: amber
+<callout title="Who runs it and who is paid" tone="amber">
 #### Text
 content::
 - 45 Days to Awakening costs 497 US dollars, and the four-month Finders Course cost "around $3000US" ([Finders Course FAQ](https://finderscourse.com/faq.php)).
@@ -23,7 +22,7 @@ content::
 - The authors say the data are "not made publicly available at this time" (same preprint, "Author Note").
 
 None of this shows the results are wrong. It means the people who measured the course also sell it, and nobody outside the team can check the numbers.
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -62,14 +61,13 @@ The authors then list the study's limitations.
 from:: There were several important limitations to the study.
 to:: Fourteen (29% of dropouts) were reporting ONE at the time of dropping out, 18 (38%) were reporting tNSE, and 16 (33%) were reporting nNSE.
 
-#### Callout: What the earlier slides show and the paper does not
-tone:: blue
+<callout title="What the earlier slides show and the paper does not" tone="blue">
 #### Text
 content::
 In 2015 Martin presented results from three earlier runs of the four-month course. Besides wellbeing measures, they included a dissociation scale (DES-II). On average across the three runs, scores on that scale rose by about 31% from before to after the course, and scores on its depersonalisation and derealisation factor rose by about 73%. Among participants who reported the transition, these rose by about 37% and 78%. Among the others, the rises were smaller and not statistically significant ([Martin, slides](http://nonsymbolic.org/Yale-Presentation3-StatsVer.pdf), "Disassociation/Absorption"). The list of measures in the 2023 paper does not include these scales.
 
 We read this two ways. Martin's own interviewees were told by clinicians that their descriptions resembled depersonalisation and derealisation "except for the positive nature of the experience" ([Martin's paper](https://nonsymbolic.org/PNSE-Article.pdf)). So a rise may be the intended change in the sense of self showing up on a clinical scale. It may also be a cost. These numbers alone cannot tell the two apart.
-#### End Callout
+</callout>
 
 #### Text
 content::

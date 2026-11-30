@@ -47,8 +47,7 @@ content::
 *What actions can you take in the next 3 months to continue exploring and refining your impact?*
 optional:: true
 
-#### Callout: ⭐ Quick check-in on this week's journalling
-tone:: purple
+<callout title="⭐ Quick check-in on this week's journalling" tone="purple">
 
 #### Question: Rating
 id:: 1009730b-39ad-4ebc-8d5a-fe8c29886c6e
@@ -57,9 +56,7 @@ low-label:: Not meaningful
 high-label:: Very meaningful
 optional:: true
 
-#### Callout: 💬 Want to share more? (optional, click to open)
-tone:: neutral
-collapse:: closed
+<callout title="💬 Want to share more? (optional, click to open)" tone="neutral" collapse="closed">
 
 #### Question: Open
 id:: 9fd9ebb5-c03d-4569-9a72-83460d6a87b8
@@ -67,6 +64,6 @@ content:: Anything you'd like to share about this week's journalling prompts? Wh
 placeholder:: Share as much or as little as you like
 optional:: true
 
-#### End Callout
+</callout>
 
-#### End Callout
+</callout>

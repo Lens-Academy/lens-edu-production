@@ -56,12 +56,11 @@ to:: page 263).
 content::
 Last, a modern secular report. Jeffery Martin interviewed people who say they live in a lasting state of the kind contemplative traditions call awakening or enlightenment. His academic term for it is "persistent non-symbolic experience" (PNSE). In his popular work he calls the same thing "fundamental wellbeing" ([Life Itself, summarising Martin](https://lifeitself.org/learn/fundamental-wellbeing)), a phrase this paper does not use.
 
-#### Callout: Read this one with care
-tone:: amber
+<callout title="Read this one with care" tone="amber">
 #### Text
 content::
 This version of the paper reports on 50 interviewees who volunteered and described themselves as having PNSE. All were white and 78% were male, as the paper itself states. Almost everything is self-report. A later version, published in 2020 in the journal [*Consciousness: Ideas and Research for the Twenty-First Century*](https://digitalcommons.ciis.edu/conscjournal/vol8/iss8/1/), reports 319 participants. Martin also runs a course that aims to bring people into this state ([Finders Course](https://www.finderscourse.com/)). Module 3 covers how to weigh evidence like this. Here, read it only for what is claimed.
-#### End Callout
+</callout>
 
 #### Article
 source:: [[../articles/martin-clusters-of-individual-experiences-form-a-continuum-of-persistent-non-symbolic-experiences-in-adults]]

@@ -13,7 +13,7 @@ tags:
 content::
 At the end of the last module you planned one experiment from the opening week. Here it is:
 
-::answer{id="1d770ec5-97f3-45ff-96ab-45bd51d89844" fallback="No plan from the last module yet. That's fine: below, write about anything you tried since the last meeting."}
+<answer id="1d770ec5-97f3-45ff-96ab-45bd51d89844">No plan from the last module yet. That's fine: below, write about anything you tried since the last meeting.</answer>
 
 This course judges a technique by one test: did it change anything on a real problem of yours? Liking a class is not the test. Anna Salamon, who helped build CFAR's classes, wrote that CFAR kept or dropped classes by how convinced the staff were and by how much students seemed to like them and be changed by them, and not enough by whether they helped people make real, long-term progress on problems outside the workshop.[^cite-salamon-2022]
 
@@ -56,7 +56,7 @@ content::
 
 Your bugs list from week 1:
 
-::answer{id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010" fallback="You don't have a bugs list yet. Go back to the bugs list page in the opening module and write one: every later practice in this course works on it."}
+<answer id="2b1b06a5-3a8d-46c2-8867-f2a16feeb010">You don't have a bugs list yet. Go back to the bugs list page in the opening module and write one: every later practice in this course works on it.</answer>
 
 Bring it up to date. Cross off what is solved or no longer matters. Add bugs you noticed this week, including whatever got in the way of your experiment. Rewrite vague ones as something that actually happens ("I don't get much done" becomes "I open my laptop to write and end up on Slack for an hour").
 

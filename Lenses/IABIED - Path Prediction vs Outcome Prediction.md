@@ -172,18 +172,18 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Why This Setup]]
+<card>[[../Lenses/IABIED - QA - Why This Setup]]</card>
 
 > Explains why the authors constructed this particular scenario: it directly addresses the fiction-as-argument move the Coda makes explicit.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Story Started Later]]
+<card>[[../Lenses/IABIED - QA - Story Started Later]]</card>
 
 > Addresses the timing uncertainty the Coda acknowledges: "we don't know when the real version of this story will begin."
 
 ---
 
-::card[[../Lenses/IABIED - QA - The Ending]]
+<card>[[../Lenses/IABIED - QA - The Ending]]</card>
 
 > Unpacks the outcome the Coda identifies as its one genuine prediction, a natural extension of the path/outcome distinction.

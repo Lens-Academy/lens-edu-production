@@ -12,8 +12,7 @@ tags:
 content::
 Does living like a Stoic make people happier? The evidence comes in four kinds, from weakest to strongest design. Almost all of it comes from people who also teach or recommend Stoicism, so keep that in mind as you read.
 
-#### Callout: 1. Before-and-after surveys: Stoic Week
-tone:: neutral
+<callout title="1. Before-and-after surveys: Stoic Week" tone="neutral">
 #### Text
 content::
 Every year since 2013 the non-profit Modern Stoicism has run Stoic Week, a free online course, and asked participants to fill in well-being questionnaires at the start and end ([Modern Stoicism](https://modernstoicism.com/modern-stoicism-the-organization-and-what-it-does/)). Here is the 2025 report, written by Tim LeBon, the organisation's Director of Research, and posted on its newsletter.
@@ -26,10 +25,9 @@ to:: rather than simply capturing short-term mood fluctuations.
 #### Text
 content::
 From the report's appendix: 1,424 people filled in the questionnaires at the start of the week, and 410 (28.8%) at the end. Their mean age was 50. The percentages above are for those 410 ([Stoic Week 2025 report, Appendix B](https://stoicismtoday.substack.com/p/stoic-week-2025-report-well-being)).
-#### End Callout
+</callout>
 
-#### Callout: 2. Correlation: are more Stoic people happier?
-tone:: neutral
+<callout title="2. Correlation: are more Stoic people happier?" tone="neutral">
 #### Text
 content::
 In 2025 LeBon and five colleagues published a validated questionnaire for Stoic attitudes, the Stoic Attitudes and Behaviours Scale ([LeBon et al. 2025, *Cognitive Therapy and Research*](https://doi.org/10.1007/s10608-025-10635-9), [copy on a co-author's site](https://johannes-karl.com/files/papers/lebon-2025-development.pdf)). In about 6,000 people starting Stoic Week or the longer Stoic Mindfulness and Resilience Training, higher scores went with higher life satisfaction. A **correlation** runs from −1 to 1 and says how closely two measures rise and fall together, with 0 meaning no relation. Here the correlations were .43 with life satisfaction, a better balance of positive over negative feelings (.53) and more flourishing (.50) (their Table 6).
@@ -37,10 +35,9 @@ In 2025 LeBon and five colleagues published a validated questionnaire for Stoic 
 The paper also measured "stoicism" in the everyday sense, hiding feelings and keeping a stiff upper lip, with the Liverpool Stoicism Scale. That scale was unrelated to the Stoic scale (−.1, not significant) and went with less flourishing (−.25). The authors write that their sample was likely self-selected: people already interested in Stoicism, many of whom agreed strongly with Stoic principles.
 
 A correlation in this sample cannot tell whether Stoic attitudes cause well-being, whether happier people find Stoicism appealing, or whether something else drives both.
-#### End Callout
+</callout>
 
-#### Callout: 3. Randomised trials
-tone:: neutral
+<callout title="3. Randomised trials" tone="neutral">
 #### Text
 content::
 The first randomised study was small. Alexander MacLellan and Nazanin Derakshan assigned 45 people who worry a lot to Stoic training, Stoic training plus a memory-training task, or an **active control**: a different task that takes the same time and effort, so that any difference between groups is not just the effect of doing something daily ([MacLellan and Derakshan 2021](https://doi.org/10.1007/s10608-020-10183-4), [free to read](https://rdcu.be/ccWlA)). Here is MacLellan's own summary of the training, the results and the problems.
@@ -64,21 +61,19 @@ content::
 Two things to notice. The "large effect sizes" are changes within the training group from before to after, not the difference between the groups. And the control group was a waiting list, so its members knew they were not being trained. The full thesis is closed until November 2027 ([Royal Holloway](https://pure.royalholloway.ac.uk/en/publications/modern-stoicism-and-mental-health-a-randomised-controlled-trial/)), and we found no peer-reviewed article from it.
 
 A further trial with about 200 university students, Stoic training against an active control, was accepted in principle as a **registered report** in November 2025: a study whose methods and planned analyses are peer reviewed before the data are collected ([Peer Community in Registered Reports](https://rr.peercommunityin.org/PCIRegisteredReports/articles/rec?id=1103)). We found no published results.
-#### End Callout
+</callout>
 
-#### Callout: 4. Indirect: the CBT link
-tone:: neutral
+<callout title="4. Indirect: the CBT link" tone="neutral">
 #### Text
 content::
 Cognitive behavioural therapy, which you met in the previous lens, is the most researched form of psychotherapy ([David, Cristea and Hofmann 2018](https://www.frontiersin.org/articles/10.3389/fpsyt.2018.00004/full)). In our reading, that supports the techniques CBT took from the Stoics, used as therapy for problems such as depression. It is not direct evidence for Stoicism as a whole way of life.
-#### End Callout
+</callout>
 
-#### Callout: Who gains
-tone:: amber
+<callout title="Who gains" tone="amber">
 #### Text
 content::
 Modern Stoicism is a non-profit, its courses are free, and it asks for donations ([Modern Stoicism](https://modernstoicism.com/modern-stoicism-the-organization-and-what-it-does/)). Its researchers evaluate their own course, and several of them write popular books on Stoicism (Tim LeBon's is linked at the end of the report above). Stoicism is also a business: Ryan Holiday's Daily Stoic sells courses and medallions, for example a "Premeditatio Malorum" medallion for 30 dollars ([Daily Stoic store](https://store.dailystoic.com/collections/coins)).
-#### End Callout
+</callout>
 
 #### Text
 content::
@@ -107,5 +102,5 @@ In the previous question the learner gave two alternative explanations. Now they
 #### Text
 content::
 \## Additional resources
-::card[[../Lenses/EA - Stoicism - Objections]]
+<card>[[../Lenses/EA - Stoicism - Objections]]</card>
 > Two philosophical objections: that a good life needs some luck, and that Stoic acceptance can slide into giving up on changing the world.

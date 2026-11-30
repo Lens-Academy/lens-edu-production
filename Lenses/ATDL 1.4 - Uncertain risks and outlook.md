@@ -13,23 +13,23 @@ tutor_minutes: 15
 
 #### Text
 content::
-:::callout {title="What this session is for (Leon Lang)" tone="neutral"}
+<callout title="What this session is for (Leon Lang)" tone="neutral">
 
 The participants appreciate the spread of views on the question of AI danger, from "essentially solved" to "unsolvable", learn about model organisms as an approach to reduce uncertainty and learn more about threats, and learn about a view that demands a fundamental science to ensure AI safety. This session is important to capture the genuine uncertainty we face about AI risks, and prompts participants to form their own views.
 
-:::
+</callout>
 
 Spend about **20 minutes** reading the following texts, concentrating on the one most interesting to you.
 
-::card[[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core views on AI safety]]
+<card>[[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core views on AI safety]]</card>
 
 > Most important sections: "Our Approach: Empiricism in AI Safety", "The role of frontier models in AI safety" and "Taking a portfolio approach to AI safety".
 
-::card[[../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model organisms of misalignment]]
+<card>[[../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model organisms of misalignment]]</card>
 
 > Most important: everything before "Examples of Model Organisms [...]".
 
-::card[[../Lenses/yudkowsky-the-rocket-alignment-problem-gg9a4y8rewktle3tn|The rocket alignment problem]]
+<card>[[../Lenses/yudkowsky-the-rocket-alignment-problem-gg9a4y8rewktle3tn|The rocket alignment problem]]</card>
 
 #### Question: Open
 id:: e824e640-12c9-44c8-a214-c2aa38d76e8a

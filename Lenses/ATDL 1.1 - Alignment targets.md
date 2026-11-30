@@ -13,23 +13,23 @@ tutor_minutes: 15
 
 #### Text
 content::
-:::callout {title="What this session is for (Leon Lang)" tone="neutral"}
+<callout title="What this session is for (Leon Lang)" tone="neutral">
 
 The participants understand that there are different things we may want our AIs to be aligned *to*, and can reason through the differences and shortcomings of four well-known proposals. This helps them to disentangle conceptual from technical components of the alignment problem.
 
-:::
+</callout>
 
 Spend about **20 minutes** reading the following texts, concentrating on the one most interesting to you.
 
-::card[[../Lenses/yudkowsky-coherent-extrapolated-volition|Coherent extrapolated volition]]
+<card>[[../Lenses/yudkowsky-coherent-extrapolated-volition|Coherent extrapolated volition]]</card>
 
 > Most important: The first 2.5 pages in Section 3.
 
-::card[[../Lenses/christiano-clarifying-ai-alignment|Intent alignment]]
+<card>[[../Lenses/christiano-clarifying-ai-alignment|Intent alignment]]</card>
 
-::card[[../Lenses/anthropic-claudes-new-constitution|Claude's constitution overview]]
+<card>[[../Lenses/anthropic-claudes-new-constitution|Claude's constitution overview]]</card>
 
-::card[[../Lenses/lesswrong-corrigibility|Corrigibility]]
+<card>[[../Lenses/lesswrong-corrigibility|Corrigibility]]</card>
 
 #### Question: Open
 id:: 0b1ba920-63f4-4ffd-97ea-70edb352f8e2
