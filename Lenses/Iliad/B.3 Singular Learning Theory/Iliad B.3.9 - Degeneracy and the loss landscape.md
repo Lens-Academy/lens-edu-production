@@ -26,20 +26,20 @@ Recall the definitions of loss functions from Section 1. In what follows, we ass
 
 Let us begin with some basic observations about the relationship between degeneracy in parameter–function maps and directional derivatives in the loss landscape.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.13 (Directional derivatives of the loss).** Let $$L : {\mathcal{W}} \to {\mathbb{R}}$$ be a population loss function satisfying the assumptions described above.
 
 **(a)** Show that if $$\Phi$$ is degenerate at $$w$$ in direction $$v$$, then the directional derivative of the loss vanishes in the same direction: $$D_{v} L(w) = 0$$.
 
 **(b)** Suppose $${\mathcal{W}} = {\mathbb{R}}^{d}$$. Show that if $$d > 1$$, then for *any* $$w \in {\mathcal{W}}$$, there exists a nonzero $$v$$ such that $$D_{v} L(w) = 0$$.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Consider separately the cases $$\nabla L(w) = 0$$ and $$\nabla L(w) \neq 0$$.
 
-:::
-::::
+</callout>
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since $$L_{x,y}(w)$$ depends on $$w$$ only through $$\Phi(w)$$, we can write $$L_{x,y}(w) = \ell_{x,y}(\Phi(w))$$ for some functional $$\ell_{x,y}$$. If $$D_{v}\Phi(w) = 0$$, then $$\Phi(w + \epsilon v) = \Phi(w) + O(\epsilon^{2})$$ as $$\epsilon \to 0$$, and therefore $$L_{x,y}(w + \epsilon v) = \ell_{x,y}(\Phi(w) + O(\epsilon^{2})) = L_{x,y}(w) + O(\epsilon^{2})$$. Taking expectations over $$(x,y) \sim q$$,
 
@@ -53,7 +53,7 @@ so $$D_{v} L(w) = \lim_{\epsilon \to 0}\frac{L(w + \epsilon v) - L(w)}{\epsilon\
 
 If $$\nabla L(w) \neq 0$$, the orthogonal complement $$\nabla L(w)^{\perp}$$ has dimension $$d - 1 \geq 1$$ (since $$d > 1$$). Pick any nonzero $$v \in \nabla L(w)^{\perp}$$. Then $$D_{v} L(w) = \frac{v}{\|v\|}\cdot \nabla L(w) = 0$$.
 
-:::
+</callout>
 
 We see that parameter–function map degeneracy implies flat loss directions, but a vanishing directional derivative of the loss landscape is commonplace. To find a satisfying definition of degeneracy in a loss landscape, we must look at second-order information.
 
@@ -76,24 +76,24 @@ In particular, at a local minimum, $$H(w)$$ is positive semidefinite. We can the
 - A local minimum $$w$$ is **regular** (or **non-degenerate**, or **Morse**) if $$H(w)$$ is positive definite.
 - A local minimum $$w$$ is **degenerate** (or **non-Morse**) if $$H(w)$$ is singular (has a zero eigenvalue).
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.14 (Some examples of loss landscape degeneracy).** Consider the parameter space $${\mathcal{W}} = {\mathbb{R}}^{2}$$ with the identity parameter–function map $$\Phi = \mathrm{id}$$, so that we identify parameters with the functions they implement (cf., Exercise 2.1). Consider the family of loss functions $$L_{k,l}(a,b) = a^{2k}+ b^{2l}$$ for non-negative integers $$k$$ and $$l$$.
 
 **(a)** Show that the origin is a global minimum of $$L_{k,l}$$ for all non-negative $$k$$ and $$l$$. For which $$k$$ and $$l$$ is it the unique global minimum?
 
 **(b)** Show that if $$k = l = 1$$, then the origin is a non-degenerate (regular) minimum.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Compute the Hessian.
 
-:::
+</callout>
 
 **(c)** Show that if $$k > 1$$ and $$l \geq 1$$, then the origin is a degenerate minimum.
 
 **(d)** Show that if $$k = 0$$ and $$l \geq 1$$, then the origin is a degenerate minimum.
-::::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since $$a^{2k}\geq 0$$ and $$b^{2l}\geq 0$$ for all $$a, b \in {\mathbb{R}}$$ (using the convention $$0^{0} = 1$$), we have $$L_{k,l}(a,b) \geq 0$$ for $$k, l \geq 1$$, $$L_{k,l}(a,b) \geq 1$$ if $$k = 0$$ or $$l = 0$$, and $$L_{k,l}(a,b) = 2$$ if $$k = l = 0$$. At the origin, $$L_{k,l}(0,0) = 0^{2k}+ 0^{2l}$$, which equals $$0$$ if $$k \geq 1$$ and $$l \geq 1$$, equals $$1$$ if exactly one of $$k, l$$ is $$0$$, and equals $$2$$ if $$k = l = 0$$. In each case this matches the lower bound, so the origin is a global minimum.
 
@@ -117,7 +117,7 @@ which has a zero eigenvalue (from the first diagonal entry) regardless of the va
 
 **(d)** For $$k = 0$$ and $$l \geq 1$$: $$L_{0,l}(a,b) = 1 + b^{2l}$$. Since $$L_{0,l}$$ is independent of $$a$$, both $$\frac{\partial L}{\partial a}$$ and $$\frac{\partial^{2} L}{\partial a^{2}}$$ vanish identically. The Hessian at the origin has a zero first diagonal entry, so it is singular. The origin is a degenerate minimum.
 
-:::
+</callout>
 
 Note that the Hessian degeneracy in Exercises 2.14(c) and 2.14(d) arises for qualitatively different reasons. In Exercise 2.14(d), the loss is constant along the $$a$$-direction to all orders—a genuinely flat direction. In Exercise 2.14(c), the loss does increase along the $$a$$-direction, just more slowly than quadratically (as $$a^{4}$$, $$a^{6}$$, etc., depending on $$k$$). Moreover, different values of $$k$$ give different rates of increase. The Hessian cannot distinguish any of these cases: flat, quartic, and so on all appear the same from the perspective of the Hessian rank. We will later see approaches that can distinguish these degrees of degeneracy.
 
@@ -125,7 +125,7 @@ So much for defining loss landscape degeneracy. What is the relationship between
 
 The relationship is subtle, and generally depends on the choice of loss function. One natural setting in which to study this relationship is the *realisable statistical model:* given a parameter–distribution map and a parameter $$w_{0}$$, if we consider $$p_{w_0}$$ as the true data-generating distribution, the population negative log-likelihood loss will have a global minimum at $$w_{0}$$. The following exercise shows that in this setting, under mild regularity assumptions on the statistical model, degeneracy in the parameter–distribution map at $$w_{0}$$ implies that the global minimum $$w_{0}$$ is a degenerate global minimum of the loss landscape.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.15 (Realisable models and Hessian degeneracy).** Let $$\Psi : {\mathcal{W}} \to {\mathcal{D}}$$ be a parameter–distribution map with positive densities $$p(y \mid x, w)$$, twice-differentiable in $$w$$. Suppose data is generated from a fixed true parameter $$w_{0} \in {\mathcal{W}}$$, meaning $$q(y \mid x) = p(y \mid x, w_{0})$$. Consider the population negative log-likelihood loss
 
 $$
@@ -141,11 +141,11 @@ $$
 $$
 
 where $$s$$ is the score function from Definition 2.3.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Differentiate the identity $${\mathbb{E}}_{y \sim p(y \mid x, w)}[s(x, y, w)] = 0$$ (established in Exercise 2.11) with respect to $$w$$.
 
-:::
+</callout>
 
 **(b)** Show that the Hessian of $$L$$ at the true parameter $$w_{0}$$ equals the Fisher information matrix (Definition 2.4):
 
@@ -153,16 +153,16 @@ $$
 H(w_{0}) = I(w_{0}). \tag{33}
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Compute $$H(w) = -{\mathbb{E}}_{x}\, {\mathbb{E}}_{y \sim p(y \mid x, w_0)}[\nabla_{w}^{2} \log p(y \mid x, w)]$$, evaluate at $$w = w_{0}$$, and apply part (a).
 
-:::
+</callout>
 
 **(c)** Using the result of Exercise 2.12, conclude: if $$\Psi$$ is degenerate at $$w_{0}$$ in direction $$v$$, then $$H(w_{0})\, v = 0$$. Contrapositively, if $$H(w_{0})$$ is positive definite, then $$\Psi$$ is non-degenerate at $$w_{0}$$.
-::::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** From Exercise 2.11, $${\mathbb{E}}_{y \sim p(y \mid x, w)}[s_{j}(x,y,w)] = 0$$ for each component $$j$$ of the score, where $$s_{j} = \frac{\partial}{\partial w_{j}}\log p(y \mid x, w)$$. Differentiating with respect to $$w_{k}$$ and exchanging the derivative with the integral:
 
@@ -198,11 +198,11 @@ $$
 
 Contrapositively: if $$H(w_{0})$$ is positive definite, then $$\ker H(w_{0}) = \{0\}$$, so $$\ker I(w_{0}) = \{0\}$$, and $$\Psi$$ is non-degenerate at $$w_{0}$$.
 
-:::
+</callout>
 
 Exercise 2.15 shows that for the population negative log-likelihood at the true parameter, degeneracy of the parameter–distribution map implies a degenerate loss landscape. The converse does not hold in general, nor does the forward direction hold at arbitrary points in parameter space. The following exercise explores these subtleties through examples.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.16 (Contrasting parametric versus loss degeneracy).** **(a)** Observe that the identity parameter–function map on $${\mathcal{W}} = {\mathbb{R}}^{2}$$ is non-degenerate everywhere. With this in mind, what do your answers to Exercises 2.14(b), 2.14(c) and 2.14(d) exemplify about the logical relationship between parameter–function map degeneracy and loss landscape degeneracy?
 
 **(b)** Consider again the identity parameter–function map on $${\mathcal{W}} = {\mathbb{R}}^{2}$$. Consider the loss function $$L_{\circ}(a,b) = (a^{2} + b^{2} - 1)^{2}$$. Find a global minimum of $$L_{\circ}$$ and show that it is a degenerate critical point. What does this example reveal about the logical relationship between parameter–function map degeneracy and loss landscape degeneracy?
@@ -216,9 +216,9 @@ Exercise 2.15 shows that for the population negative log-likelihood at the true 
 1. Show that $$(0,0)$$ is a critical point and that $$\Phi$$ is degenerate in every direction at $$(0,0)$$.
 2. Compute the Hessian at $$(0,0)$$ and show it is nonsingular.
 3. What does this example reveal about the logical relationship between parameter–function map degeneracy and loss landscape degeneracy? Why does this not contradict Exercise 2.15?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The identity parameter–function map $$\Phi(a,b) = (a,b)$$ has Jacobian equal to the $$2 \times 2$$ identity matrix everywhere, so it is non-degenerate at every point. Exercise 2.14(b) shows that $$L_{1,1}$$ has a non-degenerate minimum: absence of parameter–function map degeneracy is consistent with absence of loss landscape degeneracy. Exercises 2.14(c) and 2.14(d) show that $$L_{2,1}$$, $$L_{0,1}$$, etc., have degenerate minima despite the parameter–function map being non-degenerate. This demonstrates that loss landscape degeneracy does not imply parameter–function map degeneracy.
 
@@ -270,4 +270,4 @@ which has determinant $$-1 \neq 0$$ (eigenvalues $$\pm 1$$). The Hessian is nons
 
 This does not contradict Exercise 2.15, which establishes $$H(w_{0}) = I(w_{0})$$ at the *true parameter* $$w_{0}$$, meaning $$\Phi(w_{0})$$ must equal the target. Here, $$\Phi(0,0) = 0 \neq 1$$, so $$(0,0)$$ is not the true parameter, and the identity does not apply.
 
-:::
+</callout>

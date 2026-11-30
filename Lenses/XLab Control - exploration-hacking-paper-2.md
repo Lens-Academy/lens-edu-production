@@ -18,22 +18,20 @@ source:: [[../articles/jang-exploration-hacking-can-llms-learn-to-resist-rl-trai
 from:: ## 3 Capability to Resist RL Training
 to:: Doing so before this threat materializes is both tractable and important.
 
-#### Callout: Appendix A.5: Future Work
-tone:: neutral
-collapse:: open
+<callout title="Appendix A.5: Future Work" tone="neutral" collapse="open">
 
 #### Article
 from:: ### A.5 Future Work
 to:: Comparative studies are needed to verify these hypotheses.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Jang, Eyon, Damon Falck, Joschka Braun, Nathalie Kirch, Achu Menon, Perusha Moodley, et al. "Exploration Hacking: Can LLMs Learn to Resist RL Training?" *arXiv*, Apr. 2026. [arxiv.org](https://arxiv.org/abs/2604.28182v1)
 *The reading for this part: the locked model organisms that resist RL capability elicitation, the countermeasures that detect them, the audit of whether frontier models reason about suppressing their own exploration, and the authors' future-work agenda (Appendix A.5).*
 
 XLab. "Exploration Hacking: Can LLMs Learn to Resist RL Training?" *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/exploration-hacking-paper)
 *The source lesson this page adapts.*
-:::
+</callout>

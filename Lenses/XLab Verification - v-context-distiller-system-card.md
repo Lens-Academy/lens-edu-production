@@ -1,6 +1,6 @@
 ---
 id: '1ab98ace-f7ba-4d8c-b4ec-b896614a7859'
-title: "Report: Claude Opus 4.7 System Card (fictional)"
+title: "Report: Claude Opus 4.7 System Card (Fictional)"
 tldr: "An AI company’s own report on its newest model’s capabilities, risks, and safety testing, written as a fictional teaching document. Read it here before you clip, as the exercise and the key are on the next page."
 summary_for_tutor: "One of the four report pages of the Distiller exercise; the learner chose this one in a choose-one group after the opening page (the five steps, the worked example and the warm-up question). This page carries the full text of the fictional Claude Opus 4.7 System Card. The learner works the report in the Distiller widget on the next page, which also holds all four keys, titled to be opened only after delivery. Do not reveal a key before they deliver. The system card is fictional and says so; treat its numbers as teaching material, not as facts about a released model."
 tags: [wip]
@@ -165,9 +165,9 @@ On ARC-AGI-2, Claude Opus 4.7 achieved a new high score for Opus-class models, a
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
-XLab. "1.3.1 Context distiller." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/context-distiller)
+<callout title="Works cited" tone="neutral" collapse="closed">
+XLab. "1.3.1 Context Distiller." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/context-distiller)
 *The source lesson this page adapts, including the Distiller's four reports and their keys.*
 
 The card is a fictional teaching document modeled on [Anthropic system cards](https://www.anthropic.com/system-cards).
-:::
+</callout>

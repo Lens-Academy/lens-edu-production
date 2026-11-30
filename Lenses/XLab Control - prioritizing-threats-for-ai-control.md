@@ -87,7 +87,7 @@ Respond in 120 to 200 words, short paragraphs, no lists. Name the strongest move
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan. "Prioritizing threats for AI control." *Redwood Research blog*, 19 Mar. 2025. [blog.redwoodresearch.org](https://blog.redwoodresearch.org/p/prioritizing-threats-for-ai-control)
 *The assigned reading: three clusters of misalignment threats, a ranked list of control priorities, and the argument that a rogue internal deployment can be worse than self-exfiltration.*
 
@@ -96,4 +96,4 @@ Shlegeris, Buck. "AI catastrophes and rogue deployments." *Redwood Research blog
 
 XLab. "Prioritizing threats for AI control." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/prioritizing-threats-for-ai-control)
 *The source lesson this page adapts.*
-:::
+</callout>

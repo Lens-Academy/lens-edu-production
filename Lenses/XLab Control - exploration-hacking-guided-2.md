@@ -131,10 +131,10 @@ feedback-instructions:: Reply in at most 80 words, short paragraphs, no lists. N
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Jang, Eyon, Damon Falck, Joschka Braun, Nathalie Kirch, Achu Menon, Perusha Moodley, et al. "Exploration Hacking: Can LLMs Learn to Resist RL Training?" *arXiv*, 2026. [arxiv.org](https://arxiv.org/abs/2604.28182)
 *The reading this lesson is built around; this part covers the opening of section 3 and section 3.1: the properties of a model organism of RL resistance and the unconditionally locked organisms.*
 
 XLab. "Exploration Hacking (guided)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/exploration-hacking-guided)
 *The source lesson this page adapts.*
-:::
+</callout>

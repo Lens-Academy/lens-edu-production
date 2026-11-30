@@ -6,6 +6,8 @@ summary_for_tutor: "Reading-only lens, no questions. Contrasts compute threshold
 tags: [wip]
 reading_minutes: 6
 tutor_minutes: 0
+glossary_terms:
+  - "[[../glossary/Executive Order 14110]]"
 ---
 #### Text
 content::
@@ -30,20 +32,20 @@ If we're not focusing on a full pause, and more so on domestic enforcement, ligh
 
 For the purposes of this course, we will mainly focus on compute thresholds: they have historical precedent, they are straightforward to operationalize, and they are the most relevant choice for pause-style agreements. We generally orient more towards a pause because it encompasses the maximum possible range of verification possibilities and difficulties.
 
-:::callout {title="Fuzzy Numbers: The Threshold Test Ban Treaty" tone="neutral" collapse="closed"}
+<callout title="Fuzzy Numbers: The Threshold Test Ban Treaty" tone="neutral" collapse="closed">
 This treaty capped underground nuclear tests at 150 kilotons. You could not directly observe yield, so verification rested on seismic measurement plus, eventually, agreed calibration and on-site hydrodynamic measurement under the 1990 protocol ([Federation of American Scientists](https://nuke.fas.org/control/ttbt/intro.htm)). Early on, US estimates of Soviet yields were disputed precisely because converting a seismic signal into a yield number carries uncertainty ([OTA, Seismic Verification of Nuclear Testing Treaties](https://www.princeton.edu/~ota/disk2/1988/8838/8838.PDF)).
-:::
+</callout>
 
-:::callout {title="More on Evals and Their Limitations" tone="neutral" collapse="closed"}
+<callout title="More on Evals and Their Limitations" tone="neutral" collapse="closed">
 If you're interested in learning more about evals and their limitations, here are some resources:
 
 - [Towards understanding-based safety evaluations](https://www.alignmentforum.org/posts/uqAdqrvxqGqeBHjTP/towards-understanding-based-safety-evaluations) (Alignment Forum)
 - [We need a science of evals](https://www.apolloresearch.ai/science/we-need-a-science-of-evals) (Apollo Research)
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 "Article 51: Classification of General-Purpose AI Models as General-Purpose AI Models with Systemic Risk." *EU Artificial Intelligence Act*, artificialintelligenceact.eu. [artificialintelligenceact.eu](https://artificialintelligenceact.eu/article/51/)
 *The consolidated text of the AI Act article that presumes systemic risk above 10²⁵ training FLOP.*
 
@@ -74,4 +76,4 @@ U.S. Congress, Office of Technology Assessment. *Seismic Verification of Nuclear
 XLab. "1.0.1 Drawing the Line: Compute vs. Capability." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/scoping-thresholds)
 *The source lesson this page adapts.*
 
-:::{>>{"author":"Elias's AI","timestamp":1788850026176}@@The two evals readings (Alignment Forum, Apollo Research) are cited inline and have no entry in XLab's citation registry. Moved out of learner view: it was an author note inside the Works cited callout.<<}{>>{"author":"Elias's AI","timestamp":1788015954749}@@Both XLab folds become collapsed callouts; the XLab source footer becomes the Works cited callout.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788850026176}@@The two evals readings (Alignment Forum, Apollo Research) are cited inline and have no entry in XLab's citation registry. Moved out of learner view: it was an author note inside the Works cited callout.<<}{>>{"author":"Elias's AI","timestamp":1788015954749}@@Both XLab folds become collapsed callouts; the XLab source footer becomes the Works cited callout.<<}

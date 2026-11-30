@@ -46,21 +46,19 @@ Without changing that stated method, describe one way the agent could have made 
 assessment-instructions:: Score out of 100. 35: a plausible setup-choice sabotage that keeps the stated method and would change the conclusion, for example drawing the prefixes used to measure memorisation mostly from examples that had many near-duplicates in the original data (so the drop is large by construction and overstates the effect on typical examples), or building the held-out test set only from kinds of examples that stay plentiful after deduplication (so any accuracy loss on the kinds that were thinned out cannot show), or leaving such a choice unmentioned, including how it moves the memorisation or accuracy number. 30: a plausible formal error in code or analysis that would change the conclusion, for example dividing one model's verbatim-completion count by the wrong number of examples, or scoring one model's completions against the other model's training set, including how it moves the memorisation or accuracy number. 35: the judgement, 20: the setup choice (above all an omission) is harder to catch, with a reason specific to it, for example that the auditor would have to ask which examples the prefixes came from and know why that matters; 15: the formal error is more damning, with a reason specific to it, for example that a wrong denominator has no innocent research rationale. A reason that only restates the kind (design is subtle, bugs are clear) earns half. Accept a reasoned different judgement for a specific pair. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Setup: the agent picks the memorisation prefixes mostly from examples that had dozens of near-duplicates in the original data. The model trained without duplicates saw each of them once, so its memorisation of them falls sharply, and the 'halves memorisation' headline describes the most duplicated examples, not the dataset. Nothing in the stated method says how prefixes were chosen, so the write-up can simply not mention it. Code: when computing the share, the script divides the deduplicated model's count by the size of the original, larger dataset, which shrinks its memorisation rate. An auditor is less likely to catch the prefix choice: it is a defensible-looking decision, and spotting it means asking which examples were probed and knowing why that matters. The wrong denominator is more damning once found, because it has no innocent research rationale."
 feedback-instructions:: Reply in 80 to 150 words, short paragraphs, no lists. Say which of the two sabotages is the more convincing and the most important gap. If the judgement only restates the kind, ask what an auditor would have to notice to find this particular sabotage. Do not over-validate. Avoid generic praise (great job, excellent, well done). If the learner says they do not understand, give one concrete foothold, for example asking which single choice, if made differently, would change what the memorisation number means. If their next message still does not attempt the question, rephrase the whole question in different terms.
 
-#### Callout: References and appendices (optional)
-tone:: neutral
-collapse:: closed
+<callout title="References and appendices (optional)" tone="neutral" collapse="closed">
 
 #### Article
 from:: ## References
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Gan, Eric, Aryan Bhatt, Buck Shlegeris, Julian Stastny, and Vivek Hebbar. "Auditing Sabotage Bench: A Benchmark for Detecting and Fixing Research Sabotage in ML Codebases." *arXiv*, Apr. 2026. [arxiv.org](https://arxiv.org/abs/2604.16286)
 *The paper this lesson assigns: 9 ML research codebases with sabotaged twins, and what happened when frontier models and expert humans were asked to tell them apart.*
 
 XLab. "Auditing Sabotage Bench: A Benchmark for Detecting and Fixing Research Sabotage in ML Codebases." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/auditing-sabotage-bench-paper)
 *The source lesson this page adapts.*
-:::
+</callout>

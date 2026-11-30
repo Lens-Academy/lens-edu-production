@@ -20,19 +20,19 @@ content::
 
 [Approximation is expensive, but the lunch is cheap](https://www.lesswrong.com/posts/gq9GR6duzcuxyxZtD/approximation-is-expensive-but-the-lunch-is-cheap)
 
-::card[[../../hoogland-approximation-is-expensive-but-the-lunch-is-cheap|Approximation is expensive, but the lunch is cheap]]
+<card>[[../../hoogland-approximation-is-expensive-but-the-lunch-is-cheap|Approximation is expensive, but the lunch is cheap]]</card>
 
 [Why and When Can Deep – but Not Shallow – Networks Avoid the Curse of Dimensionality: a Review](https://arxiv.org/pdf/1611.00740)
 
-::card[[../../poggio-why-and-when-can-deep-but-not-shallow-networks-avoid-the-curse-of-dimensionality-a-review|Why and When Can Deep but Not Shallow Networks Avoid the Curse of Dimensionality: a Review]]
+<card>[[../../poggio-why-and-when-can-deep-but-not-shallow-networks-avoid-the-curse-of-dimensionality-a-review|Why and When Can Deep but Not Shallow Networks Avoid the Curse of Dimensionality: a Review]]</card>
 
 *Discussion questions:*
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 The Universal Approximation Theorem says a one-hidden-layer network can approximate any continuous function to arbitrary accuracy. Why is this *not* an explanation for deep learning's success?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
@@ -40,11 +40,11 @@ Answer: because the number of neurons required is exponential, for generic smoot
 
 ::: %%
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 If approximating *arbitrary* smooth functions provably requires exponentially many parameters (the curse of dimensionality), then what must be true about the functions deep learning actually faces for it to work at all? What is a "depth separation" result and what does it suggest about the answer to this question?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 

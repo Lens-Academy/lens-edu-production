@@ -10,7 +10,7 @@ min_chat_messages: 2
 
 #### Text
 content::
-:::callout {title="What this page demonstrates" tone="blue"}
+<callout title="What this page demonstrates" tone="blue">
 An **Article segment**: the assigned reading rendered inside the lens, with its author, publication date and a link to the original, and with the parts you were not assigned collapsed rather than deleted. There are two excerpts below, and the second inherits the first one's source, so a multi-part reading is authored as a pair of start and stop anchors rather than as copied text.
 
 Then a **graded question**: you write an answer, a grader scores it against a rubric the author wrote and you never see, and a tutor responds to what you actually said.
@@ -18,7 +18,7 @@ Then a **graded question**: you write an answer, a grader scores it against a ru
 Then a **gated chat**. This page will not let you mark it complete until you have sent two messages to the tutor. That gate is one line in the source file, and it is the difference between a course you can click through and a course you have to do.
 
 The passage itself is real material from a real course, but you are not here to learn it. Skim it, then answer the question about what just happened to you.
-:::
+</callout>
 
 #### Article
 source:: [[../articles/wikipedia-existential-risk-from-ai]]
@@ -33,7 +33,7 @@ That is the claim, and the gorilla comparison is the argument for it. The next q
 from:: "Experts disagree on whether artificial general intelligence"
 to:: "increased focus on global [AI regulation]"
 
-#### Question
+#### Question: Open
 id:: b685392a-4e9c-4594-a12a-6d9311fcfdc3
 content::
 One or two sentences, thirty seconds.
@@ -56,6 +56,8 @@ Award a pass for any answer that names one real consequence. The main ones, in a
 
 Answers that only restate the question, or that describe a generic chatbot with no reference to the reading, do not pass.
 
+force-feedback:: first
+feedback-instructions::
 Response length: 60 to 110 words. Short paragraphs, no lists.
 
 Response style:
@@ -82,6 +84,6 @@ Keep replies to two or three short paragraphs. Ask one question at a time. Do no
 
 #### Text
 content::
-:::callout {title="Why the gate" tone="amber" collapse="closed"}
+<callout title="Why the gate" tone="amber" collapse="closed">
 Reading time is a bad proxy for learning, and completion clicks are a worse one. A lens can require a minimum number of tutor messages, a completed answer, or both, and the page shows a live checklist of what is still outstanding. Everything a learner writes here is the raw material for the test at the end of this module, and for the cohort report a facilitator sees before the group meets.
-:::
+</callout>

@@ -1,10 +1,10 @@
 ---
 id: '2149d2a6-5603-41b5-bb33-82957433f7be'
-title: "Reading a draft agreement"
+title: "Reading a Draft Agreement"
 tldr: "Practice on MIRI's draft ASI agreement: find where its obligations begin, what one of its prohibitions requires, where its verification method is set, and how a party gets out. Then, optionally, sort thirteen real and fictional clauses onto the seven organs every binding agreement has."
 summary_for_tutor: "Second page of the treaty anatomy lesson; the readings (the Swiss Practice Guide to International Treaties and the Texas Legislative Council's statute-reading tips) are on the page before it. The assignment: four questions on MIRI's draft agreement (the linked optional paper lens); the source lesson asks for any 3 of the 4; here all four are required. Then the optional Anatomy Drill, which is a widget: the page text above it names the seven organs (rule, claims, evidence, confidentiality bargain, adversary, institution and consequences, gap) plus the No-organ bin for advocacy, and the widget runs the drill, thirteen specimen texts placed one at a time by drag or tap onto those bins, commit then reveal, one retry on a wrong bin before the drill files the specimen, sources hidden until a specimen is placed (so do not name a specimen's source before the learner commits), and a closing results tally with a priority pick that has no right answer. Learner progress in the drill reaches you through the widget's saved state. The full text of the fictional Reykjavik Protocol stays on the page in a collapsed callout below the widget. When assessing treaty answers, ask for quotations from the text and attention to verbs (shall, may, must)."
 tags: [wip]
-reading_minutes: 30
+reading_minutes: 50
 tutor_minutes: 21
 ---
 #### Text
@@ -23,7 +23,7 @@ Read all 4 questions before beginning the examination of the agreement, then ans
 id:: 5c257204-3687-4257-a4f3-ecb75d22e20f
 content:: **1. Distinguish between non-binding and binding provisions**
 
-Examine the Preamble and Article I. Identify and mark the exact point at which the text begins to impose a binding obligation on a specific actor. Explain which grammatical or legal features distinguish the provisions on either side of this point.
+Examine the Preamble and Article I. Identify and mark the exact point at which the text begins to impose a binding obligation on a specific actor. Then describe the wording on both sides of that point: what grammatical or legal features does the Preamble use, and what features does Article I use? Quote words from each.
 
 Guidance: focus on the verbs used rather than on the section headings.
 placeholder:: Quote the words you are talking about.
@@ -33,7 +33,7 @@ feedback-instructions:: Say whether the learner quoted the words at the transiti
 
 #### Question: Open
 id:: e3c2359d-f159-4348-a44a-740924f23668
-content:: **2. Analyse the components of a prohibition**
+content:: **2. Analyze the components of a prohibition**
 
 Select one prohibition contained in Article IV, V, VI, or VIII. Identify:
 
@@ -51,7 +51,7 @@ feedback-instructions:: Go through the three requirement types in order, do, ref
 id:: 7d9b33a6-250c-41b3-aeb3-daae48c85383
 content:: **3. Locate the verification method**
 
-Name the prohibition you selected in Question 2 and determine where the method for verifying compliance is established. Is it:
+Name the prohibition you selected in Question 2 and determine where the primary method for verifying compliance is established. Is it:
 
 - specified in the relevant article;
 - set out in an annex;
@@ -59,11 +59,11 @@ Name the prohibition you selected in Question 2 and determine where the method f
 
 Support your conclusion with a quotation from the agreement.
 
-Guidance: compare Articles VII and IX.
+Guidance: compare your prohibition's article with Articles VII and IX.{>>{"author":"Lens EA's AI","timestamp":1795376884455}@@Diverges from XLab's framing (2026-11-22, Andreas, feedback #445): XLab's Q3 asks where "the method" is set and says only "compare Articles VII and IX". We ask for the "primary" method and say what to compare, because a learner spread the Article IV answer over all three places.<<}
 placeholder:: Quote the words you are talking about.
 assessment-instructions:: Score out of 100. The grader cannot see Question 2, so judge only the answer in front of you. 15: the answer names the prohibition it is about. 40: it places the verification method for that prohibition in the right one of three locations (in the article itself, in an annex, or left to an institution or other body to determine); naming the main location is enough. The right places: the training ban (Article IV), mainly left to the CTB (Article VII.1), though Article IV adds some measures; research restrictions (Article VIII), left to bodies (Article IX); chip production (Article VI), deferred to an annex; chip consolidation (Article V), listed in the article itself (V.4). 45: a quotation from the agreement that supports that placement, such as the article's own inspection or monitoring clause, a note that details will be set out in an Annex, or a clause leaving the choice of methods to the CTB or another body. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The training ban in Article IV: its verification method is mostly left to an institution. Article VII.1 says 'The methods used for verification will be determined and updated by the CTB'. Article IX does the same for research restrictions, leaving the mechanisms to the bodies it creates."
 force-feedback:: first
-feedback-instructions:: Say which of the three locations the learner chose and whether a quotation supports it; if none was given, name where in the agreement one would come from. If the answer does not say which prohibition it is about, ask for it in one line rather than guessing. Then, if Article VII was not compared with Article IX, say that the two prohibitions locate their methods differently and ask which of the two their own prohibition resembles. No praise.
+feedback-instructions:: Say which of the three locations the learner chose and whether a quotation supports it; if none was given, name where in the agreement one would come from. If the answer does not say which prohibition it is about, ask for it in one line rather than guessing. Then, if the answer did not look past its prohibition's own article, say that Articles VII and IX leave verification methods to the bodies they set up, and ask whether that changes where the primary method for their prohibition sits. No praise.
 
 #### Question: Open
 id:: 9071fd5b-8b0f-4dd0-80bf-93960ebca7af
@@ -105,7 +105,7 @@ source:: [[../widgets/anatomy-drill]]
 
 #### Text
 content::
-:::callout {title="The Reykjavik Protocol: full text" tone="neutral" collapse="closed"}
+<callout title="The Reykjavik Protocol: full text" tone="neutral" collapse="closed">
 The fictional agreement several specimens were drawn from. Two specimens used strengthened versions of Articles VI and VIII; the original text appears here.
 
 **Preamble.** The States Parties to this Protocol, recognizing that certain applications of advanced artificial intelligence may pose risks to international security, have agreed as follows:
@@ -129,17 +129,17 @@ The fictional agreement several specimens were drawn from. Two specimens used st
 **Article IX. Withdrawal.** A State Party may withdraw from this Protocol upon ninety days’ notice if it decides that extraordinary events related to the subject matter of this Protocol have jeopardized its supreme interests.
 
 **Article X. Review and amendment.** The thresholds and definitions in Article I may be amended by consensus of all States Parties at a Review Conference, the first of which shall convene three years after entry into force.
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Scher, Aaron, David Abecassis, Peter Barnett, et al. "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence." *arXiv*, Nov. 2025. [arxiv.org](https://arxiv.org/abs/2511.10783)
 *MIRI's draft international agreement to prevent the premature creation of artificial superintelligence, the treaty text several lessons read against.*
 
-Schenker, Claude. *Practice Guide to International Treaties*. Directorate of International Law, Swiss Federal Department of Foreign Affairs, 2023. [eda.admin.ch](https://www.eda.admin.ch/content/dam/eda/en/documents/publications/Voelkerrecht/Practice-Guide-to-International-Treatie-2023_EN.pdf)
+Schenker, Claude. *Practice Guide to International Treaties*. Directorate of International Law, Swiss Federal Department of Foreign Affairs, 2023. [eda.admin.ch](https://www.eda.admin.ch/en/publication?id=U3S1B7gHeC8q)
 *The Swiss drafting office's handbook: how a treaty is structured, how it is interpreted under the Vienna Convention, and model final clauses on signature, ratification, accession, entry into force, and withdrawal.*
 
-XLab. "1.1 Anatomy of a (pause) agreement." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/scoping-anatomy)
+XLab. "1.1 Anatomy of a (Pause) Agreement." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/scoping-anatomy)
 *The source lesson this page adapts, including the treaty assignment and the Anatomy Drill.*
-:::
+</callout>

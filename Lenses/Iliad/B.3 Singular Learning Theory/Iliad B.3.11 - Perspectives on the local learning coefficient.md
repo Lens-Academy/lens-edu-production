@@ -66,15 +66,15 @@ In the algebraic geometry literature, $$\lambda(w^{*})$$ is called the **real lo
 2. Equation (43) suggests that we can compute $$\lambda(w^{*})$$ analytically by constructing an explicit resolution of singularities for $$L(w) - L(w^{*})$$ and reading off the exponents. This is difficult in practice for neural network loss functions, but has been achieved for some architectures, as we will see in Section 3.3.
 3. In Section 4 we will state Watanabe's free energy formula connecting the Bayesian free energy to the LLC. The proof of this result makes repeated use of the monomialisation of the loss.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.8 (Computing the LLC via the RLCT).** Suppose that $$L(w) = w_{1}^{2k_1}\cdots w_{d}^{2k_d}$$ near $$w^{*} = 0$$, where $$k_{j} \geq 0$$ are integers with at least one $$k_{j} > 0$$. Show that
 
 $$
 \lambda(0) = \min_{j:\, k_j > 0}\frac{1}{2k_{j}}\,.
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The loss $$L(w) = w_{1}^{2k_1}\cdots w_{d}^{2k_d}$$ is already in monomial form, so the identity map $$g = \mathrm{id}$$ serves as a (trivial) resolution of singularities with $$dw = 1 \cdot du$$, i.e. $$h_{j} = 0$$ for all $$j$$. Substituting into (43) gives
 
@@ -82,13 +82,13 @@ $$
 \lambda(0) \;=\; \min_{j:\, k_j > 0}\frac{0 + 1}{2k_{j}}\;=\; \min_{j:\, k_j > 0}\frac{1}{2k_{j}}\,.
 $$
 
-:::
+</callout>
 
 **Local learning coefficient as a fractal dimension.**
 
 The LLC admits a geometric interpretation: it is a *fractal dimension* of the parameter space, as measured through the lens of the loss function. To make this precise, we recall a standard notion from fractal analysis.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 3.2 (Hölder exponent).** Let $$(X, \rho)$$ be a (pseudo-)metric space and $$\nu$$ a measure on $$X$$. The **Hölder exponent** (or **local dimension**) $$\alpha(x)$$ of $$\nu$$ at a point $$x \in X$$ is given by
 
@@ -102,11 +102,11 @@ $$
 \nu(B_{\epsilon}(x)) = O(\epsilon^{\alpha(x)}) \qquad \text{as }\epsilon \to 0.
 $$
 
-:::
+</callout>
 
 The Hölder exponent generalises the notion of dimension: when $$\nu$$ is the Lebesgue measure on $${\mathbb{R}}^{d}$$ and $$\rho$$ is the Euclidean metric, every point has $$\alpha(x) = d$$, but for measures concentrated on fractal sets the exponent can be non-integer. Notice that the formula (45) has a similar form to the definition of the local learning coefficient (38). To make this connection precise, we introduce a pseudo-metric induced by the loss function.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 3.3 (Loss pseudo-metric).** The **loss pseudo-metric** on $${\mathcal{W}}$$ is defined by
 
@@ -114,13 +114,13 @@ $$
 \rho(w,u) = |L(w) - L(u)|.  \tag{46}
 $$
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** $$\rho$$ is only a pseudo-metric as the distance between two distinct points can be zero.
 
-:::
+</callout>
 
 Under this pseudo-metric, the sublevel set (34) is precisely the $$\epsilon$$-ball around $$w^{*}$$:
 
@@ -130,15 +130,15 @@ $$
 
 so $$V(\epsilon) = \nu(B(w^{*}, \epsilon))$$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.9 (Holder exponent and learning coefficient).** Let $$\alpha(w^{*})$$ be the Hölder exponent of the Lebesgue measure on $${\mathcal{W}}$$ at $$w^{*}$$ under the loss pseudo-metric. Show that
 
 $$
 \lambda(w^{*}) = \alpha(w^{*}).
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Under the loss pseudo-metric $$\rho(w,u) = |L(w) - L(u)|$$, the $$\epsilon$$-ball centred at $$w^{*}$$ (within $$B(w^{*})$$) is
 
@@ -156,7 +156,7 @@ $$
 
 by Equation (39).
 
-:::
+</callout>
 
 \### 3.3 Local learning coefficients of deep linear networks
 
@@ -170,7 +170,7 @@ $$
 
 where $$q(x)$$ has full-rank covariance. The set of minima of this loss function is $$W_{0} = \{(A, B) : BA = B_{0} A_{0}\}$$. Aoyagi & Watanabe 2005 derived an exact formula for the learning coefficient at these minima.
 
-:::callout {title="Theorem" tone="green"}
+<callout title="Theorem" tone="green">
 
 **Theorem 3.4 (Aoyagi & Watanabe 2005).** For the two-layer DLN $$f_{A,B}(x) = BAx$$ with $$A \in {\mathbb{R}}^{H \times M}$$, $$B \in {\mathbb{R}}^{N \times H}$$, and true parameter $$(A_{0}, B_{0})$$ with $$r = {\mathrm{rank}}(B_{0} A_{0})$$, at any minimum $$w^{*} \in W_{0}$$ the local learning coefficient $$\lambda$$ and its multiplicity $$\mu$$ are given by the following cases:
 
@@ -189,9 +189,9 @@ where $$q(x)$$ has full-rank covariance. The set of minima of this loss function
 3. If $$N + H < M + r$$, then $$\mu = 1$$ and $$\displaystyle\lambda = \frac{HN - Hr + Mr}{2}$$.
 4. If $$M + N < H + r$$, then $$\mu = 1$$ and $$\displaystyle\lambda = \frac{MN}{2}$$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.10 (Learning coefficients of two-layer DLNs).** Consider the constant-width two-layer DLN from Exercise 2.9: $$y = BAx$$, where $$x \in {\mathbb{R}}^{m}$$ are the inputs, $$y \in {\mathbb{R}}^{m}$$ are the outputs, and $$A, B \in {\mathbb{R}}^{m \times m}$$ are linear transformations. The parameter space is $${\mathcal{W}} = {\mathbb{R}}^{2m^2}$$ and the parameters are the pair $$(A, B) \in {\mathcal{W}}$$.
 
 **(a)** Aoyagi & Watanabe do not assume the network is constant-width, like we do. Simplify their formula for $$\lambda$$ using this assumption.
@@ -199,9 +199,9 @@ where $$q(x)$$ has full-rank covariance. The set of minima of this loss function
 **(b)** How does the learning coefficient $$\lambda$$ depend on $$r$$, the rank of $$B_{0} A_{0}$$? Compare with the results of Exercise 2.9(d).
 
 **(c)** How does $$\lambda$$ compare with the effective parameter count $$d/2$$ of a regular model? What does this tell us about the role of singularities in the two-layer DLN?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** We first check which case of Theorem 3.4 applies. Setting $$M = N = H = m$$, the three conditions of Case 1 each reduce to $$m + r \leq 2m$$, i.e. $$r \leq m$$, which always holds. So we are always in Case 1. The parity condition is on $$M + H + N + r = 3m + r$$, which has the same parity as $$m + r$$.
 
@@ -245,4 +245,4 @@ even smaller. In fact $$\lambda < d/2$$ for every rank $$0 \leq r \leq m$$.
 
 This tells us that the two-layer DLN is singular at every point in its loss landscape, even at full-rank parameters.
 
-:::
+</callout>

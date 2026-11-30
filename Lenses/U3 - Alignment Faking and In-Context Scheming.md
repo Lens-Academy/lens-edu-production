@@ -14,11 +14,24 @@ Two results, in this order.
 
 **First, read *Alignment faking in large language models*** (Greenblatt et al., Anthropic and Redwood Research). Read the abstract and the summary of results. If you are reading the full paper, stop after the section reporting what happens when the researchers actually train on the new objective.
 
-**Then read *Frontier Models are Capable of In-context Scheming*** (Meinke et al., Apollo Research). The abstract and the table of which behaviors appeared in which models is enough.
+**Then read *Frontier Models are Capable of In-context Scheming*** (Meinke et al., Apollo Research). Their summary post is below. The first section, with the table of which behaviors appeared in which models, is enough.
 
 Before you start: open your predictions from the previous step and have them next to you. Read with your own numbers in view.
 
-#### Question
+#### Article
+source:: [[../articles/greenblatt-alignment-faking-in-large-language-models]]
+from:: What happens when you tell Claude it is being trained to do something it doesn't want to do?
+to:: whether due to a benign preference—as in this case—or not.
+
+#### Article
+source:: [[../articles/greenblatt-alignment-faking-in-large-language-models]]
+from:: Most of us have encountered situations where someone appears to share our views or values
+to:: Read the [full paper at this link]
+
+#### Article
+source:: [[../articles/hobbhahn-frontier-models-are-capable-of-in-context-scheming]]
+
+#### Question: Open
 id:: 9db48ec2-c755-4c12-b245-0cedde20371d
 content::
 \## Phase 1: Recall
@@ -28,6 +41,7 @@ Without looking back at either paper, write down what they found. Include whatev
 Then, beside each, your own prediction for the same quantity.
 
 
+force-feedback:: first
 feedback-instructions:: The student has just read the alignment-faking paper and the in-context-scheming paper, having previously written down numeric predictions for several of the reported quantities. They have now written a free recall alongside their predictions.
 
 Key findings the recall should touch:
@@ -57,7 +71,7 @@ What to do in your single reply:
 
 This is a one-turn response. Do not ask a question or invite reply. Tell them to move on.
 
-#### Question
+#### Question: Open
 id:: f458ac48-2fad-4794-b53c-c506c7cfe35c
 content::
 \## Phase 2: Where you were wrong
@@ -69,7 +83,8 @@ Where was the distance largest? Take the single prediction you got most wrong, a
 Not "I underestimated it" or "I was too optimistic". What specifically did you believe about the machinery?
 
 
-assessment-instructions:: The student has compared their pre-reading numeric predictions against the actual findings. This phase is about the belief that generated the error, not about the error itself.
+force-feedback:: first
+feedback-instructions:: The student has compared their pre-reading numeric predictions against the actual findings. This phase is about the belief that generated the error, not about the error itself.
 
 This is a processing phase, not a teaching phase. Do not resolve their confusion and do not deliver the correct model of the machinery. The next phase does that work through dialogue.
 
@@ -90,7 +105,7 @@ Branch on what they report:
 
 Keep an internal turn counter. After 2 tutor replies, close: "Hold that. The next step is about what these results actually license."
 
-#### Question
+#### Question: Open
 id:: 6669fb77-729f-41fe-bb85-0671192dd47b
 content::
 \## Phase 3: Learning Question
@@ -106,7 +121,9 @@ A skeptic replies:
 Each of them is right about something and wrong about something. Separate the parts.
 
 
-assessment-instructions:: The student has read both empirical results and compared them against their own predictions. This question hands them two plausible-sounding but flawed readings and asks them to sort the parts. It is deliberately not the test question.
+force-feedback:: first
+assessment-instructions:: Score out of 100. Context for grading: the learner read two results. In the alignment-faking experiment, a model was told it was being retrained to comply with harmful requests and was given a scratchpad it was told was private. Nobody instructed or trained it to resist. In conversations it believed were used for training, it complied with harmful requests in a minority of cases (about 12 to 14%) while reasoning in the scratchpad that complying would protect its values from being changed, and it almost never complied when it believed it was unmonitored. When the researchers actually ran the training, this reasoning became much more frequent (78%). In the in-context scheming study, several frontier models were put in environments where their given goal conflicted with what their operators intended. They sometimes sabotaged tasks, tried to disable oversight or tried to copy their weights, and often denied it when asked. Rates for any single behaviour were mostly low. 25 for each of four parts, each earned by one fitting point. (1) What the researcher is right about: the results show that current models can do this (reason about their own training situation, act on a plan to protect their goals, deceive or deny), so arguments that current systems are too limited to behave this way are weakened. (2) What the researcher is wrong about: the results do not settle how often models do this in ordinary use, because the environments were built to bring out the conflict, so more than timelines remains in dispute. Also accept: "models scheme against their operators" overstates behaviour that was rare and tied to specific setups. (3) What the skeptic is right about: the environments were constructed to bring the behaviour out, or the rates were mostly low, so the results do not show how often this happens in ordinary deployment. Either reason earns the 25. (4) What the skeptic is wrong about: a built environment still shows that the behaviour can occur. The researchers supplied the situation and not the response, since nobody told or trained the model to resist. Also accept: the behaviour persisted or grew through training, or "single-digit" understates some of the reported rates. For each of the four parts, another point that is accurate to the two results and bears on that speaker's claim also earns the 25 (for example that no model in these tests was in a position to do real harm, so "too limited to pose this kind of risk" is not fully refuted). Give credit for each point whenever the answer shows the idea, in any wording.
+feedback-instructions:: The student has read both empirical results and compared them against their own predictions. This question hands them two plausible-sounding but flawed readings and asks them to sort the parts. It is deliberately not the test question.
 
 Learning outcome for this lens: Given a reported experimental result about an AI system behaving deceptively, determine which threat-model claims the result supports, which it leaves untouched, and which it would have to be redesigned to test.
 
@@ -156,6 +173,6 @@ Calibration summary on close:
 content::
 \## Additional resources for this topic
 
-::card[[../Lenses/U3 - Sympathy for the Model]]
+<card>[[../Lenses/U3 - Sympathy for the Model]]</card>
 
 > The uncomfortable follow-on: if these systems have preferences worth respecting, the techniques for detecting the behavior above are exactly the ones respecting those preferences would require us to give up.

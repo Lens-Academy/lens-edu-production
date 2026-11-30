@@ -20,7 +20,7 @@ content::
 
 The unrolling formula (20) and the influence function (6) appear to be very different objects: one is a sum over training steps of Jacobian-propagated gradients, the other is a single inverse-Hessian-times-gradient computation at the endpoint. The following exercise shows that, in the right limit, unrolling converges to the classical influence function. The key observation, due to Mlodozeniec et al. 2025, is that the joint process $$(w_{t}, r_{t})$$, where $$r_{t} := \partial w_{t}/\partial\varepsilon\big|_{\varepsilon=0}$$ is the unrolling response, forms a *Markov chain*, and its limiting behavior can be analyzed with standard stochastic-approximation tools. This yields a convergence result that requires only that SGD reaches a local minimum, *not* that the loss is convex.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.2 (Convergence of unrolling to influence functions).** Consider the SGD update with an interpolated loss that downweights example $$z_{k}$$ by $$\varepsilon$$:
 
 $$
@@ -58,9 +58,9 @@ $$
 **ii.** Show that the component of $$r(t)$$ in the *null space* of $$H$$ grows linearly: if $$P_{0}$$ is the projector onto $$\ker(H)$$, then $$P_{0}\,r(t) = P_{0}\,r(0) + t\,P_{0}\nabla_{w} L(w^{*},z_{k})$$. Why does this component not converge? Under what condition on $$\nabla_{w} L(w^{*},z_{k})$$ does this runaway term vanish?
 
 The full result (Mlodozeniec et al. 2025, Theorem 2) is: on the set of SGD trajectories that converge to a local minimum, $$r_{t} \to r_{\mathrm{IF}}+ r_{\mathrm{NS}}$$ almost surely, where $$r_{\mathrm{NS}}\in \ker(H)$$. The influence function is the limiting response, up to a component in the flat directions of the loss.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *(a)* Differentiating (34) with respect to $$\varepsilon$$ at $$\varepsilon = 0$$: the first row is just the SGD update, independent of $$\varepsilon$$. For the response, the chain rule gives two contributions: the indirect effect through $$w_{t}(\varepsilon)$$ picks up the mini-batch Hessian (giving $$J_{t}\,r_{t}$$ as in Exercise 4.1), and the direct effect from the $$(1-\varepsilon\,\mathbf{1}[i=k])$$ factor contributes $$+(\eta_{t}/b)\,\mathbf{1}[k\in B_{t}]\,\nabla_{w} L(w_{t},z_{k})$$. This is (35). Given the current state $$(w_{t},r_{t})$$ and the batch selection $$B_{t}$$ (which is i.i.d. and independent of history), the next state $$(w_{t+1},r_{t+1})$$ depends only on $$(w_{t},r_{t})$$ — no earlier states are needed. This is the Markov property.
 
@@ -76,4 +76,4 @@ $$
 
 ii. Project the ODE onto $$\ker(H)$$: $$P_{0}\dot{r}(t) = -P_{0} H\,r(t) + P_{0}\nabla_{w} L(w^{*},z_{k}) = P_{0}\nabla_{w} L(w^{*},z_{k})$$, since $$P_{0} H = 0$$. Integrating: $$P_{0} r(t) = P_{0} r(0) + t\,P_{0}\nabla_{w} L(w^{*},z_{k})$$. This grows linearly unless $$P_{0}\nabla_{w} L(w^{*},z_{k}) = 0$$, i.e. unless the per-example gradient has no component in the Hessian null space. The null space of $$H$$ at a local minimum corresponds to flat directions along the minimum manifold; the response diverges if the perturbation "pushes" along these flat directions, because the optimizer has no restoring force.
 
-:::
+</callout>

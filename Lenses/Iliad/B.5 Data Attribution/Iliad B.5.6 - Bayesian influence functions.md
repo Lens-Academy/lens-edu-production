@@ -40,7 +40,7 @@ $$
 
 When $$\beta = \mathbf{1}$$ and the loss is a negative log-likelihood, this is the standard Bayesian posterior. When the losses are not log-likelihoods, $$p_{\beta}$$ is a *Gibbs measure*; the mathematics is identical.
 
-:::callout {title="Definition" tone="blue"}
+<callout title="Definition" tone="blue">
 
 **Definition 3.1 (Bayesian influence function).** The *Bayesian influence function* (BIF) of training example $$z_{i}$$ on the observable $$\phi$$ is the derivative of the posterior expectation of $$\phi$$ with respect to the sample weight $$\beta_{i}$$:
 
@@ -48,7 +48,7 @@ $$
 \mathrm{BIF}(z_{i},\phi) \;:=\; \frac{\partial}{\partial\beta_{i}}\,{\mathbb{E}}_{w\sim p_\beta}[\phi(w)]\bigg\rvert_{\beta=\mathbf{1}}.
 $$
 
-:::
+</callout>
 
 The definition is the natural Bayesian analogue of Definition 2.2: replace $$\phi(w^{*}(\beta))$$ with $${\mathbb{E}}_{p_\beta}[\phi(w)]$$. The following exercise shows that this derivative has a clean closed form. Recall that for two real-valued random variables $$X$$ and $$Y$$ defined on the same probability space, the *covariance* is
 
@@ -58,7 +58,7 @@ $$
 
 When $$X$$ and $$Y$$ are functions of the random parameter $$w\sim p$$, we write $$\mathrm{Cov}_{w\sim p}(X(w),Y(w))$$ to indicate that the expectation is taken over the posterior $$p$$. If $$\phi$$ is vector-valued ($$\phi:W\to{\mathbb{R}}^{d}$$), the covariance $$\mathrm{Cov}(X,\phi)$$ is the vector whose $$j$$-th entry is $$\mathrm{Cov}(X,\phi_{j})$$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (The BIF is a covariance).** Let $$p_{\beta}(w\mid\mathcal{D})$$ be the tempered posterior of Equation 8 and write $$p = p_{\mathbf{1}}$$ for the unperturbed posterior. By differentiating $${\mathbb{E}}_{p_\beta}[\phi(w)] = \int \phi(w)\,p_{\beta}(w\mid\mathcal{D})\,dw$$ with respect to $$\beta_{i}$$, show that
 
 $$
@@ -66,9 +66,9 @@ $$
 $$
 
 *Hint:* Write $$p_{\beta} \propto e^{-\sum_j \beta_j L(w,z_j)}\varphi(w)$$ and differentiate the ratio $$\int \phi\, p_{\beta}\,dw \,/\, \int p_{\beta}\,dw$$ using the quotient rule. The key identity is $$\partial_{\beta_i}\log Z(\beta) = -{\mathbb{E}}_{p_\beta}[L(w,z_{i})]$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Write $$Z(\beta) = \int \exp(-\sum_{j} \beta_{j} L(w,z_{j}))\,\varphi(w)\,dw$$ for the normalizing constant, so that
 
@@ -90,13 +90,13 @@ $$
 
 Structurally: in the classical IF, the "correlation" between $$L_{i}$$ and $$\phi$$ is mediated by the inverse Hessian acting on their gradients at a point; in the BIF it is mediated by the full posterior distribution. The inverse Hessian is how a Gaussian posterior would produce a covariance (as we will see in Exercise 3.2), so the BIF strictly generalizes the classical formula.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Statistical physics).** The identity $$\partial_{\beta_i}{\mathbb{E}}[\phi] = -\mathrm{Cov}(L_{i},\phi)$$ is a standard fluctuation–response relation in statistical physics: the response of an observable to a change in an external field equals the covariance of that observable with the conjugate energy.
 
-:::
+</callout>
 
 **Localization.**  Computing expectations over the global posterior $$p(w\mid\mathcal{D})$$ is generally intractable for neural networks, and we are typically interested in the behavior of a specific trained checkpoint $$w^{*}$$, not a global Bayesian average. Following Kreer et al. 2026, we *localize* the posterior by adding a Gaussian penalty centered at $$w^{*}$$:
 
@@ -120,7 +120,7 @@ $$
 
 where $$\eta_{t}\sim\mathcal{N}(0,\epsilon\, I)$$, $$B_{t}$$ is a mini-batch of size $$m$$ and $$\epsilon$$ is the step size. After a burn-in period, the iterates $$\{w_{t}\}$$ are approximately distributed according to $$p_{\gamma}$$, and the covariance in (11) is estimated by the sample covariance of $$(L(w_{t},z_{i}),\phi(w_{t}))$$ across draws. Running multiple independent chains from $$w^{*}$$ improves coverage.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 3.2 (Bayesian linear regression).** Take the linear regression setup of Exercise 2.2 with a Gaussian prior $$w\sim\mathcal{N}(0,\tau^{2}I)$$ added. The posterior is conjugate: $$w\mid\mathcal{D}\sim\mathcal{N}(\mu,V)$$ with $$V = (\tau^{-2}I + \sigma^{-2}A)^{-1}$$ and $$\mu = \sigma^{-2}V\sum_{i} x_{i} y_{i}$$. A direct Gaussian-moment computation applied to (9) with the observable $$\phi(w) = w$$ gives
 
@@ -130,4 +130,4 @@ $$
 
 where $$r_{j} = y_{j} - x_{j}^{\top}\mu$$ is the posterior-mean residual and $$\lambda := \sigma^{2}/\tau^{2}$$. This is the *damped* influence function with the damping parameter $$\lambda$$ equal to the ratio of observation noise to prior variance. In the flat-prior limit $$\tau\to\infty$$ we have $$\lambda\to 0$$, $$\mu\to w^{*}$$, and we recover the classical IF of Exercise 2.2.
 
-:::
+</callout>

@@ -40,11 +40,11 @@ source:: [[../widgets/human-reporting-protection]]
 #### Text
 content::
 
-:::callout {title="Two different thresholds: The report can travel without proving the case" tone="neutral" collapse="closed"}
+<callout title="Two different thresholds: The report can travel without proving the case" tone="neutral" collapse="closed">
 **Protection finding.** A statute can protect a person, subject, and recipient while leaving identity safeguards, technical competence, or authority unresolved.
 
 **Evidence finding.** Preserved and corroborated records may support one fact without supporting the larger allegation. The transmitted package must say exactly where that boundary lies.
-:::
+</callout>
 
 \## Audit the verifier
 
@@ -56,7 +56,7 @@ required:: true
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Organisation for the Prohibition of Chemical Weapons. "Verification Annex, Part X: Challenge Inspections Pursuant to Article IX." *Chemical Weapons Convention*. [opcw.org](https://www.opcw.org/chemical-weapons-convention/annexes/verification-annex/part-x-challenge-inspections-pursuant)
 *The CWC's managed-access rules: how an inspected state may shroud sensitive equipment and restrict analyses while challenge inspectors still resolve compliance questions.*
 
@@ -64,4 +64,4 @@ The CIGIE Quality Standards for Investigations and Brundage et al. (2026) are ci
 
 XLab. "2.4.2 Reporting and Protection." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/human-reporting-protection)
 *The source lesson this page adapts, including the Follow the report and Audit the verifier exercises.*
-:::
+</callout>

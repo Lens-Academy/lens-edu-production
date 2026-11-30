@@ -20,12 +20,13 @@ Read them in that order. The first is about being wrong; the second is about a g
 
 ---
 
-#### Question
+#### Question: Open
 id:: 3b0480ea-c35a-4c88-915d-a02db270d28d
 content::
 \## Phase 1: Recall
 Spend 2 minutes writing down everything you can remember from both readings, without looking back. Numbers, arguments, caveats, anything. No need to organize it. Using the speech to text feature is highly recommended here.
 
+force-feedback:: first
 feedback-instructions:: The student has just read Jacob Steinhardt's "AI Forecasting: One Year In" and METR's "Clarifying limitations of time horizon," and has written a free recall without looking back at either.
 
 Key content across the two readings:
@@ -61,7 +62,7 @@ What not to do:
 
 This is a one-turn response. Do not ask a question or suggest the student reply. Tell them to move on to the next step.
 
-#### Question
+#### Question: Open
 id:: 78f82614-2c06-4fc4-85fd-475bc5ba1885
 content::
 \## Phase 2: Processing
@@ -69,6 +70,7 @@ You put a number on the MATH benchmark before you read. Now you know what happen
 
 Take 2 minutes on how that landed. Where was your number, relative to the forecasters and to reality? What does it feel like to have been wrong, or right, in that particular way? What in either reading did you want to argue with? No need to organize it, just capture the reaction.
 
+force-feedback:: first
 feedback-instructions:: The student predicted a MATH benchmark result in a previous lens, has now read that professional forecasters said 12.7 percent while reality delivered 50.3 percent, and is reflecting.
 
 This is a processing phase, not a teaching phase. Help them articulate their reaction. Do not resolve it.
@@ -99,7 +101,7 @@ What not to do:
 - Adjudicate whether forecasting is worthwhile.
 - Let this run more than 2 tutor turns.
 
-#### Question
+#### Question: Open
 id:: fbef858a-1dba-47e1-bedf-1afcf7310c5f
 content::
 \## Phase 3: Learning Question
@@ -111,7 +113,9 @@ Every factual claim your colleague makes is true. The fit really is 0.97, it rea
 
 Where does the argument stop being licensed by the data? And what would you have to know, that is not on the chart, before the fourteen-month figure meant anything?
 
-assessment-instructions:: The student has read Steinhardt's forecasting scoreboard and METR's account of their own metric's limits, has recalled both, and has processed being graded against professional forecasters. This is the main discussion phase.
+assessment-instructions:: Score out of 100. 50: says where the argument goes beyond the data: the data so far (a good fit, even one that held across two architecture changes) describe only the three years already measured and do not establish that the trend continues over the range not yet observed, so the step from "it has fit so far" to a confident fourteen months is not supported. 50: names at least one thing that is not on the chart and that bears on whether the trend continues to 100 or on what reaching 100 would mean. Things that count: whether the remaining 39 points are as easy to gain as the first 61 or get harder near the ceiling (the items still unsolved may be unsolved for a reason). What produces the trend and whether that keeps operating. How often trends this regular continue without a break (a base rate). Whether reaching 100 on the benchmark means the underlying ability has arrived. Any one of these, or another sound one, earns the 50. Give credit for each point whenever the answer shows the idea, in any wording.
+force-feedback:: first
+feedback-instructions:: The student has read Steinhardt's forecasting scoreboard and METR's account of their own metric's limits, has recalled both, and has processed being graded against professional forecasters. This is the main discussion phase.
 
 The question is a deliberate wedge. It is not the test question. It hands the student a plausible-sounding but flawed extrapolation and asks them to locate where the license runs out, so the outcome is drawn out from a fresh angle rather than recited.
 
@@ -161,12 +165,12 @@ Safety and integrity:
 content::
 \## Additional resources for this topic
 
-::card[[../Lenses/Trends - The Base Rate For Breaks]]
+<card>[[../Lenses/Trends - The Base Rate For Breaks]]</card>
 
 > If the fit cannot tell you whether the trend continues, something has to. Katja Grace surveyed roughly fifty technological trends and measured how often large discontinuities actually occur, which turns a rhetorical question into a number.
 
 ---
 
-::card[[../Lenses/Trends - Reading A Curve Requires An Inside View]]
+<card>[[../Lenses/Trends - Reading A Curve Requires An Inside View]]</card>
 
 > Cole Wyeth's argument that the extrapolations people draw from capability curves quietly require knowing why the curve bends, and that nobody has that knowledge yet.

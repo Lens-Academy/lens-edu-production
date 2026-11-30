@@ -18,7 +18,7 @@ optional:: true
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Scher, Aaron. "Verifying Restrictions on Frontier AI Research." *arXiv*, June 2026. [arxiv.org](https://arxiv.org/abs/2606.28694)
 *A catalog of candidate mechanisms for verifying an international agreement that restricts frontier AI research, the paper this page embeds.*
-:::
+</callout>

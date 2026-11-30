@@ -27,15 +27,15 @@ Possible evidence includes:
 
 Yonadav Shavit’s 2023 compute-monitoring proposal decomposed a possible system into on-chip weight snapshots, records intended to support later verification of training, and supply-chain monitoring intended to prevent accumulation of untracked chips. This decomposition remains useful because it separates verification of a declared run from completeness of the fleet.
 
-:::callout {title="Source" tone="neutral" collapse="closed"}
+<callout title="Source" tone="neutral" collapse="closed">
 Y. Shavit, *What Does It Take to Catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring*, [arXiv 2303.11341](https://arxiv.org/abs/2303.11341), 2023.
-:::
+</callout>
 
 Proof-of-learning research shows both the promise and fragility of checkpoint-based verification. Jia and colleagues proposed proofs based on logged intermediate states. Subsequent work demonstrated adversarial constructions and serious weaknesses in the original approach. Choi, Shavit, and Duvenaud later proposed a broader toolkit for verifying claims about training data, while explicitly treating its tests as heuristic and noting substantial confidentiality and access assumptions.
 
-:::callout {title="Sources" tone="neutral" collapse="closed"}
+<callout title="Sources" tone="neutral" collapse="closed">
 H. Jia et al., *Proof-of-Learning: Definitions and Practice*, [arXiv 2103.05633](https://arxiv.org/abs/2103.05633), 2021. R. Zhang et al., *Adversarial Examples for Proof-of-Learning*, [arXiv 2108.09454](https://arxiv.org/abs/2108.09454), IEEE Symposium on Security and Privacy, 2022. C. Fang et al., *Proof-of-Learning Is Currently More Broken Than You Think*, [arXiv 2208.03567](https://arxiv.org/abs/2208.03567), revised 2023. J. Choi, Y. Shavit, and D. Duvenaud, *Tools for Verifying Neural Models’ Training Data*, [arXiv 2307.00682](https://arxiv.org/abs/2307.00682), 2023.
-:::
+</callout>
 
 Keep three claims separate:
 
@@ -47,9 +47,9 @@ Training transcripts and recomputation mainly address the first claim, with vary
 
 A June 2026 paper proposes a zero-knowledge architecture for frontier training claims, but it also identifies thirteen open problems and a critical requirement that has not yet been demonstrated at relevant scale: a zero-knowledge proof of backpropagation for a nontrivial model. Treat this as an ambitious research proposal, not evidence that zero-knowledge verification of frontier training is deployment-ready.
 
-:::callout {title="Source" tone="neutral" collapse="closed"}
+<callout title="Source" tone="neutral" collapse="closed">
 *Zero Knowledge Verification for Frontier AI Training Is Possible*, [arXiv 2606.05433](https://arxiv.org/abs/2606.05433), June 2026. The paper presents an architecture and estimates, while documenting open problems and unproven critical components.
-:::
+</callout>
 
 \#### Activity: buy assurance with a verification budget
 
@@ -63,10 +63,10 @@ feedback-instructions:: The learner has just read about reconstructing a declare
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Peigné, Pierre, Ky Nguyen, and Paul Wang. "Zero knowledge verification for frontier AI training is possible." *arXiv*, June 2026. [arxiv.org](https://arxiv.org/abs/2606.05433)
 *The 2026 proposal estimating a future ZK system could verify dense frontier training at roughly 2–10 percent overhead, while naming thirteen unresolved technical problems and the training architectures it does not yet cover.*
 
 XLab. "2.1.7 Reconstructing a Declared Training Run." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/hardware-reconstructing-run)
 *The source lesson this page adapts. Shavit (2023), Jia et al. (2021), Zhang et al. (2022), Fang et al. (2023) and Choi, Shavit and Duvenaud (2023) are cited inline above.*
-:::
+</callout>

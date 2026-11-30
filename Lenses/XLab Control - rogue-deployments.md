@@ -75,7 +75,7 @@ from:: My current sense is that if you implemented a simple AI control scheme li
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Shlegeris, Buck. "AI catastrophes and rogue deployments." *Redwood Research blog*, 3 June 2024. [redwoodresearch.substack.com](https://redwoodresearch.substack.com/p/ai-catastrophes-and-rogue-deployments)
 *The reading for this lesson, and the post that introduced the rogue deployment as a category of AI catastrophe.*
 
@@ -84,4 +84,4 @@ Greenblatt, Ryan. "Prioritizing threats for AI control." *Redwood Research blog*
 
 XLab. "AI catastrophes and rogue deployments." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/module-4/rogue-deployments)
 *The source lesson this page adapts.*
-:::
+</callout>

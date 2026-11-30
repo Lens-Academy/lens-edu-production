@@ -16,19 +16,19 @@ source:: [[../articles/greenblatt+buck-the-case-for-ensuring-that-powerful-ais-a
 from:: ### Without qualitatively wildly superhuman skills in problematic domains, evading careful control is probably difficult
 to:: We expect that companies that want to achieve control will need to consider it a core organizational priority.
 
-#### Callout: Quick recall
+<callout title="Quick recall">
 #### Question: Open
 id:: a8427af2-efc9-41b9-8c6a-65ba6006782c
 content:: What is "neuralese"? Name two ways it threatens control.
 assessment-instructions:: Score out of 100. 40: the definition, 20: an AI's reasoning, memory or communication with other AI instances (any one of these is enough) that 20: humans and monitors cannot interpret (it is not in readable text). 60: two ways it threatens control, 30 each, any two of: the red team can no longer be sure it matches the AI's plans; problematic reasoning can no longer be monitored; capabilities become harder to elicit; once AIs can pass arbitrary uninterpretable messages to each other, preventing coordination and collusion becomes virtually impossible. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "Neuralese is uninterpretable serial reasoning, memory, or communication between AI instances. It makes it harder to ensure the red team can match the AI's plans, to monitor for problematic reasoning, and to elicit capabilities; and once AIs can pass arbitrary uninterpretable messages to each other, preventing coordination and collusion is virtually impossible."
 feedback-instructions:: In at most five sentences: confirm what the learner got right and, if anything is missing or wrong, the most important thing, then state the model answer. Neuralese is uninterpretable serial reasoning, memory, or communication between AI instances. It makes it harder to ensure the red team can match the AI's plans, harder to monitor for problematic reasoning, and harder to elicit capabilities. And once AIs can pass arbitrary uninterpretable messages to one another, preventing coordination and collusion is virtually impossible. No follow-up questions; tell them to move on.
-#### End Callout
+</callout>
 
 #### Article
 from:: ## For how long will we have controllable and transformatively useful AI?
 to:: but it's plausible that we can hold off on building uncontrollable AI for at least several years which could suffice.
 
-#### Callout: Reasoning prompts: two worlds, two windows
+<callout title="Reasoning prompts: two worlds, two windows">
 #### Text
 content::
 The control window has two dimensions: capability room and calendar time. Here are two worlds that begin at the same moment.
@@ -87,17 +87,17 @@ What does the value of a control window actually depend on? Use the two worlds t
 placeholder:: Write your reasoning
 assessment-instructions:: Score out of 100. 50: what the value depends on, 25 each for at least two of: the capability of the trusted models you hold, how long you hold them, the share of their work aimed at what matters, how much of their ability you can actually elicit. 50: which is worth more, room or time, 30 for making the answer conditional on what safety progress is bottlenecked on rather than a flat preference, and 20 for tying a condition to a side, for example progress that waits on insights only more capable models can supply favours capability room (World A), progress that waits on labour we already know how to do favours time (World B). Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "A window is worth what comes out of it. Roughly, that value is a product of four terms: the capability of the trusted models you hold, the time you hold them, the share of their work aimed at what matters, and how much of that ability you can actually elicit. World A is rich in the first term, World B in the second, and neither picture tells you the other two. Which term dominates depends on what safety progress is bottlenecked on. If progress waits on insights that only more capable models can supply, room dominates: A's four generations beat B's years. If progress waits on labor, on running the experiments, evaluations, and hardening we already know how to do, time dominates: B's long dwell wins. If progress waits on elicitation, on getting scheming models to genuinely try, neither room nor time helps until that term moves. One of these terms is also a lever. Better control protocols raise the frontier, which raises the capability of the most powerful model you can still trust: control research buys window in the room dimension."
 feedback-instructions:: In at most eight sentences, say what the learner's answer got right and, if anything is missing or wrong, the most important thing, then give the resolution. A window is worth what comes out of it, roughly the product of four terms: the capability of the trusted models you hold, the time you hold them, the share of their work aimed at what matters, and how much of that ability you can actually elicit. World A is rich in the first, World B in the second, and neither picture tells you the other two. Which term dominates depends on the bottleneck: if safety progress waits on insight only stronger models supply, room wins; if it waits on labor, time wins; if it waits on elicitation, neither helps until that term moves. One term is a lever, because better control protocols raise the frontier and so raise the capability of the most powerful model you can still trust, which means control research buys window in the room dimension. Close with the open question: in our world, which term is the bottleneck?
-#### End Callout
+</callout>
 
 #### Article
 from:: # Implications and proposed actions
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, and Buck Shlegeris. "The case for ensuring that powerful AIs are controlled." *AI Alignment Forum*, 24 Jan. 2024. [alignmentforum.org](https://www.alignmentforum.org/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled)
 *The reading this lesson is built from: the sections on why evading careful control is hard, how long the control window lasts and what labs, the public and researchers should do, with the post's appendices.*
 
 XLab. "The case for ensuring that powerful AIs are controlled." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/the-case-for-controlling-powerful-ais)
 *The source lesson this page adapts.*
-:::
+</callout>

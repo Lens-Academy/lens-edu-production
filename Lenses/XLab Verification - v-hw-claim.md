@@ -44,7 +44,7 @@ Hardware-rooted cryptography is often strongest on authenticity. Carefully desig
 
 \#### Initial claim map
 
-The opening puzzle is the attestation-token scenario from [[../Lenses/XLab Verification - v-hw-attestation|the unit's opening page]].
+The opening puzzle is the attestation-token scenario from [[../Lenses/XLab Verification - v-hw-attestation|the unit's opening page]]: during a three-month AI pause, a laboratory sends the verification authority a valid cryptographic statement from each of the 20,000 accelerators in its declared cluster. The laboratory says the tokens prove that the cluster complied.
 
 #### Question: Open
 id:: aff4f378-14ef-4cd4-b12d-249c4c66644e
@@ -59,7 +59,7 @@ feedback-instructions:: The learner has just read this page and completed three 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "2.1.1 Start With the Claim, Not the Mechanism." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/hardware-claim)
 *The source lesson this page adapts.*
-:::
+</callout>

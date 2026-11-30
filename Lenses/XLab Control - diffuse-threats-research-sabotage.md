@@ -36,8 +36,7 @@ feedback-instructions:: One turn, at most four sentences: say plainly what the l
 #### Article
 from:: **Untargeted online training:**
 
-#### Callout: Practice: where on the spectrum?
-tone:: amber
+<callout title="Practice: where on the spectrum?" tone="amber">
 
 #### Question: Open
 id:: 244d671b-02e3-4a48-a366-1a0e71fd9e96
@@ -54,16 +53,16 @@ placeholder:: Take (a), (b), then (c)
 assessment-instructions:: Score out of 100. 30: (a), 10: concentrated (one highly incriminating action); 10: incrimination has the most grip (catch and hold such an action for review, a confirmed case is strong evidence); 10: training has little grip, with one example at most and the harm done before training could act. 30: (b), 10: diffuse (many omissions, each only weak evidence); 10: training on a signal of research quality across all its work has the most grip, since there are many samples; 10: incrimination fails, since without knowing how often an honest model leaves out such experiments no number of omissions proves intent. 40: (c), 10: in the middle (dozens of actions, each mildly to moderately suspicious); 15: training harder on the most suspicious reviews has the most grip; 15: why the others have less: each missed bug is plausibly honest, which weakens incrimination, and even training has too few bad examples among thousands of reviews. Give credit for each point whenever the answer shows the idea, in any wording. Cap at 50 if the answer places the cases by how harmful they are rather than by how many actions they need and how incriminating each is. Model answer, for the feedback, not a grading checklist: "(a) Concentrated: one action, and swapping in a modified weights file is highly incriminating if seen. Incrimination has grip: flag and hold such actions for review before they take effect, and a confirmed instance is strong evidence of intent. Training has little grip: there is one example at most, and the harm is done before training could act. (b) Diffuse: it needs many actions, and each omission is at most weak evidence, since leaving out an experiment looks like an honest judgement call. Training has more grip: training on a signal of research quality across all of its work uses the many samples. Incrimination has little grip: without knowing how often an honest model would leave out such experiments, no number of mildly suspicious omissions proves intent. (c) In the middle: dozens of actions, each mildly to moderately suspicious (a missed bug is often an honest miss, but some are the kind a careful reviewer would flag). Training harder on the most suspicious reviews has the most grip: a monitor can pick out the reviews where approved bugs look worst and the model can be trained hardest on those, which works where bad actions are too rare among all reviews for even training to have much effect. Incrimination is weak, since each miss is plausibly honest, though a pattern across many misses might become evidence if one knew how often an honest reviewer misses such bugs; evenly spread training has too few bad examples among thousands of reviews."
 feedback-instructions:: In at most four sentences: say what the learner got right, then give whichever part of the model answer they missed. If they sorted by harm, say plainly that the axis is action count and evidence per action. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Note on terminology" tone="blue"}
+<callout title="Note on terminology" tone="blue">
 This post uses "concentrated"/"diffuse" to describe failures involving few or many actions, while explicitly noting that this wasn't settled. Earlier Redwood writing used "auditing failures," "distributed threats," and "[[../Lenses/XLab Control - handling-non-concentrated-failures|non-concentrated failures]]" for the diffuse category, and in conversation Redwood had mostly used "high-stakes"/"low-stakes", a pair they avoided in writing because "low-stakes" confuses readers unfamiliar with Paul Christiano's [low-stakes alignment](https://www.alignmentforum.org/posts/TPan9sQFuPP6jgEJo/low-stakes-alignment) decomposition, from which the pair descends (Redwood's 2022 adversarial-training project was already framed as "high-stakes alignment"). This post closes by polling readers on which pair to use going forward, but since writing, Redwood's usage has mostly become standardized:
 
 - **For failures and threats themselves: "concentrated" vs. "diffuse."** A *concentrated* failure is one where catastrophe arrives in so few actions or so short a time window ("latency-concentrated") that auditing never gets a look before it's too late; each bad action is highly incriminating if caught. A *diffuse* failure is one where catastrophe requires many actions over a long horizon, each of which looks only weakly suspicious under investigation (research sabotage, sandbagging).
 - **For the two subfields of control: "high-stakes control" and "diffuse control."** That is, "high-stakes" won on the concentrated side and "diffuse" won on the other, which is asymmetric, but both are short adjectives that compose well ("diffuse control team," "high-stakes control setting"). "Concentrated control" and "low-stakes control" did not catch on in writing.
-:::
+</callout>
 
 \## Where this goes next
 
@@ -71,7 +70,7 @@ The concentrated/diffuse split is the seam the rest of the curriculum is cut alo
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Hebbar, Vivek. "How can we solve diffuse threats like research sabotage with AI control?" *Redwood Research blog*, 30 Apr. 2025. [redwoodresearch.substack.com](https://redwoodresearch.substack.com/p/how-can-we-solve-diffuse-threats)
 *The reading for this lens: the post that introduces the concentrated-to-diffuse spectrum and argues that online training and incrimination cover opposite ends of it.*
 
@@ -80,4 +79,4 @@ Christiano, Paul. "Low-stakes alignment." *AI Alignment Forum*, 30 Apr. 2021. [a
 
 XLab. "How can we solve diffuse threats like research sabotage with AI control?" *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/diffuse-threats-research-sabotage)
 *The source lesson this page adapts.*
-:::
+</callout>

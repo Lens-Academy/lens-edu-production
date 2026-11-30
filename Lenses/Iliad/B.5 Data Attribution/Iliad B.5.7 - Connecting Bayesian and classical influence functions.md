@@ -20,7 +20,7 @@ content::
 
 As we have seen in the SLT day, tools involving the Hessian are usually a low-order approximation of an expansion. This is also true for influence functions: In the non-degenerate case the classical IF is the leading-order term of the BIF under a Laplace approximation. The following exercise makes this precise by computing a power series expansion of the BIF covariance and identifying the classical IF as the leading-order term. The argument follows Kreer et al. 2026, Appendix A.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.2 (Power series expansion of Bayesian influence functions).** Let $$w^{*}$$ be a local minimum of the training loss $$L(w) = \sum_{i=1}^{n} L(w,z_{i})$$ with positive-definite Hessian $$H = \nabla_{w}^{2} L(w^{*})$$. Write $$\Delta w = w - w^{*}$$, and abbreviate $$g_{\phi} = \nabla_{w}\phi(w^{*})$$, $$H_{\phi} = \nabla_{w}^{2}\phi(w^{*})$$ for the gradient and Hessian of the observable, and $$g_{i} = \nabla_{w} L(w^{*},z_{i})$$, $$H_{i} = \nabla_{w}^{2} L(w^{*},z_{i})$$ for the per-sample loss.
 
 **(a)** **(Laplace approximation.)** Consider the posterior $$p(w\mid\mathcal{D}) \propto e^{-L(w)}\,\varphi(w)$$. Taylor-expand $$L(w)$$ to second order around $$w^{*}$$, using the fact that $$\nabla L(w^{*}) = 0$$ at a minimum. Argue that for large $$n$$ the quadratic term in $$L$$ dominates the prior $$\varphi$$, and conclude that
@@ -68,9 +68,9 @@ $$
 $$
 
 This is precisely the damped influence function of Equation 6, with the localization strength $$\gamma$$ playing the role of the damping parameter $$\lambda$$. The local BIF is thus a natural, higher-order generalization of the damped IF: it agrees at leading order and includes all the corrections from parts (b)–(d) with $$H^{-1}$$ replaced by $$(H + \gamma I)^{-1}$$.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *(a)* The log-posterior is $$\log p(w\mid\mathcal{D}) = -L(w) + \log\varphi(w) + \mathrm{const}$$. Taylor-expanding $$L(w)$$ around the minimum $$w^{*}$$:
 
@@ -130,10 +130,10 @@ which is the damped IF of Equation 6 with $$\gamma$$ in the role of $$\lambda$$.
 
 *(f)* Summary: For regular (non-singular) models, the posterior is approximately Gaussian (Bernstein–von Mises), the Taylor expansion converges, and the $$(1,1)$$ term dominates (it scales as $$O(1/n)$$ while higher terms scale as $$O(1/n^{2})$$ and beyond). The classical IF is a good approximation because it *is* the leading term. For singular models (neural networks), the posterior is concentrated on a positive-dimensional variety, not at an isolated point. The Laplace approximation fails: the Hessian has a large null space, the posterior is non-Gaussian, and the Taylor series does not converge around $$w^{*}$$. In this regime, the BIF — defined as an exact covariance under the true posterior — captures the full geometry, while the classical IF is at best the leading term of an expansion that does not converge. The BIF is the fundamental object; the IF is the Gaussian shadow it casts.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark.** We conclude that the classical (damped) IF is the leading term of the (local) BIF under a Laplace approximation. For non-singular models with enough data, the Laplace approximation converges and the higher-order terms are small. But for singular models (neural networks), the Laplace approximation fails, the posterior is not Gaussian, and the BIF captures geometry that the classical IF cannot see.
 
-:::
+</callout>

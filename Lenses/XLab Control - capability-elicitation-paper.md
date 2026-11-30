@@ -25,21 +25,19 @@ Elicitation failures that occur naturally are hard to study, because only a few 
 source:: [[../articles/greenblatt-stress-testing-capability-elicitation-with-password-locked-models]]
 to:: our study may guide future model evaluation efforts by providing a methodology to stress-test capability elicitation techniques.
 
-#### Callout: References and appendices (optional)
-tone:: neutral
-collapse:: closed
+<callout title="References and appendices (optional)" tone="neutral" collapse="closed">
 
 #### Article
 from:: ## References
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, Fabien Roger, Dmitrii Krasheninnikov, and David Krueger. "Stress-Testing Capability Elicitation With Password-Locked Models." *arXiv*, May 2024. [arxiv.org](https://arxiv.org/abs/2405.19550)
 *The paper this lesson assigns: password-locked models as a way to test whether fine-tuning can pull a capability back out of a model that is hiding it.*
 
 XLab. "Stress-Testing Capability Elicitation." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/capability-elicitation-paper)
 *The source lesson this page adapts.*
-:::
+</callout>

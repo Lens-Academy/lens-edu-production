@@ -103,9 +103,9 @@ to:: In other words, these capabilities of $\pi^{\text{strong}}$ will (by defaul
 
 #### Text
 content::
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 The construction resembles backdoored models, most closely the [Sleeper Agents](https://arxiv.org/abs/2401.05566) setup, in which a trigger phrase inserted during training controls a conditional behavior. The two differ in direction. In a backdoored model the trigger produces unwanted behavior, and the associated research question is how to remove or avoid that behavior. In a password-locked model the trigger produces wanted capability, and the research question is how to elicit that capability without the trigger. (The paper's own comparison is in Appendix D.3, in the optional references and appendices at the end of parts 2 and 3.)
-:::
+</callout>
 
 #### Text
 content::
@@ -145,7 +145,7 @@ content::
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, Fabien Roger, Dmitrii Krasheninnikov, and David Krueger. "Stress-Testing Capability Elicitation With Password-Locked Models." *arXiv*, May 2024. [arxiv.org](https://arxiv.org/abs/2405.19550)
 *The paper these three parts walk through. This part covers the introduction and section 2, which defines password-locked models.*
 
@@ -169,4 +169,4 @@ van der Weij, Teun, Felix Hofstätter, Ollie Jaffe, et al. "AI Sandbagging: Lang
 
 XLab. "Stress-Testing Capability Elicitation (guided)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/capability-elicitation-guided)
 *The source lesson this page adapts.*
-:::
+</callout>

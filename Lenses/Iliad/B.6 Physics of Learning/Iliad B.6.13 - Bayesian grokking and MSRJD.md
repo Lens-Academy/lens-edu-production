@@ -25,7 +25,7 @@ The alternative walkthrough takes the opposite starting point. Delayed, abrupt g
 
 *Warm-up.* Before any statistical mechanics, it helps to know concretely what the network is trying to become. Gromov (Gromov 2023) writes down *exact* weights for a two-layer network with quadratic activation that solve modular addition: the first-layer weights are plane waves on $$\mathbb{Z}_{P}$$ — entries $$\cos(2\pi k n/P)$$, $$\sin(2\pi k n/P)$$ at various frequencies $$k$$ — and the quadratic activation's product-to-sum identities convert them into the required functions of $$(n+m) \bmod P$$. Skim (Gromov 2023) just long enough to believe this. The lesson is that "the Fourier coefficients of the first-layer weights" becomes the obvious coordinate system for measuring how much structure a network has actually learned.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 Some translations from the paper's language into that of these notes:
 
@@ -36,9 +36,9 @@ Some translations from the paper's language into that of these notes:
 - *GFL ("Gaussian feature learning") phase*: refers to a disordered phase, in which the single-neuron posterior is a Gaussian, centered at zero overlap with the teacher's structure; the kernel adapts only perturbatively.
 - *Mixed phase*: a finite fraction of neurons shift to nonzero overlap (here: onto Fourier modes of the task) while the rest remain Gaussian; this *coexistence* is a signal of a first-order transition, cf. Section 2.6.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.6 (Grokking as a first-order phase transition).** Read (Rubin et al. 2024) as assigned above, and answer the following, citing where in the paper each answer lives. (Parts (a)–(e) have exact counterparts in Exercise 5.5, the other walkthrough; its part (f) is the shared comparison question.)
 
 **(a)** *What scaling limit is taken?* Look for where the output-layer weight decay is fixed, and for the phrase "mean-field scaling." How does the paper's scaling relate to the parametrization (5.7) and to the $$\gamma$$-dial of Section 5.4? Careful — this is subtler than it looks: in an *equilibrium* (Bayesian) framework there is no learning rate, so which part of Section 5.2's scaling prescription survives, and in what combination?
@@ -50,9 +50,9 @@ Some translations from the paper's language into that of these notes:
 **(d)** *What parameter is tuned* to cross the phase transition in the paper's phase diagrams?
 
 **(e)** *Where did the time go?* Grokking is a statement about training *time*, yet the paper computes a static equilibrium ensemble. How does a first-order transition in an equilibrium free energy produce *delayed, abrupt* generalization in a training run? Compare, line by line, with the metastability discussion for the Ising perceptron in Section 2.6.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** A Bayesian two-layer network $$f(x)=\sum_{i=1}^{N} a_{i}\,\phi(w_{i}\cdot x)$$ whose readout prior (set by the output-layer weight decay) has variance $${\mathbb{E}}[a_{i}^{2}]=\sigma_{a}^{2}/N$$; the limit taken is $$N\to\infty$$ *together with* $$\sigma_{a}^{2}\to 0$$ — the paper's "mean-field scaling" — plus the EK (dense-data) approximation. The subtlety: at equilibrium, only the *induced prior on functions* matters. For the linear readout, a prefactor $$\kappa$$ in $$f=\kappa\sum_{i} a_{i}\phi$$ and a prior variance $$\sigma^{2}$$ for $$a_{i}$$ enter the function-space prior only through the product $$\kappa^{2}\sigma^{2}$$ (a Gaussian change of variables). So the mean-field parametrization (5.7) — prefactor $$1/N$$, order-one weights — corresponds to *bare* readout variance $$\propto 1/N^{2}$$, while variance $$\sigma_{a}^{2}/N$$ at *fixed* $$\sigma_{a}^{2}$$ would be precisely the standard GP scaling of Section 3. The mean-field regime is the additional suppression $$\sigma_{a}^{2}\to0$$. Meanwhile the other half of Section 5.2's prescription — the learning-rate rescaling (5.14) — has no equilibrium counterpart at all: the learning rate drops out of the stationary distribution (Section 2.1). In the language of the $$\gamma$$-dial: gradient-flow scalings are classified by (prefactor, initialization, learning rate) jointly, but their Bayesian shadows are classified by the single combination $$\kappa^{2}\sigma^{2}$$.
 
@@ -64,7 +64,7 @@ Some translations from the paper's language into that of these notes:
 
 **(e)** In equilibrium there is no time; the free-energy crossing itself is instantaneous. The time-dependence of grokking is the *dynamical* lag of a first-order transition: Langevin training equilibrates quickly *within* the metastable disordered basin — which is enough to drive the train loss to zero (memorization is easy there) while test accuracy stays at chance — and only much later escapes to the thermodynamically dominant mixed phase, whereupon test accuracy jumps. This is precisely the Ising-perceptron story of Section 2.6: the information needed to generalize is present in the data well before the dynamics finds the ordered state, so capability arrives "abruptly and later than it should."
 
-:::
+</callout>
 
 \## 6. Non-equilibrium physics, MSRJD, and DMFT
 
@@ -143,7 +143,7 @@ Correlators of $$\tilde x$$ compute responses to kicks. Causality is built in: $
 
 [^3]: As a point of notation, $$\eta$$ and $$\zeta$$ are also commonly used for noise, and we will distinguish between discrete and continuum delta functions as $$\delta_{ij}$$ and $$\delta(t-t')$$ respectively.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.1 (The Ornstein–Uhlenbeck process and the FDT).** **(a)** Fill in the noise average leading to (6.7).
 
 **(b)** For the linear drift $$f(x) = -k x$$ (the Ornstein–Uhlenbeck process), compute the stationary correlation and response functions, either by Fourier transforming the quadratic action or by solving the SDE directly: $$C(\tau) = \frac{D}{2k}e^{-k|\tau|}$$ and $$R(\tau) = \theta(\tau)\, e^{-k\tau}$$.
@@ -151,9 +151,9 @@ Correlators of $$\tilde x$$ compute responses to kicks. Causality is built in: $
 **(c)** Verify the fluctuation–dissipation theorem $$T R(\tau) = -\partial_{\tau} C(\tau)$$ for $$\tau>0$$, with $$T = D/2$$.
 
 **(d)** Explain, from the discrete-time construction, why $$\left\langle \tilde x(t) \tilde x(t') \right\rangle= 0$$ and why $$R$$ is causal.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** The white-noise measure is Gaussian with $$\langle \xi(t)\xi(t')\rangle = D\,\delta(t-t')$$, so $$\big\langle e^{-i\int \tilde x\, \xi}\big\rangle = e^{-\frac{D}{2}\int \tilde x^2}$$, and collecting terms in the exponent gives (6.7).
 
@@ -163,4 +163,4 @@ Correlators of $$\tilde x$$ compute responses to kicks. Causality is built in: $
 
 **(d)** In the discrete construction each delta function propagates information strictly forward in time (Ito: the noise at step $$i-1$$ affects $$x_{i}$$, never earlier variables). Diagrammatically, $$\langle x \tilde x\rangle$$ is a retarded propagator; $$\langle \tilde x\tilde x\rangle$$ would be a closed loop of retarded propagators, which vanishes — equivalently, "a response to no perturbation is not an observable." Causality of $$R$$ is the same statement.
 
-:::
+</callout>

@@ -58,14 +58,14 @@ source:: [[../widgets/human-insiders]]
 
 #### Text
 content::
-:::callout {title="Why a consistent account may still be wrong (open after you have issued the finding)" tone="neutral" collapse="closed"}
+<callout title="Why a consistent account may still be wrong (open after you have issued the finding)" tone="neutral" collapse="closed">
 A human source can tell an investigator where to look and which records to preserve. Technical or physical evidence is still needed for facts the source did not observe. Four ways a consistent account can still mislead:
 
 - **Selective truth.** The expansion may be real even if the claimed prohibited workload is not. Do not treat proof of infrastructure as proof of how it was used.
 - **Coordinated cover story.** Matching accounts are not independent if managers selected, briefed, or monitored the speakers.
 - **Management staging.** A clean tour and selected records show what management chose to present. They do not rule out undeclared activity elsewhere.
 - **Suppression.** A lack of reports means little if staff have no safe reporting channel, cannot see the relevant declarations, or reasonably fear retaliation.
-:::
+</callout>
 
 #### Text
 content::
@@ -85,15 +85,15 @@ required:: true
 
 #### Text
 content::
-:::callout {title="Check your case (open after you have submitted)" tone="neutral" collapse="closed"}
+<callout title="Check your case (open after you have submitted)" tone="neutral" collapse="closed">
 - Is the allegation actually true?
 - Could this insider plausibly know it?
 - Is reporting permitted?
 - Does the verification failure arise from the institution rather than from the allegation being false?
 - Can you identify the precise missing link between report and action?
-:::
+</callout>
 
-:::callout {title="Where a report can die (open after you have submitted)" tone="neutral" collapse="closed"}
+<callout title="Where a report can die (open after you have submitted)" tone="neutral" collapse="closed">
 Four failures that do not count: the insider lies, the insider is wrong, reporting is illegal, or the verifier ignores the report for no reason.
 
 Some that do count:
@@ -103,9 +103,9 @@ Some that do count:
 - The report identifies a suspicious activity but not the facility or account involved.
 - Relevant records are unavailable or outside the verifier's mandate.
 - The reporting channel strips information needed for follow-up.
-:::
+</callout>
 
-:::callout {title="Two cases that work, for different reasons (open after you have submitted)" tone="neutral" collapse="closed"}
+<callout title="Two cases that work, for different reasons (open after you have submitted)" tone="neutral" collapse="closed">
 **The failure is corroboration.**
 
 *Insider:* A scheduling engineer at a cloud provider, working on the team that allocates accelerator capacity to enterprise customers.
@@ -125,11 +125,11 @@ Some that do count:
 *Reporting route:* He reports to the national export-control agency, which is the recipient his own law names and protects.
 
 *Failure point:* The agency believes him and opens its own case. What it cannot do is hand the file to the international verifier: the shipment records are commercially confidential and the agency has no authority to share them across the border. The verifier is told a concern exists and is given nothing it can act on.
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Baker, Mauricio, Gabriel Kulp, Oliver Marks, et al. "Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment." *arXiv*, July 2025. [arxiv.org](https://arxiv.org/abs/2507.15916)
 *A six-layer verification framework whose personnel-based layers map which workers can observe different violations and why disclosures still need independent confirmation.*
 
@@ -138,4 +138,4 @@ Baker, Mauricio, Gabriel Kulp, Oliver Marks, et al. "Verifying International Agr
 
 XLab. "2.4.1 Insiders and Human Sources." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/human-insiders)
 *The source lesson this page adapts, including the Who knows what? source-assessment exercise.*
-:::{>>{"author":"Elias's AI","timestamp":1788015819856}@@Widget human-insiders rebuilt from src/lib/verification/data/human-insiders.ts: 18 source questions (6 actors x observe/boundary/corroborate), 4 credibility questions on the Project Lattice case report, final finding and failure modes. Option order follows the data file's choices order. All optional because XLab folds it as optional.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788015819856}@@Widget human-insiders rebuilt from src/lib/verification/data/human-insiders.ts: 18 source questions (6 actors x observe/boundary/corroborate), 4 credibility questions on the Project Lattice case report, final finding and failure modes. Option order follows the data file's choices order. All optional because XLab folds it as optional.<<}

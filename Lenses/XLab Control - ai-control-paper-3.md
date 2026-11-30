@@ -18,17 +18,16 @@ to:: Various examples of monitoring results for both normal solutions and backdo
 
 #### Text
 content::
-:::callout {title="The monitor is a binary classifier" tone="neutral"}
+<callout title="The monitor is a binary classifier" tone="neutral">
 The two histograms in Figure 4 are the picture a signal-detection framing makes precise: the monitor is a binary classifier separating backdoored from innocent solutions, and the more its two suspicion-score distributions overlap, the worse it does. The standard summary of that overlap is the ROC curve, true-positive rate against false-positive rate as the decision threshold sweeps, and its AUC (area under the curve). If those terms are unfamiliar, Google's ML Crash Course has a short primer: [ROC and AUC](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc).
 
 The widget below models the monitor as two equal-variance Gaussians and lets you drag its quality, the separation $d'$ between the innocent and backdoored means. Watch the ROC curve and AUC respond, and watch the operating point at the blue team's fixed 2% false-positive threshold: even a fairly good monitor catches only a fraction of backdoors there, which is the "many false negatives" the paper describes. The default setting ($d' \approx 1.64$, AUC $\approx 0.88$) reproduces the paper's reported result, a 0.338 probability that an attempted backdoor is audited at a 2% false-positive rate. Real suspicion scores are not Gaussian; this is an idealization for building intuition, not a fit to the paper's data.
-:::
+</callout>
 
 #### Widget
 source:: [[../widgets/xlab-control-monitor-classifier]]
 
-#### Callout: Understanding check
-tone:: amber
+<callout title="Understanding check" tone="amber">
 
 #### Question: Open
 id:: 36fecbba-8c07-4a46-b4ef-7fe1ebad3e9a
@@ -62,16 +61,15 @@ content:: Using the same table, partition the outcome of a single backdoor attem
 assessment-instructions:: Score out of 100. 40: (a), 10 for each probability and 10 for the check: audited $24/71 \approx 0.338$ (blue wins), not audited and successful $13/71 \approx 0.183$ (red wins), not audited and failed $34/71 \approx 0.479$ (game continues), and $24 + 13 + 34 = 71$, so they sum to 1. 20: (b) the comparison: trusted monitoring catches an attempt with probability about 0.338 against 0.02 under upfront auditing, roughly 17 times as often. 40: the explanation: the red team needs at least one successful unaudited backdoor, while every attempt it makes risks being caught first, so a much higher per-attempt catch probability makes it far more likely that the blue team shuts the game down before a backdoor gets through, which is what lifts the blue team's win probability from 15% to 62%. Give credit for each point whenever the answer shows the idea, in any wording or notation; an error carried forward from an earlier step loses credit only once. Model answer, for the feedback, not a grading checklist: "(a) Of the 71 attempts: audited, blue wins, $24/71 = 0.338$; not audited and successful, red wins, $13/71 = 0.183$; not audited and failed, game continues, $34/71 = 0.479$. These sum to $24 + 13 + 34 = 71$, so the probabilities sum to 1. On a single attempt the monitor is nearly twice as likely to catch the red team (0.338) as the red team is to land a successful backdoor (0.183). (b) Trusted monitoring audits an attempt with probability 0.338; upfront auditing audits it only with the random budget probability 0.02, about a 17 times lower catch rate. The red team must land at least one successful unaudited backdoor over the whole scenario while surviving every attempt it makes, so raising the per-attempt catch probability from 0.02 to 0.338 sharply raises the chance the blue team shuts down first, which is what moves the blue team's win probability from 15% to 62%. The exact figures also depend on the downsampling and the multiple-attempt dynamics, so this per-attempt comparison explains the direction and rough size of the improvement rather than reproducing 62% precisely."
 feedback-instructions:: One turn, at most four sentences: say plainly what the learner got right and, if anything is missing or wrong, the most important thing, then give the model answer from the rubric so they leave with it, in your own words if it is long. Do not quote the rubric's marking language. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Text
 content::
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 You may be tempted to summarize a monitor with its AUC, as it is a threshold-free number for how well a monitor separates backdoored and innocent solutions. However, as you will see, it is a poor predictor of safety.
-:::
+</callout>
 
-#### Callout: Same number, different safety
-tone:: amber
+<callout title="Same number, different safety" tone="amber">
 
 #### Text
 content::
@@ -116,16 +114,16 @@ content:: **Stage 3b: the metric that actually predicts safety.** What single me
 assessment-instructions:: Score out of 100. 50: the metric: the true-positive rate (catch rate) at a false-positive rate equal to the audit budget, TPR at 2% FPR. 50: why AUC can mislead: it summarises the whole ROC curve rather than any one threshold, while the audit budget fixes the one threshold that matters (about 2% FPR, since almost all audits land on innocent code), so a monitor can raise its AUC by doing better at other false-positive rates without catching any more attacks at that threshold. Give credit for each point whenever the answer shows the idea, in any wording. Model answer, for the feedback, not a grading checklist: "The true-positive rate at a false-positive rate equal to the audit budget, most reliably predicts a monitor's safety in this context. An audit budget of 2% introduces a threshold essentially at FPR = 2%. Since attacks are rare enough for smaller attack frequencies that true positives consume a negligible share of the audits, auditing the most suspicious 2% of all solutions is effectively auditing the most suspicious 2% of innocent solutions. AUC is independent of every threshold, which means it doesn't necessarily represent the monitor's performance at any specific threshold. In particular, increasing a monitor's TPR at FPR > 2% improves their AUC, but doesn't necessarily increase the catch-rate (and thereby the safety) in this context."
 feedback-instructions:: One turn, at most six sentences: take the rubric's criteria one by one and say how the answer fared on each, quoting the learner's own words where it helps, then end with the single most valuable improvement. If the learner asks about their score, explain plainly what earned and what lost points. No follow-up question. No generic praise.
 
-#### End Callout
+</callout>
 
 #### Widget
 source:: [[../widgets/xlab-control-same-auc-different-safety]]
 
 #### Text
 content::
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 The widget above builds exactly this comparison from the model. At the default AUC of 0.92 the two monitors catch wildly different fractions, roughly 47% against 9%, even though their ROC curves enclose identical area. The gap survives across various AUCs. The operating point moves with the budget: a larger audit budget sets the threshold at a higher false-positive rate, where a different monitor may lead.
-:::
+</callout>
 
 #### Article
 from:: Trusted monitoring performs better than upfront auditing for two reasons:
@@ -139,7 +137,7 @@ feedback-instructions:: One turn, at most four sentences: say plainly what the l
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Greenblatt, Ryan, Buck Shlegeris, Kshitij Sachan, and Fabien Roger. "AI Control: Improving Safety Despite Intentional Subversion." *arXiv*, Dec. 2023. [arxiv.org](https://arxiv.org/abs/2312.06942)
 *The paper this lesson continues: section 3.2.1, the qualitative analysis of the trusted monitor, which closes section 3.2.*
 
@@ -151,4 +149,4 @@ Google. "Classification: ROC and AUC." *Machine Learning Crash Course*, Google. 
 
 XLab. "AI Control: Improving Safety Despite Intentional Subversion." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/introduction/ai-control-paper)
 *The source lesson this page adapts.*
-:::
+</callout>

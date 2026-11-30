@@ -20,15 +20,15 @@ content::
 
 [The Platonic Representation Hypothesis](https://arxiv.org/abs/2405.07987)
 
-::card[[../../huh-the-platonic-representation-hypothesis|The Platonic Representation Hypothesis]]
+<card>[[../../huh-the-platonic-representation-hypothesis|The Platonic Representation Hypothesis]]</card>
 
 *Discussion questions:*
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 What is the new[^prh-novelty] hypothesis that paper promotes, versus what are the observations already established by prior literature? What evidence do they cite for their hypothesis? What distinguishes their hypothesis from merely "models converge to shared representations"?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
@@ -44,15 +44,15 @@ Answer: The *observation* that independently trained models learn similar repres
 
 [In-context Learning and Induction Heads](https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html)
 
-::card[[../../olsson-in-context-learning-and-induction-heads|In-context Learning and Induction Heads]]
+<card>[[../../olsson-in-context-learning-and-induction-heads|In-context Learning and Induction Heads]]</card>
 
 *Discussion questions:*
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 What is an induction head, and what relationship does the paper draw between induction-head formation and in-context learning over training? Why treat the simultaneity as evidence of a mechanistic link rather than coincidence?
 
-:::
+</callout>
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 

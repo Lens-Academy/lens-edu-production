@@ -20,7 +20,7 @@ source:: [[../articles/google-project-selection-and-scoping]]
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Wikipedia contributors. "Expected Value." *Wikipedia, The Free Encyclopedia*. [en.wikipedia.org](https://en.wikipedia.org/wiki/Expected_value)
 *The encyclopedia article on expected value, the weighted-average concept the research-tips lesson uses for prioritization.*
 
@@ -59,4 +59,4 @@ Salamon, Anna. "Humans Are Not Automatically Strategic." *LessWrong*, 8 Sept. 20
 
 XLab. "4.1.1 How to Do Research Well." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/capstone/how-to-do-research-well)
 *The source lesson this page adapts.*
-:::
+</callout>

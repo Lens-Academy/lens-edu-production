@@ -131,7 +131,7 @@ to:: We study this setting using AI R&D coding benchmarks.
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Jang, Eyon, Damon Falck, Joschka Braun, Nathalie Kirch, Achu Menon, Perusha Moodley, et al. "Exploration Hacking: Can LLMs Learn to Resist RL Training?" *arXiv*, 2026. [arxiv.org](https://arxiv.org/abs/2604.28182)
 *The reading this lesson is built around; this part covers its introduction and conceptual framework (sections 1 and 2): the formal definition of exploration hacking, the capability decomposition and the threat models.*
 
@@ -143,4 +143,4 @@ Greenblatt, Ryan. "Notes on countermeasures for exploration hacking (aka sandbag
 
 XLab. "Exploration Hacking (guided)." *AI Control*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/control/low-stakes-control/exploration-hacking-guided)
 *The source lesson this page adapts.*
-:::
+</callout>

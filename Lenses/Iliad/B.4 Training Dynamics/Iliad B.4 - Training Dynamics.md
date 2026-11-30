@@ -22,7 +22,7 @@ source:: [[../../../video_transcripts/iliad-uncovering-the-hidden-biases-of-deep
 
 #### Text
 content::
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 **Motivation**
 
@@ -44,7 +44,7 @@ content::
 - Understand the role of initialization, width and depth for the lazy and rich (saddle to saddle) regimes in DLNs
 - Know about implicit regularization from non-linearity (neural race reduction)
 
-:::
+</callout>
 
 Use LLMs to help you out when you spend longer than the suggested time (but make sure that you understand). Make sure you keep at least 30 minutes to do problem 3.
 

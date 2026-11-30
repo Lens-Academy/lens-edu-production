@@ -61,7 +61,7 @@ where $$c_{i}, a_{ij}\sim {{\mathcal N}}(0,1)$$. For each $$\gamma$$, as $$N\to\
 
 Notably, every intermediate $$\gamma$$ collapses onto the kernel limit: the initialization GP is scaled away, but the neurons still move vanishingly little, so training is again linear in an (appropriately rescaled) frozen kernel (Chizat et al. 2019; Mei et al. 2018). Mean-field, $$\gamma=1$$, is the *unique* scaling in this family with both a well-defined limit and order-one feature movement; it's the "maximal update" that one can take without blowing up. This uniqueness can be generalized from one hidden layer to arbitrary depth (where consistency forces *layer-dependent* learning-rate and initialization scalings), and is known as the Maximal Update Parametrization, $$\mu$$P, in Yang and Hu's line of work on tensor programs (Yang & Hu 2021). In particular, mean-field scaling is $$\mu$$P for $$L=1$$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.4 (Lazy vs. rich along the dial).** For the family (5.27):
 
 **(a)** show $$\Theta = O(N^{1-2\gamma})$$ and hence that $$\eta = N^{2\gamma-1}\tilde\eta$$ is the right co-scaling;
@@ -71,9 +71,9 @@ Notably, every intermediate $$\gamma$$ collapses onto the kernel limit: the init
 **(c)** conclude that the (normalized) kernel drift over any fixed training horizon is $$O(N^{\gamma-1})$$, vanishing for every $$\gamma<1$$;
 
 **(d)** reconcile $$\gamma=\frac{1}{2}$$ with the bounds of Section 4.3. Optional: relate $$\gamma$$ to the output-scale parameter $$\alpha$$ of (Chizat et al. 2019), where multiplying any model by $$\alpha\to\infty$$ produces lazy training.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** $$\partial f/\partial c_{i} = N^{-\gamma}\phi(a_{i}\cdot x)$$ and similarly for $$a_{i}$$, so $$\Theta = \sum_{i} N^{-2\gamma}\,k_{\theta_i}= N^{1-2\gamma}\cdot\frac{1}{N}\sum_{i} k_{\theta_i}= O(N^{1-2\gamma})$$; demanding $$\eta\,\Theta = O(1)$$ forces $$\eta = N^{2\gamma-1}\tilde\eta$$.
 
@@ -83,7 +83,7 @@ Notably, every intermediate $$\gamma$$ collapses onto the kernel limit: the init
 
 **(d)** At $$\gamma=\frac{1}{2}$$: per-neuron motion $$O(N^{-1/2})$$, matching (4.30) (an $$O(1)$$ total displacement shared among $$N$$ neurons); initialization output $$O(1)$$, the GP of Section 3. For the optional part: relative to the mean-field parametrization (5.7), $$f_{\gamma} = \alpha\, f_{\rm MF}$$ with $$\alpha = N^{1-\gamma}$$, so in the language of (Chizat et al. 2019) every $$\gamma<1$$ sends the laziness $$\alpha\to\infty$$ with width — lazy — while $$\gamma=1$$ keeps $$\alpha$$ of order one.
 
-:::
+</callout>
 
 \### 5.5 What is this framework good for?
 
@@ -105,7 +105,7 @@ The work of Kumar, Bordelon, Gershman, and Pehlevan (Kumar et al. 2024) invokes 
 
 The paper is written almost entirely in the language these notes have already built (Sections 4 and 5), so the dialect box below is short. Read the introduction, the two-layer polynomial-regression model, and the experiments (modular arithmetic, MNIST, a one-layer transformer); skip the dynamical mean-field asymptotics on a first pass — that machinery belongs to Section 6. Then work through Exercise 5.5.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 A few translations of terminology from (Kumar et al. 2024):
 
@@ -114,9 +114,9 @@ A few translations of terminology from (Kumar et al. 2024):
 - *Kernel–task (mis)alignment*: the language of Section 4.2 — how much of the target lies in the top eigenmodes of the initial NTK. Misaligned $$=$$ the target's weight sits in small-eigenvalue modes, which the mode-filtering formula of Section 4.6 says are not learnable from the available data.
 - *Sufficient statistics*: a handful of scalar functions of the weights whose closed dynamics determine the test loss — the dynamical analogue of the order parameters of Section 2.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.5 (Grokking as a lazy-to-rich transition).** Read (Kumar et al. 2024) as assigned above, and answer the following, citing where in the paper each answer lives. (Parts (a)–(e) have exact counterparts in Exercise 5.6, the other walkthrough; part (f) is the shared comparison question.)
 
 **(a)** *What regime is the analysis set in, and what dial controls it?* There is no thermodynamic limit and no equilibrium ensemble here, so what plays the role that a "scaling limit" plays elsewhere in this section? How is the laziness parameter $$\alpha$$ implemented, and how does it relate to the $$\gamma$$-dial of Section 5.4? Section 5.2's scaling prescription had two halves, an output scale and a learning-rate scale. Which half is doing the work here? (The other walkthrough meets the opposite half: see Exercise 5.6(a).)
@@ -130,9 +130,9 @@ A few translations of terminology from (Kumar et al. 2024):
 **(e)** *Where does the delay come from?* Both theories must explain the gap between the train-loss drop and the test-loss jump. Here there is no metastability and no noise — so what produces two well-separated timescales in a single deterministic flow? What does each theory *require* to produce a delay (noise? weight decay? neither?), and how do the paper's zero-weight-decay, growing-norm experiments bear on earlier explanations of grokking?
 
 **(f)** *Synthesis.* Are the equilibrium mechanism of Section 5.7 and the dynamical mechanism of this section incompatible, or two corners of one phenomenon? Design at least one experiment whose outcome would favor one over the other — consider, e.g., how the grokking delay should depend on training noise at fixed hyperparameters, or how the delay should fluctuate from seed to seed, under each mechanism.
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Finite network, deterministic gradient descent/flow, no limit required: the analysis is organized around the *linearization* of Section 4.3 and departures from it. The dial is an output multiplier $$\alpha$$ (with appropriate co-scaling of the loss/learning rate), exactly the scale parameter of lazy training (Chizat et al. 2019): at large $$\alpha$$ an $$O(1)$$ change of $$f$$ requires only an $$O(1/\alpha)$$ change of weights, so features barely move — a continuous, finite-$$N$$ version of the $$\gamma$$-dial, where $$N^{\gamma - 1}$$ played the role of $$1/\alpha$$ (Exercise 5.4). And this paper is precisely about the half of the scaling story that the Bayesian treatment of Exercise 5.6(a) could not see: there, only the induced function prior survived and the learning-rate/dynamics half dropped out; here there is no prior at all, and *everything* is the dynamics half — the two walkthroughs literally partition Section 5.2's prescription between them.
 
@@ -149,4 +149,4 @@ A few translations of terminology from (Kumar et al. 2024):
 2. *Seed-to-seed statistics* — nucleation out of a metastable state is a rare-event process with broad (roughly exponential) waiting-time distributions across seeds; a deterministic mechanism predicts narrow, initialization-scale-set delays.
 3. *The $$\alpha$$-dial itself* — the lazy-to-rich account makes a sharp prediction that the delay is monotonically stretched by $$\alpha$$ with grokking eliminated at small $$\alpha$$; the equilibrium account ties the delay to the free-energy landscape at fixed ensemble, not to $$\alpha$$. Running these on modular addition is a very feasible project.
 
-:::
+</callout>

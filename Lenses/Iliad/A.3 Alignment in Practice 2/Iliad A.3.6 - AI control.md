@@ -48,8 +48,8 @@ Even a very stupid model should be able to see that, say "holy shit, that's not 
 
 \## Discussion prompt
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 
 Suppose that you had been given this talk right at the dawn of LLMs, i.e. before you had ever interacted with one or witnessed their effects on society. How optimistic would you be feeling about alignment?
 
-:::
+</callout>

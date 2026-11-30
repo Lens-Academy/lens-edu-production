@@ -84,9 +84,9 @@ Use the following common anatomy for any proposal.
 **Length:** 700–1,000 words.
 **Audience:** a named national delegation or joint drafting group considering a three-month U.S.–China pause.
 
-:::callout {title="Prompt" tone="blue"}
+<callout title="Prompt" tone="blue">
 Assess the role one proposed hardware architecture should play in verifying a rule that prohibits unlicensed above-threshold training while permitting inference and approved safety evaluations. Recommend a bounded use, a pilot or deployment pathway, and the independent evidence needed to cover the mechanism’s principal blind spot.
-:::
+</callout>
 
 Your brief must include:
 
@@ -133,15 +133,15 @@ source:: [[../widgets/claim-ledger]]
 content::
 {>>{"author":"Elias's AI","timestamp":1789829062470}@@XLab's ClaimLedger recall mode reads the learner's stored answers back from the 2.1 widget. Lens keeps widget state per instance per lens, so cross-lens recall is not possible: the same claim-ledger widget is placed here as well, it opens blank, and the page text asks the learner to classify again and compare with the ledger they kept in v-hw-attestation.<<}
 
-:::callout {title="Open after you have classified" tone="neutral" collapse="closed"}
+<callout title="Open after you have classified" tone="neutral" collapse="closed">
 A current attestation token may support device identity, certificate status, freshness, and selected state or configuration claims if those fields are measured and appraised. Depending on the product and design, it may support more.
 
 Attestation alone does not establish cumulative compute, workload class, declared cluster topology, absence of unregistered hardware, or legal authority to suspend. Those conclusions require additional measurement, aggregation, policy, and institutional components.
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "2.1.8 Policy Judgment: What Role Should Hardware Play?" *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/hardware-policy-studio)
 *The source lesson this page adapts, including the hardware assurance brief and its rubric.*
-:::
+</callout>

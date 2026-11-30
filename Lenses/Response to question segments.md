@@ -8,6 +8,8 @@ summary_for_tutor: 'Reference page for course creators. It documents shared fiel
 
 %% A Response to question segment is an interactive field that collects one learner response. Same syntax works in surveys, normal lenses, and Learning Outcome tests. Context determines grading.
 
+Always write the type: a bare `#### Question` is legacy syntax and must not be written in new or edited content.
+
 Every question segment needs an `id::` and a `content::` field. The editor creates a globally unique UUID for you. If you write a file by hand, get one from https://www.uuidgenerator.net/version4 (plain-text API: https://www.uuidgenerator.net/api/version4). Responses are stored under this id, so never change it after learners have responded. There is no separate `key::` field.
 
 A question segment is required by default: a learner cannot complete the lens without answering it. This default prevents questions from being skipped by accident. Add `optional:: true` only when skipping is intentional — for example a sensitive survey question, or an optional reflection. `optional::` defaults to `false`.
@@ -241,16 +243,16 @@ feedback-instructions:: Explain most important misplaced relationship and why it
 - `Question: Rating` and wholly ungraded `Question: FillBlank` never affect score. %%
 
 %% Where a question can sit:
-- Between `#### Callout: Title` and `#### End Callout`, boxed with the segments around it (see [[../Lenses/Nested callouts demo]]).
-- Inside an article body, as a `:::question{type="open"}` block whose body is the same `id::`, `content::` and option fields as the segment, closed with `:::`. It appears in every lens that embeds that part of the article and on the article's own page, and it is answered and graded like any question. A `:::callout` around it is drawn as a box (see [[../Lenses/Article annotation and text collapse demo]]). %%
+- Between `<callout title="Title">` and `</callout>`, each on a line of its own, boxed with the segments around it (see [[../Lenses/Nested callouts demo]]).
+- Inside an article body, as a `<question type="open">` block whose body is the same `id::`, `content::` and option fields as the segment, closed with `</question>`. It appears in every lens that embeds that part of the article and on the article's own page, and it is answered and graded like any question. A `<callout>` around it is drawn as a box (see [[../Lenses/Article annotation and text collapse demo]]). %%
 
 %%
 # Quoting an earlier answer
 Later text can show the learner's own answer to a question, from this lens or from any other. Name the question by its `id::`:
-- `::answer{id="<question id>"}` on a line of its own shows the learner's latest submitted answer as a quote.
-- `:answer{id="<question id>"}` inside a sentence puts the answer there, on a tinted background.
+- `<answer id="<question id>" />` on a line of its own shows the learner's latest submitted answer as a quote.
+- `<answer id="<question id>" />` inside a sentence puts the answer there, on a tinted background.
 - A click on either opens the whole question with the answer, and "Go to question", which leads to the question in this course.
-- `fallback="..."` replaces the default "You haven't answered this yet."
+- Text between `<answer id="…">` and `</answer>` replaces the default "You haven't answered this yet."
 
 Quotes work in text, question prompts, `feedback-instructions::` and chat `instructions::`. The AI tutor reads the learner's answer in place of the quote. A widget can read answers with `Lens.getAnswers([ids])`. The validator reports an id that is not a question, a survey question (survey answers cannot be quoted), and a quote of a question the course only reaches later.
 
@@ -262,9 +264,9 @@ content::
 
 Earlier on this page you named your strongest objection:
 
-::answer{id="3e1a5838-95df-4d05-a88a-1b4ca868905f"}
+<answer id="3e1a5838-95df-4d05-a88a-1b4ca868905f" />
 
-You also guessed :answer{id="8a3ae4f5-4d86-42dc-b126-b293f88a7b61" fallback="no number yet"} years until transformative AI. Has either changed since you wrote it?
+You also guessed <answer id="8a3ae4f5-4d86-42dc-b126-b293f88a7b61">no number yet</answer> years until transformative AI. Has either changed since you wrote it?
 
 %% A widget can read the same answers with `Lens.getAnswers([ids])`, which resolves each id to `{answer, questionTitle, questionText, lensTitle, canGoToQuestion}` (`answer` is null when there is none), and take the learner to a question with `Lens.goToQuestion(id)`. This one shows both questions with your answers, turns the number into a year and a count of days, and has a "Go to question" button (source: [[../widgets/answers-reader-demo]]). %%
 

@@ -97,13 +97,13 @@ $$
 \frac{\partial\,\phi(w_{T}(\beta))}{\partial \beta_{i}}\bigg\rvert_{\beta=\mathbf{1}}\;=\; -\,\nabla_{w}\phi(w_{T})^{\top}\sum_{t=0}^{T-1}\frac{\eta_{t}}{b}\;\mathbf{1}[i\in B_{t}]\;J_{(t+1):T}\;\nabla_{w} L(w_{t},z_{i}). \tag{21}
 $$
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Which questions does unrolling answer?).** Equation (20) looks like a sum over training steps and, for a fixed realization of the mini-batch sequence, it *is* a deterministic chain-rule computation. But the training run has randomness (initialization, mini-batch ordering, data augmentation), and so does the counterfactual: if we change $$\beta_{i}$$, the mini-batch sequence might be the same or it might differ. Unrolling as written differentiates through a *specific* training run: it answers the *single-model* attribution question, "how would this particular training trajectory have ended differently?" The *distributional* question, which looks at the expected change over random training, would require averaging (20). This distinction, which we will revisit in Section 5, is the training-dynamics analogue of the single-posterior-mode vs. full-posterior distinction in Section 3.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.1 (Derivation of the unrolling formula).** **(a)** Starting from the SGD update (16), apply the chain rule to write $$\tfrac{\partial w_{t+1}}{\partial \beta_i}\big|_{\beta=\mathbf{1}}$$ as a sum of two terms: one from the explicit dependence on $$\beta_{i}$$ (the direct effect) and one from the dependence of $$w_{t}$$ on $$\beta_{i}$$ (the indirect effect). Show that the result is the recursion
 
 $$
@@ -127,9 +127,9 @@ $$
 $$
 
 where $$J_{(t+1):T}^{(P)}= \prod_{s=t+1}^{T-1}(I - \eta_{s} P_{s}\widehat{H}_{s})$$. The only change is that each gradient is premultiplied by the preconditioner at the step where it appears. What does this say about the effect of using Adam vs. SGD on the attribution of a data point that appears early in training?
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *(a)* Differentiating (16) with respect to $$\beta_{i}$$ at $$\beta = \mathbf{1}$$ via the chain rule:
 
@@ -149,9 +149,9 @@ where the last step follows from $$\partial w_{0}/\partial \beta_{i} = 0$$ killi
 
 *(c)* With the preconditioned update (22), the indirect effect picks up the preconditioner in the Hessian term: $$J_{t}^{(P)}= I - (\eta_{t}/b)\sum_{j\in B_t}P_{t}\nabla_{w}^{2} L(w_{t},z_{j}) = I - \eta_{t} P_{t} \widehat{H}_{t}$$. The direct effect becomes $$-(\eta_{t}/b)\,\mathbf{1}[i\in B_{t}]\,P_{t}\nabla_{w} L(w_{t},z_{i})$$. Unrolling the recursion as in (b) gives (23). The preconditioner $$P_{t}$$ at step $$t$$ acts as a local rescaling of the gradient: Adam's adaptive scaling amplifies gradients in directions with historically small second moments. A datum appearing early in training (when Adam has not yet accumulated accurate statistics) will have its gradient rescaled differently than the same datum appearing later, when $$P_{t}$$ has stabilized. This is a concrete mechanism by which optimizer choice affects per-datum attribution.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (TracIn).** Pruthi et al. 2020 observed that the Jacobian products $$J_{(t+1):T}$$ in (20) are both the most expensive and the most unstable part of the computation. Their method, TracIn, simply drops them, setting $$J_{(t+1):T}\approx I$$:
 
@@ -161,6 +161,6 @@ $$
 
 where $$\mathcal{C}$$ is a set of checkpoints (typically one per epoch).
 
-:::
+</callout>
 
 There are two ways to make (20) practical. The first is to compute the Jacobian products $$J_{(t+1):T}$$ explicitly, or rather an approximation thereof. The second is to avoid materializing Jacobians altogether and instead compute Jacobian-vector products implicitly by reverse-mode automatic differentiation through the training loop. We will discuss both approaches in turn.

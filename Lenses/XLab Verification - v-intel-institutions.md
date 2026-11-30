@@ -1,7 +1,7 @@
 ---
 id: '1bfbd032-a554-41da-9025-2c644e774b84'
 title: "Intelligence institutions and treaty design"
-tldr: "Treaties are strong on protecting spy satellites and weak on making spies share what they see. Nobody blinds the other side's sensors, but nobody is obliged to hand the verifier a tip either. Read the MIRI draft's definition of national technical means and its Article X as a text to mark up, not admire; you will red-line it in 2.3.5."
+tldr: "Treaties are strong on protecting spy satellites and weak on making spies share what they see. Nobody blinds the other side's sensors, but nobody is obliged to hand the verifier a tip either. Read the MIRI draft's definition of national technical means and its Article X as a text to mark up, not admire; you will red-line it on the next page."
 summary_for_tutor: "Imported from XLab's Verification curriculum; a short reading with no questions. Its thesis is the asymmetric precedent: weak on sharing (no obligation on intelligence agencies to share with verifiers, Baker section 2.3.3), strong on protection (Article X ¶1(b)(i) and (ii) of the MIRI draft, the noninterference-with-NTM and no-deliberate-concealment clauses, which Gottemoeller called one of the easiest points of agreement in New START). It covers Six Layers' argument for national rather than international agencies, MIRI's Article II definition of national technical means (item 17) and Article X ¶1(b)(i) to (iii) as concrete treaty text, and the authentication problem for shared intelligence. Both passages are embedded in this lens as excerpts of the imported paper, and they are the text the 2.3.5 red-line works from; clause (iii), which encourages but does not obligate cooperation, is the lens's own evidence that the precedent is weak on sharing. The wider readings (MIRI draft pp. 20, 39 to 40; Baker 2.3.3; Six Layers) are listed without inline links; the learner is expected to have the MIRI draft from earlier lessons. The Unfinished writing callout is XLab's note that the Six Layers treatment and the treaty analysis questions are not yet written. The written output on this text lives in the next lens, 2.3.5."
 tags: [wip]
 reading_minutes: 8
@@ -9,7 +9,7 @@ tutor_minutes: 0
 ---
 #### Text
 content::
-The previous sections were about what a watcher can see and conclude. This one
+{>>{"author":"Andreas's AI","timestamp":1795566261303}@@Merged into v-intel-action ("From intelligence lead to verification action") on 24 Nov 2026, decision B14 in the CV2 streamlining log. This page is no longer in any course. Its text lives on in the merged page, so this file can be deleted once Andreas confirms the merge.<<}The previous sections were about what a watcher can see and conclude. This one
 is about the institutions that do the watching, and what a treaty can say about
 them.
 
@@ -78,7 +78,7 @@ to:: as relevant to this Agreement.
 content::
 Read ¶1(b)(iii) against (i) and (ii). Protection is an undertaking; sharing is
 an encouragement. That is the asymmetry of this whole section sitting in one
-paragraph, and a later lens in this unit asks you to draft the obligation it declines to impose.
+paragraph, and [[../Lenses/XLab Verification - v-intel-action|the next page]] asks you to draft the obligation it declines to impose.
 
 \## Authenticating what gets shared
 
@@ -87,7 +87,7 @@ question, and it belongs here: how do rivals authenticate intelligence passed
 between them — signal authentication, chain of custody?
 
 The cryptographic machinery for this — zero-knowledge proofs, multi-party
-computation, attestation — is outside this lens. The bridge worth knowing is the
+computation, attestation — is covered with the privacy-preserving mechanisms in [[../Lenses/XLab Verification - v-mechanism-privacy|Unit 4]]. The bridge worth knowing is the
 zero-knowledge warhead-verification precedent (Glaser, Barak and Goldston,
 *Nature*, 2014).
 
@@ -110,9 +110,16 @@ to:: Verifier—bilateral or third-party? Though this report’s focus is not on
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
-The readings this lesson names (the MIRI draft agreement, Baker, and *Six Layers*) are cited in the text without links; their full entries appear in the sibling lenses that link them.
+<callout title="Works cited" tone="neutral" collapse="closed">
+Baker, Mauricio. "Nuclear Arms Control Verification and Lessons for AI Treaties." *arXiv*, Apr. 2023. [doi.org](https://doi.org/10.48550/arXiv.2304.04123)
+*Its section 2.3.3, on intelligence sharing, is excerpted above.*
 
-XLab. "Intelligence institutions and treaty design." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/intelligence-institutions)
+Baker, Mauricio, Gabriel Kulp, Oliver Marks, et al. "Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment." *arXiv*, July 2025. [arxiv.org](https://arxiv.org/abs/2507.15916)
+*Cited above as Six Layers. Its passage on bilateral and third-party verifiers is excerpted above.*
+
+Scher, Aaron, David Abecassis, Peter Barnett, et al. "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence." *arXiv*, Nov. 2025. [arxiv.org](https://arxiv.org/abs/2511.10783)
+*The MIRI draft agreement. Item 17 of Article II and Article X ¶1(b) are excerpted above.*
+
+XLab. "2.3.4 Intelligence Institutions and Treaty Design." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/intelligence-institutions)
 *The source lesson this page adapts.*
-:::{>>{"author":"Elias's AI","timestamp":1788521432992}@@XLab's lesson cited a "Definition 17" and separate "noninterference" and "no-deliberate-concealment" articles; none of those labels exists in arXiv:2511.10783v3. Corrected to Article II — Definitions item 17 and Article X ¶1(b)(i) to (iii), whose text this lens now embeds from the imported paper so the 2.3.5 red-line has something to work from.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788521432992}@@XLab's lesson cited a "Definition 17" and separate "noninterference" and "no-deliberate-concealment" articles; none of those labels exists in arXiv:2511.10783v3. Corrected to Article II — Definitions item 17 and Article X ¶1(b)(i) to (iii), whose text this lens now embeds from the imported paper so the 2.3.5 red-line has something to work from.<<}

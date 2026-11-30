@@ -35,7 +35,7 @@ content::
 Each brief below is what XLab's bank card shows on this unit, plus the full-brief fields (audience, skills, prerequisites, sources). Open a brief to read it.
 
 \## Technical Governance (1 brief)
-:::callout {title="Redraw the AI-vs-Human Capability Chart" tone="neutral" collapse="closed"}
+<callout title="Redraw the AI-vs-Human Capability Chart" tone="neutral" collapse="closed">
 *The best-known chart of AI against human performance stops in 2023. Rebuild it at today's date and say what a threshold can honestly attach to.*
 
 Fits this course: Lands on 1.1 — a pause agreement has to name a covered capability, and this is the measurement that claim would rest on.
@@ -49,10 +49,10 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** benchmark literacy, data provenance, normalisation choices, trend presentation, threshold design
 
 **Sources:** [Test scores of AI systems on various capabilities relative to human performance — Our World in Data](https://ourworldindata.org/grapher/test-scores-ai-capabilities-relative-human-performance); [Dynabench: Rethinking Benchmarking in NLP — Kiela et al. (2021)](https://arxiv.org/abs/2104.14337); [AI Benchmarking Dashboard — Epoch AI](https://epoch.ai/data/ai-benchmarking-dashboard); [AI Index — Stanford HAI](https://hai.stanford.edu/ai-index)
-:::
+</callout>
 
 \## Verification (29 briefs)
-:::callout {title="A Cloud KYC Regime That Is Not Just Paperwork" tone="neutral" collapse="closed"}
+<callout title="A Cloud KYC Regime That Is Not Just Paperwork" tone="neutral" collapse="closed">
 *Module 2.2 warns that self-reporting alone is a paperwork regime. Design the cloud reporting rules for one provider so that at least one claim in them is actually checkable.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · spec · mentor recommended · draft
@@ -66,9 +66,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 1 — actors; Verification 2.2 — the cloud layer; Verification 3 — covert development
 
 **Sources:** [Oversight for Frontier AI through a Know-Your-Customer Scheme for Compute Providers — Egan & Heim (2023)](https://arxiv.org/abs/2310.13625)
-:::
+</callout>
 
-:::callout {title="A Minimum Viable Compute-Accounting Audit" tone="neutral" collapse="closed"}
+<callout title="A Minimum Viable Compute-Accounting Audit" tone="neutral" collapse="closed">
 *What should a commercial AI audit prove about how each GPU was used? Claims, logs, retention, auditor access — and what happens when logs are missing.*
 
 1–2 people · 12–18 hrs · 3 weeks · ≈5 hrs/wk · core · spec · mentor optional · draft
@@ -80,9 +80,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** audit design, evidence standards, logging requirements
 
 **Prerequisites:** Verification 1 — actors; Verification 2.2 — the cloud layer
-:::
+</callout>
 
-:::callout {title="A Reporting Channel an Insider Would Actually Use" tone="neutral" collapse="closed"}
+<callout title="A Reporting Channel an Insider Would Actually Use" tone="neutral" collapse="closed">
 *Module 2.4 says the human layer reveals what hardware and intelligence cannot — if evidence reaches a verifier. Design the channel, against the NDAs and equity that stop it.*
 
 1–2 people · 12–18 hrs · 3 weeks · ≈5 hrs/wk · stretch · spec · mentor recommended · draft
@@ -96,9 +96,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 1 — actors; Verification 2.4 — the human layer
 
 **Sources:** [A Collection of AI Governance Research Ideas — von Knebel & Anderljung (2024), idea 20: AI and whistleblowing](https://www.markusanderljung.com/blog/a-collection-of-ai-governance-research-ideas-2024)
-:::
+</callout>
 
-:::callout {title="A Security Case for One Sensor" tone="neutral" collapse="closed"}
+<callout title="A Security Case for One Sensor" tone="neutral" collapse="closed">
 *Power, temperature and timing telemetry cannot classify workloads reliably. Build the security case for using one sensor feed anyway.*
 
 1–2 people · 12–18 hrs · 3 weeks · ≈5 hrs/wk · core · analysis · mentor optional · draft
@@ -110,9 +110,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** security cases, telemetry analysis, adversarial reasoning
 
 **Prerequisites:** Verification 2.0 — confidentiality vs verifiability; Verification 2.1 — the hardware layer
-:::
+</callout>
 
-:::callout {title="A Verification Package You Could Ship in a Year" tone="neutral" collapse="closed"}
+<callout title="A Verification Package You Could Ship in a Year" tone="neutral" collapse="closed">
 *Twelve months, no new chips. Assemble the verification package that could actually be deployed, and state plainly what it still cannot see.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · spec · mentor recommended · draft
@@ -124,9 +124,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** regime design, feasibility triage, gap analysis
 
 **Prerequisites:** Verification 2.x — the four layers; Verification 4.1 — feasibility and layering
-:::
+</callout>
 
-:::callout {title="Build the US–China AI Incident Hotline" tone="neutral" collapse="closed"}
+<callout title="Build the US–China AI Incident Hotline" tone="neutral" collapse="closed">
 *The hotline has been proposed for years and never specified. Design it — what counts as an incident, who picks up, what is said, and why either side would believe it.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · spec · mentor recommended · draft
@@ -140,9 +140,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 0 — treaty anatomy; Verification 1 — actors; Verification 4.1 — feasibility and layering
 
 **Sources:** [Orphaned Policies (post 5 of 7 on AI governance) — Mass_Driver, orphan 7](https://www.lesswrong.com/posts/wFKZmvfRfNn24HNHp/orphaned-policies-post-5-of-7-on-ai-governance)
-:::
+</callout>
 
-:::callout {title="Can You Prove This Model Came From That Run?" tone="neutral" collapse="closed"}
+<callout title="Can You Prove This Model Came From That Run?" tone="neutral" collapse="closed">
 *Proof-of-learning is in Module 2.1 as fragile and spoofed; model-heritage inference is an open problem next door. Assess what either can support and what a regime could rest on them.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · dossier · mentor recommended · draft
@@ -156,9 +156,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 2.0 — confidentiality vs verifiability; Verification 2.1 — the hardware layer
 
 **Sources:** [Open Technical Problems in Open-Weight AI Model Risk Management (2025), §4.5 model provenance and forensics: model heritage inference, and how practical and scalable proof-of-training methods are](https://openreview.net/forum?id=8QyGLnFkzc)
-:::
+</callout>
 
-:::callout {title="Cut the Interconnect, Keep the Inference" tone="neutral" collapse="closed"}
+<callout title="Cut the Interconnect, Keep the Inference" tone="neutral" collapse="closed">
 *Disconnect part of the optical links between racks and training stops while inference survives — allegedly. Work out what remains possible and who checks the cables.*
 
 1–2 people · 10–14 hrs · 2 weeks · ≈6 hrs/wk · core · design · mentor optional · draft
@@ -170,9 +170,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** protocol design, network reasoning, red-teaming
 
 **Prerequisites:** Verification 2.1 — the hardware layer; Verification 3 — covert development
-:::
+</callout>
 
-:::callout {title="Does Switching Off the Cooling Switch Off the Training?" tone="neutral" collapse="closed"}
+<callout title="Does Switching Off the Cooling Switch Off the Training?" tone="neutral" collapse="closed">
 *An inspector confirms the cooling is off. Under what conditions does that actually rule out a large training run — and how would an operator get around it?*
 
 1–2 people · 12–18 hrs · 3 weeks · ≈5 hrs/wk · core · analysis · mentor optional · draft
@@ -184,9 +184,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** threat modelling, physical-layer reasoning, evasion analysis
 
 **Prerequisites:** Verification 2.1 — the hardware layer; Verification 3 — covert development
-:::
+</callout>
 
-:::callout {title="Hardware Chokepoint Dossier" tone="neutral" collapse="closed"}
+<callout title="Hardware Chokepoint Dossier" tone="neutral" collapse="closed">
 *Trace one node of the compute supply chain end to end and rank it as a verification chokepoint — who sees what, and who would have to agree.*
 
 1 person · 10–14 hrs · 2 weeks · ≈6 hrs/wk · core · dossier · mentor optional · ready to run
@@ -198,9 +198,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** supply chain analysis, actor mapping, chokepoint ranking, source triangulation
 
 **Prerequisites:** Verification 1 — actors; Verification 2.1 — the hardware layer
-:::
+</callout>
 
-:::callout {title="How Much Hidden Compute Breaks the Deal?" tone="neutral" collapse="closed"}
+<callout title="How Much Hidden Compute Breaks the Deal?" tone="neutral" collapse="closed">
 *How much concealed compute must a state retain before a pause agreement stops being worth signing? Three scenarios, priced for capability and strategic effect.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · analysis · mentor recommended · draft
@@ -212,9 +212,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** scenario analysis, capability estimation, strategic reasoning
 
 **Prerequisites:** Verification 2.3 — the intelligence layer; Verification 3 — covert development; Verification 4.1 — feasibility and layering
-:::
+</callout>
 
-:::callout {title="Is the Model in Production the Model That Passed?" tone="neutral" collapse="closed"}
+<callout title="Is the Model in Production the Model That Passed?" tone="neutral" collapse="closed">
 *Evals passed on one model. Millions of requests run against another — would anyone notice? Design the chain that lets an auditor say deployed equals evaluated.*
 
 1–2 people · 12–18 hrs · 3 weeks · ≈5 hrs/wk · core · design · mentor optional · draft
@@ -226,9 +226,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** protocol design, attestation reasoning, attack trees
 
 **Prerequisites:** Verification 2.0 — confidentiality vs verifiability; Verification 3 — covert development
-:::
+</callout>
 
-:::callout {title="Make an Eval Result Believable to a Stranger" tone="neutral" collapse="closed"}
+<callout title="Make an Eval Result Believable to a Stranger" tone="neutral" collapse="closed">
 *A lab says its model scored below the danger threshold. Specify what a third party would have to observe to believe that — and what it costs to provide.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · spec · mentor recommended · draft
@@ -242,9 +242,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 2.x — the four layers; Verification 4.1 — feasibility and layering; TG week 3 — running evals
 
 **Sources:** [Request for Proposals: Improving Capability Evaluations — Coefficient Giving, formerly Open Philanthropy (2025, closed)](https://coefficientgiving.org/funds/navigating-transformative-ai/request-for-proposals-improving-capability-evaluations/)
-:::
+</callout>
 
-:::callout {title="Minimal Verification Regime for an Emergency Pause" tone="neutral" collapse="closed"}
+<callout title="Minimal Verification Regime for an Emergency Pause" tone="neutral" collapse="closed">
 *Design the smallest verification regime that could make a three-month emergency pause credible to a party that expects to be cheated.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · core · spec · mentor recommended · ready to run
@@ -256,9 +256,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** regime design, threat modelling, evidence standards, institutional analysis
 
 **Prerequisites:** Verification 2.x — the four layers; Verification 3 — covert development; Verification 4.1 — feasibility and layering
-:::
+</callout>
 
-:::callout {title="Permit Inference, Prohibit Training" tone="neutral" collapse="closed"}
+<callout title="Permit Inference, Prohibit Training" tone="neutral" collapse="closed">
 *An agreement permits inference and prohibits training. Define permitted inference so the boundary survives fine-tuning, distillation and synthetic-data generation.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · spec · mentor recommended · draft
@@ -270,9 +270,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** definition drafting, workload analysis, adversarial testing
 
 **Prerequisites:** Verification 2.2 — the cloud layer; Verification 3 — covert development
-:::
+</callout>
 
-:::callout {title="Prove Compliance Without Handing Over the Model" tone="neutral" collapse="closed"}
+<callout title="Prove Compliance Without Handing Over the Model" tone="neutral" collapse="closed">
 *Module 2.0's whole problem in one artifact — pick one claim a developer must prove, and specify how to prove it without disclosing weights, data, or a trusted enclave.*
 
 1–2 people · 16–22 hrs · 3 weeks · ≈6 hrs/wk · advanced · spec · mentor required · draft
@@ -286,9 +286,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 2.0 — confidentiality vs verifiability; Verification 2.1 — the hardware layer; Verification 4.1 — feasibility and layering
 
 **Sources:** [Open Problems in Technical AI Governance — Reuel et al. (2025), verification questions: what methods can verify compute usage without TEEs; can ZKPs demonstrate compliance without disclosing architectural details; how can TEEs be designed to limit misuse](https://arxiv.org/abs/2407.14981)
-:::
+</callout>
 
-:::callout {title="Red-Team a Verification Stack" tone="neutral" collapse="closed"}
+<callout title="Red-Team a Verification Stack" tone="neutral" collapse="closed">
 *Take a published verification proposal and break it — a structured evasion report with detection probabilities and the patch each route demands.*
 
 2–3 people · 16–22 hrs · 3 weeks · ≈6 hrs/wk · stretch · analysis · mentor recommended · ready to run
@@ -300,9 +300,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** red-teaming, attack trees, detection reasoning, adversarial cost modelling
 
 **Prerequisites:** Verification 2.x — the four layers; Verification 3 — covert development
-:::
+</callout>
 
-:::callout {title="Spot a Training Run Without Looking Inside It" tone="neutral" collapse="closed"}
+<callout title="Spot a Training Run Without Looking Inside It" tone="neutral" collapse="closed">
 *Could a verifier tell a large training run from utilisation signatures alone — no workload access, no code? Work out what the signature is and how cheaply it is faked.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · analysis · mentor recommended · draft
@@ -316,9 +316,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 2.1 — the hardware layer; Verification 2.2 — the cloud layer; Verification 3 — covert development
 
 **Sources:** [Open Problems in Technical AI Governance — Reuel et al. (2025), compute questions: can large training runs be detected while retaining developer privacy, e.g. through signatures in processor utilisation?](https://arxiv.org/abs/2407.14981)
-:::
+</callout>
 
-:::callout {title="Steal a Chain of Custody From Another Industry" tone="neutral" collapse="closed"}
+<callout title="Steal a Chain of Custody From Another Industry" tone="neutral" collapse="closed">
 *Other industries already track dangerous things through many hands. Take one working custody regime apart and report what transfers to compute — and what does not.*
 
 1–2 people · 14–18 hrs · 3 weeks · ≈5 hrs/wk · core · dossier · mentor optional · draft
@@ -332,9 +332,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 1 — actors; Verification 2.1 — the hardware layer
 
 **Sources:** [A Collection of AI Governance Research Ideas — von Knebel & Anderljung (2024), idea 66: learning from chain of custody applications in other industries](https://www.markusanderljung.com/blog/a-collection-of-ai-governance-research-ideas-2024)
-:::
+</callout>
 
-:::callout {title="Stock and Flow Accounting Case Studies" tone="neutral" collapse="closed"}
+<callout title="Stock and Flow Accounting Case Studies" tone="neutral" collapse="closed">
 *Case studies of regimes that track dual-use physical objects — registration, transfer penalties, measured loss rates — as building blocks for compute stock-and-flow accounting.*
 
 1–2 people · 10–14 hrs · 2 weeks · ≈6 hrs/wk · core · dossier · mentor optional · draft
@@ -346,9 +346,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 1 — actors; Verification 2.1 — the hardware layer
 
 **Sources:** [A Collection of AI Governance Research Ideas — von Knebel & Anderljung (2024), idea 65: stock and flow accounting case studies](https://www.markusanderljung.com/blog/a-collection-of-ai-governance-research-ideas-2024)
-:::
+</callout>
 
-:::callout {title="The Security Baseline That Would Have Stopped It" tone="neutral" collapse="closed"}
+<callout title="The Security Baseline That Would Have Stopped It" tone="neutral" collapse="closed">
 *Weight exfiltration is the evasion route that voids the compute regime. Write the infrastructure-security baseline a regime would require in advance, and price it.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · spec · mentor recommended · draft
@@ -362,9 +362,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 2.4 — the human layer; Verification 3 — covert development; Verification 4.1 — feasibility and layering
 
 **Sources:** [Open Problems in Technical AI Governance — Reuel et al. (2025), security questions: what infrastructure-level cybersecurity measures protect model weights from theft; how can models be protected from inference attacks reproducing weights](https://arxiv.org/abs/2407.14981)
-:::
+</callout>
 
-:::callout {title="Train It in Pieces, Under Every Threshold" tone="neutral" collapse="closed"}
+<callout title="Train It in Pieces, Under Every Threshold" tone="neutral" collapse="closed">
 *Evasion scenario 8 says a run can be fragmented below the line. Work out how far that actually goes today, what it costs, and which threshold designs survive it.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · analysis · mentor recommended · draft
@@ -378,9 +378,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 2.1 — the hardware layer; Verification 3 — covert development; TG week 2 — compute governance
 
 **Sources:** [Open Problems in Technical AI Governance — Reuel et al. (2025), compute questions: can AI models be trained using a large number of small compute clusters?](https://arxiv.org/abs/2407.14981)
-:::
+</callout>
 
-:::callout {title="Treaty Clause Redraft" tone="neutral" collapse="closed"}
+<callout title="Treaty Clause Redraft" tone="neutral" collapse="closed">
 *Take the verification articles of a real arms-control treaty and redraft them for frontier AI — clause by clause, with the disanalogies marked.*
 
 1–2 people · 12–16 hrs · 2 weeks · ≈7 hrs/wk · stretch · analysis · mentor recommended · draft
@@ -392,9 +392,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** legal drafting, clause analysis, analogical reasoning, precedent critique
 
 **Prerequisites:** Verification 0 — treaty anatomy; Verification 2.3 — the intelligence layer
-:::
+</callout>
 
-:::callout {title="What Assurance Costs in Secrets" tone="neutral" collapse="closed"}
+<callout title="What Assurance Costs in Secrets" tone="neutral" collapse="closed">
 *Every verification mechanism buys confidence by spending the operator's secrets. Price the exchange rate across inspections, taps, telemetry, trusted hardware and recomputation.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · analysis · mentor recommended · draft
@@ -406,9 +406,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** mechanism comparison, privacy analysis, trade-off mapping
 
 **Prerequisites:** Verification 2.0 — confidentiality vs verifiability; Verification 2.x — the four layers
-:::
+</callout>
 
-:::callout {title="What Would Compute Monitoring Actually Cost?" tone="neutral" collapse="closed"}
+<callout title="What Would Compute Monitoring Actually Cost?" tone="neutral" collapse="closed">
 *The compute-monitoring literature has the mechanisms, the timing, even a first-pass inspector headcount. It has no penalties and no price. Produce the costing a budget office would need.*
 
 1–2 people · 16–22 hrs · 3 weeks · ≈6 hrs/wk · stretch · analysis · mentor recommended · draft
@@ -422,9 +422,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 1 — actors; Verification 2.1 — the hardware layer; Verification 4.1 — feasibility and layering
 
 **Sources:** [Orphaned Policies (post 5 of 7 on AI governance) — Mass_Driver, orphan 8](https://www.lesswrong.com/posts/wFKZmvfRfNn24HNHp/orphaned-policies-post-5-of-7-on-ai-governance)
-:::
+</callout>
 
-:::callout {title="When Does a Secret Datacenter Earn an Inspection?" tone="neutral" collapse="closed"}
+<callout title="When Does a Secret Datacenter Earn an Inspection?" tone="neutral" collapse="closed">
 *Power draw, cooling, procurement, satellite imagery — when does a stack of maybes justify an inspection? Build the rubric that turns signals into a decision.*
 
 1–2 people · 12–18 hrs · 3 weeks · ≈5 hrs/wk · core · memo · mentor optional · draft
@@ -436,9 +436,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** evidence standards, intelligence analysis, escalation design
 
 **Prerequisites:** Verification 2.3 — the intelligence layer; Verification 3 — covert development
-:::
+</callout>
 
-:::callout {title="When Is Tamper-Evidence Enough?" tone="neutral" collapse="closed"}
+<callout title="When Is Tamper-Evidence Enough?" tone="neutral" collapse="closed">
 *Tamper-proof hardware is expensive and unsolved; tamper-evident is neither. In which institutional settings is finding out afterwards actually sufficient?*
 
 1–2 people · 10–14 hrs · 2 weeks · ≈6 hrs/wk · core · analysis · mentor optional · draft
@@ -450,9 +450,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** institutional design, inspection economics, risk analysis
 
 **Prerequisites:** Verification 2.1 — the hardware layer; Verification 4.1 — feasibility and layering
-:::
+</callout>
 
-:::callout {title="When the Weights Are Already Out" tone="neutral" collapse="closed"}
+<callout title="When the Weights Are Already Out" tone="neutral" collapse="closed">
 *Module 3 rates weight exfiltration as the evasion route that bypasses the compute regime entirely. Specify what a verification regime does the day after it happens.*
 
 1–2 people · 14–20 hrs · 3 weeks · ≈6 hrs/wk · stretch · spec · mentor recommended · draft
@@ -466,9 +466,9 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Prerequisites:** Verification 2.x — the four layers; Verification 3 — covert development; Verification 4.1 — feasibility and layering
 
 **Sources:** [Open Technical Problems in Open-Weight AI Model Risk Management (2025)](https://openreview.net/forum?id=8QyGLnFkzc)
-:::
+</callout>
 
-:::callout {title="Where Should the Supply Chain Keep Logs?" tone="neutral" collapse="closed"}
+<callout title="Where Should the Supply Chain Keep Logs?" tone="neutral" collapse="closed">
 *Manufacturing logs are cheap to demand and easy to drown in. Find the point in the semiconductor chain where credible logs buy the most information for the least trust.*
 
 1–2 people · 12–18 hrs · 3 weeks · ≈5 hrs/wk · core · analysis · mentor optional · draft
@@ -480,13 +480,13 @@ Fits this course: Lands on 1.1 — a pause agreement has to name a covered capab
 **Skills:** supply-chain analysis, comparative ranking, measurement design
 
 **Prerequisites:** Verification 1 — actors; Verification 2.1 — the hardware layer
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 The sources listed inside each brief are the bank's own pointers and have no separate citation entries.
 
 XLab. "4.2 Capstone project." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/capstone/capstone-project)
 *The source lesson this page adapts.*
-:::
+</callout>

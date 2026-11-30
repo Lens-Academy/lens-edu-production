@@ -5,8 +5,9 @@ tldr: "Read about Anthropic's core views on AI safety, model organisms of misali
 summary_for_tutor: "Session 4 of worksheet A.1: uncertain risks and outlook. Readings: Core views on AI safety (empiricism, frontier models, portfolio approach), Model organisms of misalignment (before 'Examples'), and The rocket alignment problem. Discussion asks whether the scenario is optimistic, intermediate or pessimistic, which model organisms appeared since 2023, whether the rocket analogy holds, and which safety approaches are most appealing."
 authors:
   - Leon Lang (Iliad)
+  - Margot Stakenborg
 source_url: https://iliad-intensive.org/alignment/ai-alignment-intro/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '14ab6a4e04e32f4fb893a1df022f80313e2e5a23'
 upstream_key: "ai-alignment-intro#session-4-uncertain-risks-and-outlook"
 upstream_fingerprint: "aaq/201/1/0UQP0daq1Mpy1OzF1Xw41YLS1xjy2CMC2G3T2I8A39Ki3T6n3mXi4Hsu4JGG4QeJ5IHG5OEl5Qaa5YxB6rKs7aqc7hLs85P18IPA9nGqB2YvB3GaBZSTBsunC9bUCWOg"
 synced_from:
@@ -22,11 +23,11 @@ content::
 
 Spend **25 minutes** reading the following texts, concentrating on the one most interesting to you.
 
-::card[[../../anthropic-core-views-on-ai-safety-when-why-what-and-how|Core views on AI safety]]
+<card>[[../../anthropic-core-views-on-ai-safety-when-why-what-and-how|Core views on AI safety]]</card>
 
-::card[[../../evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model organisms of misalignment]]
+<card>[[../../evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model organisms of misalignment]]</card>
 
-::card[[../../yudkowsky-the-rocket-alignment-problem-gg9a4y8rewktle3tn|The rocket alignment problem]]
+<card>[[../../yudkowsky-the-rocket-alignment-problem-gg9a4y8rewktle3tn|The rocket alignment problem]]</card>
 
 * [Core views on AI safety](https://www.anthropic.com/news/core-views-on-ai-safety): Most important sections: "Our Approach: Empiricism in AI Safety", "The role of frontier models in AI safety" and "Taking a portfolio approach to AI safety".  
 * [Model organisms of misalignment](https://www.lesswrong.com/posts/ChDH335ckdvpxXaXX/model-organisms-of-misalignment-the-case-for-a-new-pillar-of-1): Most important: everything before "Examples of Model Organisms \[...\]".  

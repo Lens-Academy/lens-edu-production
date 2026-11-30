@@ -86,7 +86,7 @@ source:: [[../widgets/ai-2027-takeoff]]
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Kokotajlo, Daniel, Eli Lifland, Thomas Larsen, et al. "AI 2027." *AI Futures Project*, 3 Apr. 2025. [ai-2027.com](https://ai-2027.com/)
 *The scenario this page embeds, up to its branch point and through both endings, Race and Slowdown.*
 
@@ -104,4 +104,4 @@ Epoch AI. "LLM Inference Prices Have Fallen 9x to 900x/Year, Depending on the Ta
 
 XLab. "0.2 Building Verification Intuitions." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/building-intuitions)
 *The source lesson this page adapts, including the AI 2027 reflection.*
-:::
+</callout>

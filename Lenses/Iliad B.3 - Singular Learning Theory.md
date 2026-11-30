@@ -85,7 +85,7 @@ It is sometimes convenient to refer to the function $\Phi(w) : \mathcal{X} \to \
 
 Throughout the rest of this tutorial, we will study many different neural network architectures (parameter–function maps). The rest of this section explores some generally useful examples and some terminological points. To begin with, we have the following remark.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Parameters).** Note that the term "parameter" has two senses:
 
@@ -94,11 +94,11 @@ Throughout the rest of this tutorial, we will study many different neural networ
 
 Both senses are in common usage in the literature as in this tutorial.
 
-:::
+</callout>
 
 The simplest neural network architecture models a single "neuron" with $d$ inputs $x_{1}, \ldots x_{d}$. Each input $x_{i}$ is multiplied by an incoming weight $w_{i}$ to produce the neuron's output. We formalise this case in [[#^eg-neuron|Example 1.1]].
 
-::::callout {title="Note" tone="green"}
+<callout title="Note" tone="green">
 
 **Example 1.1 (A linear neuron).** Let $\mathcal{X} = \mathbb{R}^{d}$ for some positive integer $d$ and let $\mathcal{Y} = \mathbb{R}$. Define a parameter space $\mathcal{W} = \mathbb{R}^{d}$. Define a parameter–function map that maps a column vector $w \in \mathcal{W}$ to the function $f_{w} : \mathbb{R}^{d} \to \mathbb{R}$ such that for $x \in \mathbb{R}^{d}$,
 
@@ -106,14 +106,14 @@ $$
 f_{w}(x) = w^{\top} x = \sum_{i=1}^{d} w_{i} x_{i}.
 $$
 
-::::
+</callout>
 
 ^eg-neuron
 
 
 Let us generalise this basic neural network in three ways: to add multiple outputs, "depth," and non-linearity. First, we can generalise from a scalar output to a vector output as follows.
 
-::::callout {title="Note" tone="green"}
+<callout title="Note" tone="green">
 
 **Example 1.2 (Multi-linear neural network).** Let $\mathcal{X} = \mathcal{Y} = \mathbb{R}^{m}$ for some positive integer $m$. Define a parameter space $\mathcal{W} = \mathbb{R}^{m^2}$. Let each parameter $w \in \mathcal{W}$ encode an $m \times m$ matrix $W \in \mathbb{R}^{m \times m}$. The parameter–function map transforms each parameter $w \in \mathcal{W}$ to a function $f_{w} : \mathbb{R}^{m} \to \mathbb{R}^{m}$ such that for $x \in \mathbb{R}^{m}$,
 
@@ -121,22 +121,22 @@ $$
 f_{w}(x) = W x.
 $$
 
-::::
+</callout>
 
 ^eg-linear
 
 
 If we take each row of $W$ to encode the weight vector of a linear neuron ([[#^eg-neuron|Example 1.1]]), we see that we have produced $m$ outputs by stacking $m$ independent linear neurons together. Such a group of neurons is called a **layer**.
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Encodings).** In [[#^eg-linear|Example 1.2]], the parameter space is formally $\mathcal{W} = \mathbb{R}^{m^2}$, but we find it convenient to identify each parameter vector $w \in \mathbb{R}^{m^2}$ with the $m \times m$ matrix $W$ it encodes. We would thus write $f_{W}$ in place of $f_{w}$. More generally, whenever the parameters of an architecture naturally decompose into named matrices or vectors, we index the parameter–function map by these structured objects directly rather than by the underlying vector $w$. The remaining examples in this section demonstrate this convention, and we continue to use it throughout this tutorial.
 
-:::
+</callout>
 
 Next, let's add *depth* to our neural network by composing two layers together.
 
-::::callout {title="Note" tone="green"}
+<callout title="Note" tone="green">
 
 **Example 1.3 (Deep linear network; DLN).** Let $\mathcal{X} = \mathcal{Y} = \mathbb{R}^{m}$ for some positive integer $m$. Let $h$ be a positive integer and define the parameter space $\mathcal{W} = \mathbb{R}^{2mh}$, with each parameter encoding a pair of matrices $A \in \mathbb{R}^{h \times m}$ and $B \in \mathbb{R}^{m \times h}$. The parameter–function map sends $(A, B)$ to $f_{A,B}: \mathbb{R}^{m} \to \mathbb{R}^{m}$ such that for $x \in \mathbb{R}^{m}$,
 
@@ -144,7 +144,7 @@ $$
 f_{A,B}(x) = B A x.
 $$
 
-::::
+</callout>
 
 ^eg-dln
 
@@ -160,7 +160,7 @@ Finally, we'll add *non-linearity* between pairs of layers. To do so, we introdu
 
 This results in the following non-linear neural network architecture.
 
-::::callout {title="Note" tone="green"}
+<callout title="Note" tone="green">
 
 **Example 1.4 (Multi-layer perceptron; MLP).** Define input, output, and parameter spaces as in [[#^eg-dln|Example 1.3]]. Let $\sigma : \mathbb{R} \to \mathbb{R}$ be an activation function. The parameter–function map sends $(A, B)$ to the function $f_{A,B}: \mathbb{R}^{m} \to \mathbb{R}^{m}$ such that for $x \in \mathbb{R}^{m}$,
 
@@ -170,7 +170,7 @@ $$
 
 where we lift the activation function to operate element-wise over column vectors $A x \in \mathbb{R}^{h}$.
 
-::::
+</callout>
 
 ^eg-mlp
 
@@ -178,14 +178,14 @@ This kind of architecture is called a **multi-layer perceptron (MLP).** Note tha
 
 The expressivity of these architectures is limited, however, by the omission of a basic detail—the inclusion of a bias parameter for each neuron. We invite the reader to correct this omission as our first exercise, which serves as a chance to familiarise oneself with the concept of a parameter–function map.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.1 (Biased neurons).** A biased neuron is a neuron with an additional parameter that is added to the weighted sum of its inputs before it produces its output. Bias parameters allow each layer to represent an *affine* transform, rather than just a linear transform. For each of Examples [[#^eg-neuron|1.1]], [[#^eg-linear|1.2]], [[#^eg-dln|1.3]], and [[#^eg-mlp|1.4]], extend the example to use biased neurons. Precisely define the parameter space and the parameter–function map in each case.
-:::
+</callout>
 
 ^ex-biased-neurons
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 For each architecture, we add a bias vector to each layer's output before the next transformation (or activation function) is applied.
 
@@ -210,7 +210,7 @@ $$
 f_{w}(x) = B \cdot \sigma(Ax + b_{A}) + b_{B}.
 $$
 
-:::
+</callout>
 
 Modern deep learning leverages more involved parameter–function maps. Neural network architectures are typically defined in a modular fashion, including linear (or affine) layers and non-linear layers like the above, along with more specialised layers (well-known examples including convolutional layers, residual layers, and attention layers).
 
@@ -265,7 +265,7 @@ $$
 ^eq-mse
 
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.2 (Empirical loss and population loss).** Fix $w \in \mathcal{W}$. Prove the following properties of the relationship between the empirical loss $L_{n}(w)$ and the population loss $L(w)$.
 
 **(a)** For any $n$, the empirical loss is an unbiased estimator of the population loss. That is,
@@ -275,12 +275,12 @@ $$
 $$
 
 **(b)** As $n \to \infty$, the empirical loss converges almost surely to the population loss.
-:::
+</callout>
 
 ^ex-empirical-population-loss
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since the data pairs $(x^{(i)}, y^{(i)})$ are sampled independently and identically from $q$, each per-example loss $L_{x^{(i)},y^{(i)}}(w)$ is an identically distributed random variable with expectation
 
@@ -301,7 +301,7 @@ $$
 
 almost surely.
 
-:::
+</callout>
 
 Given a loss function, a **training algorithm** is a search algorithm that aims to find $w \in \mathcal{W}$ such that the loss is approximately minimised. Most modern deep learning algorithms are variants of **stochastic gradient descent (SGD)**, which implements an iterative gradient-based local search of the parameter space using empirical loss on subsamples of the data set.
 
@@ -332,7 +332,7 @@ The above **Gaussian noise model** amounts to modelling each output $y$ as drawn
 
 As the following exercises explore, performing statistical inference according to the principle of maximum likelihood aligns with the loss-minimisation perspective (given an appropriate choice of loss function).
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.3 (Maximum likelihood as MSE minimisation).** Consider a regression problem with $\mathcal{X} = \mathcal{Y} = \mathbb{R}^{m}$. Assume we have a neural network architecture with a parameter space $\mathcal{W}$. Form a corresponding statistical model using the Gaussian noise model of [[#^eq-gaussian-model|(11)]]. Let $(x^{(1)}, y^{(1)}),$ $\ldots,$ $(x^{(n)}, y^{(n)}) \in \mathcal{X} \times \mathcal{Y}$ be a data set of $n$ regression examples.
 
 **(a)** Write an expression for the conditional probability of observing the labels $Y_{n} = (y^{(1)}, \ldots, y^{(n)})$ given the inputs $X_{n} = (x^{(1)}, \ldots, x^{(n)})$ and some fixed parameter $w \in W$, assuming the labels are sampled independently.
@@ -344,12 +344,12 @@ As the following exercises explore, performing statistical inference according t
 $$
 \operatorname*{arg\,max}_{w \in \mathcal{W}}p(Y_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w \in \mathcal{W}}L_{n}(w) .
 $$
-:::
+</callout>
 
 ^ex-nll-mse
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since labels are sampled independently, the likelihood factorises as a product of Gaussian densities:
 
@@ -373,9 +373,9 @@ $$
 \operatorname*{arg\,max}_{w\in\mathcal{W}}p(Y_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w\in\mathcal{W}}\left(-\log p(Y_{n} \mid X_{n}, w)\right) = \operatorname*{arg\,min}_{w\in\mathcal{W}}L_{n}(w).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.4 (Maximum likelihood as cross entropy minimisation).** Consider a classification problem with $\mathcal{Y} = \Delta^{m-1}$. Assume we have a neural network architecture with a parameter space $\mathcal{W}$. As discussed, the parameter–function map in this case corresponds to a parameter–distribution map to conditional distributions over the underlying discrete class space $\mathcal{C} = \{1, \ldots, m\}$. Let $(x^{(1)}, c^{(1)}),$ $\ldots,$ $(x^{(n)}, c^{(n)}) \in \mathcal{X} \times \mathcal{C}$ be a data set of $n$ labelled classification examples. For each $c^{(i)}\in \mathcal{C}$ define
 
 
@@ -402,12 +402,12 @@ $$
 $$
 \operatorname*{arg\,max}_{w \in \mathcal{W}}p(C_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w \in \mathcal{W}}L_{n}(w) .
 $$
-:::
+</callout>
 
 ^ex-nll-cross-entropy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since labels are sampled independently, the likelihood factorises as
 
@@ -437,9 +437,9 @@ $$
 \operatorname*{arg\,max}_{w\in\mathcal{W}}p(C_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w\in\mathcal{W}}L_{n}(w).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.5 (Maximum likelihood as loss minimisation, in general).** Consider a neural network architecture with a parameter space $\mathcal{W}$, parameter–function map $\Phi$, and output space $\mathcal{Y} = \mathbb{R}^{m}$. Let $L_{x,y}: \mathcal{W} \to \mathbb{R}$ be a per-example loss function. Assume that for each $x \in \mathcal{X}$ and $w \in \mathcal{W}$, the function $y \mapsto \exp(-L_{x,y}(w))$ is integrable over $\mathcal{Y}$. Define a corresponding statistical model with parameter–distribution map $\Psi$ mapping $w \in \mathcal{W}$ to $p_{w} : \mathcal{X} \to \Delta(\mathcal{Y})$ such that for all $y \in \mathcal{Y}$, $x \in \mathcal{X}$, and $w \in \mathcal{W}$, we have
 
 $$
@@ -459,12 +459,12 @@ $$
 $$
 \operatorname*{arg\,max}_{w \in \mathcal{W}}p(Y_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w \in \mathcal{W}}L_{n}(w) .
 $$
-:::
+</callout>
 
 ^ex-nll-energy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since labels are sampled independently, the likelihood factorises as
 
@@ -495,13 +495,13 @@ $$
 \operatorname*{arg\,max}_{w\in\mathcal{W}}p(Y_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w\in\mathcal{W}}L_{n}(w).
 $$
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Negative log-likelihood loss).** Examples [[#^ex-nll-mse|1.3]], [[#^ex-nll-cross-entropy|1.4]], and [[#^ex-nll-energy|1.5]] nominally show that some maximum likelihood estimation problems have the same sets of ideal solutions as some carefully-chosen optimisation problems ($\operatorname*{arg\,min} = \operatorname*{arg\,max}$). In general, that the global optima for two optimisation problems coincide is insufficient to show that practical optimisation methods will always find the same solutions: practical optimisation methods don't always find global optima. However, in the above cases, your derivation likely reveals a stronger result: the optimisation landscapes for the function approximation problem are related to the optimisation landscape for the maximum likelihood estimation problem by a strictly monotonically decreasing transform (an affine transform of a logarithm).
 
-:::
+</callout>
 
 \### 1.4 Bayesian deep learning ^bayesian-deep-learning
 
@@ -509,7 +509,7 @@ The principle of maximum likelihood, explored in the preceding exercises, is one
 
 Bayesian learning begins with a **prior** distribution $\varphi \in \Delta(\mathcal{W})$, a probability density on $\mathcal{W}$ representing our beliefs about the parameter $w$ before observing any data. Throughout this tutorial, we assume $\varphi$ is positive and smooth on $\mathcal{W}$.
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 1.5 (Posterior distribution, partition function, free energy).** Given a data set of $n$ input–output pairs $(x^{(1)}, y^{(1)}),$ $\ldots,$ $(x^{(n)}, y^{(n)}) \in \mathcal{X} \times \mathcal{Y}$, Bayes' rule updates the prior into the **posterior distribution** $\pi_{n} \in \Delta(\mathcal{W})$, a probability density on $\mathcal{W}$ defined by
 
@@ -544,7 +544,7 @@ $$
 ^eq-free-energy
 
 
-:::
+</callout>
 
 ^def-posterior
 
@@ -553,7 +553,7 @@ The posterior re-weights the prior by the likelihood of the observed data: param
 
 The partition function $Z_{n}$ is the marginal probability of observing the data set, averaged over all parameters weighted by the prior. It quantifies how well the statistical model *as a whole* predicts the observed data. The free energy is an inverted measure of how well the model fits the data.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.6 (Bayesian posterior as a Gibbs distribution).** To interpret Bayesian inference in terms more similar to function approximation, we introduce a loss function based on the **negative log-likelihood**,
 
 
@@ -576,12 +576,12 @@ and
 $$
 Z_{n} = \int_{\mathcal{W}}\varphi(w) \exp\!\big({-}n L_{n}(w)\big)\, dw.
 $$
-:::
+</callout>
 
 ^ex-gibbs
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By definition of the negative log-likelihood,
 
@@ -597,7 +597,7 @@ $$
 
 Substituting into the definitions of the posterior [[#^eq-posterior|(13)]] and partition function [[#^eq-partition-function|(14)]] gives the stated expressions.
 
-:::
+</callout>
 
 The **Bayesian deep learning process** is the process of re-weighting each individual parameter vector in response to seeing an increasing amount of data, producing the sequence of belief distributions $\varphi, \pi_{1}, \pi_{2}, \ldots \in \Delta(\mathcal{W})$. Over time, the posterior will concentrate around parameters which provide a good fit for the data (though there is more to the story in the singular case, as we will see in later sections).
 
@@ -605,7 +605,7 @@ Bayesian deep learning is a *global search* in that all parameter vectors are co
 
 In preparation for exploring this connection between geometry and learning we finally introduce localised variants of the partition function and free energy, where the integral in ([[#^eq-partition-function|14]]) is restricted to a certain neighbourhood in parameter space.
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 1.6 (Local partition function and local free energy).** Given a neighbourhood $\mathcal{U} \subseteq \mathcal{W}$, the **local partition function** and **local free energy** are
 
@@ -618,14 +618,14 @@ $$
 ^eq-local-free-energy
 
 
-:::
+</callout>
 
 ^def-local-free-energy
 
 
 The local partition function (free energy) measures how well (poorly) parameters within a given neighbourhood collectively explain the data. Note, $Z_{n}(\mathcal{W}) = Z_{n}$ and $F_{n}(\mathcal{W}) = F_{n}$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.7 (Local posterior mass and local free energy).** Let $\mathcal{U}, \mathcal{V} \subseteq \mathcal{W}$ be two neighbourhoods of parameter space. Let $\pi_{n}(\mathcal{U}) = \int_{\mathcal{U}}\pi_{n}(w) \,dw$ denote the posterior mass of a neighbourhood. Show the following.
 
 **(a)** $\displaystyle \pi_{n}(\mathcal{U}) = \frac{Z_{n}(\mathcal{U})}{Z_{n}}$ (the same holds for $\mathcal{V}$).
@@ -633,12 +633,12 @@ The local partition function (free energy) measures how well (poorly) parameters
 **(b)** $\displaystyle \log \frac{\pi_{n}(\mathcal{U})}{\pi_{n}(\mathcal{V})}= F_{n}(\mathcal{V}) - F_{n}(\mathcal{U})$.
 
 In conclusion, the posterior odds ratio of the two regions $\pi_{n}(\mathcal{U}) / \pi_{n}(\mathcal{V})$ depends exponentially on the difference between their local free energies.
-:::
+</callout>
 
 ^ex-posterior-free-energy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Integrating the posterior [[#^eq-posterior|(13)]] over $\mathcal{U}$,
 
@@ -651,9 +651,9 @@ $$
 \log \frac{\pi_{n}(\mathcal{U})}{\pi_{n}(\mathcal{V})}= \log \frac{Z_{n}(\mathcal{U}) / Z_{n}}{Z_{n}(\mathcal{V}) / Z_{n}}= \log Z_{n}(\mathcal{U}) - \log Z_{n}(\mathcal{V}) = F_{n}(\mathcal{V}) - F_{n}(\mathcal{U}).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.8 (Partition function of partitioned parameter space).** Let $\mathcal{U}_{1}, \ldots, \mathcal{U}_{k} \subseteq \mathcal{W}$ be disjoint subsets with $\mathcal{W} = \mathcal{U}_{1} \sqcup \cdots \sqcup \mathcal{U}_{k}$.
 
 **(a)** Show that the partition function decomposes as $Z_{n} = \sum_{j=1}^{k} Z_{n}(\mathcal{U}_{j})$, and hence
@@ -669,12 +669,12 @@ F_{n}(\mathcal{U}_{1}) - \log k < F_{n} < F_{n}(\mathcal{U}_{1}).
 $$
 
 In conclusion, the overall free energy is dominated by the region(s) with the lowest local free energy.
-:::
+</callout>
 
 ^ex-partition-decomposition
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since $\mathcal{U}_{1}, \ldots, \mathcal{U}_{k}$ are disjoint and cover $\mathcal{W}$, the integral over $\mathcal{W}$ decomposes as a sum of integrals over each $\mathcal{U}_{j}$:
 
@@ -707,7 +707,7 @@ $$
 
 The overall free energy is therefore determined by the region with the lowest local free energy, up to a correction of at most $\log k$. In particular, if the gap $F_{n}(\mathcal{U}_{j}) - F_{n}(\mathcal{U}_{1})$ grows with $n$ while $k$ remains fixed, then $F_{n} \to F_{n}(\mathcal{U}_{1})$.
 
-:::
+</callout>
 
 \## 2. What is degeneracy? ^what-is-degeneracy
 
@@ -750,23 +750,23 @@ By convention, if we say that the parameter–function map is simply **degenerat
 
 The following exercises explore this definition in some toy parametrisations of a simple function class (constants), displaying in the simplest possible setting some basic forms of degeneracy that will arise repeatedly throughout the tutorial.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.1 (Parametrising the space of constants).** Let $\mathcal{X} = \{\ast\}$ and $\mathcal{Y} = \mathbb{R}$, so that we have a hypothesis class of constants. Consider the scalar parameter space $\mathcal{W} = \mathbb{R}$ and the parameter function map that maps $w$ to $f_{w} = w$ (the output is just the parameter itself).
 
 **(a)** What is the directional derivative of the parameter–function map in direction $v = 1$?
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 What kind of derivative does this reduce to?
 
-:::
+</callout>
 
 **(b)** At which points in the parameter space is this parameter–function map degenerate, if any?
-::::
+</callout>
 
 ^ex-univariate-degeneracy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since $\mathcal{W} = \mathbb{R}$ is one-dimensional, the directional derivative in direction $v = 1$ reduces to the ordinary derivative:
 
@@ -775,27 +775,27 @@ $$
 $$
 2. The directional derivative is $1 \neq 0$ for all $w \in \mathcal{W}$. Therefore, the parameter–function map is *not degenerate* at any point.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.2 (Degeneracy from raising a parameter to a power).** Again, consider a hypothesis class of constants and the scalar parameter space $\mathcal{W} = \mathbb{R}$. This time, define a parameter function map that maps $w$ to $f_{w} = w^{3}$.
 
 **(a)** Show that this architecture indexes exactly the same hypothesis class as the architecture described in [[#^ex-univariate-degeneracy|Exercise 2.1]].
 
 **(b)** What is the directional derivative of the parameter–function map in direction $v = 1$?
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 What kind of derivative does this reduce to?
 
-:::
+</callout>
 
 **(c)** At which points in the parameter space is the parameter–function map degenerate, if any?
-::::
+</callout>
 
 ^ex-cubic-degeneracy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. The hypothesis class of [[#^ex-univariate-degeneracy|Exercise 2.1]] is $\mathcal{F} = \{f_{w} = w : w \in \mathbb{R}\} = \mathbb{R}$. The hypothesis class here is $\mathcal{F} = \{f_{w} = w^{3} : w \in \mathbb{R}\}$. Since $w \mapsto w^{3}$ is a bijection on $\mathbb{R}$, as $w$ ranges over $\mathbb{R}$, $w^{3}$ takes every real value exactly once. So $\mathcal{F} = \mathbb{R}$ in both cases.
 2. The directional derivative in direction $v = 1$ is the ordinary derivative:
@@ -805,36 +805,36 @@ $$
 $$
 3. The directional derivative $3w^{2} = 0$ if and only if $w = 0$. So the parameter–function map is degenerate at $w = 0$ only. It is somewhere degenerate but not everywhere degenerate.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.3 (Degeneracy from multiplying two parameters together).** Again, consider a hypothesis class of constants. Consider this time the two-dimensional parameter space $\mathcal{W} = \mathbb{R}^{2}$. Define a parameter function map that maps $w = (a, b)$ to $f_{w} = a \cdot b$.
 
 **(a)** Show that this architecture indexes exactly the same hypothesis class as the architecture described in [[#^ex-univariate-degeneracy|Exercise 2.1]].
 
 **(b)** What is the directional derivative of the parameter–function map in direction $v = (1, 0)$?
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 what kind of derivative does this reduce to?
 
-:::
+</callout>
 
 **(c)** What is the directional derivative of the parameter–function map in direction $v = (0, 1)$?
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 what kind of derivative does this reduce to?
 
-:::
+</callout>
 
 **(d)** At which points in the parameter space is the parameter–function map degenerate *in these directions,* if any?
 
 **(e)** At which points in the parameter space is the parameter–function map degenerate, if any?
-::::
+</callout>
 
 ^ex-product-degeneracy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. The hypothesis class is $\mathcal{F} = \{f_{w} = ab : (a, b) \in \mathbb{R}^{2}\} = \mathbb{R}$, since for any target $c \in \mathbb{R}$ we can choose, e.g., $a = c$ and $b = 1$. This is the same as in [[#^ex-univariate-degeneracy|Exercise 2.1]].
 2. The directional derivative in direction $v = (1, 0)$ is the partial derivative with respect to $a$:
@@ -861,9 +861,9 @@ This is a single linear equation in two unknowns $(v_{1}, v_{2})$.
 
 Therefore, the parameter–function map is degenerate *everywhere*. Note that the previous part found degeneracy only on the coordinate axes because it checked only the coordinate directions. Checking for parameter–function map degeneracy requires checking all possible directions.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.4 (Degeneracy from adding two parameters together).** Again, consider a hypothesis class of constants. Consider this time the two-dimensional parameter space $\mathcal{W} = \mathbb{R}^{2}$. Define a parameter function map that maps $w = (a, b)$ to $f_{w} = a + b$.
 
 **(a)** Show that this architecture indexes exactly the same hypothesis class as the architecture described in [[#^ex-univariate-degeneracy|Exercise 2.1]].
@@ -871,12 +871,12 @@ Therefore, the parameter–function map is degenerate *everywhere*. Note that th
 **(b)** What is the directional derivative of the parameter–function map in direction $v = (1, -1)$?
 
 **(c)** At which points in the parameter space is the parameter–function map degenerate, if any?
-:::
+</callout>
 
 ^ex-sum-degeneracy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. The hypothesis class is $\mathcal{F} = \{f_{w} = a + b : (a, b) \in \mathbb{R}^{2}\} = \mathbb{R}$, since for any target $c \in \mathbb{R}$ we can choose, e.g., $a = c$ and $b = 0$. This is the same as in [[#^ex-univariate-degeneracy|Exercise 2.1]].
 2. The direction $v = (1, -1)$ has $\|v\| = \sqrt{2}$, so by [[#^eq-directional-derivative|(20)]] the directional derivative is
@@ -886,7 +886,7 @@ $$
 $$
 3. The direction $v = (1, -1)$ gives a zero directional derivative at *every* point $(a, b) \in \mathcal{W}$. Therefore, the parameter–function map is everywhere degenerate. This reflects the fact that the map $(a, b) \mapsto a + b$ has a global continuous symmetry: translating along the direction $(1, -1)$ does not change the output.
 
-:::
+</callout>
 
 \### 2.2 Degeneracy and continuous symmetries
 
@@ -902,7 +902,7 @@ A **continuous symmetry** of a parameter–function map $\Phi$ is a family of tr
 
 The continuous symmetry is **trivial at $w$** if $\left.\frac{d}{dt}\right|_{t=0}T_{t}(w) = 0$, or else **non-trivial at $w$**.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.5 (Continuous symmetry example).** Recall the parameter–function map from [[#^ex-sum-degeneracy|Exercise 2.4]], with $\mathcal{W} = \mathbb{R}^{2}$ and with $(a, b) \in \mathcal{W}$ mapping to the constant function $f_{a,b}= a + b$. Consider the family of transformations $T_{t} : \mathcal{W} \to \mathcal{W}$ for $t \in \mathbb{R}$ such that
 
 $$
@@ -914,12 +914,12 @@ $$
 **(b)** Show that this family of transformations is a continuous symmetry.
 
 **(c)** Show that this continuous symmetry is non-trivial everywhere.
-:::
+</callout>
 
 ^ex-sum-symmetry
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. The transformation $T_{t}$ translates the parameter $(a, b)$ by $t$ in the direction $(1, -1)$. The orbit of any parameter $(a, b)$ under this family is the line $\{(a + t, b - t) : t \in \mathbb{R}\}$, which has slope $-1$ in the $(a, b)$-plane.
 2. We verify the three conditions of a continuous symmetry.
@@ -929,20 +929,20 @@ $$
 3. Differentiability: $t \mapsto T_{t}(a, b) = (a + t, b - t)$ is linear in $t$, hence differentiable.
 3. We have $\frac{d}{dt}T_{t}(a, b) = (1, -1)$ for all $t$. In particular, $\left.\frac{d}{dt}\right|_{t=0}T_{t}(a, b) = (1, -1) \neq (0, 0)$ for every $(a, b) \in \mathcal{W}$. So the symmetry is non-trivial at every parameter.
 
-:::
+</callout>
 
 At each parameter, a non-trivial continuous symmetry traces out a curve of functionally equivalent parameters. This indicates the presence of a direction in parameter space in which the function does not change. The following proposition formalises this connection between continuous symmetries and degeneracy.
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Proposition 2.1.** If a parameter–function map $\Phi$ admits a continuous symmetry $\{T_{t}\}$ that is non-trivial at $w$, then $\Phi$ is degenerate at $w$.
 
-:::
+</callout>
 
 ^prop-symmetry-degeneracy
 
 
-:::callout {title="Proof" tone="green" collapse="closed"}
+<callout title="Proof" tone="green" collapse="closed">
 
 Define the curve in parameter space traced by the continuous symmetry, $\gamma : \mathbb{R} \to \mathcal{W}$ with $\gamma(t) = T_{t}(w)$. Since $T_{t}$ is a continuous symmetry, the derivative along the curve vanishes for all $t$:
 
@@ -952,17 +952,17 @@ $$
 
 In particular, at $t=0$, we have $0 = D_{\gamma'(0)}\Phi(\gamma(0)) = D_{\gamma'(0)}\Phi(w)$ since $\gamma(0) = w$ by identity. Since $T_{t}$ is non-trivial at $w$, $\gamma'(0)$ is non-zero, so $\gamma'(0)$ is a degenerate direction at $w$.
 
-:::
+</callout>
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Corollary 2.2.** If a parameter–function map $\Phi$ admits a continuous symmetry $\{T_{t}\}$ that is non-trivial at every parameter $w \in \mathcal{W}$, then $\Phi$ is everywhere degenerate.
 
-:::
+</callout>
 
 The following exercises exhibit some continuous symmetries in two neural network architectures, a small ReLU MLP and a toy autoencoder. Similar architectures are studied in more detail from an SLT perspective by [[#^bib-carroll2021|Carroll 2021]] and [[#^bib-chen-2023|Chen et al. 2023]] respectively.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.6 (ReLU scaling symmetry).** Consider a two-layer MLP ([[#^eg-mlp|Example 1.4]]) with $\sigma = \mathrm{relu}$, scalar inputs and outputs ($m = 1$), and a single hidden unit ($h = 1$). The parameter space is $\mathcal{W} = \mathbb{R}^{2}$ with parameters $(a, b)$, and the parameter–function map is $f_{a,b}(x) = b \cdot \mathrm{relu}(ax)$.
 
 **(a)** Show that $\mathrm{relu}$ is *positively homogeneous*: $\mathrm{relu}(\alpha z) = \alpha \, \mathrm{relu}(z)$ for all $\alpha > 0$ and $z \in \mathbb{R}$.
@@ -972,12 +972,12 @@ The following exercises exhibit some continuous symmetries in two neural network
 **(c)** For a fixed parameter $(a, b) \neq (0, 0)$, compute the degenerate direction arising from this symmetry at $(a, b)$.
 
 **(d)** Show that the symmetry is trivial at the origin. Is this parameter–function map degenerate at the origin?
-:::
+</callout>
 
 ^ex-relu-scaling
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. We consider three cases. If $z > 0$, then $\alpha z > 0$ (since $\alpha > 0$), so $\mathrm{relu}(\alpha z) = \alpha z = \alpha \mathrm{relu}(z)$. If $z = 0$, then $\mathrm{relu}(\alpha \cdot 0) = 0 = \alpha \cdot 0 = \alpha \mathrm{relu}(z)$. If $z < 0$, then $\alpha z < 0$, so $\mathrm{relu}(\alpha z) = 0 = \alpha \cdot 0 = \alpha \mathrm{relu}(z)$.
 2. We verify the three conditions.
@@ -1006,9 +1006,9 @@ $$
 
 Since $\nabla \Phi(0,0) = 0$, every direction is degenerate at the origin. This degeneracy is not explained by the scaling symmetry.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.7 (Rotation symmetry in a linear autoencoder).** Consider a *linear autoencoder* with bottleneck dimension $h$ and ambient dimension $m \geq h$. The parameter space encodes a single matrix $W \in \mathbb{R}^{h \times m}$ and the parameter–function map sends $W$ to the function $\Phi(W) = f_{W} : \mathbb{R}^{m} \to \mathbb{R}^{m}$ where
 
 $$
@@ -1030,17 +1030,17 @@ show that $T_{\theta}(W) = R(\theta) W$ defines a continuous symmetry.
 **(c)** For a fixed parameter $W \in \mathbb{R}^{2 \times m}$, compute the degenerate direction that arises from this symmetry.
 
 **(d)** For general bottleneck dimension $h$, how many independent continuous symmetries does the orthogonal group $O(h)$ contribute?
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 What is the dimension of $O(h)$?
 
-:::
-::::
+</callout>
+</callout>
 
 ^ex-rotation-symmetry
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. For orthogonal $R$ (i.e. $R^{\top} R = I$),
 
@@ -1087,7 +1087,7 @@ Each independent direction in $O(h)$ at the identity gives rise to a one-paramet
 
 So $O(h)$ contributes $\frac{h(h-1)}{2}$ independent continuous symmetries. For $h = 2$ this gives $1$, matching the single rotation symmetry from part (b).
 
-:::
+</callout>
 
 \### 2.3 Localised degeneracy
 
@@ -1097,7 +1097,7 @@ Within certain subsets of parameter space, many neural network architectures (in
 
 We begin with some examples of transformations that are only continuous symmetries within certain subsets of parameter space.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.8 (Localised symmetry example).** Recall the parameter–function map from [[#^ex-product-degeneracy|Exercise 2.3]], with $\mathcal{W} = \mathbb{R}^{2}$ and with $(a, b) \in \mathcal{W}$ mapping to the constant function $f_{a,b}= a \cdot b$. Consider the two families of transformations $T^{(a)}_{t}, T^{(b)}_{t} : \mathcal{W} \to \mathcal{W}$ for $t \in \mathbb{R}$ such that
 
 $$
@@ -1109,12 +1109,12 @@ $$
 **(b)** In which subset of parameter space does each family of transformations constitute a symmetry for all $t\in\mathbb{R}$?
 
 **(c)** Compare your results to your answer to [[#^ex-product-degeneracy|Exercise 2.3(d)]].
-:::
+</callout>
 
 ^ex-localised-symmetry
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. $T^{(a)}_{t}$ translates along the $a$-axis: it shifts the first coordinate by $t$ while leaving the second fixed. $T^{(b)}_{t}$ translates along the $b$-axis.
 2. $T^{(a)}_{t}$ is a symmetry at $(a, b)$ for all $t$ if and only if $f_{a+t,b}= f_{a,b}$ for all $t$, i.e., $(a+t)b = ab$ for all $t$. This simplifies to $tb = 0$ for all $t$, which requires $b = 0$. So $\{T^{(a)}_{t}\}$ is a symmetry when restricted to the $a$-axis $\{(a, 0) : a \in \mathbb{R}\}$.
@@ -1122,11 +1122,11 @@ $$
 Similarly, $\{T^{(b)}_{t}\}$ is a symmetry when restricted to the $b$-axis $\{(0, b) : b \in \mathbb{R}\}$.
 3. From [[#^ex-product-degeneracy|Exercise 2.3(d)]], the coordinate directions $(1, 0)$ and $(0, 1)$ are degenerate precisely on the coordinate axes: $(1, 0)$ is degenerate on $\{b = 0\}$ and $(0, 1)$ is degenerate on $\{a = 0\}$. This matches exactly: the axis $\{b = 0\}$ is where the $a$-translation symmetry acts, providing the degenerate direction $(1, 0)$, and the axis $\{a = 0\}$ is where the $b$-translation symmetry acts, providing $(0, 1)$.
 
-:::
+</callout>
 
 The above example is technically a two-layer DLN with $m=h=1$. Let us now explore localised degeneracy in a general two-layer DLN and then in a non-trivial MLP.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.9 (Degeneracy in the two-layer DLN).** Consider the two-layer DLN from [[#^eg-dln|Example 1.3]], with $h=m$. The parameter space encodes two matrices $A, B \in \mathbb{R}^{m \times m}$, and the parameter–function map sends $(A, B)$ to the function $\Phi(A,B) = f_{A,B}: \mathbb{R}^{m} \to \mathbb{R}^{m}$ such that $f_{A,B}(x) = BAx$ for $x \in \mathbb{R}^{m}$.
 
 **(a)** Let $(\delta\!A, \delta\!B)$ be a unit perturbation in parameter space (a unit vector in the underlying parameter space $\mathbb{R}^{2m^2}$, decoded into a pair of matrices). Show that the directional derivative of the parameter–function map at $(A, B)$ in direction $(\delta\!A, \delta\!B)$ is the linear map
@@ -1136,11 +1136,11 @@ D_{(\delta\!A, \delta\!B)}\Phi(A, B) = B\,\delta\!A + \delta\!B\, A.
 $$
 
 That is, $D_{(\delta\!A, \delta\!B)}\Phi(A, B) x = (B\,\delta\!A + \delta\!B\, A) x$.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use the limit definition, [[#^eq-directional-derivative|(20)]].
 
-:::
+</callout>
 
 **(b)** Show that at the zero parameter $(A, B) = (0, 0)$, every direction in parameter space is degenerate. Count the number of dimensions in the subspace of degenerate directions.
 
@@ -1152,7 +1152,7 @@ $$
 m^{2} + (m-r_{A})(m-r_{B}).
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 The following is a guide to one possible approach.
 
@@ -1162,14 +1162,14 @@ The following is a guide to one possible approach.
 4. Consider a third linear map, $T_{D}$, sending $(\delta\!A, \delta\!B) \in \mathbb{R}^{2m^2}$ to $B\,\delta\!A + \delta\!B\, A \in \mathbb{R}^{m^2}$. Describe the image of this linear map in terms of those of $T_{A}$ and $T_{B}$. Compute the rank of this linear map using Grassmann's identity.
 5. What is the nullity of $T_{D}$? Why is this the same as the dimensionality of the space of degenerate directions?
 
-:::
+</callout>
 
-::::
+</callout>
 
 ^ex-dln-degeneracy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Encoding $(A, B)$ and $(\delta\!A, \delta\!B)$ as vectors in the underlying parameter space $\mathbb{R}^{2m^2}$, the directional derivative is
 
@@ -1206,9 +1206,9 @@ $$
 
 The kernel of $T_{D}$ is exactly the set of $(\delta\!A, \delta\!B)$ such that $B\,\delta\!A + \delta\!B\, A = 0$, which by part (a) is precisely the subspace of degenerate directions.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.10 (Redundant units in an MLP).** Consider a single-hidden-layer MLP with scalar inputs and outputs, $h$ hidden units with activation function $\sigma : \mathbb{R} \to \mathbb{R}$, and an output bias. The parameter space is $\mathcal{W} = \mathbb{R}^{3h+1}$ with parameters $w = (a_{1}, b_{1}, c_{1}, \ldots, a_{h}, b_{h}, c_{h}, d)$, and the parameter–function map is
 
 $$
@@ -1222,12 +1222,12 @@ Here, for each hidden unit $i$, $a_{i}$ is the outgoing weight, $b_{i}$ is the i
 **(b)** Suppose $b_{i} = 0$ (unit $i$ has zero incoming weight). Show that the direction $(\delta a_{i}, \delta d) = (1, -\sigma(c_{i}))$ (with all other components zero) is degenerate at $w$.
 
 **(c)** Suppose $h \geq 2$ and $(b_{i}, c_{i}) = (b_{j}, c_{j})$ for some $i \neq j$ (units $i$ and $j$ have the same incoming weights and biases). Show that the direction $(\delta a_{i}, \delta a_{j}) = (1, -1)$ (with all other components zero) is degenerate at $w$.
-:::
+</callout>
 
 ^ex-mlp-degeneracy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. At $a_{i} = 0$, the parameter–function map reduces to
 
@@ -1259,31 +1259,31 @@ $$
 
 In the direction $(\delta a_{i}, \delta a_{j}) = (1, -1)$, this combined contribution changes by $\sigma(b_{i} x + c_{i}) - \sigma(b_{j} x + c_{j}) = 0$. All other terms in $f_{w}$ are unchanged, so $D_{(1,-1)}\Phi(w) = 0$. Again, no conditions on $\sigma$ are needed.
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Localised symmetries in neural networks).** Each degenerate direction identified in the exercises above corresponds to a localised symmetry: a curve of functionally equivalent parameters that continuously extends only within a subset of parameter space.
 
 1. In the DLN, the global change-of-basis symmetry $(A, B) \mapsto (G A, B G^{-1})$ for invertible $G \in \mathbb{R}^{m\times m}$ accounts for $m^{2}$ degenerate directions. These directions are present even when $A$ and $B$ have full rank. However, as we showed in [[#^ex-dln-degeneracy|Exercise 2.9]], when $A$ or $B$ drops rank, $(m - r_{A})(m - r_{B})$ additional degenerate directions open up. These extra directions are localised to the rank-deficient region of parameter space.
 2. In the MLP, at a parameter with $a_{i} = 0$, the path $t \mapsto (\ldots, a_{i}, b_{i} + t, c_{i}, \ldots)$ traces equivalent parameters within $\{a_{i} = 0\}$ (since $f_{w}$ does not depend on $b_{i}$ when $a_{i} = 0$), but this does not extend to a symmetry at nearby parameters with $a_{i} \neq 0$. Similarly, at a parameter with $(b_{i}, c_{i}) = (b_{j}, c_{j})$, the path transferring weight between units $i$ and $j$ is a localised version of the sum symmetry from [[#^ex-sum-symmetry|Exercise 2.5]].
 
-:::
+</callout>
 
-::::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Rank of a neural network parameter).** In both exercises above, the degree of degeneracy at a parameter is controlled by the amount of redundant capacity in the network. For the two-layer DLN, this is measured by the rank of the product $BA$: a rank-$r$ linear map can be implemented with a hidden dimension of $r$, leaving $m - r$ dimensions redundant. For a general single-hidden-layer MLP, this idea generalises in that we can define the rank of a parameter $w$ as the minimum number of hidden units needed to implement $f_{w}$ ([[#^bib-farrugiaroberts2022|Farrugia-Roberts 2022]]; [[#^bib-farrugiaroberts2024|Farrugia-Roberts 2024]]). In the linear case, this "neural network rank" coincides with the matrix rank of $BA$. In both settings, lower rank corresponds to a higher number of degenerate directions.
 
-::::
+</callout>
 
 ^rem-rank
 
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Measure zero degenerate sets).** When a parameter–function map is degenerate somewhere but not everywhere, it is often the case that it is degenerate only within a measure-zero subset of parameter space. This means that sampling parameters uniformly at random results in a degenerate parameter with probability zero. However, this does not mean that the degeneracies can be dismissed. The learning process applies a non-random selection pressure and may select parameters from a measure-zero set. Moreover, the existence of degenerate parameters can have practical consequences for nearby non-degenerate parameters, and the collective neighbourhoods of all degenerate parameters comprise a non-measure-zero subset of parameter space.
 
-:::
+</callout>
 
 \### 2.4 Degeneracy and information singularities
 
@@ -1306,7 +1306,7 @@ Here, $D_{v} \Psi(w)$ is not a conditional distribution but a signed difference 
 
 To relate degeneracy to the Fisher information matrix, we introduce two standard definitions.
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 2.3 (Score function).** Let $\Psi : \mathcal{W} \to \mathcal{D}$ be a parameter–distribution map with densities $p(y \mid x, w)$ that are positive and differentiable in $w$. The **score function** at $w$ is
 
@@ -1332,12 +1332,12 @@ $$
 
 The directional score measures how sensitive the log-density is to perturbations of $w$ in direction $v$.
 
-:::
+</callout>
 
 ^def-score
 
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.11 (Basic properties of the score function).** Let $\Psi : \mathcal{W} \to \mathcal{D}$ be a parameter–distribution map with positive densities $p(y \mid x, w)$, differentiable in $w$. Assume that for each $x$ and $w$, the operations $\nabla_{w}$ and $\int_{\mathcal{Y}} \cdot\, dy$ may be exchanged.
 
 **(a)** Show that the score function satisfies the following identity: for each $x \in \mathcal{X}$, $y \in \mathcal{Y}$, and $w \in \mathcal{W}$,
@@ -1357,21 +1357,21 @@ $$
 \mathbb{E}_{y \sim p(y \mid x, w)}\bigl[s(x, y, w)\bigr] = 0.
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Differentiate the identity $\int_{\mathcal{Y}} p(y \mid x, w) \, dy = 1$.
 
-:::
+</callout>
 
 **(c)** Show that if $\Psi$ is degenerate at $w$ in direction $v$, then the directional score vanishes identically: $s_{v}(x, y, w) = 0$ for all $x \in \mathcal{X}$ and $y \in \mathcal{Y}$.
 
 **(d)** Show the converse: if the directional score $s_{v}(x, y, w) = 0$ vanishes for all $x \in \mathcal{X}$ and $y \in \mathcal{Y}$ at $w$, then $\Psi$ is degenerate at $w$ in direction $v$.
-::::
+</callout>
 
 ^ex-score-properties
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since $p(y \mid x, w) > 0$, the logarithm is well-defined and the chain rule gives
 
@@ -1400,9 +1400,9 @@ $$
 
 for all $x, y$ (using $p > 0$). That is, $D_{v} \Psi(w) = 0$.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 2.4 (Fisher information matrix).** Let $\Psi : \mathcal{W} \to \mathcal{D}$ be a parameter–distribution map with score function $s$. Let $q(x)$ denote the marginal distribution of inputs. The **Fisher information matrix** $I : \mathcal{W} \to \mathbb{R}^{d \times d}$ is defined by
 
@@ -1415,7 +1415,7 @@ $$
 ^eq-fim
 
 
-:::
+</callout>
 
 ^def-fim
 
@@ -1424,7 +1424,7 @@ The Fisher information matrix is symmetric and positive semidefinite at every $w
 
 The following exercise shows that singularity of the Fisher information matrix is equivalent to degeneracy of the parameter–distribution map under mild regularity conditions.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.12 (Fisher information and degeneracy).** Let $\Psi : \mathcal{W} \to \mathcal{D}$ be a parameter–distribution map with densities $p(y \mid x, w)$. Assume that $p(y \mid x, w) > 0$ for all $y \in \mathcal{Y}$, $x \in \mathcal{X}$, $w \in \mathcal{W}$, that $w \mapsto p(y \mid x, w)$ is differentiable, and that $q(x) > 0$ for all $x \in \mathcal{X}$.
 
 **(a)** Show that for any unit vector $v \in \mathbb{R}^{d}$,
@@ -1439,18 +1439,18 @@ $$
 
 
 **(b)** Using [[#^ex-score-properties|Exercise 2.11(c)]], show that if $D_{v} \Psi(w) = 0$ for some non-zero $v$, then $I(w)$ is not positive definite.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Check the definition of positive definite.
 
-:::
+</callout>
 
 **(c)** Using [[#^ex-score-properties|Exercise 2.11(d)]], show that if $I(w)$ is not positive definite, then there exists a non-zero $v$ for which $D_{v} \Psi(w) = 0$.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Check the definition of positive definite.
 
-:::
+</callout>
 
 **(d)** Conclude that
 
@@ -1459,12 +1459,12 @@ $$
 $$
 
 That is, the null space of the Fisher information matrix is exactly the space of degenerate directions of the parameter–distribution map.
-::::
+</callout>
 
 ^ex-fim-degeneracy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since $v$ is a unit vector, $s_{v} = D_{v} \log p = \frac{v}{\|v\|}\cdot s = v \cdot s$. From the definition of $I(w)$ in [[#^eq-fim|(26)]],
 
@@ -1477,9 +1477,9 @@ $$
 
 For the kernel characterisation: clearly $0 \in \ker I(w)$. For non-zero $v$, $v \in \ker I(w)$ means $I(w)\,v = 0$, which (since $I(w)$ is positive semidefinite) is equivalent to $v^{\top} I(w)\, v = 0$. Normalising to $\hat{v}= v/\|v\|$, part (a) gives $\mathbb{E}[s_{\hat{v}}^{2}] = 0$, which as in part (c) implies $s_{\hat{v}}= 0$ everywhere. By [[#^ex-score-properties|Exercise 2.11(d)]], $D_{\hat{v}}\Psi(w) = 0$, and hence $D_{v} \Psi(w) = 0$. Conversely, if $D_{v} \Psi(w) = 0$ for non-zero $v$, then [[#^ex-score-properties|Exercise 2.11(c)]] gives $s_{v} = 0$, so $v^{\top} I(w)\, v = \|v\|^{2} \mathbb{E}[s_{v}^{2}] = 0$, hence $I(w)\, v = 0$. Therefore $\ker I(w) = \{v \in \mathbb{R}^{d} : D_{v} \Psi(w) = 0\}$.
 
-:::
+</callout>
 
-::::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Watanabe's strictly singular models).** [[#^bib-watanabe2009|Watanabe 2009]] defines a statistical model as *strictly singular* if either of two conditions hold:
 
@@ -1490,7 +1490,7 @@ By [[#^ex-fim-degeneracy|Exercise 2.12]], under mild regularity conditions, the 
 
 [[#^bib-watanabe2007|Watanabe 2007]]; [[#^bib-watanabe2009|Watanabe 2009]] observes that many of the results from classical statistics crucially assume among their regularity conditions the parameter–distribution map is identifiable and the Fisher information matrix is nonsingular. Whereas, in a statistical model based on a non-trivial neural network (or any other statistical model involving hierarchical structure), it is typical for the Fisher information matrix to include singularities.
 
-::::
+</callout>
 
 ^rem-strictly-singular
 
@@ -1503,23 +1503,23 @@ Recall the definitions of loss functions from [[#^preliminaries|Section 1]]. In 
 
 Let us begin with some basic observations about the relationship between degeneracy in parameter–function maps and directional derivatives in the loss landscape.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.13 (Directional derivatives of the loss).** Let $L : \mathcal{W} \to \mathbb{R}$ be a population loss function satisfying the assumptions described above.
 
 **(a)** Show that if $\Phi$ is degenerate at $w$ in direction $v$, then the directional derivative of the loss vanishes in the same direction: $D_{v} L(w) = 0$.
 
 **(b)** Suppose $\mathcal{W} = \mathbb{R}^{d}$. Show that if $d > 1$, then for *any* any $w \in \mathcal{W}$, there exists a nonzero $v$ such that $D_{v} L(w) = 0$.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 consider separately the cases $\nabla L(w) = 0$ and $\nabla L(w) \neq 0$.
 
-:::
-::::
+</callout>
+</callout>
 
 ^ex-loss-basic
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since $L_{x,y}(w)$ depends on $w$ only through $\Phi(w)$, we can write $L_{x,y}(w) = \ell_{x,y}(\Phi(w))$ for some functional $\ell_{x,y}$. If $D_{v}\Phi(w) = 0$, then $\Phi(w + \epsilon v) = \Phi(w) + O(\epsilon^{2})$ as $\epsilon \to 0$, and therefore $L_{x,y}(w + \epsilon v) = \ell_{x,y}(\Phi(w) + O(\epsilon^{2})) = L_{x,y}(w) + O(\epsilon^{2})$. Taking expectations over $(x,y) \sim q$,
 
@@ -1532,7 +1532,7 @@ so $D_{v} L(w) = \lim_{\epsilon \to 0}\frac{L(w + \epsilon v) - L(w)}{\epsilon\|
 
 If $\nabla L(w) \neq 0$, the orthogonal complement $\nabla L(w)^{\perp}$ has dimension $d - 1 \geq 1$ (since $d > 1$). Pick any nonzero $v \in \nabla L(w)^{\perp}$. Then $D_{v} L(w) = \frac{v}{\|v\|}\cdot \nabla L(w) = 0$.
 
-:::
+</callout>
 
 We see that parameter–function map degeneracy implies flat loss directions, but a vanishing directional derivative of the loss landscape is commonplace. To find a satisfying definition of degeneracy in a loss landscape, we must look at second-order information.
 
@@ -1555,27 +1555,27 @@ In particular, at a local minimum, $H(w)$ is positive semidefinite. We can there
 - A local minimum $w$ is **regular** (or **non-degenerate**, or **Morse**) if $H(w)$ is positive definite.
 - A local minimum $w$ is **degenerate** (or **non-Morse**) if $H(w)$ is singular (has a zero eigenvalue).
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.14 (Some examples of loss landscape degeneracy).** Consider the parameter space $\mathcal{W} = \mathbb{R}^{2}$ with the identity parameter–function map $\Phi = \mathrm{id}$, so that we identify parameters with the functions they implement (cf., [[#^ex-univariate-degeneracy|Exercise 2.1]]). Consider the family of loss functions $L_{k,l}(a,b) = a^{2k}+ b^{2l}$ for non-negative integers $k$ and $l$.
 
 **(a)** Show that the origin is a global minimum of $L_{k,l}$ for all non-negative $k$ and $l$. For which $k$ and $l$ is it the unique global minimum?
 
 **(b)** Show that if $k = l = 1$, then the origin is a non-degenerate (regular) minimum.
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Compute the Hessian.
 
-:::
+</callout>
 
 **(c)** Show that if $k > 1$ and $l \geq 1$, then the origin is a degenerate minimum.
 
 **(d)** Show that if $k = 0$ and $l \geq 1$, then the origin is a degenerate minimum.
-::::
+</callout>
 
 ^ex-loss-landscape-degeneracy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since $a^{2k}\geq 0$ and $b^{2l}\geq 0$ for all $a, b \in \mathbb{R}$ (using the convention $0^{0} = 1$), we have $L_{k,l}(a,b) \geq 0$ for $k, l \geq 1$, $L_{k,l}(a,b) \geq 1$ if $k = 0$ or $l = 0$, and $L_{k,l}(a,b) = 2$ if $k = l = 0$. At the origin, $L_{k,l}(0,0) = 0^{2k}+ 0^{2l}$, which equals $0$ if $k \geq 1$ and $l \geq 1$, equals $1$ if exactly one of $k, l$ is $0$, and equals $2$ if $k = l = 0$. In each case this matches the lower bound, so the origin is a global minimum.
 
@@ -1596,7 +1596,7 @@ $$
 which has a zero eigenvalue (from the first diagonal entry) regardless of the value of the second. The origin is a degenerate minimum.
 4. For $k = 0$ and $l \geq 1$: $L_{0,l}(a,b) = 1 + b^{2l}$. Since $L_{0,l}$ is independent of $a$, both $\frac{\partial L}{\partial a}$ and $\frac{\partial^{2} L}{\partial a^{2}}$ vanish identically. The Hessian at the origin has a zero first diagonal entry, so it is singular. The origin is a degenerate minimum.
 
-:::
+</callout>
 
 Note that the Hessian degeneracy in [[#^ex-loss-landscape-degeneracy|Exercise 2.14(c)]] and [[#^ex-loss-landscape-degeneracy|2.14(d)]] arise for qualitatively different reasons. In [[#^ex-loss-landscape-degeneracy|Exercise 2.14(d)]], the loss is constant along the $a$-direction to all orders—a genuinely flat direction. In [[#^ex-loss-landscape-degeneracy|Exercise 2.14(c)]], the loss does increase along the $a$-direction, just more slowly than quadratically (as $a^{4}$, $a^{6}$, etc., depending on $k$). Moreover, different values of $k$ give different rates of increase. The Hessian cannot distinguish any of these cases: flat, quartic, and so on all appear the same from the perspective of the Hessian rank. We will later see approaches that can distinguish these degrees of degeneracy.
 
@@ -1604,7 +1604,7 @@ So much for defining loss landscape degeneracy. What is the relationship between
 
 The relationship is subtle, and generally depends on the choice of loss function. One natural setting in which to study this relationship is the *realisable statistical model:* given a parameter–distribution map and a parameter $w_{0}$, if we consider $p_{w_0}$ as the true data-generating distribution, the population negative log-likelihood loss will have a global minimum at $w_{0}$. The following exercise shows that in this setting, under mild regularity assumptions on the statistical model, degeneracy in the parameter–distribution map at $w_{0}$ implies that the global minimum $w_{0}$ is a degenerate global minimum of the loss landscape.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.15 (Realisable models and Hessian degeneracy).** Let $\Psi : \mathcal{W} \to \mathcal{D}$ be a parameter–distribution map with positive densities $p(y \mid x, w)$, twice-differentiable in $w$. Suppose data is generated from a fixed true parameter $w_{0} \in \mathcal{W}$, meaning $q(y \mid x) = p(y \mid x, w_{0})$. Consider the population negative log-likelihood loss
 
 $$
@@ -1625,11 +1625,11 @@ $$
 
 
 where $s$ is the score function from [[#^def-score|Definition 2.3]].
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 differentiate the identity $\mathbb{E}_{y \sim p(y \mid x, w)}[s(x, y, w)] = 0$ (established in [[#^ex-score-properties|Exercise 2.11]]) with respect to $w$.
 
-:::
+</callout>
 
 **(b)** Show that the Hessian of $L$ at the true parameter $w_{0}$ equals the Fisher information matrix ([[#^def-fim|Definition 2.4]]):
 
@@ -1642,19 +1642,19 @@ $$
 ^eq-fim-hessian
 
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 compute $H(w) = -\mathbb{E}_{x}\, \mathbb{E}_{y \sim p(y \mid x, w_0)}[\nabla_{w}^{2} \log p(y \mid x, w)]$, evaluate at $w = w_{0}$, and apply part (a).
 
-:::
+</callout>
 
 **(c)** Using the result of [[#^ex-fim-degeneracy|Exercise 2.12]], conclude: if $\Psi$ is degenerate at $w_{0}$ in direction $v$, then $H(w_{0})\, v = 0$. Contrapositively, if $H(w_{0})$ is positive definite, then $\Psi$ is non-degenerate at $w_{0}$.
-::::
+</callout>
 
 ^ex-fim-hessian
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. From [[#^ex-score-properties|Exercise 2.11]], $\mathbb{E}_{y \sim p(y \mid x, w)}[s_{j}(x,y,w)] = 0$ for each component $j$ of the score, where $s_{j} = \frac{\partial}{\partial w_{j}}\log p(y \mid x, w)$. Differentiating with respect to $w_{k}$ and exchanging the derivative with the integral:
 
@@ -1688,11 +1688,11 @@ $$
 
 Contrapositively: if $H(w_{0})$ is positive definite, then $\ker H(w_{0}) = \{0\}$, so $\ker I(w_{0}) = \{0\}$, and $\Psi$ is non-degenerate at $w_{0}$.
 
-:::
+</callout>
 
 [[#^ex-fim-hessian|Exercise 2.15]] shows that for the population negative log-likelihood at the true parameter, degeneracy of the parameter–distribution map implies a degenerate loss landscape. The converse does not hold in general, nor does the forward direction hold at arbitrary points in parameter space. The following exercise explores these subtleties through examples.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.16 (Contrasting parametric versus loss degeneracy).** **(a)** Observe that the identity parameter–function map on $\mathcal{W} = \mathbb{R}^{2}$ is non-degenerate everywhere. With this in mind, what do your answers to [[#^ex-loss-landscape-degeneracy|Exercise 2.14(b)]] and [[#^ex-loss-landscape-degeneracy|2.14(c)]] and [[#^ex-loss-landscape-degeneracy|2.14(d)]] exemplify about the logical relationship between parameter–function map degeneracy and loss landscape degeneracy?
 
 **(b)** Consider again the identity parameter–function map on $\mathcal{W} = \mathbb{R}^{2}$. Consider the loss function $L_{\circ}(a,b) = (a^{2} + b^{2} - 1)^{2}$. Find a global minimum of $L_{\circ}$ and show that it is a degenerate critical point. What does this example reveal about the logical relationship between parameter–function map degeneracy and loss landscape degeneracy?
@@ -1708,12 +1708,12 @@ Contrapositively: if $H(w_{0})$ is positive definite, then $\ker H(w_{0}) = \{0\
 1. Show that $(0,0)$ is a critical point and that $\Phi$ is degenerate in every direction at $(0,0)$.
 2. Compute the Hessian at $(0,0)$ and show it is nonsingular.
 3. What does this example reveal about the logical relationship between parameter–function map degeneracy and loss landscape degeneracy? Why does this not contradict [[#^ex-fim-hessian|Exercise 2.15]]?
-:::
+</callout>
 
 ^ex-loss-degeneracy-examples
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. The identity parameter–function map $\Phi(a,b) = (a,b)$ has Jacobian equal to the $2 \times 2$ identity matrix everywhere, so it is non-degenerate at every point. [[#^ex-loss-landscape-degeneracy|Exercise 2.14(b)]] shows that $L_{1,1}$ has a non-degenerate minimum: absence of parameter–function map degeneracy is consistent with absence of loss landscape degeneracy. [[#^ex-loss-landscape-degeneracy|Exercise 2.14(c)]] and [[#^ex-loss-landscape-degeneracy|2.14(d)]] show that $L_{2,1}$, $L_{0,1}$, etc., have degenerate minima despite the parameter–function map being non-degenerate. This demonstrates that loss landscape degeneracy does not imply parameter–function map degeneracy.
 2. $L_{\circ}(a,b) = (a^{2} + b^{2} - 1)^{2} \geq 0$, with equality if and only if $a^{2} + b^{2} = 1$. So every point on the unit circle is a global minimum. Consider $(1, 0)$. The gradient is
@@ -1760,7 +1760,7 @@ which has determinant $-1 \neq 0$ (eigenvalues $\pm 1$). The Hessian is nonsingu
 
 This does not contradict [[#^ex-fim-hessian|Exercise 2.15]], which establishes $H(w_{0}) = I(w_{0})$ at the *true parameter* $w_{0}$, meaning $\Phi(w_{0})$ must equal the target. Here, $\Phi(0,0) = 0 \neq 1$, so $(0,0)$ is not the true parameter, and the identity does not apply.
 
-:::
+</callout>
 
 \## 3. The degeneracy hierarchy ^degeneracy-hierarchy
 
@@ -1789,7 +1789,7 @@ $$
 
 We will look at how this volume scales as $\epsilon \to 0$. It will be instructive for us to first calculate this scaling in the non-degenerate case.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (Volume scaling in the regular case).** Let $w^{*} \in \mathcal{W}$ be a local minimum of $L$, and suppose that the Hessian $\nabla^{2} L(w^{*})$ is positive definite. Show that
 
 
@@ -1803,17 +1803,17 @@ $$
 
 for some constant $c>0$ where $d = \dim(\mathcal{W})$. You may assume that, as $\epsilon \to 0$, the volume of $B(w^{*},\epsilon)$ agrees to leading order with the volume of the quadratic approximation obtained by replacing $L$ with its second-order Taylor expansion at $w^{*}$.
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 The volume of the ellipsoid $\{\boldsymbol{x}\in \mathbb{R}^{d} \mid \boldsymbol{x}^{\top} A \boldsymbol{x}< 1\}$ is proportional to $(\det A)^{-1/2}$.
 
-:::
-::::
+</callout>
+</callout>
 
 ^ex-llc-regular-case
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Because $w^{*}$ is a local minimum, the gradient $\nabla L(w^{*})$ is zero. By Taylor's theorem, we can write the loss function near $w^{*}$ exactly as:
 
@@ -1849,11 +1849,11 @@ $$
 V(\epsilon) = c \epsilon^{d/2}+ o(\epsilon^{d/2}) \quad \text{as }\epsilon \to 0.
 $$
 
-:::
+</callout>
 
 The key takeaway from this exercise is that the dimension of the model controls the leading order asymptotics of the volume scaling. We can investigate this further by calculating the volume scaling in an example where the Hessian is not positive definite.
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.2 (Quadratic Valley Volume Scaling).** Let $\mathcal{W} = [-R,R]^{d}$ for some (large) $R\in\mathbb{R}$ and let $L(x_{1},\dots,x_{d}) = \sum\limits_{i=1}^{d'}x_{i}^{2}$.
 
 **(a)** Sketch the loss landscape when $d=2, \,d'=1$.
@@ -1864,17 +1864,17 @@ The key takeaway from this exercise is that the dimension of the model controls 
 
 **(d)** Prove that $V(\epsilon) \propto \epsilon^{d'/2}$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use the volume of the ellipsoid from Exercise [[#^ex-llc-regular-case|3.1]]
 
-:::
-::::
+</callout>
+</callout>
 
 ^ex-quad-valley-scaling
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. The loss is $L(x_{1}, x_{2}) = x_{1}^{2}$, which is a parabolic trough: a parabola in the $x_{1}$ direction and constant along $x_{2}$. The zero set is the line $x_{1} = 0$.
 2. $\mathcal{W}_{0} = \{0\}^{d'}\times [-R,R]^{d-d'}$, which is a $(d - d')$-dimensional affine subspace of $\mathcal{W}$. Hence $\dim(\mathcal{W}_{0}) = d - d'$.
@@ -1899,11 +1899,11 @@ $$
 
 for $R$ sufficiently large (specifically $\sqrt{\epsilon}< R$). The condition $\sum_{i=1}^{d'}x_{i}^{2} < \epsilon$ can be rewritten as $\mathbf{x}^{\top} A \mathbf{x}< 1$ where $A = \epsilon^{-1}I_{d'}$. By the ellipsoid volume formula from [[#^ex-llc-regular-case|Exercise 3.1]], the volume of this region is proportional to $(\det A)^{-1/2}= (\epsilon^{-d'})^{-1/2}= \epsilon^{d'/2}$. Multiplying by the volume $(2R)^{d-d'}$ of the remaining coordinates gives $V(\epsilon) \propto \epsilon^{d'/2}$.
 
-:::
+</callout>
 
 In this example, the degenerate directions do not contribute to the leading exponent of $V(\epsilon)$. We see that the exponent $\frac{d}{2}$ from Exercise [[#^ex-llc-regular-case|3.1]] is replaced with $\frac{d'}{2}$ where $d'$ is the codimension of $\mathcal{W}_{0}$ i.e. the *effective dimension* of $L$ which ignores the degenerate directions. This suggests that we can capture information about the degree of degeneracy of a loss function by looking at how the volume $V(\epsilon)$ scales as $\epsilon \to 0$. ([[#^bib-watanabe2009|Watanabe 2009]]) proves a general form for this kind of volume scaling which has been adapted by ([[#^bib-lau-2025|Lau et al. 2025]]) into the following definition.
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 3.1 (Local learning coefficient).** Let $w^{*} \in \mathcal{W}$ be a local minimum of the population loss $L$. There exists a unique rational number $\lambda(w^{*}) > 0$, a positive integer $\mu(w^{*})$, and a constant $c > 0$ such that as $\epsilon \to 0$,
 
@@ -1918,12 +1918,12 @@ $$
 
 We call $\lambda(w^{*})$ the **local learning coefficient (LLC)** at $w^{*}$, and $\mu(w^{*})$ the **local multiplicity**.
 
-:::
+</callout>
 
 ^def-llc
 
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.3 (Two equations for $\lambda$).** **(a)** Prove that for $a>1$
 
 
@@ -1945,12 +1945,12 @@ $$
 
 ^eq-solve-llc
 
-:::
+</callout>
 
 ^ex-solving-for-lambda
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. From [[#^def-llc|Definition 3.1]], as $\epsilon \to 0$,
 
@@ -1997,13 +1997,13 @@ $$
 
 completing the proof.
 
-:::
+</callout>
 
 Note that from equation [[#^eq-regular-volume-scaling|(36)]] we already have that the LLC and local multiplicity in the regular case are $\lambda = \frac{d}{2}$, $\mu=1$
 
 When $\mu(w^{*}) = 1$, the formula simplifies to $V(\epsilon) = c\epsilon^{\lambda(w^*)}+ o(\epsilon^{\lambda(w^*)})$ which allows us to interpret $\lambda(w^{*})$ as the *volume scaling exponent*: increasing the error tolerance by a factor of $a$ increases the volume of near-optimal parameters by a factor of $a^{\lambda(w^*)}$.
 
-:::callout {title="Exercise" tone="blue"}
+<callout title="Exercise" tone="blue">
 **Exercise 3.4 (Calculating the LLC).** Calculate the LLC and the rank of the Hessian at the global minimum in the following cases:
 
 **(a)** $L(x)=x^{2}$
@@ -2013,12 +2013,12 @@ When $\mu(w^{*}) = 1$, the formula simplifies to $V(\epsilon) = c\epsilon^{\lamb
 **(c)** $L(x,y) = x^{4} + y^{4}$
 
 **(d)** $L(x,y) = x^{2}+y^{4}$
-:::
+</callout>
 
 ^ex-calculating-llc
 
 
-:::callout {title="Solution" tone="green" collapse="closed"}
+<callout title="Solution" tone="green" collapse="closed">
 
 1. $V(\epsilon) = \operatorname{Vol}(\{x : x^{2} < \epsilon\}) = 2\sqrt{\epsilon}$, so $V(\epsilon) \propto \epsilon^{1/2}$ and $\lambda = 1/2$. The Hessian is $L''(0) = 2$, which has rank $1$ (full rank).
 2. $V(\epsilon) = \operatorname{Vol}(\{x : x^{2m}< \epsilon\}) = 2\epsilon^{1/2m}$, so $\lambda = 1/2m$. For $m \geq 2$, the first $2m - 1$ derivatives vanish at $x = 0$, so the Hessian is $L''(0) = 0$, which has rank $0$. Since $\lambda = 1/2m < 1/2 = d/2$, the singularity makes the model effectively simpler than its parameter count suggests.
@@ -2037,9 +2037,9 @@ $$
 
 so $\lambda = 3/4$. The Hessian is $\nabla^{2}L(0,0) = \operatorname{diag}(2, 12y^{2})\big|_{(0,0)}= \operatorname{diag}(2, 0)$, which has rank $1$.
 
-:::
+</callout>
 
-::::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.5 (Upper bound on the LLC).** In [[#^ex-llc-regular-case|Exercise 3.1]], we saw that $\lambda = d/2$ for regular models. In this exercise, you will prove directly from the volume scaling definition that for any local minimum $w^{*}$ of the population loss, the local learning coefficient satisfies $\lambda(w^{*}) \leq d/2$.
 
 **(a)** Let $\Lambda>0$ be an upper bound on the eigenvalues of the Hessian $\nabla^{2} L(w)$ for all $w \in B(w^{*})$. Using the Lagrange remainder form of Taylor's theorem, show that for all $w \in B(w^{*})$,
@@ -2048,11 +2048,11 @@ $$
 L(w) - L(w^{*}) \leq \frac{1}{2}\Lambda \|w - w^{*}\|^{2}.
 $$
 
-:::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 for any real symmetric matrix $H\in\mathbb{R}^{n\times n}$ and vector $v\in \mathbb{R}^{n}$, $v^{\top} H v \leq \Lambda \|v\|^{2}$ where $\Lambda$ is the largest eigenvalue of $H$.
 
-:::
+</callout>
 
 **(b)** Consider the standard Euclidean ball of radius $r$ centred at $w^{*}$, denoted $B_{r}(w^{*}) = \{w \in \mathcal{W} \mid \|w - w^{*}\| < r\}$. Find a radius $r$ (as a function of $\epsilon$ and $\Lambda$) such that for sufficiently small $\epsilon$,
 
@@ -2067,12 +2067,12 @@ C \epsilon^{d/2}\leq V(\epsilon).
 $$
 
 **(d)** Conclude that $\lambda(w^{*}) \leq d/2$.
-::::
+</callout>
 
 ^ex-lambda-upper-bound
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 1. Since $w^{*}$ is a local minimum of $L$, we have $\nabla L(w^{*}) = 0$. By Taylor's theorem with Lagrange remainder, for any $w \in B(w^{*})$ there exists $\tilde{w}$ on the line segment between $w^{*}$ and $w$ such that
 
@@ -2119,20 +2119,20 @@ $$
 \lambda(w^{*}) = \lim_{\epsilon \to 0^+}\frac{\log V(\epsilon)}{\log \epsilon}\leq \frac{d}{2}.
 $$
 
-:::
+</callout>
 
 We have now shown that the LLC satisfies $\lambda(w^{*}) \leq d/2$, with equality precisely in the regular (non-degenerate) case. It is also possible (although quite fiddly) to prove that $\frac{r}{2}\leq \lambda(w^{*})$ where $r= \mathrm{rank} \nabla^{2}L(w^{*})$ and as we will see in the next exercise, the LLC captures more information about the geometry than just the Hessian rank.
 
-:::callout {title="Exercise" tone="blue"}
+<callout title="Exercise" tone="blue">
 **Exercise 3.6 (LLC vs Hessian Rank).** In this exercise we will show that the LLC can detect differences in the local geometry that is not reflected in the rank of the Hessian.
 
 Construct two loss functions $L_{1}$ and $L_{2}$ with minima $w_{1}$ and $w_{2}$ respectively such that $\mathrm{rank} \, \nabla^{2}L_{1}(w_{1}) = \mathrm{rank} \, \nabla^{2}L_{2}(w_{2})$ but $\lambda(w_{1}) \neq \lambda(w_{2})$.
-:::
+</callout>
 
 ^ex-llc-hessian-rank
 
 
-:::callout {title="Solution" tone="green" collapse="closed"}
+<callout title="Solution" tone="green" collapse="closed">
 
 Let $L_{1}(x,y) = x^{2}+y^{4}$ with $w_{1} = (0,0)$. Then $\nabla^{2}L_{1}(0,0) = \operatorname{diag}(2, 0)$, so $\operatorname{rank}\nabla^{2}L_{1}(0,0) = 1$. By [[#^ex-calculating-llc|Exercise 3.4]], $\lambda(w_{1}) = \frac{3}{4}$.
 
@@ -2140,9 +2140,9 @@ Let $L_{2}(x,y) = x^{2}$ with $w_{2} = (0,0)$. Then $\nabla^{2}L_{2}(0,0) = \ope
 
 Both Hessians have rank $1$, but $\lambda(w_{1}) = \frac{3}{4}\neq \frac{1}{2}= \lambda(w_{2})$. The difference is that the flat direction in $L_{2}$ is *exactly* flat (the minimisers form a line), while in $L_{1}$ it is only flat to second order but quartic beyond that. The LLC detects this distinction; the Hessian rank does not.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="blue"}
+<callout title="Exercise" tone="blue">
 **Exercise 3.7 (The cubically-parameterised loss).** We can make a quadratic loss degenerate by changing the parameterisation. Let the *cubically-parameterised loss* be
 
 $$
@@ -2162,12 +2162,12 @@ obtained from the ordinary quadratic loss $\ell(\theta) = \frac{1}{2}(\theta - \
 **(e)** Instead of taking $\epsilon \to 0$ to get the learning coefficient, fix a small but nonzero value for $\epsilon$, such as $\epsilon = 0.01$. Plot $V(\epsilon)$ as a function of $\mu_{0}$. As we saw from (d), the learning coefficient changes discontinuously when $\mu_{0} = 0$—what happens with $V(\epsilon)$ as $\mu_{0}$ gets close to zero? What changes if you make $\epsilon$ smaller or larger?
 
 Even though the asymptotic *learning coefficient* ($\epsilon \to 0$) only changes when $\mu_{0} = 0$ exactly, note how the non-asymptotic *volume* ($\epsilon$ finite) is affected in a larger neighbourhood.
-:::
+</callout>
 
 ^ex-cubic-parameterisation
 
 
-:::callout {title="Solution" tone="green" collapse="closed"}
+<callout title="Solution" tone="green" collapse="closed">
 
 1. The cubically-parameterised loss $L(\mu) = \tfrac{1}{2}(\mu^{3} - \mu_{0}^{3})^{2}$ vanishes if and only if $\mu^{3} = \mu_{0}^{3}$, i.e.  $\mu = \mu_{0}$ (since $t \mapsto t^{3}$ is a bijection on $\mathbb{R}$). The ordinary quadratic loss $\ell(\theta) = \tfrac{1}{2}(\theta - \theta_{0})^{2}$ vanishes if and only if $\theta = \theta_{0}$. Since for every $\theta_{0} \in \mathbb{R}$ we can write $\theta_{0} = \mu_{0}^{3}$ for a unique $\mu_{0} = \theta_{0}^{1/3}$, both losses achieve their minimum value of zero at exactly the same set of "targets" $\theta_{0} \in \mathbb{R}$, so the set of achievable minima is the same.
 2. Computing derivatives:
@@ -2228,7 +2228,7 @@ $$
 
 The function is a smooth, symmetric bump centred at $\mu_{0} = 0$ with no discontinuity. Making $\epsilon$ smaller narrows the bump and lowers the peak; making $\epsilon$ larger widens it. Despite the learning coefficient jumping discontinuously from $1/2$ to $1/6$ at $\mu_{0} = 0$ exactly, the finite-$\epsilon$ volume transitions smoothly, with the singularity's influence confined to a neighbourhood that shrinks as $\epsilon \to 0$.
 
-:::
+</callout>
 
 \### 3.2 Perspectives on the local learning coefficient
 
@@ -2288,18 +2288,18 @@ In the algebraic geometry literature, $\lambda(w^{*})$ is called the **real log 
 2. Equation [[#^eq-rlct|(43)]] suggests that we can compute $\lambda(w^{*})$ analytically by constructing an explicit resolution of singularities for $L(w) - L(w^{*})$ and reading off the exponents. This is difficult in practice for neural network loss functions, but has been achieved for some architectures, as we will see in [[#^llc-deep-linear-networks|Subsection 3.3]].
 3. In [[#^degeneracy-bayesian-deep-learning|Section 4]] we will state Watanabe's free energy formula connecting the Bayesian free energy to the LLC. The proof of this result makes repeated use of the monomialisation of the loss.
 
-:::callout {title="Exercise" tone="blue"}
+<callout title="Exercise" tone="blue">
 **Exercise 3.8 (Computing the LLC via the RLCT).** Suppose that $L(w) = w_{1}^{2k_1}\cdots w_{d}^{2k_d}$ near $w^{*} = 0$, where $k_{j} \geq 0$ are integers with at least one $k_{j} > 0$. Show that
 
 $$
 \lambda(0) = \min_{j:\, k_j > 0}\frac{1}{2k_{j}}\,.
 $$
-:::
+</callout>
 
 ^ex-rlct-computation
 
 
-:::callout {title="Solution" tone="green" collapse="closed"}
+<callout title="Solution" tone="green" collapse="closed">
 
 The loss $L(w) = w_{1}^{2k_1}\cdots w_{d}^{2k_d}$ is already in monomial form, so the identity map $g = \mathrm{id}$ serves as a (trivial) resolution of singularities with $dw = 1 \cdot du$, i.e. $h_{j} = 0$ for all $j$. Substituting into [[#^eq-rlct|(43)]] gives
 
@@ -2307,13 +2307,13 @@ $$
 \lambda(0) \;=\; \min_{j:\, k_j > 0}\frac{0 + 1}{2k_{j}}\;=\; \min_{j:\, k_j > 0}\frac{1}{2k_{j}}\,.
 $$
 
-:::
+</callout>
 
 **Local learning coefficient as a fractal dimension.**
 
 The LLC admits a geometric interpretation: it is a *fractal dimension* of the parameter space, as measured through the lens of the loss function. To make this precise, we recall a standard notion from fractal analysis.
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 3.2 (Hölder exponent).** Let $(X, \rho)$ be a (pseudo-)metric space and $\nu$ a measure on $X$. The **Hölder exponent** (or **local dimension**) $\alpha(x)$ of $\nu$ at a point $x \in X$ is given by
 
@@ -2332,14 +2332,14 @@ $$
 \nu(B_{\epsilon}(x)) = O(\epsilon^{\alpha(x)}) \qquad \text{as }\epsilon \to 0.
 $$
 
-:::
+</callout>
 
 ^def-holder-exponent
 
 
 The Hölder exponent generalises the notion of dimension: when $\nu$ is the Lebesgue measure on $\mathbb{R}^{d}$ and $\rho$ is the Euclidean metric, every point has $\alpha(x) = d$, but for measures concentrated on fractal sets the exponent can be non-integer. Notice that the formula [[#^eq-holder-exp|(45)]] has a similar form to the definition of the local learning coefficient [[#^eq-llc-formula|(38)]]. To make this connection precise, we introduce a pseudo-metric induced by the loss function.
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 3.3 (Loss pseudo-metric).** The **loss pseudo-metric** on $\mathcal{W}$ is defined by
 
@@ -2347,16 +2347,16 @@ $$
 \rho(w,u) = |L(w) - L(u)|.
 $$
 
-:::
+</callout>
 
 ^def-loss-metric
 
 
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 
 **Remark.** $\rho$ is only a pseudo-metric as the distance between two distinct points can be zero.
 
-:::
+</callout>
 
 Under this pseudo-metric, the sublevel set [[#^eq-sublevel-set|(34)]] is precisely the $\epsilon$-ball around $w^{*}$:
 
@@ -2366,18 +2366,18 @@ $$
 
 so $V(\epsilon) = \nu(B(w^{*}, \epsilon))$.
 
-:::callout {title="Exercise" tone="blue"}
+<callout title="Exercise" tone="blue">
 **Exercise 3.9 (Holder exponent and learning coefficient).** Let $\alpha(w^{*})$ be the Hölder exponent of the Lebesgue measure on $\mathcal{W}$ at $w^{*}$ under the loss pseudo-metric. Show that
 
 $$
 \lambda(w^{*}) = \alpha(w^{*}).
 $$
-:::
+</callout>
 
 ^ex-holder-llc
 
 
-:::callout {title="Solution" tone="green" collapse="closed"}
+<callout title="Solution" tone="green" collapse="closed">
 
 Under the loss pseudo-metric $\rho(w,u) = |L(w) - L(u)|$, the $\epsilon$-ball centred at $w^{*}$ (within $B(w^{*})$) is
 
@@ -2395,7 +2395,7 @@ $$
 
 by Equation [[#^eq-solve-llc|(39)]]
 
-:::
+</callout>
 
 \### 3.3 Local learning coefficients of deep linear networks ^llc-deep-linear-networks
 
@@ -2409,7 +2409,7 @@ $$
 
 where $q(x)$ has full-rank covariance. The set of minima of this loss function is $W_{0} = \{(A, B) : BA = B_{0} A_{0}\}$. [[#^bib-aoyagi-watanabe2005|Aoyagi & Watanabe 2005]] derived an exact formula for the learning coefficient at these minima.
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Theorem 3.4 ([[#^bib-aoyagi-watanabe2005|Aoyagi & Watanabe 2005]]).** For the two-layer DLN $f_{A,B}(x) = BAx$ with $A \in \mathbb{R}^{H \times M}$, $B \in \mathbb{R}^{N \times H}$, and true parameter $(A_{0}, B_{0})$ with $r = \mathrm{rank}(B_{0} A_{0})$, at any minimum $w^{*} \in W_{0}$ the local learning coefficient $\lambda$ and its multiplicity $\mu$ are given by the following cases:
 
@@ -2429,12 +2429,12 @@ $$
 3. If $N + H < M + r$, then $\mu = 1$ and $\displaystyle\lambda = \frac{HN - Hr + Mr}{2}$.
 4. If $M + N < H + r$, then $\mu = 1$ and $\displaystyle\lambda = \frac{MN}{2}$.
 
-:::
+</callout>
 
 ^thm-aoyagi-watanabe
 
 
-:::callout {title="Exercise" tone="blue"}
+<callout title="Exercise" tone="blue">
 **Exercise 3.10 (Learning coefficients of two-layer DLNs).** Consider the constant-width two-layer DLN from [[#^ex-dln-degeneracy|Exercise 2.9]]: $y = BAx$, where $x \in \mathbb{R}^{m}$ are the inputs, $y \in \mathbb{R}^{m}$ are the outputs, and $A, B \in \mathbb{R}^{m \times m}$ are linear transformations. The parameter space is $\mathcal{W} = \mathbb{R}^{2m^2}$ and the parameters are the pair $(A, B) \in \mathcal{W}$.
 
 **(a)** Aoyagi & Watanabe do not assume the network is constant-width, like we do. Simplify their formula for $\lambda$ using this assumption.
@@ -2442,12 +2442,12 @@ $$
 **(b)** How does the learning coefficient $\lambda$ depend on $r$, the rank of $B_{0} A_{0}$? Compare with the results of [[#^ex-dln-degeneracy|Exercise 2.9(d)]].
 
 **(c)** How does $\lambda$ compare with the effective parameter count $d/2$ of a regular model? What does this tell us about the role of singularities in the two-layer DLN?
-:::
+</callout>
 
 ^ex-dln-lc
 
 
-:::callout {title="Solution" tone="green" collapse="closed"}
+<callout title="Solution" tone="green" collapse="closed">
 
 1. We first check which case of [[#^thm-aoyagi-watanabe|Theorem 3.4]] applies. Setting $M = N = H = m$, the three conditions of Case 1 each reduce to $m + r \leq 2m$, i.e. $r \leq m$, which always holds. So we are always in Case 1. The parity condition is on $M + H + N + r = 3m + r$, which has the same parity as $m + r$.
 
@@ -2489,7 +2489,7 @@ even smaller. In fact $\lambda < d/2$ for every rank $0 \leq r \leq m$.
 
 This tells us that the two-layer DLN is singular at every point in its loss landscape, even at full-rank parameters.
 
-:::
+</callout>
 
 \## 4. Degeneracy and Bayesian deep learning ^degeneracy-bayesian-deep-learning
 
@@ -2507,7 +2507,7 @@ The posterior $\pi_{n}$ is given by Bayes' rule [[#^eq-posterior|(13)]] and as w
 
 We now state one of the main results of SLT: an asymptotic expansion of $F_{n}(\mathcal{U})$ as $n \to \infty$. Under certain technical assumptions on the statistical model ([[#^bib-watanabe2018|Watanabe 2018]]; see [[#^bib-lau2025|Lau 2025]], § 2.3.1 for a summary), we have the following theorem.
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Theorem 4.1 (Local free energy formula).** Suppose $\mathcal{U} \subseteq \mathcal{W}$ contains at least one minimiser of $L$, and let $w^{*} \in \mathcal{U}$ be any such minimiser. Define $\lambda_{\mathcal{U}}$ as the smallest local learning coefficient among all minimisers in $\mathcal{U}$, and let $\mu_{\mathcal{U}}$ be the maximum local multiplicity associated with $\lambda_{\mathcal{U}}$. Then, as $n \to \infty$,
 
@@ -2520,16 +2520,16 @@ $$
 ^eq-fef
 
 
-:::
+</callout>
 
 ^thm-fef
 
 
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 
 **Remark.** Since $L_{n}(w^{*})$ is a random variable, so is $F_{n}(\mathcal{U})$. The expansion [[#^eq-fef|Equation 49]] is an asymptotic statement about random variables where the remainder $O_{p}(1)$ denotes a term that is bounded in probability as $n \to \infty$.
 
-:::
+</callout>
 
 To understand what this expansion tells us about Bayesian learning, note that the two leading terms of this expansion have transparent interpretations:
 
@@ -2541,13 +2541,13 @@ Let $w_{1}, w_{2} \in \mathcal{W}$ be minimisers of the population loss with $L(
 
 This is an example of **internal model selection** where there are two equally good solutions that minimise the population loss. However, our learning algorithm (Bayesian updating) prefers one solution over the other, in particular the one with lower complexity.
 
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 
 **Remark (Regular models and the BIC).** When the Hessian $\nabla^{2} L(w^{*})$ is non-degenerate, $\lambda(w^{*}) = d/2$ and $\mu(w^{*}) = 1$ by [[#^ex-llc-regular-case|Exercise 3.1]]. The free energy formula then reduces to $F_{n} \approx n L_{n}(w^{*}) + \frac{d}{2}\log n$, recovering the Bayesian Information Criterion from classical statistics.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="blue"}
+<callout title="Exercise" tone="blue">
 **Exercise 4.1 (Numerical demonstration of the free energy formula).** Consider the statistical model underlying the cubically-parameterised loss from [[#^ex-cubic-parameterisation|Exercise 3.7]]. The parameter $\mu \in \mathbb{R}$ indexes the family of normal distributions
 
 $$
@@ -2573,12 +2573,12 @@ $$
 **(b)** Repeat part (a) with $\mu_{0} = 5$.
 
 **(c)** Repeat part (a) with $\mu_{0} = 0.1$. Note that $\mu_{0} = 0.1 \neq 0$, so asymptotically $\lambda = 1/2$, as in part (b). However, observe how for moderate $n$ the free energy behaves more like part (a) than part (b). This is another manifestation of the phenomenon from [[#^ex-cubic-parameterisation|Exercise 3.7(e)]]: the effects of the singularity at $\mu = 0$ extend into a neighbourhood around it.
-:::
+</callout>
 
 ^ex-fef-numerical
 
 
-:::callout {title="Solution" tone="green" collapse="closed"}
+<callout title="Solution" tone="green" collapse="closed">
 
 This exercise is computational. We outline the procedure and key observations.
 
@@ -2602,7 +2602,7 @@ $$
 2. For $\mu_{0} = 5$, the LLC is $\lambda = 1/2$ (regular case). The asymptotic estimate is $\hat F_{n} = n L_{n}(5) + \tfrac{1}{2}\log n$.
 3. For $\mu_{0} = 0.1$, the asymptotic LLC is $\lambda = 1/2$ (since $\mu_{0} \neq 0$). However, the minimum of $L$ is at $\mu = \mu_{0} = 0.1$, very close to the singularity at $\mu = 0$ where $\lambda = 1/6$. For moderate $n$, the posterior is spread broadly enough that it "feels" the nearby singularity, and $F_{n}$ behaves more like the $\lambda = 1/6$ regime from part (a). Only for sufficiently large $n$ does the posterior concentrate tightly enough around $\mu_{0} = 0.1$ for the regular $\lambda = 1/2$ asymptotics to take hold. This demonstrates that the singularity at $\mu = 0$ influences learning even when $\mu_{0} \neq 0$, provided $\mu_{0}$ is close to the singular point.
 
-:::
+</callout>
 
 \### 4.2 Bayesian phase transitions
 
@@ -2642,7 +2642,7 @@ $$
 
 At $n = n^{*}$, the posterior undergoes a **Bayesian phase transition**: the region that dominates the posterior changes abruptly.
 
-:::callout {title="Exercise" tone="blue"}
+<callout title="Exercise" tone="blue">
 **Exercise 4.2 (Exploring phase transitions).** We show how *phase transitions* can occur when different local free energies change at different rates.
 
 **(a)** Suppose we partition the overall parameter space into a disjoint union $\mathcal{W} = \mathcal{U} \sqcup \mathcal{V}$. Denote the overall free energy by $F_{n}$ and the local free energies by $F_{n}(\mathcal{U})$ and $F_{n}(\mathcal{V})$, respectively. Show that the relationship
@@ -2658,12 +2658,12 @@ holds.
 **(c)** In statistical physics, a phase transition is traditionally defined as a discontinuity (or rapid change, for finite-size systems) in the derivatives of the free energy. Plot $\frac{d}{dn}F_{n}$ and explain why this justifies calling the phenomenon from b) a phase transition.
 
 **(d)** Change the coefficients of the terms in b). How does this change when a phase transition occurs? Does a phase transition always occur?
-:::
+</callout>
 
 ^ex-phase-transitions
 
 
-:::callout {title="Solution" tone="green" collapse="closed"}
+<callout title="Solution" tone="green" collapse="closed">
 
 1. By definition, the partition function is
 
@@ -2706,7 +2706,7 @@ Since $n^{*}/\log n^{*}$ is positive, a solution exists if and only if $-\Delta\
 
 $n^{*}/\log n^{*}$ is monotonically increasing for $n > e$ so for such $n$, increasing $|\Delta \lambda|$ increases $n^{*}$ and increasing $\Delta L$ decreases $n^{*}$.
 
-:::
+</callout>
 
 \## 5. Further readings ^further-readings
 

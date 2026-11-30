@@ -38,7 +38,7 @@ The above **Gaussian noise model** amounts to modelling each output $$y$$ as dra
 
 As the following exercises explore, performing statistical inference according to the principle of maximum likelihood aligns with the loss-minimisation perspective (given an appropriate choice of loss function).
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.3 (Maximum likelihood as MSE minimisation).** Consider a regression problem with $${\mathcal{X}} = {\mathcal{Y}} = {\mathbb{R}}^{m}$$. Assume we have a neural network architecture with a parameter space $${\mathcal{W}}$$. Form a corresponding statistical model using the Gaussian noise model of (11). Let $$(x^{(1)}, y^{(1)}),$$ $$\ldots,$$ $$(x^{(n)}, y^{(n)}) \in {\mathcal{X}} \times {\mathcal{Y}}$$ be a data set of $$n$$ regression examples.
 
 **(a)** Write an expression for the conditional probability of observing the labels $$Y_{n} = (y^{(1)}, \ldots, y^{(n)})$$ given the inputs $$X_{n} = (x^{(1)}, \ldots, x^{(n)})$$ and some fixed parameter $$w \in W$$, assuming the labels are sampled independently.
@@ -50,9 +50,9 @@ As the following exercises explore, performing statistical inference according t
 $$
 \operatorname*{arg\,max}_{w \in {\mathcal{W}}}p(Y_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w \in {\mathcal{W}}}L_{n}(w) .
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since labels are sampled independently, the likelihood factorises as a product of Gaussian densities:
 
@@ -78,9 +78,9 @@ $$
 \operatorname*{arg\,max}_{w\in{\mathcal{W}}}p(Y_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w\in{\mathcal{W}}}\left(-\log p(Y_{n} \mid X_{n}, w)\right) = \operatorname*{arg\,min}_{w\in{\mathcal{W}}}L_{n}(w).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.4 (Maximum likelihood as cross entropy minimisation).** Consider a classification problem with $${\mathcal{Y}} = \Delta^{m-1}$$. Assume we have a neural network architecture with a parameter space $${\mathcal{W}}$$. As discussed, the parameter–function map in this case corresponds to a parameter–distribution map to conditional distributions over the underlying discrete class space $${\mathcal{C}} = \{1, \ldots, m\}$$. Let $$(x^{(1)}, c^{(1)}),$$ $$\ldots,$$ $$(x^{(n)}, c^{(n)}) \in {\mathcal{X}} \times {\mathcal{C}}$$ be a data set of $$n$$ labelled classification examples. For each $$c^{(i)}\in {\mathcal{C}}$$ define
 
 $$
@@ -102,9 +102,9 @@ $$
 $$
 \operatorname*{arg\,max}_{w \in {\mathcal{W}}}p(C_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w \in {\mathcal{W}}}L_{n}(w) .
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since labels are sampled independently, the likelihood factorises as
 
@@ -136,9 +136,9 @@ $$
 \operatorname*{arg\,max}_{w\in{\mathcal{W}}}p(C_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w\in{\mathcal{W}}}L_{n}(w).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.5 (Maximum likelihood as loss minimisation, in general).** Consider a neural network architecture with a parameter space $${\mathcal{W}}$$, parameter–function map $$\Phi$$, and output space $${\mathcal{Y}} = {\mathbb{R}}^{m}$$. Let $$L_{x,y}: {\mathcal{W}} \to {\mathbb{R}}$$ be a per-example loss function. Assume that for each $$x \in {\mathcal{X}}$$ and $$w \in {\mathcal{W}}$$, the function $$y \mapsto \exp(-L_{x,y}(w))$$ is integrable over $${\mathcal{Y}}$$. Define a corresponding statistical model with parameter–distribution map $$\Psi$$ mapping $$w \in {\mathcal{W}}$$ to $$p_{w} : {\mathcal{X}} \to \Delta({\mathcal{Y}})$$ such that for all $$y \in {\mathcal{Y}}$$, $$x \in {\mathcal{X}}$$, and $$w \in {\mathcal{W}}$$, we have
 
 $$
@@ -158,9 +158,9 @@ $$
 $$
 \operatorname*{arg\,max}_{w \in {\mathcal{W}}}p(Y_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w \in {\mathcal{W}}}L_{n}(w) .
 $$
-:::
+</callout>
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since labels are sampled independently, the likelihood factorises as
 
@@ -192,10 +192,10 @@ $$
 \operatorname*{arg\,max}_{w\in{\mathcal{W}}}p(Y_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w\in{\mathcal{W}}}L_{n}(w).
 $$
 
-:::
+</callout>
 
-:::callout {title="Note" tone="blue"}
+<callout title="Note" tone="blue">
 
 **Remark (Negative log-likelihood loss).** Exercises 1.3, 1.4 and 1.5 nominally show that some maximum likelihood estimation problems have the same sets of ideal solutions as some carefully-chosen optimisation problems ($$\operatorname*{arg\,min} = \operatorname*{arg\,max}$$). In general, that the global optima for two optimisation problems coincide is insufficient to show that practical optimisation methods will always find the same solutions: practical optimisation methods don't always find global optima. However, in the above cases, your derivation likely reveals a stronger result: the optimisation landscapes for the function approximation problem are related to the optimisation landscape for the maximum likelihood estimation problem by a strictly monotonically decreasing transform (an affine transform of a logarithm).
 
-:::
+</callout>
