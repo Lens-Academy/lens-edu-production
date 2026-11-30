@@ -12,23 +12,25 @@ source:: [[../Lenses/XLab Verification - v-intuitions]]
 # Lens:
 source:: [[../Lenses/XLab Verification - v-intuitions-plan-a]]
 
-# Choose: 1
-## Lens:
+<choose pick="1">
+# Lens:
 source:: [[../Lenses/XLab Verification - v-intuitions-a1]]
-## Lens:
+# Lens:
 source:: [[../Lenses/XLab Verification - v-intuitions-b1]]
+</choose>
 
 # Lens:
 source:: [[../Lenses/XLab Verification - v-intuitions-drills-1]]
 
-# Choose: 3 of 5
-## Lens:
+<choose pick="3">
+# Lens:
 source:: [[../Lenses/XLab Verification - v-hw-claim]]
-## Lens:
+# Lens:
 source:: [[../Lenses/XLab Verification - v-hw-accounting]]
-## Lens:
+# Lens:
 source:: [[../Lenses/XLab Verification - v-hw-measuring-use]]
-## Lens:
+# Lens:
 source:: [[../Lenses/XLab Verification - v-hw-authorization]]
-## Lens:
+# Lens:
 source:: [[../Lenses/XLab Verification - v-hw-where-trust-lives]]
+</choose>
