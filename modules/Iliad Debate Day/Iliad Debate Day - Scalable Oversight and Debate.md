@@ -21,19 +21,20 @@ source:: [[../../Lenses/Iliad Debate Day/Iliad Debate Day E.1.2 - Find the mista
 # Lens: E.1.3 Introduction to Verified AI
 source:: [[../../Lenses/Iliad Debate Day/Iliad Debate Day E.1.3 - Introduction to Verified AI]]
 
-# Choose: 1
+<choose pick="1">
 
-## Lens: Do LLMs Game Formalization? Evaluating Faithfulness in Logical Reasoning
+# Lens: Do LLMs Game Formalization? Evaluating Faithfulness in Logical Reasoning
 source:: [[../../Lenses/kim-do-llms-game-formalization-evaluating-faithfulness-in-logical-reasoning]]
 
-## Lens: A Rust-to-Lean Verification Pipeline with AI Provers: An Experience Report
+# Lens: A Rust-to-Lean Verification Pipeline with AI Provers: An Experience Report
 source:: [[../../Lenses/klaus-a-rust-to-lean-verification-pipeline-with-ai-provers-an-experience-report]]
 
-## Lens: Towards Verifiable and Self-Correcting AI Physicists for Quantum Many-Body Simulations
+# Lens: Towards Verifiable and Self-Correcting AI Physicists for Quantum Many-Body Simulations
 source:: [[../../Lenses/deng-towards-verifiable-and-self-correcting-ai-physicists-for-quantum-many-body-simulations]]
 
-## Lens: Your Simulation Runs but Solves the Wrong Physics
+# Lens: Your Simulation Runs but Solves the Wrong Physics
 source:: [[../../Lenses/song-your-simulation-runs-but-solves-the-wrong-physics-pde-grounded-intent-verification-for-llm-generated-multiphysics-simulation-code]]
+</choose>
 
 # Lens: E.1.4 The debate setup and interactive proofs
 source:: [[../../Lenses/Iliad Debate Day/Iliad Debate Day E.1.4 - The debate setup and interactive proofs]]
@@ -56,16 +57,17 @@ source:: [[../../Lenses/Iliad Debate Day/Iliad Debate Day E.1.9 - Prover-estimat
 # Lens: E.1.10 Experimental results and discussion
 source:: [[../../Lenses/Iliad Debate Day/Iliad Debate Day E.1.10 - Experimental results and discussion]]
 
-# Choose: 1
+<choose pick="1">
 
-## Lens: Debating with More Persuasive LLMs Leads to More Truthful Answers
+# Lens: Debating with More Persuasive LLMs Leads to More Truthful Answers
 source:: [[../../Lenses/khan-debating-with-more-persuasive-llms-leads-to-more-truthful-answers]]
 
-## Lens: AI Debate Aids Assessment of Controversial Claims
+# Lens: AI Debate Aids Assessment of Controversial Claims
 source:: [[../../Lenses/rahman-ai-debate-aids-assessment-of-controversial-claims]]
 
-## Lens: Debate Training Reduces Reward Hacking in RLAIF
+# Lens: Debate Training Reduces Reward Hacking in RLAIF
 source:: [[../../Lenses/kenton-debate-training-reduces-reward-hacking-in-rlaif]]
+</choose>
 
 # Lens: E.1.11 The AISI safety case and the quiz
 source:: [[../../Lenses/Iliad Debate Day/Iliad Debate Day E.1.11 - The AISI safety case and the quiz]]
