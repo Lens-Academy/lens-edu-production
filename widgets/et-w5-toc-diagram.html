@@ -206,7 +206,7 @@ h4 { margin: 18px 0 4px; font-size: 14px; }
           var lk = document.createElement("button");
           lk.type = "button"; lk.className = "link"; lk.textContent = "Link to... \u2192";
           lk.setAttribute("aria-label", "Draw an arrow from " + c.title + " box " + (idx + 1));
-          lk.addEventListener("click", function (e) { e.stopPropagation(); if (pending === b.id) stopConnect(); else startConnect(b.id); });
+          lk.addEventListener("click", function (e) { e.stopPropagation(); if (pending === b.id) stopConnect(); else if (pending && findBox(pending) && findBox(pending).col !== ci) connect(b.id); else startConnect(b.id); });
           card.appendChild(lk);
         }
         card.addEventListener("click", function (e) {
