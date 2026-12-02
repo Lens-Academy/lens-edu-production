@@ -6,7 +6,7 @@ title: Quarterly Career Stage Survey
 %% DRAFT (20 Nov 2026). A copy of [[Quarterly Impact Tracking Survey]] without its question 2 ("when you started your first Lens course, what was your AI safety stage?"). Send this one to alumni who answered `ais_work_status` on the application form before their first course (on the form since 3 Oct 2026), because we already have their starting stage. It also goes to alumni who answered the other file in an earlier send, for the same reason. Everyone else gets the other file. The platform picks the file for each alum (lens-platform#1677). The validator does not let two surveys share a question id, so each question here has its own id. When analysing, match the two files' answers by question order: question N here is question N+1 there, except question 1, which is question 1 in both. Keep the wording the same in both files. Once all alumni have a starting stage on file, this becomes the only version. Structure: where you are now (1–4), what helped (5–9), last details (10–11). Outcome categories (A1–C) and how we report them: [[../../Lens/06-Fundraising/Impact Tracking/Career Outcomes and Attribution]]. %%
 
 #### Text
-content:: Hi, it's Lens Academy! We'll reach out 3, 6, 12 and 24 months after your first course to ask where you're now in AI Safety and what actually helped. Your answer will help us to prioritize and offer better support. It takes about 6-7 minutes.
+content:: Hi, it's Lens Academy! We'll reach out 3, 6, 12 and 24 months after your first course to ask where you're now in AI Safety and what actually helped. Your answer will help us to prioritize and offer better support. **It takes about 6-7 minutes.**
 
 #### Text
 content:: **Where you are now**
