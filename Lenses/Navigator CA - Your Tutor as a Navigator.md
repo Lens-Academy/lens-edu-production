@@ -2,7 +2,7 @@
 id: ae0e36c7-643d-4bb2-a9a6-5b239c3eca1a
 title: "Your Tutor as a facilitator"
 tldr: "The Tutor is your assistant for running a group. This lens covers what it sends you and when, what you can ask it, and when to go to a person instead."
-summary_for_tutor: "Navigator training lens about the Tutor itself. Covers what the Tutor is for a navigator, the messages a navigator gets across the course (training week, before, during and after each session, covers), example asks by category, what is coming later, when to go to the Lens team, and a short read-only practice run with the Tutor. Text + practice chat + text."
+summary_for_tutor: "Facilitator training lens about the Tutor itself. Covers what the Tutor is for a facilitator, the messages a facilitator gets across the course (training week, before, during and after each session, covers), example asks by category, what is coming later, when to go to the Lens team, and a short read-only practice run with the Tutor. Text + practice chat + text."
 tags:
   - navigator-training
 reading_minutes: 6
