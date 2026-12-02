@@ -8,7 +8,7 @@ Understand why AI developers expect bigger training runs to give more capable AI
 
 **What you'll be able to do:**
 - Given one of the **key ideas**, or a remark that alludes to it, say in a sentence or two what it claims.
-- Given a claim about where AI is heading that relies on scaling, say whether it follows from the trends that scaling laws describe or goes .
+- Given a claim about where AI is heading that relies on scaling, say whether it follows from the trends that scaling laws describe or goes beyond them.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 - Given a news item or claim that scaling has stalled or is continuing, say which of the **ways to scale** it is about, and in a sentence what it would mean for AI progress if it were true.
 
