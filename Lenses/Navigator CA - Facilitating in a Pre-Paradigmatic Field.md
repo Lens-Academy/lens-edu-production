@@ -13,28 +13,28 @@ tags:
 #### Text
 content::
 \## Why this matters
-AI safety is a young field. There is no single settled theory. Experts openly disagree on basic questions, and the same term can mean different things in different sources. If you expect a field with an answer key, every open disagreement in your group will feel like a failure. It isn't. It is the real state of the field.
+AI safety is a young field with no single settled theory. Experts openly disagree on basic questions, and the same term can mean different things in different sources. If you expect a field with an answer key, every open disagreement in your group will feel like a failure. It isn't. It is the real state of the field.
 
 \## What this means for you
-- You don't need to master the field. Neither you nor one meeting can cover it all. Your job is to help the group reason well about what's in front of them.
+- You don't need to master the field, because neither you nor one meeting can cover it all. Your job is to help the group reason well about what's in front of them.
 - **Three kinds of claims.** Help the group, and yourself, mark what kind of claim is being made:
     - "Most researchers agree…"
     - "This is contested…"
     - "My own view is…"
-- **Know the big disagreements**, so you recognise them when they come up. When the group splits on one of these, that's normal. Name it, and help the group see what each side rests on. The Context Accelerator names four questions that drive most of them:
+- **Know the big disagreements**, so you recognise them when they come up. When the group splits on one of these disagreements, that's normal: name the disagreement, and help the group see what each side rests on. The Context Accelerator names four questions that drive most of them:
     - **Timelines:** how soon transformative AI arrives.
     - **Alignment difficulty:** how hard it is to give advanced AI the goals we intend.
     - **Takeoff speed:** how quickly AI goes from around human level to far beyond it.
     - **Whether coordination can work:** whether companies and countries can agree to slow down or constrain AI development.
 - **Know the camps** that form around the answers. Participants meet these in the Context Accelerator:
     - **Three doctrines** (Week 1): *dominance*, where the first actor to build superintelligence gains a decisive strategic advantage over everyone else; *extinction*, where superintelligence escapes human control, likely leading to human extinction or permanent disempowerment; and *replacement*, where AI changes the economy and society a lot but doesn't cause catastrophe.
-    - **Catastrophists and uniformitarians** (Week 2): one side expects sharp breaks with the past and reasons back from future superintelligent systems. The other expects AI to continue past trends, reasons forward from today's systems, and sees time to learn and adjust.
-    - **"Don't build superintelligence yet" and "make the transition go well":** stop or pause the race through binding rules and international agreement, or steer development that is happening anyway toward safety, from inside companies and governments.
+    - **Catastrophists and uniformitarians** (Week 2): catastrophists expect sharp breaks with the past and reason back from future superintelligent systems, while uniformitarians expect AI to continue past trends, reason forward from today's systems, and see time to learn and adjust.
+    - **"Don't build superintelligence yet" and "make the transition go well":** the first wants to stop or pause the race through binding rules and international agreement, and the second to steer development that is happening anyway toward safety, from inside companies and governments.
 - **Watch for three common confusions.** None of these follows: "If someone expects AGI soon, they must think catastrophe is likely." "Everyone worried about AI risk wants to pause AI." "People who disagree about AI risk must care about different things."
 - **No false balance.** "Contested" doesn't mean "anything goes". Some views have much stronger support than others. You can say so without taking a side on the open questions.
 
 \## When reasoning slips
-You follow the group's interest, and the outcome of a meeting won't always be concrete. That's fine. But watch for one thing: an emotion or a slogan taking the place of reasoning. It usually goes one of two ways.
+You follow the group's interest, and the outcome of a meeting won't always be concrete. That's fine, but watch for one thing: an emotion or a slogan taking the place of reasoning, which usually goes one of two ways.
 - **Hopelessness:** "We're all doomed, why bother?"
 - **Dismissal:** "It's just autocomplete." "The labs will handle it."
 
