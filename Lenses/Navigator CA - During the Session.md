@@ -2,7 +2,7 @@
 id: 'b98d9ef5-8ea5-445a-9958-43a58b99a7e2'
 title: "1.3 During the session"
 tldr: "On the session card you click Join session, after signing in to the shared navigator Zoom account. The session doc is shared and live, so you fill it in as you go."
-summary_for_tutor: "Using Lens 1.3. How to join a session as a navigator through the shared Zoom account, and how to use the live session doc."
+summary_for_tutor: "Using Lens 1.3. How to join a session as a facilitator through the shared Zoom account, and how to use the live session doc."
 authors:
   - Turner+Claude
 tags:
