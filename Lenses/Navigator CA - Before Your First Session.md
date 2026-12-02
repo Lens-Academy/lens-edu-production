@@ -19,7 +19,7 @@ Your home on Lens is the [/navigate](https://lensacademy.org/navigate) page. It 
 
 1. Sign in to the shared navigator Zoom account.
 2. Join the [Lens Slack](https://lensacademy.org/slack).
-3. Complete the navigator training.
+3. Complete the facilitator training.
 4. Save your weekly availability.
 
 When you join the Lens Slack, you're added to the team channels, #nav-team and #nav-cover-requests, automatically. If you can't see them, email team@lensacademy.org. Your session card on [/navigate](https://lensacademy.org/navigate) reminds you to sign in to the navigator Zoom account. The login is pinned in #nav-team.
