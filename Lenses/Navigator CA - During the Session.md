@@ -15,6 +15,6 @@ Sign in to the shared navigator Zoom account first, then click Join session on y
 
 \## Filling in the doc
 
-The session doc is shared and live. Open it before the session. Participants write their answers in it as the session goes. You don't have to write anything in it. You can, when it helps the group: for example, add your own example answers for a team that's struggling, or to get a discussion going. It's your call. Do not delete the doc or replace it.
+The session doc is shared and live. Open it before the session. Participants write their answers in it as the session goes. You can write in it too, when you think it helps the participants and the group's dynamic: it's your call. Do not delete the doc or replace it. %% CA: may change (the CA meeting doc, see Slava) %%
 
 If you are covering a session, the session card on [/navigate](https://lensacademy.org/navigate) shows "You are covering". Open the doc from its Session doc button.
