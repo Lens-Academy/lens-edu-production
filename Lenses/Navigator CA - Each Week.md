@@ -1,7 +1,7 @@
 ---
 id: '01db9e36-dc19-4375-a965-ee85cfaae5a5'
 title: "1.2 Each week"
-tldr: "Each week you open /navigate, read the session doc, and answer the Tutor's reminders. If you cannot attend, you request cover with the Need cover button, as long as the session is more than 2 hours away."
+tldr: "Each week you open /navigate, read the session doc, and answer the Tutor's reminders. If you cannot attend, you request cover with the Request cover button, as long as the session is more than 2 hours away."
 summary_for_tutor: "Using Lens 1.2. The weekly rhythm on /navigate: the Next session card, the shared session doc and Navigator Run-Sheet, the Tutor's reminder DMs, and how to request cover."
 authors:
   - Turner+Claude
