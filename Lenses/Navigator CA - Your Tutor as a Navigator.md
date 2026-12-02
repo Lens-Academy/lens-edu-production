@@ -69,7 +69,7 @@ Not ready yet, so do not count on these:
 
 Write in #nav-team for help. Come to a person for these:
 
-- **Zoom host.** Your prep DM reminds you to sign in to the navigator Zoom account before you join, which makes you host. If that ever fails, claim host with the host key. The login and the key are pinned in #nav-team. You're added to that channel automatically when you join the Lens Slack. If you can't see it, email team@lensacademy.org.
+- **Zoom host.** Your prep DM reminds you to sign in to the navigator Zoom account before you join, which makes you host. If that ever fails, claim host with the host key. The login is under Show login on your session card on /navigate. For the host key, ask in #nav-team. You're added to that channel automatically when you join the Lens Slack. If you can't see it, email team@lensacademy.org.
 - **A cover emergency.** Inside 2 hours the Tutor can't run a cover search, so post your own call for help in #nav-cover-requests right away. Do the same if your session is further off and the Tutor's cover search hasn't found anyone yet.
 - **Access problems** you cannot fix, like a channel you can't open.
 - **Anything the Tutor says it cannot do.**
