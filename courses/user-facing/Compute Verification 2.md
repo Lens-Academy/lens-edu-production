@@ -22,6 +22,7 @@ application-survey:: [[../../surveys/Application Form]]
 # Module: [[../../modules/XLab Verification Part 2 U6 Feedback|Unit 6 feedback]]
 
 # Meeting: Unit 6: Hardware Judgment and Cloud Records
+unit-label:: Unit 6
 meeting-doc:: [[../../meetings/Compute Verification 2/Meeting 6]]
 survey:: [[../../surveys/Lens Post-Meeting Impact Survey v2 (meeting only)]]
 facilitator-survey:: [[../../surveys/Navigator Session 1 Debrief]]
@@ -33,6 +34,7 @@ facilitator-survey:: [[../../surveys/Navigator Session 1 Debrief]]
 # Module: [[../../modules/XLab Verification Part 2 U7 Feedback|Unit 7 feedback]]
 
 # Meeting: Unit 7: Cloud Limits and Intelligence
+unit-label:: Unit 7
 meeting-doc:: [[../../meetings/Compute Verification 2/Meeting 7]]
 survey:: [[../../surveys/Lens Post-Meeting Impact Survey v2 (meeting only)]]
 facilitator-survey:: [[../../surveys/Navigator Post-Meeting Survey]]
@@ -44,6 +46,7 @@ facilitator-survey:: [[../../surveys/Navigator Post-Meeting Survey]]
 # Module: [[../../modules/XLab Verification Part 2 U8 Feedback|Unit 8 feedback]]
 
 # Meeting: Unit 8: The Human Layer
+unit-label:: Unit 8
 meeting-doc:: [[../../meetings/Compute Verification 2/Meeting 8]]
 survey:: [[../../surveys/Lens Post-Meeting Impact Survey v2 (meeting only)]]
 facilitator-survey:: [[../../surveys/Navigator Post-Meeting Survey]]
@@ -53,6 +56,7 @@ facilitator-survey:: [[../../surveys/Navigator Post-Meeting Survey]]
 # Module: [[../../modules/XLab Verification Part 2 U9 Feedback|Unit 9 feedback]]
 
 # Meeting: Unit 9: Covert Development and the Low-Trust Architecture
+unit-label:: Unit 9
 meeting-doc:: [[../../meetings/Compute Verification 2/Meeting 9]]
 survey:: [[../../surveys/Lens Post-Meeting Impact Survey v2 (meeting only)]]
 facilitator-survey:: [[../../surveys/Navigator Post-Meeting Survey]]
@@ -62,6 +66,7 @@ facilitator-survey:: [[../../surveys/Navigator Post-Meeting Survey]]
 # Module: [[../../modules/XLab Verification Part 2 U10 Feedback|Unit 10 and course feedback]]
 
 # Meeting: Unit 10: Evasion Routes and the Red Team Review
+unit-label:: Unit 10
 meeting-doc:: [[../../meetings/Compute Verification 2/Meeting 10]]
 survey:: [[../../surveys/CV2 Final Impact Survey v2]]
 facilitator-survey:: [[../../surveys/Navigator Post-Meeting Survey]]
