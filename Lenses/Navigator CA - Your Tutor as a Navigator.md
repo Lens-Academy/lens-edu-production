@@ -34,7 +34,7 @@ The training nudge comes before your first session. After that, the same rhythm 
 - **About a day before.** A reminder with the Join Zoom link. Intensive groups do not get this one.
 - **The attendance forecast.** A separate DM about a day before, like "we expect about 5 of your 7 learners". Intensive groups get this one too.
 - **One hour before.** A reminder with the Join Zoom link and the session doc link, also shown in your group channel.
-- **Before you click Join,** sign in to Zoom as the shared navigator account, not your own (the prep DM has the steps).
+- **Before you click Join,** sign in to Zoom as the shared navigator account, not your own. The login is under **Show login** on your session card.
 - **15 minutes before.** An RSVP digest of who is coming, skipping or late. Later RSVP changes reach you as an update.
 
 **During each session.** If your breakout rooms are not being recorded, you get a DM 20 to 45 minutes in. It tells you to open Breakout Control from the navigator account.
@@ -69,7 +69,7 @@ Not ready yet, so do not count on these:
 
 Write in #nav-team for help. Come to a person for these:
 
-- **Zoom host.** Your prep DM reminds you to sign in to the navigator Zoom account before you join, which makes you host. If that ever fails, claim host with the host key. The login is under Show login on your session card on /navigate. For the host key, ask in #nav-team. You're added to that channel automatically when you join the Lens Slack. If you can't see it, email team@lensacademy.org.
+- **Zoom host.** Signing in to the shared navigator Zoom account before you join makes you host. To get the login, open your session card on [/navigate](https://lensacademy.org/navigate) and click **Show login**: it shows the account's email and password, with a copy button. The button appears once you have a session in the next two weeks.
 - **A cover emergency.** Inside 2 hours the Tutor can't run a cover search, so post your own call for help in #nav-cover-requests right away. Do the same if your session is further off and the Tutor's cover search hasn't found anyone yet.
 - **Access problems** you cannot fix, like a channel you can't open.
 - **Anything the Tutor says it cannot do.**
