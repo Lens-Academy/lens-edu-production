@@ -13,7 +13,7 @@ content::
 Three small facilitator-level moves that the meeting template doesn't fully prescribe but make a disproportionate difference:
 
 1. **Cameras on, by norm.** Set this in Week 1 if possible. Allow exceptions for genuine reasons (bad connection, kid in the room, illness), but make the default visible. A cohort of black squares can't facilitate well, because you lose body language, you lose the felt sense of who's tracking and who's drifted.
-2. **Names on screen, with one piece of context.** Encourage participants to set their Zoom display name to something like "Aanya · ML engineer" or "Marcus · policy". Small thing. It makes the human in the box feel real to other participants and to you.
+2. **Names on screen, with one piece of context.** Encourage participants to set their Zoom display name to something like "Aanya · ML engineer" or "Marcus · policy". It's a small thing, but it makes the human in the box feel real to other participants and to you.
 3. **Use chat deliberately, not as background noise.** Either ask people to drop a one-word answer in chat at a specific moment (then read three aloud), or ask them to leave chat alone. Don't let it run in parallel competing for attention. The cohort follows your lead on this.
 
 \## Online is its own medium

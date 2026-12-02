@@ -37,4 +37,4 @@ content::
 
 \## Self-test (1 min)
 
-> Which of the four do you think you'll naturally neglect? Most people know within five seconds. Note it. That's worth keeping an eye on in your first few sessions.
+> Which of the four do you think you'll naturally neglect? Most people know within five seconds. Note it: that perspective is worth keeping an eye on in your first few sessions.

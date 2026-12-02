@@ -43,7 +43,7 @@ A small operational reframe: across the arc of sessions, treat the cohort as som
 
 - **Names and 1 fact about each person, used early and often.** *"Aanya, you mentioned working in healthcare AI — does this connect?"*
 - **Connect participants to each other, not just to you.** *"Tariq, what you're saying sounds like what Maya raised in Week 2 — have you two talked?"*
-- **Off-session connection.** A Slack channel, a shared doc, a between-session optional check-in: anything that makes the cohort exist outside the 60 minutes you're together.
+- **Off-session connection.** A Slack channel, a shared doc, a between-session optional check-in: anything that makes the cohort exist outside the 2 hours you're together each week.
 - **Acknowledge transitions.** First session, halfway, final session: these are different, and treating them differently helps the group feel the arc.
 
 By Week 6, a well-tended cohort knows each other's names, references each other's points, and continues talking after you've left the call. That's the real success metric. Knowledge transfer was a bonus.
