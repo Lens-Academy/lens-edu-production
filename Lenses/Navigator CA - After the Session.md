@@ -1,8 +1,8 @@
 ---
 id: '666f18ca-4b19-443d-9b23-0fdafb0bb796'
 title: "1.4 After the session"
-tldr: "Lens takes attendance from Zoom by itself, and you can fix it by hand in the Group panel. About 90 minutes after the start you get a short navigator survey."
-summary_for_tutor: "Using Lens 1.4. Attendance from Zoom and how to correct it, the navigator and learner surveys, and the Your runs card with the navigator's rating."
+tldr: "Lens takes attendance from Zoom by itself, and you can fix it by hand in the Group panel. About 90 minutes after the start you get a short facilitator survey."
+summary_for_tutor: "Using Lens 1.4. Attendance from Zoom and how to correct it, the facilitator and learner surveys, and the Your runs card with the facilitator's rating."
 authors:
   - Turner+Claude
 tags:
