@@ -25,7 +25,7 @@ Tell the Tutor what happened and ask it to pass the problem to the team. It does
 
 If a learner wants to drop the course, or has a scheduling clash, the team asks you to tell the Tutor and ask it to pass the case on, or to post in #nav-team. Do not promise the learner a change yourself. %% CA: may change %%
 
-If breakout rooms are not recording, the Tutor DMs you 20 to 45 minutes after the start. Sign in to the shared navigator Zoom account, whose login is pinned in #nav-team, because only that account records breakout rooms. For any other technical failure, tell the team in #nav-team.
+If breakout rooms are not recording, the Tutor DMs you 20 to 45 minutes after the start. Sign in to the shared navigator Zoom account (Show login on your session card), because only that account records breakout rooms. For any other technical failure, tell the team in #nav-team.
 
 \## Answering team messages
 
