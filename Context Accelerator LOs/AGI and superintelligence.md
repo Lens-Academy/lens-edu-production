@@ -4,14 +4,14 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-This node covers the main terms people use for advanced AI, and how loosely they use them. If you know these terms, you can tell when two people really disagree about the future and when they only mean different things by a word. You'll learn what AGI, human-level AI, transformative AI and superintelligence usually mean, and the different yardsticks people use to define them. You'll also see that some uses of the terms are labels rather than claims about what a system can do, such as the US government's order that calls AI "Super Intelligence".
+This node covers common terms for levels of advanced AI. You'll learn what AGI, human-level AI, transformative AI and superintelligence mean, and the different yardsticks people use to define them. You'll also see how far apart the definitions in actual use can be, from capability scales to business contracts to a US government order that calls all AI "Super Intelligence".
 
 **What you'll be able to do:**
-- Given one of the **terms**, say in a sentence what it usually means and how it differs from the others.
+- Given one of the **terms**, say what it usually means and how it differs from the others.
 - Given one of the **kinds of definition**, say what it measures progress by, and why two people who use different kinds of definition could disagree about whether AGI has arrived.
 - Given a claim that a system is or isn't AGI, or that AGI will arrive by some date, say which kind of definition the claim seems to rely on, and whether it would still hold under a different kind.
-- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
-- When asked, say what US Executive Order 14434 (29 September 2026) does with the term "Super Intelligence", and why the order is not a statement that superintelligence exists.
+- Given one of the **common confusions**, or a new claim that makes the same mistake, say what is wrong with it.
+- When asked, give two or three examples of how differently the **terms** are defined in practice.
 
 **Terms:**
 - artificial general intelligence (AGI)
@@ -30,9 +30,15 @@ This node covers the main terms people use for advanced AI, and how loosely they
 - "AGI means an AI that is conscious or has a human-like mind."
 - "Two forecasts give different dates for AGI, so they must disagree about how fast AI is improving."
 - "A company has announced it has (or hasn't) reached AGI, so that settles it."
-- "The US government now calls AI 'Super Intelligence', so superintelligence has arrived."
 
 %% Not covered here: what intelligence is and how to frame it (Intelligence as optimization); when AGI might arrive ([[Timeline forecasts]]); how quickly AI could go from human-level to superintelligence ([[Takeoff and intelligence explosion]]). %%
+
+## Self-check
+When someone says AGI is here, or decades away, how easily can you tell what they mean by it?
+- Easily. I know the main senses of AGI, transformative AI and superintelligence, and I can tell when two people just mean different things by the word. → mastered
+- I know the terms, but I'd struggle to say which sense a claim relies on. → check
+- I've heard the terms, but I use them loosely myself. → prime
+- They're new to me. → learn
 
 ## Requires
 
@@ -40,12 +46,12 @@ This node covers the main terms people use for advanced AI, and how loosely they
 - [[../_deprecated/Context Accelerator LOs/Intelligence as optimization]]
 
 ## Why it matters
-%% Why this node, and why these parts: We're including this node because these words are everywhere in forecasts, company announcements, policy and safety arguments, and they mean different things to different people, so learners need the vocabulary and the habit of asking which sense is meant before comparing claims. We include the kinds of definition because the yardstick (breadth, economic work, impact, levels, contract) is what makes two "AGI by 2030" claims comparable or not. The executive order is in because the scope note asks for it and it's a live source of confusion: it renames AI in government use and says nothing about capability. The confusions are the mistakes people actually make with these terms. We left out the dates and forecasts (Timeline forecasts), the dynamics of getting from AGI to superintelligence (Takeoff and intelligence explosion), and theories of what intelligence is (Intelligence as optimization). Transformative AI is kept brief, as one term and one kind of definition. %%
+%% Why this node, and why these parts: We're including this node because these words are everywhere in forecasts, company announcements, policy and safety arguments, and they mean different things to different people, so learners need the vocabulary and the habit of asking which sense is meant before comparing claims. We include the kinds of definition because the yardstick (breadth, economic work, impact, levels, contract) is what makes two "AGI by 2030" claims comparable or not. The executive order is in as one striking example of how far apart the definitions in use are: it renames all AI in government use and says nothing about capability. The confusions are the mistakes people actually make with these terms. We left out the dates and forecasts (Timeline forecasts), the dynamics of getting from AGI to superintelligence (Takeoff and intelligence explosion), and theories of what intelligence is (Intelligence as optimization). Transformative AI is kept brief, as one term and one kind of definition. %%
 
-People use words like "AGI" and "superintelligence" in very different senses. If you know the main senses, you can tell whether a forecast, announcement or argument is really saying something about what AI can do, or is just using a word differently.
+Words like "AGI" and "superintelligence" are used constantly in discussions of AI safety, so you'll need to understand what they mean. Being aware of the very different senses in which these words are used lets you avoid people talking past each other. For example, sometimes, what looks like a disagreement about timelines is just a difference in what people mean by "AGI". 
 
 ## Lenses
-Read the Toner article for the different senses of AGI, and the AISafety.info article for the other terms in the summary. If more context would help, add the "Defining and Measuring AGI" lens. If you're unsure what the executive order does with the term "Super Intelligence", skim its section 3. The other links are optional.
+Read the Toner article for the different senses of AGI, and the AISafety.info article for the other terms in the summary. If more context would help, add the "Defining and Measuring AGI" lens. The other links are optional; skim them for examples of how differently the terms get defined in practice.
 
 - [[../Lenses/AI Safety Atlas - Capabilities - Defining and Measuring AGI|Defining and Measuring AGI]]: why "human-level at what?" has no single answer, why consciousness is set aside, OpenAI's economic-work definition, and AGI, transformative AI and superintelligence placed on two axes, capability and generality (30 min).
 - [[../Lenses/toner-the-term-agi-is-almost-useless-at-this-point|The term "AGI" is almost useless at this point (Helen Toner, Rising Tide)]]: how today's uneven systems meet some definitions of AGI and miss others, so claims that AGI is "here" or "a decade away" can both be true, and what terms to use instead (April 2026, 10 min).
@@ -137,15 +143,15 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "That's right. If AGI means broad competence across many cognitive tasks, today's systems arguably qualify; if it means outperforming humans at most economically valuable work, they don't yet, since much work is still done better by people."
 
 #### Question: Open
-id:: 916147ae-b752-4f2f-b468-d4837d268257
-content:: US Executive Order 14434 (29 September 2026) tells federal agencies to say "Super Intelligence" in place of "artificial intelligence". Which systems does the order's own definition of "Super Intelligence" cover? And what would a system need to count as superintelligence in the usual technical sense? Answer in a sentence or two.
+id:: 54be9bc2-e481-416b-bfd1-2ffe025729b3
+content:: Researchers, companies and governments have used "AGI" and "superintelligence" in very different ways. Give two examples of real definitions in use that are based on quite different things, and say for each what it is based on. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: The same systems that existing US law already calls artificial intelligence (the statutory definition in 15 U.S.C. 9401(3)), so in effect all AI; the order renames AI rather than setting a capability threshold. "Everything that was called AI" or similar counts.
-- 50: In the usual sense, superintelligence means greatly exceeding the best humans in virtually all (cognitive) domains, so it is a claim about capability that the order's definition doesn't make.
+- 50: A first real definition in use, with what it is based on. Any one of: a capability or breadth definition (matching humans across most cognitive tasks); a graded scale such as Google DeepMind's "Levels of AGI" (performance and generality); OpenAI's economic-work definition (outperforming humans at most economically valuable work); transformative AI (impact on the world, compared with past revolutions); the Microsoft–OpenAI contract clause (a profits threshold, later an expert panel); the US government order that calls all AI "Super Intelligence" (a renaming, not a capability threshold); or another real definition with a correct basis.
+- 50: A second example that is based on something clearly different from the first, with what it is based on. Two capability definitions that differ only in threshold count only if the answer says how the thresholds differ.
 
-Facts: section 3 of the order defines "Super Intelligence" and "SI" as the technologies covered by "artificial intelligence" in 15 U.S.C. 9401(3), and asks for proposed legislation for a new federal definition within 60 days. Section 1 praises today's systems in general terms but does not claim they exceed humans in all domains. Don't penalise answers that mention these points.
+Facts: the Microsoft–OpenAI clause reportedly used a profits threshold of about $100 billion, later replaced by an expert panel, and was made moot in April 2026. US Executive Order 14434 (29 September 2026) defines "Super Intelligence" as the technologies already covered by "artificial intelligence" in US law.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It covers everything the law already called AI, so it's a renaming. Superintelligence in the usual sense means far exceeding the best humans in nearly every domain."
+A passing answer could be: "Google DeepMind's 'Levels of AGI' defines it by performance and generality across tasks. The Microsoft–OpenAI deal defined AGI by a profits threshold, a business milestone rather than a capability."
 
 #### Question: Open
 id:: 6e18c72b-fcda-4345-ae2d-54e75c3c4121

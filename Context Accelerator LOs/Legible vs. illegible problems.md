@@ -38,8 +38,8 @@ Understand why the AI safety field can be busy and still leave the hardest probl
 %% Not covered here: optimizing a proxy until it diverges from the goal (Goodhart's law); safety work directly speeding up capabilities (Capabilities externalities); why alignment lacks agreed methods ([[Pre-paradigmatic alignment]]). %%
 
 ## Self-check
-How much have you thought about which AI safety problems get worked on, and which get left alone?
-- A lot. I could name several important problems that get left alone and say why, and it shapes what I'd choose to work on. → mastered
+How much have you thought about which important AI safety problems few people work on, and why?
+- A lot. I could name several important problems that are neglected and say why few people work on them, and it shapes what I'd choose to work on. → mastered
 - Some. I could name one or two and roughly say why, but it doesn't really change what I'd work on. → prime
 - Not much. I couldn't really name any or say why. → learn
 

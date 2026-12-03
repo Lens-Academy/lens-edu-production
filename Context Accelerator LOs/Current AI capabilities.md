@@ -42,6 +42,13 @@ Have an up-to-date picture of what the most capable AI systems can actually do, 
 
 %% Not covered here: why abilities are uneven and what AI still can't do (Jagged capabilities); measuring task length and reading METR's graph ([[AI time horizons]]); AI speeding up AI research ([[Automated AI research]]). %%
 
+## Self-check
+How up to date is your picture of what the most capable AI systems can do?
+- Very. I could say what frontier systems can do this month in writing, coding, science and long tasks. → mastered
+- Fairly, from using AI products, but I don't follow what the frontier systems can do. → check
+- I last looked closely a year or more ago. → prime
+- I don't have much of a picture. → learn
+
 ## Requires
 
 ## Helpful first

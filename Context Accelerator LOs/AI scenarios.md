@@ -49,6 +49,13 @@ Know the detailed stories people have written about how advanced AI could unfold
 
 %% Not covered here: the slow-loss-of-control argument itself (Gradual disempowerment); current forecasts of when AGI arrives ([[Timeline forecasts]]); the common ground between AI 2027 and its slow-adoption critics ([[AI as normal technology]]). %%
 
+## Self-check
+How well do you know AI 2027, and what stories like it are and aren't good for?
+- Well. I could tell its turning points, its main criticisms, and how its predictions have held up. → mastered
+- I know roughly what it says, but not the criticisms or how it has held up. → check
+- I've heard of it, but I haven't read it. → prime
+- It's new to me. → learn
+
 ## Requires
 
 ## Helpful first

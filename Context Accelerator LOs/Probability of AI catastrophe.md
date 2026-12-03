@@ -36,6 +36,13 @@ Know roughly how likely different people think it is that AI will cause an exist
 
 %% Not covered here: what it means for a probability to be a degree of belief ([[Subjective probability]]); whether a small probability is enough to act on (Small probabilities, huge stakes); why people's estimates differ ([[Schools of thought]]). %%
 
+## Self-check
+When you see a "p(doom)" figure, how well can you tell what it claims and how it compares with others?
+- Well. I know roughly where the main groups sit, and I check which outcome, date and conditions a number is about. → mastered
+- I know estimates vary widely, but I don't check what each one measures. → check
+- I've seen numbers, but I couldn't say who gives which. → prime
+- I'm not familiar with these estimates. → learn
+
 ## Requires
 - [[Existential risk]]
 - [[Subjective probability]]

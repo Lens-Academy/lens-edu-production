@@ -32,6 +32,13 @@ Understand why well-informed people reach very different conclusions about how r
 
 %% Not covered here: the arguments on each crux (Alignment difficulty debate, [[Takeoff speed debate]], [[Arguments for short timelines]]); how to find cruxes ([[Finding cruxes]]); the views that progress should be sped up (Accelerationism). %%
 
+## Self-check
+When two well-informed people disagree about AI risk, how easily can you find what the disagreement turns on?
+- Easily. I can usually name the crux (timelines, alignment difficulty, takeoff speed or coordination) and the schools that answer it differently. → mastered
+- Sometimes, but I don't know the schools of thought well. → check
+- Not easily, though I know some of the main camps. → prime
+- I don't know the main camps. → learn
+
 ## Requires
 
 ## Helpful first

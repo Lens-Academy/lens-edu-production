@@ -26,6 +26,13 @@ Understand the main reasons some people think AGI is further off than the few ye
 
 %% Not covered here: what current forecasts say and how far apart they are ([[Timeline forecasts]]); whether pretraining scaling has stalled ([[Scaling laws]]); the view that AI is a normal technology, as a whole ([[AI as normal technology]]). %%
 
+## Self-check
+How well could you lay out the case that AGI is further off, and how the other side replies?
+- Well. I could give the main arguments and the usual reply to each. → mastered
+- I know a few of the arguments, but not the replies. → check
+- I've heard people say it's far off, but I couldn't give the reasons. → prime
+- Not at all. → learn
+
 ## Requires
 - [[Timeline forecasts]]
 

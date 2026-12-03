@@ -46,6 +46,13 @@ Understand that AI progress comes not only from more compute but also from bette
 
 %% Not covered here: how fast training compute has grown ([[Growth in training compute]]); compute thresholds and other weaknesses of governing through compute (Compute governance); AI speeding up its own algorithmic research ([[Automated AI research]]). %%
 
+## Self-check
+How well could you explain how better algorithms, and not only more compute, drive AI progress?
+- Well. I could say roughly how fast the compute needed for a given level has fallen, and why the estimates are uncertain. → mastered
+- I know algorithms improve too, but not how fast or how that's measured. → check
+- I've mostly thought of AI progress as more compute and bigger models. → prime
+- It's new to me. → learn
+
 ## Requires
 - [[Compute]]
 

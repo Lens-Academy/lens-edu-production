@@ -31,6 +31,13 @@ Understand the case that AGI could arrive within a few years, so that you can we
 
 %% Not covered here: the counterarguments and replies ([[Arguments for long timelines]]); what current forecasts say ([[Timeline forecasts]]); the feedback-loop argument and its evidence in detail ([[Automated AI research]]). %%
 
+## Self-check
+How well could you lay out the case that AGI could arrive within a few years, and what each part of it assumes?
+- Well. I could give the main arguments and what each assumes. → mastered
+- I know a few of the arguments, but not what they assume. → check
+- I've heard people say it's coming soon, but I couldn't give the reasons. → prime
+- Not at all. → learn
+
 ## Requires
 - [[Timeline forecasts]]
 

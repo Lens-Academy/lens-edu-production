@@ -32,6 +32,12 @@ Understand the debate over how far AI could go beyond human intelligence. The an
 
 %% Not covered here: the narrow range of human minds and why human differences may not carry over to AI (Intelligence as optimization); AI's speed, copying and numbers (Advantages of digital minds); the concrete means an AI could use against humanity (Ability to overpower humanity). %%
 
+## Self-check
+If someone said "intelligence has limits, so superintelligence can't be that dangerous", how well could you answer?
+- Well. I could say which question the claim is really about, what is fair in it, and the main reply. → mastered
+- Roughly, but I couldn't separate the different arguments. → check
+- I couldn't really answer it. → learn
+
 ## Requires
 - [[AGI and superintelligence]]
 

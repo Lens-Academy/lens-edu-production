@@ -42,6 +42,13 @@ Understand the difference between two kinds of future: ones in which a single AI
 
 %% Not covered here: coordination failures and Moloch among many competing actors (AI race dynamics); how a small group could seize power using AI ([[Power concentration]]); pivotal acts and other plans for reaching a safe end state (Endgames). %%
 
+## Self-check
+How easily could you tell whether a story about AI's future is unipolar or multipolar, and why that matters?
+- Easily. I know terms like "singleton" and "decisive strategic advantage", and what pushes the world toward each kind of outcome. → mastered
+- I know the idea, but not what pushes the world toward each outcome, or the risks of each. → check
+- I've heard the words, but I couldn't explain them. → prime
+- They're new to me. → learn
+
 ## Requires
 
 ## Helpful first

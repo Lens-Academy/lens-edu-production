@@ -29,6 +29,12 @@ Have a feel for how fast the compute used to train frontier AI models has been g
 
 %% Not covered here: what compute is and how it's measured ([[Compute]]); how more compute turns into capability, and whether scaling has stalled ([[Scaling laws]]); how better algorithms cut the compute needed ([[Algorithmic progress]]). %%
 
+## Self-check
+Could you say roughly how fast the compute used to train frontier models has grown, and where that growth comes from?
+- Yes, the rough yearly rate and the main drivers. → mastered
+- I know it has grown very fast, but not the rate or the drivers. → check
+- Not really. → learn
+
 ## Requires
 - [[Compute]]
 

@@ -42,6 +42,13 @@ Know roughly what current forecasts say about when AGI might arrive, so that whe
 
 %% Not covered here: the arguments for and against soon AGI ([[Arguments for short timelines]], [[Arguments for long timelines]]); what AGI and its variants mean ([[AGI and superintelligence]]); surveys as evidence, open letters and statements ([[Expert opinion on AI]]). %%
 
+## Self-check
+When you hear a claim about when AGI will arrive, how well can you place it among the serious forecasts?
+- Well. I know roughly where lab leaders, forecasters and researcher surveys sit, and why they differ. → mastered
+- I know forecasts vary a lot, but not who says what. → check
+- I've heard a few dates, but I couldn't place them. → prime
+- Not at all. → learn
+
 ## Requires
 - [[AGI and superintelligence]]
 

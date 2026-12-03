@@ -37,6 +37,13 @@ Understand the argument that AI could take over the work of AI research and so s
 
 %% Not covered here: the terms and the basic intelligence-explosion argument ([[Takeoff and intelligence explosion]]); how fast takeoff would be ([[Takeoff speed debate]]); using AI to do alignment research (AI-assisted alignment research). %%
 
+## Self-check
+How well could you judge a claim that AI is starting to speed up AI research?
+- Well. I could explain the feedback-loop argument, what might slow it, and what the evidence so far shows. → mastered
+- I know the basic argument, but not the bottlenecks or the evidence. → check
+- I've heard the idea, but I couldn't explain it. → prime
+- It's new to me. → learn
+
 ## Requires
 - [[../_deprecated/Context Accelerator LOs/AI agents]]
 - [[Takeoff and intelligence explosion]]
