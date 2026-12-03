@@ -1,8 +1,8 @@
 ---
 id: 6c8fdc6f-2712-440b-8b84-870c1c6f136b
-summary_for_tutor: "Norm-setting as co-creation run by the Week-1 template: the facilitator runs it, doesn't write it. Five candidate norms with what each one solves, plus the Establishing Norms video. Text + video, no chat."
+summary_for_tutor: "The four discussion norms in the Context Accelerator meeting doc (understand before disagreeing, be willing to change your mind, respect confidentiality, share airtime). The facilitator explains them in their own words in the introduction, before the discussion, and reminds the group before the reflection. Plus the Establishing Norms video. Text + video, no chat."
 title: "4.2 Setting norms (in Week 1)"
-tldr: "The list that ends up on the doc, in the cohort's own language, is the one they'll use. The one you wrote in advance is not."
+tldr: "The meeting doc has four discussion norms. You explain them in your own words in your introduction, and remind the group of them before the reflection."
 authors:
   - Yatharth+Claude
 tags:
@@ -10,19 +10,14 @@ tags:
 ---
 #### Text
 content::
-The cohort's norms decide whether the rest of the course works. The Week 1 meeting template walks the cohort through a norms-setting conversation: **you'll be running it, not writing your own.**
+The group's norms decide whether the rest of the course works. The meeting doc has four discussion norms. **You explain them in your introduction, before the discussion, and remind the group of them before the reflection.** Say them in your own words, and say why each one matters: norms people understand get followed, norms read out as rules don't.
 
-The key insight, in case you ever need to explain it: **norms imposed from outside don't get followed. Norms agreed to in conversation do.** This is why the template doesn't just list rules. It asks the cohort to surface their own.
+\## The four discussion norms
 
-\## Five candidate norms worth considering
-
-These are the norms that cohorts commonly land on, plus what each one is solving. If a cohort asks *"what kinds of norms do other groups use?"*, these are reasonable to surface:
-
-1. **Steel-man before you push back.** Before you disagree, restate the other view in a way the other person would recognise. *(Prevents people defending against caricatures of their position.)*
-2. **Share airtime.** If you've spoken twice in a row, hold back until others have spoken once. Quieter members are asked to push themselves to speak by Week 3.
-3. **Confidentiality on who said what, not on the ideas themselves.** You can take the ideas with you, but don't attribute them to specific people outside the room. *(Lets people speak frankly without their views following them home.)*
-4. **It's OK to change your mind in the room.** Saying *"I've updated since you said that"* is a high-status move here, not a low-status one.
-5. **One conversation at a time.** If something is worth saying, say it to the group rather than DM-ing it to one person mid-meeting. *(Side-chats fragment attention and often exclude the people they're about.)*
+1. **Understand before disagreeing.** Before challenging someone's view, make sure you can restate it in a way they would recognise. This keeps the discussion focused on actual disagreements.
+2. **Be willing to change your mind.** Revising your position in response to a good argument is a sign of good reasoning. Feel free to acknowledge when your views change.
+3. **Respect confidentiality.** Ideas can be shared outside the group, but do not attribute them to specific participants without their permission. This allows everyone to speak openly.
+4. **Share airtime.** If you have spoken several times, give others a chance to contribute. If you tend to stay quiet, challenge yourself to participate more actively.
 
 \## Watch (12 min)
 
