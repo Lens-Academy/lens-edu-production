@@ -12,4 +12,4 @@ application-notes: "Beta run with limited places. Peer discussion matters: exper
 
 application-survey:: [[../../surveys/Application Form]]
 
-# Module: [[../../modules/ConAc Coming soon]]
+# Module: [[../../modules/C-Acc Coming soon]]

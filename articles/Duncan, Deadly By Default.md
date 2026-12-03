@@ -1,7 +1,7 @@
 ---
 title: "Deadly by Default"
 source_url: "https://homosabiens.substack.com/p/deadly-by-default"
-author: Duncan Sabien
+author: "[Duncan Sabien](https://homosabiens.substack.com/)"
 author_url: "https://homosabiens.substack.com/"
 published: 2024-07-26
 created: 2026-03-07

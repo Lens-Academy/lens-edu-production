@@ -1,0 +1,36 @@
+---
+id: '2fb15c30-9f48-4e69-9229-8d3d887f0c4f'
+slug: c-acc-m2-lvl1
+title: "Level 1: What success looks like"
+tags:
+  - wip
+---
+# Submodule: 2.1 Our fundamental views on the underlying process
+slug:: m2-1-underlying-process
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - What Do We Mean by Intelligence]]
+
+# Submodule: 2.2 Why people disagree
+slug:: m2-2-why-people-disagree
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - The Three AI Pills]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - The Two Cultures of AI Safety]]
+
+# Submodule: 2.3 Our fundamental views on the main goals
+slug:: m2-3-main-goals
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - What Makes the World Safe]]
+
+# Submodule: 2.4 Instruments we have
+slug:: m2-4-instruments-we-have
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - Theory of change]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - Threat models]]
