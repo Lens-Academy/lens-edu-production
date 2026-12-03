@@ -1,0 +1,13 @@
+---
+id: '0e5ba3a8-e57f-4f34-b5a6-000cfba78c1c'
+title: "Goodhart's Curse"
+reading_minutes: 10
+tutor_minutes: 0
+tags:
+  - wip
+---
+%% Copied on 2026-11-23 from the inline lens "Goodhart's Curse" (AI Extinction Risk Foundations, module Fundamental Difficulties) so ConAc can edit it without changing that course. Same excerpt: the article from its start to the end of "Goodhart's Curse in alignment theory". %%
+
+#### Article
+source:: [[../articles/lesswrong-goodharts-curse]]
+to:: "that don't break in less extreme engineering domains.""

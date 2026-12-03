@@ -2,8 +2,8 @@
 title: "Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI"
 source_url: "https://www.lesswrong.com/posts/GfZfDHZHCuYwrHGCd/without-fundamental-advances-misalignment-and-catastrophe"
 author:
-  - "Jeremy Gillen"
-  - "Peter Barnett"
+  - "[Jeremy Gillen](https://www.lesswrong.com/users/jeremy-gillen)"
+  - "[Peter Barnett](https://peterbarnett.org/)"
 author_url:
   - "https://www.lesswrong.com/users/jeremy-gillen"
   - "https://peterbarnett.org/"

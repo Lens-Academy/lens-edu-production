@@ -1,0 +1,54 @@
+---
+id: 'e2f1aad9-181e-441f-a036-26f4682ef417'
+slug: c-acc-m3-lvl1
+title: "Level 1: Understanding the problem"
+tags:
+  - wip
+---
+# Submodule: 3.1 Foundations for intuitions: Cognitive superpowers
+slug:: m3-1-cognitive-superpowers
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Sources of advantage for digital agents over biological agents]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - To AI, we'll be like plants]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Slow motion videos as AI risk intuition pumps]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Asymmetric risks]]
+
+# Submodule: 3.2 Why alignment is hard: Fundamental difficulties
+slug:: m3-2-fundamental-difficulties
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Orthogonality thesis]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Instrumental goals]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Goodhart's Curse]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Categorizing variants of Goodhart's law]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Sharp left turn]]
+
+# Submodule: 3.3 Why alignment is hard: Challenges we face
+slug:: m3-3-challenges-we-face
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Alignment faking]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Emergent misalignment]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Goal misgeneralisation]]

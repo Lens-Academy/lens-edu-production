@@ -1,8 +1,8 @@
 ---
 title: "Sources of advantage for digital agents over biological agents"
 author:
-  - "Nick Bostrom"
-  - "AI Impacts"
+  - "[Nick Bostrom](https://en.wikipedia.org/wiki/Nick_Bostrom)"
+  - "[AI Impacts](https://aiimpacts.org/)"
 author_url:
   - "https://en.wikipedia.org/wiki/Nick_Bostrom"
   - "https://aiimpacts.org/"
