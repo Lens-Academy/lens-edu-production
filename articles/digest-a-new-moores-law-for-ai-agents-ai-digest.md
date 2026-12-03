@@ -1,7 +1,7 @@
 ---
 title: "A new Moore's Law for AI agents"
 author:
-  - "AI Digest"
+  - "[AI Digest](https://theaidigest.org/)"
 author_url:
   - "https://theaidigest.org/"
 source_url: "https://theaidigest.org/time-horizons"
