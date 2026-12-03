@@ -35,7 +35,7 @@ An online discussion is its own medium, not a worse version of an in-person one.
 
 A good online facilitator leans into the second list rather than mourning the first.
 
-Then type "Ask me" in the chat below: the Tutor will ask you one question about these moves.
+When you've worked through these, continue to the reflection below.
 
 #### Chat
 instructions::
