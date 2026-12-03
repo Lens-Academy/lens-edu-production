@@ -30,14 +30,13 @@ As you read, look for these six mechanisms in particular since they're the ones 
 
 6. **Worked examples → faded scaffolding.** Beginners need explicit examples. As they progress, the support fades and they generate more themselves. Your sessions across a course should follow this arc: more facilitator structure in Week 1, less by Week 6.
 
-When you've finished the reading, mark it complete and continue to the reflection below.
+When you've finished the reading, mark it complete. Then, in the chat below, tell the Tutor about a time you learned something really well, and which of the six mechanisms was at play.
 
 #### Chat
 instructions::
 This is a short **reflection** (≈3 min), not a quiz or an assessment. The trainee has just read Kosslyn's "Science of Learning" and the six mechanisms above (desirable difficulty, generation effect, spacing & interleaving, elaboration & connection, dual coding, worked examples → faded scaffolding).
 
-Open with this, in your own warm phrasing:
-"Recall a time you yourself learned something really well. Looking at the six mechanisms — was any of them at play? Now do the same for a time you learned something badly: was a mechanism missing?"
+They start by telling you about a time they learned something really well, and which of the six mechanisms was at play. If they open with something else, ask them that. Then ask them to do the same for a time they learned something badly: was a mechanism missing?
 
 Then:
 - Draw it out of them. If they can name the mechanism that was (or wasn't) at work, good. That's the recall-then-connect doing its job.
