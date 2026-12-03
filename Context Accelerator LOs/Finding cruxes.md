@@ -70,7 +70,7 @@ Read the CFAR chapter up to "Further Resources", skipping the Good Faith interlu
 - [[../Lenses/tyre-the-basic-double-crux-pattern|The Basic Double Crux pattern (LessWrong)]]: a CFAR instructor's step-by-step pattern for one move: check you understood a point, ask whether it is a crux for the person who made it, then whether it is a crux for the other person too (July 2020, 5 min).
 - [[../Lenses/HftS - Is That Your True Rejection|Is That Your True Rejection?]]: why the reason someone gives for rejecting an idea, including ideas about AI, is often not the one that decided it, and why to ask yourself the same question (6 min).
 - [[../Lenses/tyre-a-taxonomy-of-cruxes|A taxonomy of cruxes (LessWrong)]]: kinds of crux, including several beliefs that are each needed for a view, observable signs of a crux versus the crux itself, cruxes that only work in one direction, and things that only look like cruxes (May 2020, 9 min, more advanced).
-- [[../Lenses/cotra-the-art-of-the-epistemic-deal|The art of the epistemic deal]] (BlueDot Deep Field pre-reading)
+- [[../Lenses/cotra-the-art-of-the-epistemic-deal|The art of the epistemic deal]] %% BlueDot Deep Field pre-reading %%
 
 ## Tests
 #### Question: Choice

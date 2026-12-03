@@ -1,6 +1,6 @@
 ---
 title: "What is recursive self-improvement?"
-author: AISafety.info
+author: "[AISafety.info](https://aisafety.info/)"
 author_url: "https://aisafety.info/"
 source_url: "https://aisafety.info/questions/8AV9/What-is-recursive-self-improvement"
 published: 2026-11-23

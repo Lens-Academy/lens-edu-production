@@ -12,9 +12,9 @@ content::
 
 Welcome to the Context Accelerator. We are very excited to have you here!
 
-My name is Elias, and I am leading the creation of the Context Accelerator at Lens. In this text I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
+My name is Elias, and I am leading the creation of the Context Accelerator at Lens. In this introduction I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
 
-If you prefer watching to reading, I also recorded a video version of it: 
+If you prefer watching to reading, I also recorded a video version: 
 
 [Embedded video]
 
@@ -68,13 +68,23 @@ Whenever you mark a learning outcome as done, it will move into your active reca
 
 ![The Active recall button at the top of the course sidebar](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-active-recall-button.png)
 
-We recommend starting every learning session by going through the questions that popped up in your active recall. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
+We recommend starting every learning session by going through the questions that pop up in your active recall. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
 
 \### Context exam
 
-One of the requirements to graduate from this course and get your certificate is to pass our context exam. This exam will consist of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
+To graduate from this course and get your certificate, you will have to pass our context exam. This exam will consist of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
 
 Some of you might not be able to finish all of levels 2 and 3 every week because of time constraints. While we hope you will find the time, we understand, and you can spend the weeks after the course to catch up until you feel confident that you know all of them and can pass the exam.
+
+\### Time allocation
+
+The 10 to 40 hours per week break down in the following ways:
+- 3h Level 1 reading
+- 2h core level 1 exercise
+- 3h extra level 1 exercise (optional but highly recommended)
+- 2h group meeting
+- 1-20h level 2 (depends on how much context you bring into this course)
+- 1-20h level 3 (same as level 2)
 
 \### The topics
 
