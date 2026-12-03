@@ -21,7 +21,7 @@ You don't need to open /navigate each week: the links come to you in Slack and i
 
 \## The session doc
 
-*Session docs for the Context Accelerator are coming shortly. We'll let you know when they're ready.*
+*Session docs for the Context Accelerator are coming shortly. We'll let you know when they're ready. Until then, you don't need to report a missing doc.*
 - Lens makes one shared Google Doc for each session, so you don't create it.
 - Open it from the prep message or from **Session doc** on your session card.
 - Read the facilitator notes (the Navigator Run-Sheet tab) the day before, and plan about 30 minutes for them.

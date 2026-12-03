@@ -26,4 +26,5 @@ If you haven't yet, join the [Lens Slack](https://lensacademy.org/slack) with th
 \## What we ask of you
 
 - **Attend every session.** Your group keeps the same facilitator for all six weeks. If you can't make one, ask for cover early (see 1.2).
-- **Do the course too.** Do each week's Level 1 before your group meets. It's the same minimum your participants do, and it lets you run the discussion from the inside.
+- **Do the course too.** Do Level 1 before each meeting. It's the same minimum your participants do, and it lets you run the discussion from the inside.
+- **Finish this training by the end of Wed 9 Dec.** We track it and follow up.
