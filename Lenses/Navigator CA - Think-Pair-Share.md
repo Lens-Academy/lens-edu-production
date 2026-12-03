@@ -19,14 +19,14 @@ If you only memorise one structural pattern from this whole course, make it this
 Think-Pair-Share is a three-step structure:
 
 1. **Think (1-3 min):** pose a question. Everyone thinks silently or writes a quick note. No talking yet.
-2. **Pair (3-5 min):** people break into pairs (or triads) and discuss their answer with one other person.
+2. **Pair (3-5 min):** people break into pairs or small groups and discuss their answers.
 3. **Share (5-10 min):** pairs report back to the whole group.
 
 It looks almost too simple. Here's why it works:
 
 - The **think** phase makes use of the generation effect: people generate their own answer before being influenced by others.
 - The **pair** phase gives every single participant speaking time, not just the two extroverts.
-- The **share** phase produces higher-quality contributions, because people have already rehearsed their thinking with one other human.
+- The **share** phase produces higher-quality contributions, because people have already rehearsed their thinking with a partner or a small group.
 
 \## Quick read (3 min)
 
