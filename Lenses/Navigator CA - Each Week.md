@@ -1,8 +1,8 @@
 ---
 id: '01db9e36-dc19-4375-a965-ee85cfaae5a5'
 title: "1.2 Each week"
-tldr: "Each week you open /navigate, read the session doc, and answer the Tutor's reminders. If you cannot attend, you request cover with the Request cover button, as long as the session is more than 2 hours away."
-summary_for_tutor: "Using Lens 1.2. The weekly rhythm on /navigate: the Next session card, the shared session doc and Navigator Run-Sheet, the Tutor's reminder DMs, and how to request cover."
+tldr: "The links come to you: the Tutor's prep message, reminders with the Zoom link and your calendar invite. This lens covers what arrives when, the session doc, and how to request cover."
+summary_for_tutor: "Using Lens 1.2. What a facilitator is sent each week (prep message 3 days before with the session doc link, day-before reminder with the Zoom link and attendance forecast, 1-hour reminder with Zoom and doc links also in the group channel, a 15-minute note if anyone can't come), the session doc (coming shortly for the Context Accelerator; facilitator notes in the Navigator Run-Sheet tab), and requesting cover on /navigate (#nav-team inside 2 hours)."
 authors:
   - Turner+Claude
 tags:
@@ -11,14 +11,25 @@ tags:
 ---
 #### Text
 content::
-Open [/navigate](https://lensacademy.org/navigate). The Next session card shows the group, the time in your own timezone, and three buttons: Join session, Session doc and Group panel. The Group panel button opens your group's tools, including attendance.
+\## What Lens sends you
 
-\## Session doc
+You don't need to open /navigate each week: the links come to you in Slack and in your calendar invite.
+- **3 days before:** a prep message from the Tutor with the session doc link and the highlights of the facilitator notes.
+- **About a day before:** a reminder with the Zoom link, and a forecast of how many participants to expect.
+- **1 hour before:** a reminder with the Zoom link and the session doc link, also posted in your group's channel.
+- **15 minutes before:** a note if anyone can't come or has left you a message.
 
-The platform makes one shared Google Doc for each session of your group. You do not create it. Open it from the Session doc button on your session card. Read the Navigator Run-Sheet tab one day before, and plan about 30 minutes for it. If the doc is not linked three days before the session, tell the team. If you see empty slots like {{Question title}}, tell the team too.
+\## The session doc
 
-Reminders come from the Tutor as Slack DMs, from the prep message three days before to an RSVP digest 15 minutes before. The Tutor is one conversation, so you can reply to it on the Lens website too. It knows what it sent you. The last lesson of this module, Your Tutor as a facilitator, lists them all.
+*Session docs for the Context Accelerator are coming shortly. We'll let you know when they're ready.*
+- Lens makes one shared Google Doc for each session, so you don't create it.
+- Open it from the prep message or from **Session doc** on your session card.
+- Read the facilitator notes (the Navigator Run-Sheet tab) the day before, and plan about 30 minutes for them.
+- If the doc is missing three days before, or has empty slots like {{Question title}}, tell the team in #nav-team.
 
-**Need cover?** is the subheading of the Cover card on [/navigate](https://lensacademy.org/navigate). The card lists your upcoming sessions, and each has a Request cover button. Click it, then "Yes, request cover". Lens then asks other facilitators to cover, and the first to say yes takes the session. Your card then says "Cover arranged for this session." From two days before the session, the request asks you to suggest at least two people from your own group. If nobody has said yes 2 hours before, you run the session yourself.
+\## If you can't make a session
 
-Use the button when the session is more than 2 hours away. Inside 2 hours the platform refuses. Post in #nav-cover-requests instead. If you cannot open it, email team@lensacademy.org. If the button is not on your card, the card tells you where to post.
+- On [/navigate](https://lensacademy.org/navigate), find the session on the Cover card and click **Request cover**.
+- Lens asks other facilitators, and the first to say yes takes it. Your card then says "Cover arranged for this session".
+- The button works until 2 hours before the session. After that, post in #nav-team.
+- If nobody has said yes in time, you run the session yourself.
