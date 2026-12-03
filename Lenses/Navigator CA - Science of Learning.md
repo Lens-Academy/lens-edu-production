@@ -30,7 +30,7 @@ As you read, look for these six mechanisms in particular since they're the ones 
 
 6. **Worked examples → faded scaffolding.** Beginners need explicit examples. As they progress, the support fades and they generate more themselves. Your sessions across a course should follow this arc: more facilitator structure in Week 1, less by Week 6.
 
-When you've finished the reading, mark it complete and continue to the reflection below.
+When you've finished the reading, mark it complete. Then type "Ask me" in the chat below: the Tutor will ask you one question about how you learn.
 
 #### Chat
 instructions::
