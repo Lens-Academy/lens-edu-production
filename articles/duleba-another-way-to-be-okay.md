@@ -1,7 +1,7 @@
 ---
 title: "Another Way to Be Okay"
 author:
-  - "Gretta Duleba"
+  - "[Gretta Duleba](http://grettaduleba.com/)"
 author_url:
   - "http://grettaduleba.com/"
 source_url: "https://www.lesswrong.com/posts/SKweL8jwknqjACozj/another-way-to-be-okay"
