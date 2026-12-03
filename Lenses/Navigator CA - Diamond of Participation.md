@@ -20,4 +20,4 @@ But individual discussion components within a session usually do. The shape, whe
 
 This is sometimes called the **Diamond of Participation**. The name isn't important. The recognition is, because when participants try to skip ahead within a discussion (*"OK so the takeaway is…"*) or stall in one phase, your job is to bring them back to where the template is.
 
-The meeting doc is already built in this shape. Knowing the shape helps you see where the group is, and bring it back when it skips ahead.
+You don't need to design this. The template does. You just need to recognise it.
