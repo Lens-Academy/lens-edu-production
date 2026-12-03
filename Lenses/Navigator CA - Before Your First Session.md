@@ -2,7 +2,7 @@
 id: '3181d107-ea93-4456-a9dd-c11b79abdfd5'
 title: "1.1 Before your first session"
 tldr: "Your home on Lens is the Navigating page at /navigate. This lens covers its setup checklist, your group's Slack channel, and what we ask of you: attend every session and do the course too."
-summary_for_tutor: "Using Lens 1.1. The Navigating page at /navigate and its Finish setting up checklist (incl. Show login for the shared navigator Zoom account), joining the Lens Slack and #nav-team, the group's private Slack channel and the Tutor's welcome post, and what is asked: attend every session of the six weeks and do each week's Level 1 before the group meets."
+summary_for_tutor: "Using Lens 1.1. The Navigating page at /navigate and its Finish setting up checklist (incl. Show login for the shared navigator Zoom account), joining the Lens Slack and #nav-team, the group's private Slack channel and the Tutor's welcome post, and what is asked: attend every session of the six weeks, do each week's Level 1 before the group meets, join one facilitator welcome call and one all-hands kickoff before the beta starts (invites come by email), and finish this training by the end of Wed 9 Dec."
 authors:
   - Turner+Claude
 tags:
@@ -27,4 +27,5 @@ If you haven't yet, join the [Lens Slack](https://lensacademy.org/slack) with th
 
 - **Attend every session.** Your group keeps the same facilitator for all six weeks. If you can't make one, ask for cover early (see 1.2).
 - **Do the course too.** Do Level 1 before each meeting. It's the same minimum your participants do, and it lets you run the discussion from the inside.
+- **Join a welcome call and a kickoff.** Before the beta starts, you'll get invites to a facilitator welcome call and an all-hands kickoff.
 - **Finish this training by the end of Wed 9 Dec.** We track it and follow up.
