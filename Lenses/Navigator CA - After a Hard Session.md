@@ -50,7 +50,7 @@ Write to the team in #nav-team if:
 - you're still shaken the next day.
 - you're not sure you can run the next session.
 
-Asking for help is part of the role. If you need someone to take your next session, use "Need cover?".
+Asking for help is part of the role. If you need someone to take your next session, use Request cover on your Facilitator Hub.
 
 \## Reflection (2 min, on your own)
 
