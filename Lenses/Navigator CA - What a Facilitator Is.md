@@ -31,3 +31,5 @@ What you **are** responsible for:
 - Weak claims getting examined, even when they are popular.
 - Every voice getting enough room in the session, with no single voice taking too much space.
 - The session having a clear shape: a beginning, a middle, and an end.
+
+You and your group are on the same side. Do your part well, and trust them with theirs.
