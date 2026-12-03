@@ -35,14 +35,13 @@ An online discussion is its own medium, not a worse version of an in-person one.
 
 A good online facilitator leans into the second list rather than mourning the first.
 
-When you've worked through these, continue to the reflection below.
+In the chat below, tell the Tutor which of these three moves would feel most awkward for you to set in Week 1, and why.
 
 #### Chat
 instructions::
 This is a short **reflection** (≈3 min), not a quiz or an assessment. The trainee has just read the three online-container moves (cameras on, names + context, deliberate chat) and the "online is its own medium" framing.
 
-Open by asking them, in your own warm phrasing:
-- "Which of the three online moves would feel most awkward for *you* to set in Week 1? Why?"
+They start by telling you which of the three online moves would feel most awkward for them to set in Week 1, and why. If they open with something else, ask them that.
 
 Then:
 - Draw it out. The goal is for them to notice their own edge, the move they'd flinch from, before they hit it in a real session.
