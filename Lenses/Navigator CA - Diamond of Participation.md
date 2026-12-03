@@ -10,7 +10,7 @@ tags:
 ---
 #### Text
 content::
-Lens sessions run 1.5–2 hours and are made up of several shorter components (discussions, activities, breakouts, reflections), not one continuous arc. The session as a whole doesn't follow a single shape.
+Lens sessions run 2 hours and are made up of several shorter components (discussions, activities, breakouts, reflections), not one continuous arc. The session as a whole doesn't follow a single shape.
 
 But individual discussion components within a session usually do. The shape, when you see it, has three phases:
 

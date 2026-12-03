@@ -13,24 +13,24 @@ tags:
 #### Text
 content::
 \## Why this matters
-In Weeks 4 and 5 your group explores who works on AI safety, what they do and why. Participants will ask things like "What does this organisation actually do?" or "Is interpretability or governance the better bet?". You don't need to know every organisation, and you shouldn't settle the second question for them (7.2). You need enough of a map to keep the conversation grounded, and to know where to look.
+In Weeks 4 and 5 your group explores who works on AI safety, what they do and why. Participants will ask things like "What does this organisation actually do?" or "Is interpretability or governance the better bet?". You don't need to know every organisation, and you shouldn't settle the second question for them (7.2). You need enough of a map to keep the conversation grounded, and to know where to look for reliable specifics about an organisation.
 
 \## Two words the course uses
 - **Threat model:** a specific story of how AI could cause harm. A good one shows where you could step in to stop it.
-- **Theory of change:** how a piece of work is supposed to lead to the result it wants, and which assumptions that chain depends on.
+- **Theory of change:** how a piece of work is supposed to lead to the result you want, and which assumptions that chain depends on.
 
-Participants meet both in Week 2. Most questions about an organisation come down to these two: what is it worried about, and how is its work supposed to help?
+Participants meet both concepts in Week 2. Most questions about an organisation come down to these two: what is the organisation worried about, and how is its work supposed to help?
 
 \## Two kinds of work
-One simple way to sort the field:
-- **Delay bad AI:** change when, whether and under what conditions dangerous systems are built or released. For example: international agreements, ways to check that they're kept, and tests of whether a system is too dangerous to deploy.
-- **Make AI good:** find ways to build and use AI without the outcomes we're worried about. For example: how models acquire their goals, how to supervise systems that outperform us, and how to stop a misaligned system from causing harm.
+One simple way to divide the field:
+- **Delay bad AI:** change when, whether and under what conditions dangerous systems are built or released. For example: international agreements, ways to check that such agreements are kept, and tests of whether a system is too dangerous to deploy.
+- **Make AI good:** find ways to build and use AI without the outcomes we're worried about. For example: how to make models acquire the intended goals, how to supervise systems that outperform us, and how to stop a misaligned system from causing harm.
 
-Some work does both, and there are other ways to draw the line. Either way, the question to keep asking is: *how does this actually help us get to the future we want?* The answer isn't always obvious. A safety technique can also make systems more capable, and an agreement can be hard to enforce even when everyone wants it.
+Some work does both, and there are other ways to draw the line. In each case, the question to keep asking is: *how does this actually help us get to the future we want?* The answer isn't always obvious. A safety technique can also make systems more capable, and an agreement can be hard to enforce even when everyone wants it.
 
 \## One problem, four answers
 Researchers who agree on a threat can still disagree on what to do about it. Take **scheming**: an AI system hiding that it's misaligned so that no one steps in.
-- **Alignment techniques:** train systems so that scheming doesn't develop.
+- **Alignment:** train systems so that scheming doesn't develop.
 - **Interpretability:** look inside the model for the computations behind scheming.
 - **Evaluations:** bring scheming out under controlled conditions, and find out which systems are capable of it.
 - **AI control:** use a possibly scheming system in a way that stops it causing serious harm, even if it tries.
@@ -50,9 +50,9 @@ When a participant asks about an organisation you don't know, you can work it ou
 1. **What is it worried about, and how is its work meant to help?** Look at its strategy or research agenda page, or its entry in the atlas.
 2. **What does it actually produce?** Look at recent papers, posts and projects. For what it's doing now, look at its current job ads.
 3. **Who funds it, and for what?** Many AI safety grants are published, for example on [AISafety.fund](https://aisafety.fund/grants), and they often say more than the organisation's own website.
-4. **Does its work get used?** Look at who cites it, builds on it or argues with it.
+4. **Does its work get used?** Search for who cites it, builds on it or argues with it, with a web search or an AI assistant that shows its sources.
 
-If you ask an AI assistant, check its sources. It will answer every question confidently, even when the public evidence is thin. Leave a blank where you couldn't find out, and say so. And stay neutral (7.2): you're helping the group understand an organisation, not rating it.
+If you ask an AI assistant, check its sources. It will answer every question confidently, even when the public evidence is thin. Leave a blank where you couldn't verify the AI's claims, and say so. And stay neutral (7.2): you're helping the group understand an organisation, not rating it.
 
 \## More to come
 The Context Accelerator covers all this in more depth in Week 4 (*Research agendas and their theories of change*) and Week 5 (*AI Safety ecosystem*). We'll add more here as those weeks are finished.

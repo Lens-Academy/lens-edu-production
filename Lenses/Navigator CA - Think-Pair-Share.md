@@ -36,5 +36,5 @@ It looks almost too simple. Here's why it works:
 
 Two reasons:
 
-1. **You won't flatten the structure.** A common rookie move is to compress think-time (*"let's just discuss"*) because silence feels awkward. If you understand the generation effect is doing real cognitive work in those 90 seconds, you'll protect them.
+1. **You won't flatten the structure.** A common rookie move is to compress think-time (*"let's just discuss"*) because silence feels awkward. If you understand the generation effect is doing real cognitive work in that thinking time, you'll protect them.
 2. **You can deviate intelligently.** When a session goes off-plan (a discussion runs long, an activity falls flat), knowing the underlying structure tells you what's safe to drop and what isn't. Cutting a check-in is usually fine. Cutting think-time before a big question is almost never fine.
