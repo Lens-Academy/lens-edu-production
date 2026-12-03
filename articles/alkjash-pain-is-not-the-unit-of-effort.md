@@ -1,7 +1,7 @@
 ---
 title: "Pain is not the unit of Effort"
 author:
-  - "[alkjash](https://www.lesswrong.com/users/alkjash)"
+  - "alkjash"
 author_url:
   - "https://www.lesswrong.com/users/alkjash"
 source_url: "https://www.lesswrong.com/posts/bx3gkHJehRCYZAF3r/pain-is-not-the-unit-of-effort"
