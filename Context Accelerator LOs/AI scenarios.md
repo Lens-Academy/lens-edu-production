@@ -6,6 +6,8 @@ courses:
 ---
 Know the detailed stories people have written about how advanced AI could unfold, and what such stories are and aren't good for. In particular, know the storyline of AI 2027, the most influential of these stories, and how it compares with a few other scenarios. Also know the main criticisms of AI 2027, and how its predictions have held up so far.
 
+AI 2027 and stories like it shape how many people picture AI risk, and they come up in conversation all the time. If you know what they say, and what a story can and can't tell you, you can use them well, without taking their dates on trust or dismissing them.
+
 **What you'll be able to do:**
 - Given one of the **scenarios**, or a remark that alludes to one, say in a sentence or two what that scenario depicts, and whether its authors meant it as a forecast or a recommendation.
 - When asked, tell the main **turning points of AI 2027** in order, including how the story splits into its two endings.
@@ -49,6 +51,8 @@ Know the detailed stories people have written about how advanced AI could unfold
 
 %% Not covered here: the slow-loss-of-control argument itself (Gradual disempowerment); current forecasts of when AGI arrives ([[Timeline forecasts]]); the common ground between AI 2027 and its slow-adoption critics ([[AI as normal technology]]). %%
 
+%% Why this node, and why these parts: We're including this node because AI 2027 is the single most widely read picture of how AI risk could play out, among the public, journalists and policymakers, and people in the field refer to it constantly. Its storyline and turning points are included so learners can follow those conversations, and the other scenarios so they see that stories differ in kind (a forecast, a recommendation, a slow failure). The uses and limits are the real lesson: scenarios help find decision points and assumptions, but vivid detail invites taking them as predictions. We include criticisms from both directions, too fast and too hopeful, so the node stays neutral, and the track record because "AI 2027 has already been proven wrong (or right)" is a common claim. We left out the mechanics of takeoff and automated research, the forecast numbers, and the normal-technology debate, which have their own nodes. %%
+
 ## Self-check
 How well do you know AI 2027, and what stories like it are and aren't good for?
 - Well. I could tell its turning points, its main criticisms, and how its predictions have held up. → mastered
@@ -62,28 +66,33 @@ How well do you know AI 2027, and what stories like it are and aren't good for?
 - [[Automated AI research]]
 - [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because AI 2027 is the single most widely read picture of how AI risk could play out, among the public, journalists and policymakers, and people in the field refer to it constantly. Its storyline and turning points are included so learners can follow those conversations, and the other scenarios so they see that stories differ in kind (a forecast, a recommendation, a slow failure). The uses and limits are the real lesson: scenarios help find decision points and assumptions, but vivid detail invites taking them as predictions. We include criticisms from both directions, too fast and too hopeful, so the node stays neutral, and the track record because "AI 2027 has already been proven wrong (or right)" is a common claim. We left out the mechanics of takeoff and automated research, the forecast numbers, and the normal-technology debate, which have their own nodes. %%
-
-AI 2027 and stories like it shape how many people picture AI risk, and they come up in conversation all the time. If you know what they say, and what a story can and can't tell you, you can use them well, without taking their dates on trust or dismissing them.
-
 ## Lenses
-Read Burdensome Details for why a detailed story can be convincing without being likely. Unless you can already tell AI 2027's story through both endings, watch the video up to the narrator's takeaways. If AI 2027's critics are new to you, add the named sections of Zvi's roundup. The rest is optional; skim the other scenarios' openings if they're unfamiliar.
+People have written detailed stories of how advanced AI could unfold. A detailed story can be convincing without being likely. Start with the next lens: Eliezer Yudkowsky's short essay on why every added detail makes a story feel more plausible but less probable, with futurists' scenarios as a main example.
 
-- [[../Lenses/aiincontext-were-not-ready-for-superintelligence|We're Not Ready for Superintelligence]]: AI In Context's walk through AI 2027: AI automating AI research, China stealing the model weights, the committee's race-or-slow-down vote, both endings (including the power concentrated in a handful of people in the "good" one), and a few critics' objections (July 2025, 34 min).
-- [[../Lenses/yudkowsky-burdensome-details|Burdensome Details (LessWrong)]]: Eliezer Yudkowsky's short essay on why every added detail makes a story feel more plausible but less probable, with futurists' scenarios as a main example (September 2007, 5 min).
-- [[../Lenses/zvi-ai-2027-responses|AI 2027: Responses (LessWrong)]]: Zvi Mowshowitz's roundup of reactions to AI 2027; read the sections from "Having a Concrete Scenario is Helpful" through "Phillip Tetlock Calibrates His Skepticism", plus "Timothy Lee Remains Skeptical", for what scenarios are good for, the worry that the race story could become self-fulfilling, the bottleneck objection, and the authors' replies (April 2025, 20 min).
-- [[../Lenses/lifland-q2-5-2026-timelines-update-uplift-and-revenue|AI Futures Project: Q2.5 2026 Update]]: the AI 2027 authors grade their own scenario: reality running at roughly 70–90% of its pace, the "Coding Automation" section on point and "China Wakes Up" a miss; read the section "Update to the grading of AI 2027's predictions" (August 2026, 10 min).
-- [[../Lenses/AIF - What Failure Looks Like|What Failure Looks Like]]: Paul Christiano's two quieter failure stories, a slow drift as the world optimises for what it can measure and influence-seeking systems that behave well until they can take control, with gradual change and many AIs across the economy rather than one lab's takeover (2019, 15 min).
-- [[../Lenses/U2 - AI 2040 First Three Years|AI 2040: First Three Years]]: the opening of the AI Futures Project's AI 2040: Plan A, an optimistic scenario its authors put forward as a plan to aim for rather than a forecast, running to the 2028 election (2026, 15 min).
-- [[../Lenses/kokotajlo-what-2026-looks-like|What 2026 Looks Like (Alignment Forum)]]: Daniel Kokotajlo's year-by-year story written in 2021, now the usual example of a detailed scenario whose predictions largely held up; the opening also explains why he writes scenarios forwards, year by year (August 2021, 25 min).
-- [[../Lenses/harms-thoughts-on-ai-2027|Thoughts on AI 2027 (MIRI)]]: Max Harms of MIRI, broadly sympathetic, argues the scenario is too smooth and fast and that its slowdown ending is "an exercise in hope", too optimistic about alignment and coordination; a critique from the more pessimistic side (April 2025, 30 min).
-- [[../Lenses/titotal-a-deep-critique-of-ai-2027s-bad-timeline-models|A Deep Critique of AI 2027's Bad Timeline Models (LessWrong)]]: the physicist titotal's critique of the timelines model behind AI 2027, arguing that its dates rest on weakly supported choices such as a faster-than-exponential trend curve; one side of a live debate, and the authors have replied; technical in places, so the introduction and conclusion are enough (June 2025, 60 min in full).
-- [[../Lenses/ai-2027 article lens|AI 2027]]: the scenario itself, month by month from mid-2025 to the October 2027 branch point; the two endings are in [[../Lenses/ai-2027-the-two-endings|AI 2027: the two endings]] (April 2025, about 1 hr).
-- [[../Lenses/karnofsky-how-we-could-stumble-into-ai-catastrophe|How we could stumble into AI catastrophe]] %% Noah's CG list 🟡 %%
-- [[../Lenses/The AI Book That's Freaking Out National Security Advisors|Video narrative of If Anyone Builds It, Everyone Dies]] %% Noah's CG list 🟢 %%
-- [[../Lenses/steinhardt-gpt-2030-and-catastrophic-drives-four-vignettes|Catastrophic Drives: Four Vignettes]] %% Noah's CG list 🟢 %%
-- [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common ground between AI 2027 and AI as normal technology]] %% Noah's CG list 🔴 %%
+- [[../Lenses/yudkowsky-burdensome-details|Burdensome Details (LessWrong)]]
+
+The most influential of these stories is AI 2027. In the next lens, AI In Context walks through it: AI automating AI research, China stealing the model weights, the committee's vote to race or slow down, and both endings. Unless you can already tell AI 2027's story through both endings, watch it up to the narrator's takeaways.
+
+- Optional: [[../Lenses/aiincontext-were-not-ready-for-superintelligence|We're Not Ready for Superintelligence]]
+
+AI 2027 has its critics. In the next lens, Zvi Mowshowitz rounds up the reactions: what scenarios are good for, the worry that the race story could become self-fulfilling, the bottleneck objection, and the authors' replies. Read it if AI 2027's critics are new to you: the sections from "Having a Concrete Scenario is Helpful" through "Phillip Tetlock Calibrates His Skepticism", plus "Timothy Lee Remains Skeptical".
+
+- Optional: [[../Lenses/zvi-ai-2027-responses|AI 2027: Responses (LessWrong)]]
+
+So a scenario can make an argument concrete, but its dates are not firm predictions, and one story can't show the spread of outcomes. Skim the openings of the other scenarios below if they're new to you.
+
+- Going further: [[../Lenses/lifland-q2-5-2026-timelines-update-uplift-and-revenue|AI Futures Project: Q2.5 2026 Update]]: the AI 2027 authors grade their own scenario, with reality running at roughly 70–90% of its pace. Read the section "Update to the grading of AI 2027's predictions".
+- Going further: [[../Lenses/AIF - What Failure Looks Like|What Failure Looks Like]]: Paul Christiano's two quieter failure stories, with gradual change and many AIs across the economy rather than one lab's takeover.
+- Going further: [[../Lenses/U2 - AI 2040 First Three Years|AI 2040: First Three Years]]: the opening of the AI Futures Project's AI 2040: Plan A, an optimistic scenario its authors put forward as a plan to aim for rather than a forecast.
+- Going further: [[../Lenses/kokotajlo-what-2026-looks-like|What 2026 Looks Like (Alignment Forum)]]: Daniel Kokotajlo's year-by-year story written in 2021, now the usual example of a detailed scenario whose predictions largely held up.
+- Going further: [[../Lenses/harms-thoughts-on-ai-2027|Thoughts on AI 2027 (MIRI)]]: Max Harms of MIRI argues the scenario is too smooth and fast, and that its slowdown ending is too optimistic about alignment and coordination.
+- Going further: [[../Lenses/titotal-a-deep-critique-of-ai-2027s-bad-timeline-models|A Deep Critique of AI 2027's Bad Timeline Models (LessWrong)]]: the physicist titotal argues that AI 2027's dates rest on weakly supported choices, such as a faster-than-exponential trend curve. Technical in places, so the introduction and conclusion are enough.
+- Going further: [[../Lenses/ai-2027 article lens|AI 2027]]: the scenario itself, month by month from mid-2025 to the October 2027 branch point.
+- Going further: [[../Lenses/ai-2027-the-two-endings|AI 2027: the two endings]]: what happens in AI 2027 after its October 2027 branch point.
+- Going further: [[../Lenses/karnofsky-how-we-could-stumble-into-ai-catastrophe|How we could stumble into AI catastrophe]] %% Noah's CG list 🟡 %%
+- Going further: [[../Lenses/The AI Book That's Freaking Out National Security Advisors|Video narrative of If Anyone Builds It, Everyone Dies]] %% Noah's CG list 🟢 %%
+- Going further: [[../Lenses/steinhardt-gpt-2030-and-catastrophic-drives-four-vignettes|Catastrophic Drives: Four Vignettes]] %% Noah's CG list 🟢 %%
+- Going further: [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common ground between AI 2027 and AI as normal technology]] %% Noah's CG list 🔴 %%
 
 ## Tests
 #### Question: Open

@@ -4,7 +4,9 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why well-informed people reach very different conclusions about how risky AI is and what to do about it. Be aware of the few questions on which their estimates mostly diverge: timelines, alignment difficulty, takeoff speed, and whether coordination can work. Be aware, too, of the schools of thought that form around different answers to these questions. They range from views on how the AI transition will go (catastrophist and uniformitarian) to the main strategic camps.
+Understand what clusters of views exist among those who have thought seriously about AI safety. Well-informed people disagree about AI timelines, takeoff speed, the difficulty of alignment, and the feasibility of coordination. Observers have identified different schools of thought in the field, like "uniformitarians" and "catastrophists", or different strategic camps.
+
+If you're aware of the main divisions and traditions, what they disagree on, and why, you'll be more able to make sense of debates, and have better insight into the worldviews underlying different strategies and proposals.  
 
 **What you'll be able to do:**
 - Given one of the **cruxes**, say in a sentence what question it asks, and which answer tends to raise someone's estimate of AI risk and which tends to lower it.
@@ -32,6 +34,8 @@ Understand why well-informed people reach very different conclusions about how r
 
 %% Not covered here: the arguments on each crux (Alignment difficulty debate, [[Takeoff speed debate]], [[Arguments for short timelines]]); how to find cruxes ([[Finding cruxes]]); the views that progress should be sped up (Accelerationism). %%
 
+%% Why this node, and why these parts: We're including this node because informed people's estimates of AI risk differ by orders of magnitude, and their strategies differ just as much, which confuses newcomers and makes debates hard to follow. The four cruxes are the ones the scope note names and the ones most often given as the source of the spread; learners only need to know what each asks and which way each answer pushes, since the arguments live in the debate nodes. The schools of thought are included because people talk in terms of camps, and knowing them lets learners place a claim or proposal and see what it assumes; we kept to two pairs (how the transition goes, and the main strategic split in the safety community) rather than a taxonomy of every faction. The confusions are the ones that come from treating the field as one view or collapsing separate cruxes into one. We left out the actual probability estimates (Probability of AI catastrophe), the method of finding cruxes (Finding cruxes) and accelerationism, which is outside the safety community's own camps. %%
+
 ## Self-check
 When two well-informed people disagree about AI risk, how easily can you find what the disagreement turns on?
 - Easily. I can usually name the crux (timelines, alignment difficulty, takeoff speed or coordination) and the schools that answer it differently. → mastered
@@ -46,19 +50,23 @@ When two well-informed people disagree about AI risk, how easily can you find wh
 - [[Finding cruxes]]
 - [[../_deprecated/Context Accelerator LOs/Alignment difficulty debate]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because informed people's estimates of AI risk differ by orders of magnitude, and their strategies differ just as much, which confuses newcomers and makes debates hard to follow. The four cruxes are the ones the scope note names and the ones most often given as the source of the spread; learners only need to know what each asks and which way each answer pushes, since the arguments live in the debate nodes. The schools of thought are included because people talk in terms of camps, and knowing them lets learners place a claim or proposal and see what it assumes; we kept to two pairs (how the transition goes, and the main strategic split in the safety community) rather than a taxonomy of every faction. The confusions are the ones that come from treating the field as one view or collapsing separate cruxes into one. We left out the actual probability estimates (Probability of AI catastrophe), the method of finding cruxes (Finding cruxes) and accelerationism, which is outside the safety community's own camps. %%
-
-Thoughtful people disagree sharply about how risky AI is and what to do about it. If you know the few questions behind that disagreement, and the camps that form around them, it's easier to follow the debate, see what a proposal takes for granted, and work out where you stand.
-
 ## Lenses
-Read the Hoogland talk from "It's two centuries later", where it turns from geology to AI, up to where he moves on to concrete research agendas. Then read Plan 1 and Plan 2 up to where it turns to funding. If you're unsure which answers to the cruxes raise someone's estimate of risk, add the last main section of the Scott Alexander post. The rest are optional.
+People who work on AI safety disagree sharply about how risky AI is and what to do about it. Start with the next lens: a talk by Jesse Hoogland of Timaeus, who borrows a split from geology, catastrophist versus uniformitarian, to map the field. He names the core crux, how discontinuous AI progress is, and shows how each side sees risk. Read or watch from "It's two centuries later", where it turns from geology to AI, up to where he moves on to concrete research agendas.
 
-- [[../Lenses/C-Acc L1 M2 - The Two Cultures of AI Safety|The Two Cultures of AI Safety]]: Jesse Hoogland (Timaeus) borrows geology's catastrophist vs. uniformitarian split to map AI safety: the core crux (how discontinuous AI progress is) and the cruxes tied to it, how each side sees risk, the "pause" and "automate safety" strategies, and what each camp is missing. Read or watch from "It's two centuries later", where it turns from geology to AI, up to where he moves on to concrete research agendas (2026, about 14 min).
-- [[../Lenses/keeperhood-plan-1-and-plan-2|Plan 1 and Plan 2 (LessWrong)]]: replies to Max Tegmark's "Which side of the AI safety community are you in?" (quoted at the top) with a two-plan framing: stop the race through international coordination, or make the transition go well even in a race; which beliefs about alignment difficulty push people toward each, and why the plans aren't opposed. Written by a self-described alignment pessimist (October 2025, 7 min).
-- [[../Lenses/alexander-why-i-am-not-as-much-of-a-doomer-as-some-people|Why I Am Not (As Much Of) A Doomer (As Some People) (Astral Codex Ten)]]: Scott Alexander sets out the case for optimism and the case for pessimism, then names the assumptions that separate them, including takeoff speed, whether alignment solutions can be checked, and whether catching misaligned AI would trigger a serious response; he puts the risk at about 33% (March 2023, 20 min).
-- [[../Lenses/forecasting-research-institute-roots-of-disagreement-on-ai-risk|Roots of Disagreement on AI Risk (Forecasting Research Institute)]]: concerned experts and skeptical superforecasters argued for weeks and still ended at about 20% versus 0.12%; both understood each other's arguments, and the gap came mostly from when AI surpasses humans, whether it develops dangerous goals and how well society responds. Read the executive summary (March 2024, 10 min).
-- [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano, the leading gradualist, lists point by point where he and Yudkowsky agree and differ: takeoff speed, learning from weaker systems before the first critical try, and how hard alignment is. More advanced; skim the list of disagreements (June 2022, 25 min).
+- [[../Lenses/C-Acc L1 M2 - The Two Cultures of AI Safety|The Two Cultures of AI Safety]]
+
+That talk split the field by how people expect the transition to go. The next lens splits it by plan: stop the race through international coordination, or make the transition go well even in a race. It replies to Max Tegmark's question "Which side of the AI safety community are you in?", and shows which beliefs about how hard alignment is push people toward each plan. Read it up to where it turns to funding.
+
+- [[../Lenses/keeperhood-plan-1-and-plan-2|Plan 1 and Plan 2 (LessWrong)]]
+
+In the next lens, Scott Alexander sets out the case for optimism and the case for pessimism. Then he names the assumptions that separate them, such as takeoff speed and whether alignment solutions can be checked. If you're unsure which answers to the cruxes raise someone's estimate of risk, read its last main section.
+
+- Optional: [[../Lenses/alexander-why-i-am-not-as-much-of-a-doomer-as-some-people|Why I Am Not (As Much Of) A Doomer (As Some People) (Astral Codex Ten)]]
+
+So the schools of thought split on a few cruxes, and on the plans that follow from their answers.
+
+- Going further: [[../Lenses/forecasting-research-institute-roots-of-disagreement-on-ai-risk|Roots of Disagreement on AI Risk (Forecasting Research Institute)]]: concerned experts and sceptical superforecasters argued for weeks and still ended at about 20% versus 0.12%. The gap came mostly from when AI surpasses humans, whether it develops dangerous goals and how well society responds. Read the executive summary.
+- Going further: [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano, the leading gradualist, lists where he and Yudkowsky agree and differ: takeoff speed, learning from weaker systems before the first critical try, and how hard alignment is. More advanced; skim the list of disagreements.
 
 ## Tests
 #### Question: Open

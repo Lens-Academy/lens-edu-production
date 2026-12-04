@@ -4,7 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the case that, once AI can do most work, the economy and its physical industry could grow far faster than ever before. Understand too why that matters: the speed of that growth affects how quickly a takeover or a transformation of the world could unfold. Be aware of the main arguments for explosive growth, including robot factories that build more robot factories, and of the bottlenecks that could slow that growth down.
+Have a picture of what economic growth might look like in a world with advanced AI, and understand the case that such growth could be explosive. Human economic growth has been limited by population, but when AI and robots do the work, they can run more AIs and build more robots. These physical processes take time, but growth can be exponential with fast doubling. On the other hand, some argue that factors like regulation and hard-to-automate jobs would become bottlenecks.
+
+Explosive economic growth would change a lot of things. One important implication is that an AI economy could outgrow the human economy in a short time, e.g. as part of a misaligned AI takeover. All of this is relevant to threat modeling and planning.
 
 **What you'll be able to do:**
 - When asked, say roughly how fast the world economy grows today, and what growth rate people usually mean by "explosive growth".
@@ -36,6 +38,8 @@ Understand the case that, once AI can do most work, the economy and its physical
 
 %% Not covered here: an intelligence explosion through AI improving AI software ([[Takeoff and intelligence explosion]]); what robots can do today (Robotics); whether AI will replace human jobs (AI and jobs). %%
 
+%% Why this node, and why these parts: We're including this node because how fast AI could turn intelligence into physical industry decides how much time people would have to notice problems and respond, both in a misaligned takeover and in a power grab or fast transformation led by people; it's also the strongest reason to think AI's effects won't stay in software. We include the arguments for explosive growth because they're the core of the claim and come up in forecasting and strategy conversations, and the objections because the bottlenecks are real and the debate turns on how much they slow things down, not on whether they exist. The rough numbers (today's growth rate and the usual explosive-growth threshold) are there so learners can tell how big a claim "explosive growth" is. The confusions guard against both overstatements: that AI makes physical change instant, and that faster growth automatically means people are better off. The implication for takeover speed is the reason the node sits in this cluster. We left out growth-model mathematics and specific doubling-time estimates, which date and go beyond what most people working on AI safety need, and the software-only intelligence explosion, which belongs to the takeoff nodes. %%
+
 ## Self-check
 How well could you explain why some people expect AI to make the economy grow far faster than ever before?
 - Well. I could give the main arguments, the bottlenecks, and why the speed matters for risk. → mastered
@@ -49,21 +53,25 @@ How well could you explain why some people expect AI to make the economy grow fa
 - [[AGI and superintelligence]]
 - [[../_deprecated/Context Accelerator LOs/Robotics]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because how fast AI could turn intelligence into physical industry decides how much time people would have to notice problems and respond, both in a misaligned takeover and in a power grab or fast transformation led by people; it's also the strongest reason to think AI's effects won't stay in software. We include the arguments for explosive growth because they're the core of the claim and come up in forecasting and strategy conversations, and the objections because the bottlenecks are real and the debate turns on how much they slow things down, not on whether they exist. The rough numbers (today's growth rate and the usual explosive-growth threshold) are there so learners can tell how big a claim "explosive growth" is. The confusions guard against both overstatements: that AI makes physical change instant, and that faster growth automatically means people are better off. The implication for takeover speed is the reason the node sits in this cluster. We left out growth-model mathematics and specific doubling-time estimates, which date and go beyond what most people working on AI safety need, and the software-only intelligence explosion, which belongs to the takeoff nodes. %%
-
-How fast AI could build up physical industry affects how much time people would have to notice problems and respond, whether the danger comes from misaligned AI or from people using it to grab power. If you know the arguments and the bottlenecks, you can judge how quickly AI could change the physical world.
-
 ## Lenses
-Read the Open Philanthropy summary for the case for explosive growth, and Cowen's short post for the case against. If the idea of robot factories that build more robot factories is new to you, also read "The industrial explosion" section of Preparing for the Intelligence Explosion. The rest are optional; start with the Asterisk debate to see both sides argue it out.
+For most of history, economic growth sped up. Some people argue that AI could make it speed up again. Start with the next lens: Tom Davidson's plain-language summary of the case for explosive growth. AI that can replace workers could restore the loop that made growth speed up. That loop broke when richer families had fewer children. He also gives the main reasons for doubt.
 
-- [[../Lenses/clancy-the-great-inflection-a-debate-about-ai-and-explosive-growth|The Great Inflection? A Debate About AI and Explosive Growth (Asterisk)]]: Epoch's Tamay Besiroglu and economist Matt Clancy argue it out: what "explosive growth" means against a century of steady 2% growth, AI as copyable workers and researchers, past growth accelerations, and the bottlenecks (slow experiments, raw materials, regulation, preferences for human-made things) (June 2023, 30 min).
-- [[../Lenses/AIF - The Industrial Explosion|The Industrial Explosion]]: Forethought on robot factories building robot factories, in three stages, why it would start after and run slower than the intelligence explosion, the fruit-fly and bacteria analogy for how fast physical replication could get, and why speed matters for a decisive national lead or an AI takeover; a rough research note, read up to the appendices (25 min).
-- [[../Lenses/giving-report-on-whether-ai-could-drive-explosive-economic-growth|Report on whether AI could drive explosive economic growth (Open Philanthropy)]]: Tom Davidson's plain-language summary of why AI that can replace workers could restore the loop that made growth speed up for most of history, why that loop broke when richer families had fewer children, and the main reasons for doubt (June 2021, 15 min).
-- [[../Lenses/cowen-why-i-think-ai-take-off-is-relatively-slow|Why I think AI take-off is relatively slow (Marginal Revolution)]]: economist Tyler Cowen's skeptical case in nine short points: Baumol's cost disease, weakest-link bottlenecks, slow diffusion and a century of steady growth, ending in a guess of about half a point of extra growth a year (February 2025, 5 min).
-- [[../Lenses/wiblin-carl-shulman-on-the-economy-and-national-security-after-agi-part-1|Carl Shulman on the economy after AGI (80,000 Hours)]]: one leading proponent on why most economists expect little growth from AI, and why Baumol-style bottlenecks and slow fab building need not hold back an economy where AI and robots can do all jobs; watch 2:13:30 to 2:32:06 ("Economists and the intelligence explosion" to "Denying that robots can exist") (June 2024, 20 min).
-- [[../Lenses/forethought-preparing-for-the-intelligence-explosion|Preparing for the Intelligence Explosion]]: Forethought's short case that a self-growing industrial base could keep doubling for a long time because energy and materials are far from their limits, and could shift power decisively; read only "The industrial explosion" in section 3 (5 min).
-- [[../Lenses/erdil-explosive-growth-from-ai-automation-a-review-of-the-arguments-abs|Explosive Growth: A Review of the Arguments]]: Epoch's Ege Erdil and Tamay Besiroglu define explosive growth as 30% a year or more and weigh three drivers against nine objections, judging it plausible but uncertain; read the introduction and its four themes, as the rest is long and technical (more advanced, 15 min).
+- [[../Lenses/giving-report-on-whether-ai-could-drive-explosive-economic-growth|Report on whether AI could drive explosive economic growth (Open Philanthropy)]]
+
+In the next lens, economist Tyler Cowen makes the case against in nine short points: Baumol's cost disease, weakest-link bottlenecks, slow diffusion and a century of steady growth. He ends with a guess of about half a point of extra growth a year.
+
+- [[../Lenses/cowen-why-i-think-ai-take-off-is-relatively-slow|Why I think AI take-off is relatively slow (Marginal Revolution)]]
+
+Growth could also come from robot factories that build more robot factories. In the next lens, Forethought argues that such an industrial base could keep doubling for a long time, because energy and materials are far from their limits. Read it if this idea is new to you, and read only "The industrial explosion" in section 3.
+
+- Optional: [[../Lenses/forethought-preparing-for-the-intelligence-explosion|Preparing for the Intelligence Explosion]]
+
+The two sides disagree mainly about bottlenecks: whether they would hold back an economy in which AI can do the work. To see both sides argue it out, start with the Asterisk debate below.
+
+- Going further: [[../Lenses/clancy-the-great-inflection-a-debate-about-ai-and-explosive-growth|The Great Inflection? A Debate About AI and Explosive Growth (Asterisk)]]: Epoch's Tamay Besiroglu and economist Matt Clancy argue it out, from what "explosive growth" means against a century of steady 2% growth to the bottlenecks.
+- Going further: [[../Lenses/AIF - The Industrial Explosion|The Industrial Explosion]]: Forethought's rough research note on robot factories building robot factories, in three stages, and why speed matters for a decisive national lead or an AI takeover. Read up to the appendices.
+- Going further: [[../Lenses/wiblin-carl-shulman-on-the-economy-and-national-security-after-agi-part-1|Carl Shulman on the economy after AGI (80,000 Hours)]]: one leading proponent on why most economists expect little growth from AI, and why such bottlenecks need not hold back an economy where AI and robots can do all jobs. Watch 2:13:30 to 2:32:06 ("Economists and the intelligence explosion" to "Denying that robots can exist").
+- Going further: [[../Lenses/erdil-explosive-growth-from-ai-automation-a-review-of-the-arguments-abs|Explosive Growth: A Review of the Arguments]]: Epoch's Ege Erdil and Tamay Besiroglu define explosive growth as 30% a year or more, and weigh three drivers against nine objections. More advanced: read the introduction and its four themes.
 
 ## Tests
 #### Question: Choice

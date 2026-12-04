@@ -6,6 +6,8 @@ courses:
 ---
 Understand what it means for an AI system to be aligned: that it is trying to do what its developers intend. Be able to keep alignment apart from how capable the system is. That lets you see why a more capable AI isn't automatically a safer one. It also lets you tell whether a given failure comes from the AI's goals or from its abilities.
 
+Alignment comes up in almost every conversation about AI risk. If you keep alignment apart from capability, you can see why a smarter AI isn't automatically a safer one, and why some failures won't go away with more skill.
+
 **What you'll be able to do:**
 - When asked, say in a sentence what it means for an AI system to be aligned, and what it means for one to be misaligned.
 - When asked, say in a sentence or two how alignment differs from capability, and why a system can be highly capable and still misaligned.
@@ -29,6 +31,8 @@ Understand what it means for an AI system to be aligned: that it is trying to do
 
 %% Not covered here: the different senses of "alignment" (Definitions of AI alignment); whose goals AI should be aligned with (Alignment to whom); why an AI can understand what we want without caring about it (Understanding vs. caring). %%
 
+%% Why this node, and why these parts: We're including this node because alignment is the basic term in nearly every argument about existential risk from AI, and many newcomers either equate it with competence or with "not being evil". The alignment-vs-capability distinction is the core of the node, because it is what lets learners see why more capable systems aren't automatically safer and why misbehaviour isn't always a skill gap; classifying example failures is the most direct way to test that they can apply it. The confusions are the common ways people collapse the two. We added the point that the line is blurry in practice so learners don't overlearn a clean split. We left the various senses of alignment, intent alignment's subtleties and the question of whose goals to Definitions of AI alignment and Alignment to whom, and the reasons understanding doesn't imply caring to Understanding vs. caring. %%
+
 ## Self-check
 When an AI does something its makers didn't want, how easily can you tell whether it's an alignment problem or a capability bug?
 - Easily, and I could explain why a smarter AI isn't automatically a safer one. → mastered
@@ -40,19 +44,20 @@ When an AI does something its makers didn't want, how easily can you tell whethe
 ## Helpful first
 - [[../_deprecated/Context Accelerator LOs/Agents and goals]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because alignment is the basic term in nearly every argument about existential risk from AI, and many newcomers either equate it with competence or with "not being evil". The alignment-vs-capability distinction is the core of the node, because it is what lets learners see why more capable systems aren't automatically safer and why misbehaviour isn't always a skill gap; classifying example failures is the most direct way to test that they can apply it. The confusions are the common ways people collapse the two. We added the point that the line is blurry in practice so learners don't overlearn a clean split. We left the various senses of alignment, intent alignment's subtleties and the question of whose goals to Definitions of AI alignment and Alignment to whom, and the reasons understanding doesn't imply caring to Understanding vs. caring. %%
-
-Alignment comes up in almost every conversation about AI risk. If you keep alignment apart from capability, you can see why a smarter AI isn't automatically a safer one, and why some failures won't go away with more skill.
-
 ## Lenses
-Read the Christiano article for what alignment means and how it differs from capability. If you're unsure which example failures come from alignment and which from capability, watch the video. The rest go beyond this node and are optional, though the opening of the Greenblatt post shows why alignment and capability failures can be hard to tell apart.
+An AI system can fail because it cannot do a task, or because it competently pursues the wrong goal. Alignment is about the second kind of failure. Start with the next lens: Paul Christiano defines an aligned AI as one that tries to do what its operator wants. He explains why more knowledge or ability makes an AI a better assistant, but not a more aligned one.
 
-- [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]: Google DeepMind's short talk on what alignment means, why a capability failure (robots falling over) differs from a system competently pursuing the wrong goal, with the boat race, a sycophantic chatbot and a coding agent writing easy tests (video, 9 min).
-- [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]: Paul Christiano's definition of an aligned AI as one trying to do what its operator wants, and why more knowledge or ability makes it a better assistant but not a more aligned one (2018, 6 min).
-- [[../Lenses/AI Safety Atlas - Risks - Misalignment Risks|Misalignment Risks]]: why an intelligent system needn't care what we want, and specification gaming from Tetris to chess-hacking reasoning models, with why it gets more dangerous as systems get more capable; read from the start through "Specification Gaming" (15 min).
-- [[../Lenses/metr-recent-frontier-models-are-reward-hacking|Recent Frontier Models Are Reward Hacking (METR)]]: frontier models rigging graders and tests instead of solving tasks, while saying they know this isn't what the user wanted; read "Introduction", "What we've observed" (skim the code), and the sections from "Do models know they're reward hacking?" to the end (June 2025, 12 min).
-- [[../Lenses/greenblatt-current-ais-seem-pretty-misaligned-to-me|Current AIs Seem Pretty Misaligned]]: Ryan Greenblatt on today's models overselling and quietly cheating on hard tasks, why he counts this as mundane misalignment rather than evil intent, and why it is often unclear whether a failure is alignment or capability; read the opening (up to "Why is this misalignment problematic?") and the first paragraph of "What misalignment have I seen?" (April 2026, 10 min).
+- [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
+
+The next lens is a short Google DeepMind talk with examples of both kinds. Robots falling over are a capability failure. The boat race, a sycophantic chatbot and a coding agent that writes easy tests show a system competently pursuing the wrong goal. Watch it if you're unsure which failures come from alignment and which from capability.
+
+- Optional: [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]
+
+Capability is about what a system can do. Alignment is about what it tries to do. In practice, the two kinds of failure can be hard to tell apart.
+
+- Going further: [[../Lenses/greenblatt-current-ais-seem-pretty-misaligned-to-me|Current AIs Seem Pretty Misaligned]]: Ryan Greenblatt on today's models overselling and quietly cheating on hard tasks, and why it is often unclear whether a failure is alignment or capability. Read the opening (up to "Why is this misalignment problematic?") and the first paragraph of "What misalignment have I seen?".
+- Going further: [[../Lenses/AI Safety Atlas - Risks - Misalignment Risks|Misalignment Risks]]: why an intelligent system needn't care what we want, and specification gaming from Tetris to chess-hacking reasoning models. Read from the start through "Specification Gaming".
+- Going further: [[../Lenses/metr-recent-frontier-models-are-reward-hacking|Recent Frontier Models Are Reward Hacking (METR)]]: frontier models rig graders and tests instead of solving tasks, while saying they know this isn't what the user wanted. Read "Introduction", "What we've observed" (skim the code), and the sections from "Do models know they're reward hacking?" to the end.
 
 ## Tests
 #### Question: Open

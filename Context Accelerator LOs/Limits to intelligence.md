@@ -4,7 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the debate over how far AI could go beyond human intelligence. The answer bears on how powerful a superintelligence could really be. The debate turns on two separate questions. First, how much room is there for intelligence above human level? Second, how much can intelligence alone achieve in the world, given limits such as the need for experiments, chaos, and problems too hard to solve perfectly? Be able to make two points: a mind can be effective without finding the best possible solutions, and theory can replace some experiments.
+Understand the debate over how far beyond human intelligence it's possible for an AI to go, and how much that helps it achieve real-world goals. Intelligence has limits, but by itself, that doesn't mean those limits are anywhere near the human range.
+
+If a superintelligence can be vastly more powerful than humans, that means it can bring enormous benefits and dangers. It means we can't rely on the same strategies we use to deal with ordinary technologies and conflicts. So having a better idea where the limits are is strategically important. 
 
 **What you'll be able to do:**
 - Given one of the **arguments for room above human level** or the **arguments that intelligence alone is limited**, or a remark that alludes to one, say in a sentence or two what it claims.
@@ -32,6 +34,8 @@ Understand the debate over how far AI could go beyond human intelligence. The an
 
 %% Not covered here: the narrow range of human minds and why human differences may not carry over to AI (Intelligence as optimization); AI's speed, copying and numbers (Advantages of digital minds); the concrete means an AI could use against humanity (Ability to overpower humanity). %%
 
+%% Why this node, and why these parts: We're including this node because "a superintelligence couldn't do much more than very smart humans" underlies many doubts about AI risk, and people often run together two questions: how much smarter than humans a mind could be, and how much smartness alone buys in the world. We list the main arguments on both sides so learners recognise them, and ask whether each limit would bind below the level needed to be dangerous, since that, not whether intelligence has any limits, is what matters for risk. The confusions about optimal solutions and experiments come from the Skeleton 3 review notes; we added the opposite confusion, that a superintelligence would be all-knowing, so the node doesn't only push one way. We left the narrow-range-of-human-minds argument to Intelligence as optimization and AI's speed and copying to Advantages of digital minds. %%
+
 ## Self-check
 If someone said "intelligence has limits, so superintelligence can't be that dangerous", how well could you answer?
 - Well. I could say which question the claim is really about, what is fair in it, and the main reply. → mastered
@@ -44,22 +48,26 @@ If someone said "intelligence has limits, so superintelligence can't be that dan
 ## Helpful first
 - [[../_deprecated/Context Accelerator LOs/Advantages of digital minds]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because "a superintelligence couldn't do much more than very smart humans" underlies many doubts about AI risk, and people often run together two questions: how much smarter than humans a mind could be, and how much smartness alone buys in the world. We list the main arguments on both sides so learners recognise them, and ask whether each limit would bind below the level needed to be dangerous, since that, not whether intelligence has any limits, is what matters for risk. The confusions about optimal solutions and experiments come from the Skeleton 3 review notes; we added the opposite confusion, that a superintelligence would be all-knowing, so the node doesn't only push one way. We left the narrow-range-of-human-minds argument to Intelligence as optimization and AI's speed and copying to Advantages of digital minds. %%
-
-Many doubts about AI risk rest on the idea that intelligence has limits. If you know the arguments on both sides, and which limits would actually matter for whether AI is dangerous, you can weigh these doubts fairly without overclaiming either way.
-
 ## Lenses
-Read the named section of Amodei. If you're unsure why there should be room far above human level, add the AISafety.info article. If you're unsure how a much smarter mind could still speed up science when it needs experiments, add the Q&A on experiments. The rest are optional; most of them set out the skeptics' case in more depth.
+How much more could a mind far smarter than us achieve? Start with the next lens: Dario Amodei on why superintelligence is neither "magic fairy dust" nor useless. He lists what limits what intelligence achieves, such as the speed of the outside world, the need for data, chaos, human constraints and physical laws, and how intelligence routes around these limits over time. Read only the section "Basic assumptions and framework".
 
-- [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace: the marginal returns to intelligence]]: Dario Amodei on why superintelligence is neither "magic fairy dust" nor useless, the factors that limit what intelligence achieves (speed of the outside world, need for data, chaos, human constraints, physical laws), and how intelligence routes around them over time; read only the section "Basic assumptions and framework" (October 2024, 10 min).
-- [[../Lenses/aisafety-3-human-level-is-not-the-limit|3: Human-level is not the limit (AISafety.info)]]: the short case for room above human level: evolution produced the first general intelligence that worked, not an optimum, and AI escapes its limits on brain size, speed and copying; it also says superintelligence wouldn't be able to solve any problem (April 2025, 4 min).
-- [[../Lenses/kelly-the-myth-of-a-superhuman-ai|The Myth of a Superhuman AI (Kevin Kelly, The Technium)]]: the skeptic's case in his own words, from Wired's founding editor: intelligence isn't one dimension, it may have limits not far above ours, and "thinkism" ignores that progress needs slow experiments and data (April 2017, 15 min).
-- [[../Lenses/impacts-counterarguments-to-the-basic-ai-x-risk-case|Counterarguments to the basic AI x-risk case (AI Impacts)]]: Katja Grace, a careful critic from inside the field, on how much "headroom" there is above humans (little at tic-tac-toe, or where chaos or intractable problems cap performance; a lot elsewhere) and why smarter people and species don't simply rule; read only the sections "Headroom" and "Intelligence may not be an overwhelming advantage" (October 2022, 10 min).
-- [[../Lenses/IABIED - QA - Limited by Experiments|Won't AIs be limited by experiments?]]: Yudkowsky and Soares's reply to "thinkism": a smarter mind gets more from data it already has, as Einstein did, designs faster and more informative experiments, runs many in parallel, and picks plans that work whichever hypothesis is true (2025, 8 min).
-- [[../Lenses/impacts-superintelligence-is-not-omniscience|Superintelligence Is Not Omniscience (AI Impacts)]]: how chaos puts a ceiling on long-range prediction, as with the weather, that no amount of intelligence can lift, and what a superintelligence could still do, such as finding statistical patterns; it is about prediction, not about what an AI could achieve by acting (April 2023, 10 min).
-- [[../Lenses/gwern-complexity-no-bar-to-ai|Complexity no Bar to AI (Gwern)]]: the reply to "many problems are computationally intractable": real problems are rarely worst cases, good approximate answers are usually enough, and small edges compound; read the opening summary and "Are All Problems Worst-Case and NP-Hard?". Dense and somewhat technical (2019, 10 min).
-- [[../Lenses/titotal-could-a-superintelligence-deduce-general-relativity-from-a-falling-apple-an-investigation|Could a superintelligence deduce general relativity from a falling apple? (LessWrong)]]: a physicist, titotal, tests Yudkowsky's claim in "That Alien Message" that a superintelligence could infer physics from a few webcam frames, and argues that reasoning can get far more from data but can't replace the observations that the data lacks; one side of a live debate (April 2023, 11 min).
+- [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace: the marginal returns to intelligence]]
+
+That section assumes there is room far above human level. The next lens gives the short case for it: evolution produced the first general intelligence that worked, not the best possible one, and AI escapes evolution's limits on brain size, speed and copying. It also says a superintelligence couldn't solve every problem. Read it if you're unsure why there should be room above human level.
+
+- Optional: [[../Lenses/aisafety-3-human-level-is-not-the-limit|3: Human-level is not the limit (AISafety.info)]]
+
+Science needs experiments, and experiments take time. In the next lens, Eliezer Yudkowsky and Nate Soares reply that a smarter mind gets more from the data it already has, designs faster and more informative experiments, runs many in parallel, and picks plans that work whichever hypothesis is true. Read it if you're unsure how a much smarter mind could still speed up science.
+
+- Optional: [[../Lenses/IABIED - QA - Limited by Experiments|Won't AIs be limited by experiments?]]
+
+So intelligence has limits, but people disagree on how far above human level they are. Most of the lenses below set out the skeptics' case in more depth.
+
+- Going further: [[../Lenses/kelly-the-myth-of-a-superhuman-ai|The Myth of a Superhuman AI (Kevin Kelly, The Technium)]]: the skeptic's case in his own words, from Wired's founding editor: intelligence isn't one dimension, it may have limits not far above ours, and progress needs slow experiments and data.
+- Going further: [[../Lenses/impacts-counterarguments-to-the-basic-ai-x-risk-case|Counterarguments to the basic AI x-risk case (AI Impacts)]]: Katja Grace, a careful critic from inside the field, on how much room there is above humans in different tasks, and why smarter people and species don't simply rule. Read only "Headroom" and "Intelligence may not be an overwhelming advantage".
+- Going further: [[../Lenses/impacts-superintelligence-is-not-omniscience|Superintelligence Is Not Omniscience (AI Impacts)]]: how chaos puts a ceiling on long-range prediction, as with the weather, that no amount of intelligence can lift. It is about prediction, not about what an AI could achieve by acting.
+- Going further: [[../Lenses/gwern-complexity-no-bar-to-ai|Complexity no Bar to AI (Gwern)]]: a reply to "many problems are computationally intractable": real problems are rarely worst cases, good approximate answers are usually enough, and small edges compound. Dense and somewhat technical; read the opening summary and "Are All Problems Worst-Case and NP-Hard?".
+- Going further: [[../Lenses/titotal-could-a-superintelligence-deduce-general-relativity-from-a-falling-apple-an-investigation|Could a superintelligence deduce general relativity from a falling apple? (LessWrong)]]: a physicist, titotal, tests the claim that a superintelligence could infer physics from a few webcam frames. He argues that reasoning can get far more from data but can't replace the observations the data lacks. One side of a live debate.
 
 ## Tests
 #### Question: Open

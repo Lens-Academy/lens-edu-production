@@ -4,7 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand that AI progress comes not only from more compute but also from better algorithms, which keep reducing the amount of compute needed to reach a given level of capability. Be aware of roughly how fast this reduction has happened and why the estimates of it are uncertain. Be able to tell a steady stream of small improvements apart from rare leaps such as the transformer, and to say what algorithmic progress means for AI forecasts and for who can build capable AI.
+Understand that AI progress comes from better algorithms and not just more compute. Algorithmic progress reduces the amount of compute needed to reach a given level of capability. You should have a rough idea of the rate at which this has happened, know why it's hard to estimate, and understand that algorithmic progress can come in the form of a steady stream of small improvements or in the form of rare major leaps such as the transformer.
+
+Discussions of the speed of AI progress often focus on compute, but algorithmic progress has been the other main driver. Understanding it helps you think about how fast and how suddenly AI will advance, and about how much we can achieve by governing compute alone. 
 
 **What you'll be able to do:**
 - Given one of the **key terms**, say in a sentence what it means.
@@ -46,6 +48,8 @@ Understand that AI progress comes not only from more compute but also from bette
 
 %% Not covered here: how fast training compute has grown ([[Growth in training compute]]); compute thresholds and other weaknesses of governing through compute (Compute governance); AI speeding up its own algorithmic research ([[Automated AI research]]). %%
 
+%% Why this node, and why these parts: We're including this node because compute is the input people track most, and the other main driver of progress, better algorithms, is easy to forget; leaving it out skews timeline forecasts and makes compute-based governance look stronger than it is. We include the rough rate and the algorithms-vs-compute split because learners will meet these figures in forecasting discussions, and the measurement problems because the figures are shakier than they are usually presented (a 2025 MIT paper argues much of the measured gain only appears at large scale). Steady gains vs. paradigm leaps is in the scope note and bears on whether progress can jump suddenly. We kept the implications to three and left the depth of each to the neighbouring nodes on growth in compute, compute governance and automated AI research, and left out technical detail of how any single innovation works. %%
+
 ## Self-check
 How well could you explain how better algorithms, and not only more compute, drive AI progress?
 - Well. I could say roughly how fast the compute needed for a given level has fallen, and why the estimates are uncertain. → mastered
@@ -58,20 +62,24 @@ How well could you explain how better algorithms, and not only more compute, dri
 
 ## Helpful first
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because compute is the input people track most, and the other main driver of progress, better algorithms, is easy to forget; leaving it out skews timeline forecasts and makes compute-based governance look stronger than it is. We include the rough rate and the algorithms-vs-compute split because learners will meet these figures in forecasting discussions, and the measurement problems because the figures are shakier than they are usually presented (a 2025 MIT paper argues much of the measured gain only appears at large scale). Steady gains vs. paradigm leaps is in the scope note and bears on whether progress can jump suddenly. We kept the implications to three and left the depth of each to the neighbouring nodes on growth in compute, compute governance and automated AI research, and left out technical detail of how any single innovation works. %%
-
-Discussions of AI progress often focus on chips and compute, but better algorithms are the other main driver. If you know this, you can better judge forecasts of how fast AI will advance, and how much can be achieved by governing compute alone.
-
 ## Lenses
-Read the two named sections of the Amodei post for the main ideas. If the measurement problems in the summary are new to you, read sections I to III of the "Least Understood Driver" piece. If you're not sure what a "compute-equivalent gain" is, add the short retraining piece. The other links are optional.
+AI gets better not only from more compute but also from better methods, which reach the same performance with less compute. This is algorithmic progress. Start with the next lens: Anthropic's CEO, Dario Amodei, on how fast these efficiency gains come and what labs do with them. Read "Three Dynamics of AI Development" and "DeepSeek's Models"; the rest argues for export controls.
 
-- [[../Lenses/darioamodei-dario-amodei-on-deepseek-and-export-controls|On DeepSeek and Export Controls (Dario Amodei)]]: Anthropic's CEO separates steady "curve-shifting" efficiency gains (his guess: about 4x a year) from paradigm shifts like reasoning models trained with RL, explains why labs spend the savings on smarter models rather than cutting spending, and why DeepSeek-V3's ~$6M figure is an expected point on the cost curve, not its full cost. Read "Three Dynamics of AI Development" and "DeepSeek's Models"; the rest argues for export controls (January 2025, 10 min).
-- [[../Lenses/ho-algorithmic-progress-in-language-models|Algorithmic Progress in Language Models (Epoch AI)]]: the main estimate for 2012–2023: the compute needed for a given performance halved about every 8 months, more compute and data still drove most of the gains, the transformer was worth about two years of progress and Chinchilla scaling 8–16 months, with the study's own caveats (March 2024, 10 min).
-- [[../Lenses/ho-the-least-understood-driver-of-ai-progress|The Least Understood Driver of AI Progress (Epoch AI)]]: an Epoch researcher's newer and more sceptical look: why estimates range so widely, why post-training is mostly missing from them, and how much of the gain comes from better data and from changes that only pay off at scale. His best guess is about 10x a year, with very wide uncertainty. Read sections I to III (February 2026, 15 min).
-- [[../Lenses/fogelson-on-the-origins-of-algorithmic-progress|On the Origins of Algorithmic Progress in AI (MIT FutureTech)]]: the researchers behind a 2025 paper explain why most algorithmic gains are small and steady while two scale-dependent changes (LSTM to transformer, Chinchilla rebalancing) account for most of the measured gain, why the answer depends on the baseline, and why small models get far less of it. Some ML terms go unexplained (January 2026, 12 min).
-- [[../Lenses/davidson-ai-capabilities-can-be-significantly-improved-without-expensive-retraining|AI Capabilities Can Be Significantly Improved Without Expensive Retraining (Epoch AI)]]: introduces the "compute-equivalent gain" and finds that post-training enhancements such as tool use, prompting and scaffolding are often worth 5–30x more pretraining compute at a tiny fraction of the cost, so many more actors can push capabilities and compute-focused rules miss them (December 2023, 10 min).
-- [[../Lenses/cottier-llm-inference-prices-have-fallen-rapidly-but-unequally-across-tasks|LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks (Epoch AI)]]: the price of matching a fixed level of performance, such as GPT-4's on science questions, fell by about 9x to 900x a year depending on the task, showing how frontier capabilities become cheap (March 2025, 5 min).
+- [[../Lenses/darioamodei-dario-amodei-on-deepseek-and-export-controls|On DeepSeek and Export Controls (Dario Amodei)]]
+
+Amodei guessed that these gains come at about 4x a year. Such estimates are hard to make. In the next lens, an Epoch AI researcher explains why estimates range so widely and what they mostly leave out, such as post-training and better data. His best guess is about 10x a year, with very wide uncertainty. Read sections I to III if these measurement problems are new to you.
+
+- Optional: [[../Lenses/ho-the-least-understood-driver-of-ai-progress|The Least Understood Driver of AI Progress (Epoch AI)]]
+
+Some gains need no new training at all. In the next lens, Epoch AI measures improvements such as tool use, prompting and scaffolding as a "compute-equivalent gain": how much more pretraining compute would have bought the same improvement. Read it if you're not sure what a compute-equivalent gain is.
+
+- Optional: [[../Lenses/davidson-ai-capabilities-can-be-significantly-improved-without-expensive-retraining|AI Capabilities Can Be Significantly Improved Without Expensive Retraining (Epoch AI)]]
+
+So the compute needed for a given performance keeps falling, and labs spend the savings on more capable models rather than on cutting costs.
+
+- Going further: [[../Lenses/ho-algorithmic-progress-in-language-models|Algorithmic Progress in Language Models (Epoch AI)]]: the main estimate for 2012–2023: the compute needed for a given performance halved about every 8 months, while more compute and data still drove most of the gains.
+- Going further: [[../Lenses/fogelson-on-the-origins-of-algorithmic-progress|On the Origins of Algorithmic Progress in AI (MIT FutureTech)]]: why most algorithmic gains are small and steady, while two changes that pay off only at scale account for most of the measured gain. Some ML terms go unexplained.
+- Going further: [[../Lenses/cottier-llm-inference-prices-have-fallen-rapidly-but-unequally-across-tasks|LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks (Epoch AI)]]: the price of matching a fixed level of performance fell by about 9x to 900x a year, depending on the task.
 
 ## Tests
 #### Question: Choice

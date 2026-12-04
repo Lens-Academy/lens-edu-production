@@ -4,7 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a feel for how fast the compute used to train frontier AI models has been growing. This growth is one of the clearest measurable trends behind recent AI progress. Know the rough rate of growth and how it compares with older computing trends such as Moore's law. Be able to make the point that the growth comes mostly from spending far more on training, not only from better chips.
+Have an idea of the speed at which the compute used to train frontier AI models has been growing. Be able to convert roughly between different measures of growth, like doubling time and orders of magnitude per year. Know a few rough numbers, and how recent trends compare to the past: much of the recent growth has been driven by spending being scaled up, and less by hardware trends such as Moore's Law.
+
+An understanding of these trends helps you predict how compute growth might develop and evaluate policy proposals that limit compute.
 
 **What you'll be able to do:**
 - When asked, give roughly how much frontier training compute has grown each year since 2010 (as of late 2026), and say how that compares with the trend before 2010.
@@ -29,6 +31,8 @@ Have a feel for how fast the compute used to train frontier AI models has been g
 
 %% Not covered here: what compute is and how it's measured ([[Compute]]); how more compute turns into capability, and whether scaling has stalled ([[Scaling laws]]); how better algorithms cut the compute needed ([[Algorithmic progress]]). %%
 
+%% Why this node, and why these parts: We're including this node because training compute is the most-cited measurable input to AI progress, and its rate of growth sits under many forecasts, timeline arguments and governance proposals, so learners need the rough number and a sense of what it means. The ways of stating the rate are included because people quote the same trend as multiples, doubling times or OOMs, and learners should be able to follow and check such claims. The drivers are included because the key fact is that most of the growth comes from spending (more chips, longer runs) rather than better hardware, which is what tells you the trend depends on continued investment; the two confusions are the usual ways people miss this. We left out what could slow the trend (power, chip supply, data, money), which the scope note doesn't name and which belongs to Arguments for long timelines, Data centers and energy and Scaling laws. %%
+
 ## Self-check
 Could you say roughly how fast the compute used to train frontier models has grown, and where that growth comes from?
 - Yes, the rough yearly rate and the main drivers. → mastered
@@ -40,19 +44,23 @@ Could you say roughly how fast the compute used to train frontier models has gro
 
 ## Helpful first
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because training compute is the most-cited measurable input to AI progress, and its rate of growth sits under many forecasts, timeline arguments and governance proposals, so learners need the rough number and a sense of what it means. The ways of stating the rate are included because people quote the same trend as multiples, doubling times or OOMs, and learners should be able to follow and check such claims. The drivers are included because the key fact is that most of the growth comes from spending (more chips, longer runs) rather than better hardware, which is what tells you the trend depends on continued investment; the two confusions are the usual ways people miss this. We left out what could slow the trend (power, chip supply, data, money), which the scope note doesn't name and which belongs to Arguments for long timelines, Data centers and energy and Scaling laws. %%
-
-Many forecasts, timeline arguments and policy proposals rest on how fast training compute is growing. If you know the rough rate and what drives it, you can follow and check these claims, and you can see that the trend depends on companies continuing to spend more.
-
 ## Lenses
-Read the compute section of the Our World in Data article for how fast training compute has grown, and the first Epoch link for what drives that growth. If you're not used to growth rates stated in orders of magnitude, add the Compute subsection of Situational Awareness. The last two links are optional: they give the current figures and the fuller analysis behind them.
+The compute used to train the largest AI models has grown very fast. Before 2010 it doubled about every two years; since then, about every six months. Start with the next lens: an Our World in Data article that shows this growth in charts. Read its section on compute.
 
-- [[../Lenses/samborska-scaling-up-how-increasing-inputs-has-made-artificial-intelligence-more-capable|Scaling up: how increasing inputs has made artificial intelligence more capable (Our World in Data)]]: a chart-led overview of how training compute, data and model size have grown, from a doubling about every two years before 2010 to about every six months since, and how bigger budgets and cheaper, faster chips both feed it (January 2025, 10 min).
-- [[../Lenses/ahead-i-from-gpt-4-to-agi-counting-the-ooms|From GPT-4 to AGI: Counting the OOMs (Situational Awareness)]]: Leopold Aschenbrenner on training compute growing about half an order of magnitude a year, roughly five times the pace of Moore's law, and why that comes mainly from investment rather than better chips; read only the "Compute" subsection (June 2024, 3 min).
-- [[../Lenses/emberson-training-compute-growth-is-driven-by-larger-clusters-longer-training-and-better-hardware|Training compute growth is driven by larger clusters, longer training, and better hardware (Epoch AI)]]: splits frontier training compute growth since 2018 into more chips per cluster (the largest share), longer training runs and better hardware (about 1.4x a year), with budgets growing 2–3x a year behind the first two (January 2025, 5 min).
-- [[../Lenses/epoch-ai-trends-in-ai|Trends in AI (Epoch AI)]]: the current headline figures, kept up to date: frontier training compute about 5x a year since 2020, training cost about 3.5x a year, and chip price-performance about 1.5x a year; read the compute, cost and hardware sections (updated November 2026, 5 min).
-- [[../Lenses/sevilla-training-compute-of-frontier-ai-models-grows-by-4-5x-per-year|Training compute of frontier AI models grows by 4-5x per year (Epoch AI)]]: the fuller analysis behind the 4–5x figure, comparing notable, frontier and language models since 2010 and checking the trend against GPT-4 and Gemini; the opening summary gives the main figures, and the rest is for those who want the method (May 2024, 5 min for the summary, 20 min in full).
+- [[../Lenses/samborska-scaling-up-how-increasing-inputs-has-made-artificial-intelligence-more-capable|Scaling up: how increasing inputs has made artificial intelligence more capable (Our World in Data)]]
+
+People often state growth like this in orders of magnitude. In the next lens, Leopold Aschenbrenner puts training compute growth at about half an order of magnitude a year, roughly five times the pace of Moore's law, and says it comes mainly from investment rather than better chips. Read it if growth rates in orders of magnitude are new to you, and read only the "Compute" subsection.
+
+- Optional: [[../Lenses/ahead-i-from-gpt-4-to-agi-counting-the-ooms|From GPT-4 to AGI: Counting the OOMs (Situational Awareness)]]
+
+The Our World in Data article named bigger budgets and cheaper, faster chips as causes of the growth. In the next lens, Epoch AI splits frontier training compute growth since 2018 into three parts: more chips per cluster (the largest share), longer training runs, and better hardware (about 1.4 times a year). Budgets that grow two to three times a year pay for the first two.
+
+- [[../Lenses/emberson-training-compute-growth-is-driven-by-larger-clusters-longer-training-and-better-hardware|Training compute growth is driven by larger clusters, longer training, and better hardware (Epoch AI)]]
+
+So most of the growth comes from spending more, on more chips and longer runs, and less from better chips.
+
+- Going further: [[../Lenses/epoch-ai-trends-in-ai|Trends in AI (Epoch AI)]]: the current headline figures, kept up to date: frontier training compute about 5x a year since 2020, training cost about 3.5x a year, and chip price-performance about 1.5x a year. Read the compute, cost and hardware sections.
+- Going further: [[../Lenses/sevilla-training-compute-of-frontier-ai-models-grows-by-4-5x-per-year|Training compute of frontier AI models grows by 4-5x per year (Epoch AI)]]: the fuller analysis behind the 4–5x figure, checked against GPT-4 and Gemini. The opening summary gives the main figures; the rest is for those who want the method.
 
 ## Tests
 #### Question: Open

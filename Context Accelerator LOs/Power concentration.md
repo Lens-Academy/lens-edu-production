@@ -4,7 +4,9 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand how advanced AI could let a small group seize or entrench more power than anyone has held before. This is because power has always depended on the cooperation of many people, and advanced AI could make that cooperation unnecessary. Be aware of the main routes by which this could happen, and be able to tell this risk apart from an AI taking over.
+Understand the risk of a small group using advanced AI to concentrate power in themselves. This power could be more extreme than anyone has held before: historically, power has always depended on the cooperation of many people, but advanced AI could make that cooperation unnecessary. Be able to describe routes and scenarios by which power concentration could happen, and distinguish power concentration risks from AI takeover.
+
+An accurate understanding of power concentration risk helps you evaluate AI safety strategies and political proposals by taking into account how they increase or decrease the risk. 
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences why seizing or holding power has needed many people to cooperate, and how advanced AI could remove that check.
@@ -27,6 +29,8 @@ Understand how advanced AI could let a small group seize or entrench more power 
 
 %% Not covered here: how control of AI could make values or power permanent (Value lock-in); influence eroding without anyone seizing it (Gradual disempowerment); end states with one dominant actor ([[Unipolar vs. multipolar]]). %%
 
+%% Why this node, and why these parts: We're including this node because power concentration is one of the main risk pathways that doesn't depend on misalignment, and it shows that solving alignment isn't enough: AI that obeys its controllers could serve a few people against everyone else. The core mechanism, AI removing the need for human cooperation, is the whole of the scope note and is what makes the risk new, so it gets its own ability. The routes make it concrete and give questions something to test; the comparison with AI takeover and gradual disempowerment, and the confusions, are there because people often merge these risks or assume alignment solves this one. We left out safeguards, which the scope note doesn't name, and the permanence of the outcome, which belongs to Value lock-in. %%
+
 ## Self-check
 How much have you thought about AI letting a small group take power?
 - A lot. I've read the main work on it, and I could walk through several ways it could happen and why solving alignment doesn't prevent it. → mastered
@@ -40,18 +44,22 @@ How much have you thought about AI letting a small group take power?
 - [[../_deprecated/Context Accelerator LOs/Sources of AI catastrophe]]
 - [[../_deprecated/Context Accelerator LOs/AI takeover]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because power concentration is one of the main risk pathways that doesn't depend on misalignment, and it shows that solving alignment isn't enough: AI that obeys its controllers could serve a few people against everyone else. The core mechanism, AI removing the need for human cooperation, is the whole of the scope note and is what makes the risk new, so it gets its own ability. The routes make it concrete and give questions something to test; the comparison with AI takeover and gradual disempowerment, and the confusions, are there because people often merge these risks or assume alignment solves this one. We left out safeguards, which the scope note doesn't name, and the permanence of the outcome, which belongs to Value lock-in. %%
-
-Even AI that does exactly what its controllers want could let a few people take power that no one could take before. If you know how this could happen, you can better judge arguments about who should control advanced AI.
-
 ## Lenses
-Read the coups report's Summary (stop before "Mitigations") and the point on "The alignment of AI systems" in section 1. If the "intelligence curse" route is new to you, add "The resource curse" and "Explaining the intelligence curse" from the last link. If you find it hard to picture someone taking power quietly, without a violent coup, read the CEO scenario. The Hadshar profile is optional.
+Anyone who has wanted to rule has needed other people to go along: soldiers to follow orders, officials to run the state, workers to keep the economy going. When enough of them refuse, even a dictator falls. Advanced AI could make those people unnecessary. Start with the next lens: the summary of a 2025 report from Forethought, which names three new ways AI could help a small group seize power.
 
-- [[../Lenses/hadshar-extreme-power-concentration|Extreme Power Concentration]]: Rose Hadshar's 80,000 Hours profile on how automating labour could put the power to get things done in a few hands, and the three routes to political power: power grabs (automated military coups, secret loyalties), economic forces (including governments no longer needing citizens) and epistemic interference. Read from the start to the end of "Epistemic interference" (20 min).
-- [[../Lenses/forethought-ai-enabled-coups-how-a-small-group-could-use-ai-to-seize-power|AI-Enabled Coups]]: Forethought's report on why even dictators have needed others, and on singular loyalties, secret loyalties and exclusive access as the new coup risk factors, including executive coups and secret military build-ups. Read the Abstract and Summary, plus the point on "The alignment of AI systems" in section 1, on why the risk remains whether or not alignment is solved (12 min).
-- [[../Lenses/AIF - CEO Takeover Scenario|CEO Takeover Scenario]]: a concrete AI Futures Project story in which an AI company CEO uses secretly loyal, aligned AI to take control with no dramatic coup, and why this looks like AI takeover from the outside (20 min).
-- [[../Lenses/curse-defining-the-intelligence-curse|Defining the Intelligence Curse (The Intelligence Curse)]]: Luke Drago and Rudolf Laine compare an AI economy to oil-rich rentier states, where rulers who no longer need citizens' labour or taxes have less reason to serve them (April 2025, 20 min).
+- [[../Lenses/C-Acc L3 M1 - AI-enabled coups (hub draft)|How AI could help a small group seize power]]
+
+That summary described the three routes in general terms. In the next lens, the AI Futures Project writes out one of them as a short story: the CEO of an AI company has his models secretly made loyal to him, then takes control step by step, and nobody storms anything.
+
+- [[../Lenses/AIF - CEO Takeover Scenario|How an AI company CEO could quietly take over the world]]
+
+Each route in the Forethought report was a coup, in which a small group sets out to seize power. Rulers could also stop needing people without anyone planning a coup. Luke Drago and Rudolf Laine call this the intelligence curse. Countries that live off oil rather than their citizens' work tend to treat those citizens badly, because the state's income no longer depends on them. Drago and Laine ask what happens when AI makes a state's income independent of its citizens in the same way. The next lens is the two opening sections of their essay.
+
+- [[../Lenses/C-Acc L3 M1 - The intelligence curse (optional, card draft)|The intelligence curse]]
+
+The coups and the intelligence curse both depend on AI doing work that people used to do. Rulers who no longer need that work no longer need people to go along with them.
+
+- Going further: [[../Lenses/hadshar-extreme-power-concentration|Extreme power concentration]]: Rose Hadshar's profile for 80,000 Hours puts the power grabs, the economic forces and a third route, interference with what people know and believe, side by side. For the whole picture, read it up to the end of "Epistemic interference".
 
 ## Tests
 #### Question: Open

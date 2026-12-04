@@ -4,7 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand how AI progress can be measured by how long the tasks are that AI agents can complete. This measure is now widely used in arguments about how soon AI could do long, independent work. Know METR's time-horizon graph as the main example of it: be able to read what the graph shows, and know the main reasons to be careful about what it does and doesn't show.
+{++{"author":"Steven","timestamp":1796404927060}@@Understand the idea of AI systems having time horizons, measured by the length of the tasks they can complete. Task length is defined in terms of how long it takes human experts to complete. This measure of AI progress++}Understand how AI progress can be measured by how long the tasks are that AI agents can complete. This measure is now widely used in arguments about how soon AI could do long, independent work. Know METR's time-horizon graph as the main example of it: be able to read what the graph shows, and know the main reasons to be careful about what it does and doesn't show.
+
+METR's time-horizon graph comes up often in arguments about how soon AI could do long, independent work. If you know how to read the graph, and where it can mislead, you can weigh those arguments without either overclaiming what the trend shows or dismissing it.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what a model's time horizon measures.
@@ -38,6 +40,8 @@ Understand how AI progress can be measured by how long the tasks are that AI age
 
 %% Not covered here: what frontier systems can do now ([[Current AI capabilities]]); how benchmarks work and their general limits (Benchmarks); using the trend to argue AGI is near ([[Arguments for short timelines]]). %%
 
+%% Why this node, and why these parts: We're including this node because METR's time-horizon graph has become one of the most cited pieces of evidence in arguments about how soon AI agents could do long, autonomous work, including AI research, and it's often misread in both directions. We focus on reading the graph and its limits rather than current numbers, because the numbers date within months while the reading doesn't; the one ability on current figures is there so learners don't carry around an out-of-date "about an hour". The reasons for caution and the misreadings are what separate a fair use of the trend from overclaims and dismissals. We left out the timeline arguments built on the trend, which belong to the timelines and automated-research nodes, and general benchmark limits, which belong to Benchmarks. %%
+
 ## Self-check
 If someone showed you METR's graph of the length of tasks AI can do, could you say what it shows, what it doesn't, and roughly where the line is today?
 - Yes, all three. → mastered
@@ -50,19 +54,23 @@ If someone showed you METR's graph of the length of tasks AI can do, could you s
 - [[../_deprecated/Context Accelerator LOs/AI agents]]
 - [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because METR's time-horizon graph has become one of the most cited pieces of evidence in arguments about how soon AI agents could do long, autonomous work, including AI research, and it's often misread in both directions. We focus on reading the graph and its limits rather than current numbers, because the numbers date within months while the reading doesn't; the one ability on current figures is there so learners don't carry around an out-of-date "about an hour". The reasons for caution and the misreadings are what separate a fair use of the trend from overclaims and dismissals. We left out the timeline arguments built on the trend, which belong to the timelines and automated-research nodes, and general benchmark limits, which belong to Benchmarks. %%
-
-METR's time-horizon graph comes up often in arguments about how soon AI could do long, independent work. If you know how to read the graph, and where it can mislead, you can weigh those arguments without either overclaiming what the trend shows or dismissing it.
-
 ## Lenses
-Read METR's note on the limits of time horizon, for the reasons for caution and the common misreadings. If time horizons are new to you, read the AI Digest article first. If you're unsure what a straight line on a log-scale graph means, add How Long A Task, though its figures date from March 2025. The last two links are optional.
+One way to measure AI progress is by how long the tasks are that AI agents can complete: their time horizon. METR's time-horizon graph is the main example. If time horizons are new to you, start with the next lens: AI Digest's short, chart-led explainer of what a time horizon is and how fast it has been doubling.
 
-- [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]: AI Digest's short, chart-led explainer of what a time horizon is, the 7-month long-run doubling and the faster 4-month doubling since 2024, and where the line points if it holds; current to March 2026 (5 min).
-- [[../Lenses/AIF - How Long A Task|How Long A Task]]: guess first, then read METR's original write-up: how tasks are timed on skilled professionals, how the 50% horizon is fitted, and the same data on a linear and a log scale; its figures and doubling time date from March 2025 (15 min).
-- [[../Lenses/AIF - METR Time Horizons|METR's own note on the limits of time horizon]]: one of the paper's lead authors on what the metric does not show: not how long AI works alone, error bars of about 2x each way, mostly self-contained software tasks with much lower horizons in other domains, baseliners slower than top engineers, why a 50% horizon doesn't mean you can hand the work over, too few long tasks, and why extrapolating to months is fraught (January 2026, 10 min).
-- [[../Lenses/metr-task-completion-time-horizons-of-frontier-ai-models|METR's time-horizon FAQ]]: METR's method in brief (50% and 80% horizons, the task suite, who the human baseliners were) and its answers to the usual misreadings: why a 2-hour horizon isn't 2 hours of autonomy or any 2-hour job, why not 99%, and why an exponential fit; read from "Methodological Details" to the end of the FAQ (12 min).
-- [[../Lenses/lawrencec-were-actually-running-out-of-benchmarks-to-upper-bound-ai-capabilities|We're actually running out of benchmarks to upper bound AI capabilities (LessWrong)]]: a METR researcher, writing personally, on how frontier models now pass nearly every task in the suite, so the top estimates have huge upper error bars and longer tasks are very costly to add (April 2026, 7 min).
+- Optional: [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]
+
+On METR's graph, the trend is a straight line on a log scale. In the next lens, METR's original write-up shows how tasks are timed on skilled professionals, how the 50% horizon is fitted, and the same data on a linear and a log scale. Read it if you're unsure what a straight line on a log-scale graph means. Guess first, then read. Its figures date from March 2025.
+
+- Optional: [[../Lenses/AIF - How Long A Task|How Long A Task]]
+
+The graph is easy to misread. In the next lens, one of the METR paper's lead authors sets out what the metric does not show. It is not how long AI works alone, and its error bars are about 2x each way. The tasks are mostly self-contained software tasks, and a 50% horizon doesn't mean you can hand the work over.
+
+- [[../Lenses/AIF - METR Time Horizons|METR's own note on the limits of time horizon]]
+
+So a time horizon tells you how long a task an AI agent can complete half the time, on mostly software tasks. Be careful before you read more into it.
+
+- Going further: [[../Lenses/metr-task-completion-time-horizons-of-frontier-ai-models|METR's time-horizon FAQ]]: METR's method in brief and its answers to the usual misreadings, such as why a 2-hour horizon isn't 2 hours of autonomy or any 2-hour job. Read from "Methodological Details" to the end of the FAQ.
+- Going further: [[../Lenses/lawrencec-were-actually-running-out-of-benchmarks-to-upper-bound-ai-capabilities|We're actually running out of benchmarks to upper bound AI capabilities (LessWrong)]]: a METR researcher, writing personally, on how frontier models now pass nearly every task in the suite, so the top estimates have huge upper error bars.
 
 ## Tests
 #### Question: Choice

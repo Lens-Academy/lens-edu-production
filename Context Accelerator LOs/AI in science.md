@@ -6,6 +6,8 @@ courses:
 ---
 Know how AI is already changing scientific research. This matters because faster science is one of the main benefits people hope to get from AI, and it is also one of the routes to dangerous capabilities. Be aware of the main examples, from predicting the structure of proteins to proving results in mathematics. Be aware too of what still limits how much AI can change research, and of how the same tools can help people design toxins or pathogens.
 
+Faster science is one of the main reasons people want advanced AI, and some of the same tools could help people make dangerous weapons. If you know real examples, and what still holds AI back, you can follow both sides of that and judge the claims you hear.
+
 **What you'll be able to do:**
 - Given one of the **examples**, say in a sentence or two what AI did, in which field, and whether it came from a specialised scientific model or a general-purpose one.
 - Given one of the **dual-use cases**, say in a sentence or two what it showed AI could do, and what dangerous capability that points to.
@@ -32,6 +34,8 @@ Know how AI is already changing scientific research. This matters because faster
 
 %% Not covered here: AI speeding up AI research itself ([[Automated AI research]]); how AI could help make biological weapons, what evaluations found, and defenses (AI and biorisk); weighing AI's benefits against its risks (Benefits vs. risks). %%
 
+%% Why this node, and why these parts: We're including this node because faster science, especially medicine, is one of the main reasons people want advanced AI, and AI for biology is also one of the clearest routes to catastrophic misuse, so learners need concrete examples of both to follow either argument. The examples are there because they're the ones people cite, and we flag specialised vs. general-purpose because general models' gains spread across fields, which matters more for risk. The dual-use cases make the misuse route concrete without going into how; the detail and the policy side belong to AI and biorisk. The limits are there so learners can answer claims that AI will transform science overnight. We left out materials discovery and drug-pipeline figures as less widely known or harder to state reliably, and AI R&D, which is its own node. %%
+
 ## Self-check
 How well could you describe what AI is already doing in science, and where that could become dangerous?
 - Well. I could give several examples across fields, what still limits them, and the dual-use risks. → mastered
@@ -44,22 +48,26 @@ How well could you describe what AI is already doing in science, and where that 
 ## Helpful first
 - [[../_deprecated/Context Accelerator LOs/Machine learning]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because faster science, especially medicine, is one of the main reasons people want advanced AI, and AI for biology is also one of the clearest routes to catastrophic misuse, so learners need concrete examples of both to follow either argument. The examples are there because they're the ones people cite, and we flag specialised vs. general-purpose because general models' gains spread across fields, which matters more for risk. The dual-use cases make the misuse route concrete without going into how; the detail and the policy side belong to AI and biorisk. The limits are there so learners can answer claims that AI will transform science overnight. We left out materials discovery and drug-pipeline figures as less widely known or harder to state reliably, and AI R&D, which is its own node. %%
-
-Faster science is one of the main reasons people want advanced AI, and some of the same tools could help people make dangerous weapons. If you know real examples, and what still holds AI back, you can follow both sides of that and judge the claims you hear.
-
 ## Lenses
-Read the named parts of Machines of Loving Grace. If you haven't followed AI's recent results in mathematics, or how claims about them get checked, add the Erdős article. If the dual-use cases are new to you, read the named parts of Misuse Risks. For any example you don't know, skim the link that covers it.
+AI is already changing how science is done, and faster science is one of the main hopes for AI. Start with the next lens: Machines of Loving Grace, in which Anthropic's CEO, a leading optimist, says why faster science is a main hope for AI. He also says what limits how fast even very smart AI can speed it up: slow experiments, missing data, complexity and human rules. Read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health".
 
-- [[../Lenses/nobelprize-org-nobel-prize-in-chemistry-2024|They have revealed proteins' secrets through computing and artificial intelligence (Nobel Prize)]]: the plain story behind the 2024 chemistry prize, shared between AlphaFold's protein structure predictions (Hassabis, Jumper) and David Baker's computational design of new proteins, and why each matters for medicine and research (October 2024, 12 min).
-- [[../Lenses/kakaes-why-the-legendary-erd-s-problems-are-falling-to-ai|Why the Legendary Erdős Problems Are Falling to AI (Quanta Magazine)]]: general-purpose models from OpenAI and Google DeepMind solving open problems in mathematics, how mathematicians checked which results were genuine and which were rediscoveries or overclaims, and the worry about long AI papers nobody has read (August 2026, 18 min).
-- [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]: Anthropic's CEO on why faster science is a main hope for AI, and on what limits how fast even very smart AI can speed it up: slow experiments, missing data, complexity and human rules; the view of a leading optimist; read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health" (October 2024, 15 min).
-- [[../Lenses/AI Safety Atlas - Risks - Misuse Risks|Misuse Risks]]: how the AI tools that help design medicines can also lower barriers to biological weapons, including a drug-discovery model turned to propose 40,000 toxic molecules in six hours and chatbots helping non-experts; read the introduction and the "Bio Risk" section only (10 min).
-- [[../Lenses/quanta-magazine-transformation|A claimed proof of the Riemann hypothesis (Quanta Magazine)]]: the November 2026 announcement by an Anthropic mathematician working with Claude, the 17-million-line Lean proof that experts have checked, and why mathematicians still don't understand the argument (November 2026, 4 min).
-- [[../Lenses/jes-s-ai-generated-its-first-working-genome-a-tiny-bacteria-killer|AI generated its first working genome: a tiny bacteria killer (Science News)]]: Arc Institute's Evo models designing whole virus genomes, 16 of which worked against E. coli, and why the team kept human viruses out of the training data (October 2025, 4 min).
-- [[../Lenses/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting|GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)]]: how a model that learns from four decades of past weather, rather than solving physics equations, beat the leading conventional forecast and runs in under a minute; the developer's own account (November 2023, 5 min).
-- [[../Lenses/gottweis-accelerating-scientific-breakthroughs-with-an-ai-co-scientist|Accelerating scientific breakthroughs with an AI co-scientist (Google Research)]]: a system of agents built on a general-purpose model (Gemini) that searches the literature, proposes and ranks hypotheses, and in one case reached a lab's unpublished finding on antibiotic resistance; the developer's own account (February 2025, 6 min).
+- [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]
+
+General-purpose models now solve open problems in mathematics. In the next lens, Quanta Magazine reports on models from OpenAI and Google DeepMind doing this, and on how mathematicians checked which results were genuine and which were rediscoveries or overclaims. Read it if you haven't followed AI's recent results in mathematics, or how claims about them get checked.
+
+- Optional: [[../Lenses/kakaes-why-the-legendary-erd-s-problems-are-falling-to-ai|Why the Legendary Erdős Problems Are Falling to AI (Quanta Magazine)]]
+
+The AI tools that help design medicines can also lower barriers to biological weapons. In the next lens, the AI Safety Atlas describes a drug-discovery model turned to propose 40,000 toxic molecules in six hours, and chatbots helping non-experts. Read it if these dual-use cases are new to you: the introduction and the "Bio Risk" section only.
+
+- Optional: [[../Lenses/AI Safety Atlas - Risks - Misuse Risks|Misuse Risks]]
+
+So AI can speed up research, but slow experiments, missing data and human rules still limit it, and the same tools can help people design toxins or pathogens. For any example below that you don't know, skim the lens that covers it.
+
+- Going further: [[../Lenses/nobelprize-org-nobel-prize-in-chemistry-2024|They have revealed proteins' secrets through computing and artificial intelligence (Nobel Prize)]]: the plain story behind the 2024 chemistry prize, shared between AlphaFold's protein structure predictions and David Baker's computational design of new proteins.
+- Going further: [[../Lenses/quanta-magazine-transformation|A claimed proof of the Riemann hypothesis (Quanta Magazine)]]: the November 2026 announcement by an Anthropic mathematician working with Claude, and the 17-million-line Lean proof that experts have checked.
+- Going further: [[../Lenses/jes-s-ai-generated-its-first-working-genome-a-tiny-bacteria-killer|AI generated its first working genome: a tiny bacteria killer (Science News)]]: Arc Institute's Evo models designing whole virus genomes, 16 of which worked against E. coli, and why the team kept human viruses out of the training data.
+- Going further: [[../Lenses/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting|GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)]]: how a model that learns from four decades of past weather beat the leading conventional forecast and runs in under a minute. The developer's own account.
+- Going further: [[../Lenses/gottweis-accelerating-scientific-breakthroughs-with-an-ai-co-scientist|Accelerating scientific breakthroughs with an AI co-scientist (Google Research)]]: agents built on Gemini that search the literature and propose and rank hypotheses; in one case they reached a lab's unpublished finding on antibiotic resistance. The developer's own account.
 
 ## Tests
 #### Question: Choice

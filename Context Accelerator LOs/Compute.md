@@ -4,7 +4,9 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand compute, the raw computing power that AI systems are trained and run on, and why it is one of the main inputs to AI progress. Learn the basic vocabulary of chips, data centers and the units compute is measured in. You should know it well enough to follow claims about how much compute a model took or how much a company has, and to compare those claims.
+Understand what compute is and how it's a key input to AI progress. Know the basic vocabulary of computing hardware, chips, and data centers. Know how computing power is quantified, what the units mean, and the difference between total amounts and rates of computation.
+
+You need all this to interpret news reports, timelines arguments, and governance proposals. Compute is a central part of the AI conversation, and understanding it prepares you for later topics on compute trends and compute governance.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, or a sentence that uses it, say in a sentence what it means.
@@ -30,6 +32,8 @@ Understand compute, the raw computing power that AI systems are trained and run 
 
 %% Not covered here: how fast training compute has grown ([[Growth in training compute]]); how capability improves with compute ([[Scaling laws]]); why compute is a lever for governance (Compute governance). %%
 
+%% Why this node, and why these parts: We're including this node because much of the talk about AI progress and policy is in terms of compute (how many chips a company has, how much compute a model took, compute thresholds in regulation), and learners can't follow it without the basic terms; several later nodes (Growth in training compute, Compute governance, AI chip supply chain, Data centers and energy) assume them. The key terms are a bag of vocabulary, as the scope note allows, at the level of saying what each means. The FLOP vs. FLOP/s and powers-of-ten ability is there because mixing up amounts and rates, and misreading orders of magnitude, are common ways people misread compute figures. H100-equivalents get an ability of their own because chip counts are quoted constantly and aren't comparable across chip generations. The uses of compute give the "why it's a key input" part without going into scaling, which belongs to Scaling laws. We left out current figures (they date fast and belong to Growth in training compute), the supply chain and energy (their own nodes), and why compute is easy to govern (Compute governance). %%
+
 ## Self-check
 How comfortable are you with claims like "trained on 10²⁶ FLOP" or "has 500,000 H100-equivalents"?
 - Very. I know what each means and could compare two such figures. → mastered
@@ -42,18 +46,22 @@ How comfortable are you with claims like "trained on 10²⁶ FLOP" or "has 500,0
 ## Helpful first
 - [[../_deprecated/Context Accelerator LOs/Training vs. inference]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because much of the talk about AI progress and policy is in terms of compute (how many chips a company has, how much compute a model took, compute thresholds in regulation), and learners can't follow it without the basic terms; several later nodes (Growth in training compute, Compute governance, AI chip supply chain, Data centers and energy) assume them. The key terms are a bag of vocabulary, as the scope note allows, at the level of saying what each means. The FLOP vs. FLOP/s and powers-of-ten ability is there because mixing up amounts and rates, and misreading orders of magnitude, are common ways people misread compute figures. H100-equivalents get an ability of their own because chip counts are quoted constantly and aren't comparable across chip generations. The uses of compute give the "why it's a key input" part without going into scaling, which belongs to Scaling laws. We left out current figures (they date fast and belong to Growth in training compute), the supply chain and energy (their own nodes), and why compute is easy to govern (Compute governance). %%
-
-A lot of the discussion about AI progress and AI policy is framed in terms of compute. If you know the basic terms, you can follow and compare the claims people make, and you'll be ready for later topics on compute trends and compute governance.
-
 ## Lenses
-Read the named sections of the Heim article. Add the Engine explainer if you're unsure how FLOP differs from FLOP/s, or how to read figures like 10²⁴. If you don't know why AI runs on GPUs rather than ordinary processors, read the CSET introduction. The Epoch article is optional.
+Compute is the calculation that AI runs on. Lennart Heim separates compute, a quantity of operations, from computing power, a rate. Start with the next lens: Heim's article on what compute is, the chips that supply it, and how it drives AI progress together with data and algorithms. Read sections 1 and 2.1, and skip the trend figures.
 
-- [[../Lenses/lennart-what-is-compute-transformative-ai-and-compute-14|What Is Compute? (LessWrong)]]: Lennart Heim on compute as a quantity of operations vs. computing power as a rate, chips as logic, memory and interconnect, compute for training, experiments and inference, and compute alongside data and algorithms as a driver of AI progress; read sections 1 and 2.1, skip the trend figures (September 2021, 15 min).
-- [[../Lenses/user-ai-essentials-what-is-compute-and-how-is-it-measured|AI Essentials: What Is Compute and How Is It Measured? (Engine)]]: a short plain-language explainer of FLOP as an amount of work vs. FLOP/s as a speed, why the two names get confused, and what figures like 10²⁴ and 10²⁶ mean; its US 10²⁶ executive-order threshold has since been revoked (October 2024, 5 min).
-- [[../Lenses/khan-ai-chips-what-they-are-and-why-they-matter|AI Chips: What They Are and Why They Matter (CSET)]]: why AI runs on GPUs and other specialized AI accelerators that do many calculations in parallel, rather than on CPUs, and why only state-of-the-art chips are cost-effective at the frontier; read the "Introduction and Summary" (pp. 3–7 of the full report) (April 2020, 10 min).
-- [[../Lenses/cottier-topic-overview-ai-data-centers|What You Need to Know About AI Data Centers (Epoch AI)]]: what a frontier AI data center is, why power is the key number, and why racks of tightly networked chips need liquid cooling; its site and gigawatt figures are as of late 2025 (updated November 2025, 20 min).
+- [[../Lenses/lennart-what-is-compute-transformative-ai-and-compute-14|What Is Compute? (LessWrong)]]
+
+Compute is counted in FLOP, an amount of work, and computing power in FLOP/s, a speed. The two names are easy to confuse. The next lens is a short explainer of the difference, and of what figures like 10²⁴ and 10²⁶ mean. Read it if you're unsure how FLOP differs from FLOP/s. The US threshold of 10²⁶ that it mentions has since been revoked.
+
+- Optional: [[../Lenses/user-ai-essentials-what-is-compute-and-how-is-it-measured|AI Essentials: What Is Compute and How Is It Measured? (Engine)]]
+
+AI runs on GPUs and other specialized chips rather than on ordinary processors. The next lens, from CSET, explains why: these chips do many calculations in parallel, and only the newest chips are cost-effective at the frontier. Read it if you don't know why AI runs on GPUs. Read the "Introduction and Summary" (pp. 3–7 of the full report).
+
+- Optional: [[../Lenses/khan-ai-chips-what-they-are-and-why-they-matter|AI Chips: What They Are and Why They Matter (CSET)]]
+
+So compute is an amount of work, done by specialized chips. Together with data and algorithms, it drives AI progress.
+
+- Going further: [[../Lenses/cottier-topic-overview-ai-data-centers|What You Need to Know About AI Data Centers (Epoch AI)]]: what a frontier AI data center is, why power is the key number, and why racks of tightly networked chips need liquid cooling. Its site and gigawatt figures are as of late 2025.
 
 ## Tests
 #### Question: Open

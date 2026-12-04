@@ -4,7 +4,9 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand probabilities as degrees of belief. Then you can read an estimate like "a 10% risk of AI catastrophe" for what it is: a statement of someone's uncertainty, not a frequency that someone has measured. Be able to say what such a number claims and what it doesn't, and to correct the common ways people misread it.
+Understand the idea of probabilities as degrees of belief. Be able to explain what people mean by "a 10% risk of AI catastrophe", and be aware of ways such a claim could be misread.
+
+Probabilities are a mathematical structure that can be interpreted in different ways. In the culture around AI safety, forecasting, and the rationalist community, probabilities often express degrees of belief. Understanding probability claims that way, instead of as hard facts about frequencies or model outputs, or as totally meaningless, avoids common confusions.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what it means to treat a probability as a degree of belief, and how that differs from a frequency measured over many repeated cases.
@@ -22,6 +24,8 @@ Understand probabilities as degrees of belief. Then you can read an estimate lik
 
 %% Not covered here: the actual estimates of AI risk and how far they spread ([[Probability of AI catastrophe]]); how to judge and score someone's estimates (Calibration); how degrees of belief should change with evidence (Bayesian updating). %%
 
+%% Why this node, and why these parts: We're including this node because almost every number learners will meet about AI risk and timelines is a personal estimate, and people both over-read these numbers as measurements and dismiss them as meaningless. The core contrast between degree of belief and measured frequency is what makes both mistakes visible, so it comes first, with a classification ability to make it concrete. The abilities on what a single estimate claims and on why two people can reasonably differ prepare learners to follow disagreements over p(doom) without concluding that someone must be lying or that the numbers are worthless. Words vs. numbers is included because it's the main practical reason people state probabilities at all. The misreadings are the ones that come up in conversations about AI risk and that people on all sides would accept are mistakes. We left out the philosophy of interpretations of probability and the formal theory, which don't change what learners do, and the actual estimates, which belong to Probability of AI catastrophe. %%
+
 ## Self-check
 When someone gives a number like "a 10% chance of AI catastrophe", how well do you understand what kind of number that is?
 - Well. I could explain it to a sceptic, and I put numbers like that on my own beliefs. → mastered
@@ -34,18 +38,22 @@ When someone gives a number like "a 10% chance of AI catastrophe", how well do y
 ## Helpful first
 - [[../_deprecated/Context Accelerator LOs/Bayesian updating]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because almost every number learners will meet about AI risk and timelines is a personal estimate, and people both over-read these numbers as measurements and dismiss them as meaningless. The core contrast between degree of belief and measured frequency is what makes both mistakes visible, so it comes first, with a classification ability to make it concrete. The abilities on what a single estimate claims and on why two people can reasonably differ prepare learners to follow disagreements over p(doom) without concluding that someone must be lying or that the numbers are worthless. Words vs. numbers is included because it's the main practical reason people state probabilities at all. The misreadings are the ones that come up in conversations about AI risk and that people on all sides would accept are mistakes. We left out the philosophy of interpretations of probability and the formal theory, which don't change what learners do, and the actual estimates, which belong to Probability of AI catastrophe. %%
-
-Most numbers you'll see about AI risk are people's degrees of belief, not measurements. Once you understand that, you can follow what the numbers actually claim, without either treating them as hard fact or dismissing them as meaningless.
-
 ## Lenses
-Read the short AISafety.info piece to see how degrees of belief apply to AI-risk numbers, then the ACX essay, which answers most of the misreadings in the summary. If you're unsure why two well-informed people can give different numbers for the same event, add the LessWrong post. The Kent essay is optional.
+People put numbers on events that have never happened, such as AI destroying humanity. Such a number is a degree of belief: how strongly someone expects the event, given what they know. Start with the next lens: a short primer from AISafety.info on reading an AI-risk number this way, not as a past frequency or the output of a formal model.
 
-- [[../Lenses/alexander-in-continued-defense-of-non-frequentist-probabilities|In Continued Defense Of Non-Frequentist Probabilities (Astral Codex Ten)]]: why it makes sense to put a probability on a one-off event like AI destroying humanity, why 50% isn't the default for "it either happens or it doesn't", why a number says more than "unlikely", and why forecasters' numbers are still useful (March 2024, 12 min).
-- [[../Lenses/aisafety-what-is-p-doom|What is "p(doom)"? (AISafety.info)]]: a short primer on reading an AI-risk number as a degree of belief, not a past frequency or the output of a formal model, with a sports example of a game never played before and why people state numbers instead of words like "optimistic" (February 2025, 3 min).
-- [[../Lenses/yudkowsky-probability-is-in-the-mind|Probability is in the Mind (LessWrong)]]: probability as a description of what you know, not a property of the world; a biased coin and simple puzzles show why people with different information rightly give different numbers (March 2008, 7 min).
-- [[../Lenses/cia-words-of-estimative-probability|Words of Estimative Probability (CIA, Sherman Kent)]]: a classic intelligence-analysis essay on how the phrase "serious possibility" was read as anything from 20% to 80%, and a proposal to tie estimative words to numbers (1964, 15 min).
+- [[../Lenses/aisafety-what-is-p-doom|What is "p(doom)"? (AISafety.info)]]
+
+That primer said what such a number is. In the next lens, Scott Alexander answers the common objections: why a one-off event can have a probability, why 50% isn't the default for "it either happens or it doesn't", and why a number says more than "unlikely".
+
+- [[../Lenses/alexander-in-continued-defense-of-non-frequentist-probabilities|In Continued Defense Of Non-Frequentist Probabilities (Astral Codex Ten)]]
+
+Two well-informed people can give different numbers for the same event. In the next lens, Eliezer Yudkowsky describes probability as what you know, not a property of the world, and uses a biased coin and simple puzzles to show why. Read it if you're unsure why their numbers can differ.
+
+- Optional: [[../Lenses/yudkowsky-probability-is-in-the-mind|Probability is in the Mind (LessWrong)]]
+
+So a number for AI risk states one person's uncertainty. It is not a measurement, and it is not meaningless either.
+
+- Going further: [[../Lenses/cia-words-of-estimative-probability|Words of Estimative Probability (CIA, Sherman Kent)]]: a classic intelligence-analysis essay. Readers took the phrase "serious possibility" to mean anything from 20% to 80%, so Kent proposes tying such words to numbers.
 
 ## Tests
 #### Question: Open
