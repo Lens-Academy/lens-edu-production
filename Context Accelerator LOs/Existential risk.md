@@ -4,7 +4,9 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what people mean by existential risk, and why they treat it as a different category from other disasters, even very severe ones. An existential catastrophe is one that would permanently destroy humanity's long-term potential. Know that this covers more than human extinction. Be able to place a risk on scales of scope and severity, and see where the AI risks that people call existential fit among other concerns about AI.
+Understand what people mean by existential risk, how it's different from major or even catastrophic risks in general, and why some people treat it as an important category. An existential disaster is one that permanently ruins humanity's long-term potential, without the possibility of recovery. Understand that existential risk isn't synonymous with human extinction, and be able to name non-extinction existential disasters. Understand how existential risks from AI fit in with other AI concerns.
+
+The concept of existential risk comes up all the time in discussions of long-term strategy and prioritization. If you think existential risks deserve special attention, you can seek out projects that most help reduce them; if not, understanding the concept will still help you understand the choices of those who do prioritize them.
 
 **What you'll be able to do:**
 - When asked, say in a sentence what existential risk is, and what makes a catastrophe existential rather than a global catastrophe that humanity can recover from.
@@ -41,6 +43,8 @@ Understand what people mean by existential risk, and why they treat it as a diff
 
 %% Not covered here: whether attention to existential risk distracts from current harms (Present harms vs. x-risk); how likely an existential catastrophe from AI is ([[Probability of AI catastrophe]]); existential security as the goal (Endgames). %%
 
+%% Why this node, and why these parts: We're including this node because "existential risk" is the term the whole course is organized around, and people use it loosely, either to mean only extinction or in the everyday sense of "a big threat to something". The definition and the forms of catastrophe are there so learners know it covers permanent dystopia and permanent disempowerment as well as extinction, which matters for AI because many takeover stories aren't extinction stories. Bostrom's scope and severity scales and Parfit's 99% vs. 100% comparison are the standard tools for saying why an unrecoverable catastrophe is in a different class from a recoverable one, which is the core of why people prioritize these risks. The AI concerns list is the scope note's "briefly": enough to place familiar worries without restaging the present-harms debate. We left out the moral argument for prioritizing the long-term future (Longtermism), probability estimates (Probability of AI catastrophe) and s-risks (their own node). %%
+
 ## Self-check
 How much does the difference between a catastrophe and an existential catastrophe shape your thinking?
 - I think about it all the time. It shapes what I work on, and I notice it in other people's work. → mastered
@@ -52,19 +56,26 @@ How much does the difference between a catastrophe and an existential catastroph
 
 ## Helpful first
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because "existential risk" is the term the whole course is organized around, and people use it loosely, either to mean only extinction or in the everyday sense of "a big threat to something". The definition and the forms of catastrophe are there so learners know it covers permanent dystopia and permanent disempowerment as well as extinction, which matters for AI because many takeover stories aren't extinction stories. Bostrom's scope and severity scales and Parfit's 99% vs. 100% comparison are the standard tools for saying why an unrecoverable catastrophe is in a different class from a recoverable one, which is the core of why people prioritize these risks. The AI concerns list is the scope note's "briefly": enough to place familiar worries without restaging the present-harms debate. We left out the moral argument for prioritizing the long-term future (Longtermism), probability estimates (Probability of AI catastrophe) and s-risks (their own node). %%
-
-If you know what makes a risk existential, and how that differs from severe but recoverable disasters and from other AI harms, you can see why some people give these risks special priority. You can also talk about them without talking past others.
-
 ## Lenses
-Read section 1 of Bostrom, stopping after Parfit's comparison of three outcomes, and the AISafety.info article for how the idea applies to AI. If it's new to you that an existential catastrophe can leave people alive, as in an unrecoverable collapse or a permanent dictatorship, read the Ord talk or watch the video. The exercise is optional.
+Nick Bostrom gave the classic definition of an existential risk. Start with the next lens: section 1 of his paper (pp. 15–19). It sorts risks on a grid by scope and severity, compares three outcomes from Derek Parfit, and names four classes of existential risk. Stop after Parfit's comparison of three outcomes.
 
-- [[../Lenses/effective-altruism-the-precipice-existential-risk-and-the-future-of-humanity-toby-ord-ea-global-virtual-2020|Existential Risk and the Future of Humanity (Toby Ord, EA Global talk)]]: Toby Ord's talk on what counts as an existential catastrophe (extinction, a "world in ruins", a "world in chains"), five reasons it would be uniquely bad, and why human-made risks far outweigh natural ones (EA Global London 2019, posted March 2020, 17 min).
-- [[../Lenses/bostrom-existential-risk-prevention-as-global-priority|Existential Risk Prevention as Global Priority (Nick Bostrom)]]: the classic definition, the scope-by-severity grid (personal to pan-generational, imperceptible to crushing), Parfit's peace / 99% / 100% comparison, and Bostrom's four classes of existential risk; read section 1 (pp. 15–19) (2013, 20 min).
-- [[../Lenses/aisafety-9-defeat-may-be-irreversibly-catastrophic|Defeat may be irreversibly catastrophic (AISafety.info)]]: why an AI takeover, unlike a pandemic or nuclear war, would be permanent, and why a future run by misaligned AI loses humanity's potential even if humans survive (April 2025, 3 min).
-- [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]: an "unrecoverable dystopia" as an existential catastrophe that people survive, and how AI surveillance and censorship could make one possible (about 20 min).
-- [[../Lenses/ai-risk-scope-severity|AI risk scope and severity exercise]]: place 15 AI concerns, from job loss and privacy to takeover and value lock-in, on Bostrom's grid and see which land in the existential zone (interactive, 15 min).
+- [[../Lenses/bostrom-existential-risk-prevention-as-global-priority|Existential Risk Prevention as Global Priority (Nick Bostrom)]]
+
+In the next lens, AISafety.info applies the idea to AI. It explains why an AI takeover, unlike a pandemic or nuclear war, would be permanent, and why a future run by misaligned AI loses humanity's potential even if humans survive.
+
+- [[../Lenses/aisafety-9-defeat-may-be-irreversibly-catastrophic|Defeat may be irreversibly catastrophic (AISafety.info)]]
+
+An existential catastrophe can also leave people alive, as in an unrecoverable collapse or a permanent dictatorship. In the next lens, Toby Ord calls these a "world in ruins" and a "world in chains". He also gives five reasons such a catastrophe would be uniquely bad, and argues that human-made risks far outweigh natural ones. If this idea is new to you, watch his talk, or watch the video after it instead.
+
+- Optional: [[../Lenses/effective-altruism-the-precipice-existential-risk-and-the-future-of-humanity-toby-ord-ea-global-virtual-2020|Existential Risk and the Future of Humanity (Toby Ord, EA Global talk)]]
+
+The video in the next lens makes the same point with one case: an unrecoverable dystopia that people survive, and how AI surveillance and censorship could make one possible.
+
+- Optional: [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]
+
+So an existential catastrophe is about the whole future: extinction counts, and so do a world in ruins and a world in chains.
+
+- Going further: [[../Lenses/ai-risk-scope-severity|AI risk scope and severity exercise]]: an interactive exercise. Place 15 AI concerns, from job loss and privacy to takeover and value lock-in, on Bostrom's grid, and see which land in the existential zone.
 
 ## Tests
 #### Question: Open

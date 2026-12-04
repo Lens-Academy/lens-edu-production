@@ -4,7 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the main reasons some people think AGI is further off than the few years that many forecasters close to the AI labs now expect, so that you can weigh these reasons fairly against the case for short timelines. The reasons point to abilities that current AI still lacks, to limits on training data and computing power, and to how slowly new technology spreads through the economy. People who expect shorter timelines have a reply to each of these arguments.
+Understand why some people think AGI is still many years away, in contrast with the few years now predicted by many forecasters. They point to abilities that current AI still lacks, to limits on training data and computing power, and to the slow spread of new technology through the economy. Understand these arguments and the replies from advocates of short timelines.
+
+Timeline uncertainty is a major part of the AI safety conversation. If timelines are long, that changes which strategies we can expect to pay off. It would make longer-term plans relatively more valuable compared to their value in the short-timelines future. Whether timelines are short or long, understanding the arguments lets you follow conversations and form a more accurate view. 
 
 **What you'll be able to do:**
 - Given one of the **arguments for long timelines**, or a remark that alludes to one, say in a sentence or two what it claims.
@@ -26,6 +28,8 @@ Understand the main reasons some people think AGI is further off than the few ye
 
 %% Not covered here: what current forecasts say and how far apart they are ([[Timeline forecasts]]); whether pretraining scaling has stalled ([[Scaling laws]]); the view that AI is a normal technology, as a whole ([[AI as normal technology]]). %%
 
+%% Why this node, and why these parts: When AGI arrives changes which research, policies and careers make sense, and as of late 2026 most of the forecasts people hear are short, so learners need to know what the other side rests on to weigh the short-timelines case rather than defer to it or dismiss it, and to plan for more than one future. The course has a node for short timelines, and this one keeps the topic balanced. We kept to the three kinds of argument the scope note names (missing capabilities, data and compute limits, slow adoption), with the compute bottleneck on automated AI research as the long-timelines answer to the strongest current short-timelines argument. We included the replies because, on a contested topic, knowing an argument means knowing what the other side says and what evidence would settle it. The confusions are ones both sides would call mistakes, chiefly treating "not within five years" as "not for decades" or "no hurry". We left out the outside-view argument from past failed predictions (Inside vs. outside view), diminishing returns to scaling (Scaling laws), and claims that lab forecasts are hype. %%
+
 ## Self-check
 How well could you lay out the case that AGI is further off, and how the other side replies?
 - Well. I could give the main arguments and the usual reply to each. → mastered
@@ -40,20 +44,27 @@ How well could you lay out the case that AGI is further off, and how the other s
 - [[../_deprecated/Context Accelerator LOs/Jagged capabilities]]
 - [[Arguments for short timelines]]
 
-## Why it matters
-%% Why this node, and why these parts: When AGI arrives changes which research, policies and careers make sense, and as of late 2026 most of the forecasts people hear are short, so learners need to know what the other side rests on to weigh the short-timelines case rather than defer to it or dismiss it, and to plan for more than one future. The course has a node for short timelines, and this one keeps the topic balanced. We kept to the three kinds of argument the scope note names (missing capabilities, data and compute limits, slow adoption), with the compute bottleneck on automated AI research as the long-timelines answer to the strongest current short-timelines argument. We included the replies because, on a contested topic, knowing an argument means knowing what the other side says and what evidence would settle it. The confusions are ones both sides would call mistakes, chiefly treating "not within five years" as "not for decades" or "no hurry". We left out the outside-view argument from past failed predictions (Inside vs. outside view), diminishing returns to scaling (Scaling laws), and claims that lab forecasts are hype. %%
-
-Most of the forecasts you'll hear now say AGI is a few years away. If you know the best case that it's further off, you can weigh those forecasts fairly instead of simply deferring to them or dismissing them, and you can plan for more than one possible future.
-
 ## Lenses
-Watch the two named chapters of the podcast. If the arguments in the summary are new to you, skim the 80,000 Hours article first. Add the Dwarkesh essay if you haven't met the continual-learning argument, and Part I of Narayanan and Kapoor if you haven't met the argument that new technology spreads slowly through the economy. The two Epoch readings are optional.
+Some people think AGI could still be decades away. Their reasons include abilities AI still lacks, limits on investment, chips and data around 2030, and doubts that AI automating its own research brings fast breakthroughs. If these arguments are new to you, start with the next lens: a short overview from 80,000 Hours. Skim it.
 
-- [[../Lenses/qureshi-3-reasons-agi-might-still-be-decades-away|3 reasons AGI might still be decades away (80,000 Hours)]]: a short overview of the main reasons: missing abilities such as learning from experience and long independent work, bottlenecks in investment, chips and data around 2030, doubts that automating AI research brings fast breakthroughs, and a world not acting as if AGI is near. It ends on why AI risk work is urgent either way (June 2025, 5 min).
-- [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]: Rob Wiblin on which long-timelines arguments still stand after 2026's progress: AI still struggles with open-ended, messy work like running a business, and compute may blunt the speed-up from automated AI research. Watch "Exhibit 5: AI still struggles to run a business" (23:02–33:48) and "Four reasons long timelines are still possible" (44:25–48:00) (August 2026, 15 min).
-- [[../Lenses/dwarkesh-patel-why-i-dont-think-agi-is-right-around-the-corner|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]: the case that models can't learn on the job the way a new employee does (continual learning), doubts about reliable computer-use agents, and why compute growth hitting limits around 2030 makes AGI more likely this decade than in any single later year (June 2025, 12 min).
-- [[../Lenses/AIF - The Case for Multi-Decade AI Timelines|The Case for Multi-Decade AI Timelines]]: Epoch's Ege Erdil argues for about 20 years to full automation of remote work: he extrapolates AI revenue rather than impressiveness, argues that compute for experiments would bottleneck AI automating its own research, and uses Moravec's paradox to argue that agentic tasks will stay slow and expensive. A multi-decade view from a leading proponent (April 2025, 15 min).
-- [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology]]: Narayanan and Kapoor, critics of AI safety arguments, on why AI's impact spreads slowly: they separate progress in AI methods from applications and adoption, and use electricity's decades-long diffusion as a guide. Read Part I, "The Speed of Progress" (April 2025, 25 min).
-- [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI Scaling Continue Through 2030?]]: Epoch's analysis of power, chips, data and latency as limits on training compute; it finds scaling can likely continue to 2030 but would need vastly more power and chips beyond it, and that synthetic data may push back the data wall. Read the introduction, up to "Bottom line" (August 2024, 10 min).
+- Optional: [[../Lenses/qureshi-3-reasons-agi-might-still-be-decades-away|3 reasons AGI might still be decades away (80,000 Hours)]]
+
+In the next lens, a podcast, Rob Wiblin asks which of these arguments still stand after 2026's progress. AI still struggles with open-ended, messy work such as running a business, and limits on compute may slow the speed-up from AI doing AI research. Watch "Exhibit 5: AI still struggles to run a business" (23:02–33:48) and "Four reasons long timelines are still possible" (44:25–48:00).
+
+- [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]
+
+One of the missing abilities is learning on the job. In the next lens, Dwarkesh Patel argues that models can't learn from experience the way a new employee does. Read it if you haven't met this continual-learning argument.
+
+- Optional: [[../Lenses/dwarkesh-patel-why-i-dont-think-agi-is-right-around-the-corner|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]
+
+Even capable AI may change the world slowly. In the next lens, Arvind Narayanan and Sayash Kapoor, critics of AI safety arguments, separate progress in AI methods from its use, and take electricity's decades-long spread as a guide. If you haven't met the argument that new technology spreads slowly through the economy, read Part I, "The Speed of Progress".
+
+- Optional: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology]]
+
+So the case for long timelines rests on missing abilities, on limits to compute and data, and on slow adoption.
+
+- Going further: [[../Lenses/AIF - The Case for Multi-Decade AI Timelines|The Case for Multi-Decade AI Timelines]]: Epoch's Ege Erdil, a leading proponent of a multi-decade view, argues for about 20 years to full automation of remote work.
+- Going further: [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI Scaling Continue Through 2030?]]: Epoch's analysis of power, chips, data and latency as limits on training compute. Read the introduction, up to "Bottom line".
 
 ## Tests
 #### Question: Open

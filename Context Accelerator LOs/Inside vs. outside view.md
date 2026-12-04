@@ -4,7 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the two ways of forecasting how something will turn out. The inside view reasons from the details of the case itself. The outside view reasons from how comparable cases turned out. Be aware of the comparisons people draw for AI, such as past predictions of doom, earlier technologies or the arrival of humans. Be able to point out that much of the disagreement about AI is itself a disagreement over which of these comparisons fits. Here "inside view" means reasoning from the details of the case, not your own independent impression.
+Understand two approaches to forecasting: the inside view, which reasons from the details of the case itself, and the outside view, which reasons from how comparable cases turned out. Be aware that the outside view reaches different conclusions depending on your choice of reference class. Know about some reference classes people use for AI risk, such as earlier technological revolutions, and humans meeting less intelligent species. Also distinguish this sense of "inside view" from the sense of "having your own model as opposed to deferring to others".
+
+These concepts help you reason more accurately about the likely consequences of advanced AI, instead of focusing on a single reference class that may not have advanced AI as a typical member.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, say in a sentence what it means.
@@ -39,6 +41,8 @@ Understand the two ways of forecasting how something will turn out. The inside v
 
 %% Not covered here: forming your own independent impression and when to defer (Forming inside views); what past efforts to govern dangerous technologies suggest for AI (Technology governance precedents); what current forecasts say about when AGI arrives ([[Timeline forecasts]]). %%
 
+%% Why this node, and why these parts: We're including this node because outside-view arguments, especially "most predictions of doom were wrong" and "people panicked about every new technology", are among the most common reasons people give for discounting AI risk, and others reach for reference classes that point the other way, such as the arrival of humans. The key terms are there so learners can follow forecasting conversations and see that an argument is choosing a comparison. We list the commonly cited reference classes, at recognition level with one implication and one disanalogy each, because the disagreement is mostly over which comparison fits, and learners should be able to name the choice rather than be swayed by whichever sounds familiar. The informative-vs-contested ability carries the general lesson that the outside view is a strong correction when there are many similar cases (the planning fallacy) and weak when there are few. We left out numerical priors from reference-class studies and formal methods for weighting classes, which go beyond what most people need, and the independent-impression sense of "inside view", which belongs to Forming inside views; the node names that sense only so learners don't mix them up. %%
+
 ## Self-check
 How well do you know the inside and the outside view?
 - I could explain both, say what each is good and bad at, and hold my ground if someone argued that one of them is always right. → mastered
@@ -51,19 +55,23 @@ How well do you know the inside and the outside view?
 ## Helpful first
 - [[Subjective probability]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because outside-view arguments, especially "most predictions of doom were wrong" and "people panicked about every new technology", are among the most common reasons people give for discounting AI risk, and others reach for reference classes that point the other way, such as the arrival of humans. The key terms are there so learners can follow forecasting conversations and see that an argument is choosing a comparison. We list the commonly cited reference classes, at recognition level with one implication and one disanalogy each, because the disagreement is mostly over which comparison fits, and learners should be able to name the choice rather than be swayed by whichever sounds familiar. The informative-vs-contested ability carries the general lesson that the outside view is a strong correction when there are many similar cases (the planning fallacy) and weak when there are few. We left out numerical priors from reference-class studies and formal methods for weighting classes, which go beyond what most people need, and the independent-impression sense of "inside view", which belongs to Forming inside views; the node names that sense only so learners don't mix them up. %%
-
-Many arguments about AI risk, for and against, come down to comparing AI with something that happened before. If you can see which comparison an argument relies on, you can judge whether that comparison fits, rather than going with whichever one sounds most familiar.
-
 ## Lenses
-Read the Kahneman article for the two views and how to combine them. If you're unsure what comparing AI with a new species or with earlier technologies would suggest, read the Freitas-Groff executive summary and table, skipping the numbers. If comparisons with economic growth or past AI hype are new to you, read Karnofsky's named sections. The last two links are optional.
+When you forecast something, you can reason from the details of the case in front of you: the inside view. Or you can look at how similar cases turned out: the outside view. Start with the next lens: Daniel Kahneman's story of a textbook planned for two years that took eight. He explains both views, what a reference class and its baseline are, and why to start from the baseline and then adjust for the case's details.
 
-- [[../Lenses/kahneman-daniel-kahneman-beware-the-inside-view|Beware the "inside view" (McKinsey Quarterly)]]: Daniel Kahneman's story of a textbook planned for two years that took eight, what the inside and outside views are, what a reference class and its baseline are, and why to start from the baseline and then adjust for the case's details (November 2011, 7 min).
-- [[../Lenses/zdgroff-agi-catastrophe-and-takeover-some-reference-class-based-priors|AGI Catastrophe and Takeover: Some Reference Class-Based Priors (EA Forum)]]: Zach Freitas-Groff builds six rival reference classes for AI (the arrival of a more capable species, known extinction risks, past technologies, powerful organisations, AI so far, product defects), with reasons for and against each and how far apart their answers are. Read the executive summary and the reference-class table (May 2023, 10 min).
-- [[../Lenses/U2 - Reference Classes And Their Denominators|Reference Classes And Their Denominators]]: Daniel Kokotajlo's Taboo "Outside View", on the original meaning (reference class forecasting), the many other moves now called "outside view" or "inside view", and why choosing a class (AI as a technology or as a new species) is a claim you have to defend, with a tutor question on telling a real reference class from a heuristic (25 min).
-- [[../Lenses/karnofsky-forecasting-transformative-ai-whats-the-burden-of-proof|Forecasting transformative AI: what's the burden of proof? (Cold Takes)]]: Holden Karnofsky treats "that's too wild" as an outside-view prior and tests it against several reference classes, including the history of world economic growth and the record of past AI hype, arguing neither sets a high bar. One side of the debate, from a leading proponent of taking AI seriously. Read "Formalizing the 'That's too wild' reaction", "Economic growth" and "History of 'AI hype'" (August 2021, 12 min).
-- [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: Arvind Narayanan and Sayash Kapoor, two prominent critics, argue that no proposed reference class (animal extinctions, the industrial revolution, mass-casualty accidents) captures losing control of superintelligence, so outside-view estimates can't be trusted. Read the section "Inductive probability estimation is unreliable due to the lack of a reference class" (July 2024, 5 min).
+- [[../Lenses/kahneman-daniel-kahneman-beware-the-inside-view|Beware the "inside view" (McKinsey Quarterly)]]
+
+For AI, it is less clear which similar cases to compare with. In the next lens, Zach Freitas-Groff builds six rival reference classes, such as the arrival of a more capable species and past technologies, with reasons for and against each. Read it if you're unsure what these comparisons would suggest. Read the executive summary and the reference-class table, and skip the numbers.
+
+- Optional: [[../Lenses/zdgroff-agi-catastrophe-and-takeover-some-reference-class-based-priors|AGI Catastrophe and Takeover: Some Reference Class-Based Priors (EA Forum)]]
+
+A common reaction to forecasts of transformative AI is "that's too wild". In the next lens, Holden Karnofsky treats that reaction as an outside-view prior and tests it against the history of world economic growth and the record of past AI hype. He argues that neither sets a high bar; his is one side of the debate. Read it if these comparisons are new to you, and read only "Formalizing the 'That's too wild' reaction", "Economic growth" and "History of 'AI hype'".
+
+- Optional: [[../Lenses/karnofsky-forecasting-transformative-ai-whats-the-burden-of-proof|Forecasting transformative AI: what's the burden of proof? (Cold Takes)]]
+
+So the outside view depends on the reference class you choose, and for AI there are several rival classes.
+
+- Going further: [[../Lenses/U2 - Reference Classes And Their Denominators|Reference Classes And Their Denominators]]: Daniel Kokotajlo on the original meaning of "outside view", the many other moves now called by that name, and why choosing a reference class is a claim you have to defend. It ends with a tutor question on telling a real reference class from a heuristic.
+- Going further: [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: two prominent critics, Arvind Narayanan and Sayash Kapoor, argue that no proposed reference class captures losing control of superintelligence, so outside-view estimates can't be trusted. Read the section "Inductive probability estimation is unreliable due to the lack of a reference class".
 
 ## Tests
 #### Question: Choice

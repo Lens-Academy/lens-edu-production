@@ -4,7 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-This node is about the debate over how fast AI will go from roughly human-level to far beyond human level, and why the answer shapes how much time there is to react. You'll learn the two positions, fast or discontinuous takeoff and slow or continuous takeoff, the main arguments each side gives, and what changes depending on which side is right. That includes the point that even a "slow" takeoff can still be quick by ordinary standards.
+Understand the debate about how fast AI will go from roughly human-level to far beyond. Both "fast", "hard", or "discontinuous" takeoff, and "slow", "soft", or "continuous" takeoff have informed advocates whose arguments you should understand. (Be aware that what gets called "slow" in this context can still be fast by ordinary standards.)
+
+The takeoff speed debate is crucial for AI safety strategy, because plans that work if people have time to react at each step may not work if superintelligence catches our institutions off-guard. With a more informed view on takeoff speed, you can more accurately judge the value of safety plans.
 
 **What you'll be able to do:**
 - Given one of the **positions**, or a remark that alludes to it, say in a sentence or two what it claims.
@@ -49,6 +51,8 @@ This node is about the debate over how fast AI will go from roughly human-level 
 
 %% Not covered here: the terms and the basic intelligence-explosion argument ([[Takeoff and intelligence explosion]]); current evidence on AI speeding up AI research ([[Automated AI research]]); how fast an AI-run economy could grow ([[AI-driven economic growth]]). %%
 
+%% Why this node, and why these parts: Takeoff speed is one of the main cruxes behind different views of AI risk and different strategies, because it decides whether we get warning shots, time to iterate on weaker systems, and time for governance to act. We include the fast/slow and discontinuous/continuous positions because people use both framings and mix them up, and Christiano's GDP-doubling definition because it is the standard operational version of "slow". The two argument lists are the core of a contested debate, set out neutrally. "Things takeoff speed affects" and the plan ability are there because the point of the node is reacting well: many safety plans quietly assume a slow takeoff. The confusions are the ones that come up most, especially that slow means decades or means safe. We left the terms and the basic intelligence-explosion argument to the neighbouring node, and current evidence (lab speedups, forecasts) to Automated AI research, since it dates fast. %%
+
 ## Self-check
 How well do you know the debate over how fast AI would go from human level to far beyond it?
 - Well. I could give the main arguments on both sides, and say which safety plans depend on a slow takeoff. → mastered
@@ -62,20 +66,24 @@ How well do you know the debate over how fast AI would go from human level to fa
 ## Helpful first
 - [[Automated AI research]]
 
-## Why it matters
-%% Why this node, and why these parts: Takeoff speed is one of the main cruxes behind different views of AI risk and different strategies, because it decides whether we get warning shots, time to iterate on weaker systems, and time for governance to act. We include the fast/slow and discontinuous/continuous positions because people use both framings and mix them up, and Christiano's GDP-doubling definition because it is the standard operational version of "slow". The two argument lists are the core of a contested debate, set out neutrally. "Things takeoff speed affects" and the plan ability are there because the point of the node is reacting well: many safety plans quietly assume a slow takeoff. The confusions are the ones that come up most, especially that slow means decades or means safe. We left the terms and the basic intelligence-explosion argument to the neighbouring node, and current evidence (lab speedups, forecasts) to Automated AI research, since it dates fast. %%
-
-How fast AI improves once it reaches human level decides whether we get warning signs and time to fix problems before they become dangerous. If you know both sides of this debate, you can see which plans depend on having that time, and why people's views of AI risk differ.
-
 ## Lenses
-Read the "Speed" section of the Atlas, then Christiano from the start through "The basic argument" and his last section, "Why does this matter?" (written in 2018). If the arguments for a fast takeoff are new to you, add the Atlas's "Takeoff Arguments" section. If you doubt that a slow takeoff could still go badly, read the fourth link. The rest are optional.
+People who expect AI to reach human level disagree about how fast it would then go far beyond it: over years, with time to fix problems as they appear, or suddenly. Start with the next lens: the "Speed" section of the AI Safety Atlas chapter on takeoff, which sets out the slow-versus-fast debate. If the arguments for a fast takeoff are new to you, also read its "Takeoff Arguments" section.
 
-- [[../Lenses/AI Safety Atlas - Capabilities - Takeoff|Takeoff]]: an overview of the slow-versus-fast debate, speed versus continuity, hardware and data overhangs, the automating-research loop, and why takeoff speed decides whether safety problems can be fixed as they appear (AI Safety Atlas) (20 min).
-- [[../Lenses/paul-christiano-takeoff-speeds|Takeoff Speeds]]: the case for a slow, continuous takeoff, from its leading proponent: why "slow" means AI changes the world sooner, the four-year-doubling definition, his replies to the human–chimp, key-insight and self-improvement arguments, and what each view means for strategy (Paul Christiano, February 2018) (25 min).
-- [[../Lenses/yudkowsky-hard-takeoff|Hard Takeoff (LessWrong)]]: the case for a fast, discontinuous takeoff, from its leading proponent: self-improvement that either fizzles or goes "FOOM", the small human–chimp brain gap, hardware overhang, and AI doing AI theory (Eliezer Yudkowsky, December 2008, 15 min).
-- [[../Lenses/IABIED - QA - Slow AI Integration|What if AI is developed only slowly?]]: why a slow takeoff would still be dangerous, and why "slow" usually means a few years rather than decades; written from the fast-takeoff side (Yudkowsky and Soares, 2025) (5 min).
-- [[../Lenses/buck-takeoff-speeds-have-a-huge-effect-on-what-it-means-to-work-on-ai-x-risk|Takeoff speeds have a huge effect on what it means to work on AI x-risk (Alignment Forum)]]: how strategy changes with takeoff speed: in a slow takeoff, alignment problems show up in weaker systems and industry works on them, so safety researchers look for what won't be handled by default (Buck Shlegeris, April 2022, 5 min).
-- [[../Lenses/AIF - Software Intelligence Explosion|Software Intelligence Explosion]]: a recent model of whether AI that fully automates AI research would set off runaway progress on fixed hardware, and whether limited compute for experiments would stop it; read the Summary and the section "You might need fast growing computing power to discover better algorithms" (Forethought, March 2025) (more advanced, 15 min).
+- [[../Lenses/AI Safety Atlas - Capabilities - Takeoff|Takeoff]]
+
+In the next lens, Paul Christiano, the leading proponent of a slow, continuous takeoff, makes his case. He explains why "slow" means AI changes the world sooner, and replies to the arguments for a fast takeoff. He wrote it in 2018. Read from the start through "The basic argument", and his last section, "Why does this matter?".
+
+- [[../Lenses/paul-christiano-takeoff-speeds|Takeoff Speeds]]
+
+A slow takeoff can sound safe. In the next lens, Eliezer Yudkowsky and Nate Soares, who expect a fast takeoff, argue that a slow one would still be dangerous, and that "slow" usually means a few years rather than decades. Read it if you doubt that a slow takeoff could still go badly.
+
+- Optional: [[../Lenses/IABIED - QA - Slow AI Integration|What if AI is developed only slowly?]]
+
+So takeoff speed matters because it decides whether safety problems can be fixed as they appear.
+
+- Going further: [[../Lenses/yudkowsky-hard-takeoff|Hard Takeoff (LessWrong)]]: the case for a fast, discontinuous takeoff, from its leading proponent, Eliezer Yudkowsky: self-improvement that either fizzles or goes "FOOM", the small gap between human and chimp brains, hardware overhang, and AI doing AI theory.
+- Going further: [[../Lenses/buck-takeoff-speeds-have-a-huge-effect-on-what-it-means-to-work-on-ai-x-risk|Takeoff speeds have a huge effect on what it means to work on AI x-risk (Alignment Forum)]]: Buck Shlegeris on how strategy changes with takeoff speed. In a slow takeoff, alignment problems show up in weaker systems and industry works on them, so safety researchers look for what won't be handled by default.
+- Going further: [[../Lenses/AIF - Software Intelligence Explosion|Software Intelligence Explosion]]: a recent model from Forethought of whether AI that fully automates AI research would set off runaway progress on fixed hardware. More advanced; read the Summary and the section "You might need fast growing computing power to discover better algorithms".
 
 ## Tests
 #### Question: Open

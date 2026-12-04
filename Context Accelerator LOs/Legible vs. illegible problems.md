@@ -4,7 +4,10 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why the AI safety field can be busy and still leave the hardest problems largely untouched. Some safety problems are legible: they are easy for leaders, funders and researchers to see, and progress on them is easy to show and reward. Others are illegible: they matter just as much but are hard to see or measure. Be able to explain why research tends to drift toward the legible problems. Also know Wei Dai's argument that solving only the legible problems may mainly bring forward the deployment of AI systems, and know the main objections to that argument.
+Understand what it means for problems to be "legible" or "illegible" in the AI safety context. Some problems are easy for leaders, funders and researchers to see, and it's easy to recognize when progress is made on them. Other problems matter just as much, but are hard to see or measure. Be able to explain why research tends to drift toward legible problems. 
+
+Wei Dai has argued that solving legible problems with AI systems just speeds up deployment and brings the illegible problems about sooner. Understanding this argument, and the responses, lets you reason better about the net effects of working on different kinds of AI safety problems.
+
 
 **What you'll be able to do:**
 - Given one of the **example problems**, or a new safety problem, say whether it is more legible or more illegible, to whom, and why.
@@ -37,6 +40,8 @@ Understand why the AI safety field can be busy and still leave the hardest probl
 
 %% Not covered here: optimizing a proxy until it diverges from the goal (Goodhart's law); safety work directly speeding up capabilities (Capabilities externalities); why alignment lacks agreed methods ([[Pre-paradigmatic alignment]]). %%
 
+%% Why this node, and why these parts: We're including this node because counting safety activity (papers, headcount, safety teams) is a common way to judge whether AI risk is being handled, and it misleads when the activity clusters on problems that are easy to see. The drift reasons are the core mechanism and make the idea usable when judging a field or a research plan. We include Wei Dai's deployment-gating argument and its objections because it's the source of the framing and has practical consequences for what to work on, but it's contested, so it's taught as positions rather than a conclusion. The examples let learners apply the distinction; we chose some where most people would agree on the direction, but legibility depends on the audience, so questions should ask "more or less legible, to whom". We left out Wei Dai's full list of philosophical problems and the general Goodhart dynamic, which has its own node. %%
+
 ## Self-check
 How much have you thought about which important AI safety problems few people work on, and why?
 - A lot. I could name several important problems that are neglected and say why few people work on them, and it shapes what I'd choose to work on. → mastered
@@ -48,18 +53,22 @@ How much have you thought about which important AI safety problems few people wo
 ## Helpful first
 - [[../_deprecated/Context Accelerator LOs/Goodhart's law]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because counting safety activity (papers, headcount, safety teams) is a common way to judge whether AI risk is being handled, and it misleads when the activity clusters on problems that are easy to see. The drift reasons are the core mechanism and make the idea usable when judging a field or a research plan. We include Wei Dai's deployment-gating argument and its objections because it's the source of the framing and has practical consequences for what to work on, but it's contested, so it's taught as positions rather than a conclusion. The examples let learners apply the distinction; we chose some where most people would agree on the direction, but legibility depends on the audience, so questions should ask "more or less legible, to whom". We left out Wei Dai's full list of philosophical problems and the general Goodhart dynamic, which has its own node. %%
-
-A lot of activity in AI safety doesn't mean the hardest problems are being worked on. If you can see which problems get attention and which don't, you can judge how well the field is doing and think about where your own work could count most.
-
 ## Lenses
-Read Wei Dai's post, then Linch's reply for the main objections to it. If you'd like a fuller account of why research drifts toward problems where progress is easy to show, read the opening and "Why The Streetlighting?" sections of the Wentworth post, keeping in mind that it's one strong, contested view. The comments on Wei Dai's post and the last link are optional.
+Some AI safety problems are legible: leaders and policymakers can see them, so they wouldn't deploy a system while the problem looked unsolved. Others are illegible. Start with the next lens: Wei Dai's short post that names this split. He argues that solving legible problems mainly brings deployment forward, while making an illegible problem legible is nearly as good as solving it. Its comments are optional; skim the top ones for objections.
 
-- [[../Lenses/dai-legible-vs-illegible-ai-safety-problems|Legible vs. Illegible AI Safety Problems (LessWrong)]]: Wei Dai's short original post. It defines a legible problem as one leaders and policymakers can see, so they wouldn't deploy while it looked unsolved, and argues that solving such problems mainly brings deployment forward while making an illegible problem legible is nearly as good as solving it. Skim the top comments for objections, e.g. that legible fixes like RLHF can make illegible problems worse, and that leaders may deploy despite obvious problems (Nov 2025, 3 min; comments 10 min).
-- [[../Lenses/linch-legible-ai-safety-problems-that-dont-gate-deployment|Legible AI Safety Problems That Don't Gate Deployment (The Inchpin)]]: Linch's reply. He argues that some legible harms, like AI psychosis, don't stop deployment, asks "legible to whom?", and suggests leaders may have reasons not to see some problems; RLHF is his example of a legible fix that sped deployment (Nov 2025, 8 min).
-- [[../Lenses/johnswentworth-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it|The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)]]: John Wentworth's view, contested by many, of why safety research "streetlights": funders and visible outputs select for easy problems, lab leaders adopt the safety view that suits them, and researchers flinch away from hard problems. Read the opening and "Why The Streetlighting?" (Dec 2024, 10 min).
-- [[../Lenses/dai-problems-ive-tried-to-legibilize|Problems I've Tried to Legibilize (LessWrong)]]: Wei Dai's follow-up listing problems he considers illegible, such as AI philosophical competence, value conflicts between humans, AI manipulation of humans and concentration of power. Skim it for what illegible problems look like (Nov 2025, 3 min).
+- [[../Lenses/dai-legible-vs-illegible-ai-safety-problems|Legible vs. Illegible AI Safety Problems (LessWrong)]]
+
+In the next lens, Linch replies to that post. He argues that some legible harms, like AI psychosis, don't stop deployment, asks "legible to whom?", and suggests leaders may have reasons not to see some problems. His example of a legible fix that sped deployment is RLHF.
+
+- [[../Lenses/linch-legible-ai-safety-problems-that-dont-gate-deployment|Legible AI Safety Problems That Don't Gate Deployment (The Inchpin)]]
+
+Research may also drift toward problems where progress is easy to show. In the next lens, John Wentworth gives his account of why: funders and visible outputs select for easy problems, and researchers flinch away from hard ones. It is one strong view, and many contest it. Read it if you'd like a fuller account, and read only the opening and "Why The Streetlighting?".
+
+- Optional: [[../Lenses/johnswentworth-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it|The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)]]
+
+So whether a problem is legible can decide both what gets fixed before deployment and what research gets done.
+
+- Going further: [[../Lenses/dai-problems-ive-tried-to-legibilize|Problems I've Tried to Legibilize (LessWrong)]]: Wei Dai's follow-up lists problems he considers illegible, such as AI philosophical competence, value conflicts between humans, AI manipulation of humans and concentration of power. Skim it for what illegible problems look like.
 
 ## Tests
 #### Question: Open
