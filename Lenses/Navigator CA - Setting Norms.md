@@ -1,8 +1,8 @@
 ---
 id: 6c8fdc6f-2712-440b-8b84-870c1c6f136b
-summary_for_tutor: "The four discussion norms in the Context Accelerator meeting doc (understand before disagreeing, be willing to change your mind, respect confidentiality, share airtime). The facilitator explains them in their own words in the introduction, before the discussion, and reminds the group before the reflection. Plus the Establishing Norms video. Text + video, no chat."
-title: "4.2 Setting norms (in Week 1)"
-tldr: "The meeting doc has four discussion norms. You explain them in your own words in your introduction, and remind the group of them before the reflection."
+summary_for_tutor: "The four discussion norms in the Context Accelerator meeting doc (understand before disagreeing, be willing to change your mind, respect confidentiality, share airtime). The facilitator explains them in their own words in the Week 1 introduction, gives a short reminder in each later introduction, and reminds the group before every reflection. Plus the Establishing Norms video. Text + video, no chat."
+title: "4.2 Setting norms"
+tldr: "The meeting doc has four discussion norms. You explain them in your own words in your Week 1 introduction, give a short reminder in each later introduction, and remind the group of them before every reflection."
 authors:
   - Yatharth+Claude
 tags:
@@ -10,7 +10,7 @@ tags:
 ---
 #### Text
 content::
-The group's norms decide whether the rest of the course works. The meeting doc has four discussion norms. **You explain them in your introduction, before the discussion, and remind the group of them before the reflection.** Say them in your own words, and say why each one matters: norms people understand get followed, norms read out as rules don't.
+The group's norms decide whether the rest of the course works. The meeting doc has four discussion norms. **In Week 1 you explain them in your introduction, before the discussion. In later weeks, a short reminder in your introduction is enough. Before every reflection, remind the group of them again.** Say them in your own words, and say why each one matters: norms people understand get followed, norms read out as rules don't.
 
 \## The four discussion norms
 
