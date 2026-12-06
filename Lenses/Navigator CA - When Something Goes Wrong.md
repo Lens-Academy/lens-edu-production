@@ -23,7 +23,7 @@ Start with the Tutor. When a person needs to step in, it passes your question to
 
 - **A safety or wellbeing concern about a participant:** tell the team in #nav-team, or tell the Tutor, which hands it to a person. Don't wait for the next session, and don't raise it in the group channel.
 - **A participant wants to drop out or has a clash:** pass it on through the Tutor or #nav-team. Don't promise them a change yourself.
-- **Breakout rooms not recording:** the Tutor messages you during the session if this happens. Check you're signed in to the shared navigator Zoom account, because only that account records breakout rooms.
+- **Breakout rooms not recording:** the Tutor messages you during the session if this happens. Check you're signed in to the shared facilitator Zoom account, because only that account records breakout rooms.
 
 \## When the team needs you
 
