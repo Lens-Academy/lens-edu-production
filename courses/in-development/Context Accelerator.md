@@ -27,7 +27,7 @@ application-survey:: [[../../surveys/Application Form]]
 # Module: [[../../modules/C-Acc L2 M1 Views on AI and its risks|Level 2]]
 # Module: [[../../modules/C-Acc L3 M1 Views on AI and its risks|Level 3]]
 # Meeting: Week 1
-meeting-doc-template:: https://docs.google.com/document/d/1DmDhzn4KUf30VGGRB9DjD7uhCEbbvw5INtpuj6zqop8/edit
+meeting-doc:: [[../../meetings/Context Accelerator/Meeting 1]]
 
 # Module: [[../../modules/C-Acc L1 M2 What success looks like|Level 1: What success looks like]]
 # Module: [[../../modules/C-Acc L2 M2 What success looks like|Level 2]]
