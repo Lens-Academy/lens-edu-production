@@ -71,6 +71,13 @@ So intelligence has limits, but people disagree on how far above human level the
 
 ## Tests
 #### Question: Open
+id:: dd9e5453-f0a5-4581-86b6-0ff9a67acce3
+level:: basic
+content:: Why do many researchers think AI could become vastly more intelligent than humans rather than capping out near human level?
+example-answer:: Many researchers point out that the human brain operates under tight biological constraints—on size, energy, and signal speed—and sits far from the physical limits of computation, while evolution shaped human minds for ancestral survival rather than modern science or engineering. Moreover, AI systems have already far surpassed the best humans in narrow domains like chess and Go, suggesting human-level capability is not a natural ceiling.
+assessment-instructions:: Target mental model: Even if intelligence eventually has limits, many researchers expect those limits to sit far above human level rather than near it. The human brain operates under tight biological constraints (such as size, energy, and signal speed) and is far from the physical limits on computation, and human abilities were shaped by evolution for ancestral survival rather than modern science or engineering. Empirically, AI systems have already far surpassed the best humans in narrow domains such as chess and Go, suggesting human-level capability is not a natural ceiling.
+
+#### Question: Open
 id:: b4525113-dc6d-4380-a5ab-f5cb7e044a37
 content:: A skeptic argues: "The people with the highest IQs don't run the world; politicians and business leaders do. So a superintelligent AI wouldn't end up in control either." Is this argument about how much smarter than humans a mind could be, or about how much intelligence achieves in the world? Say which, and explain in a sentence how you can tell.
 assessment-instructions:: Score out of 100.

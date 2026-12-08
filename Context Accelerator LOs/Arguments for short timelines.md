@@ -67,6 +67,15 @@ So the case for short timelines rests on these trends going on, and on AI speedi
 
 ## Tests
 #### Question: Open
+id:: 7e3ad4ad-c771-4c73-9a63-27907ac793ad
+level:: basic
+content:: What are the main arguments for expecting short AI timelines?
+example-answer:: Arguments for short AI timelines point to extrapolating rapid trends in capabilities, task time horizons, compute, and algorithmic progress—which have repeatedly outpaced earlier expert forecasts—along with early signs of AI speeding up coding and AI research itself, potentially creating an accelerating feedback loop. Proponents also note the "soon or much later" argument that rapid input growth cannot continue indefinitely past roughly 2030, making arrival within the next few years a serious possibility if current trends hold.
+assessment-instructions:: Target mental model: The case for short timelines argues that AGI has a significant chance of arriving within the next few years—not that it is guaranteed—based on extrapolating rapid capability trends driven by growing compute, better algorithms, and new techniques, alongside progress repeatedly beating past expert forecasts. It also invokes the "soon or much later" idea that input growth cannot sustain this pace much past 2030, and automated AI research creating a feedback loop that accelerates progress. Key evidence includes benchmark gains, lengthening AI task time horizons, company reports of AI doing code and research, and independent assessments of AI-driven research speedups inside AI companies. Each argument rests on key assumptions—such as current trends continuing and bottlenecks not stalling progress—rather than proving the outcome.
+
+Facts: As of November 2026, METR published an independent assessment estimating that Anthropic's AI research was progressing about twice as fast as in 2024–25 (plausible range 1.3x to 3x), attributing most of that speedup to Anthropic's use of AI. METR also reported (January 2026) that AI task time horizons doubled roughly every 7 months over 2019–2025 and roughly every 4 months for models since 2023.
+
+#### Question: Open
 id:: a3e2f183-6f92-4489-88d1-b42ba05be047
 content:: A colleague says: "No one can know that AGI will arrive within a few years, so the case for short timelines fails." What does the case for short timelines claim about when AGI will arrive, and how much does this objection count against it? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.

@@ -71,6 +71,13 @@ So scaling laws are patterns people have observed, not guarantees, and labs now 
 
 ## Tests
 #### Question: Open
+id:: 871f1da9-96d3-4254-80ae-7e99bdd7f13a
+level:: basic
+content:: In AI, what are scaling laws, and what can't they tell us?
+example-answer:: In AI, scaling laws are empirical trends showing that a model's overall performance improves predictably as compute, training data, and model size (parameters) grow together. However, they cannot predict which specific new abilities a larger model will unlock, and because they are observed empirical trends rather than laws of nature, they do not guarantee that scaling gains will continue indefinitely.
+assessment-instructions:: Target mental model: In AI, scaling laws are empirical trends showing that a model's overall performance improves predictably as three main quantities grow: compute, training data, and model size (number of parameters)—not just making the model bigger. They describe gains in overall performance rather than telling you which specific new abilities a future model will have. Because they are observed empirical trends rather than laws of nature, they also do not guarantee that progress will continue indefinitely.
+
+#### Question: Open
 id:: 6c8794b8-f616-436e-99b2-f33ae1e2ed13
 content:: A lab plans a training run with ten times the compute of its last language model, built the same way. What can scaling laws predict about the new model before it is trained, and what important thing about it can they not reliably predict? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.

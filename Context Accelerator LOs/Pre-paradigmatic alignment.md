@@ -79,6 +79,13 @@ So researchers widely see alignment as a field without a shared foundation, thou
 - Going further: [[../Lenses/johnswentworth-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it|The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)]]: John Wentworth says his hope that the field would become paradigmatic is "basically dead". He argues that funders and recruiters reward tangible outputs over the hard problems, and proposes how to train researchers who can tackle them. One side of a live debate.
 
 ## Tests
+#### Question: Open
+id:: 17547bcc-551d-494e-9c5f-d6fe04c2372b
+level:: basic
+content:: What does it mean for a research field to be pre-paradigmatic?
+example-answer:: A pre-paradigmatic field has not yet settled on shared core concepts, central problems, methods, or standards for what counts as progress. Instead of building cumulatively within one agreed framework, researchers pursue rival approaches from different starting assumptions and disagree over the foundations themselves.
+assessment-instructions:: Target mental model: A pre-paradigmatic field is a research field that has not yet settled on shared core concepts, central problems, methods, or standards for what counts as progress. In a field with an established paradigm, researchers work within one shared framework, so they can build on each other's work and debate answers using agreed questions and standards. In a pre-paradigmatic field, researchers instead pursue many rival approaches from different starting assumptions, disagreeing over the foundations themselves rather than only over the answers.
+
 #### Question: Choice
 id:: a362d545-b2cd-47a8-ba87-db29d2d232d5
 content:: Which of these developments in alignment research would be the clearest sign that the field had acquired a paradigm?

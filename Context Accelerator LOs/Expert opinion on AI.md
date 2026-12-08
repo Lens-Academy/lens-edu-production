@@ -85,6 +85,13 @@ So letters, surveys and forecasts each show a different part of what experts thi
 - Going further: [[../Lenses/Wikipedia Existential Risk|Existential risk from AI (Wikipedia)]]: who has endorsed the concern, and the main sceptical arguments, from Ng, LeCun, and Gebru, Bender and Mitchell. Read only the Perspectives section: Endorsement and Skepticism.
 
 ## Tests
+#### Question: Open
+id:: 801c98a6-b8ef-407a-8948-fc6c8e4172cb
+level:: basic
+content:: Describe the spread of views among AI experts on whether AI poses an existential risk.
+example-answer:: AI experts do not hold a consensus at either extreme: views span a wide range, from researchers who think catastrophic AI risk is negligible to those who think it is very high. Many serious researchers treat catastrophic risk as a real concern worth addressing—even though most do not expect human extinction to be the most likely outcome—and they disagree sharply on timelines, whether current approaches reach AGI, how high risk is, and what policy or technical responses are warranted.
+assessment-instructions:: Target mental model: Expert opinion on catastrophic AI risk is wide-ranging rather than a consensus at either extreme: many serious AI researchers treat it as a real concern worth addressing, though most do not expect human extinction to be the most likely outcome. Experts disagree along several main lines, including how soon advanced AI will arrive, whether current methods will lead to general intelligence, how likely catastrophe is, what should be done (pause, regulate, or keep building), and how domain experts compare with superforecasters. Major surveys, open letters, and public statements are a useful signal rather than a definitive verdict, and disagreement among experts does not make their views meaningless. Weighing that evidence carefully means recognizing that signing a statement does not mean expecting catastrophe, and that surveys have real limits—such as low response rates and who chooses to answer, wording effects, wide spreads hidden by medians, results that date quickly, and the fact that AI researchers are not trained forecasters.
+
 #### Question: Choice
 id:: dc7d4e30-0ed9-4484-9890-74b3246ef47c
 content:: Who was asked in AI Impacts' Expert Survey on Progress in AI, the survey most often cited for what "AI researchers" think about AI risk?

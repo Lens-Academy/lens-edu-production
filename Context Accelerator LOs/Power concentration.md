@@ -63,6 +63,13 @@ The coups and the intelligence curse both depend on AI doing work that people us
 
 ## Tests
 #### Question: Open
+id:: 2c21cc57-ee29-47b7-afc3-6978e454b503
+level:: basic
+content:: Advanced AI could let a small group concentrate far more power than even past dictators. What historically limited a ruler's power, and how could AI remove those limits?
+example-answer:: Historically, no ruler could fight, police, govern, or run an economy alone, so holding power always depended on the cooperation of many people—soldiers, officials, police, and workers—who could refuse orders, defect, or withdraw support. Advanced AI could remove that check by carrying out military, policing, governance, and economic roles while reliably obeying a small group of controllers.
+assessment-instructions:: Target mental model: Historically, no ruler could fight, police, govern, or produce wealth alone, so seizing and holding power always depended on many people—such as soldiers, police, officials, and workers. Because those people can refuse orders, defect, or withdraw their labor and support, relying on their cooperation acted as a check on how much power any ruler could hold. Advanced AI could remove that check by carrying out those military, policing, governance, and economic roles while reliably obeying its controllers, letting a small group gain and keep extreme power without broad human cooperation.
+
+#### Question: Open
 id:: b269c4bf-4918-47fa-9707-a9cba90cb764
 content:: Even absolute rulers have always depended on many other people to take or hold power. Explain why, and name the specific way advanced AI could remove this check on a small group. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.

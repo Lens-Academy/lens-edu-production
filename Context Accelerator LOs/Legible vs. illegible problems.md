@@ -72,6 +72,13 @@ So whether a problem is legible can decide both what gets fixed before deploymen
 
 ## Tests
 #### Question: Open
+id:: f7a1a8a3-e647-4dcd-bb78-88f0e0286adf
+level:: basic
+content:: What makes an AI safety problem legible or illegible, and why does work drift toward legible ones?
+example-answer:: A legible AI safety problem is easy to see, define, and measure progress on, whereas an illegible problem can be just as important but is hard to observe, define, or evaluate. Work drifts toward legible problems because researchers, funders, and companies reward visible progress (papers, benchmarks, demos), companies must fix obvious issues before shipping, and legible problems give clearer, faster feedback.
+assessment-instructions:: Target mental model: A legible AI safety problem is easy to see and easy to recognize or measure progress on, whereas an illegible problem can matter just as much but is hard to see or measure. AI safety work drifts toward legible problems because progress is easy to show in papers, benchmarks, and demos, and funders, employers, and companies reward visible results. Companies also often must fix visible problems before they can ship AI systems. On top of that, legible problems give faster, clearer feedback, while illegible problems are hard for researchers to notice in the first place.
+
+#### Question: Open
 id:: 373ca071-8c98-435c-afce-c8d0288ddb92
 content:: Someone argues that AI safety is in reasonably good hands: every major AI company has a safety team, thousands of safety papers come out each year, and there are dozens of safety benchmarks. Suppose those figures are accurate. How far do they show that the hardest safety problems are being addressed? Name the specific reason in a sentence or two.
 assessment-instructions:: Score out of 100.

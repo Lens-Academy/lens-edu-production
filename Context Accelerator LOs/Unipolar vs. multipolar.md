@@ -79,6 +79,13 @@ A unipolar world puts everything on one actor's goals. A multipolar world avoids
 - Going further: [[../Lenses/critch-what-multipolar-failure-looks-like-and-robust-agent-agnostic-processes-raaps|What Multipolar Failure Looks Like (LessWrong)]]: Andrew Critch's stories of catastrophe among many actors with AI and no single villain, where competition squeezes out human control or deterrence tips into war. More advanced; read the "Production Web" and "Flash War" stories.
 
 ## Tests
+#### Question: Open
+id:: 32e93a3f-ea96-44fc-860e-20f45079b724
+level:: basic
+content:: What is the difference between a unipolar and a multipolar future with advanced AI?
+example-answer:: In a unipolar future, a single actor—such as one country, company, or AI system—holds dominant power, creating risks of unchecked control or permanent lock-in (though potentially avoiding arms races). In a multipolar future, power remains split among multiple competing actors, preserving checks and balances while raising risks of race-to-the-bottom safety shortcuts, conflict, and wider misuse or deployment of misaligned AI.
+assessment-instructions:: Target mental model: In a unipolar future, a single actor—such as one country, company, or AI system—holds dominant power, whereas in a multipolar future, power remains divided among multiple competing actors. In a unipolar world, the main risks come from unchecked control, such as a single misaligned AI taking over with no rival to check it or one group permanently locking in its power and values. In a multipolar world, the main risks come from competition and widespread access—races that wear away safety and human values, conflict between AI-empowered powers, or more actors misusing AI or deploying a misaligned system. At the same time, each outcome has its own appeal: a dominant actor might prevent races, wars, and the spread of dangerous technology, while a multipolar world preserves checks and balances so no single actor can impose its will.
+
 #### Question: Choice
 id:: 1442211f-b271-479e-b646-dc8d673c0919
 content:: Picture a future in which thousands of advanced AI systems, built by many companies, run most of the economy, but a world government can enforce its decisions on all of them and on every country. Is this outcome unipolar or multipolar?
