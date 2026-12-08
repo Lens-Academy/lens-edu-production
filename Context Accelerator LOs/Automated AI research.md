@@ -80,6 +80,13 @@ So AI already speeds up AI research. How much, and whether the speed-up will fee
 
 ## Tests
 #### Question: Open
+id:: 6cf5873b-452d-4f42-bbd1-ba3c63546fd2
+level:: basic
+content:: When AI automates most jobs—like accounting or manufacturing—it usually gives a fixed boost, such as making the work twice as fast from then on. If AI automated most AI research, would that work the same way, or differently? Explain why.
+example-answer:: It would work differently because automating AI research creates a self-reinforcing feedback loop rather than a one-time speedup. When AI helps build the next, more capable generation of AI, those improved systems can do AI research even faster and better, accelerating the following generation further so AI progress keeps getting faster rather than settling at a steady new pace.
+assessment-instructions:: Target mental model: When AI systems do AI research, they help build the next generation of more capable AI systems. Because those improved systems can then do AI research even better or faster, they speed up the development of the following generation even further. Rather than causing a one-time speedup that stays at a steady new pace, each gain in AI capability improves the AI researchers themselves, creating a self-reinforcing feedback loop in which AI progress keeps getting faster.
+
+#### Question: Open
 id:: 1e06e71e-b4a2-4df8-89f9-ac25034712f3
 content:: Some argue that once AI can do much of the work of AI research, AI progress could speed itself up. In a few sentences: explain the feedback loop behind this argument; name the effect of ideas getting harder to find that pulls the other way; and say what decides which of the two wins.
 assessment-instructions:: Score out of 100.

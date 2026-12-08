@@ -79,6 +79,13 @@ So a figure depends on who you ask, what exactly you ask, and by when. Before yo
 - Going further: [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: two prominent critics, Arvind Narayanan and Sayash Kapoor, argue that these numbers are too unreliable to guide policy at all. They look at both the tournament and the researcher surveys.
 
 ## Tests
+#### Question: Open
+id:: 6e6940c1-1682-49f5-aad1-cf7b2f9193a6
+level:: basic
+content:: People often quote an estimate of AI catastrophe risk as a single "p(doom)" percentage. What are several different things you should check to interpret that number accurately and compare it fairly with other estimates?
+example-answer:: You should check what outcome the estimate counts as catastrophe (extinction, permanent disempowerment, or something narrower), what time frame it covers, and what assumptions it conditions on (such as whether powerful AI is built or slowed down). You should also check who gave it, when, how it was produced (survey, structured forecast, worked model, or offhand guess), and—for group figures—whether it is a median or a mean, since two numbers can only be compared fairly if they measure the same thing.
+assessment-instructions:: Target mental model: To interpret a "p(doom)" estimate accurately, check what it specifies: which outcome counts as a catastrophe (such as extinction, permanent disempowerment, or a catastrophe short of extinction), what time frame it covers, and what assumptions it makes (such as powerful AI being built or no slowdown). Also check its source and method: who gave it, when it was given, how it was produced (such as a survey, forecasting exercise, worked-out model, or offhand remark), and, for a group, whether it is a median or a mean. These details determine what a number actually claims and whether two estimates measure the same thing; without checking them, you can mistake different numbers for direct disagreement—or similar numbers for agreement—when they cover different outcomes, time frames, or assumptions.
+
 #### Question: Choice
 id:: 8b2c06e9-c81b-45e5-94c3-d4832a024cb2
 content:: In a forecasting tournament run in 2022 (the Existential Risk Persuasion Tournament), what was the superforecasters' median forecast for the chance that AI causes human extinction by 2100?

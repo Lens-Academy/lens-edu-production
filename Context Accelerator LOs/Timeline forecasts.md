@@ -81,6 +81,15 @@ So a date depends on who forecasts it, which milestone they mean, and when they 
 
 ## Tests
 #### Question: Open
+id:: ce2f4d1d-61d1-4cb0-b5e0-f88419b222c8
+level:: basic
+content:: Roughly how soon do AI company leaders and surveyed AI researchers expect AGI—or AI that outperforms top human experts across tasks—to arrive?
+example-answer:: As of late 2026, most leaders of major AI companies expect AGI within the next few years (roughly by around 2030), whereas recent surveys of AI researchers put the median forecast for AI doing every work task better and more cheaply than humans in the 2040s (well over a decade away). Because those figures target different milestones—AGI versus full automation of all work tasks—they are not directly comparable predictions of the same event.
+assessment-instructions:: Target mental model: As of late 2026, most leaders of major AI companies expect AGI within the next few years (by around 2030). By contrast, recent surveys of AI researchers put the median forecast for AI doing every work task better and more cheaply than humans roughly in the 2040s (well over a decade away). Because these estimates target different milestones—AGI versus full automation of all work tasks—they are not directly comparable predictions of the same event.
+
+Facts: AI Impacts' 2024 survey (fielded December 2024, published September 2026) gave a 50% chance (median forecast) of AI doing every work task better and more cheaply than humans by 2042, down from 2047 in the 2023 survey. As of late 2026, Demis Hassabis said AGI within two to three years, Dario Amodei expected a "country of geniuses in a data center" in about one to three years (from February 2026), and Sam Altman spoke of an internal system he would call AGI by the end of 2026.
+
+#### Question: Open
 id:: cd4c477c-f24c-43cf-a4e7-a02406548a79
 content:: In discussions of AI risk, what do people mean by "timelines"? Say what kind of thing is being forecast, and give one example of a milestone that timeline forecasts are made about. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.

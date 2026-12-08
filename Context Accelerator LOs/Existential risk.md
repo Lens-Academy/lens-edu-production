@@ -79,6 +79,13 @@ So an existential catastrophe is about the whole future: extinction counts, and 
 
 ## Tests
 #### Question: Open
+id:: 52b2f5d5-90e5-415a-8485-e3433c83ceb6
+level:: basic
+content:: What is the difference between existential risk and catastrophic risk?
+example-answer:: Catastrophic risk is the risk of a devastating disaster that kills or harms huge numbers of people, yet still leaves humanity able to recover over time. Existential risk is the risk of an existential catastrophe—an event that permanently and unrecoverably destroys humanity's long-term potential, whether through human extinction or non-extinction outcomes like an unrecoverable collapse of civilization, permanent totalitarian lock-in, or permanent loss of control to misaligned AI.
+assessment-instructions:: Target mental model: Existential risk is the risk of an existential catastrophe—an event that permanently ruins humanity's long-term potential with no possibility of recovery. What separates an existential catastrophe from a catastrophic risk is permanence and unrecoverability rather than immediate scale or death toll: even after a devastating global catastrophe, humanity can eventually rebuild, whereas an existential catastrophe permanently closes off what humanity could achieve. Because the defining feature is permanently destroying humanity's long-term potential rather than extinction alone, existential catastrophes include not only human extinction, but also non-extinction outcomes such as an unrecoverable collapse of civilization, an unrecoverable dystopia like permanent totalitarian rule, or a permanent loss of humanity's control over its future (for example, to misaligned AI).
+
+#### Question: Open
 id:: f121e256-e5f0-418d-80ec-42f4420fca53
 content:: In a sentence or two, what is an existential catastrophe, and what feature separates it from a global catastrophe that kills a large share of humanity?
 assessment-instructions:: Score out of 100.

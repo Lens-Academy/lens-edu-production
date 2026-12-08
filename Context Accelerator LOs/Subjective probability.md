@@ -57,6 +57,13 @@ So a number for AI risk states one person's uncertainty. It is not a measurement
 
 ## Tests
 #### Question: Open
+id:: 87e3c7c8-fcc9-4851-aa51-5429df739c38
+level:: basic
+content:: What does it mean to treat a probability as a degree of belief rather than a measured frequency?
+example-answer:: Treating a probability as a degree of belief means using a number to express how confident someone is that an event will happen given what they know, rather than reporting how often it occurs across many repeated trials. That is necessary for unrepeatable events like an AI catastrophe this century, where there are no repeated cases to count—making the probability a structured expression of uncertainty rather than either a measured fact or a meaningless guess.
+assessment-instructions:: Target mental model: Treating a probability as a degree of belief means using a number to express how confident someone is that an event will happen given what they know, whereas a measured frequency reports how often an event occurs across many repeated cases. Repeatable events like rolling a die can have probabilities grounded in measured frequencies, while unrepeatable events like an AI catastrophe this century have no repeated cases to count, so probabilities for them must express degrees of belief. Because a degree of belief represents personal uncertainty rather than a measured fact, it is neither a calculation from data nor a meaningless guess, and two people can reasonably assign different probabilities to the same event.
+
+#### Question: Open
 id:: 602ff010-d916-4a8f-9fdc-936f8bb298c1
 content:: Probabilities are often explained as how often something happens over many repeated trials. What does it mean instead to treat a probability as a degree of belief? Use the chance of rolling a six on a fair die and the chance of an AI catastrophe this century to show how the two readings differ. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.

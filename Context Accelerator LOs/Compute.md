@@ -65,6 +65,13 @@ So compute is an amount of work, done by specialized chips. Together with data a
 
 ## Tests
 #### Question: Open
+id:: e51f436f-13ab-4d8a-b00c-29626f601191
+level:: basic
+content:: What are FLOP and FLOP/s, and when are they used?
+example-answer:: FLOP (floating-point operations) measures a total amount of calculation, while FLOP/s (floating-point operations per second) measures a rate of calculation. In AI, FLOP is used for the total computation of a job such as training a model, whereas FLOP/s is used for the speed or capacity of hardware like a GPU, cluster, or data center.
+assessment-instructions:: Target mental model: FLOP measures a total amount or count of calculations (floating-point operations), whereas FLOP/s measures a rate of calculations per second. In AI, FLOP measures the total computation used for a task, most commonly training an AI model (training compute) or running a specific job. FLOP/s measures the computing speed or capacity of AI hardware—such as a GPU or other AI accelerator, a cluster, or a data center—or the calculation rate of a running workload.
+
+#### Question: Open
 id:: 7a5a4e73-e902-493d-b9a7-e457ea5464fa
 content:: A chip maker advertises a new AI chip at about 2×10¹⁵ FLOP/s. A lab reports that its latest model took about 10²⁵ FLOP to train. Which of these two figures is a total amount of computation, and which is a rate? And what else would you need to know to work out how many of these chips the training run needed? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
