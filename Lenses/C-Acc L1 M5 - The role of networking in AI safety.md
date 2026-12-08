@@ -1,6 +1,6 @@
 ---
 id: 'cccab0e3-15c1-4eef-99e4-80e8a8afe723'
-title: "The role of networking in AI safety"
+title: "The role of networking in AI Safety"
 reading_minutes: 3
 tutor_minutes: 0
 tags:

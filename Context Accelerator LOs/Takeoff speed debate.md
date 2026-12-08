@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the debate about how fast AI will go from roughly human-level to far beyond. Both "fast", "hard", or "discontinuous" takeoff, and "slow", "soft", or "continuous" takeoff have informed advocates whose arguments you should understand. (Be aware that what gets called "slow" in this context can still be fast by ordinary standards.)
+Understand the debate about how fast AI will go from roughly human-level to far beyond. Both "fast", "hard", or "discontinuous" takeoff, and "slow", "soft", or "continuous" takeoff have informed advocates whose arguments you should understand. (Be aware that what gets called "slow" in this context can still be fast by ordinary standards, and that speed and continuity aren't the same thing.)
 
 The takeoff speed debate is crucial for AI safety strategy, because plans that work if people have time to react at each step may not work if superintelligence catches our institutions off-guard. With a more informed view on takeoff speed, you can more accurately judge the value of safety plans.
 
@@ -86,6 +86,13 @@ So takeoff speed matters because it decides whether safety problems can be fixed
 - Going further: [[../Lenses/AIF - Software Intelligence Explosion|Software Intelligence Explosion]]: a recent model from Forethought of whether AI that fully automates AI research would set off runaway progress on fixed hardware. More advanced; read the Summary and the section "You might need fast growing computing power to discover better algorithms".
 
 ## Tests
+#### Question: Open
+id:: 2876b2a4-7af2-4f16-8415-d35b46407c42
+level:: basic
+content:: What are fast and slow takeoff, and why does that matter for AI safety?
+example-answer:: Takeoff speed refers to how fast AI progresses from roughly human-level capability to far superhuman capability: a fast takeoff happens over days to months, whereas a slow takeoff unfolds over years with increasingly capable AI widely used along the way. This matters for AI safety because a slow takeoff leaves warning signs and time to learn from weaker systems, use earlier AI to help with alignment, and adapt governance, whereas a fast takeoff breaks safety plans that rely on step-by-step iteration.
+assessment-instructions:: Target mental model: The takeoff speed debate is about how quickly AI progresses from roughly human-level capability to far beyond it: a fast takeoff happens in days to months, whereas a slow takeoff unfolds over years with increasingly capable AI widely used along the way. That timescale determines whether AI safety plans can rely on reacting and adapting step by step as capabilities grow. A slow takeoff provides warning signs and time to learn from and fix problems in weaker systems, use earlier AI to help with alignment, and let governments and institutions respond. In a fast takeoff, far more capable AI arrives before people and institutions can react, so strategies that depend on step-by-step iteration fail.
+
 #### Question: Open
 id:: 76d23b84-622f-4999-a0e3-b339189af8aa
 content:: In the takeoff debate, whether progress is continuous and whether takeoff is fast are separate questions. Say what a continuous takeoff claims about the trend of AI capabilities, and describe how a takeoff could be continuous and still fast, going from roughly human-level to far superhuman in months. Answer in two or three sentences.

@@ -1,6 +1,6 @@
 ---
 id: 'b50e19c4-1fe5-469a-961d-9b85b15ec2ba'
-title: "Understanding and evaluating AI safety organisations"
+title: "Understanding and evaluating AI Safety organisations"
 reading_minutes: 4
 tutor_minutes: 0
 tags:

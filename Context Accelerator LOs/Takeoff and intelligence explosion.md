@@ -56,7 +56,7 @@ Could you explain why some people expect AI to improve very fast once it can do 
 ## Helpful first
 
 ## Lenses
-Some people expect AI to improve itself very fast once it can do AI research. Several words for this get mixed up: the singularity, intelligence explosion, hard takeoff and FOOM. Start with the next lens: short definitions that keep them apart, and explain why an intelligence explosion need not be sudden.
+Some people expect AI to improve itself very fast once it can do AI research. Several words for this get mixed up: the singularity, intelligence explosion, hard takeoff and FOOM. Start with the next lens, containing short definitions that keep them apart.
 
 - [[../Lenses/What are the differences between a singularity, an intelligence explosion, and a hard takeoff|Singularity, Intelligence Explosion, Hard Takeoff]]
 
@@ -68,7 +68,7 @@ The first lens named several senses of "the singularity". In the next lens, Elie
 
 - Optional: [[../Lenses/yudkowsky-three-major-singularity-schools|Three Major Singularity Schools (MIRI)]]
 
-So an intelligence explosion is a claim about a feedback loop: better AI makes better AI research, which makes better AI.
+So an intelligence explosion is a feedback loop: better AI makes better AI research, which makes better AI.
 
 - Going further: [[../Lenses/cotra-ais-accelerating-ai-research|AIs accelerating AI research (Planned Obsolescence)]]: Ajeya Cotra describes the feedback loop as successive generations of AI each helping to build the next, with a bigger boost each round, rather than one AI suddenly taking over research.
 - Going further: [[../Lenses/ahead-ii-from-agi-to-superintelligence-the-intelligence-explosion|From AGI to Superintelligence: the Intelligence Explosion]]: the case for a fast intelligence explosion, from a leading proponent: millions of copies of automated AI researchers compress a decade of algorithmic progress into a year. Read from the opening to the end of "Automating AI research", stopping before "Possible bottlenecks".
@@ -76,6 +76,13 @@ So an intelligence explosion is a claim about a feedback loop: better AI makes b
 - Going further: [[../Lenses/forethought-preparing-for-the-intelligence-explosion|Preparing for the Intelligence Explosion]] %% Noah's CG list %%
 
 ## Tests
+#### Question: Open
+id:: 470a9241-4d0f-425c-a7cc-5d10ffa15efb
+level:: basic
+content:: What is the basic argument for how an intelligence explosion could happen?
+example-answer:: In the basic intelligence-explosion argument, AI first becomes capable of doing AI research roughly as well as human researchers. Once it can do that, it helps build better AI faster, and those more capable systems do AI research even better in turn—creating a self-reinforcing loop in which AI improves faster and faster and climbs well past human-level capability.
+assessment-instructions:: Target mental model: In the basic argument for an intelligence explosion, AI must first become able to do AI research about as well as human researchers. Once it has that ability, it speeds up the creation of better AI, and that better AI is in turn even better at AI research, so the improvement process feeds itself. As a result, AI improves faster and faster, and its capabilities rise well past human level.
+
 #### Question: Choice
 id:: d1003997-fec1-42e4-8fbe-48b5497288a5
 content:: A report says AI forecasters now expect "a faster takeoff" than they did a year ago. Which change in their forecasts does that phrase describe?

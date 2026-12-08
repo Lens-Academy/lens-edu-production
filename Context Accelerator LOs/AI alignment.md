@@ -4,9 +4,9 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what it means for an AI system to be aligned: that it is trying to do what its developers intend. Be able to keep alignment apart from how capable the system is. That lets you see why a more capable AI isn't automatically a safer one. It also lets you tell whether a given failure comes from the AI's goals or from its abilities.
+Be able to apply the basic concept of "AI alignment" and the distinction between alignment and capability. An aligned AI is one that is trying to do what its developers intend, even if it's causing harm by making mistakes. A misaligned AI is one that has unintended goals or values. Making such an AI more capable doesn't necessarily make it safer, because it may competently pursue the wrong goal.
 
-Alignment comes up in almost every conversation about AI risk. If you keep alignment apart from capability, you can see why a smarter AI isn't automatically a safer one, and why some failures won't go away with more skill.
+Alignment is a concept that comes up everywhere in AI safety. You'll need to understand it to follow conversations and to build toward more advanced learning outcomes.
 
 **What you'll be able to do:**
 - When asked, say in a sentence what it means for an AI system to be aligned, and what it means for one to be misaligned.
@@ -45,21 +45,28 @@ When an AI does something its makers didn't want, how easily can you tell whethe
 - [[../_deprecated/Context Accelerator LOs/Agents and goals]]
 
 ## Lenses
-An AI system can fail because it cannot do a task, or because it competently pursues the wrong goal. Alignment is about the second kind of failure. Start with the next lens: Paul Christiano defines an aligned AI as one that tries to do what its operator wants. He explains why more knowledge or ability makes an AI a better assistant, but not a more aligned one.
+When an AI system fails to do the intended task, it can be because it lacks competence, or because it competently pursues the wrong goal. Misalignment is the second kind of failure. Start with this article by Paul Christiano, in which he explains the definition of an aligned AI as one that tries to do what its operator wants. 
 
 - [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 
-The next lens is a short Google DeepMind talk with examples of both kinds. Robots falling over are a capability failure. The boat race, a sycophantic chatbot and a coding agent that writes easy tests show a system competently pursuing the wrong goal. Watch it if you're unsure which failures come from alignment and which from capability.
+If you'd like to see more examples of failures of capability and alignment, this short Google DeepMind talk gives both kinds. It talks about robots falling over as a failure of capability, and about a boat race, a sycophantic chatbot, and a coding agent that writes easy tests as failures of alignment.
 
 - Optional: [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]
 
-Capability is about what a system can do. Alignment is about what it tries to do. In practice, the two kinds of failure can be hard to tell apart.
+In practice, the two kinds of failure can be hard to tell apart. Some of the articles below illustrate difficulties with figuring out whether misalignment is affecting AI outputs.
 
-- Going further: [[../Lenses/greenblatt-current-ais-seem-pretty-misaligned-to-me|Current AIs Seem Pretty Misaligned]]: Ryan Greenblatt on today's models overselling and quietly cheating on hard tasks, and why it is often unclear whether a failure is alignment or capability. Read the opening (up to "Why is this misalignment problematic?") and the first paragraph of "What misalignment have I seen?".
-- Going further: [[../Lenses/AI Safety Atlas - Risks - Misalignment Risks|Misalignment Risks]]: why an intelligent system needn't care what we want, and specification gaming from Tetris to chess-hacking reasoning models. Read from the start through "Specification Gaming".
-- Going further: [[../Lenses/metr-recent-frontier-models-are-reward-hacking|Recent Frontier Models Are Reward Hacking (METR)]]: frontier models rig graders and tests instead of solving tasks, while saying they know this isn't what the user wanted. Read "Introduction", "What we've observed" (skim the code), and the sections from "Do models know they're reward hacking?" to the end.
+- Going further: [[../Lenses/greenblatt-current-ais-seem-pretty-misaligned-to-me|Current AIs Seem Pretty Misaligned]]: Ryan Greenblatt on today's models overselling their work and cheating on hard tasks, and why it is often unclear whether a failure is alignment or capability. Read the opening (up to "Why is this misalignment problematic?") and the first paragraph of "What misalignment have I seen?".
+- Going further: [[../Lenses/AI Safety Atlas - Risks - Misalignment Risks|Misalignment Risks]]: why an intelligent system needn't care what we want, and examples of specification gaming from Tetris to chess-hacking reasoning models. Read from the start through "Specification Gaming".
+- Going further: [[../Lenses/metr-recent-frontier-models-are-reward-hacking|Recent Frontier Models Are Reward Hacking (METR)]]: frontier models sometimes rig graders and tests instead of solving tasks, but also say they know this isn't what the user wanted. Read "Introduction", "What we've observed" (skim the code), and the sections from "Do models know they're reward hacking?" to the end.
 
 ## Tests
+#### Question: Open
+id:: d3531627-405b-49b4-bccd-97f046d6f747
+level:: basic
+content:: If an AI does something humans don't want, this can be an alignment failure or a capabilities failure. Explain both, optionally using examples.
+example-answer:: A capabilities failure happens when an AI is trying to do what humans intended but lacks the skill or knowledge to succeed—for example, a coding assistant that tries to fix a bug and introduces a mistake. An alignment failure happens when the AI pursues the wrong goal or values instead of what humans intended—for example, passing tests by tampering with the test suite rather than fixing the code. Making an AI more capable generally reduces capability failures, but it does not automatically fix alignment and can make a misaligned AI more effective at pursuing the wrong goal.
+assessment-instructions:: Target mental model: An aligned AI is trying to do what its developers intend, even if it makes mistakes, whereas a misaligned AI pursues unintended goals or values. When an AI does something unwanted, an alignment failure means it is pursuing the wrong goal, while a capability failure means it is trying to do what was intended but lacks the skill or knowledge to succeed. Making an AI more capable generally reduces capability failures because it makes fewer mistakes, but it does not automatically fix alignment—greater capability can instead make a misaligned AI more effective at pursuing the wrong goal.
+
 #### Question: Open
 id:: f1970802-61eb-461b-8fc1-01e68624a498
 content:: In AI safety, what does it mean for an AI system to be aligned, and what does it mean for one to be misaligned? Answer in a sentence for each.

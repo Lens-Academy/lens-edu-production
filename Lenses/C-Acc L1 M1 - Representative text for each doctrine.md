@@ -6,11 +6,11 @@ tutor_minutes: 0
 tags:
   - wip
 ---
-{++{"author":"Ahmed","timestamp":1796157398268}@@#### Text
+#### Text
 content::
 In the previous section, we introduced three broad views on the future of AI. Let's now explore how some of the arguments underlying these views are presented by researchers themselves.
 
-As you read these excerpts, pay attention to the assumptions the authors make and how these assumptions lead them to different conclusions about the future of AI.++}
+As you read these excerpts, pay attention to the assumptions the authors make and how these assumptions lead them to different conclusions about the future of AI.
 #### Text
 content:: \### Dominance doctrine
 
@@ -68,7 +68,7 @@ content:: In *A guide to understanding AI as normal technology*, Princeton resea
 #### Article
 source:: [[../articles/narayanan-a-guide-to-understanding-ai-as-normal-technology]]
 from:: There is a long causal chain between
-to:: prepare for whatever comes next.{++{"author":"Ahmed","timestamp":1796157796555}@@
+to:: prepare for whatever comes next.
 
 #### Text
 content::
@@ -76,4 +76,4 @@ Notice how differently the authors think about the relationship between AI capab
 
 Aschenbrenner expects advances in AI capabilities to translate rapidly into technological and strategic power. Sabien is particularly concerned with the possibility that increasingly capable AI systems could become impossible for humans to control. Narayanan and Kapoor emphasise the role of external constraints and human institutions in shaping the impact of AI.
 
-These differences help explain why researchers can study the same technology yet reach very different conclusions about its future and the risks we should be preparing for.++}
+These differences help explain why researchers can study the same technology yet reach very different conclusions about its future and the risks we should be preparing for.

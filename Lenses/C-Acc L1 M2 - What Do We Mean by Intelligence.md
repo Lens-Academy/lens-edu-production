@@ -1,6 +1,6 @@
 ---
 id: '203aaaeb-68bd-4c74-bac7-ef0ef8bac7df'
-title: "What Do We Mean by Intelligence?"
+title: "What do we mean by intelligence?"
 reading_minutes: 25
 tutor_minutes: 0
 tags:

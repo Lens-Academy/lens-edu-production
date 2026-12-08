@@ -1,6 +1,6 @@
 ---
 id: '56bdaa60-d3a1-4266-8c55-1ad3274936c9'
-title: AI Safety Term Groups
+title: AI Safety term groups
 tldr: An optional word game. Sort 16 AI safety terms into four groups of four.
 summary_for_tutor: An optional puzzle lens. The learner sorts 16 AI safety terms into four hidden groups of four, with up to four wrong guesses, optional hints, and definitions shown once a group is solved. The terms and groupings come from the AI Safety Connections game and are loose in places, so when the learner asks about a group, explain the link and say where a term could fit elsewhere.
 tags: [wip]

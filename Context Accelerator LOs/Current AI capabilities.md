@@ -61,7 +61,7 @@ How up to date is your picture of what the most capable AI systems can do?
 - [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 
 ## Lenses
-This outcome is about what AI can do now. Start with the next lens: an episode of the 80,000 Hours video podcast in which Rob Wiblin goes through the evidence of 2026, from coding agents that work alone for many hours to where agents still struggle to run a business. Watch from 1:17 to 23:02. It was recorded in July 2026, so some of its figures are already out of date.
+To get a sense of what AI can do now, start with this episode of the 80,000 Hours video podcast, in which Rob Wiblin goes through the evidence of 2026, from coding agents that work alone for many hours to where agents still struggle to run a business. Watch from 1:17 to 23:02. It was recorded in July 2026, so some of its figures are already out of date.
 
 - [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours)]]
 
@@ -69,15 +69,15 @@ Wiblin talked mostly about what the labs' models do. In the next lens, Ethan Mol
 
 - Optional: [[../Lenses/mollick-an-opinionated-guide-to-which-ai-to-use-to-do-stuff|An opinionated guide to which AI to use to do stuff (One Useful Thing)]]
 
-AI has also produced new mathematics. The next lens, from Quanta Magazine, tells how number theorists received an AI-produced proof of a weaker form of the Riemann hypothesis. One version of the proof was checked in Lean. Read it if you doubt that AI can prove new mathematical results.
+AI has also produced new mathematics. The next lens, from Quanta Magazine, talks about how number theorists received an AI-produced proof of a weaker form of the Riemann hypothesis. One version of the proof was checked in Lean, a computer proof assistant. Read it if you doubt that AI can prove new mathematical results.
 
 - Optional: [[../Lenses/kakaes-ai-proved-the-quasi-riemann-hypothesis-what-happens-now|AI Proved the Quasi-Riemann Hypothesis. What Happens Now? (Quanta Magazine)]]
 
-The models that outsiders can use lag behind the labs' best. In the next lens, Cleo Nardo gives the reasons: some models are never released, releases are delayed, and safeguards and cost limit access. Nardo writes to argue for wider access. Read it if you're unsure why public products fall behind the labs' best models, and read only "What kinds of model access gap should we worry about?".
+The models available to outsiders lag behind the best models used inside the labs. In the next lens, Cleo Nardo explains why: some models are never released, releases are delayed, and access is limited by safeguards and cost. Nardo writes to argue for wider access. Read it if you're unsure why public products fall behind the labs' best models, and read only "What kinds of model access gap should we worry about?".
 
 - Optional: [[../Lenses/nardo-model-access-for-third-parties-its-a-big-deal|Model access for third-parties: it's a big deal! (LessWrong)]]
 
-So the products you can try yourself show less than the labs' best models can do.
+So going by the products you can try yourself, you might underestimate what the labs' best models can do. The remaining lenses go into AI's current abilities to speed up software projects, including in AI labs.
 
 - Going further: [[../Lenses/anthropic-when-ai-builds-itself|When AI builds itself (Anthropic)]]: Anthropic's own evidence on how much of its work Claude does, from writing over 80% of merged code to running experiments for many hours. Read "Evidence from the outside world" and "Evidence from within Anthropic".
 - Going further: [[../Lenses/AIF - Massive Easy-to-Verify SWE Tasks|Massive Easy-to-Verify SWE Tasks]]: Ryan Greenblatt on why AIs can build software that would take people months when success is cheap to check with tests, and why that doesn't carry over to every task. Read the first two sections.

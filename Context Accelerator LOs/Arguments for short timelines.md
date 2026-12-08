@@ -51,17 +51,17 @@ How well could you lay out the case that AGI could arrive within a few years, an
 - [[Automated AI research]]
 
 ## Lenses
-Some forecasters think AGI is plausible by 2030. Start with the next lens: Benjamin Todd's case for AGI by 2030, from 80,000 Hours. Read section II, which extrapolates benchmark and time-horizon trends and AI speeding up AI research, and "Bottlenecks around 2030" in section III, on why the next few years are pivotal. If you're not sure what has driven recent AI progress, read section I too.
+Many forecasters now think AGI is plausible by 2030. Start by reading Benjamin Todd's case for AGI by 2030, from 80,000 Hours. Read section II (on benchmark and time-horizon trends, and AI speeding up AI research), section III (the "Bottlenecks around 2030" part, on why you'd single out the next few years), and section I if you're not sure what has driven recent AI progress.
 
 - [[../Lenses/todd-the-case-for-agi-by-2030|The case for AGI by 2030 (80,000 Hours)]]
 
-Part of that case is AI speeding up AI research. In the next lens, METR estimates that Anthropic's models are improving about twice as fast as in 2024–25, and puts most of that down to AI. If you haven't read it yet, read the Executive summary and Key findings.
+Part of the case for short timelines is that AI is starting to speed up AI research. In the next lens, METR estimates that Anthropic's models are improving about twice as fast as they were in 2024–25, and mostly attributes that to AI. Read the Executive summary and Key findings.
 
-- Optional: [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|Independent assessment of AI R&D acceleration at Anthropic (METR)]]
+- [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|Independent assessment of AI R&D acceleration at Anthropic (METR)]]
 
-So the case for short timelines rests on these trends going on, and on AI speeding up AI research before the bottlenecks around 2030.
+The further readings go into more detail about these trends.
 
-- Going further: [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]: Rob Wiblin on the METR time-horizon graph, the 2026 capability jump, and why the share of code AI writes overstates the research speed-up. Watch 9:54–23:02.
+- Going further: [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]: Rob Wiblin on the METR time-horizon graph, the 2026 capability jump, and why the research speed-up is less than you might think based on the share of code written by AI. Watch 9:54–23:02.
 - Going further: [[../Lenses/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all|Intelligence explosion in 2027 after all?]]: the AI 2027 team's case that a superhuman AI researcher likely arrives in 2027. Read from the start to the end of "1.7x acceleration of overall progress is a much bigger deal than a 1.7x labor uplift".
 - Going further: [[../Lenses/AIF - AI Futures Model Dec 2025|AI Futures Model]]: the AI 2027 team's model of when coding and AI research get automated. More advanced; its forecasts have since been revised.
 

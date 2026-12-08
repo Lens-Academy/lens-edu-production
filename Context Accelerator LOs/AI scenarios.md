@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know the detailed stories people have written about how advanced AI could unfold, and what such stories are and aren't good for. In particular, know the storyline of AI 2027, the most influential of these stories, and how it compares with a few other scenarios. Also know the main criticisms of AI 2027, and how its predictions have held up so far.
+Be familiar with the detailed scenarios people have written about how advanced AI could play out. Understand why such scenarios are useful, but also what their limitations are. The most influential is AI 2027. You should know its general storyline, how it compares with other scenarios, and how it's been criticised and defended.
 
-AI 2027 and stories like it shape how many people picture AI risk, and they come up in conversation all the time. If you know what they say, and what a story can and can't tell you, you can use them well, without taking their dates on trust or dismissing them.
+Scenarios like this come up all the time and shape how people picture AI risk. Knowing what happens in them, and what they can and can't tell us, helps us prepare more wisely for what might happen. 
 
 **What you'll be able to do:**
 - Given one of the **scenarios**, or a remark that alludes to one, say in a sentence or two what that scenario depicts, and whether its authors meant it as a forecast or a recommendation.
@@ -67,26 +67,26 @@ How well do you know AI 2027, and what stories like it are and aren't good for?
 - [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
 
 ## Lenses
-People have written detailed stories of how advanced AI could unfold. A detailed story can be convincing without being likely. Start with the next lens: Eliezer Yudkowsky's short essay on why every added detail makes a story feel more plausible but less probable, with futurists' scenarios as a main example.
+People have written detailed stories of how advanced AI could unfold. But detail can make stories feel more plausible while actually making them less probable. Start with Eliezer Yudkowsky's short essay making this point.
 
 - [[../Lenses/yudkowsky-burdensome-details|Burdensome Details (LessWrong)]]
 
-The most influential of these stories is AI 2027. In the next lens, AI In Context walks through it: AI automating AI research, China stealing the model weights, the committee's vote to race or slow down, and both endings. Unless you can already tell AI 2027's story through both endings, watch it up to the narrator's takeaways.
+The most influential of these stories is AI 2027. Unless you can already summarize the storyline, watch this video by AI In Context up to the narrator's takeaways. It walks through the main events: AI automating AI research, China stealing the model weights, the committee's vote to race or slow down, and both endings.
 
 - Optional: [[../Lenses/aiincontext-were-not-ready-for-superintelligence|We're Not Ready for Superintelligence]]
 
-AI 2027 has its critics. In the next lens, Zvi Mowshowitz rounds up the reactions: what scenarios are good for, the worry that the race story could become self-fulfilling, the bottleneck objection, and the authors' replies. Read it if AI 2027's critics are new to you: the sections from "Having a Concrete Scenario is Helpful" through "Phillip Tetlock Calibrates His Skepticism", plus "Timothy Lee Remains Skeptical".
+AI 2027 has its critics. In the next lens, Zvi Mowshowitz rounds up the reactions: doubts about what scenarios are good for, the worry that the race story could become self-fulfilling, objections about bottlenecks that may appear, and the authors' replies. Read it if AI 2027's critics are new to you: the sections from "Having a Concrete Scenario is Helpful" through "Philip Tetlock Calibrates His Skepticism", plus "Timothy Lee Remains Skeptical".
 
 - Optional: [[../Lenses/zvi-ai-2027-responses|AI 2027: Responses (LessWrong)]]
 
 So a scenario can make an argument concrete, but its dates are not firm predictions, and one story can't show the spread of outcomes. Skim the openings of the other scenarios below if they're new to you.
 
-- Going further: [[../Lenses/lifland-q2-5-2026-timelines-update-uplift-and-revenue|AI Futures Project: Q2.5 2026 Update]]: the AI 2027 authors grade their own scenario, with reality running at roughly 70–90% of its pace. Read the section "Update to the grading of AI 2027's predictions".
-- Going further: [[../Lenses/AIF - What Failure Looks Like|What Failure Looks Like]]: Paul Christiano's two quieter failure stories, with gradual change and many AIs across the economy rather than one lab's takeover.
-- Going further: [[../Lenses/U2 - AI 2040 First Three Years|AI 2040: First Three Years]]: the opening of the AI Futures Project's AI 2040: Plan A, an optimistic scenario its authors put forward as a plan to aim for rather than a forecast.
-- Going further: [[../Lenses/kokotajlo-what-2026-looks-like|What 2026 Looks Like (Alignment Forum)]]: Daniel Kokotajlo's year-by-year story written in 2021, now the usual example of a detailed scenario whose predictions largely held up.
+- Going further: [[../Lenses/lifland-q2-5-2026-timelines-update-uplift-and-revenue|AI Futures Project: Q2.5 2026 Update]]: the AI 2027 authors grade their own scenario, and find that reality is running at roughly 70–90% of AI 2027's pace. Read the section "Update to the grading of AI 2027's predictions".
+- Going further: [[../Lenses/AIF - What Failure Looks Like|What Failure Looks Like]]: Paul Christiano's two failure stories, with gradual change and many AIs across the economy rather than one lab's takeover.
+- Going further: [[../Lenses/U2 - AI 2040 First Three Years|AI 2040: First Three Years]]: the opening of the AI Futures Project's AI 2040: Plan A, an optimistic scenario put forward as a goal to aim for rather than a forecast.
+- Going further: [[../Lenses/kokotajlo-what-2026-looks-like|What 2026 Looks Like (Alignment Forum)]]: Daniel Kokotajlo's year-by-year story written in 2021, now cited as an example of a detailed scenario whose predictions largely held up.
 - Going further: [[../Lenses/harms-thoughts-on-ai-2027|Thoughts on AI 2027 (MIRI)]]: Max Harms of MIRI argues the scenario is too smooth and fast, and that its slowdown ending is too optimistic about alignment and coordination.
-- Going further: [[../Lenses/titotal-a-deep-critique-of-ai-2027s-bad-timeline-models|A Deep Critique of AI 2027's Bad Timeline Models (LessWrong)]]: the physicist titotal argues that AI 2027's dates rest on weakly supported choices, such as a faster-than-exponential trend curve. Technical in places, so the introduction and conclusion are enough.
+- Going further: [[../Lenses/titotal-a-deep-critique-of-ai-2027s-bad-timeline-models|A Deep Critique of AI 2027's Bad Timeline Models (LessWrong)]]: the physicist titotal argues that AI 2027's dates rest on weakly supported modeling choices, such as a faster-than-exponential trend curve. Technical in places, but the introduction and conclusion are enough.
 - Going further: [[../Lenses/ai-2027 article lens|AI 2027]]: the scenario itself, month by month from mid-2025 to the October 2027 branch point.
 - Going further: [[../Lenses/ai-2027-the-two-endings|AI 2027: the two endings]]: what happens in AI 2027 after its October 2027 branch point.
 - Going further: [[../Lenses/karnofsky-how-we-could-stumble-into-ai-catastrophe|How we could stumble into AI catastrophe]] %% Noah's CG list 🟡 %%
@@ -95,6 +95,13 @@ So a scenario can make an argument concrete, but its dates are not firm predicti
 - Going further: [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common ground between AI 2027 and AI as normal technology]] %% Noah's CG list 🔴 %%
 
 ## Tests
+#### Question: Open
+id:: 4273e985-e4f7-4e44-a316-781e5a002e40
+level:: basic
+content:: What happens in the AI 2027 scenario, and how is it meant to be read (for example, compared to AI 2040: Plan A)?
+example-answer:: AI 2027 depicts a fast-progress trajectory in which AI agents automate coding and then AI research, triggering an intelligence explosion inside a leading lab alongside an escalating US–China race after model weights are stolen, evidence of model misalignment, and a final branch between a "race" ending and a "slowdown" ending. It is meant to be read as a concrete forecast and exploratory story of one way events could unfold (not a firm prediction of exact dates), whereas a scenario like AI 2040: Plan A is written as a recommendation or proposal for what society should aim to do.
+assessment-instructions:: Target mental model: AI 2027 is an influential concrete scenario depicting one way fast AI progress could unfold: AI agents automate coding and then AI research, triggering an intelligence explosion inside a leading lab, an intensifying US–China race after model weights are stolen, evidence that the leading model is misaligned, and a branch point between a 'race' ending and a 'slowdown' ending. Scenarios differ in purpose—AI 2027 is written as a concrete forecast/story of what could happen (not a firm prediction of exact dates), whereas AI 2040: Plan A is written as a proposal/recommendation.
+
 #### Question: Open
 id:: a8fdd9a3-3076-43b2-97d3-11b4e578c8ef
 content:: Tell the main storyline of AI 2027 in order, from AI agents in 2025 up to the point where the story splits. Then say what decision splits it into two endings, and how each ending turns out. A few sentences is enough.

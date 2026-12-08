@@ -39,7 +39,7 @@ meeting-doc:: [[../../meetings/Context Accelerator/Meeting 1]]
 # Module: [[../../modules/C-Acc L3 M3 Understanding the problem|Level 3]]
 # Meeting: Week 3
 
-# Module: [[../../modules/C-Acc L1 M4 Theories of change for existing approaches|Level 1: Research agendas and their theories of change]]
+# Module: [[../../modules/C-Acc L1 M4 Theories of change for existing approaches|Level 1: Research agendas]]
 # Module: [[../../modules/C-Acc L2 M4 Theories of change for existing approaches|Level 2]]
 # Module: [[../../modules/C-Acc L3 M4 Theories of change for existing approaches|Level 3]]
 # Meeting: Week 4
@@ -49,7 +49,7 @@ meeting-doc:: [[../../meetings/Context Accelerator/Meeting 1]]
 # Module: [[../../modules/C-Acc L3 M5 AI Safety ecosystem|Level 3]]
 # Meeting: Week 5
 
-# Module: [[../../modules/C-Acc L1 M6 Hight-impact carreer strategies and expectations|Level 1: Ways to get involved]]
+# Module: [[../../modules/C-Acc L1 M6 High-impact career strategies and expectations|Level 1: Ways to get involved]]
 # Module: [[../../modules/C-Acc L2 M6 High-impact career strategies and expectations|Level 2]]
 # Module: [[../../modules/C-Acc L3 M6 High-impact career strategies and expectations|Level 3]]
 

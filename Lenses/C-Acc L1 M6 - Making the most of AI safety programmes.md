@@ -1,6 +1,6 @@
 ---
 id: '525f94bc-6170-47f7-9842-751bdb26772d'
-title: "Making the most of AI safety programmes"
+title: "Making the most of AI Safety programmes"
 reading_minutes: 3
 tutor_minutes: 0
 tags:

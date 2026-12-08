@@ -9,7 +9,7 @@ Have an idea of the speed at which the compute used to train frontier AI models 
 An understanding of these trends helps you predict how compute growth might develop and evaluate policy proposals that limit compute.
 
 **What you'll be able to do:**
-- When asked, give roughly how much frontier training compute has grown each year since 2010 (as of late 2026), and say how that compares with the trend before 2010.
+- When asked, say roughly how much frontier training compute has grown each year since 2010 (as of late 2026), and how that compares with the trend before 2010.
 - Given a growth rate stated in one of the **ways of stating the rate**, roughly convert it into the others and say whether it fits the trend.
 - Given one of the **drivers of growth**, say in a sentence how it increases the compute used for training. When asked, say which drivers account for most of the growth.
 - Given one of the **common confusions**, or a remark that makes the same mistake, say in a sentence or two what is wrong with it.
@@ -63,6 +63,15 @@ So most of the growth comes from spending more, on more chips and longer runs, a
 - Going further: [[../Lenses/sevilla-training-compute-of-frontier-ai-models-grows-by-4-5x-per-year|Training compute of frontier AI models grows by 4-5x per year (Epoch AI)]]: the fuller analysis behind the 4–5x figure, checked against GPT-4 and Gemini. The opening summary gives the main figures; the rest is for those who want the method.
 
 ## Tests
+#### Question: Open
+id:: 54e8ee5f-b3b7-4e1b-bae1-bbd267925b0f
+level:: basic
+content:: Training compute for frontier AI models has grown rapidly since 2010. Roughly how fast has it grown, and has most of that growth come from increased spending or from better hardware?
+example-answer:: Since 2010, frontier AI training compute has grown roughly 4–5x per year (doubling roughly every 5–6 months). Most of that growth has come from increased spending—buying many more chips per cluster and running longer training runs—rather than from better chip hardware alone, though better chips have also contributed.
+assessment-instructions:: Target mental model: Since 2010, the compute used to train frontier AI models has grown roughly 4–5x per year (doubling every 5–6 months, or about 6–7 orders of magnitude per decade), much faster than pre-2010 hardware-driven trends. Most of this growth has come from scaling up training budgets rather than from better chip hardware alone. Larger budgets increase training compute mainly by paying for many more chips in each training cluster and longer training runs. Better chips also contribute by delivering more computation per chip and per dollar, so sustaining this pace depends heavily on continued spending rather than hardware improvements alone.
+
+Facts: As of Epoch AI's Trends in AI page (updated November 2026), frontier language model training compute has grown about 5x per year since 2020 (doubling roughly every 5 months), training costs about 3.5x per year, and AI chip price-performance about 1.5x per year; Epoch AI's 2024 analysis gives roughly 4–5x per year for notable and frontier models from 2010 to 2024. Epoch AI's January 2025 decomposition of frontier training compute growth since 2018 credits more chips per cluster as the largest physical driver, alongside longer training runs and better hardware (~1.4x per year), funded by training budgets growing roughly 2–3x per year.
+
 #### Question: Open
 id:: 494598f2-d4e7-4b4e-bb46-974923312d4c
 content:: Roughly how fast has the compute used to train the largest AI models grown each year since about 2010, and how fast was it growing before 2010? Give a rough figure for each period, as a multiple per year or a doubling time. Answer in a sentence or two.

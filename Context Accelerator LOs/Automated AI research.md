@@ -57,21 +57,21 @@ How well could you judge a claim that AI is starting to speed up AI research?
 - [[Current AI capabilities]]
 
 ## Lenses
-AI companies now use AI to help build the next AI. If AI did most of the research itself, progress could speed itself up. Start with the next lens: METR's independent assessment at Anthropic. After weeks with Anthropic's internal data, METR estimates that capability progress is about twice as fast as in 2024–25, and puts about 80% of that down to AI, mostly as assistance rather than autonomous work. Read the Executive summary and Key findings.
+AI companies now use AI to help build the next AI, speeding up progress. Start with METR's independent assessment at Anthropic. After weeks with Anthropic's internal data, METR estimates that capability progress is about twice as fast as in 2024–25, and puts about 80% of that down to AI, with AI mostly providing assistance rather than doing autonomous work. Read the Executive summary and Key findings.
 
-- [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|METR's independent assessment of AI R&D acceleration at Anthropic (METR)]]
+- [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|METR's independent assessment of AI R&D acceleration at Anthropic]]
 
-Could this speed-up feed on itself? In the next lens, Forethought argues that AI doing AI research could speed itself up on existing chips alone. It also names the two main brakes: limited compute for experiments and the months each training run takes. If this feedback-loop argument, or why it might fizzle out, is new to you, read the Summary.
+Could this speed-up feed on itself? In the next lens, Forethought argues that AI doing AI research could speed itself up on existing chips alone. It also names two limiting factors: experiments being bottlenecked on compute, and each training run taking months. If this feedback-loop argument, or why it might fizzle out, is new to you, read the Summary.
 
 - Optional: [[../Lenses/forethought-will-ai-rd-automation-cause-a-software-intelligence-explosion|Will AI R&D Automation Cause a Software Intelligence Explosion?]]
 
-METR called staff reports of uplift very loose evidence. In the next lens, Anthropic gives its own account: Claude writes over 80% of merged code, and staff report about 4x more output, which the authors think overstates the real gain. If you're unsure what figures like the share of code written by AI can show, read the section "Evidence from within Anthropic".
+In the next lens, Anthropic gives its own account: Claude writes over 80% of merged code, and staff report about 4x more output, which the authors think overstates the real gain. If you're unsure what can be concluded based on the percentage of code written by AI, read the section "Evidence from within Anthropic".
 
 - Optional: [[../Lenses/anthropic-when-ai-builds-itself|When AI builds itself (Anthropic)]]
 
-So AI already speeds up AI research. How much, and whether the speed-up will feed on itself, is still open.
+So AI already speeds up AI research, but how much, and whether the speed-up will feed on itself, is still open. If you're interested in diving deeper into the arguments around this, take a look at the rest of the lenses.
 
-- Going further: [[../Lenses/AIF - The Case for Multi-Decade AI Timelines|The Case for Multi-Decade AI Timelines]]: the skeptic's side, from Epoch's Ege Erdil: why compute and data bottlenecks would make a software-only feedback loop fizzle. Read the section "A software singularity is unlikely".
+- Going further: [[../Lenses/AIF - The Case for Multi-Decade AI Timelines|The Case for Multi-Decade AI Timelines]]: the skeptic's side, from Epoch's Ege Erdil: why compute and data bottlenecks could make a software-only feedback loop fizzle. Read the section "A software singularity is unlikely".
 - Going further: [[../Lenses/metr-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity|Measuring the impact of early-2025 AI on experienced open-source developer productivity (METR)]]: experienced developers took 19% longer with AI tools while believing AI had sped them up by about 20%. Newer tools have overtaken these results, but the gap between felt and measured speed-up still matters.
 - Going further: [[../Lenses/AIF - Massive Easy-to-Verify SWE Tasks|Massive Easy-to-Verify SWE Tasks]]: Ryan Greenblatt on why AI races ahead on coding tasks whose success is cheap to check, while much AI research is not like that. Read "What's going on with these easy-and-cheap-to-verify tasks?" and "How much does extremely high performance on ESNI tasks help with AI R&D?".
 - Going further: [[../Lenses/jungco-openai-ai-research-intern-what-3-1-workdays-mean|OpenAI's AI research intern is here: what 3.1 workdays mean (eWeek)]]: OpenAI's targets for an AI research intern and an automated researcher, and what its "intern" does while humans set priorities and judge results.

@@ -1,6 +1,6 @@
 ---
 id: '27a46042-1bed-4ac8-a73b-bd7e1c3c9dce'
-title: "Engaging with AI safety discussions"
+title: "Engage with AI Safety discussions"
 duration_minutes: 120
 tags:
   - wip
@@ -56,7 +56,7 @@ Ultimately, use your own judgement about whether your comment is relevant and us
 </callout>
 
 <callout title="How to comment on LessWrong and the EA Forum" collapse="closed">
-\### A general word of caution: don't Goodhart karma
+**A general word of caution: don't Goodhart karma**
 
 Both LessWrong and the EA Forum have karma systems. Users can vote on posts and comments, and your contributions accumulate karma over time.
 
@@ -119,7 +119,7 @@ Writing comments serves several purposes at once. If you think these benefits ar
 
 The alternative focuses on practising verbal explanations of complex ideas and testing your own understanding of this week's material.
 
-\### Alternative assignment: Explain an AI safety idea
+**Alternative assignment: Explain an AI safety idea**
 
 **What to do:**
 

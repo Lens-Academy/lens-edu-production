@@ -5,7 +5,7 @@ title: "Level 1: Understanding the problem"
 tags:
   - wip
 ---
-# Submodule: 3.1 Foundations for intuitions: Cognitive superpowers
+# Submodule: 3.1 Cognitive superpowers
 slug:: m3-1-cognitive-superpowers
 
 ## Lens:
@@ -20,7 +20,7 @@ source:: [[../Lenses/C-Acc L1 M3 - Slow motion videos as AI risk intuition pumps
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Asymmetric risks]]
 
-# Submodule: 3.2 Why alignment is hard: Fundamental difficulties
+# Submodule: 3.2 Fundamental difficulties
 slug:: m3-2-fundamental-difficulties
 
 ## Lens:
@@ -41,7 +41,7 @@ source:: [[../Lenses/C-Acc L1 M3 - Categorizing variants of Goodhart's law]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Sharp left turn]]
 
-# Submodule: 3.3 Why alignment is hard: Challenges we face
+# Submodule: 3.3 Challenges we face
 slug:: m3-3-challenges-we-face
 
 ## Lens:
@@ -52,3 +52,13 @@ source:: [[../Lenses/C-Acc L1 M3 - Emergent misalignment]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Goal misgeneralisation]]
+
+# Submodule: 3.4 Exercises
+slug:: m3-4-exercises
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Engage with AI safety discussions]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Writing sample week 3]]
+optional:: true

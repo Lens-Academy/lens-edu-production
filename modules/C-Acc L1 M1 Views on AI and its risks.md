@@ -51,7 +51,7 @@ source:: [[../Lenses/C-Acc L1 M1 - AI timelines]]
 slug:: m1-5-exercises
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - Engaging with AI safety discussions]]
+source:: [[../Lenses/C-Acc L1 M1 - Engage with AI safety discussions]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Choose your writing track]]

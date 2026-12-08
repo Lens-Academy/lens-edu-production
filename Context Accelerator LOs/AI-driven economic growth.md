@@ -54,11 +54,11 @@ How well could you explain why some people expect AI to make the economy grow fa
 - [[../_deprecated/Context Accelerator LOs/Robotics]]
 
 ## Lenses
-For most of history, economic growth sped up. Some people argue that AI could make it speed up again. Start with the next lens: Tom Davidson's plain-language summary of the case for explosive growth. AI that can replace workers could restore the loop that made growth speed up. That loop broke when richer families had fewer children. He also gives the main reasons for doubt.
+For most of history, economic growth sped up. Some people argue that AI could make it speed up again. Start with Tom Davidson's plain-language summary of the case for explosive growth. He argues that when AI replaces workers, it could restore the historical feedback loop in which more ideas create more minds, which in turn create more ideas. He also gives the main reasons for doubt.
 
 - [[../Lenses/giving-report-on-whether-ai-could-drive-explosive-economic-growth|Report on whether AI could drive explosive economic growth (Open Philanthropy)]]
 
-In the next lens, economist Tyler Cowen makes the case against in nine short points: Baumol's cost disease, weakest-link bottlenecks, slow diffusion and a century of steady growth. He ends with a guess of about half a point of extra growth a year.
+In the next lens, economist Tyler Cowen makes the case against expecting explosive growth in nine short points. These include Baumol's cost disease, weakest-link bottlenecks, slow diffusion and a century of past steady growth. He ends with a guess that AI will cause about half a point of extra growth a year.
 
 - [[../Lenses/cowen-why-i-think-ai-take-off-is-relatively-slow|Why I think AI take-off is relatively slow (Marginal Revolution)]]
 
@@ -66,14 +66,21 @@ Growth could also come from robot factories that build more robot factories. In 
 
 - Optional: [[../Lenses/forethought-preparing-for-the-intelligence-explosion|Preparing for the Intelligence Explosion]]
 
-The two sides disagree mainly about bottlenecks: whether they would hold back an economy in which AI can do the work. To see both sides argue it out, start with the Asterisk debate below.
+The two sides disagree mainly about whether there are bottlenecks that would hold back an economy in which AI can do the work. If you're interested in the deeper debate, start with the Asterisk article below.
 
 - Going further: [[../Lenses/clancy-the-great-inflection-a-debate-about-ai-and-explosive-growth|The Great Inflection? A Debate About AI and Explosive Growth (Asterisk)]]: Epoch's Tamay Besiroglu and economist Matt Clancy argue it out, from what "explosive growth" means against a century of steady 2% growth to the bottlenecks.
 - Going further: [[../Lenses/AIF - The Industrial Explosion|The Industrial Explosion]]: Forethought's rough research note on robot factories building robot factories, in three stages, and why speed matters for a decisive national lead or an AI takeover. Read up to the appendices.
-- Going further: [[../Lenses/wiblin-carl-shulman-on-the-economy-and-national-security-after-agi-part-1|Carl Shulman on the economy after AGI (80,000 Hours)]]: one leading proponent on why most economists expect little growth from AI, and why such bottlenecks need not hold back an economy where AI and robots can do all jobs. Watch 2:13:30 to 2:32:06 ("Economists and the intelligence explosion" to "Denying that robots can exist").
-- Going further: [[../Lenses/erdil-explosive-growth-from-ai-automation-a-review-of-the-arguments-abs|Explosive Growth: A Review of the Arguments]]: Epoch's Ege Erdil and Tamay Besiroglu define explosive growth as 30% a year or more, and weigh three drivers against nine objections. More advanced: read the introduction and its four themes.
+- Going further: [[../Lenses/wiblin-carl-shulman-on-the-economy-and-national-security-after-agi-part-1|Carl Shulman on the economy after AGI (80,000 Hours)]]: why most economists expect little growth from AI, but why the bottlenecks they foresee need not hold back an economy where AI and robots can do all jobs. Watch 2:13:30 to 2:32:06 ("Economists and the intelligence explosion" to "Denying that robots can exist").
+- Going further: [[../Lenses/erdil-explosive-growth-from-ai-automation-a-review-of-the-arguments-abs|Explosive Growth: A Review of the Arguments]]: Epoch's Ege Erdil and Tamay Besiroglu define explosive growth as 30% a year or more, and weigh three drivers of growth against nine objections. This is a more advanced review, but you can read only the introduction and its four themes.
 
 ## Tests
+#### Question: Open
+id:: 1c898d64-e93e-4dfe-8755-51154432f2dc
+level:: basic
+content:: How could advanced AI and robots cause explosive economic growth when past machines didn't?
+example-answer:: Past machines acted as tools for human workers, so economic growth stayed bottlenecked by how fast the human population grows. Advanced AI and robots could remove that bottleneck by doing the work themselves, letting economic output be reinvested into running more AI workers and building more robots—creating a self-reinforcing cycle of much faster growth.
+assessment-instructions:: Target mental model: Past machines still relied on human workers, so economic growth remained limited by how fast the human population grows. Advanced AI and robots could remove that labor bottleneck by doing the work themselves, allowing economic output to be reinvested into expanding the workforce of AIs and robots rather than just building tools for humans. Those additional AI and robot workers then produce more output to run still more AIs and build more robots, creating a self-reinforcing cycle that can drive much faster, exponential growth.
+
 #### Question: Choice
 id:: 52e8e812-730c-456d-95de-cd6e3fd1792b
 content:: In debates about AI and the economy, "explosive growth" usually means the world economy growing by at least about how much per year?

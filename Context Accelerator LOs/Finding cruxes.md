@@ -6,13 +6,13 @@ courses:
 ---
 Understand what a crux is: a point that a disagreement turns on, so that convincing someone of the crux would also change their mind about the whole topic. Learn how to find cruxes in conversations. Know the concept of "double crux", a crux for both participants.
 
-Conversations that focus on cruxes are more informative to their participants, and more likely to result in one of them changing their mind. Putting the concept into practice lets you disagree more usefully. But you should also understand the method's limits.
+Conversations that focus on cruxes are more informative to their participants, and more likely to change their minds. Putting the method into practice lets you disagree more usefully. But you should also understand its limits.
 
 https://www.youtube.com/shorts/hYI3ikRbKGE
 
 **What you'll be able to do:**
 - Given one of the **key ideas**, say in a sentence what it means.
-- Given a conclusion and a reason someone offers for it, say whether that reason is a crux for them. To decide, ask whether their conclusion would change if the reason turned out to be false.
+- Given a conclusion and a reason someone offers for it, say whether that reason is a crux for them.
 - Given a short exchange between two people who disagree, name a likely crux for each person, or say that no single crux is visible. Then suggest one of the **ways to find cruxes** that would help you find out.
 - Given a disagreement, name a claim that could be a double crux for both sides, and say how it could be made concrete enough for evidence to bear on it.
 - Given a disagreement and the **steps of double crux**, say which step it is stuck at.
@@ -81,6 +81,13 @@ So to find a crux, ask what would change a mind. Sometimes the answer is one bel
 - Going further: [[../Lenses/cotra-the-art-of-the-epistemic-deal|The art of the epistemic deal]] %% BlueDot Deep Field pre-reading %%
 
 ## Tests
+#### Question: Open
+id:: bfad5572-7e26-4b0d-89a7-9e43bdf5e53b
+level:: basic
+content:: When reasoning, what is a crux?
+example-answer:: A crux is a belief or claim that someone's conclusion actually hinges on: if they changed their mind about that point, they would change their mind about the conclusion itself. Even a strong supporting argument is not a crux if the person would still keep the same conclusion after dropping it.
+assessment-instructions:: Target mental model: A crux is a belief or point that someone's conclusion actually turns on: if they changed their mind about it—for instance, by coming to think it was false—they would change their mind about the conclusion itself. Even a strong supporting reason is not a crux if the person would still hold the same conclusion when that reason changed. Testing whether a point is a crux means checking whether changing it would actually change the conclusion, recognizing that a view resting on several independent reasons may have no single crux.
+
 #### Question: Choice
 id:: f1bc17cb-203e-4fdf-accb-67a1ae184b94
 content:: Lee supports an international cap on the compute used to train AI models. Her strongest argument is that frontier models are advancing faster than safety research. Asked whether she would support the cap if safety research were keeping pace, she says yes, because racing between labs is dangerous either way. Asked whether she would support it if no one could verify that countries were complying, she says no. Of the beliefs mentioned, which is a crux for her support of the cap?

@@ -1,8 +1,8 @@
 ---
 title: "But what is a Neural Network?"
 author:
-  - "Lesson by Grant Sanderson"
-  - "Text adaptation by Josh Pullen"
+  - "[Lesson by Grant Sanderson](https://en.wikipedia.org/wiki/3Blue1Brown)"
+  - "[Text adaptation by Josh Pullen](https://www.joshuapullen.com)"
 author_url:
   - "https://en.wikipedia.org/wiki/3Blue1Brown"
   - "https://www.joshuapullen.com"

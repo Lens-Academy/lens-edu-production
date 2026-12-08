@@ -1,9 +1,9 @@
 ---
 title: "Risks from power-seeking AI systems"
 author:
-  - "80,000 Hours"
-  - "Cody Fenwick"
-  - "Zershaaneh Qureshi"
+  - "[80,000 Hours](https://80000hours.org/)"
+  - "[Cody Fenwick](https://80000hours.org/author/cody-fenwick/)"
+  - "[Zershaaneh Qureshi](https://www.lesswrong.com/users/zershaaneh-qureshi)"
 author_url:
   - "https://80000hours.org/"
   - "https://80000hours.org/author/cody-fenwick/"
