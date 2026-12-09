@@ -25,13 +25,14 @@ As you read, keep a list of the different things "outside view" is used to mean.
 #### Article
 source:: [[../articles/taboo-outside-view]]
 
-#### Question
+#### Question: Open
 id:: fd2c404b-2ff4-4d82-83c2-b46d7669b347
 content::
 \## Phase 1: Recall
 
 Spend 2 minutes writing down everything you can remember from the reading, without looking back. No need to organize it.
 
+force-feedback:: first
 feedback-instructions:: The student has just read Kokotajlo's Taboo "Outside View" and written a free recall.
 
 Key content:
@@ -61,7 +62,7 @@ What to do in your single reply:
 
 This is a one-turn response. Do not ask a question. Tell them to move on.
 
-#### Question
+#### Question: Open
 id:: 0feb5a70-094d-41e3-b553-517cc562391d
 content::
 \## Phase 2: Learning Question
@@ -76,7 +77,9 @@ Then she is asked how likely it is that a particular AI system will be deployed 
 
 One of these two moves is a reference class. The other only uses the same words. Say which is which. Then say what the non-reference-class move actually is. For the reference-class move, say what its denominator is, and name one way that denominator could be wrong.
 
-assessment-instructions:: The student has read and recalled Kokotajlo's Taboo "Outside View". This lens compresses processing and learning into one phase because the reading is short and the skill is narrow.
+force-feedback:: first
+assessment-instructions:: Score out of 100. Context for grading: the learner read an essay arguing that the phrase "outside view" is used for many different moves. Only one of them is reference class forecasting (a defined set of cases with a measured base rate). Others are heuristics, such as distrust of claims that sound weird. In the question, the first quote (startup survival, 40%) is the real reference class: it has a population (startups), a defined outcome (surviving five years) and a measured base rate, and it can be argued with by arguing about the population. The second quote (adoption is usually slower than enthusiasts expect, 15%) is not a reference class. 25: says that the startup-survival estimate is the reference class and the adoption estimate is not. 25: says what the second move actually is: a general heuristic, hunch or pessimism about hype that is stated as if it were a base rate, with no defined set of cases, no measured rate and nothing to check. Any description of this kind earns the 25 (for example an anti-weirdness heuristic, a bias correction whose size comes from intuition, a vague prior, a rule of thumb, an intuition). 25: the denominator of the startup base rate: the set of companies that were counted as startups in the data behind the 50% figure, in other words all the startups over which the survival rate was measured. 25: one way that denominator could be wrong. Any one of these earns the 25: companies that failed before they were registered anywhere are missing, so measured survival is too high, a heavily funded AI lab is not the same kind of company as the typical startup in the data, the class was picked after seeing which answer it gives, AI labs are a small and young group for which nobody has measured a base rate, or any other specific and plausible way in which the counted set does not match the case. Give credit for each point whenever the answer shows the idea, in any wording.
+feedback-instructions:: The student has read and recalled Kokotajlo's Taboo "Outside View". This lens compresses processing and learning into one phase because the reading is short and the skill is narrow.
 
 The question is a deliberate wedge, not the test question.
 

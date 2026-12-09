@@ -30,28 +30,18 @@ application-survey:: [[../../surveys/Application Form]]
 meeting-doc:: [[../../meetings/Context Accelerator/Meeting 1]]
 
 # Module: [[../../modules/C-Acc L1 M2 What success looks like|Level 1: What success looks like]]
-# Module: [[../../modules/C-Acc L2 M2 What success looks like|Level 2]]
-# Module: [[../../modules/C-Acc L3 M2 What success looks like|Level 3]]
 # Meeting: Week 2
 
 # Module: [[../../modules/C-Acc L1 M3 Understanding the problem|Level 1: Understanding the problem]]
-# Module: [[../../modules/C-Acc L2 M3 Understanding the problem|Level 2]]
-# Module: [[../../modules/C-Acc L3 M3 Understanding the problem|Level 3]]
 # Meeting: Week 3
 
 # Module: [[../../modules/C-Acc L1 M4 Theories of change for existing approaches|Level 1: Research agendas]]
-# Module: [[../../modules/C-Acc L2 M4 Theories of change for existing approaches|Level 2]]
-# Module: [[../../modules/C-Acc L3 M4 Theories of change for existing approaches|Level 3]]
 # Meeting: Week 4
 
 # Module: [[../../modules/C-Acc L1 M5 AI Safety ecosystem|Level 1: AI Safety ecosystem]]
-# Module: [[../../modules/C-Acc L2 M5 AI Safety ecosystem|Level 2]]
-# Module: [[../../modules/C-Acc L3 M5 AI Safety ecosystem|Level 3]]
 # Meeting: Week 5
 
 # Module: [[../../modules/C-Acc L1 M6 High-impact career strategies and expectations|Level 1: Ways to get involved]]
-# Module: [[../../modules/C-Acc L2 M6 High-impact career strategies and expectations|Level 2]]
-# Module: [[../../modules/C-Acc L3 M6 High-impact career strategies and expectations|Level 3]]
 
 
 # Module: [[../../modules/C-Acc AI Safety Term Groups]]
