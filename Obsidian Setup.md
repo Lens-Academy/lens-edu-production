@@ -85,5 +85,5 @@ To get suggest and comments working, please add this plugin. If you're missing i
 - `"C:\Users\lucbr\Documents\Obsidian Vault\Lens Educational Content"`
 - `"C:\Users\lucbr\Documents\Obsidian Vault\_"`, which the pc routes through a symlink to `"C:\Users\lucbr\OneDrive\Personal Obsidian Vault`
 - That way, my personal folder is synced with onedrive, and my Lens Academy folder is only synced with Relay
-- In Obsidian, I open `"C:\Users\lucbr\Documents\Obsidian Vault"` as the vault, which shows two folders: ![[Recommended Obsidian Setup-1768916828002.webp]]
-- Each just containing its files like normal folders do: ![[Recommended Obsidian Setup-1768572374976.webp]]
+- In Obsidian, I open `"C:\Users\lucbr\Documents\Obsidian Vault"` as the vault, which shows two folders.
+- Each just containing its files like normal folders do.
