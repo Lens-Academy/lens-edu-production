@@ -28,20 +28,30 @@ application-survey:: [[../../surveys/Application Form]]
 # Module: [[../../modules/C-Acc L3 M1 Views on AI and its risks|Level 3]]
 # Meeting: Week 1
 meeting-doc:: [[../../meetings/Context Accelerator/Meeting 1]]
+survey:: [[../../surveys/C-Acc Post-Meeting Survey]]
+facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 
 # Module: [[../../modules/C-Acc L1 M2 What success looks like|Level 1: What success looks like]]
 # Module: [[../../modules/C-Acc L2 M2 What success looks like|Level 2]]
 # Module: [[../../modules/C-Acc L3 M2 What success looks like|Level 3]]
 # Meeting: Week 2
+survey:: [[../../surveys/C-Acc Post-Meeting Survey]]
+facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 
 # Module: [[../../modules/C-Acc L1 M3 Understanding the problem|Level 1: Understanding the problem]]
 # Meeting: Week 3
+survey:: [[../../surveys/C-Acc Post-Meeting Survey]]
+facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 
 # Module: [[../../modules/C-Acc L1 M4 Theories of change for existing approaches|Level 1: Research agendas]]
 # Meeting: Week 4
+survey:: [[../../surveys/C-Acc Post-Meeting Survey]]
+facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 
 # Module: [[../../modules/C-Acc L1 M5 AI Safety ecosystem|Level 1: AI Safety ecosystem]]
 # Meeting: Week 5
+survey:: [[../../surveys/C-Acc Post-Meeting Survey]]
+facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 
 # Module: [[../../modules/C-Acc L1 M6 High-impact career strategies and expectations|Level 1: Ways to get involved]]
 
@@ -50,3 +60,5 @@ meeting-doc:: [[../../meetings/Context Accelerator/Meeting 1]]
 optional:: true
 
 # Meeting: Week 6
+survey:: [[../../surveys/C-Acc Post-Meeting Survey]]
+facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
