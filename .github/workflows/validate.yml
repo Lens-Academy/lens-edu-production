@@ -49,10 +49,13 @@ jobs:
           errors = [e for e in issues if e.get("severity") == "error"]
           warnings = [e for e in issues if e.get("severity") == "warning"]
 
-          def is_wip(path):
-              """A file is work-in-progress if its frontmatter carries the tag."""
+          def is_wip(e):
+              """WIP if the processor says so (category "wip": the file is tagged
+              wip or work-in-progress) or the file's frontmatter carries the tag."""
+              if e.get("category") == "wip":
+                  return True
               try:
-                  text = open(path, encoding="utf-8", errors="replace").read()
+                  text = open(e.get("file", ""), encoding="utf-8", errors="replace").read()
               except OSError:
                   return False
               fm = text.split("---", 2)[1] if text.startswith("---") and text.count("---") >= 2 else text
@@ -60,7 +63,7 @@ jobs:
 
           real, wip = [], []
           for e in errors:
-              (wip if is_wip(e.get("file", "")) else real).append(e)
+              (wip if is_wip(e) else real).append(e)
 
           def annotate(level, e):
               loc = f"file={e.get('file')},line={e.get('line') or 1}"
