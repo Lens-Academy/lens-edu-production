@@ -77,7 +77,6 @@ So a date depends on who forecasts it, which milestone they mean, and when they 
 - Going further: [[../Lenses/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all|Q3.5 timelines update: looks like the intelligence explosion will happen in 2027 after all (AI Futures Project)]]: the short end of serious views, from the authors of AI 2027, who now all expect a superhuman AI researcher in 2027. For where the shortest forecasts stood in late 2026, read the opening. For more, read the "Timelines/Takeoff Update Summary" and the appendix "How our views have changed over time".
 - Going further: [[../Lenses/forecasting-research-institute-experts-and-superforecasters-update-their-ai-timelines|Experts and superforecasters update their AI timelines (Forecasting Research Institute)]]: a panel of AI experts and superforecasters puts a demanding definition of AGI around 2047 to 2050. It shows how much the milestone and its wording move the date.
 - Going further: [[../Lenses/AIF - AI Futures Model Dec 2025|AI Futures Project: How AGI timelines are forecast]]: the AI 2027 team compares the main methods (trusting experts, argued intuition, revenue and compute extrapolation, benchmark trends) and what each predicts. Read only the section "AGI timelines forecasting methods"; its own forecasts are superseded by the Q3.5 update.
-- Going further: [[../Lenses/ord-broad-timelines|Broad Timelines]] %% Noah's CG list 🟡 %%
 
 ## Tests
 #### Question: Open

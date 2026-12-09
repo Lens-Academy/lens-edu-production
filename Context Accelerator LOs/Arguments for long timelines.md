@@ -45,28 +45,35 @@ How well could you lay out the case that AGI is further off, and how the other s
 - [[Arguments for short timelines]]
 
 ## Lenses
-Some people think AGI could still be decades away. Their reasons include abilities AI still lacks, limits on investment, chips and data around 2030, and doubts that AI automating its own research brings fast breakthroughs. If these arguments are new to you, start with the next lens: a short overview from 80,000 Hours. Skim it.
+Some people think AGI could still be decades away. Their reasons include that AI still lacks certain abilities; that we'll hit limits on investment, chips and data around 2030; and that even AI automating its own research may not bring fast breakthroughs. If these arguments are new to you, skim this short overview from 80,000 Hours.
 
 - Optional: [[../Lenses/qureshi-3-reasons-agi-might-still-be-decades-away|3 reasons AGI might still be decades away (80,000 Hours)]]
 
-In the next lens, a podcast, Rob Wiblin asks which of these arguments still stand after 2026's progress. AI still struggles with open-ended, messy work such as running a business, and limits on compute may slow the speed-up from AI doing AI research. Watch "Exhibit 5: AI still struggles to run a business" (23:02–33:48) and "Four reasons long timelines are still possible" (44:25–48:00).
+In the next lens, a podcast, Rob Wiblin asks which of these arguments still stand after 2026's progress. AI still struggles with open-ended, messy work such as running a business, and the speed-up from AI doing AI research may be limited by the availability of compute. Watch "Exhibit 5: AI still struggles to run a business" (23:02–33:48) and "Four reasons long timelines are still possible" (44:25–48:00).
 
 - [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]
 
-One of the missing abilities is learning on the job. In the next lens, Dwarkesh Patel argues that models can't learn from experience the way a new employee does. Read it if you haven't met this continual-learning argument.
+One of the abilities AI is missing is the ability to learn on the job. In the next lens, Dwarkesh Patel argues that models can't learn from experience the way a new employee does. Read it if you haven't met this continual-learning argument.
 
 - Optional: [[../Lenses/dwarkesh-patel-why-i-dont-think-agi-is-right-around-the-corner|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]
 
-Even capable AI may change the world slowly. In the next lens, Arvind Narayanan and Sayash Kapoor, critics of AI safety arguments, separate progress in AI methods from its use, and take electricity's decades-long spread as a guide. If you haven't met the argument that new technology spreads slowly through the economy, read Part I, "The Speed of Progress".
+Even capable AI may change the world slowly. In the next lens, Arvind Narayanan and Sayash Kapoor, critics of AI safety arguments, distinguish between progress in AI methods and the increase in AI's use. They take the decades-long spread of electricity as a guiding example. If you haven't seen the argument that new technology spreads slowly through the economy, read Part I, "The Speed of Progress".
 
 - Optional: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology]]
 
-So the case for long timelines rests on missing abilities, on limits to compute and data, and on slow adoption.
+So the case for long timelines rests on missing abilities, on limits to compute and data, and on slow adoption. The remaining lenses are deeper dives into these topics.
 
 - Going further: [[../Lenses/AIF - The Case for Multi-Decade AI Timelines|The Case for Multi-Decade AI Timelines]]: Epoch's Ege Erdil, a leading proponent of a multi-decade view, argues for about 20 years to full automation of remote work.
 - Going further: [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI Scaling Continue Through 2030?]]: Epoch's analysis of power, chips, data and latency as limits on training compute. Read the introduction, up to "Bottom line".
 
 ## Tests
+#### Question: Open
+id:: fecc51a9-6585-453a-8713-5dd9b339c8e2
+level:: basic
+content:: What are the main arguments for expecting long AI timelines?
+example-answer:: Arguments for long AI timelines emphasize three main obstacles: current AI still lacks key real-world abilities like continual learning on the job and handling long, messy tasks despite strong benchmark scores; progress could be slowed by limits on high-quality training data and the difficulty of sustaining rapid compute growth (including compute bottlenecks in automated research); and even capable new technologies typically diffuse slowly through the economy, delaying broad real-world impact.
+assessment-instructions:: Target mental model: People with a long-timelines view argue that AGI and its broad real-world impact are still many years away because of three main kinds of obstacles. First, current AI still lacks key abilities needed for real-world work, such as continual learning on the job and handling long, messy tasks despite strong benchmark scores. Second, progress may be slowed by limits on training data and computing power, as high-quality data runs short, rapid compute growth becomes hard to sustain, and automated AI research faces compute bottlenecks for running experiments. Third, new technologies typically spread slowly through the economy, delaying widespread real-world impact even as AI capabilities continue to improve.
+
 #### Question: Open
 id:: ef268866-ba08-4483-9347-546f100d899f
 content:: Someone says of today's AI models: "It's like hiring a brilliant new employee who forgets everything they learned at the end of each day." Which argument for long timelines does this allude to, and what does that argument say stands in the way of AGI? Answer in a sentence or two.

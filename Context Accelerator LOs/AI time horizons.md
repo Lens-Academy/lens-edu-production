@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796404927060}@@Understand the idea of AI systems having time horizons, measured by the length of the tasks they can complete. Task length is defined in terms of how long it takes human experts to complete. This measure of AI progress++}Understand how AI progress can be measured by how long the tasks are that AI agents can complete. This measure is now widely used in arguments about how soon AI could do long, independent work. Know METR's time-horizon graph as the main example of it: be able to read what the graph shows, and know the main reasons to be careful about what it does and doesn't show.
+Understand the idea of AI systems having time horizons, measured by the length of tasks they can do. Task length is defined in terms of how much time the task takes for human experts.
 
-METR's time-horizon graph comes up often in arguments about how soon AI could do long, independent work. If you know how to read the graph, and where it can mislead, you can weigh those arguments without either overclaiming what the trend shows or dismissing it.
+Time horizons have become an important part of how people talk about progress in AI capabilities, most prominently in the form of METR's time-horizon graph. Knowing how to read this graph, and how not to misread it, enables you to judge claims people make about AI's increasing ability to work on complicated tasks without human input. As a result, you'll have a better idea of how AI will affect the world. 
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what a model's time horizon measures.
@@ -55,15 +55,15 @@ If someone showed you METR's graph of the length of tasks AI can do, could you s
 - [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 
 ## Lenses
-One way to measure AI progress is by how long the tasks are that AI agents can complete: their time horizon. METR's time-horizon graph is the main example. If time horizons are new to you, start with the next lens: AI Digest's short, chart-led explainer of what a time horizon is and how fast it has been doubling.
+One way to measure AI progress is by how long the tasks are that AI agents can complete: their time horizon. METR's time-horizon graph is the main example. If time horizons are new to you, start with AI Digest's short explainer of what a time horizon is and how fast AI time horizons have been doubling.
 
 - Optional: [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]
 
-On METR's graph, the trend is a straight line on a log scale. In the next lens, METR's original write-up shows how tasks are timed on skilled professionals, how the 50% horizon is fitted, and the same data on a linear and a log scale. Read it if you're unsure what a straight line on a log-scale graph means. Guess first, then read. Its figures date from March 2025.
+On METR's graph, the trend is a straight line on a log scale. If you're unsure what a straight line on a log-scale graph means, guess first, then read METR's original write-up to check. The write-up shows the same data on a linear and a log scale, and also explains how tasks are timed based on skilled professionals and how the 50% horizon is estimated. Its figures date from March 2025.
 
 - Optional: [[../Lenses/AIF - How Long A Task|How Long A Task]]
 
-The graph is easy to misread. In the next lens, one of the METR paper's lead authors sets out what the metric does not show. It is not how long AI works alone, and its error bars are about 2x each way. The tasks are mostly self-contained software tasks, and a 50% horizon doesn't mean you can hand the work over.
+The graph is easy to misread. In the next lens, one of the METR paper's lead authors warns against some misreadings. A time horizon is not how long AI works alone, and the error bars show uncertainty of a factor of 2 in both directions. The tasks are mostly self-contained software tasks, and a 50% horizon doesn't mean you can hand the work over.
 
 - [[../Lenses/AIF - METR Time Horizons|METR's own note on the limits of time horizon]]
 
@@ -73,6 +73,13 @@ So a time horizon tells you how long a task an AI agent can complete half the ti
 - Going further: [[../Lenses/lawrencec-were-actually-running-out-of-benchmarks-to-upper-bound-ai-capabilities|We're actually running out of benchmarks to upper bound AI capabilities (LessWrong)]]: a METR researcher, writing personally, on how frontier models now pass nearly every task in the suite, so the top estimates have huge upper error bars.
 
 ## Tests
+#### Question: Open
+id:: 4c04aca7-cabd-4257-9665-e135e83faee9
+level:: basic
+content:: To track progress in AI capabilities, METR reports a "50% time horizon" for each model it tests. What does this time horizon measure? Explain what both "time" and "50%" refer to.
+example-answer:: A model's 50% time horizon measures the length of tasks that the model can complete successfully half the time. "Time" refers to how long a skilled human takes to complete the task (not how long the AI runs), and "50%" refers to the model's success rate on tasks of that human duration.
+assessment-instructions:: Target mental model: An AI model's 50% time horizon measures the length of tasks the model can complete half the time. Task length is defined by how long a skilled human or expert takes to finish the task, rather than how long the AI itself spends running. The 50% refers to the model's success rate on tasks of that length.
+
 #### Question: Choice
 id:: 1027708e-19e6-4807-8c7f-4da51397a7d0
 content:: As of November 2026, roughly what is the highest 50% time horizon METR has published for an AI model on its task suite?

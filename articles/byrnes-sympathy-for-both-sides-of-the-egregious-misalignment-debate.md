@@ -1,7 +1,7 @@
 ---
 title: "Sympathy for both sides of the egregious misalignment debate"
 author:
-  - "Steven Byrnes"
+  - "[Steven Byrnes](https://sjbyrnes.com/)"
 author_url:
   - "https://sjbyrnes.com/"
 source_url: "https://www.lesswrong.com/posts/DZaZ3fqHnvfLCftPu/sympathy-for-both-sides-of-the-egregious-misalignment-debate"

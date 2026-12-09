@@ -6,7 +6,7 @@ courses:
 ---
 This node covers common terms for levels of advanced AI. You'll learn what AGI, human-level AI, transformative AI and superintelligence mean, and the different yardsticks people use to define them. You'll also see how far apart the definitions in actual use can be, from capability scales to business contracts to a US government order that calls all AI "Super Intelligence".
 
-Words like "AGI" and "superintelligence" are used constantly in discussions of AI safety, so you'll need to understand what they mean. Being aware of the very different senses in which these words are used lets you avoid people talking past each other. For example, sometimes, what looks like a disagreement about timelines is just a difference in what people mean by "AGI".
+Words like "AGI" and "superintelligence" are used constantly in discussions of AI safety. Being aware of the very different senses in which these words are used lets you avoid people talking past each other. For example, sometimes, what looks like a disagreement about AGI timelines is just a difference in what people mean by "AGI".
 
 **What you'll be able to do:**
 - Given one of the **terms**, say what it usually means and how it differs from the others.
@@ -38,7 +38,7 @@ Words like "AGI" and "superintelligence" are used constantly in discussions of A
 %% Why this node, and why these parts: We're including this node because these words are everywhere in forecasts, company announcements, policy and safety arguments, and they mean different things to different people, so learners need the vocabulary and the habit of asking which sense is meant before comparing claims. We include the kinds of definition because the yardstick (breadth, economic work, impact, levels, contract) is what makes two "AGI by 2030" claims comparable or not. The executive order is in as one striking example of how far apart the definitions in use are: it renames all AI in government use and says nothing about capability. The confusions are the mistakes people actually make with these terms. We left out the dates and forecasts (Timeline forecasts), the dynamics of getting from AGI to superintelligence (Takeoff and intelligence explosion), and theories of what intelligence is (Intelligence as optimization). Transformative AI is kept brief, as one term and one kind of definition. %%
 
 ## Self-check
-When someone says AGI is here, or decades away, how easily can you tell what they mean by it?
+How well do you know the terms AGI, transformative AI and superintelligence, and can you tell which sense someone means?
 - Easily. I know the main senses of AGI, transformative AI and superintelligence, and I can tell when two people just mean different things by the word. → mastered
 - I know the terms, but I'd struggle to say which sense a claim relies on. → check
 - I've heard the terms, but I use them loosely myself. → prime
@@ -50,25 +50,32 @@ When someone says AGI is here, or decades away, how easily can you tell what the
 - [[../_deprecated/Context Accelerator LOs/Intelligence as optimization]]
 
 ## Lenses
-People use "AGI" in many senses. Start with the next lens: Helen Toner on why the term is almost useless now. Today's uneven systems meet some definitions of AGI and miss others, so claims that AGI is "here" or "a decade away" can both be true. She also says what terms to use instead.
+Different people mean different things by "AGI". The next lens, an article by Helen Toner, argues that the term is almost useless now. Today's systems are uneven. It can both be true that they're already AGI in a loose sense, and that it might take a long time until they're AGI in a stricter sense. Toner suggests some more precise terms to use instead.  
 
 - [[../Lenses/toner-the-term-agi-is-almost-useless-at-this-point|The term "AGI" is almost useless at this point (Helen Toner, Rising Tide)]]
 
-The next lens is a short glossary from AISafety.info. It gives the main terms and their variants: AGI, transformative AI, superintelligence and human-level AI. It also says why "human-level" fits AI with uneven skills badly.
+The next lens, a short glossary from AISafety.info, lists the main terms for key AI capability levels and their meanings: AGI, transformative AI, superintelligence and human-level AI.
 
 - [[../Lenses/aisafety-what-are-the-differences-between-agi-transformative-ai-and-superintelligence|What are the differences between AGI, transformative AI, and superintelligence? (AISafety.info)]]
 
-In the next lens, the AI Safety Atlas explains why "human-level at what?" has no single answer. It places AGI, transformative AI and superintelligence on two axes: capability and generality. Read it if more context would help.
+If you're interested in more detail, also read this article from the AI Safety Atlas, an online textbook on AI safety. It describes how people have thought about defining and measuring general intelligence, and places AGI, transformative AI and superintelligence on two axes: capability and generality.
 
 - Optional: [[../Lenses/AI Safety Atlas - Capabilities - Defining and Measuring AGI|Defining and Measuring AGI]]
 
-So when someone says AGI is near or far, first ask which sense of the term they use. The lenses below show how differently the terms get defined in practice.
+The lenses below give some more examples of the very different ways in which these terms are used in practice. So when someone says AGI or superintelligence is near or far, first ask what exactly they mean.
 
-- Going further: [[../Lenses/orders-inaugurating-the-era-of-super-intelligence|Executive Order 14434: Inaugurating the Era of Super Intelligence (White House)]]: the order itself. Section 3 gives "Super Intelligence" the existing legal meaning of "artificial intelligence", so the order renames AI rather than describing a new capability.
-- Going further: [[../Lenses/willison-tracking-the-history-of-the-now-deceased-openai-microsoft-agi-clause|Tracking the history of the now-deceased OpenAI Microsoft AGI clause (Simon Willison)]]: how the Microsoft–OpenAI deal defined AGI by contract, from a profits threshold to an expert panel, and how the April 2026 agreement made the clause moot.
+- Going further: [[../Lenses/orders-inaugurating-the-era-of-super-intelligence|Executive Order 14434: Inaugurating the Era of Super Intelligence (White House)]]: Section 3 gives "Super Intelligence" the existing legal meaning of "artificial intelligence", so the order renames AI rather than describing intelligence far above the human level.
+- Going further: [[../Lenses/willison-tracking-the-history-of-the-now-deceased-openai-microsoft-agi-clause|Tracking the history of the now-deceased OpenAI Microsoft AGI clause (Simon Willison)]]: how the Microsoft–OpenAI deal defined AGI by contract, based on a profit threshold and then an expert panel, until a later agreement made the clause moot.
 - Going further: [[../Lenses/morris-levels-of-agi-for-operationalizing-progress-on-the-path-to-agi|Levels of AGI for Operationalizing Progress on the Path to AGI (Morris et al., Google DeepMind)]]: a technical paper. Section 2 reviews nine earlier definitions of AGI, and section 4 (Table 1) sets out levels of performance and generality.
 
 ## Tests
+#### Question: Open
+id:: 5d2041c5-832b-4cd8-9951-6f1bc66ddfe7
+level:: basic
+content:: What are AGI, TAI, and ASI, and how do they differ?
+example-answer:: AGI (artificial general intelligence) refers to AI that matches humans across most cognitive tasks or economically valuable work, while ASI (artificial superintelligence) means AI that vastly surpasses the best humans across virtually all cognitive domains. Transformative AI (TAI) is defined by impact rather than human comparison—AI that transforms society on the scale of the agricultural or industrial revolution. In practice, these terms (especially AGI) are defined in different ways, so people often mean slightly different things by them.
+assessment-instructions:: Target mental model: AGI (artificial general intelligence) and ASI (artificial superintelligence) are usually defined by broad capability relative to humans: AGI means matching humans across most cognitive tasks (or outperforming them at most economically valuable work), whereas ASI means greatly surpassing the best humans across virtually all cognitive domains. Transformative AI (TAI) is defined by real-world impact rather than a direct comparison to human capability, referring to AI that changes the world as much as the agricultural or industrial revolution. In practice, these terms—especially AGI—have no single settled definition and are defined using different yardsticks (such as cognitive breadth, economic work, societal impact, graded levels, or business contracts), which is why people using the same word often talk past each other.
+
 #### Question: Open
 id:: 50112c3f-55c5-434a-acdb-adc80f7bcdcc
 content:: In their usual senses, what is the difference between artificial general intelligence (AGI) and superintelligence? And would an AI that beats every human at chess and Go, but can do little else, count as superintelligence? Answer both in a sentence or two.

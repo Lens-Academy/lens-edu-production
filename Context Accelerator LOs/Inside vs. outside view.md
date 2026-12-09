@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand two approaches to forecasting: the inside view, which reasons from the details of the case itself, and the outside view, which reasons from how comparable cases turned out. Be aware that the outside view reaches different conclusions depending on your choice of reference class. Know about some reference classes people use for AI risk, such as earlier technological revolutions, and humans meeting less intelligent species. Also distinguish this sense of "inside view" from the sense of "having your own model as opposed to deferring to others".
+Understand two approaches to forecasting: the inside view, which reasons from the details of the case itself, and the outside view, which reasons from how comparable cases turned out. Be aware that the outside view reaches different conclusions depending on your choice of reference class. Know about some reference classes people use for AI risk, such as earlier technological revolutions and humans meeting less intelligent species. Also distinguish this sense of "inside view" from the sense of "having your own model as opposed to deferring to others".
 
 These concepts help you reason more accurately about the likely consequences of advanced AI, instead of focusing on a single reference class that may not have advanced AI as a typical member.
 
@@ -74,6 +74,13 @@ So the outside view depends on the reference class you choose, and for AI there 
 - Going further: [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: two prominent critics, Arvind Narayanan and Sayash Kapoor, argue that no proposed reference class captures losing control of superintelligence, so outside-view estimates can't be trusted. Read the section "Inductive probability estimation is unreliable due to the lack of a reference class".
 
 ## Tests
+#### Question: Open
+id:: faf99b74-fc08-4763-937d-442d0456552f
+level:: basic
+content:: In forecasting, what is the difference between the inside view and the outside view?
+example-answer:: The inside view forecasts an outcome by analyzing the specific details and mechanisms of the case at hand, whereas the outside view forecasts by looking at base rates—how comparable past cases in a reference class turned out. Because the outside view depends on which reference class you pick, two forecasters with the same facts can still reach different outside-view predictions.
+assessment-instructions:: Target mental model: In the inside view, a forecaster reasons from the specific details of the case itself. In the outside view, a forecaster reasons from how comparable past cases turned out (the base rate of a reference class). Because the outside view depends on which reference class you choose, even forecasters with the same information can use it to reach different predictions.
+
 #### Question: Choice
 id:: bfe8e5f8-5276-4706-b63e-6d4213fc5593
 content:: Teams estimating how long a project will take often build a detailed step-by-step plan. How do estimates built this way usually compare with estimates based on how long similar projects took?

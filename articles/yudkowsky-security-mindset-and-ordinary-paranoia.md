@@ -2,7 +2,7 @@
 title: "Security Mindset and Ordinary Paranoia"
 source_url: https://www.lesswrong.com/posts/8gqrbnW758qjHFTrH/security-mindset-and-ordinary-paranoia
 author:
-  - "Eliezer Yudkowsky"
+  - "[Eliezer Yudkowsky](https://www.yudkowsky.net/)"
 author_url:
   - "https://www.yudkowsky.net/"
 published: 2017-11-25

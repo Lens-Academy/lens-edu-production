@@ -1,7 +1,7 @@
 ---
 id: 'ef8238d6-c0c9-413d-bb09-3afaf4bf0dc6'
 slug: c-acc-m4-lvl1
-title: "Level 1: Research agendas and their theories of change"
+title: "Level 1: Research agendas"
 tags:
   - wip
 ---
@@ -35,7 +35,7 @@ source:: [[../Lenses/C-Acc L1 M4 - Different expectations lead to different rese
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Different responses to the same problem]]
 
-# Submodule: 4.3 Maps of the AI Safety Research Landscape
+# Submodule: 4.3 Maps of the AI Safety research landscape
 slug:: m4-3-maps-of-the-landscape
 
 ## Lens:
@@ -47,8 +47,18 @@ source:: [[../Lenses/C-Acc L1 M4 - Existing maps of the field]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - The limitations of maps]]
 
-# Submodule: 4.4 Thinking About Research Agendas
+# Submodule: 4.4 Thinking about research agendas
 slug:: m4-4-thinking-about-research-agendas
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Thinking About Research Agendas]]
+
+# Submodule: 4.5 Exercises
+slug:: m4-5-exercises
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M4 - Engage with AI safety discussions]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M4 - Writing sample week 4]]
+optional:: true

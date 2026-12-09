@@ -1,6 +1,6 @@
 ---
 id: 'bc36ecb8-7eaa-4eca-b5b3-6cd2953b655a'
-title: "Less obvious norms and practices of the AI safety community"
+title: "Less obvious norms and practices of the AI Safety community"
 reading_minutes: 5
 tutor_minutes: 0
 tags:

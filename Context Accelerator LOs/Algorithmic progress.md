@@ -63,15 +63,15 @@ How well could you explain how better algorithms, and not only more compute, dri
 ## Helpful first
 
 ## Lenses
-AI gets better not only from more compute but also from better methods, which reach the same performance with less compute. This is algorithmic progress. Start with the next lens: Anthropic's CEO, Dario Amodei, on how fast these efficiency gains come and what labs do with them. Read "Three Dynamics of AI Development" and "DeepSeek's Models"; the rest argues for export controls.
+AI gets better not only from more compute but also from better methods, which reach the same performance with less compute. This improvement in methods is algorithmic progress. Start with the next lens: Anthropic's CEO, Dario Amodei, on where these efficiency gains come from and how fast they accumulate. Read "Three Dynamics of AI Development" and "DeepSeek's Models"; the rest argues for export controls.
 
 - [[../Lenses/darioamodei-dario-amodei-on-deepseek-and-export-controls|On DeepSeek and Export Controls (Dario Amodei)]]
 
-Amodei guessed that these gains come at about 4x a year. Such estimates are hard to make. In the next lens, an Epoch AI researcher explains why estimates range so widely and what they mostly leave out, such as post-training and better data. His best guess is about 10x a year, with very wide uncertainty. Read sections I to III if these measurement problems are new to you.
+Amodei guessed that these gains come at about 4x a year. Such estimates are hard to make. In the next lens, an Epoch AI researcher explains why estimates range so widely and cites some factors they mostly leave out, such as post-training and better data. His best guess is about 10x a year, with very wide uncertainty. Read sections I to III if these measurement problems are new to you.
 
 - Optional: [[../Lenses/ho-the-least-understood-driver-of-ai-progress|The Least Understood Driver of AI Progress (Epoch AI)]]
 
-Some gains need no new training at all. In the next lens, Epoch AI measures improvements such as tool use, prompting and scaffolding as a "compute-equivalent gain": how much more pretraining compute would have bought the same improvement. Read it if you're not sure what a compute-equivalent gain is.
+Some performance gains don't require new training at all. In the next lens, Epoch AI measures improvements such as tool use, prompting and scaffolding as a "compute-equivalent gain". That is: the factor by which you'd have to increase the pretraining compute to buy the same improvement. Read it if you're not sure what a compute-equivalent gain is.
 
 - Optional: [[../Lenses/davidson-ai-capabilities-can-be-significantly-improved-without-expensive-retraining|AI Capabilities Can Be Significantly Improved Without Expensive Retraining (Epoch AI)]]
 
@@ -82,6 +82,13 @@ So the compute needed for a given performance keeps falling, and labs spend the 
 - Going further: [[../Lenses/cottier-llm-inference-prices-have-fallen-rapidly-but-unequally-across-tasks|LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks (Epoch AI)]]: the price of matching a fixed level of performance fell by about 9x to 900x a year, depending on the task.
 
 ## Tests
+#### Question: Open
+id:: f438f66d-8c40-407a-8ffb-e5d0f373bd7c
+level:: basic
+content:: What is algorithmic progress in AI? Mention both training and inference.
+example-answer:: Algorithmic progress in AI means improving the methods used to build, train, and run models so that the same capability requires less compute (or the same compute achieves higher capability). During training, this includes better architectures (like the transformer), optimizers, data curation, and training recipes; during inference, it includes techniques like quantization, distillation, sparsity, and better test-time methods that make running a model at a given capability cheaper and faster.
+assessment-instructions:: Target mental model: Algorithmic progress in AI means improving the methods used to build, train, or run models so that reaching a given level of capability requires less compute (or the same compute produces higher capability). During training, this includes better architectures (like the transformer), optimizers, training recipes, data curation, or compute-optimal scaling; during inference, this includes methods that reduce the compute needed to run a model at a given capability (such as distillation, quantization, sparsity/MoE, or better decoding/test-time methods). Unlike simply spending more compute, algorithmic progress gets more capability out of each unit of compute.
+
 #### Question: Choice
 id:: e64b7056-f2c9-48c3-8f82-37abcdbd965f
 content:: Over the past decade of language-model pretraining, how fast has the compute needed to reach a fixed level of performance fallen? Estimates differ; which range covers most of them?

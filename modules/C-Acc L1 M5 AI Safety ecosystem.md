@@ -46,7 +46,7 @@ source:: [[../Lenses/C-Acc L1 M5 - Major events in AI safety]]
 source:: [[../Lenses/C-Acc L1 M5 - Less obvious norms and practices of the AI safety community]]
 optional:: true
 
-# Submodule: 5.5 Staying informed about AI safety
+# Submodule: 5.5 Staying informed about AI Safety
 slug:: m5-5-staying-informed
 
 ## Lens:
@@ -63,3 +63,13 @@ source:: [[../Lenses/C-Acc L1 M5 - What to read, watch and listen to]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - Twitter-X as a research information source]]
+
+# Submodule: 5.6 Exercises
+slug:: m5-6-exercises
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Engage with AI safety discussions]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Writing sample week 5]]
+optional:: true

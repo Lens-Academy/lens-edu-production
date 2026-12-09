@@ -16,7 +16,7 @@ Aim for two to four paragraphs (approximately 150–500 words). Your response sh
 
 Please do not use LLMs to generate, rewrite, or develop your response. You may use them to translate your own writing from another language.
 
-**Tip:** If you find it easier to articulate your thoughts aloud than in writing, try recording or dictating your response first.
+**Tip:** If you find it easier to articulate your thoughts aloud than in writing, use the microphone in the answer box to dictate a first draft, then edit it before submitting.
 </callout>
 
 <callout title="How much time should you spend on this exercise?">

@@ -4,9 +4,9 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand a leading alternative to the superintelligence picture of AI's future: Arvind Narayanan and Sayash Kapoor's view of AI as a normal technology. On this view, AI is a powerful general-purpose technology, like electricity or the internet. Its effects will arrive gradually, as it is adopted, and people can keep it under control with familiar tools. Be able to state the view's main arguments fairly, say where it parts ways with the view behind AI 2027, and also say where the two sides agree.
+Understand the view called "AI as normal technology", an influential alternative to the superintelligence picture. Its originators, Arvind Narayanan and Sayash Kapoor, see AI as a general-purpose technology similar to electricity or the internet. On this view, AI's effects will come gradually with increasing adoption, and we can handle them with the same tools we've used to handle other powerful technology.
 
-The normal-technology view is one of the best-known alternatives to the idea that AI could soon become superintelligent, and it shapes a lot of policy thinking. If you know it well, you can see where you really disagree with the people who hold it, and where you could work with them.
+You should be able to state fairly what the view says, how it differs from views like AI 2027, and what major arguments people make for and against it. That way, you can build an informed opinion on what the view gets right, and argue against what it gets wrong. 
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what the normal-technology view claims, in terms its authors would accept.
@@ -66,24 +66,31 @@ Could you sum up the "AI as normal technology" view in a way its authors would a
 - [[Takeoff and intelligence explosion]]
 
 ## Lenses
-Arvind Narayanan and Sayash Kapoor argue that AI is a normal technology: its impact comes with deployment, not development, so its effects are gradual even if capabilities race ahead. Start with the next lens: their guide to the idea. Read the first four sections. They state the core claim and correct the common misreadings: "normal" doesn't mean mundane or skeptical.
+Start with the first four sections of the guide below, written by Arvind Narayanan and Sayash Kapoor, the main advocates of the "AI as normal technology" view. They make the core argument that AI's impacts come from AI being gradually deployed, and clarify that they don't mean that AI is unimportant or predictable. 
 
 - [[../Lenses/narayanan-a-guide-to-understanding-ai-as-normal-technology|A Guide to AI as Normal Technology]]
 
-The guide also says where its authors part ways with the authors of AI 2027. In the next lens, both sets of authors list eleven points they agree on, from "before strong AGI, AI is a normal technology" to keeping AI out of critical systems. Under each point, they say where they still differ.
+The guide describes some points on which the authors disagree with the authors of AI 2027. But they also agree on many points, listed in the next lens. For example, they agree that AI will be a normal technology _before_ "strong AGI", and that _if_ "strong AGI" is invented soon, it will not be a normal technology. 
 
 - [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common Ground between AI 2027 and AI as Normal Technology]]
 
-The next lens is the original essay, with the arguments in the authors' own words. If you couldn't yet explain one of the arguments, read its section: "AI diffusion in safety-critical areas is slow", "Diffusion is limited by the speed of human, organizational, and institutional change", "Benchmarks do not measure real-world utility", "Human ability is not constrained by biology", "Games provide misleading intuitions about the possibility of superintelligence", "Control comes in many flavors", "Catastrophic misalignment is a speculative risk", "The case for resilience" or "Nonproliferation is infeasible to enforce and leads to single points of failure".
+The next lens is the original essay, also by Narayanan and Kapoor. If you feel like you're not yet able to explain some of the arguments, read the corresponding sections out of "AI diffusion in safety-critical areas is slow", "Diffusion is limited by the speed of human, organizational, and institutional change", "Benchmarks do not measure real-world utility", "Human ability is not constrained by biology", "Games provide misleading intuitions about the possibility of superintelligence", "Control comes in many flavors", "Catastrophic misalignment is a speculative risk", "The case for resilience" and "Nonproliferation is infeasible to enforce and leads to single points of failure".
 
 - Optional: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology]]
 
-Both sides agree on many points, and still differ on how fast AI will change the world. The two lenses below are debates with the superintelligence side.
+The two lenses below are debates between the normal technology side and the superintelligence side.
 
 - Going further: [[../Lenses/alexander-ai-as-profoundly-abnormal-technology|AI as Profoundly Abnormal Technology (AI Futures Project)]]: Scott Alexander, one of the AI 2027 authors, replies one by one to six of the essay's theses, from slow diffusion to timing. The normal-technology authors say this reply partly talks past them.
-- Going further: [[../Lenses/cotra-does-ai-progress-have-a-speed-limit|Does AI Progress Have a Speed Limit? (Asterisk)]]: Ajeya Cotra and Arvind Narayanan debate whether adoption limits how fast AI changes the world, how far to trust benchmarks, and which near-term developments would change each of their minds.
+- Going further: [[../Lenses/cotra-does-ai-progress-have-a-speed-limit|Does AI Progress Have a Speed Limit? (Asterisk)]]: Ajeya Cotra and Arvind Narayanan debate whether adoption sets limits on how fast AI will change the world, how much to trust benchmarks, and which near-term developments would change their minds.
 
 ## Tests
+#### Question: Open
+id:: 4f13d9d9-1bae-46e7-9b8e-f23e55e830c4
+level:: basic
+content:: What does the "AI as normal technology" view claim?
+example-answer:: The "AI as normal technology" view treats AI as a major general-purpose technology—like electricity or the internet—rather than as an impending superintelligence that breaks with historical patterns. It argues that AI's real-world impact will unfold gradually at the pace of societal adoption rather than lab breakthroughs, giving institutions time to manage risks using familiar tools like auditing, monitoring, regulation, and fail-safes rather than relying on alignment alone.
+assessment-instructions:: Target mental model: On the "AI as normal technology" view, AI is a major general-purpose technology—comparable to electricity or the internet—rather than something minor or harmless, offered as an alternative to the superintelligence picture. Its societal effects unfold gradually at the speed of real-world adoption rather than invention in the lab. Because those changes arrive gradually, society can manage AI's effects and risks with the same kinds of tools used for other powerful technologies—such as auditing, monitoring, and fail-safes—rather than relying on alignment alone.
+
 #### Question: Open
 id:: 00c68384-a6d7-4709-87aa-6a9138ee9105
 content:: In two or three sentences, state the core claim of Arvind Narayanan and Sayash Kapoor's "AI as normal technology" view, in terms its authors would accept. Say what it expects about how fast AI's effects on society arrive and why, and what it implies about whether people can keep AI under control.

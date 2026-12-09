@@ -1,6 +1,6 @@
 ---
 id: 'dd7755e3-c69d-41aa-9ddb-5bcb26b10b81'
-title: "What working in AI safety looks like"
+title: "What working in AI Safety looks like"
 reading_minutes: 4
 tutor_minutes: 0
 tags:

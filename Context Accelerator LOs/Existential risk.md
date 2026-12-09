@@ -57,7 +57,7 @@ How much does the difference between a catastrophe and an existential catastroph
 ## Helpful first
 
 ## Lenses
-Nick Bostrom gave the classic definition of an existential risk. Start with the next lens: section 1 of his paper (pp. 15–19). It sorts risks on a grid by scope and severity, compares three outcomes from Derek Parfit, and names four classes of existential risk. Stop after Parfit's comparison of three outcomes.
+Nick Bostrom gave the classic definition of an existential risk. Start with section 1 of his paper below. It classifies risks by scope and severity and compares three outcomes from Derek Parfit. You can either stop there or also read section 2 if you're curious about the four classes of existential risk.
 
 - [[../Lenses/bostrom-existential-risk-prevention-as-global-priority|Existential Risk Prevention as Global Priority (Nick Bostrom)]]
 
@@ -65,15 +65,15 @@ In the next lens, AISafety.info applies the idea to AI. It explains why an AI ta
 
 - [[../Lenses/aisafety-9-defeat-may-be-irreversibly-catastrophic|Defeat may be irreversibly catastrophic (AISafety.info)]]
 
-An existential catastrophe can also leave people alive, as in an unrecoverable collapse or a permanent dictatorship. In the next lens, Toby Ord calls these a "world in ruins" and a "world in chains". He also gives five reasons such a catastrophe would be uniquely bad, and argues that human-made risks far outweigh natural ones. If this idea is new to you, watch his talk, or watch the video after it instead.
+An existential catastrophe can also leave people alive, as in an unrecoverable collapse or a permanent dictatorship. In the next lens, Toby Ord calls these a "world in ruins" and a "world in chains". He also gives five reasons why an existential catastrophe would be uniquely bad, and argues that human-made risks far outweigh natural ones. If these ideas are new to you, watch his talk or watch the video after it instead.
 
 - Optional: [[../Lenses/effective-altruism-the-precipice-existential-risk-and-the-future-of-humanity-toby-ord-ea-global-virtual-2020|Existential Risk and the Future of Humanity (Toby Ord, EA Global talk)]]
 
-The video in the next lens makes the same point with one case: an unrecoverable dystopia that people survive, and how AI surveillance and censorship could make one possible.
+The video in the next lens makes the same point with a more specific case: an unrecoverable dystopia. It describes how AI surveillance and censorship could make one possible.
 
 - Optional: [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]
 
-So an existential catastrophe is about the whole future: extinction counts, and so do a world in ruins and a world in chains.
+So an existential catastrophe is about the whole future: extinction counts, and so do a world in ruins and a world in chains. What follows is one further optional exercise.
 
 - Going further: [[../Lenses/ai-risk-scope-severity|AI risk scope and severity exercise]]: an interactive exercise. Place 15 AI concerns, from job loss and privacy to takeover and value lock-in, on Bostrom's grid, and see which land in the existential zone.
 

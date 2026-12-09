@@ -2,8 +2,8 @@
 title: AI Is Grown, Not Built - The Atlantic
 source_url: https://archive.is/blU6r
 author:
-  - "Eliezer Yudkowsky"
-  - "Nate Soares"
+  - "[Eliezer Yudkowsky](https://www.yudkowsky.net/)"
+  - "[Nate Soares](https://www.lesswrong.com/users/so8res)"
 author_url:
   - "https://www.yudkowsky.net/"
   - "https://www.lesswrong.com/users/so8res"

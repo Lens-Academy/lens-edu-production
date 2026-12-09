@@ -1,6 +1,6 @@
 ---
 id: '4370dc35-acf9-443c-bdf7-19600704e792'
-title: "Pathways into AI safety"
+title: "Pathways into AI Safety"
 reading_minutes: 10
 tutor_minutes: 0
 tags:

@@ -47,19 +47,19 @@ How comfortable are you with claims like "trained on 10²⁶ FLOP" or "has 500,0
 - [[../_deprecated/Context Accelerator LOs/Training vs. inference]]
 
 ## Lenses
-Compute is the calculation that AI runs on. Lennart Heim separates compute, a quantity of operations, from computing power, a rate. Start with the next lens: Heim's article on what compute is, the chips that supply it, and how it drives AI progress together with data and algorithms. Read sections 1 and 2.1, and skip the trend figures.
+Start with Lennart Heim's article on compute, the chips that supply it, and how it drives AI progress together with data and algorithms. Read sections 1 and 2.1, and skip the trend figures.
 
 - [[../Lenses/lennart-what-is-compute-transformative-ai-and-compute-14|What Is Compute? (LessWrong)]]
 
-Compute is counted in FLOP, an amount of work, and computing power in FLOP/s, a speed. The two names are easy to confuse. The next lens is a short explainer of the difference, and of what figures like 10²⁴ and 10²⁶ mean. Read it if you're unsure how FLOP differs from FLOP/s. The US threshold of 10²⁶ that it mentions has since been revoked.
+Compute is counted in FLOP, an amount of work, and computational power in FLOP/s, a speed. The two names are easy to confuse. The next lens is a short explainer of the difference, and of what figures like 10²⁴ and 10²⁶ mean. Read it if you're unsure how FLOP differs from FLOP/s. The US threshold of 10²⁶ that it mentions has since been revoked.
 
 - Optional: [[../Lenses/user-ai-essentials-what-is-compute-and-how-is-it-measured|AI Essentials: What Is Compute and How Is It Measured? (Engine)]]
 
-AI runs on GPUs and other specialized chips rather than on ordinary processors. The next lens, from CSET, explains why: these chips do many calculations in parallel, and only the newest chips are cost-effective at the frontier. Read it if you don't know why AI runs on GPUs. Read the "Introduction and Summary" (pp. 3–7 of the full report).
+AI runs on GPUs and other specialized chips rather than on ordinary processors. The next lens, from CSET, explains why: these chips do many calculations in parallel, and only the newest chips are cost-effective at the frontier. Read the parts excerpted in the lens (pp. 3–7 of the full report) if you don't know why AI runs on GPUs. 
 
 - Optional: [[../Lenses/khan-ai-chips-what-they-are-and-why-they-matter|AI Chips: What They Are and Why They Matter (CSET)]]
 
-So compute is an amount of work, done by specialized chips. Together with data and algorithms, it drives AI progress.
+So compute is an amount of work, done by specialized chips. Together with data and algorithms, it drives AI progress. The remaining lens expands on how data centers for frontier AI work.
 
 - Going further: [[../Lenses/cottier-topic-overview-ai-data-centers|What You Need to Know About AI Data Centers (Epoch AI)]]: what a frontier AI data center is, why power is the key number, and why racks of tightly networked chips need liquid cooling. Its site and gigawatt figures are as of late 2025.
 

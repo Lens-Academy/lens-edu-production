@@ -65,19 +65,19 @@ If someone said "most AI experts think AI could cause human extinction", how wel
 - [[AGI and superintelligence]]
 
 ## Lenses
-Since 2023, researchers and public figures have signed several open letters about AI risk. Start with the next lens: what the 2023 pause letter, the 2023 Statement on AI Risk and the 2025 Statement on Superintelligence each called for, and who signed each one.
+Since 2023, researchers and public figures have signed several open letters about AI risk. Start with this AISafety.info article, which lists what the 2023 pause letter, the 2023 Statement on AI Risk and the 2025 Statement on Superintelligence called for, and who signed each one.
 
 - [[../Lenses/aisafety-what-open-letters-have-been-written-about-ai-safety|What open letters have been written about AI safety? (AISafety.info)]]
 
-A letter shows who agreed to sign it. A survey asks researchers directly. The next lens is the 2023 AI Impacts survey of researchers from six top AI venues, in the authors' own words. It shows how the questions were asked, and why the answers need care: wording changes them, AI researchers aren't trained forecasters, and only 15% replied. Read sections 2 and 5, and keep in mind that the survey was run in 2023.
+An open letter tells you who agreed to sign it. A survey asks researchers directly. The next lens is the 2023 AI Impacts survey of researchers from six top AI venues, in the authors' own words. It describes how the questions were asked, and why the answers need to be interpreted carefully: they depend on question wording, AI researchers aren't trained forecasters, and only 15% replied. Read sections 2 and 5, and keep in mind that the survey was run in 2023.
 
 - [[../Lenses/grace-thousands-of-ai-authors-on-the-future-of-ai|Thousands of AI Authors on the Future of AI]]
 
-In a 2022 tournament, superforecasters and domain experts exchanged written arguments about AI risk and still stayed far apart. In the next lens, Scott Alexander describes the tournament and the possible reasons for the gap. It was written before ChatGPT. Read it if the Existential Risk Persuasion Tournament is new to you.
+In a 2022 tournament, superforecasters and domain experts exchanged written arguments about existential risks, but their predictions stayed far apart. In the next lens, Scott Alexander describes the tournament and the possible reasons for the gap. The tournament was held before ChatGPT. Read it if the Existential Risk Persuasion Tournament is new to you.
 
 - Optional: [[../Lenses/alexander-the-extinction-tournament|The Extinction Tournament (Astral Codex Ten)]]
 
-So letters, surveys and forecasts each show a different part of what experts think, and they don't all agree.
+So letters, surveys and forecasts each tell you a different part of what experts think, and these sources don't all agree. The further sources below talk about some more expert statements and what they mean. 
 
 - Going further: [[../Lenses/heide-international-dialogues-on-ai-safety|International Dialogues on AI Safety (IDAIS)]]: the official summary of each dialogue between leading Western and Chinese scientists since 2023, from the Beijing "red lines" to the 2026 London statement, with links to the full statements.
 - Going further: [[../Lenses/international-ai-safety-report-2026-report-executive-summary|International AI Safety Report 2026: Executive Summary]]: the three-page summary of the government-backed expert assessment chaired by Yoshua Bengio, with its uncertainty about the pace of progress and its "evidence dilemma" for policymakers.

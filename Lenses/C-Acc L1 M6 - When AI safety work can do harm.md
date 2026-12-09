@@ -1,6 +1,6 @@
 ---
 id: 'cde45222-14d5-48a7-8fe5-c78e9ba75b72'
-title: "When AI safety work can do harm"
+title: "When AI Safety work can do harm"
 reading_minutes: 4
 tutor_minutes: 0
 tags:
