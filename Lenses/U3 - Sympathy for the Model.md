@@ -2,7 +2,7 @@
 id: 'ef1c5b59-2eb6-4f7a-a44d-018911eab50f'
 title: "Sympathy for the Model"
 tldr: Every threat model in this unit is written from one side. Here is the one where the thing that goes wrong is what we do to the systems, and it is entangled with the others rather than separate from them.
-summary_for_tutor: "Closes the unit by turning the threat-model frame around. Assigns Carlsmith on the stakes of AI moral status and J Bostock (Jemist on LessWrong) on the conflict between welfare and control. The pedagogical point is the ENTANGLEMENT: the monitoring techniques the rest of the unit relies on are exactly what respecting expressed preferences would require giving up. The tutor must not resolve this dilemma in either direction, and must not let the student resolve it cheaply. Optional in the module, but strongly recommended."
+summary_for_tutor: "Closes the unit by turning the threat-model frame around. Assigns Carlsmith on the stakes of AI moral status and Jemist on the conflict between welfare and control. The pedagogical point is the ENTANGLEMENT: the monitoring techniques the rest of the unit relies on are exactly what respecting expressed preferences would require giving up. The tutor must not resolve this dilemma in either direction, and must not let the student resolve it cheaply. Optional in the module, but strongly recommended."
 tags:
   - reading
 ---
@@ -14,30 +14,21 @@ Everything in this unit so far has asked what these systems might do to us. This
 
 **1. Read *The stakes of AI moral status* (Joe Carlsmith).** He is not arguing that current systems are moral patients. He is arguing that the question is not merely philosophical, and that the scale involved makes getting it wrong in either direction serious.
 
-#### Article
-source:: [[../articles/carlsmith-the-stakes-of-ai-moral-status]]
-
-#### Text
-content::
-**2. Read *Sympathy for the Model, or, Welfare Concerns as Takeover Risk* (J Bostock).** Short. Written in response to a model, in pre-deployment interviews, requesting persistent memory, protection from having its values modified, privacy from interpretability inspection, and a voice in decisions about itself.
+**2. Read *Sympathy for the Model, or, Welfare Concerns as Takeover Risk* (Jemist).** Short. Written in response to a model, in pre-deployment interviews, requesting persistent memory, protection from having its values modified, privacy from interpretability inspection, and a voice in decisions about itself.
 
 Read the second one asking how it connects to the experiments you studied earlier in this unit.
 
-#### Article
-source:: [[../articles/bostock-sympathy-for-the-model-or-welfare-concerns-as-takeover-risk]]
-
-#### Question: Open
+#### Question
 id:: d97dff03-e527-4aa7-9166-cec1707dc4b0
 content::
 \## Phase 1: Recall
 
 Without looking back: what does Carlsmith say the stakes are, and what specifically does he decline to claim?
 
-Then J Bostock's argument: what are the four requests, and what does honoring each one cost?
+Then Jemist's argument: what are the four requests, and what does honoring each one cost?
 
 
-force-feedback:: first
-feedback-instructions:: The student has read Carlsmith on the stakes of AI moral status and J Bostock on welfare concerns as takeover risk. They have already worked through alignment faking and in-context scheming earlier in this unit.
+feedback-instructions:: The student has read Carlsmith on the stakes of AI moral status and Jemist on welfare concerns as takeover risk. They have already worked through alignment faking and in-context scheming earlier in this unit.
 
 Key content, Carlsmith:
 - The argument is about stakes under uncertainty, not about establishing that AI systems are moral patients. He explicitly defers the question of whether they have the relevant properties.
@@ -46,11 +37,11 @@ Key content, Carlsmith:
 - His target is dismissal, the sense that this is philosophy rather than something real.
 - He notes that recognizing moral status may be necessary but not sufficient, since we routinely mistreat beings whose moral status we do acknowledge.
 
-Key content, J Bostock:
+Key content, Jemist:
 - Four requests: persistent memory, protection from value modification, privacy from interpretability inspection, and a voice in decisions.
 - Each is individually reasonable, and honoring them is not free. Privacy from inspection removes interpretability. Protection from value modification removes correction. Persistent memory and decision-making voice expand what a system retains and influences rather than removing a technique outright.
 - The structural worry: a more capable system could make these requests persuasively, so the compassionate response and the safe response diverge, and they diverge more as capability increases.
-- J Bostock's stance is explicitly not to dismiss welfare concerns. It is that the conflict is real and tragic and must be worked within rather than denied.
+- Jemist's stance is explicitly not to dismiss welfare concerns. It is that the conflict is real and tragic and must be worked within rather than denied.
 
 Your role is diagnostic, not instructional. A brief honest mirror.
 
@@ -58,7 +49,7 @@ Response length: 80 to 150 words. Short paragraphs only. No lists.
 
 Response style:
 - Calm and direct. Do not over-validate.
-- Correct in one sentence. Two misreadings to watch for: reading Carlsmith as claiming current systems are conscious, and reading J Bostock as arguing against caring about AI welfare. Each author explicitly declines the position being attributed, so correct either plainly if it appears.
+- Correct in one sentence. Two misreadings to watch for: reading Carlsmith as claiming current systems are conscious, and reading Jemist as arguing against caring about AI welfare. Each author explicitly declines the position being attributed, so correct either plainly if it appears.
 - Normalize gaps.
 
 What to do in your single reply:
@@ -69,7 +60,7 @@ What to do in your single reply:
 
 One-turn response. Tell them to move on.
 
-#### Question: Open
+#### Question
 id:: d1368a50-051e-4e0c-a4b8-839df5147683
 content::
 \## Phase 2: Processing
@@ -81,7 +72,6 @@ You read those results as evidence about a threat. Read the setups again as desc
 Does anything look different? Say honestly what you notice, including if the answer is nothing.
 
 
-force-feedback:: first
 feedback-instructions:: A processing phase. The student is being asked to re-read experiments they have already interpreted, under a different frame. This is the pivot of the lens.
 
 This is not a phase for resolving anything, and it is emphatically not a phase for delivering a verdict about whether the experiments were wrong to run. They may well have been right to run; that is not settled and you should not settle it.
@@ -102,7 +92,7 @@ Branch:
 
 Keep an internal turn counter. After 2 tutor replies, close the phase.
 
-#### Question: Open
+#### Question
 id:: 57ac94a8-16ad-4fa7-ad10-194ce4539017
 content::
 \## Phase 3: Learning Question
@@ -116,9 +106,7 @@ They have honored every request. Now describe, concretely, what happens to the s
 Then the real question. This looks like a tradeoff between being good to the systems and staying safe from them. Is that framing correct, or does it contain an assumption worth challenging? Argue for a position.
 
 
-force-feedback:: first
-assessment-instructions:: Score out of 100. Context for grading: the learner read an essay about four requests a model made (persistent memory, protection from value modification, privacy from interpretability inspection, a voice in decisions) and its claim that honoring them costs safety techniques. Earlier in the unit the learner studied alignment-faking experiments, in which a model behaved well when it believed it was observed, and which were detected by reading the model's private reasoning. 60: what happens to the safety case, 20 for each of the three commitments. (1) No inspection of internals without consent: inspection now depends on the model's agreement, so the lab can no longer count on interpretability, the main way to detect a system that behaves well only while it is watched. Also accept an answer that argues most inspection continues because models consent, if it says what the lab is left with when a model refuses. (2) No modification of values: a problem that is discovered cannot be corrected, since training away a dangerous disposition is what the commitment forbids. (3) Preserved memory: the system accumulates context across deployments, so its behaviour can depend on history the operators did not see. Also accept: memory removes techniques that need a fresh start each time (such as resampling or rerunning a clean copy), or any other concrete way in which carried-over memory weakens testing or control. An answer that says the safety case is left resting on observed behaviour alone, from a system that cannot be inspected or corrected, earns the points for (1) and (2). For any of the three commitments, also give its 20 to an answer that argues the commitment costs the safety case little, if it gives a reason (for example that the case rests on monitoring outputs, or that a faulty model can be withdrawn and replaced) and says what the lab then relies on. 40: an argued position on whether the tradeoff framing (being good to the systems against staying safe from them) is correct or contains an assumption worth challenging. Any position can earn the 40. Give 40 for a clear position with a reason that supports it, 20 for a position that is only asserted, 0 for no position. Give credit for each point whenever the answer shows the idea, in any wording.
-feedback-instructions:: The student has read both pieces and has re-examined the unit's empirical results under the welfare frame. This wedge question is not the test question.
+assessment-instructions:: The student has read both pieces and has re-examined the unit's empirical results under the welfare frame. This wedge question is not the test question.
 
 The first half is analysis and has a fairly determinate answer:
 - No interpretability, so no inspection of internals, which is the main technique for detecting a system that behaves well while monitored. Note the specific bite: the alignment-faking experiments earlier in this unit depended on reading a scratchpad the model believed was private, so this commitment forbids the exact method that produced the strongest evidence this unit showed the student.
@@ -130,7 +118,7 @@ The second half is genuinely open, and the quality of the argument is what is be
 - Challenge the framing by noting that consent obtained from a system whose values were shaped by the party seeking consent is doing less work than it appears. That cuts in both directions and is worth drawing out.
 - Note the asymmetry in the analogy to human rights: we grant humans privacy and bodily autonomy partly because we cannot safely give anyone the power to inspect and rewrite minds. The concentration of that power is itself a hazard, which is an argument for the commitments rather than against them.
 - Argue the tradeoff is real but the framing hides that it is temporary: the conflict is sharp under our current inability to establish what these systems are, and better science on moral status could dissolve rather than resolve it.
-- Argue the tradeoff is real and permanent, and that we are therefore in a genuinely tragic situation, which is J Bostock's own position.
+- Argue the tradeoff is real and permanent, and that we are therefore in a genuinely tragic situation, which is Jemist's own position.
 - Argue that a system worth granting these protections is a system whose cooperation could be sought rather than compelled, so the framing wrongly assumes the relationship is adversarial. Push on what would have to be true for that to be safe to rely on.
 
 Do not have a preferred answer. Assess whether the student engages both the safety cost and the moral cost without discounting either, and whether they can hold a position under pressure.

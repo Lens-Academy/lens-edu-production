@@ -66,15 +66,15 @@ How well could you explain the debate over whether AI systems could have experie
 ## Lenses
 Could an AI system be someone rather than something, and how would we tell? Start with this 2024 profile from 80,000 Hours. Read from "Humanity may soon grapple with many AI systems that could be conscious" to the end of "We don't know how to assess the moral status of AI systems". Notice how it separates consciousness, sentience and agency, and why it puts little weight on what models say about themselves.
 
-- [[../Lenses/fenwick-moral-status-of-digital-minds|Moral status of digital minds (80,000 Hours)]]
+- [Moral status of digital minds (80,000 Hours)](https://80000hours.org/problem-profiles/moral-status-digital-minds/)
 
 Researchers disagree about what to do while the question is open. Robert Long, lead author of "Taking AI Welfare Seriously", makes the case for acting now. Read his post if the argument is new to you, and look for why he thinks neither kind of mistake is the cautious one.
 
-- Optional: [[../Lenses/long-we-should-take-ai-welfare-seriously|We should take AI welfare seriously (Experience Machines)]]
+- Optional: [We should take AI welfare seriously (Experience Machines)](https://experiencemachines.substack.com/p/we-should-take-ai-welfare-seriously)
 
 Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose it, and notice whose wellbeing concerns him most.
 
-- Optional: [[../Lenses/mustafa-suleyman-we-must-build-ai-for-people-not-to-be-a-person|We must build AI for people; not to be a person (Mustafa Suleyman)]]
+- Optional: [We must build AI for people; not to be a person (Mustafa Suleyman)](https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming)
 
 Welfare concerns can also run into safety work. In the next lens, skip Joe Carlsmith's essay and read J Bostock's short one on the requests that a model made before its release. Look at what granting each request would cost.
 
@@ -83,7 +83,7 @@ Welfare concerns can also run into safety work. In the next lens, skip Joe Carls
 Bostock argues one side of a live question. The cards weigh the conflict more evenly and show one company's welfare measure.
 
 - Going further: [[../Lenses/AICF - Could control wrong the AIs themselves|Could control wrong the AIs themselves?]]: Robert Long, Jeff Sebo and Toni Sims find a moderately strong tension between AI safety and AI welfare, looking at constraint, deception and surveillance. Then Buck Shlegeris, who works on AI control, answers in an 80,000 Hours interview, and says he would feel better if companies made deals with AIs and paid them.
-- Going further: [[../Lenses/anthropic-claude-opus-4-and-4-1-can-end-certain-conversations|Claude Opus 4 and 4.1 can now end a rare subset of conversations (Anthropic)]]: a short announcement of a low-cost welfare measure, the welfare testing behind it, and the cases where Claude is told not to use it.
+- Going further: [Claude Opus 4 and 4.1 can now end a rare subset of conversations (Anthropic)](https://www.anthropic.com/research/end-subset-conversations): a short announcement of a low-cost welfare measure, the welfare testing behind it, and the cases where Claude is told not to use it.
 
 ## Tests
 #### Question: Open
