@@ -75,16 +75,16 @@ People use "If we slow down, China will win" to back quite different plans. Star
 
 In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of Amodei's view, the "entente" strategy. Look for how he tells an arms race apart from a "suicide race", and ask which of his claims would fail if keeping AI under control turned out to be easy. In his closing "tool AI" proposal, notice what each country does before any agreement.
 
-- [The Hopium Wars: the AGI Entente Delusion (LessWrong)](https://www.lesswrong.com/posts/oJQnRDbgSS8i6DwNu/the-hopium-wars-the-agi-entente-delusion)
+- [[../Lenses/tegmark-the-hopium-wars-the-agi-entente-delusion|The Hopium Wars: the AGI Entente Delusion (LessWrong)]]
 
 If you haven't followed how China reacted to the pacing proposals of autumn 2026, this November 2026 survey covers the reactions of officials, commentators and researchers. Notice how it separates objections to the messenger from objections to pacing itself, and how the gap between US and Chinese AI models comes into the argument.
 
-- Optional: [What Does China Think About an AI Slowdown? (Carnegie)](https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown)
+- Optional: [[../Lenses/sheehan-what-does-china-think-about-an-ai-slowdown|What Does China Think About an AI Slowdown? (Carnegie)]]
 
 Much of the disagreement comes down to three questions: how big and lasting the US lead is, how hard AI is to control, and whether China would go along. The cards give the fullest case for racing, a case that leads don't last, and a closer look at Chinese views on AI risk.
 
 - Going further: [[../Lenses/AIF - Situational Awareness|Situational Awareness (Leopold Aschenbrenner)]]: the 2024 essays that made the case for racing China to superintelligence. The lens points you to essays III–V on the author's site; for this node, read only IIId, "The Free World Must Prevail". It covers decisive military advantage, the authoritarian peril, and why a healthy lead would matter for safety.
-- Going further: [The AI Race Isn't Real (Lawfare)](https://www.lawfaremedia.org/article/the-ai-race-isn-t-real): Yonathan Arbel and Matthew Tokson argue that AI competition has no finish line, that leads leak away through shared ideas, open weights and distillation, and that the race framing rewards speed over caution and invites instability. It doubts that AI will speed up AI research, but it was written in May 2026, before the autumn 2026 reports that this was happening.
+- Going further: [[../Lenses/arbel-the-ai-race-isnt-real|The AI Race Isn't Real (Lawfare)]]: Yonathan Arbel and Matthew Tokson argue that AI competition has no finish line, that leads leak away through shared ideas, open weights and distillation, and that the race framing rewards speed over caution and invites instability. It doubts that AI will speed up AI research, but it was written in May 2026, before the autumn 2026 reports that this was happening.
 - Going further: [[../Lenses/sheehan-how-china-views-ai-risks-and-what-to-do-about-them|How China Views AI Risks (Carnegie)]]: Matt Sheehan and Scott Singer on China's AI Safety Governance Framework 2.0 (September 2025). The framework adds loss of human control and weapons misuse to the party's long-standing focus on content control. The authors also look at how far development still outweighs safety in Beijing.
 
 ## Tests
@@ -127,7 +127,7 @@ A passing answer could be: "The US is at the frontier, where the dangerous syste
 
 #### Question: Choice
 id:: a873454c-0af4-4bd0-8a2d-5591fec3fd0c
-content:: One argument for racing is that China can't be trusted to keep an agreement to slow down AI development. Which of these questions does that argument turn on most?
+content:: One argument for racing is the claim that China can't be trusted to keep an agreement to slow down AI development. Which of these questions does that argument turn on most?
 options::
 - [x] Whether either side could check that the other is complying
 - How far ahead the US is, and how long that lead would last

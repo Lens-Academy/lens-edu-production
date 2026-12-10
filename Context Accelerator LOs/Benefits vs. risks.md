@@ -61,7 +61,7 @@ Claims that AI's benefits outweigh its risks, or the reverse, rest on several se
 
 Carlsmith summarises Nick Bostrom's 2026 case, argued from the standpoint of people alive today. Bostrom's older "astronomical waste" argument counts all future generations. If it's new to you, read sections III and IV, and look for why the same paper gives different advice to someone who counts only people alive now.
 
-- Optional: [Astronomical Waste (Nick Bostrom)](https://nickbostrom.com/astronomical/waste)
+- Optional: [[../Lenses/bostrom-astronomical-waste-the-opportunity-cost-of-delayed-technological-development|Astronomical Waste (Nick Bostrom)]]
 
 The most common argument for speed is that delay costs lives. Eliezer Yudkowsky and Nate Soares, who argue that the race to superintelligence should stop, answer it here. Notice which of their replies rest on facts, such as what narrower AI could do, and which on values, such as who has agreed to the risk.
 
@@ -69,7 +69,7 @@ The most common argument for speed is that delay costs lives. Eliezer Yudkowsky 
 
 The cards below go further on how long people alive today should want to wait, and on what narrower AI could deliver.
 
-- Going further: [Optimal Timing for Superintelligence (Nick Bostrom)](https://nickbostrom.com/optimal.pdf): the 2026 working paper that Carlsmith summarises. It models the best time to build superintelligence from the standpoint of people alive today, argues that even a high risk can be worth taking, and favours moving quickly, then pausing briefly before full deployment. Read the introduction and "Conclusions"; the rest is technical.
+- Going further: [[../Lenses/bostrom-optimal-timing-for-superintelligence|Optimal Timing for Superintelligence (Nick Bostrom)]]: the 2026 working paper that Carlsmith summarises. It models the best time to build superintelligence from the standpoint of people alive today, argues that even a high risk can be worth taking, and favours moving quickly, then pausing briefly before full deployment. Read the introduction and "Conclusions"; the rest is technical.
 - Going further: [Keep the Future Human, chapter 9 (Anthony Aguirre)](https://keepthefuturehuman.ai/essay/docs/chapter-9): Anthony Aguirre, the Future of Life Institute's executive director, argues that controllable "tool AI" could bring almost all the benefits people want from AI without building AGI (which he takes to be AI that is highly autonomous, general and capable all at once). He accepts a real cost: some of those benefits would come later. Read the section "Tool AI can yield (almost) everything humanity wants, without AGI".
 
 ## Tests

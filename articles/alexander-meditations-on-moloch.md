@@ -3,7 +3,7 @@ title: "Meditations On Moloch"
 source_url: "https://www.slatestarcodexabridged.com/Meditations-On-Moloch"
 audio-url: "http://sscpodcast.libsyn.com/meditations-on-moloch"
 author:
-  - "Scott Alexander"
+  - "[Scott Alexander](https://www.astralcodexten.com/)"
 author_url:
   - "https://www.astralcodexten.com/"
 published: 2014-07-30

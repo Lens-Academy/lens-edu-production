@@ -1,7 +1,7 @@
 ---
 title: "Optimization and the Singularity"
 author:
-  - "Eliezer Yudkowsky"
+  - "[Eliezer Yudkowsky](https://www.yudkowsky.net/)"
 author_url:
   - "https://www.yudkowsky.net/"
 source_url: "https://www.lesswrong.com/posts/HFTn3bAT6uXSNwv4m/optimization-and-the-singularity"

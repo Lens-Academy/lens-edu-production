@@ -1,7 +1,7 @@
 ---
 title: "Pause For Thought: The AI Pause Debate"
 author:
-  - "Scott Alexander"
+  - "[Scott Alexander](https://www.astralcodexten.com/)"
 author_url:
   - "https://www.astralcodexten.com/"
 source_url: "https://www.astralcodexten.com/p/pause-for-thought-the-ai-pause-debate"
