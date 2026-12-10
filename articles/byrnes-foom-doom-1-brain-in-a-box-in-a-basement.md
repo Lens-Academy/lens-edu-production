@@ -1,7 +1,7 @@
 ---
 title: "Foom & Doom 1: “Brain in a box in a basement”"
 author:
-  - "Steven Byrnes"
+  - "[Steven Byrnes](https://sjbyrnes.com/)"
 author_url:
   - "https://sjbyrnes.com/"
 source_url: "https://www.lesswrong.com/posts/yew6zFWAKG4AGs3Wk/foom-and-doom-1-brain-in-a-box-in-a-basement"

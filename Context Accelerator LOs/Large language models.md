@@ -77,8 +77,8 @@ If the milestones are new to you, read Simon Willison's 2023 talk from the start
 
 That's the working picture. The cards go further: how a base model becomes an assistant, and why GPT-3 changed minds about scale.
 
-- Going further: [Intro to Large Language Models (Andrej Karpathy)](https://www.youtube.com/watch?v=zjkBMFhNj_g): a late-2023 talk by an OpenAI founding member on what a model is, how pretraining produces a base model that "dreams" web documents, and how fine-tuning turns it into an assistant. Watch 0:20 to 21:05 ("LLM Inference" up to the Appendix), and "Multimodality" (33:32–35:00).
-- Going further: [The Scaling Hypothesis (Gwern)](https://gwern.net/scaling-hypothesis): an influential essay written soon after GPT-3 appeared, by a leading proponent of the view that scale is the main route to general AI. Read the opening summary, up to "Meta-Learning", on what GPT-3's ability to learn new tasks from a few examples suggested.
+- Going further: [[../Lenses/andrej-karpathy-1hr-talk-intro-to-large-language-models|Intro to Large Language Models (Andrej Karpathy)]]: a late-2023 talk by an OpenAI founding member on what a model is, how pretraining produces a base model that "dreams" web documents, and how fine-tuning turns it into an assistant. Watch 0:20 to 21:05 ("LLM Inference" up to the Appendix), and "Multimodality" (33:32–35:00).
+- Going further: [[../Lenses/gwern-the-scaling-hypothesis|The Scaling Hypothesis (Gwern)]]: an influential essay written soon after GPT-3 appeared, by a leading proponent of the view that scale is the main route to general AI. Read the opening summary, up to "Meta-Learning", on what GPT-3's ability to learn new tasks from a few examples suggested.
 
 ## Tests
 #### Question: Open

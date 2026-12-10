@@ -63,20 +63,20 @@ When an AI aces something hard but fumbles something that looks easy, how well c
 ## Lenses
 The same AI system can solve olympiad maths and then fumble something a child could do. This node asks why, and what a single success or failure tells you. Start with this talk by Helen Toner, and read its sections "What is 'jaggedness'?" and "Why might AI keep being jagged?". Look for why some tasks give a clear training signal and others don't, and what else she thinks separates the strong areas from the weak ones.
 
-- [Taking Jaggedness Seriously (Helen Toner, Rising Tide)](https://helentoner.substack.com/p/taking-jaggedness-seriously)
+- [[../Lenses/toner-taking-jaggedness-seriously|Taking Jaggedness Seriously (Helen Toner, Rising Tide)]]
 
 Making things up is the failure that people cite most often. In this short piece by OpenAI researchers, notice how the comparison with a multiple-choice exam explains why models guess, and which kinds of fact the authors say can't be learned from patterns at all.
 
-- [Why language models hallucinate (OpenAI)](https://openai.com/index/why-language-models-hallucinate/)
+- [[../Lenses/openai-why-language-models-hallucinate|Why language models hallucinate (OpenAI)]]
 
 Some failures come from what a model is given to work with rather than from how capable it is. If you've wondered why a model that writes working code can miscount the letters in a word, read this post from "Example 4: LLMs" up to "Wrapping Up". Notice what the model sees compared with what you see.
 
-- Optional: [Seeing Through the Eyes of the Algorithm (LessWrong)](https://www.lesswrong.com/posts/onDd6mJyadDzM9CZC/seeing-through-the-eyes-of-the-algorithm)
+- Optional: [[../Lenses/silentbob-seeing-through-the-eyes-of-the-algorithm|Seeing Through the Eyes of the Algorithm (LessWrong)]]
 
 The cards below take up explanations that these readings only touch on: evolution and Moravec's paradox, and errors piling up over long tasks. The last card gives a different account of hallucinations.
 
-- Going further: [Moravec's Paradox (Ege Erdil, Epoch AI)](https://epoch.ai/gradient-updates/moravec-s-paradox): why skills that are old in evolutionary terms, like perception and movement, may be the hardest to automate, and which jobs this picture predicts will be automated first. The middle sections, on the brain's compute, are more technical; read the introduction and "Which tasks will be automated next according to this picture?".
-- Going further: [Is there a half-life for the success rates of AI agents? (Toby Ord)](https://www.tobyord.com/writing/half-life): if an agent has the same small chance of failing at every step, its chance of finishing falls off exponentially as tasks get longer. Read the opening summary, and the update at the end, which reports evidence that this simple model doesn't fully hold.
+- Going further: [[../Lenses/erdil-moravecs-paradox-and-its-implications|Moravec's Paradox (Ege Erdil, Epoch AI)]]: why skills that are old in evolutionary terms, like perception and movement, may be the hardest to automate, and which jobs this picture predicts will be automated first. The middle sections, on the brain's compute, are more technical; read the introduction and "Which tasks will be automated next according to this picture?".
+- Going further: [[../Lenses/ord-is-there-a-half-life-for-the-success-rates-of-ai-agents|Is there a half-life for the success rates of AI agents? (Toby Ord)]]: if an agent has the same small chance of failing at every step, its chance of finishing falls off exponentially as tasks get longer. Read the opening summary, and the update at the end, which reports evidence that this simple model doesn't fully hold.
 - Going further: [[../Lenses/IABIED - QA - Hallucinations Show Weakness|Don't hallucinations show that modern AIs are weak? (If Anyone Builds It, Everyone Dies)]]: Eliezer Yudkowsky and Nate Soares on hallucination as a model imitating a confident expert, and why fixing hallucinations wouldn't close the gap between what AIs are trained to do and what users want.
 
 ## Tests

@@ -65,13 +65,13 @@ The worry has an earlier form. If you haven't read Paul Christiano's "What failu
 
 The worry is contested. Tom Davidson, a Forethought researcher who studies AI-enabled power grabs, wrote up his doubts about the paper as rough notes. Read the "Summary" section, and for each doubt, ask whether Section 5 of the paper already answers it.
 
-- [Thoughts on gradual disempowerment (Tom Davidson, LessWrong)](https://www.lesswrong.com/posts/ct6SMDuexe9uBwDoL/thoughts-on-gradual-disempowerment)
+- [[../Lenses/davidson-thoughts-on-gradual-disempowerment|Thoughts on gradual disempowerment (Tom Davidson, LessWrong)]]
 
 Much of the disagreement is over whether people would keep real power through what they own, through the state, or through AIs acting for them. Section 5.2 of the paper takes up the state; the last two cards take up the other two.
 
-- Going further: [Gradual disempowerment (80,000 Hours)](https://80000hours.org/problem-profiles/gradual-disempowerment/): Cody Fenwick's short profile, with a step-by-step story in which leaders who hand work to AI first gain from it and later lose control, and four reasons you might think the problem isn't pressing.
-- Going further: [Individual AI representatives don't solve Gradual Disempowerment (LessWrong)](https://www.lesswrong.com/posts/E96XcEPECbsipAvFi/individual-ai-representatives-don-t-solve-gradual): Jan Kulveit, the paper's first author, replies to the idea that each person's own AI would keep their interests represented: corporations and states get AIs too, run on AI more easily than people can, and coordinate better.
-- Going further: [Capital Ownership Will Not Prevent Human Disempowerment (LessWrong)](https://www.lesswrong.com/posts/bmmFLoBAWGnuhnqq5/capital-ownership-will-not-prevent-human-disempowerment): beren argues that owning capital won't keep people in charge, drawing on how the landowning aristocracy lost power in the Industrial Revolution. Read the opening and the first two numbered points.
+- Going further: [[../Lenses/fenwick-gradual-disempowerment|Gradual disempowerment (80,000 Hours)]]: Cody Fenwick's short profile, with a step-by-step story in which leaders who hand work to AI first gain from it and later lose control, and four reasons you might think the problem isn't pressing.
+- Going further: [[../Lenses/kulveit-individual-ai-representatives-dont-solve-gradual-disempowerement|Individual AI representatives don't solve Gradual Disempowerment (LessWrong)]]: Jan Kulveit, the paper's first author, replies to the idea that each person's own AI would keep their interests represented: corporations and states get AIs too, run on AI more easily than people can, and coordinate better.
+- Going further: [[../Lenses/beren-capital-ownership-will-not-prevent-human-disempowerment|Capital Ownership Will Not Prevent Human Disempowerment (LessWrong)]]: beren argues that owning capital won't keep people in charge, drawing on how the landowning aristocracy lost power in the Industrial Revolution. Read the opening and the first two numbered points.
 
 ## Tests
 #### Question: Open

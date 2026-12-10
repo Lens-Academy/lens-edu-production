@@ -52,11 +52,11 @@ How well do you know the common arguments that current AI is overhyped?
 ## Lenses
 The Level 1 reading on the three AI pills was blunt about people who dismiss AI. This node looks more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". Notice which question each camp is answering.
 
-- [The phony comforts of AI skepticism (Platformer)](https://platformer.news/ai-skeptics-gary-marcus-curve-conference)
+- [[../Lenses/newton-the-phony-comforts-of-ai-skepticism|The phony comforts of AI skepticism (Platformer)]]
 
 Within days came a reply from Gary Marcus, a cognitive scientist and leading critic of language models. Notice which parts of Newton's description he rejects, what he still claims about language models, and what he says about whether AI could be dangerous.
 
-- [Hard-forked! Casey Newton's distorted portrait of Gary Marcus and AI skepticism (Gary Marcus)](https://garymarcus.substack.com/p/hard-forked-casey-newtons-distorted)
+- [[../Lenses/marcus-hard-forked-casey-newtons-distorted-portrait-of-gary-marcus-and-ai-skepticism|Hard-forked! Casey Newton's distorted portrait of Gary Marcus and AI skepticism (Gary Marcus)]]
 
 If you haven't met the argument that "just predicting the next token" puts no limit on what a model can do, watch this short video. Look for the difference that Robert Miles draws between the task and the system doing it.
 
@@ -64,10 +64,10 @@ If you haven't met the argument that "just predicting the next token" puts no li
 
 Several of the other views have debates of their own. The cards below take up four of these debates: next-token prediction and understanding, reasoning versus pattern matching, benchmarks, and the bubble.
 
-- Going further: [When "technically true" becomes "actually misleading" (The Argument)](https://www.theargumentmag.com/p/when-technically-true-becomes-actually): Kelsey Piper argues that calling chatbots next-word guessers or stochastic parrots was accurate for early base models but misleads about today's assistants, which are shaped by instruction tuning and reinforcement learning. She grants that they are not the same kind of entity as people.
-- Going further: [Is AI Reasoning Right for the Wrong Reasons? (Quanta)](https://quantamagazine.org/is-ai-reasoning-right-for-the-wrong-reasons-20260731): researchers including Melanie Mitchell, Subbarao Kambhampati and OpenAI's Sébastien Bubeck disagree about whether reasoning models reason or lean on learned patterns, with Apple's "Illusion of Thinking" paper among the evidence. The essay concludes that the models' results are real but their written reasoning may say little about how they reach them.
+- Going further: [[../Lenses/piper-when-technically-true-becomes-actually-misleading|When "technically true" becomes "actually misleading" (The Argument)]]: Kelsey Piper argues that calling chatbots next-word guessers or stochastic parrots was accurate for early base models but misleads about today's assistants, which are shaped by instruction tuning and reinforcement learning. She grants that they are not the same kind of entity as people.
+- Going further: [[../Lenses/pavlus-is-ai-reasoning-right-for-the-wrong-reasons|Is AI Reasoning Right for the Wrong Reasons? (Quanta)]]: researchers including Melanie Mitchell, Subbarao Kambhampati and OpenAI's Sébastien Bubeck disagree about whether reasoning models reason or lean on learned patterns, with Apple's "Illusion of Thinking" paper among the evidence. The essay concludes that the models' results are real but their written reasoning may say little about how they reach them.
 - Going further: [[../Lenses/metr-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity|Measuring the Impact of Early-2025 AI on Developer Productivity (METR)]]: in a 2025 trial, experienced developers took longer with AI tools while believing they were faster, and METR discusses why benchmark scores and real-world use can come apart. The page itself says the results are out of date, so read it for the kind of gap, not the figure. Read "Motivation", "Core Result" and "Discussion".
-- Going further: [I Tried to Prove AI Was a Bubble (CFA Institute)](https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/i-tried-to-prove-ai-was-a-bubble): an investor tests the bubble view against past manias and finds rising financing risk but no broad bubble, noting that market excesses can coexist with a lasting technology. Read the opening, up to "1. AI Is Not Another Sector Trade", the short section "Ten Indicators: Testing the Broad-Bubble Thesis", and the sections from "Where I Think AI Is Today" to the end.
+- Going further: [[../Lenses/zhang-i-tried-to-prove-ai-was-a-bubble|I Tried to Prove AI Was a Bubble (CFA Institute)]]: an investor tests the bubble view against past manias and finds rising financing risk but no broad bubble, noting that market excesses can coexist with a lasting technology. Read the opening, up to "1. AI Is Not Another Sector Trade", the short section "Ten Indicators: Testing the Broad-Bubble Thesis", and the sections from "Where I Think AI Is Today" to the end.
 
 ## Tests
 #### Question: Open

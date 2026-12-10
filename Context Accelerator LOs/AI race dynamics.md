@@ -70,7 +70,7 @@ Many people building frontier AI say they would rather be careful. This node ask
 
 If the alignment tax (the cost of developing AI safely) is new to you, read Paul Christiano's talk from where he introduces the term until he turns to his own work on reducing it. He separates two ways of dealing with the tax: look for both.
 
-- Optional: [Current Work in AI Alignment (Paul Christiano, EA Global)](https://www.effectivealtruism.org/articles/paul-christiano-current-work-in-ai-alignment)
+- Optional: [[../Lenses/altruism-paul-christiano-current-work-in-ai-alignment|Current Work in AI Alignment (Paul Christiano, EA Global)]]
 
 Racing is often described as a prisoner's dilemma. Read section 3 of Joe Carlsmith's essay, "AI development isn't necessarily a prisoner's dilemma". Notice what changes when a catastrophe would hurt the winner too, and how expectations about the other side shape the outcome.
 
@@ -82,9 +82,9 @@ Racing is also one case of a wider pattern, which Scott Alexander calls Moloch. 
 
 The cards below go deeper into the game theory, into how competition can select among AI systems, and into one company's case for staying at the frontier while calling for slower progress.
 
-- Going further: [Let's think about slowing down AI (Katja Grace)](https://www.alignmentforum.org/posts/uFNgRumrDTpBfQGrs/let-s-think-about-slowing-down-ai): simple payoff tables for an arms race, a "suicide race" and a "safety-or-suicide race", and why it is unclear whether racing pays. Read "The arms race model and its alternatives", up to "Being friends with risk-takers".
-- Going further: [Racing to the precipice (Armstrong, Bostrom and Shulman)](https://www.futureofhumanityinstitute.org/s/2013-1.pdf): the classic model of teams skimping on safety to finish first, which finds that more teams, more enmity and, less obviously, more information about capabilities can raise the risk. The abstract states the results; the rest is mathematical.
-- Going further: [An Overview of Catastrophic AI Risks (Hendrycks, Mazeika and Woodside)](https://arxiv.org/abs/2306.12001): why actors may accept a risk of extinction rather than lose (section 3.1.4), companies cutting corners under competition, from the Ford Pinto to Boeing (3.2.1), and how competition could select for AIs that deceive or resist being switched off (3.3).
+- Going further: [[../Lenses/katjagrace-lets-think-about-slowing-down-ai|Let's think about slowing down AI (Katja Grace)]]: simple payoff tables for an arms race, a "suicide race" and a "safety-or-suicide race", and why it is unclear whether racing pays. Read "The arms race model and its alternatives", up to "Being friends with risk-takers".
+- Going further: [[../Lenses/futureofhumanityinstitute-stuart-armstrong|Racing to the precipice (Armstrong, Bostrom and Shulman)]]: the classic model of teams skimping on safety to finish first, which finds that more teams, more enmity and, less obviously, more information about capabilities can raise the risk. The abstract states the results; the rest is mathematical.
+- Going further: [[../Lenses/arxiv-an-overview-of-catastrophic-ai-risks|An Overview of Catastrophic AI Risks (Hendrycks, Mazeika and Woodside)]]: why actors may accept a risk of extinction rather than lose (section 3.1.4), companies cutting corners under competition, from the Ford Pinto to Boeing (3.2.1), and how competition could select for AIs that deceive or resist being switched off (3.3).
 - Going further: [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]: Anthropic's CEO on its "race to the top" strategy and, in September 2026, a plan to slow capability progress, starting with a step Anthropic takes alone. Read the opening, up to "Why Pace?", and "Pacing Within Democracies", where he says the US lead over China limits how far democracies can slow down.
 
 ## Tests

@@ -55,11 +55,11 @@ How well could you explain where a frontier model's training data comes from, an
 ## Lenses
 When people say a model is "trained on the internet", they skip over a lot of choices about what goes in. Start with the opening chapter of Andrej Karpathy's deep dive into chatbots, "pretraining data (internet)" (1:00–7:47). Notice the steps between a raw web crawl and a finished dataset, and what each step removes.
 
-- [Deep Dive into LLMs like ChatGPT (Andrej Karpathy)](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=60s)
+- [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs like ChatGPT (Andrej Karpathy)]]
 
 If you haven't seen how labs make the data that turns a model into an assistant, watch the chapter "post-training data (conversations)" (1:01:06–1:20:32). Look for who writes the example conversations, what instructions they follow, and where language models now help write them.
 
-- Optional: [Deep Dive into LLMs: post-training data (Andrej Karpathy)](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=3666s)
+- Optional: [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs: post-training data (Andrej Karpathy)]]
 
 Could good human-written text run out? The research group Epoch AI takes this up in the next lens. Read only "Data scarcity" (including "Multimodality" and "Synthetic data"), skipping the tables under Figure 5. Notice which two quantities the estimate compares, and which assumptions make its range so wide. In "Synthetic data", look for where the authors expect AI-generated data to help, and the obstacles they name. The piece dates from August 2024, so treat its figures as a snapshot.
 
@@ -67,8 +67,8 @@ Could good human-written text run out? The research group Epoch AI takes this up
 
 Since then, labs have put more effort into training on tasks whose answers can be checked. The cards below cover the original data estimate, that shift, and the deals that companies have struck to get data.
 
-- Going further: [Will we run out of data? (Epoch AI)](https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data): the June 2024 study behind the estimate above, including how training models on more data than is compute-optimal would bring the date forward. Read the introduction and "Results".
-- Going further: [An FAQ on reinforcement learning environments (Epoch AI)](https://epoch.ai/gradient-updates/state-of-rl-envs): what checkable training tasks look like, who builds them and what they cost, and why models gaming the graders is a top concern (January 2026). Read the first four questions and the last.
+- Going further: [[../Lenses/villalobos-will-we-run-out-of-data-to-train-large-language-models|Will we run out of data? (Epoch AI)]]: the June 2024 study behind the estimate above, including how training models on more data than is compute-optimal would bring the date forward. Read the introduction and "Results".
+- Going further: [[../Lenses/denain-an-faq-on-reinforcement-learning-environments|An FAQ on reinforcement learning environments (Epoch AI)]]: what checkable training tasks look like, who builds them and what they cost, and why models gaming the graders is a top concern (January 2026). Read the first four questions and the last.
 - Going further: [AI "gold rush" for chatbot training data could run out of human-written text (AP)](https://www.pbs.org/newshour/economy/ai-gold-rush-for-chatbot-training-data-could-run-out-of-human-written-text-as-early-as-2026): a mid-2024 news report on licensing deals with Reddit and news outlets, pressure to use private or AI-generated data, and the worry about "model collapse".
 
 ## Tests
