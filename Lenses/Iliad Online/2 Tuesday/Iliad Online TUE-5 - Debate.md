@@ -13,7 +13,7 @@ synced_from:
 content::
 *On your own, 60 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Debate and scalable oversight**.
+Post your questions about **Debate and scalable oversight** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::
