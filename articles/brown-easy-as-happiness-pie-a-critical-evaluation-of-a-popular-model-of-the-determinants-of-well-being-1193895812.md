@@ -2,7 +2,7 @@
 title: "Easy as (Happiness) Pie? A Critical Evaluation of a Popular Model of the Determinants of Well-Being"
 author:
   - "Nicholas J. L. Brown"
-source_url: "https://d-nb.info/1193895812/34"
+source_url: "https://link.springer.com/article/10.1007/s10902-019-00128-4"
 published: 2019-05-09
 created: 2026-10-19
 accessed: 2026-10-19

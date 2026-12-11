@@ -1,7 +1,7 @@
 ---
 id: 'd4626c5b-d409-434d-a70a-58d818c8148d'
 title: "AI timelines"
-reading_minutes: 17
+reading_minutes: 22
 tutor_minutes: 0
 tags:
   - wip
@@ -25,10 +25,6 @@ to:: "followed by [an international agreement](https://ai-2040.com/)."
 
 #### Article
 from:: "#### Paul Christiano Sees Takeover Risk Within a Year"
-to:: "(now called CAISSI)"
-
-#### Article
-from:: "This, as Janus notices, is a strange use of the word"
 to:: "Whoops. Face plant. Also death."
 
 #### Article

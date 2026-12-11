@@ -13,7 +13,8 @@ Most work on AI risk aims to avoid extinction or loss of control. A smaller grou
 - Given a description of a bad future, say whether it would count as an s-risk, an existential catastrophe, both or neither, and why.
 - Given one of the **ways an s-risk could come about**, say in a sentence or two how it could lead to suffering on a vast scale, and whether it needs anyone to want suffering.
 - Given one of the **considerations about prioritizing s-risks**, say in a sentence or two what it claims and whether it counts for or against giving s-risks priority.
-- When asked, name the kind of ethical view that often lies behind a focus on s-risks. Also name one of the **groups that focus on s-risks**, and say in a sentence what kind of work it does.
+- When asked, say which kind of ethical view most often lies behind giving s-risks priority, and why people with other views can give them high priority too.
+- When asked, name one of the **groups that focus on s-risks**, and say in a sentence what kind of work it does.
 - Given one of the **common confusions**, or a remark that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Ways an s-risk could come about:**
@@ -62,22 +63,22 @@ How well could you explain what s-risks are and why some people make reducing th
 - [[AI moral status]]
 
 ## Lenses
-Extinction isn't the only outcome of AI that people fear. Some people aim first at avoiding futures with suffering on a vast scale. Start with this short profile from 80,000 Hours, which defines s-risks, sorts them into three types and names the groups that focus on them. Look for what would have to happen for each type, and the reasons it gives for and against thinking s-risks are likely.
+Extinction isn't the only outcome of AI that people fear. Some people aim first at avoiding futures with suffering on a vast scale. Start with this short profile from 80,000 Hours, which defines s-risks, sorts them into three types and names the groups that focus on them. It says what would have to happen for each type, and gives reasons for and against thinking s-risks are likely.
 
-- [S-risks (80,000 Hours)](https://80000hours.org/problem-profiles/s-risks/)
+- [[../Lenses/hilton-s-risks|S-risks (80,000 Hours)]]
 
-The next lens is a 2017 talk by Max Daniel of the Foundational Research Institute (now the Center on Long-Term Risk). He places s-risks on Bostrom's grid of scope and severity. Watch 1:10–10:00 on how s-risks relate to existential risks, then 20:15–25:30 on three ways an s-risk could come about. Notice which of the three need anyone to want suffering, and compare his view of how likely s-risks are with the profile's.
+Next, a short animated video places s-risks on Bostrom's grid of scope and severity and gives example scenarios. Some of its scenarios need someone to want suffering and some don't. Its galaxy example argues that caring about s-risks doesn't require a suffering-focused ethical view, and its lottery comparison near the end is about how work on s-risks relates to work on extinction.
 
-- [[../Lenses/EA Intro - Why S-Risks Are the Worst Existential Risks|S-risks: why they are the worst existential risks (Max Daniel)]]
+- [[../Lenses/rational-animations-s-risks-fates-worse-than-extinction|S-Risks: Fates Worse Than Extinction (Rational Animations)]]
 
-If you're unsure whether caring about s-risks requires a suffering-focused ethical view, or how work on s-risks relates to work on extinction, watch this short animated video. Look for the galaxy example and the lottery comparison near the end.
+The profile guesses that s-risks are much less likely than extinction. For the opposite view, watch a 2017 talk by Max Daniel of the Foundational Research Institute (now the Center on Long-Term Risk): 1:10–10:00 on how s-risks relate to existential risks, then 20:15–25:30 on three ways an s-risk could come about and how likely he thinks they are.
 
-- Optional: [S-Risks: Fates Worse Than Extinction (Rational Animations)](https://www.youtube.com/watch?v=fqnJcZiDMDo)
+- Optional: [[../Lenses/EA Intro - Why S-Risks Are the Worst Existential Risks|S-risks: why they are the worst existential risks (Max Daniel)]]
 
 People who agree AI is dangerous can still differ on whether to work first on extinction or on s-risks. The cards below go deeper into how AI could lead to s-risks and into the ethical case.
 
-- Going further: [Beginner's guide to reducing s-risks (Center on Long-Term Risk)](https://longtermrisk.org/beginners-guide-to-reducing-s-risks/): Anthony DiGiovanni's longer overview from the group that focuses most on s-risks from AI. Read "2.2. Premise 2: Focus on preventing intense suffering" for the ethical case, including moral uncertainty, and "3. Classes of s-risks and their potential causes" for the routes, including conflict between AIs and alignment near misses.
-- Going further: [Astronomical suffering from slightly misaligned artificial intelligence (Brian Tomasik)](https://reducing-suffering.org/near-miss/): why an AI whose values are almost right could cause more suffering than one with unrelated goals, with toy examples of a flipped sign and misconfigured minds. Read from the "Summary" to the end of "Examples of near misses".
+- Going further: [[../Lenses/digiovanni-beginners-guide-to-reducing-s-risks|Beginner's guide to reducing s-risks (Center on Long-Term Risk)]]: Anthony DiGiovanni's longer overview from the group that focuses most on s-risks from AI. Read "2.2. Premise 2: Focus on preventing intense suffering" for the ethical case, including moral uncertainty, and "3. Classes of s-risks and their potential causes" for the routes, including conflict between AIs and alignment near misses.
+- Going further: [[../Lenses/tomasik-astronomical-suffering-from-slightly-misaligned-artificial-intelligence|Astronomical suffering from slightly misaligned artificial intelligence (Brian Tomasik)]]: why an AI whose values are almost right could cause more suffering than one with unrelated goals, with toy examples of a flipped sign and misconfigured minds. Read from the "Summary" to the end of "Examples of near misses".
 
 ## Tests
 #### Question: Open
