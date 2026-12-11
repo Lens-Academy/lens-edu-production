@@ -17,7 +17,7 @@ content::
 
 In November many found this lecture fast. Pause whenever you need to.
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Solomonoff induction and AIXI**.
+Post your questions about **Solomonoff induction and AIXI** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::
