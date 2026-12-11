@@ -44,7 +44,7 @@ How comfortable are you with claims like "trained on 10²⁶ FLOP" or "has 500,0
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Training vs. inference]]
+- [[Training vs. inference]]
 
 ## Lenses
 Start with Lennart Heim's article on compute, the chips that supply it, and how it drives AI progress together with data and algorithms. Read sections 1 and 2.1, and skip the trend figures.

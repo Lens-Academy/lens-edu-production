@@ -1,6 +1,6 @@
 ---
 id: c4ff5102-e01b-4365-a59f-e8f746f6adf2
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -50,15 +50,15 @@ How well do you know the common arguments that current AI is overhyped?
 - [[AI as normal technology]]
 
 ## Lenses
-The Level 1 reading on the three AI pills was blunt about people who dismiss AI. This node looks more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". Notice which question each camp is answering.
+The Level 1 reading on the three AI pills was blunt about people who dismiss AI. This node looks more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". The essay shows that the two camps are answering different questions.
 
 - [[../Lenses/newton-the-phony-comforts-of-ai-skepticism|The phony comforts of AI skepticism (Platformer)]]
 
-Within days came a reply from Gary Marcus, a cognitive scientist and leading critic of language models. Notice which parts of Newton's description he rejects, what he still claims about language models, and what he says about whether AI could be dangerous.
+Within days came a reply from Gary Marcus, a cognitive scientist and leading critic of language models. He says which parts of Newton's description he rejects, restates what he claims about language models, and says whether he thinks AI could be dangerous.
 
 - [[../Lenses/marcus-hard-forked-casey-newtons-distorted-portrait-of-gary-marcus-and-ai-skepticism|Hard-forked! Casey Newton's distorted portrait of Gary Marcus and AI skepticism (Gary Marcus)]]
 
-If you haven't met the argument that "just predicting the next token" puts no limit on what a model can do, watch this short video. Look for the difference that Robert Miles draws between the task and the system doing it.
+If you haven't met the argument that "just predicting the next token" puts no limit on what a model can do, watch this short video. Robert Miles separates the task a model is trained on from the system that learns to do it.
 
 - Optional: [[../Lenses/robert-miles-ai-safety-just-predicting-tokens|Just Predicting Tokens (Robert Miles)]]
 

@@ -1,6 +1,6 @@
 ---
 id: b8b961b8-5bb4-4d5d-a928-e95cf664cbbc
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -55,15 +55,15 @@ If someone told you that AI's benefits outweigh its risks, how well could you wo
 - [[AI in science]]
 
 ## Lenses
-Claims that AI's benefits outweigh its risks, or the reverse, rest on several separate questions, some of fact and some of value. Start with Joe Carlsmith's look at when slowing AI down is worth what it costs. Read section 5, "Idealized capability restraint". Notice what, in his view, matters more than how high the risk is, and how his answer shifts with the weight given to future generations.
+Claims that AI's benefits outweigh its risks, or the reverse, rest on several separate questions, some of fact and some of value. Start with Joe Carlsmith's look at when slowing AI down is worth what it costs. Read section 5, "Idealized capability restraint". He explains what, in his view, matters more than how high the risk is, and how his answer shifts with the weight given to future generations.
 
 - [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]
 
-Carlsmith summarises Nick Bostrom's 2026 case, argued from the standpoint of people alive today. Bostrom's older "astronomical waste" argument counts all future generations. If it's new to you, read sections III and IV, and look for why the same paper gives different advice to someone who counts only people alive now.
+Carlsmith summarises Nick Bostrom's 2026 case, argued from the standpoint of people alive today. Bostrom's older "astronomical waste" argument counts all future generations. If it's new to you, read sections III and IV, which explain why the same paper gives different advice to someone who counts only people alive now.
 
 - Optional: [[../Lenses/bostrom-astronomical-waste-the-opportunity-cost-of-delayed-technological-development|Astronomical Waste (Nick Bostrom)]]
 
-The most common argument for speed is that delay costs lives. Eliezer Yudkowsky and Nate Soares, who argue that the race to superintelligence should stop, answer it here. Notice which of their replies rest on facts, such as what narrower AI could do, and which on values, such as who has agreed to the risk.
+The most common argument for speed is that delay costs lives. Eliezer Yudkowsky and Nate Soares, who argue that the race to superintelligence should stop, answer it here. Some of their replies rest on facts, such as what narrower AI could do, and some on values, such as who has agreed to the risk.
 
 - [[../Lenses/IABIED - QA - What About the Benefits of AI|What About the Benefits of AI? (Yudkowsky and Soares)]]
 

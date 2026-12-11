@@ -59,11 +59,11 @@ How well do you know the arguments about whether advanced AI could make values o
 - [[Positive AI futures]]
 
 ## Lenses
-Could advanced AI fix a set of values, or who holds power, so firmly that the future can no longer be corrected? Some researchers count this as an existential risk even if nobody dies. The main argument comes from a report by Lukas Finnveden, Jess Riedel and Carl Shulman. Read the Summary (sections 0.0 to 0.4), section 2.1, and section 3, "Past sources of instability". Notice the conditions that the authors attach to their claim, and whether they call lock-in likely or only feasible. In section 3, look at each way that past regimes have ended, and why it might no longer apply.
+Could advanced AI fix a set of values, or who holds power, so firmly that the future can no longer be corrected? Some researchers count this as an existential risk even if nobody dies. The main argument comes from a report by Lukas Finnveden, Jess Riedel and Carl Shulman. Read the Summary (sections 0.0 to 0.4), section 2.1, and section 3, "Past sources of instability". The authors attach conditions to their claim, and argue that AGI would make lock-in technologically feasible, not that it is likely. Section 3 goes through the ways that past regimes have ended, and why each might no longer apply.
 
 - [[../Lenses/forethought-agi-and-lock-in|AGI and Lock-in (Forethought)]]
 
-If the idea of a future locked in without anyone dying is new to you, watch this video up to "How Can We Make These Technologies Safer?" (10:09). Notice the two things that the video says a regime would need in order to last.
+If the idea of a future locked in without anyone dying is new to you, watch this video up to "How Can We Make These Technologies Safer?" (10:09). The video names two things that a regime would need in order to last.
 
 - Optional: [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever? (Rational Animations)]]
 

@@ -1,6 +1,6 @@
 ---
 id: 73ed07c1-f1b1-4b05-a893-029392ff16bc
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -55,11 +55,11 @@ How well could you explain the worry that humans could lose control to AI gradua
 - [[AI scenarios]]
 
 ## Lenses
-Most stories of AI catastrophe have a moment when control is lost: a misaligned AI seizes it, or a small group grabs it. Could control slip away with no such moment? Start with the 2025 paper that named this worry, and read the Executive Summary, Section 1 and Section 5 ("Mutual Reinforcement"). Notice what the authors call "implicit" alignment, and look in Section 5 for why the economy, states and culture might not keep each other in check. Sections 3.1 and 4.1 show what culture and states now get from people.
+Most stories of AI catastrophe have a moment when control is lost: a misaligned AI seizes it, or a small group grabs it. Could control slip away with no such moment? Start with the 2025 paper that named this worry, and read the Executive Summary, Section 1 and Section 5 ("Mutual Reinforcement"). The authors explain what they call "implicit" alignment, and Section 5 argues that the economy, states and culture might not keep each other in check, and why. Sections 3.1 and 4.1 show what culture and states now get from people.
 
 - [[../Lenses/1-gradual-disempowerment-systemic-existential-risks-from-incremental-ai-development|Gradual Disempowerment (Kulveit et al.)]]
 
-The worry has an earlier form. If you haven't read Paul Christiano's "What failure looks like", or don't remember it, read Part I, "You get what you measure". Notice why he expects no moment when people agree that things have gone wrong.
+The worry has an earlier form. If you haven't read Paul Christiano's "What failure looks like", or don't remember it, read Part I, "You get what you measure". He explains why he expects no moment when people agree that things have gone wrong.
 
 - Optional: [[../Lenses/greaterwrong-what-failure-looks-like|What failure looks like (Paul Christiano)]]
 

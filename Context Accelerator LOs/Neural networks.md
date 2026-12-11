@@ -1,6 +1,6 @@
 ---
 id: a870343f-bd51-455a-8ecb-9988a941b3f0
-priority: medium
+priority: low
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -54,15 +54,15 @@ How well could you explain to a friend what a neural network is, and why it beca
 - [[Compute]]
 
 ## Lenses
-Nearly every frontier AI system is a neural network, but the name can mislead. Start with Grant Sanderson's illustrated lesson, which builds a small network that reads handwritten digits. Notice how little a single "neuron" does, and where the network's behaviour is actually stored. Read up to "More Compact Notation", and check the footnote on how far the comparison with the brain goes.
+Nearly every frontier AI system is a neural network, but the name can mislead. Start with Grant Sanderson's illustrated lesson, which builds a small network that reads handwritten digits. It shows how little a single "neuron" does, and that the network's behaviour is stored in its weights and biases. Read up to "More Compact Notation", and check the footnote on how far the comparison with the brain goes.
 
 - [[../Lenses/sanderson-but-what-is-a-neural-network|But what is a Neural Network? (3Blue1Brown)]]
 
-The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three people, each named in a section heading, came together in AlexNet's result. Look for what each one supplied, and why it had been missing before.
+The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three people, each named in a section heading, came together in AlexNet's result. It explains what each one supplied, and why it had been missing before.
 
 - [[../Lenses/lee-why-the-deep-learning-boom-caught-almost-everyone-by-surprise|Why the deep learning boom caught almost everyone by surprise (Understanding AI)]]
 
-The language models behind today's chatbots are neural networks too. If you're unsure how they relate to the digit network, watch the opening of this video on the transformer, the architecture that language models use. Stop at 12:27 ("With all of that as foundation"). Notice what stays the same as in the first lens.
+The language models behind today's chatbots are neural networks too. If you're unsure how they relate to the digit network, watch the opening of this video on the transformer, the architecture that language models use. Stop at 12:35 ("With all of that as foundation"). Much stays the same as in the first lens: layers of simple units whose behaviour comes from learned weights.
 
 - Optional: [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs (3Blue1Brown)]]
 

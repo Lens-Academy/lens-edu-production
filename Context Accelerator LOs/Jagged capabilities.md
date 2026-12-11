@@ -17,6 +17,7 @@ A single impressive result and a single silly mistake are both easy to over-read
 **Explanations for unevenness:**
 - how much of the task appears in the training data
 - whether answers can be checked automatically and used as a training signal (verifiability)
+- whether the context a task needs can be given to the model as input
 - what is hard for humans differs from what is hard for AI (Moravec's paradox)
 - how models take in their input, as tokens rather than letters or a visual scene
 - small error rates adding up over long tasks
@@ -32,7 +33,7 @@ A single impressive result and a single silly mistake are both easy to over-read
 - judgment tasks without quick, clear feedback
 - choosing which research questions to pursue, as opposed to doing the engineering
 - learning from experience on the job over weeks or months
-- common-sense reasoning about everyday physical situations
+- physical tasks in unfamiliar, messy settings, such as household chores
 - staying reliable through long tasks without a person checking the work
 
 **Mistaken inferences:**
@@ -61,22 +62,22 @@ When an AI aces something hard but fumbles something that looks easy, how well c
 - [[AI time horizons]]
 
 ## Lenses
-The same AI system can solve olympiad maths and then fumble something a child could do. This node asks why, and what a single success or failure tells you. Start with this talk by Helen Toner, and read its sections "What is 'jaggedness'?" and "Why might AI keep being jagged?". Look for why some tasks give a clear training signal and others don't, and what else she thinks separates the strong areas from the weak ones.
+The same AI system can solve olympiad maths and then fumble something a child could do. This node asks why, and what a single success or failure tells you. Start with this talk by Helen Toner, and read its sections "What is 'jaggedness'?" and "Why might AI keep being jagged?". She explains why some tasks give a clear training signal and others don't, and why it matters whether the context a task needs can be put in front of the model.
 
-- [Taking Jaggedness Seriously (Helen Toner, Rising Tide)](https://helentoner.substack.com/p/taking-jaggedness-seriously)
+- [[../Lenses/toner-taking-jaggedness-seriously|Taking Jaggedness Seriously (Helen Toner, Rising Tide)]]
 
-Making things up is the failure that people cite most often. In this short piece by OpenAI researchers, notice how the comparison with a multiple-choice exam explains why models guess, and which kinds of fact the authors say can't be learned from patterns at all.
+Making things up is the failure that people cite most often. In this short piece, OpenAI researchers compare a model to a student guessing on a multiple-choice exam, and say which facts can't be learned from patterns at all: arbitrary, rarely seen ones, such as someone's birthday.
 
-- [Why language models hallucinate (OpenAI)](https://openai.com/index/why-language-models-hallucinate/)
+- [[../Lenses/openai-why-language-models-hallucinate|Why language models hallucinate (OpenAI)]]
 
-Some failures come from what a model is given to work with rather than from how capable it is. If you've wondered why a model that writes working code can miscount the letters in a word, read this post from "Example 4: LLMs" up to "Wrapping Up". Notice what the model sees compared with what you see.
+Some failures come from what a model is given to work with rather than from how capable it is. If you've wondered why a model that writes working code can miscount the letters in a word, read this post from "Example 4: LLMs" up to "Wrapping Up". It shows what the model sees, chunks of text rather than letters, compared with what you see.
 
-- Optional: [Seeing Through the Eyes of the Algorithm (LessWrong)](https://www.lesswrong.com/posts/onDd6mJyadDzM9CZC/seeing-through-the-eyes-of-the-algorithm)
+- Optional: [[../Lenses/silentbob-seeing-through-the-eyes-of-the-algorithm|Seeing Through the Eyes of the Algorithm (LessWrong)]]
 
 The cards below take up explanations that these readings only touch on: evolution and Moravec's paradox, and errors piling up over long tasks. The last card gives a different account of hallucinations.
 
-- Going further: [Moravec's Paradox (Ege Erdil, Epoch AI)](https://epoch.ai/gradient-updates/moravec-s-paradox): why skills that are old in evolutionary terms, like perception and movement, may be the hardest to automate, and which jobs this picture predicts will be automated first. The middle sections, on the brain's compute, are more technical; read the introduction and "Which tasks will be automated next according to this picture?".
-- Going further: [Is there a half-life for the success rates of AI agents? (Toby Ord)](https://www.tobyord.com/writing/half-life): if an agent has the same small chance of failing at every step, its chance of finishing falls off exponentially as tasks get longer. Read the opening summary, and the update at the end, which reports evidence that this simple model doesn't fully hold.
+- Going further: [[../Lenses/erdil-moravecs-paradox-and-its-implications|Moravec's Paradox (Ege Erdil, Epoch AI)]]: why skills that are old in evolutionary terms, like perception and movement, may be the hardest to automate, and which tasks this picture predicts will be automated earlier. Read the introduction, then "What explains performance differences between AIs and the human brain?" from "Moravec's paradox becomes relevant" to the end of that section.
+- Going further: [[../Lenses/ord-is-there-a-half-life-for-the-success-rates-of-ai-agents|Is there a half-life for the success rates of AI agents? (Toby Ord)]]: if an agent has the same small chance of failing at every step, its chance of finishing falls off exponentially as tasks get longer. Read the opening summary, and the update at the end, which reports evidence that this simple model doesn't fully hold.
 - Going further: [[../Lenses/IABIED - QA - Hallucinations Show Weakness|Don't hallucinations show that modern AIs are weak? (If Anyone Builds It, Everyone Dies)]]: Eliezer Yudkowsky and Nate Soares on hallucination as a model imitating a confident expert, and why fixing hallucinations wouldn't close the gap between what AIs are trained to do and what users want.
 
 ## Tests
@@ -85,7 +86,7 @@ id:: 6d9edba1-dd82-40f1-b291-46b1c69be977
 level:: basic
 content:: AI capabilities are often described as "jagged". What does that mean, and what is one reason it happens?
 example-answer:: It means the same AI system can be superhuman at some tasks, such as competition maths or coding, while failing at others that look much easier to people, so its ability can't be summed up as one level. One reason is that AI improves fastest where answers can be checked automatically and used to train it, which is true of maths and code but not of many everyday judgment tasks.
-assessment-instructions:: Target mental model: Calling AI capabilities jagged means one system's abilities are very uneven: it can match or beat experts at some tasks while failing at others that look much easier to humans, so how hard a task is for people is a poor guide to how hard it is for AI. This happens because AI ability depends on other things, any one of which is a correct reason: how much of the task appears in the training data; whether answers can be checked automatically and used as a training signal; skills that feel effortless to humans, such as perception and movement, having been refined by evolution and being harder to automate than they look (Moravec's paradox); the model taking in its input as tokens rather than letters or a visual scene; or small errors adding up over long tasks.
+assessment-instructions:: Target mental model: Calling AI capabilities jagged means one system's abilities are very uneven: it can match or beat experts at some tasks while failing at others that look much easier to humans, so how hard a task is for people is a poor guide to how hard it is for AI. This happens because AI ability depends on other things, any one of which is a correct reason: how much of the task appears in the training data; whether answers can be checked automatically and used as a training signal; whether the context the task needs can be given to the model as input; skills that feel effortless to humans, such as perception and movement, having been refined by evolution and being harder to automate than they look (Moravec's paradox); the model taking in its input as tokens rather than letters or a visual scene; or small errors adding up over long tasks.
 
 #### Question: Open
 id:: 7d23f188-816d-42a1-b467-b27b4198adda
@@ -145,7 +146,7 @@ id:: a2d39624-9ee1-4780-8b47-cfb02ee6928c
 content:: As of December 2026, at which of these did frontier AI systems do clearly worse than skilled humans?
 options::
 - [x] Judgment tasks without quick, clear feedback
-- New visual puzzles built to be hard for AI
+- Abstract visual puzzles like those in ARC-AGI-3
 - Proofs of competition-level maths problems
 - Well-specified coding tasks of about an hour
 shuffle:: true
@@ -157,7 +158,7 @@ assessment-instructions:: Score out of 100.
 - 50: A first reason, and 50: a second, different reason, from any of these:
     - Over weeks the job takes many steps, small errors add up, and with nobody checking they aren't caught.
     - Maths answers can be checked automatically and used to train the model, which is a large part of why it is strong there; purchasing decisions give no quick, clear feedback on whether they were right.
-    - This office's suppliers, systems and preferences appear little or not at all in its training data.
+    - This office's suppliers, systems, preferences and unwritten rules appear little or not at all in its training data, and are hard to put fully into its input.
     - It doesn't learn from experience on the job over the weeks, as a new employee would.
     - The job needs judgment calls (which supplier, whether to query an odd invoice), a weak spot for AI.
     Doesn't count if it says AI can't do everyday tasks at all.

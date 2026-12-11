@@ -1,6 +1,6 @@
 ---
 id: b2201de3-5b30-497c-a729-98142d302e26
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -49,23 +49,23 @@ How well do you know the end-to-end plans people have proposed for getting safel
 - [[Theory of change]]
 
 ## Lenses
-A safety evaluation or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis's piece up to "Nuclear risk as a case study", and notice what they count as a finished end state and how they would judge a single intervention.
+A safety evaluation or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis's piece up to "Nuclear risk as a case study", which sets out what they count as a finished end state and how they would judge a single intervention.
 
 - [[../Lenses/convergenceanalysis-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory (Convergence Analysis)]]
 
-Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categories of interventions", and look for what problems remain once the first human-level AI is safe.
+Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categories of interventions", where he sets out the problems that remain once the first human-level AI is safe.
 
 - [[../Lenses/holdenkarnofsky-a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai|A Playbook for AI Risk Reduction (Holden Karnofsky)]]
 
-Ryan Greenblatt picks a different plan depending on how much political will there is. For each plan, note who has to act and how much time it buys.
+Ryan Greenblatt picks a different plan depending on how much political will there is. For each plan, he says who has to act and how much time it buys.
 
 - [[../Lenses/greenblatt-plans-a-b-c-and-d-for-misalignment-risk|Plans A, B, C, and D for misalignment risk (Redwood Research)]]
 
-Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudkowsky's answer, read only points 5 to 7 in "Section A", and notice why he says he doesn't actually advocate his own example.
+Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudkowsky's answer, read only points 5 to 7 in "Section A", where he also explains why he doesn't actually advocate his own example.
 
 - Optional: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]
 
-Other plans rest on governments. If a global halt, a US national project or deterrence by sabotage is new to you, read MIRI's "Executive Summary" from "Off Switch and Halt" to the table in "Outlook". MIRI favours the halt; notice what has to go right in each scenario.
+Other plans rest on governments. If a global halt, a US national project or deterrence by sabotage is new to you, read MIRI's "Executive Summary" from "Off Switch and Halt" to the table in "Outlook". MIRI favours the halt, and the summary says what has to go right in each scenario.
 
 - Optional: [[../Lenses/barnett-ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions|AI Governance to Avoid Extinction (MIRI)]]
 
