@@ -17,7 +17,7 @@ source_url: "https://iliad-intensive.org/alignment/ai-alignment-intro/"
 content::
 *With your group, 30 minutes.*
 
-Meet your group in its voice channel. Each person: who you are, what you work on, why you signed up. Then pick one prompt below and discuss it.
+Meet your group in your breakout room on the Zoom call. Each person: who you are, what you work on, why you signed up. Then pick one prompt below and discuss it.
 
 Post your questions in **#online-questions** on Iliad's Discord, in the post **Alignment**.
 
