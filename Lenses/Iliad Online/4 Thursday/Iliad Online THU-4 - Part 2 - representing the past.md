@@ -18,7 +18,7 @@ source_url: "https://iliad-intensive.org/interpretability/computational-mechanic
 content::
 *With your group, 55 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Computational mechanics**.
+Post your questions about **Computational mechanics** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::
