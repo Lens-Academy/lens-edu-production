@@ -1,0 +1,57 @@
+---
+id: '44988c69-6976-4160-a227-5e6fa175f01c'
+title: "Debate exercises"
+duration_minutes: 35
+upstream_key: "iliad-online#TUE-6"
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
+synced_from:
+  source: "iliad-online"
+  url: "https://iliad-intensive.org/safety/debate/"
+authors:
+  - "Stephan Wäldchen (Iliad)"
+source_url: "https://iliad-intensive.org/safety/debate/"
+---
+
+#### Text
+content::
+*With your group, 35 minutes.*
+
+These two exercises have no written solutions. Check your answers with the debate fellows in office hours.
+
+Post your questions in **#online-questions** on Iliad's Discord, in the post **Debate and scalable oversight**.
+
+#### Text
+content::
+\## Exercise 11.1
+
+<callout title="Exercise" tone="amber">
+
+**Exercise 11.1.** Let
+
+$$
+x \in L \iff \exists a_{1} \forall b_{1} \exists a_{2} \forall b_{2} \;:\; J(x,a_{1},b_{1},a_{2},b_{2})=1.
+$$
+
+Explain in plain English what this statement means. In particular, describe what it means for Alice to have a winning strategy in this debate, and how Bob's role is reflected by the universal quantifiers.
+
+</callout>
+
+*No written solution. Check your answer with the fellows in office hours.*
+
+#### Text
+content::
+\## Exercise 11.2
+
+<callout title="Exercise" tone="amber">
+
+**Exercise 11.2.** Consider the quantified Boolean formula
+
+$$
+\exists w \forall x \exists y \forall z \; \bigl((w \lor z)\land (x \lor \neg y)\land (\neg x \lor y)\bigr).
+$$
+
+Interpret this formula as a debate game: Alice chooses the existentially quantified variables, Bob chooses the universally quantified variables. Determine whether Alice has a winning strategy. If she does, describe it explicitly.
+
+</callout>
+
+*No written solution. Check your answer with the fellows in office hours.*
