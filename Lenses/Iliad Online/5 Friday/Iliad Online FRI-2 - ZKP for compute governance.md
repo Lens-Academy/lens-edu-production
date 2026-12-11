@@ -16,7 +16,7 @@ authors:
 content::
 *Watch, 80 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **ZKP and verification**.
+Post your questions about **ZKP and verification** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::

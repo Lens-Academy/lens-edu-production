@@ -20,7 +20,7 @@ content::
 
 The first of the week's two deep topics. Six steps on your own now, four with your group after.
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Singular learning theory**.
+Post your questions about **Singular learning theory** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::

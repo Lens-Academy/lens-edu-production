@@ -13,4 +13,4 @@ synced_from:
 content::
 *A live call, 15 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Alignment**.
+Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.

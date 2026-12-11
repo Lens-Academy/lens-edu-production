@@ -17,7 +17,7 @@ source_url: "https://iliad-intensive.org/agency/solomonoff-induction/"
 content::
 *On your own, 45 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Solomonoff induction and AIXI**.
+Post your questions about **Solomonoff induction and AIXI** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::

@@ -13,7 +13,7 @@ synced_from:
 content::
 *On your own, 35 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Steganography**.
+Post your questions about **Steganography** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::

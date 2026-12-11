@@ -13,7 +13,7 @@ synced_from:
 content::
 *With your group, 35 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Training dynamics**.
+Post your questions about **Training dynamics** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::

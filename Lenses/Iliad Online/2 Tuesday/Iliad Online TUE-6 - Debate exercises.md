@@ -18,7 +18,7 @@ content::
 
 These two exercises have no written solutions. Check your answers with the debate fellows in office hours.
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Debate and scalable oversight**.
+Post your questions about **Debate and scalable oversight** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::
