@@ -18,7 +18,7 @@ source_url: "https://iliad-intensive.org/alignment/alignment-in-practice/"
 content::
 *Watch, 50 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Alignment**.
+Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::
