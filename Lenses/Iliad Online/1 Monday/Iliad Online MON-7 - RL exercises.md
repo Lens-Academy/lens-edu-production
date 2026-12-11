@@ -18,7 +18,7 @@ source_url: "https://iliad-intensive.org/agency/reinforcement-learning/"
 content::
 *With your group, 35 minutes.*
 
-Work with your group in your voice channel. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.
+Work with your group in your breakout room on the Zoom call. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.
 
 Post your questions in **#online-questions** on Iliad's Discord, in the post **Reinforcement learning**.
 
