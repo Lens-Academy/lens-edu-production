@@ -15,7 +15,7 @@ authors:
 content::
 *Watch, 60 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Reinforcement learning**.
+Post your questions about **Reinforcement learning** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::
