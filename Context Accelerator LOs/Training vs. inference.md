@@ -32,7 +32,6 @@ Debates about AI progress and policy usually count the compute that it took to t
 **Common confusions:**
 - "Once a model is trained, most of its compute cost is behind it."
 - "Running a model takes about as much computing power as training it."
-- "Most of an AI company's compute goes into the final training runs of the models it releases."
 
 %% Not covered here: what running many copies would let an AI do (Advantages of digital minds); how letting a model think longer improves what it can do ([[Scaling laws]]); why the shift to inference weakens rules based on training compute (Compute governance). %%
 
@@ -54,11 +53,11 @@ How well could you explain the difference between training an AI model and runni
 - [[Growth in training compute]]
 
 ## Lenses
-Most compute figures count the compute that trained a model. But training happens once, while the finished model runs every time it's used. Start with Jacob Steinhardt's estimate of what a lab could do if it used its training compute to run the model instead. Read only "3. Throughput and Parallel Copies", and notice why the training budget gives a lower bound on how many copies could run. Its figures date from 2023.
+Most compute figures count the compute that trained a model. But training happens once, while the finished model runs every time it's used. Start with Jacob Steinhardt's estimate of what a lab could do if it used its training compute to run the model instead. Read only "3. Throughput and Parallel Copies", which works out how many copies a model's training budget could run, and why that number is a lower bound. Its figures date from 2023.
 
 - [[../Lenses/steinhardt-what-will-gpt-2030-look-like|What will GPT-2030 look like? (Bounded Regret)]]
 
-Toby Ord wrote the next piece in early 2025, just after the first reasoning models came out. Read from the start of the piece to the end of "Reducing the number of simultaneously served copies of each new model". Then read "Scaling inference-during-training" up to the paragraph beginning "But there is a modification", and then the appendix. Look for why more compute per answer means fewer copies, how a lab uses inference within training, and what decides whether running a model costs more than training it.
+Toby Ord wrote the next piece in early 2025, just after the first reasoning models came out. Read from the start of the piece to the end of "Reducing the number of simultaneously served copies of each new model". Then read "Scaling inference-during-training" up to the paragraph beginning "But there is a modification", and then the appendix. Together these parts cover why more compute per answer means fewer copies, how a lab uses inference within training, and what decides whether running a model costs more than training it.
 
 - [[../Lenses/forethought-inference-scaling-reshapes-ai-governance|Inference Scaling Reshapes AI Governance (Toby Ord, Forethought)]]
 

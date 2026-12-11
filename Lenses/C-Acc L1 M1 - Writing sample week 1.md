@@ -1,7 +1,7 @@
 ---
 id: '8ba83b4f-e928-4648-8c42-649a592b9ac6'
 title: "Week 1: Writing sample assignment (optional)"
-duration_minutes: 40
+duration_minutes: 180
 tags:
   - wip
 ---

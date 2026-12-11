@@ -1,8 +1,21 @@
 ---
 id: '1984a053-77c5-45ef-a311-7b450b09f462'
 title: "Perspectives and disagreements"
-reading_minutes: 27
+reading_minutes: 26
 tutor_minutes: 0
+glossary_terms:
+  - "[[../glossary/AI safety]]"
+  - "[[../glossary/AI alignment]]"
+  - "[[../glossary/Anthropic]]"
+  - "[[../glossary/OpenAI]]"
+  - "[[../glossary/Google DeepMind]]"
+  - "[[../glossary/Yoshua Bengio]]"
+  - "[[../glossary/Stuart Russell]]"
+  - "[[../glossary/Demis Hassabis]]"
+  - "[[../glossary/Dario Amodei]]"
+  - "[[../glossary/Sam Altman]]"
+  - "[[../glossary/Geoffrey Hinton]]"
+  - "[[../glossary/Pre-paradigmatic]]"
 tags:
   - wip
 ---
@@ -39,7 +52,7 @@ Nevertheless, there is an incredible diversity of answers to the question of wha
 
 This is a natural state of affairs for any field as new as AI safety is today. Every science has gone through a pre-paradigmatic phase. A phase in which experts don't have a consensus even on what exactly the central concept of that science means. For example, today there are several quite different definitions of what AI alignment is or what counts as human values.
 
-![Tweet by Zachary Lipton (@zacharylipton), 22 March 2024: Alignment is now defined so broadly that all of AI, all of ML, and the entire history of technology is, and always has been, "alignment research".](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/conac-lipton-alignment-tweet.webp)
+![Tweet by Zachary Lipton (@zacharylipton), 22 March 2024: Alignment is now defined so broadly that all of AI, all of ML, and the entire history of technology is, and always has been, "alignment research".](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-lipton-alignment-tweet.webp)
 
 To navigate this diversity of approaches and opinions, let alone try to push the boundaries of human knowledge forward, it is important to focus on understanding different ideas before deciding on the right and the wrong ones. Doing otherwise reduces the potential impact of one’s research and risks attributing beliefs to people that they don't actually hold, making an already complicated discussion about AI's potential even more confusing.
 
@@ -61,94 +74,7 @@ As a result, individual researchers have to do much of the work that, in more ma
 
 Navigating disagreements and understanding background claims is therefore part of the research itself.
 
-{++{"author":"Ahmed","timestamp":1796156009429}@@<callout title="Methodological challenges in AI safety research" collapse="closed">
-
-#### Text
-content::
-More established sciences have developed mechanisms for accumulating knowledge and filtering out unproductive ideas: shared sets of assumptions referred to as a paradigm,  experimental protocols, statistical standards, replication, peer review, systematic reviews, and textbooks to consolidate findings into a common body of knowledge.
-
-These mechanisms are far from perfect. They introduce problems of their own, from publication bias to institutional inertia. But they exist, and they help researchers build on each other's work without having to evaluate every claim from first principles.
-
-In AI safety, we are still developing many of these practices. And the problem is not limited to foundational disagreements that are difficult to test empirically. In areas where we have experiments and quantitative results, researchers have identified serious methodological weaknesses.
-
-Consider a few examples:
-
-- **Evals.** A [review of 445 LLM benchmarks](https://arxiv.org/html/2511.04703) found that only 16% used uncertainty estimates or statistical tests to compare results. It also raised questions about whether benchmarks actually measure the properties they claim to measure.
-- **Scaling laws.** A [survey of 51 studies](https://mlanthology.org/iclr/2025/li2025iclr-mis/) found that choices in fitting procedures can substantially affect the resulting equations and conclusions, while most studies did not report enough methodological details to make their results reproducible.
-- **Mechanistic interpretability.** Researchers are still working out how to validate the explanations produced by interpretability methods. For example, different circuits can explain the same behaviour, raising questions about what exactly we have established when we identify a particular mechanism. ([Unboxing the Black Box](https://link.springer.com/article/10.1007/s10994-026-07129-4))
-
-Again, this is not about disagreements about which research agenda is most promising. These are problems with how we produce, validate, and interpret scientific evidence in AI Safety research.
-
-</callout>
-<callout title="Building the scientific foundations of AI safety" collapse="closed">
-
-#### Text
-content::
-There is, of course, substantial work being done to improve the situation and it takes several forms.
-
-Some researchers are working on **improving the methods themselves**. For example, Apollo Research's [We Need a Science of Evals](https://www.apolloresearch.ai/science/we-need-a-science-of-evals) argues for developing more rigorous foundations for AI evaluations. Projects like [MIB](https://proceedings.mlr.press/v267/mueller25a.html) attempt to establish common benchmarks for comparing mechanistic interpretability methods.
-
-Others are working on **organising and accumulating existing knowledge**. The [Shallow Review of Technical AI Safety](https://www.alignmentforum.org/posts/Wti4Wr7Cf5ma3FGWa/shallow-review-of-technical-ai-safety-2025-2) attempts to map existing research agendas, their results, and criticisms.
-
-And there are efforts to **build the institutions and practices that support scientific communication and criticism**. The [Alignment Forum](https://www.alignmentforum.org/about) has developed a culture of publishing detailed arguments, critiques, responses, and sometimes extended discussions between researchers who disagree. More recently, the [Alignment Journal](https://blog.alignmentjournal.org/launch-announce-approach/) was established to introduce a more systematic peer-review process for foundational alignment research.
-
-Meanwhile, AI safety research cannot simply stop and wait for a mature scientific infrastructure to emerge. You as a researcher still need to accumulate knowledge, choose promising directions, and make decisions about your research.
-
-*This* makes navigating disagreements and understanding background claims part of the research itself.
-
-</callout>
-<callout title="Navigating disagreements: further reading and real examples" collapse="closed">
-
-#### Text
-content::
-**Further reading**
-
-If you'd like to explore these problems further, here are three essays with three different perspectives:
-
-- [Disagreements about Alignment: Why, and How We Should Try to Solve Them](https://www.lesswrong.com/posts/ALDnrFBhsGdogkm4o/disagreements-about-alignment-why-and-how-we-should-try-to), by ojorgensen (2022). This one explores why we should not expect fundamental disagreements in AI alignment to resolve themselves through ordinary scientific progress. And what the research community could do about it.
-- [Legible vs. Illegible AI Safety Problems](https://www.lesswrong.com/posts/PMc65HgRFvBimEpmJ/legible-vs-illegible-ai-safety-problems), by Wei Dai (2025). This short post explores a consequence of the field's lack of shared understanding: some important safety problems may be difficult for researchers, funders, and decision-makers to recognise or appreciate. Dai argues that making such problems more understandable may be as important as solving them, and that focusing on more easily recognised problems could sometimes do more harm than good.
-- [Epistemic Modesty and How I Think About AI Risk](https://www.lesswrong.com/posts/wx2hQskeDuKvM2Yd8/epistemic-modesty-and-how-i-think-about-ai-risk), by Aryeh Englander (2022). This essay approaches the problem from an individual's perspective. How should you form your own views when experts who have studied a question far longer than you have still disagree? Englander discusses how to weigh your own assessment of arguments against other people's opinions, and how to reason about your uncertainty when you cannot confidently evaluate everything yourself.
-
-**What does navigating disagreements look like in practice?**
-
-If you'd like to see what researchers actually do to overcome all of these, here are two examples.
-
-Both involve **Eliezer Yudkowsky**, one of the early researchers who helped establish AI alignment as a field, co-founder of the Machine Intelligence Research Institute (MIRI), and a prominent advocate of the view that aligning superintelligent AI is extremely difficult.
-
-**1.** [Yudkowsky and Geoffrey Irving debate scalable oversight (2026)](https://www.lesswrong.com/posts/Cssj22TretAQQajZ4)
-
-Geoffrey Irving is the co-founder and Chief Scientist of Resolution, an AI alignment research organisation. Previously, he worked at OpenAI, Google DeepMind, and the UK's AI Security Institute. His research includes scalable oversight and AI debate.
-
-In this 90-minute debate, recorded at the ILIAD III conference in August 2026, Irving and Yudkowsky discuss the difficulty of AI alignment, scalable oversight, and the assumptions underlying Irving's research programme.
-
-A few moments worth examining:
-
-- [The opening survey of disagreements](https://youtu.be/mJxoSPpPoOs?t=20)**:** they take turns proposing claims and indicating how strongly they disagree. Notice how they separate claims that initially appear closely related but generate different levels of disagreement.
-- [The discussion around 57:36](https://youtu.be/mJxoSPpPoOs?t=3456)**:** Irving asks Yudkowsky to identify which component of a hypothetical scalable oversight scheme he expects to fail. This is an attempt to move from general scepticism to a more precise objection.
-- [The subsequent exchange around 60:23](https://youtu.be/mJxoSPpPoOs?t=3623)**:** They try to clarify how the proposed scheme is supposed to work, using simpler cases and challenging its underlying assumptions.
-
-Notice how much effort goes into identifying the actual points of disagreement, in mature science a similar thing happens but they differ in scale.
-
-**2.** [Ngo and Yudkowsky on Alignment Difficulty (2021)](https://www.lesswrong.com/posts/7im8at9PmhbT4JHsW/ngo-and-yudkowsky-on-alignment-difficulty)
-
-Richard Ngo is an AI researcher and philosopher with a deep math background who previously worked on AGI safety at DeepMind and AI governance at OpenAI. His work explores questions about intelligence, agency, alignment, and the societal implications of advanced AI.
-
-This is a lengthy written conversation between Ngo and Yudkowsky, moderated by Nate Soares, another prominent alignment researcher and executive director of MIRI. They explore why alignment might be difficult, whether less capable AI systems could help solve the alignment problem, and how dangerous goal-directed behaviour might arise.
-
-The transcript is particularly interesting because it includes not only the discussion itself, but also attempts to summarise the arguments and diagnose where communication has failed.
-
-Pay attention to:
-
-- **The opening exchange (11:14–11:16):** Ngo identifies a possible *crux*, a claim on which an important part of his disagreement with Yudkowsky depends.
-- **Yudkowsky's comment at 13:04:** He explicitly acknowledges that he is not sure he can summarise Ngo's position without misrepresenting it.
-- **Section 4.2, Nate Soares' summary:** Soares attempts to reconstruct what Yudkowsky was trying to communicate, identifies points he suspects Ngo has not fully understood, and invites both participants to correct his interpretation.
-
-Notice how much effort goes into understanding each other's positions, **before** the participants start evaluating their differences. And notice that these efforts do not always succeed.
-
-As you explore these discussions, focus on **what the participants do to make their disagreements easier to investigate**. How do they check their understanding? How do they identify the assumptions behind competing views? And what can you learn from them?
-
-</callout>++}{++{"author":"Ahmed","timestamp":1796155839336}@@
-++}{--{"author":"Ahmed","timestamp":1796155831059}@@<callout title="More on navigating disagreements" collapse="closed">
+<callout title="More on navigating disagreements" collapse="closed">
 
 #### Text
 content::
@@ -224,7 +150,7 @@ Notice how much effort goes into understanding each other's positions, **before*
 
 As you explore these discussions, focus on **what the participants do to make their disagreements easier to investigate**. How do they check their understanding? How do they identify the assumptions behind competing views? And what can you learn from them?
 
-</callout>--}
+</callout>
 
 #### Text
 content::
@@ -314,10 +240,7 @@ The core logic of the **dominance doctrine**, taken from the paper’s subheadin
 - A decisive strategic advantage can be used to neutralize opponents
 
 </callout>
-{++{"author":"Ahmed","timestamp":1796156406491}@@
-#### Text
-content::
-**A question to consider:** Suppose several organisations develop similarly capable AI systems within a few months of each other. Would any one of them still be able to gain a decisive strategic advantage over the others? What would this depend on?++}
+
 #### Text
 content:: \## Extinction doctrine
 
@@ -355,10 +278,7 @@ The core logic of the **extinction doctrine**, based on the paper’s subheading
 - Out-of-control superintelligence is incompatible with [normal] human life
 
 </callout>
-{++{"author":"Ahmed","timestamp":1796156469428}@@
-#### Text
-content::
-**A question to consider:** Does AI need to develop goals of its own for humanity to permanently lose control over its future? Could such a loss of control occur even if AI systems continue to follow their operators' instructions?++}
+
 #### Text
 content:: \## Replacement doctrine
 
@@ -378,11 +298,7 @@ The core expectations of the **replacement doctrine**, taken from the paper’s 
 - AI will preserve the basic structure of the economy, with concepts like labor and capital remaining relevant. Humans will keep participating in the economy, if only as consumers.
 - AI might cause some amount of economic and scientific benefit, unemployment and concentration of wealth, deceptive media, impersonation and manipulation, diffusion of responsibility.
 
-</callout>{++{"author":"Ahmed","timestamp":1796156488323}@@
-
-#### Text
-content::
-**A question to consider:** Could AI remain under human control while transforming society so radically that our current economic and political systems no longer function in the same way?++}
+</callout>
 
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
