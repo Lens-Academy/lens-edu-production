@@ -52,15 +52,15 @@ If someone asked for the theory of change behind a project, how well could you l
 - [[Finding cruxes]]
 
 ## Lenses
-A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. Notice how each time he asks "Concretely, how does one achieve that?" he adds a step, and what he calls the opposite way of planning.
+A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. Each time he asks "Concretely, how does one achieve that?" he adds a step, and he names the opposite way of planning.
 
 - [[../Lenses/swartz-theory-of-change-aaron-swartzs-raw-thought|Theory of Change and Backchaining (Aaron Swartz)]]
 
-The next lens, from Charity Entrepreneurship, is about building a chain and checking it. Its examples come from charities, not AI safety. Read up to "Theory of change for foundations". In "Common mistakes to watch out for", ask yourself which of them a project such as a research paper or an awareness campaign could make.
+The next lens, from Charity Entrepreneurship, is about building a chain and checking it. Its examples come from charities, not AI safety. Read up to "Theory of change for foundations". As you read "Common mistakes to watch out for", consider which of them a project such as a research paper or an awareness campaign could make.
 
 - [[../Lenses/alexander-nailing-the-basics-theories-of-change second half|How to build a theory of change (Charity Entrepreneurship)]]
 
-Working backward needs a clear goal, and the goal for AI is distant and unclear. In this short post, Davis Kingsley uses chess to argue for a different approach. Look for when he thinks backchaining stops working, and what he suggests doing first.
+Working backward needs a clear goal, and the goal for AI is distant and unclear. In this short post, Davis Kingsley uses chess to argue for a different approach. He says when he thinks backchaining stops working, and what he suggests doing first.
 
 - [[../Lenses/kingsley-backchaining-in-strategy|Backchaining in Strategy (LessWrong)]]
 

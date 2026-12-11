@@ -64,7 +64,7 @@ How well do you know AI 2027, and what stories like it are and aren't good for?
 
 ## Helpful first
 - [[Automated AI research]]
-- [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
+- [[AI race dynamics]]
 
 ## Lenses
 People have written detailed stories of how advanced AI could unfold. But detail can make stories feel more plausible while actually making them less probable. Start with Eliezer Yudkowsky's short essay making this point.

@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand that calling an AI "aligned" leaves two questions open: whose goals it should serve, and which aspect of those goals it should aim at. It could serve anyone from a single user, through the company that makes it and a government, to humanity as a whole. It could aim at anything from people's literal instructions to their deeper interests and values. Know the main research proposals for choosing what a powerful AI should aim at. And know about corrigibility, which some researchers propose aiming for instead of values.
+Understand that calling an AI "aligned" leaves two questions open: whose goals it should serve, and what exactly it should aim at for them. It could serve anyone from a single user, through the company that makes it or a government, to humanity as a whole, and it could aim at anything from their literal instructions to their deeper interests or moral values. Know the main proposals for what a very powerful AI should aim at, and how aiming for corrigibility, an AI that accepts correction from its overseers, differs from aiming at values.
 
 Many plans for AI treat making alignment work as the hard part, and assume the target is settled. If you know the options, you can take any such plan and ask who the AI would end up serving, and what that would mean for everyone else.
 
@@ -12,7 +12,7 @@ Many plans for AI treat making alignment work as the hard part, and assume the t
 - Given one of the **possible principals**, say in a sentence what it would mean for an AI to be aligned with them, and give one way their goals could conflict with another principal's.
 - Given one of the **kinds of target**, say in a sentence what an AI that aims at it would try to satisfy, and give a case where it and another kind on the list point the AI in different directions.
 - Given a description of an AI system or a plan for one, say which of the **possible principals** and which of the **kinds of target** it is aligned to, and what in the description points to them.
-- Given one of the **research proposals**, say in a sentence or two what it proposes the AI aim at, and name the main difficulty that people raise with it.
+- Given one of the **research proposals**, say in a sentence or two what it proposes the AI aim at, and name one main difficulty that people raise with it.
 - When asked, say in a sentence or two how aiming for a corrigible AI differs from aiming at good values, and give one reason why some researchers prefer it.
 
 **Possible principals:**
@@ -30,8 +30,8 @@ Many plans for AI treat making alignment work as the hard part, and assume the t
 - moral values
 
 **Research proposals:**
-- coherent extrapolated volition
-- indirect normativity
+- indirect normativity in general
+- coherent extrapolated volition (CEV), its best-known version
 - setting an AI's principles through public input (such as Collective Constitutional AI)
 
 %% Not covered here: the different senses of "alignment" ([[Definitions of AI alignment]]); how AI aligned to a few could concentrate power or fix values in place ([[Power concentration]], [[Value lock-in]]); how corrigibility works and why it's hard (Corrigibility). %%
@@ -40,7 +40,7 @@ Many plans for AI treat making alignment work as the hard part, and assume the t
 
 ## Self-check
 When someone says AI should be aligned "with human values", how well could you lay out the different things they might mean?
-- Easily: I could set out the main options and proposals, and argue which of them a given lab's plan should aim for. → mastered
+- Easily: I could set out the main options and proposals, and say which of them a given lab's plan aims at. → mastered
 - I know it's an open question and could name some options, but not the research proposals. → check
 - I've noticed the question, but haven't thought much about the possible answers. → prime
 - It hasn't occurred to me to ask. → learn
@@ -52,11 +52,11 @@ When someone says AI should be aligned "with human values", how well could you l
 - [[Power concentration]]
 
 ## Lenses
-Calling an AI "aligned with human values" leaves open whose goals it serves, and which aspect of those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". For each of its six targets, look for the case where it and the target before it point the AI in different directions.
+Calling an AI "aligned with human values" leaves open whose goals it serves, and which aspect of those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". Gabriel brings in each target after the first to fix a problem with the one before it, and says what each problem is.
 
 - [[../Lenses/gabriel-artificial-intelligence-values-and-alignment-minds-and-machines|Artificial Intelligence, Values, and Alignment (Minds and Machines)]]
 
-Next, Katja Grace summarises Nick Bostrom's chapter on aiming an AI at what we would want after more thought. Read "Summary", "Another view" and the first note. Notice what indirect normativity hands over to the AI.
+Next, Katja Grace summarises Nick Bostrom's chapter on aiming an AI at what we would want after more thought. Read "Summary", "Another view" and the first note. Indirect normativity, as Bostrom describes it, hands the work of turning our values into a usable form over to the AI.
 
 - [[../Lenses/katjagrace-superintelligence-23-coherent-extrapolated-volition|Superintelligence 23: Coherent extrapolated volition (LessWrong)]]
 
@@ -64,13 +64,13 @@ Read the next one if you haven't seen a lab take its AI's principles from the pu
 
 - Optional: [[../Lenses/anthropic-collective-constitutional-ai|Collective Constitutional AI: Aligning a Language Model with Public Input (Anthropic)]]
 
-To try this node's two questions on a real plan, read "A brief summary of the new constitution". Ask which principals it names, and notice where it ranks human oversight against good values.
+To try this node's two questions on a real plan, read "A brief summary of the new constitution". It names three principals (Anthropic, the operators who build on its models, and users), and ranks not undermining human oversight above being broadly ethical.
 
 - Optional: [[../Lenses/anthropic-claudes-new-constitution|Claude's new constitution (Anthropic)]]
 
 The cards below take positions: one argues for corrigibility as an AI's only goal, one asks how the question changes when many AIs serve many people, and one argues the question can wait.
 
-- Going further: [[../Lenses/wiblin-max-harms-on-why-teaching-ai-right-from-wrong-could-get-everyone-killed|Max Harms on why teaching AI right from wrong could get everyone killed (80,000 Hours)]]: a MIRI researcher argues for making corrigibility an AI's only goal, and says why he still thinks it dangerous. Listen to "Max's best hope: corrigibility as stepping stone to alignment" and "Corrigibility is both uniquely valuable, and practical, to train" (1:27:53–1:45:06), and "Corrigibility is also terribly risky due to misuse risk" (1:51:38–1:58:57).
+- Going further: [[../Lenses/wiblin-max-harms-on-why-teaching-ai-right-from-wrong-could-get-everyone-killed|Max Harms on why teaching AI right from wrong could get everyone killed (80,000 Hours)]]: a MIRI researcher argues for making corrigibility an AI's only goal, and says why he still thinks it dangerous. Read the transcript sections "Max's best hope: corrigibility as stepping stone to alignment" and "Corrigibility is both uniquely valuable, and practical, to train" (1:27:53–1:45:06), and "Corrigibility is also terribly risky due to misuse risk" (1:51:38–1:58:57).
 - Going further: [[../Lenses/AI Safety Atlas - Strategies - Appendix Long-term Questions|Appendix: Long-term questions (AI Safety Atlas)]]: alternatives to CEV that aggregate or blend today's values instead of extrapolating them, and what changes when one or many AIs serve one or many people. Read "Alignment to what?" and "Alignment to whom?".
 - Going further: [[../Lenses/IABIED - QA - Aligned to Whom|Aligned to whom? (If Anyone Builds It, Everyone Dies)]]: Yudkowsky and Soares argue the question is moot while no one can reliably give an AI any goal, and warn against tying it to the case for halting development.
 
@@ -91,6 +91,16 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It could nudge the customer toward the bank's own high-fee funds when cheaper ones would suit them better. And if it served only the customer, it might help them hide income from the tax authorities, at everyone else's expense."
+
+#### Question: Open
+id:: f16ec88e-0606-4387-a573-3371c2815f51
+content:: A government has a highly capable AI system built to serve the government's own goals, and uses it to run public services and advise on policy. Describe one way serving the government could work against the country's own citizens. Then describe one way it could work against people in other countries. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Against its own citizens, any one of: helping those in power stay in power (surveillance of critics, propaganda, manipulating elections); favouring the ruling party's or officials' interests over the public's; cutting services or rights where that suits the government's targets; making the government less dependent on citizens' cooperation, so it has less reason to respond to them. It must harm citizens, not just the government's rivals abroad.
+- 50: Against people in other countries, any one of: gaining military, economic or intelligence advantage at their expense (cyberattacks, weapons design, unfair trade deals); influence or propaganda campaigns abroad; ignoring harms its policies cause outside the country. It must harm people outside the country.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It could help the ruling party watch and silence critics, which serves the government but not its citizens. And it could plan cyberattacks or trade moves that benefit the country at other countries' expense."
 
 #### Question: Open
 id:: 0140fc33-6d6e-437b-b17e-9ed1db90385b

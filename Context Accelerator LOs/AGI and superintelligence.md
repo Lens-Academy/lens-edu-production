@@ -47,7 +47,7 @@ How well do you know the terms AGI, transformative AI and superintelligence, and
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Intelligence as optimization]]
+- [[Intelligence as optimization]]
 
 ## Lenses
 Different people mean different things by "AGI". The next lens, an article by Helen Toner, argues that the term is almost useless now. Today's systems are uneven. It can both be true that they're already AGI in a loose sense, and that it might take a long time until they're AGI in a stricter sense. Toner suggests some more precise terms to use instead.  

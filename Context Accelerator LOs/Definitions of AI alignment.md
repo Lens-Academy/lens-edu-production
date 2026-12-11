@@ -1,6 +1,6 @@
 ---
 id: 96086c37-2337-4f69-be49-9d9b79ad23ad
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -46,11 +46,11 @@ When someone calls an AI "aligned", or says alignment is going well, how well ca
 - [[Agents and goals]]
 
 ## Lenses
-People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". Look for how it separates narrow from ambitious definitions, and what changes when alignment is defined by what an AI is trying to do rather than by what happens.
+People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". It separates narrow from ambitious definitions, and explains what changes when alignment is defined by what an AI is trying to do rather than by what happens.
 
 - [[../Lenses/ngo-agi-safety-from-first-principles-alignment|AGI safety from first principles: Alignment (Alignment Forum)]]
 
-In the next lens, plex argues that the word's meaning has drifted: from aligning minds far smarter than us, toward getting today's AI products to do roughly what users ask. Notice what would count as progress under each sense. Not everyone agrees that the field has drifted toward the easier sense.
+In the next lens, plex argues that the word's meaning has drifted: from aligning minds far smarter than us, toward getting today's AI products to do roughly what users ask. The post spells out what would count as progress under each sense. Not everyone agrees that the field has drifted toward the easier sense.
 
 - [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment (LessWrong)]]
 

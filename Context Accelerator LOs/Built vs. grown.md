@@ -61,22 +61,22 @@ How well could you explain how a modern AI system's behavior comes about, and ho
 - [[Machine learning]]
 
 ## Lenses
-Ordinary software does what its programmers wrote. Modern AI is made differently: developers set up the conditions, and training produces the rest. Start with this essay by Eliezer Yudkowsky and Nate Soares. It's adapted from their book, which argues that superintelligence built with today's methods would kill everyone. Look for which parts of an AI they say engineers make and understand, and why they compare the numbers inside an AI to a person's DNA.
+Ordinary software does what its programmers wrote. Modern AI is made differently: developers set up the conditions, and training produces the rest. Start with this essay by Eliezer Yudkowsky and Nate Soares. It's adapted from their book, which argues that superintelligence built with today's methods would kill everyone. They say which parts of an AI engineers make and understand, and why they compare the numbers inside an AI to a person's DNA.
 
 - [[../Lenses/AI Is Grown, Not Built|AI Is Grown, Not Built (The Atlantic)]]
 
-The essay can make it sound as if developers have no say at all. In this video about xAI's chatbot Grok, watch Chapter Two, "Woke Nonsense" (2:52–7:45), which goes through the stages where developers can step in. Notice what a change to the system prompt does and doesn't change.
+The essay can make it sound as if developers have no say at all. In this video about xAI's chatbot Grok, watch Chapter Two, "Woke Nonsense" (2:52–7:45), which goes through the stages where developers can step in. It shows what a change to the system prompt does and doesn't change.
 
-- [[../Lenses/hours-mechahitler-anatomy-of-an-ai-meltdown|MechaHitler: Anatomy of an AI Meltdown (AI in Context)]]
+- [[../Lenses/hours-mechahitler-anatomy-of-an-ai-meltdown|If you remember one AI disaster, make it this one (AI in Context)]]
 
-Lab leaders admit they don't fully understand their models, but that isn't the same as understanding nothing. If you're unsure what researchers can see inside a model today, read "Efforts to understand AIs' internals are still in their infancy" in this Q&A from the book's website. Notice what it took to fix one simple mistake.
+Lab leaders admit they don't fully understand their models, but that isn't the same as understanding nothing. If you're unsure what researchers can see inside a model today, read "Efforts to understand AIs' internals are still in their infancy" in this Q&A from the book's website. It describes how much work it took to fix one simple mistake.
 
 - Optional: [[../Lenses/IABIED - QA - Do Experts Understand AIs|Do experts understand what's going on inside AIs? (If Anyone Builds It, Everyone Dies)]]
 
 The cards below add a lab leader's view of why this opacity matters, more on xAI's struggle to steer Grok, and why knowing the training process isn't knowing the model.
 
 - Going further: [[../Lenses/darioamodei-dario-amodei-the-urgency-of-interpretability|The Urgency of Interpretability (Dario Amodei)]]: Anthropic's CEO, quoting his co-founder Chris Olah, says generative AI systems are "grown more than they are built". He links this opacity to two problems: their misbehavior is hard to predict, and jailbreaks can only be found by trying. Read the opening and "The Dangers of Ignorance"; "A Brief History of Mechanistic Interpretability" adds what researchers have found inside models so far.
-- Going further: [[../Lenses/hours-mechahitler-anatomy-of-an-ai-meltdown|MechaHitler: Anatomy of an AI Meltdown (AI in Context)]]: how xAI tried and failed to fix Grok through its system prompt, and why a grown model has no line of code to correct. Watch Chapters Five and Six (16:54–23:24).
+- Going further: [[../Lenses/hours-mechahitler-anatomy-of-an-ai-meltdown|If you remember one AI disaster, make it this one (AI in Context)]]: how xAI tried and failed to fix Grok through its system prompt, and why a grown model has no line of code to correct. Watch Chapters Five and Six (16:54–23:24).
 - Going further: [[../Lenses/IABIED - QA - Gradient Descent Matters|Why does gradient descent matter? (If Anyone Builds It, Everyone Dies)]]: a short Q&A on why "we built it, so we understand it" confuses the readable code that grows an AI with the AI itself.
 
 ## Tests

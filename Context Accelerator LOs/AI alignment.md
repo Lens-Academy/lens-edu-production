@@ -42,7 +42,7 @@ When an AI does something its makers didn't want, how easily can you tell whethe
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Agents and goals]]
+- [[Agents and goals]]
 
 ## Lenses
 When an AI system fails to do the intended task, it can be because it lacks competence, or because it competently pursues the wrong goal. Misalignment is the second kind of failure. Start with this article by Paul Christiano, in which he explains the definition of an aligned AI as one that tries to do what its operator wants. 
