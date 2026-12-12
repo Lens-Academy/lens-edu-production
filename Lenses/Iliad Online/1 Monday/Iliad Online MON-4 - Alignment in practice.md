@@ -16,7 +16,7 @@ source_url: "https://iliad-intensive.org/alignment/alignment-in-practice/"
 
 #### Text
 content::
-*Watch, 50 minutes.*
+*Read, 50 minutes.* Margot's lecture video will go here once it's uploaded. Until then, read the notes below.
 
 Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.
 
@@ -28,7 +28,7 @@ What the model learns during pretraining is deep, broad, and hard to change afte
 
 **Opening.** The story of pre-training: the model is about to see the entire internet. It's forming a view of what the world is — including what AI is and how AI assistants behave. We can intervene in what it learns, which influences both its factual knowledge and its character. But we're operating before seeing the model's behavior, so every intervention is a bet.
 
-**Presentation and discussion.** Pre-training is where the model's deep representations are built — both its knowledge and its proto-character. Whenever you reach a method that students proposed during the discussion, point to their sticky note on the board and make the connection explicit. Present the methods in narrative order: data filtering addresses the obvious problem; gradient routing / SGTM addresses filtering's failure mode; alignment pretraining shifts from knowledge to character; PSM explains why character-shaping works. Close by repeating the overarching story one more time, and naming what pre-training can't do: you're operating before seeing the model's behaviour, the feedback loop is slow, and you can't anticipate every failure mode. This motivates the next slot.
+**Overview.** Pre-training is where the model's deep representations are built — both its knowledge and its proto-character. The methods below run in order: data filtering addresses the obvious problem; gradient routing / SGTM addresses filtering's failure mode; alignment pretraining shifts from knowledge to character; PSM explains why character-shaping works. What pre-training can't do: you're operating before seeing the model's behaviour, the feedback loop is slow, and you can't anticipate every failure mode. This motivates post-training, below.
 
 **Data filtering** is the most intuitive intervention: identify dangerous content and remove it before training. [Pretraining data filtering](https://alignment.anthropic.com/2025/pretraining-data-filtering/) from Anthropic demonstrates this for CBRN content, achieving a 33% relative reduction in harmful-capabilities performance (from 33.7% to 30.8%, where chance is 25%) while preserving standard benchmarks. [Token-level filtering](https://arxiv.org/abs/2601.21571) refines this by removing dangerous tokens rather than entire documents, which Pareto-dominates document filtering — same capability reduction, lower cost to benign performance.
 
@@ -48,7 +48,7 @@ While in pre-training, a large investment of compute and data produces large cha
 
 **Opening.** A small amount of compute will likely produce shallow changes (parameter-wise, mostly chaining existing heuristics), but these can be behaviourally large — the model's outputs can look markedly different. 
 
-**Presentation:** We start by discussing the components of post-training: SFT, RLVR and RLHF.
+We start with the components of post-training: SFT, RLVR and RLHF.
 
 **Fine-tuning:**
 
@@ -86,7 +86,7 @@ More generally, RLVR makes models care more about satisfying the *letter* of wha
 
 **Zooming out:**
 
-So post-training is "leveraged" training on top of what already exists in the model — chaining heuristics, shifting representations. Whenever you reach a method that students proposed during the discussion, point to their sticky note on the board and make the connection explicit. There are three "slices" through what can change during post-training: the 'formatting' of responses (e.g. OpenAI's deliberative alignment), the persona the model associates with itself (e.g., Anthropic's constitutional AI), and the model's factual knowledge (e.g., synthetic document finetuning). These have intersections and do not cover the whole space of possible changes: ultimately, you can train the model in whichever way you like.
+So post-training is "leveraged" training on top of what already exists in the model — chaining heuristics, shifting representations. There are three "slices" through what can change during post-training: the 'formatting' of responses (e.g. OpenAI's deliberative alignment), the persona the model associates with itself (e.g., Anthropic's constitutional AI), and the model's factual knowledge (e.g., synthetic document finetuning). These have intersections and do not cover the whole space of possible changes: ultimately, you can train the model in whichever way you like.
 
 Even changes that appear shallow — almost cosmetic, such as response formatting — can have significant safety implications. [Deliberative alignment](https://arxiv.org/abs/2412.16339) from OpenAI uses SFT and RL to train the model to explicitly reason through its safety specifications in its chain of thought before producing an answer, dramatically reducing both over-refusals and under-refusals. The [confessions](https://arxiv.org/abs/2512.08093) approach from OpenAI uses RL to train the model to produce an honest self-report after each answer. The report is evaluated only on its honesty, and this honesty-reward is kept separate from the task-reward — so even if the model is incentivised to cheat on the task, it is separately incentivised to tell us about it afterward. Generally, an overview of what kind of rules OpenAI gives its models, is written down in the [Model Spec](https://model-spec.openai.com/2026-08-18.html).
 
