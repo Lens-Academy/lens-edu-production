@@ -27,13 +27,9 @@ content::
 
 #### Text
 content::
-\## Session 2: Alignment problem decompositions
-
 *15 minutes. Pick one prompt.*
 
-**11\:35–12\:30.** 5 min introduction, 25 min reading, 15 min discussion, 10 min debrief.
-
-Spend **25 minutes** reading the following texts, concentrating on the one most interesting to you.
+If you want background for the prompts, skim whichever of these interests you most:
 
 * [Training stories](https://www.alignmentforum.org/posts/FDJnZt8Ks2djouQTZ/how-do-we-become-confident-in-the-safety-of-a-machine) 
   * Read everything before the section "How mechanistic does \[...\]"  
@@ -42,7 +38,7 @@ Spend **25 minutes** reading the following texts, concentrating on the one most 
 * [On soft inductive biases](https://arxiv.org/abs/2503.02113)
 	* [Emergent misalignment](https://arxiv.org/abs/2502.17424)
 
-Discuss in groups of 3–5 for **15 minutes**. Possible prompts:
+Possible prompts:
 
 - Think of well-known or imagined misalignment scenarios: Can you think of some that clearly fall into the reward misspecification or goal misgeneralization category? Are some not clearly in either of them?
 - What problem with "outer" and "inner" misalignment is the terminology of "training stories" trying to solve? Construct examples where training stories seem more appropriate than inner/outer alignment as a framework.
