@@ -17,4 +17,4 @@ Post your questions about **Steganography** in **#online-intensive** on Iliad's 
 
 #### Text
 content::
-**Discuss:** Post questions in the topic's thread while you watch.
+**Read:** section 4 of Iliad's [steganography page](https://iliad-intensive.org/safety/steganography/#4-main-content), from the introduction through the PRF scheme for language models. Skip the Stego Game, which needs a group in one room.
