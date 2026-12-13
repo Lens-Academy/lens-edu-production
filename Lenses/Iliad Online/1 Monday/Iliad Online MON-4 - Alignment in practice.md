@@ -16,7 +16,9 @@ source_url: "https://iliad-intensive.org/alignment/alignment-in-practice/"
 
 #### Text
 content::
-*Read, 50 minutes.* Margot's lecture video will go here once it's uploaded. Until then, read the notes below.
+*Read or watch, 50 minutes.*
+
+The text below and the recording cover the same ground: read it or watch it, your choice.
 
 Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.
 
@@ -94,3 +96,17 @@ Post-training can also induce deeper changes that influence which persona the mo
 
 Post-training can also change the model's factual knowledge. [Synthetic document fine-tuning](https://alignment.anthropic.com/2025/believe-it-or-not/) can implant false beliefs that the model appears to genuinely hold, as verified by both behavioral tests and internal probes — though models resist the most egregiously false facts. Going in the other direction, unlearning attempts to *remove* specific knowledge (e.g., about bioweapons) from a trained model. However, current unlearning methods are [not robust](https://arxiv.org/abs/2402.16835): unlearned knowledge is dormant, not deleted, which is relevant if we assume that an adversary is trying to pry the knowledge out of the model. The best way to measure the robustness of an unlearning method is to fine-tune the unlearned model and observe when the capability returns.
 By this measure, no unlearning method has yet been shown to be both cheap *and* robust — for example, [fine-tuning on even unrelated data can make the knowledge re-emerge](https://arxiv.org/abs/2505.22310). The [UNDO](https://arxiv.org/abs/2506.06278) paper proposes a partial solution: distilling an unlearned model into a randomly initialised student transfers desired behaviours while leaving undesired capabilities behind, nicely illustrating the tradeoff between robustness and amount of compute invested in the unlearning process.
+
+#### Text
+content::
+\## Lecture: Alignment in Practice
+
+The recording of *Alignment in Practice*, by Margot Stakenborg, will be here before the session starts.
+
+%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+
+**Section to watch in this slot** (47:42 in total): 0:00:17 to 0:13:34, opening and prosaic alignment; 0:16:46 to 0:17:22, what pretraining does; 0:26:15 to 0:40:03, dangerous knowledge, data filtering and gradient routing; 0:46:43 to 1:06:44, personas, then post-training. The full lecture is longer than the slot and optional: watch the rest before the day if you like.
+
+#### Text
+content::
+**Discuss:** Post questions in the topic's thread in **#online-intensive** while you read or watch.

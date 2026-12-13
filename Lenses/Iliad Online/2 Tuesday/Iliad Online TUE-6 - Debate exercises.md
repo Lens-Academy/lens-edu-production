@@ -1,6 +1,6 @@
 ---
 id: '44988c69-6976-4160-a227-5e6fa175f01c'
-title: "Debate exercises"
+title: "Debate = PSPACE"
 duration_minutes: 35
 upstream_key: "iliad-online#TUE-6"
 upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'

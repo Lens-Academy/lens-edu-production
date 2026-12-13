@@ -9,17 +9,17 @@ source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online THU-1 - Start - why
 # Lens: Computational mechanics
 source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online THU-2 - Computational mechanics]]
 
-# Lens: Part 1: predicting the future
+# Lens: Causal states and belief states
 source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online THU-3 - Part 1 - predicting the future]]
-
-# Lens: Part 2: representing the past
-source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online THU-4 - Part 2 - representing the past]]
 
 # Lens: Steganography
 source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online THU-5 - Steganography]]
 
-# Lens: Catch-up
-source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online THU-6 - Catch-up]]
+# Lens: Why is steganography a danger to AI safety?
+source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online THU-STEGO - Why is steganography a danger to AI safety]]
 
 # Lens: What fellows work on (live call)
 source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online THU-7 - What fellows work on]]
+
+# Lens: End of day (live call)
+source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online THU-8 - End of day]]

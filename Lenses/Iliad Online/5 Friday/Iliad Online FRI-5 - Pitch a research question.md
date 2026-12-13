@@ -1,6 +1,6 @@
 ---
 id: '5ec5e486-bdca-4c00-844a-af7cfbcd00df'
-title: "Pitch a research question"
+title: "Which research question would you work on?"
 duration_minutes: 45
 upstream_key: "iliad-online#FRI-5"
 upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
@@ -13,7 +13,7 @@ synced_from:
 content::
 *With your group, 45 minutes.*
 
-Each person pitches a candidate research question in two minutes. The group reacts.
+Meet your group in your breakout room on the Zoom call. Each person pitches a draft research question in two minutes. The group reacts. After lunch you write yours down.
 
 #### Text
 content::

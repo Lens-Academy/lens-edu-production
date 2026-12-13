@@ -15,6 +15,4 @@ content::
 
 #### Text
 content::
-**Discuss:** Four or five fellows, 5 minutes each, then rooms by area.
-
-**Write:** [Daily feedback form](https://intensive-online.pages.dev/feedback) (2 minutes).
+**Discuss:** One fellow per topic, 5 minutes each on their current research question, then rooms by area.

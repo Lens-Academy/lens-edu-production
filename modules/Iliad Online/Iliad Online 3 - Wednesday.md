@@ -9,16 +9,16 @@ source:: [[../../Lenses/Iliad Online/3 Wednesday/Iliad Online WED-1 - Start - wh
 # Lens: Singular learning theory
 source:: [[../../Lenses/Iliad Online/3 Wednesday/Iliad Online WED-2 - Singular learning theory]]
 
-# Lens: SLT part 1: what degeneracy is
+# Lens: Degeneracy
 source:: [[../../Lenses/Iliad Online/3 Wednesday/Iliad Online WED-3 - SLT part 1 - what degeneracy is]]
 
-# Lens: SLT part 2: the local learning coefficient
+# Lens: Local learning coefficient
 source:: [[../../Lenses/Iliad Online/3 Wednesday/Iliad Online WED-4 - SLT part 2 - the local learning coefficient]]
 
 # Lens: Training dynamics
 source:: [[../../Lenses/Iliad Online/3 Wednesday/Iliad Online WED-5 - Training dynamics]]
 
-# Lens: Office hours: training dynamics and SLT
+# Lens: Gradient flow and conserved quantities
 source:: [[../../Lenses/Iliad Online/3 Wednesday/Iliad Online WED-6 - Office hours - training dynamics and SLT]]
 
 # Lens: End of day (live call)
