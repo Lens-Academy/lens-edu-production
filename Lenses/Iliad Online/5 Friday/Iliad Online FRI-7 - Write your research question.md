@@ -13,7 +13,7 @@ synced_from:
 content::
 *On your own, 45 minutes.*
 
-Write down one research question you would realistically work on. Say why it matters for safety and what you would do in the first week. About 150 words.
+Write down one research question you would realistically work on, with what you heard from your group before lunch. Say why it matters for safety and what you would do in the first week. About 150 words.
 
 #### Text
 content::

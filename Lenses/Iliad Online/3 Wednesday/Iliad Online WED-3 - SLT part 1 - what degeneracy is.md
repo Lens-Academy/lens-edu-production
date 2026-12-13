@@ -1,7 +1,7 @@
 ---
 id: '2f71f5b1-7ae5-4ea8-90ac-8c666e0c70bc'
-title: "SLT part 1: what degeneracy is"
-duration_minutes: 50
+title: "Degeneracy"
+duration_minutes: 45
 upstream_key: "iliad-online#WED-3"
 upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 synced_from:
@@ -16,9 +16,9 @@ source_url: "https://iliad-intensive.org/learning/singular-learning-theory/"
 
 #### Text
 content::
-*On your own, 50 minutes.*
+*With your group, 45 minutes.*
 
-The first of the week's two deep topics. Six steps on your own now, four with your group after.
+Work with your group in your breakout room on the Zoom call. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one.
 
 Post your questions about **Singular learning theory** in **#online-intensive** on Iliad's Discord.
 

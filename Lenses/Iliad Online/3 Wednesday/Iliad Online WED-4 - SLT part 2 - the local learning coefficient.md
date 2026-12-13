@@ -1,7 +1,7 @@
 ---
 id: 'a9d2d9d3-608d-42a2-89f2-4a17a6341f0d'
-title: "SLT part 2: the local learning coefficient"
-duration_minutes: 55
+title: "Local learning coefficient"
+duration_minutes: 45
 upstream_key: "iliad-online#WED-4"
 upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 synced_from:
@@ -16,7 +16,9 @@ source_url: "https://iliad-intensive.org/learning/singular-learning-theory/"
 
 #### Text
 content::
-*With your group, 55 minutes.*
+*With your group, 45 minutes.*
+
+Work with your group in your breakout room on the Zoom call. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.
 
 Post your questions about **Singular learning theory** in **#online-intensive** on Iliad's Discord.
 

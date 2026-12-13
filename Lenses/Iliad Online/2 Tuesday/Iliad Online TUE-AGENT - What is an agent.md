@@ -1,0 +1,28 @@
+---
+id: '56ad33a0-d8d1-47b4-93b0-3fa790fdd25c'
+title: "What is an agent?"
+duration_minutes: 20
+upstream_key: "iliad-online#TUE-AGENT"
+upstream_commit: '80de3be510c44e4dd81b8a8ed640cfcdbec06212'
+synced_from:
+  source: "iliad-online"
+  url: "https://iliad-intensive.org/"
+---
+
+#### Text
+content::
+*With your group, 20 minutes.*
+
+Meet your group in your breakout room on the Zoom call and talk it through.
+
+Post your questions about **Solomonoff induction and AIXI** in **#online-intensive** on Iliad's Discord.
+
+#### Text
+content::
+**Discuss:** What is an agent? What would make a system count as one?
+
+#### Text
+content::
+\## Further reading
+
+- [Agent Foundations](https://iliad-intensive.org/agency/agent-foundations/) on iliad-intensive.org
