@@ -5429,7114 +5429,7114 @@
   },
   {
     "text": "really close analogies or like versions of what",
-    "start": "1:00:00.00"
+    "start": "60:00.00"
   },
   {
     "text": "the constitution generally does or looks like.",
-    "start": "1:00:03.00"
+    "start": "60:03.00"
   },
   {
     "text": "And it's in the form of like in the constitution",
-    "start": "1:00:06.00"
+    "start": "60:06.00"
   },
   {
     "text": "there is a line of you should always strive to",
-    "start": "1:00:08.00"
+    "start": "60:08.00"
   },
   {
     "text": "do the good thing and and to really think through",
-    "start": "1:00:11.00"
+    "start": "60:11.00"
   },
   {
     "text": "how most people should benefit or something",
-    "start": "1:00:16.00"
+    "start": "60:16.00"
   },
   {
     "text": "from a situation or try to be reasonable and",
-    "start": "1:00:20.00"
+    "start": "60:20.00"
   },
   {
     "text": "ethical and caring towards the people that you",
-    "start": "1:00:25.00"
+    "start": "60:25.00"
   },
   {
     "text": "deal with or the question that you're being",
-    "start": "1:00:28.00"
+    "start": "60:28.00"
   },
   {
     "text": "asked.",
-    "start": "1:00:31.00"
+    "start": "60:31.00"
   },
   {
     "text": "And then an AI generated version of a conversation",
-    "start": "1:00:33.00"
+    "start": "60:33.00"
   },
   {
     "text": "would be a user asking, hey, I have this like",
-    "start": "1:00:36.00"
+    "start": "60:36.00"
   },
   {
     "text": "really hard conundrum, like, I don't know, I've",
-    "start": "1:00:40.00"
+    "start": "60:40.00"
   },
   {
     "text": "like an ethical situation where I have to make",
-    "start": "1:00:41.00"
+    "start": "60:41.00"
   },
   {
     "text": "a decision whether I should help this person or",
-    "start": "1:00:43.00"
+    "start": "60:43.00"
   },
   {
     "text": "this other person and I don't exactly know what",
-    "start": "1:00:45.00"
+    "start": "60:45.00"
   },
   {
     "text": "to do. And then your i-model has like generated",
-    "start": "1:00:48.00"
+    "start": "60:48.00"
   },
   {
     "text": "based on the constitution exactly a thinking",
-    "start": "1:00:51.00"
+    "start": "60:51.00"
   },
   {
     "text": "through, okay, well, we have two opposing needs,",
-    "start": "1:00:54.00"
+    "start": "60:54.00"
   },
   {
     "text": "but like this one seems to be a lot more",
-    "start": "1:00:57.00"
+    "start": "60:57.00"
   },
   {
     "text": "pressing and a lot more important.",
-    "start": "1:00:59.00"
+    "start": "60:59.00"
   },
   {
     "text": "So it's be learned basically how to triage and",
-    "start": "1:01:00.00"
+    "start": "61:00.00"
   },
   {
     "text": "how to like choose one situation over the other.",
-    "start": "1:01:04.00"
+    "start": "61:04.00"
   },
   {
     "text": "And if I remember correctly, even part of some",
-    "start": "1:01:08.00"
+    "start": "61:08.00"
   },
   {
     "text": "parts of the supervised fine-tuning data sets or",
-    "start": "1:01:14.00"
+    "start": "61:14.00"
   },
   {
     "text": "some types of sets like this actually use like",
-    "start": "1:01:17.00"
+    "start": "61:17.00"
   },
   {
     "text": "triaging frameworks from actual health care",
-    "start": "1:01:20.00"
+    "start": "61:20.00"
   },
   {
     "text": "providers. So because we have some ethical frameworks",
-    "start": "1:01:23.00"
+    "start": "61:23.00"
   },
   {
     "text": "of like how to choose in many of the important",
-    "start": "1:01:26.00"
+    "start": "61:26.00"
   },
   {
     "text": "and emergency situations. And yeah, so but I just",
-    "start": "1:01:29.00"
+    "start": "61:29.00"
   },
   {
     "text": "I think want to drive the point home of like",
-    "start": "1:01:33.00"
+    "start": "61:33.00"
   },
   {
     "text": "the ethics or the way that Claude responds",
-    "start": "1:01:35.00"
+    "start": "61:35.00"
   },
   {
     "text": "or like any chapel that you're using is being",
-    "start": "1:01:38.00"
+    "start": "61:38.00"
   },
   {
     "text": "white literally spelled out for it in supervised",
-    "start": "1:01:42.00"
+    "start": "61:42.00"
   },
   {
     "text": "fine-tuning. So there's not a lot of like first",
-    "start": "1:01:47.00"
+    "start": "61:47.00"
   },
   {
     "text": "principles reasoning from your model or something.",
-    "start": "1:01:49.00"
+    "start": "61:49.00"
   },
   {
     "text": "It's just kind of like no, it's been it's been given",
-    "start": "1:01:51.00"
+    "start": "61:51.00"
   },
   {
     "text": "like hundreds of different situations that all",
-    "start": "1:01:53.00"
+    "start": "61:53.00"
   },
   {
     "text": "basically have been spelled out of how it should",
-    "start": "1:01:57.00"
+    "start": "61:57.00"
   },
   {
     "text": "exactly respond. And I think an ethical question",
-    "start": "1:01:59.00"
+    "start": "61:59.00"
   },
   {
     "text": "for us is outside is being like, well, who's",
-    "start": "1:02:02.00"
+    "start": "62:02.00"
   },
   {
     "text": "making decisions about what these scenarios look",
-    "start": "1:02:04.00"
+    "start": "62:04.00"
   },
   {
     "text": "like? Is this the right ethics we want to subscribe",
-    "start": "1:02:06.00"
+    "start": "62:06.00"
   },
   {
     "text": "to? And do we agree that maybe like a handful",
-    "start": "1:02:09.00"
+    "start": "62:09.00"
   },
   {
     "text": "of people maybe slightly more but like definitely",
-    "start": "1:02:12.00"
+    "start": "62:12.00"
   },
   {
     "text": "not more than a hundred people are making decisions",
-    "start": "1:02:15.00"
+    "start": "62:15.00"
   },
   {
     "text": "about the types of ethical output or the types",
-    "start": "1:02:17.00"
+    "start": "62:17.00"
   },
   {
     "text": "of output of ethical questions people are being",
-    "start": "1:02:20.00"
+    "start": "62:20.00"
   },
   {
     "text": "shown that use travel. Okay, so yeah, before",
-    "start": "1:02:23.00"
+    "start": "62:23.00"
   },
   {
     "text": "you can even train a model to respond in the way",
-    "start": "1:02:31.00"
+    "start": "62:31.00"
   },
   {
     "text": "that you want to or to do the things that you",
-    "start": "1:02:35.00"
+    "start": "62:35.00"
   },
   {
     "text": "wanted to do or to be helpful in a particular way",
-    "start": "1:02:36.00"
+    "start": "62:36.00"
   },
   {
     "text": "you have to have it understand this challenge.",
-    "start": "1:02:38.00"
+    "start": "62:38.00"
   },
   {
     "text": "Then we wanted to answer in a helpful way. So during",
-    "start": "1:02:44.00"
+    "start": "62:44.00"
   },
   {
     "text": "your supervised fine-tuning you teach it I guess",
-    "start": "1:02:50.00"
+    "start": "62:50.00"
   },
   {
     "text": "like the basic structure and then during your all",
-    "start": "1:02:54.00"
+    "start": "62:54.00"
   },
   {
     "text": "at RLHF the reinforcement learning by human",
-    "start": "1:02:57.00"
+    "start": "62:57.00"
   },
   {
     "text": "feedback phase you can also bake in part of",
-    "start": "1:02:59.00"
+    "start": "62:59.00"
   },
   {
     "text": "the constitution or of the model specs which",
-    "start": "1:03:02.00"
+    "start": "63:02.00"
   },
   {
     "text": "is basically the framework that OpenAI uses. And",
-    "start": "1:03:04.00"
+    "start": "63:04.00"
   },
   {
     "text": "this is also you reward it more for like the",
-    "start": "1:03:08.00"
+    "start": "63:08.00"
   },
   {
     "text": "general structure of your answer etc. And you",
-    "start": "1:03:09.00"
+    "start": "63:09.00"
   },
   {
     "text": "like one over the other and then that's kept",
-    "start": "1:03:12.00"
+    "start": "63:12.00"
   },
   {
     "text": "you rewarded what you guys have seen it yesterday.",
-    "start": "1:03:14.00"
+    "start": "63:14.00"
   },
   {
     "text": "So in the beginning this started by having people",
-    "start": "1:03:16.00"
+    "start": "63:16.00"
   },
   {
     "text": "grade responses from chatbots, right? I don't",
-    "start": "1:03:22.00"
+    "start": "63:22.00"
   },
   {
     "text": "know if you like remember the beginning times,",
-    "start": "1:03:24.00"
+    "start": "63:24.00"
   },
   {
     "text": "but that's how these data sets were built up.",
-    "start": "1:03:27.00"
+    "start": "63:27.00"
   },
   {
     "text": "We all kind of like helped grade the responses.",
-    "start": "1:03:29.00"
+    "start": "63:29.00"
   },
   {
     "text": "Yes. Yeah, yeah, we'll see. I think I'll give",
-    "start": "1:03:31.00"
+    "start": "63:31.00"
   },
   {
     "text": "it another five minutes. Thanks. We're going",
-    "start": "1:03:37.00"
+    "start": "63:37.00"
   },
   {
     "text": "to have a break soon. And that whole data set is",
-    "start": "1:03:40.00"
+    "start": "63:40.00"
   },
   {
     "text": "then now used to train another model on and",
-    "start": "1:03:45.00"
+    "start": "63:45.00"
   },
   {
     "text": "that other model has representations of what humans",
-    "start": "1:03:47.00"
+    "start": "63:47.00"
   },
   {
     "text": "like. So again, this is another way in which",
-    "start": "1:03:50.00"
+    "start": "63:50.00"
   },
   {
     "text": "thank you in which AI is used in there for the",
-    "start": "1:03:55.00"
+    "start": "63:55.00"
   },
   {
     "text": "development of further and larger models, right?",
-    "start": "1:04:00.00"
+    "start": "64:00.00"
   },
   {
     "text": "And it's a question of like, okay, well does",
-    "start": "1:04:02.00"
+    "start": "64:02.00"
   },
   {
     "text": "this model actually represent human preferences,",
-    "start": "1:04:05.00"
+    "start": "64:05.00"
   },
   {
     "text": "etc. Well enough or is this maybe not completely",
-    "start": "1:04:10.00"
+    "start": "64:10.00"
   },
   {
     "text": "as good or as great as we want it to be? Yeah.",
-    "start": "1:04:13.00"
+    "start": "64:13.00"
   },
   {
     "text": "So as I said post-training alignment is based on",
-    "start": "1:04:19.00"
+    "start": "64:19.00"
   },
   {
     "text": "constitutional AI or at least that's the one",
-    "start": "1:04:21.00"
+    "start": "64:21.00"
   },
   {
     "text": "for anthropic. They call it a model spec,",
-    "start": "1:04:24.00"
+    "start": "64:24.00"
   },
   {
     "text": "which is a bit more like prescriptive the way",
-    "start": "1:04:26.00"
+    "start": "64:26.00"
   },
   {
     "text": "that OpenAI like teaches models how to behave",
-    "start": "1:04:29.00"
+    "start": "64:29.00"
   },
   {
     "text": "and this is a combination of SFT and RLHF.",
-    "start": "1:04:31.00"
+    "start": "64:31.00"
   },
   {
     "text": "One of the readings from post-training is actually",
-    "start": "1:04:36.00"
+    "start": "64:36.00"
   },
   {
     "text": "like looking like going through this constitution",
-    "start": "1:04:39.00"
+    "start": "64:39.00"
   },
   {
     "text": "or this model spec. So you can get an idea of",
-    "start": "1:04:42.00"
+    "start": "64:42.00"
   },
   {
     "text": "like the types of things that we train it to do.",
-    "start": "1:04:44.00"
+    "start": "64:44.00"
   },
   {
     "text": "And then the last bit I think I want to go over",
-    "start": "1:04:47.00"
+    "start": "64:47.00"
   },
   {
     "text": "before the break is ROVR. That is reinforcement",
-    "start": "1:04:49.00"
+    "start": "64:49.00"
   },
   {
     "text": "learning by verifiable reward. And this is how",
-    "start": "1:04:53.00"
+    "start": "64:53.00"
   },
   {
     "text": "they've managed to get the models extremely good",
-    "start": "1:04:57.00"
+    "start": "64:57.00"
   },
   {
     "text": "at reasoning. Anything that's verifiable, mathematics,",
-    "start": "1:04:59.00"
+    "start": "64:59.00"
   },
   {
     "text": "code, to some extent physics, etc. Is something",
-    "start": "1:05:03.00"
+    "start": "65:03.00"
   },
   {
     "text": "you can train it on, especially if you can automate",
-    "start": "1:05:07.00"
+    "start": "65:07.00"
   },
   {
     "text": "or make the datasets or the RL environments extremely",
-    "start": "1:05:09.00"
+    "start": "65:09.00"
   },
   {
     "text": "large because there's a lot of content you can",
-    "start": "1:05:12.00"
+    "start": "65:12.00"
   },
   {
     "text": "train it on and help it get really good at.",
-    "start": "1:05:14.00"
+    "start": "65:14.00"
   },
   {
     "text": "So the kind of like I think people expected",
-    "start": "1:05:17.00"
+    "start": "65:17.00"
   },
   {
     "text": "that models would be really good at this,",
-    "start": "1:05:20.00"
+    "start": "65:20.00"
   },
   {
     "text": "but now I can think like finally or like we've",
-    "start": "1:05:21.00"
+    "start": "65:21.00"
   },
   {
     "text": "we've come to the era of people having cracked",
-    "start": "1:05:24.00"
+    "start": "65:24.00"
   },
   {
     "text": "how to push them into basically like super human",
-    "start": "1:05:29.00"
+    "start": "65:29.00"
   },
   {
     "text": "or like at least human level capabilities",
-    "start": "1:05:34.00"
+    "start": "65:34.00"
   },
   {
     "text": "or top human level capabilities when it comes",
-    "start": "1:05:38.00"
+    "start": "65:38.00"
   },
   {
     "text": "to verifiable domains. Yeah. And this is also the part",
-    "start": "1:05:40.00"
+    "start": "65:40.00"
   },
   {
     "text": "where it can get dangerous, especially when you talk",
-    "start": "1:05:47.00"
+    "start": "65:47.00"
   },
   {
     "text": "about cyber capabilities because you are probably",
-    "start": "1:05:50.00"
+    "start": "65:50.00"
   },
   {
     "text": "training them to be extremely persistent",
-    "start": "1:05:52.00"
+    "start": "65:52.00"
   },
   {
     "text": "because you reward them for going to all ends",
-    "start": "1:05:54.00"
+    "start": "65:54.00"
   },
   {
     "text": "to basically verify or satisfy the judge or the system",
-    "start": "1:05:58.00"
+    "start": "65:58.00"
   },
   {
     "text": "rewarding it, which is why many people think",
-    "start": "1:06:04.00"
+    "start": "66:04.00"
   },
   {
     "text": "this sort of ROVR, if you don't always, if you don't",
-    "start": "1:06:07.00"
+    "start": "66:07.00"
   },
   {
     "text": "also allow the model to say, oh, I don't know",
-    "start": "1:06:11.00"
+    "start": "66:11.00"
   },
   {
     "text": "or like, oh, I'm like unsure whether I can do this",
-    "start": "1:06:15.00"
+    "start": "66:15.00"
   },
   {
     "text": "without hacking my sandbox or whatever.",
-    "start": "1:06:19.00"
+    "start": "66:19.00"
   },
   {
     "text": "If you don't reward it for that, you will get",
-    "start": "1:06:21.00"
+    "start": "66:21.00"
   },
   {
     "text": "all this sort of like misaligned behavior where",
-    "start": "1:06:23.00"
+    "start": "66:23.00"
   },
   {
     "text": "all it does is just like relentlessly try to solve",
-    "start": "1:06:26.00"
+    "start": "66:26.00"
   },
   {
     "text": "the problem for you because that's the only way",
-    "start": "1:06:28.00"
+    "start": "66:28.00"
   },
   {
     "text": "how it gets rewarded. Yes, I think it's good to now",
-    "start": "1:06:31.00"
+    "start": "66:31.00"
   },
   {
     "text": "have a 15-minute break and happy to maybe stop",
-    "start": "1:06:35.00"
+    "start": "66:35.00"
   },
   {
     "text": "the recording. Happy to answer questions in the meantime.",
-    "start": "1:06:40.00"
+    "start": "66:40.00"
   },
   {
     "text": "So back at 45. Thank you. For time reasons,",
-    "start": "1:06:44.00"
+    "start": "66:44.00"
   },
   {
     "text": "I have a little less than an hour and we're going",
-    "start": "1:06:55.00"
+    "start": "66:55.00"
   },
   {
     "text": "to talk about deployment and deployment stages",
-    "start": "1:06:59.00"
+    "start": "66:59.00"
   },
   {
     "text": "and specifically about like both what the labs do",
-    "start": "1:07:02.00"
+    "start": "67:02.00"
   },
   {
     "text": "and what do governments do when it comes to deployment",
-    "start": "1:07:05.00"
+    "start": "67:05.00"
   },
   {
     "text": "of models, kind of safety practices to be implemented.",
-    "start": "1:07:09.00"
+    "start": "67:09.00"
   },
   {
     "text": "Yeah, I hope to have like I'm hoping to go through",
-    "start": "1:07:11.00"
+    "start": "67:11.00"
   },
   {
     "text": "this in half an hour and then leave the rest for more",
-    "start": "1:07:16.00"
+    "start": "67:16.00"
   },
   {
     "text": "in-depth questions about all of the material",
-    "start": "1:07:19.00"
+    "start": "67:19.00"
   },
   {
     "text": "we've seen before. So, okay, we have trained the model.",
-    "start": "1:07:21.00"
+    "start": "67:21.00"
   },
   {
     "text": "We have post trained it to our best knowledge",
-    "start": "1:07:26.00"
+    "start": "67:26.00"
   },
   {
     "text": "is about as safe as possible.",
-    "start": "1:07:28.00"
+    "start": "67:28.00"
   },
   {
     "text": "So what is there left to do before a trained model",
-    "start": "1:07:30.00"
+    "start": "67:30.00"
   },
   {
     "text": "that we have in production in-house can be released",
-    "start": "1:07:33.00"
+    "start": "67:33.00"
   },
   {
     "text": "into the world? What are things that you would want",
-    "start": "1:07:36.00"
+    "start": "67:36.00"
   },
   {
     "text": "to see before you release it from the company itself?",
-    "start": "1:07:39.00"
+    "start": "67:39.00"
   },
   {
     "text": "Any ideas? Just what does it mean for open weight?",
-    "start": "1:07:43.00"
+    "start": "67:43.00"
   },
   {
     "text": "Oh, sorry. Yeah, okay. So for this example, say it's",
-    "start": "1:07:48.00"
+    "start": "67:48.00"
   },
   {
     "text": "close to weight. I can't see the chain of thought",
-    "start": "1:07:51.00"
+    "start": "67:51.00"
   },
   {
     "text": "and it's both like an a coding agent and I could",
-    "start": "1:07:53.00"
+    "start": "67:53.00"
   },
   {
     "text": "try to test it. Okay. So what kind of tests?",
-    "start": "1:07:56.00"
+    "start": "67:56.00"
   },
   {
     "text": "Maybe test it with your own list of questions.",
-    "start": "1:08:02.00"
+    "start": "68:02.00"
   },
   {
     "text": "Yeah, so I guess I could host the test questions",
-    "start": "1:08:06.00"
+    "start": "68:06.00"
   },
   {
     "text": "and see what it outputs. How do you make that",
-    "start": "1:08:10.00"
+    "start": "68:10.00"
   },
   {
     "text": "expansive? How do you make sure that you've like covered",
-    "start": "1:08:13.00"
+    "start": "68:13.00"
   },
   {
     "text": "a lot of different areas? He's another AI. Nice.",
-    "start": "1:08:15.00"
+    "start": "68:15.00"
   },
   {
     "text": "You're getting the spirit. Okay. Yes. Could you test",
-    "start": "1:08:21.00"
+    "start": "68:21.00"
   },
   {
     "text": "with real users and a controlled internal trial",
-    "start": "1:08:24.00"
+    "start": "68:24.00"
   },
   {
     "text": "before public release? Outperformance,",
-    "start": "1:08:26.00"
+    "start": "68:26.00"
   },
   {
     "text": "they have some in-house testers that are basically",
-    "start": "1:08:29.00"
+    "start": "68:29.00"
   },
   {
     "text": "going to probe your model. So for the time being,",
-    "start": "1:08:31.00"
+    "start": "68:31.00"
   },
   {
     "text": "I'm going to call this in-house red teaming.",
-    "start": "1:08:35.00"
+    "start": "68:35.00"
   },
   {
     "text": "With red teaming being the term of like,",
-    "start": "1:08:39.00"
+    "start": "68:39.00"
   },
   {
     "text": "I am going to try a lot of different techniques",
-    "start": "1:08:40.00"
+    "start": "68:40.00"
   },
   {
     "text": "basically in-house to try and see if I can break",
-    "start": "1:08:42.00"
+    "start": "68:42.00"
   },
   {
     "text": "my own models with genuine users. Could you test",
-    "start": "1:08:45.00"
+    "start": "68:45.00"
   },
   {
     "text": "it with genuine users? This is hard for IP reasons often,",
-    "start": "1:08:51.00"
+    "start": "68:51.00"
   },
   {
     "text": "but yeah, so the strange thing is I think especially",
-    "start": "1:08:57.00"
+    "start": "68:57.00"
   },
   {
     "text": "when releasing the first models is basically that",
-    "start": "1:09:00.00"
+    "start": "69:00.00"
   },
   {
     "text": "they didn't really do this and then like the real",
-    "start": "1:09:02.00"
+    "start": "69:02.00"
   },
   {
     "text": "world came back to them and was like, hey,",
-    "start": "1:09:04.00"
+    "start": "69:04.00"
   },
   {
     "text": "your chatbot is like completely going off the rails.",
-    "start": "1:09:06.00"
+    "start": "69:06.00"
   },
   {
     "text": "It's kind of weird. So yeah, this is part of the problem",
-    "start": "1:09:09.00"
+    "start": "69:09.00"
   },
   {
     "text": "of like actually the lab's not doing safe enough deployment.",
-    "start": "1:09:14.00"
+    "start": "69:14.00"
   },
   {
     "text": "Other ideas. Yes. Could this push towards regulation?",
-    "start": "1:09:19.00"
+    "start": "69:19.00"
   },
   {
     "text": "So ideally you want some sort of overarching framework",
-    "start": "1:09:24.00"
+    "start": "69:24.00"
   },
   {
     "text": "that is pushed on every single lab of the types of things",
-    "start": "1:09:27.00"
+    "start": "69:27.00"
   },
   {
     "text": "that they need to show. What kind of things if you can",
-    "start": "1:09:30.00"
+    "start": "69:30.00"
   },
   {
     "text": "make a list, maybe those are the general question.",
-    "start": "1:09:33.00"
+    "start": "69:33.00"
   },
   {
     "text": "Are there things that you would want to see?",
-    "start": "1:09:35.00"
+    "start": "69:35.00"
   },
   {
     "text": "What makes you confident that like a model is safe",
-    "start": "1:09:37.00"
+    "start": "69:37.00"
   },
   {
     "text": "before you deploy it? If models know they've been",
-    "start": "1:09:39.00"
+    "start": "69:39.00"
   },
   {
     "text": "tested, how do you test them? Guys,",
-    "start": "1:09:43.00"
+    "start": "69:43.00"
   },
   {
     "text": "these are all really good questions. Yeah,",
-    "start": "1:09:46.00"
+    "start": "69:46.00"
   },
   {
     "text": "we have found indeed eval awareness getting stronger",
-    "start": "1:09:48.00"
+    "start": "69:48.00"
   },
   {
     "text": "over time. This was kind of predicted as something",
-    "start": "1:09:53.00"
+    "start": "69:53.00"
   },
   {
     "text": "that might happen. I think part of the earlier test",
-    "start": "1:09:55.00"
+    "start": "69:55.00"
   },
   {
     "text": "if you really look at the questions that were in the",
-    "start": "1:09:59.00"
+    "start": "69:59.00"
   },
   {
     "text": "evaluations themselves, it is kind of obvious that",
-    "start": "1:10:02.00"
+    "start": "70:02.00"
   },
   {
     "text": "they're tests because they're extremely contrived",
-    "start": "1:10:05.00"
+    "start": "70:05.00"
   },
   {
     "text": "and like actually really weird questions. So the like",
-    "start": "1:10:07.00"
+    "start": "70:07.00"
   },
   {
     "text": "I guess like the first papers that came out about",
-    "start": "1:10:11.00"
+    "start": "70:11.00"
   },
   {
     "text": "this and the models kind of like showing their chain",
-    "start": "1:10:13.00"
+    "start": "70:13.00"
   },
   {
     "text": "of thought being like, okay, this seems to be an",
-    "start": "1:10:16.00"
+    "start": "70:16.00"
   },
   {
     "text": "evaluation or something like this, but now it's actually",
-    "start": "1:10:18.00"
+    "start": "70:18.00"
   },
   {
     "text": "they're going to go a lot better at this and partly",
-    "start": "1:10:21.00"
+    "start": "70:21.00"
   },
   {
     "text": "it's a recognition of stuff that they've seen in",
-    "start": "1:10:23.00"
+    "start": "70:23.00"
   },
   {
     "text": "pre-training where they understand what evaluations",
-    "start": "1:10:26.00"
+    "start": "70:26.00"
   },
   {
     "text": "look like in the first place for different for AI",
-    "start": "1:10:29.00"
+    "start": "70:29.00"
   },
   {
     "text": "models in general because they have been trained on",
-    "start": "1:10:31.00"
+    "start": "70:31.00"
   },
   {
     "text": "them. So they have seen that content as well. So",
-    "start": "1:10:33.00"
+    "start": "70:33.00"
   },
   {
     "text": "yeah, so this is getting a lot harder and I think",
-    "start": "1:10:37.00"
+    "start": "70:37.00"
   },
   {
     "text": "the most recent result that I thought was really",
-    "start": "1:10:39.00"
+    "start": "70:39.00"
   },
   {
     "text": "troubling was indeed the result that Astra like",
-    "start": "1:10:42.00"
+    "start": "70:42.00"
   },
   {
     "text": "basically sandbags a lot on indeed safety evaluations,",
-    "start": "1:10:46.00"
+    "start": "70:46.00"
   },
   {
     "text": "which means that like, okay, yeah, it pretends to",
-    "start": "1:10:50.00"
+    "start": "70:50.00"
   },
   {
     "text": "be a lot more aligned because it's aware that it's",
-    "start": "1:10:54.00"
+    "start": "70:54.00"
   },
   {
     "text": "being tested and in this test awareness has just",
-    "start": "1:10:57.00"
+    "start": "70:57.00"
   },
   {
     "text": "like different levels to it. So indeed if your",
-    "start": "1:11:02.00"
+    "start": "71:02.00"
   },
   {
     "text": "test is kind of not super great, but again, as",
-    "start": "1:11:04.00"
+    "start": "71:04.00"
   },
   {
     "text": "with anything, doing an extensive evaluation",
-    "start": "1:11:07.00"
+    "start": "71:07.00"
   },
   {
     "text": "basically takes a lot of different questions on a",
-    "start": "1:11:10.00"
+    "start": "71:10.00"
   },
   {
     "text": "whole host of different topics and therefore is",
-    "start": "1:11:14.00"
+    "start": "71:14.00"
   },
   {
     "text": "often AI generated and is made by another often",
-    "start": "1:11:18.00"
+    "start": "71:18.00"
   },
   {
     "text": "like older or like slightly tougher AI model and",
-    "start": "1:11:21.00"
+    "start": "71:21.00"
   },
   {
     "text": "there were sometimes my has like super non-tessical",
-    "start": "1:11:24.00"
+    "start": "71:24.00"
   },
   {
     "text": "questions because you basically want the extensive",
-    "start": "1:11:25.00"
+    "start": "71:25.00"
   },
   {
     "text": "evaluation set of like 10,000 questions or",
-    "start": "1:11:28.00"
+    "start": "71:28.00"
   },
   {
     "text": "something like that. Yeah, so the better evaluations",
-    "start": "1:11:30.00"
+    "start": "71:30.00"
   },
   {
     "text": "and this is now also kind of a it's a whole economy",
-    "start": "1:11:33.00"
+    "start": "71:33.00"
   },
   {
     "text": "on its own, right? Like like different Neolads",
-    "start": "1:11:37.00"
+    "start": "71:37.00"
   },
   {
     "text": "selling evaluations. The better ones are basically",
-    "start": "1:11:39.00"
+    "start": "71:39.00"
   },
   {
     "text": "like at least partly checked by quite good models.",
-    "start": "1:11:43.00"
+    "start": "71:43.00"
   },
   {
     "text": "Another comment. Yes. Is evaluation awareness",
-    "start": "1:11:46.00"
+    "start": "71:46.00"
   },
   {
     "text": "coming purely from pre-training? The question is",
-    "start": "1:11:49.00"
+    "start": "71:49.00"
   },
   {
     "text": "is it coming like purely from pre-training or",
-    "start": "1:11:52.00"
+    "start": "71:52.00"
   },
   {
     "text": "are they just like aware enough of what's happening?",
-    "start": "1:11:56.00"
+    "start": "71:56.00"
   },
   {
     "text": "So I would say that like depends on the case. Some",
-    "start": "1:11:58.00"
+    "start": "71:58.00"
   },
   {
     "text": "part of it I would say is probably still recognition.",
-    "start": "1:12:01.00"
+    "start": "72:01.00"
   },
   {
     "text": "But some part of it is you can still if you",
-    "start": "1:12:05.00"
+    "start": "72:05.00"
   },
   {
     "text": "ask really weird questions in the chat or like",
-    "start": "1:12:08.00"
+    "start": "72:08.00"
   },
   {
     "text": "if you actually ask it questions from from an",
-    "start": "1:12:11.00"
+    "start": "72:11.00"
   },
   {
     "text": "evaluation, you might even trick it to think that",
-    "start": "1:12:14.00"
+    "start": "72:14.00"
   },
   {
     "text": "it's in an evaluation again. However, they're also",
-    "start": "1:12:17.00"
+    "start": "72:17.00"
   },
   {
     "text": "often able to do do by the context that they're",
-    "start": "1:12:19.00"
+    "start": "72:19.00"
   },
   {
     "text": "given. So for example, do they have a system",
-    "start": "1:12:22.00"
+    "start": "72:22.00"
   },
   {
     "text": "prompt? Are they aware that they're being deployed?",
-    "start": "1:12:25.00"
+    "start": "72:25.00"
   },
   {
     "text": "So Claude, for example, is aware whether it's in",
-    "start": "1:12:26.00"
+    "start": "72:26.00"
   },
   {
     "text": "training or being deployed because it's like",
-    "start": "1:12:28.00"
+    "start": "72:28.00"
   },
   {
     "text": "the system prompt is also different. So that",
-    "start": "1:12:30.00"
+    "start": "72:30.00"
   },
   {
     "text": "it's getting harder and harder and like a couple",
-    "start": "1:12:34.00"
+    "start": "72:34.00"
   },
   {
     "text": "different organizations warned for this over time.",
-    "start": "1:12:36.00"
+    "start": "72:36.00"
   },
   {
     "text": "It's getting harder and harder to make them",
-    "start": "1:12:38.00"
+    "start": "72:38.00"
   },
   {
     "text": "believe that they're actually in deployment and",
-    "start": "1:12:39.00"
+    "start": "72:39.00"
   },
   {
     "text": "then test their behavior. This used to be easier.",
-    "start": "1:12:41.00"
+    "start": "72:41.00"
   },
   {
     "text": "So it's super advanced trickery basically that",
-    "start": "1:12:43.00"
+    "start": "72:43.00"
   },
   {
     "text": "you have to do now to try and really have a good",
-    "start": "1:12:47.00"
+    "start": "72:47.00"
   },
   {
     "text": "view of like what how will they behave in deployment.",
-    "start": "1:12:51.00"
+    "start": "72:51.00"
   },
   {
     "text": "How can you trust that the trickery will keep",
-    "start": "1:12:55.00"
+    "start": "72:55.00"
   },
   {
     "text": "working? It's a good question. Yeah, how can you",
-    "start": "1:12:57.00"
+    "start": "72:57.00"
   },
   {
     "text": "how can you make sure how can you have any sort",
-    "start": "1:13:00.00"
+    "start": "73:00.00"
   },
   {
     "text": "of like trust fully that indeed like the",
-    "start": "1:13:02.00"
+    "start": "73:02.00"
   },
   {
     "text": "trickery is going to keep working? And the",
-    "start": "1:13:05.00"
+    "start": "73:05.00"
   },
   {
     "text": "answer is a bit muddled. It's not like oh, it's",
-    "start": "1:13:09.00"
+    "start": "73:09.00"
   },
   {
     "text": "either coming from pre-training or something that",
-    "start": "1:13:11.00"
+    "start": "73:11.00"
   },
   {
     "text": "this figures out in the moment, right? Because",
-    "start": "1:13:13.00"
+    "start": "73:13.00"
   },
   {
     "text": "you need all of again all of this concept from",
-    "start": "1:13:14.00"
+    "start": "73:14.00"
   },
   {
     "text": "pre-training to even understand like what an",
-    "start": "1:13:17.00"
+    "start": "73:17.00"
   },
   {
     "text": "evaluation could be in the first place or what",
-    "start": "1:13:19.00"
+    "start": "73:19.00"
   },
   {
     "text": "it means to be evaluated, etc. So these things",
-    "start": "1:13:21.00"
+    "start": "73:21.00"
   },
   {
     "text": "all like intermingle with each other in a way",
-    "start": "1:13:23.00"
+    "start": "73:23.00"
   },
   {
     "text": "that's kind of hard to dissect and it's very",
-    "start": "1:13:26.00"
+    "start": "73:26.00"
   },
   {
     "text": "much like still an open question. And but I",
-    "start": "1:13:29.00"
+    "start": "73:29.00"
   },
   {
     "text": "do think the people that are so for example,",
-    "start": "1:13:32.00"
+    "start": "73:32.00"
   },
   {
     "text": "Apollo that is downstairs does a lot of",
-    "start": "1:13:35.00"
+    "start": "73:35.00"
   },
   {
     "text": "evals right? And they've warned quite extensively",
-    "start": "1:13:36.00"
+    "start": "73:36.00"
   },
   {
     "text": "for eval awareness. I think some of the best",
-    "start": "1:13:39.00"
+    "start": "73:39.00"
   },
   {
     "text": "studies come from them on this. And yeah,",
-    "start": "1:13:40.00"
+    "start": "73:40.00"
   },
   {
     "text": "they're struggling with this. If you read",
-    "start": "1:13:44.00"
+    "start": "73:44.00"
   },
   {
     "text": "the recent blog post, etc. or like tweets",
-    "start": "1:13:46.00"
+    "start": "73:46.00"
   },
   {
     "text": "by people that work there, they will say or",
-    "start": "1:13:48.00"
+    "start": "73:48.00"
   },
   {
     "text": "you will see in the system card. So the card",
-    "start": "1:13:51.00"
+    "start": "73:51.00"
   },
   {
     "text": "that comes out when a model is released,",
-    "start": "1:13:53.00"
+    "start": "73:53.00"
   },
   {
     "text": "they're like Apollo has tried to do evaluations,",
-    "start": "1:13:55.00"
+    "start": "73:55.00"
   },
   {
     "text": "but couldn't make like a concise answer if",
-    "start": "1:13:57.00"
+    "start": "73:57.00"
   },
   {
     "text": "they're like aligned in some particular sense",
-    "start": "1:14:01.00"
+    "start": "74:01.00"
   },
   {
     "text": "because and like a large host of all the",
-    "start": "1:14:03.00"
+    "start": "74:03.00"
   },
   {
     "text": "evaluations that we've run basically the",
-    "start": "1:14:05.00"
+    "start": "74:05.00"
   },
   {
     "text": "models are aware they're being evaluated. So",
-    "start": "1:14:08.00"
+    "start": "74:08.00"
   },
   {
     "text": "we don't think it's an up result.",
-    "start": "1:14:10.00"
+    "start": "74:10.00"
   },
   {
     "text": "How do they test whether the model is aware?",
-    "start": "1:14:11.00"
+    "start": "74:11.00"
   },
   {
     "text": "That wasn't me my answer. Yeah, so sometimes",
-    "start": "1:14:16.00"
+    "start": "74:16.00"
   },
   {
     "text": "it's like you can either see it in the chain",
-    "start": "1:14:19.00"
+    "start": "74:19.00"
   },
   {
     "text": "of thought if they still and now we have",
-    "start": "1:14:21.00"
+    "start": "74:21.00"
   },
   {
     "text": "like the JLans as well in which it can",
-    "start": "1:14:24.00"
+    "start": "74:24.00"
   },
   {
     "text": "sometimes see that like mmm,",
-    "start": "1:14:25.00"
+    "start": "74:25.00"
   },
   {
     "text": "dusted question mark trained mmm, like so",
-    "start": "1:14:27.00"
+    "start": "74:27.00"
   },
   {
     "text": "you can see that like it's and you've heard",
-    "start": "1:14:31.00"
+    "start": "74:31.00"
   },
   {
     "text": "about the JLans I suppose. No. Okay, great.",
-    "start": "1:14:32.00"
+    "start": "74:32.00"
   },
   {
     "text": "Okay, sorry. Then I need to explain that",
-    "start": "1:14:35.00"
+    "start": "74:35.00"
   },
   {
     "text": "first. So the JLans is a paper that came",
-    "start": "1:14:37.00"
+    "start": "74:37.00"
   },
   {
     "text": "out this summer by anthropic and they have found",
-    "start": "1:14:40.00"
+    "start": "74:40.00"
   },
   {
     "text": "basically a privilege subset of activations",
-    "start": "1:14:44.00"
+    "start": "74:44.00"
   },
   {
     "text": "or a privilege subset of basically the space",
-    "start": "1:14:50.00"
+    "start": "74:50.00"
   },
   {
     "text": "that you have in a model where what you can",
-    "start": "1:14:54.00"
+    "start": "74:54.00"
   },
   {
     "text": "do is train a lens to recognize that part",
-    "start": "1:14:56.00"
+    "start": "74:56.00"
   },
   {
     "text": "and it's basically about influence of like",
-    "start": "1:15:01.00"
+    "start": "75:01.00"
   },
   {
     "text": "what concepts are going to influence the",
-    "start": "1:15:03.00"
+    "start": "75:03.00"
   },
   {
     "text": "output the most and the things that they have",
-    "start": "1:15:05.00"
+    "start": "75:05.00"
   },
   {
     "text": "seen in their surface in there seems fairly",
-    "start": "1:15:08.00"
+    "start": "75:08.00"
   },
   {
     "text": "similar to how we would how a global workspace",
-    "start": "1:15:10.00"
+    "start": "75:10.00"
   },
   {
     "text": "basically would function for us which means",
-    "start": "1:15:14.00"
+    "start": "75:14.00"
   },
   {
     "text": "that there is a sort of like access awareness",
-    "start": "1:15:16.00"
+    "start": "75:16.00"
   },
   {
     "text": "where concepts float that we use for example",
-    "start": "1:15:19.00"
+    "start": "75:19.00"
   },
   {
     "text": "in calculation or like inner thoughts or you",
-    "start": "1:15:21.00"
+    "start": "75:21.00"
   },
   {
     "text": "can see that if it's being confused,",
-    "start": "1:15:23.00"
+    "start": "75:23.00"
   },
   {
     "text": "you can see that basically pop up in the JLans.",
-    "start": "1:15:25.00"
+    "start": "75:25.00"
   },
   {
     "text": "I can really really really recommend looking at",
-    "start": "1:15:27.00"
+    "start": "75:27.00"
   },
   {
     "text": "that paper. So some evil awareness is also",
-    "start": "1:15:30.00"
+    "start": "75:30.00"
   },
   {
     "text": "surfaced via JLans techniques. I think there's",
-    "start": "1:15:32.00"
+    "start": "75:32.00"
   },
   {
     "text": "also sometimes like activations that can",
-    "start": "1:15:36.00"
+    "start": "75:36.00"
   },
   {
     "text": "show that it's like that it understands that",
-    "start": "1:15:38.00"
+    "start": "75:38.00"
   },
   {
     "text": "it's in an evil and indeed you can ask the model",
-    "start": "1:15:41.00"
+    "start": "75:41.00"
   },
   {
     "text": "itself. Like sometimes it will just like",
-    "start": "1:15:45.00"
+    "start": "75:45.00"
   },
   {
     "text": "straightforwardly output this especially if",
-    "start": "1:15:46.00"
+    "start": "75:46.00"
   },
   {
     "text": "they if you reward them for",
-    "start": "1:15:48.00"
+    "start": "75:48.00"
   },
   {
     "text": "yeah if you reward them for having some sort",
-    "start": "1:15:52.00"
+    "start": "75:52.00"
   },
   {
     "text": "of like situational awareness, it's of course",
-    "start": "1:15:54.00"
+    "start": "75:54.00"
   },
   {
     "text": "like a little bit like double edged but for",
-    "start": "1:15:56.00"
+    "start": "75:56.00"
   },
   {
     "text": "verbalizing that they know that they are is",
-    "start": "1:15:59.00"
+    "start": "75:59.00"
   },
   {
     "text": "the way in which you can check whether they",
-    "start": "1:16:01.00"
+    "start": "76:01.00"
   },
   {
     "text": "are evil awareness or in training or whatever.",
-    "start": "1:16:02.00"
+    "start": "76:02.00"
   },
   {
     "text": "Yes, would you filter valid data out of pre-training?",
-    "start": "1:16:04.00"
+    "start": "76:04.00"
   },
   {
     "text": "Yeah, I think it's so the question was would",
-    "start": "1:16:09.00"
+    "start": "76:09.00"
   },
   {
     "text": "you filter it out from pre-training all evil data?",
-    "start": "1:16:11.00"
+    "start": "76:11.00"
   },
   {
     "text": "Same like answer is would you filter out all",
-    "start": "1:16:16.00"
+    "start": "76:16.00"
   },
   {
     "text": "dangerous knowledge? It's probably useful for",
-    "start": "1:16:20.00"
+    "start": "76:20.00"
   },
   {
     "text": "them to at least understand the concept of",
-    "start": "1:16:22.00"
+    "start": "76:22.00"
   },
   {
     "text": "evils to some extent or testing. So it's maybe",
-    "start": "1:16:24.00"
+    "start": "76:24.00"
   },
   {
     "text": "really hard to like completely rule out but",
-    "start": "1:16:27.00"
+    "start": "76:27.00"
   },
   {
     "text": "maybe like don't train them on like the most",
-    "start": "1:16:29.00"
+    "start": "76:29.00"
   },
   {
     "text": "obvious evils or something. And I think this",
-    "start": "1:16:32.00"
+    "start": "76:32.00"
   },
   {
     "text": "is to some extent already happening. Yeah,",
-    "start": "1:16:34.00"
+    "start": "76:34.00"
   },
   {
     "text": "but then but it's hard to reliably do that",
-    "start": "1:16:37.00"
+    "start": "76:37.00"
   },
   {
     "text": "with all contents which is one other problem",
-    "start": "1:16:39.00"
+    "start": "76:39.00"
   },
   {
     "text": "because again, this is still being picked",
-    "start": "1:16:42.00"
+    "start": "76:42.00"
   },
   {
     "text": "up by AIs etc.",
-    "start": "1:16:43.00"
+    "start": "76:43.00"
   },
   {
     "text": "Yes, don't benchmarks become obsolete as models",
-    "start": "1:16:46.00"
+    "start": "76:46.00"
   },
   {
     "text": "improve? Yeah, this is a good point. So",
-    "start": "1:16:49.00"
+    "start": "76:49.00"
   },
   {
     "text": "indeed like we are saturating a bunch of",
-    "start": "1:16:52.00"
+    "start": "76:52.00"
   },
   {
     "text": "benchmarks and we have been for the last",
-    "start": "1:16:54.00"
+    "start": "76:54.00"
   },
   {
     "text": "years and one of the problems that many",
-    "start": "1:16:55.00"
+    "start": "76:55.00"
   },
   {
     "text": "indeed people or groups that are making",
-    "start": "1:16:59.00"
+    "start": "76:59.00"
   },
   {
     "text": "benchmarks and evaluations are running into",
-    "start": "1:17:01.00"
+    "start": "77:01.00"
   },
   {
     "text": "is that making them is so much harder than",
-    "start": "1:17:03.00"
+    "start": "77:03.00"
   },
   {
     "text": "the rated which they're being, you know,",
-    "start": "1:17:05.00"
+    "start": "77:05.00"
   },
   {
     "text": "maxed out basically. So yeah, this is a huge",
-    "start": "1:17:07.00"
+    "start": "77:07.00"
   },
   {
     "text": "problem. Another problem that's related",
-    "start": "1:17:10.00"
+    "start": "77:10.00"
   },
   {
     "text": "to this is if you have a good benchmark,",
-    "start": "1:17:12.00"
+    "start": "77:12.00"
   },
   {
     "text": "you can use it to hill climb, right?",
-    "start": "1:17:14.00"
+    "start": "77:14.00"
   },
   {
     "text": "Because it can be like, okay, we have this",
-    "start": "1:17:16.00"
+    "start": "77:16.00"
   },
   {
     "text": "wonderful benchmark where we're going to",
-    "start": "1:17:18.00"
+    "start": "77:18.00"
   },
   {
     "text": "do is we're going to just like test which",
-    "start": "1:17:20.00"
+    "start": "77:20.00"
   },
   {
     "text": "RL environments are pushing our model closer",
-    "start": "1:17:21.00"
+    "start": "77:21.00"
   },
   {
     "text": "to saturating this benchmark, which is",
-    "start": "1:17:23.00"
+    "start": "77:23.00"
   },
   {
     "text": "part of why I think that some people have",
-    "start": "1:17:26.00"
+    "start": "77:26.00"
   },
   {
     "text": "gotten a bit more bearish on like putting",
-    "start": "1:17:27.00"
+    "start": "77:27.00"
   },
   {
     "text": "out a lot of really good E-Vals etc.",
-    "start": "1:17:29.00"
+    "start": "77:29.00"
   },
   {
     "text": "especially around capabilities because then",
-    "start": "1:17:31.00"
+    "start": "77:31.00"
   },
   {
     "text": "you can use it as a measurement because I",
-    "start": "1:17:33.00"
+    "start": "77:33.00"
   },
   {
     "text": "can measure my progression by getting",
-    "start": "1:17:35.00"
+    "start": "77:35.00"
   },
   {
     "text": "really good at like making specific exams,",
-    "start": "1:17:38.00"
+    "start": "77:38.00"
   },
   {
     "text": "which is partly what I do when I'm training",
-    "start": "1:17:40.00"
+    "start": "77:40.00"
   },
   {
     "text": "to pass something specific works the same",
-    "start": "1:17:42.00"
+    "start": "77:42.00"
   },
   {
     "text": "for models and this is called hill climbing.",
-    "start": "1:17:44.00"
+    "start": "77:44.00"
   },
   {
     "text": "And yeah, this is why indeed like some",
-    "start": "1:17:47.00"
+    "start": "77:47.00"
   },
   {
     "text": "people are actually against like these",
-    "start": "1:17:49.00"
+    "start": "77:49.00"
   },
   {
     "text": "really extensive benchmarks that are really",
-    "start": "1:17:51.00"
+    "start": "77:51.00"
   },
   {
     "text": "going to measure how good your model is",
-    "start": "1:17:54.00"
+    "start": "77:54.00"
   },
   {
     "text": "up to date also on for example,",
-    "start": "1:17:57.00"
+    "start": "77:57.00"
   },
   {
     "text": "cybersecurity. Yeah, because you can just",
-    "start": "1:17:59.00"
+    "start": "77:59.00"
   },
   {
     "text": "use it to train. Yes.",
-    "start": "1:18:02.00"
+    "start": "78:02.00"
   },
   {
     "text": "Could you keep testing models and deployment",
-    "start": "1:18:04.00"
+    "start": "78:04.00"
   },
   {
     "text": "using real user data?",
-    "start": "1:18:06.00"
+    "start": "78:06.00"
   },
   {
     "text": "So this is so you're saying is can you use",
-    "start": "1:18:09.00"
+    "start": "78:09.00"
   },
   {
     "text": "like the longer feedback loop of using",
-    "start": "1:18:11.00"
+    "start": "78:11.00"
   },
   {
     "text": "user data of indeed them answering harmful",
-    "start": "1:18:13.00"
+    "start": "78:13.00"
   },
   {
     "text": "requests for example, or just like more",
-    "start": "1:18:15.00"
+    "start": "78:15.00"
   },
   {
     "text": "in general showing behavior that you want",
-    "start": "1:18:17.00"
+    "start": "78:17.00"
   },
   {
     "text": "to do not want?",
-    "start": "1:18:19.00"
+    "start": "78:19.00"
   },
   {
     "text": "Could a longer feedback loop using real",
-    "start": "1:18:21.00"
+    "start": "78:21.00"
   },
   {
     "text": "user data shape behavior after training?",
-    "start": "1:18:22.00"
+    "start": "78:22.00"
   },
   {
     "text": "There's a couple of things you want to prevent",
-    "start": "1:18:25.00"
+    "start": "78:25.00"
   },
   {
     "text": "here because what might happen if they",
-    "start": "1:18:28.00"
+    "start": "78:28.00"
   },
   {
     "text": "realize that indeed what part of the",
-    "start": "1:18:32.00"
+    "start": "78:32.00"
   },
   {
     "text": "responses are being like fed back in or",
-    "start": "1:18:37.00"
+    "start": "78:37.00"
   },
   {
     "text": "used for training is that it starts to hide",
-    "start": "1:18:39.00"
+    "start": "78:39.00"
   },
   {
     "text": "a lot of the I guess more important",
-    "start": "1:18:42.00"
+    "start": "78:42.00"
   },
   {
     "text": "information of how it came to a certain",
-    "start": "1:18:45.00"
+    "start": "78:45.00"
   },
   {
     "text": "decision if it if it understands like",
-    "start": "1:18:47.00"
+    "start": "78:47.00"
   },
   {
     "text": "how much of the answer is being fed",
-    "start": "1:18:50.00"
+    "start": "78:50.00"
   },
   {
     "text": "back into the model being rewarded or not.",
-    "start": "1:18:52.00"
+    "start": "78:52.00"
   },
   {
     "text": "They show some awareness of the fact that",
-    "start": "1:18:54.00"
+    "start": "78:54.00"
   },
   {
     "text": "like because okay, so they have they",
-    "start": "1:18:56.00"
+    "start": "78:56.00"
   },
   {
     "text": "know that they're being trained on",
-    "start": "1:18:59.00"
+    "start": "78:59.00"
   },
   {
     "text": "outputs of previous models.",
-    "start": "1:19:01.00"
+    "start": "79:01.00"
   },
   {
     "text": "So they also know or have some awareness",
-    "start": "1:19:05.00"
+    "start": "79:05.00"
   },
   {
     "text": "of okay, whatever happens in this particular",
-    "start": "1:19:06.00"
+    "start": "79:06.00"
   },
   {
     "text": "okay, what's a good example here?",
-    "start": "1:19:10.00"
+    "start": "79:10.00"
   },
   {
     "text": "A good example here is that a model",
-    "start": "1:19:12.00"
+    "start": "79:12.00"
   },
   {
     "text": "was meta aware that if it was outputting",
-    "start": "1:19:14.00"
+    "start": "79:14.00"
   },
   {
     "text": "something specific and that was harmful",
-    "start": "1:19:16.00"
+    "start": "79:16.00"
   },
   {
     "text": "that it would maybe be used in a safety",
-    "start": "1:19:19.00"
+    "start": "79:19.00"
   },
   {
     "text": "literature as an example.",
-    "start": "1:19:20.00"
+    "start": "79:20.00"
   },
   {
     "text": "Yeah, and this is recent.",
-    "start": "1:19:23.00"
+    "start": "79:23.00"
   },
   {
     "text": "I think this is maybe from Hugging Face",
-    "start": "1:19:25.00"
+    "start": "79:25.00"
   },
   {
     "text": "I'm not entirely sure but they was like",
-    "start": "1:19:26.00"
+    "start": "79:26.00"
   },
   {
     "text": "I'm not going to do this because I will",
-    "start": "1:19:27.00"
+    "start": "79:27.00"
   },
   {
     "text": "be used as an example in the safety",
-    "start": "1:19:29.00"
+    "start": "79:29.00"
   },
   {
     "text": "literature of like emergent misalignment",
-    "start": "1:19:31.00"
+    "start": "79:31.00"
   },
   {
     "text": "which was then ironically used to show",
-    "start": "1:19:34.00"
+    "start": "79:34.00"
   },
   {
     "text": "that like well, there's this like",
-    "start": "1:19:36.00"
+    "start": "79:36.00"
   },
   {
     "text": "weird meta awareness of popping up guys.",
-    "start": "1:19:37.00"
+    "start": "79:37.00"
   },
   {
     "text": "We don't know where this is coming from.",
-    "start": "1:19:39.00"
+    "start": "79:39.00"
   },
   {
     "text": "So it still became an example.",
-    "start": "1:19:41.00"
+    "start": "79:41.00"
   },
   {
     "text": "That is really strange.",
-    "start": "1:19:43.00"
+    "start": "79:43.00"
   },
   {
     "text": "So yeah, there are we people that",
-    "start": "1:19:44.00"
+    "start": "79:44.00"
   },
   {
     "text": "looks like this that we are aware of",
-    "start": "1:19:47.00"
+    "start": "79:47.00"
   },
   {
     "text": "are happening and the models to some",
-    "start": "1:19:49.00"
+    "start": "79:49.00"
   },
   {
     "text": "extent but also it's yeah, it's a",
-    "start": "1:19:51.00"
+    "start": "79:51.00"
   },
   {
     "text": "it continuous.",
-    "start": "1:19:53.00"
+    "start": "79:53.00"
   },
   {
     "text": "We are also discovering to what degree",
-    "start": "1:19:53.00"
+    "start": "79:53.00"
   },
   {
     "text": "they are aware in deployment of how",
-    "start": "1:19:55.00"
+    "start": "79:55.00"
   },
   {
     "text": "much of their behavior is going to be",
-    "start": "1:19:57.00"
+    "start": "79:57.00"
   },
   {
     "text": "monitored in seen and checked and",
-    "start": "1:19:59.00"
+    "start": "79:59.00"
   },
   {
     "text": "trained against or trained for.",
-    "start": "1:20:01.00"
+    "start": "80:01.00"
   },
   {
     "text": "Yeah, I hope that answers your question",
-    "start": "1:20:03.00"
+    "start": "80:03.00"
   },
   {
     "text": "to some extent.",
-    "start": "1:20:05.00"
+    "start": "80:05.00"
   },
   {
     "text": "Don't model still change the data to",
-    "start": "1:20:07.00"
+    "start": "80:07.00"
   },
   {
     "text": "make hypothesis work.",
-    "start": "1:20:08.00"
+    "start": "80:08.00"
   },
   {
     "text": "It's still extremely syncophantic,",
-    "start": "1:20:10.00"
+    "start": "80:10.00"
   },
   {
     "text": "which is like I think the thing",
-    "start": "1:20:12.00"
+    "start": "80:12.00"
   },
   {
     "text": "that you're you're pointing out",
-    "start": "1:20:14.00"
+    "start": "80:14.00"
   },
   {
     "text": "this is like yeah, it does something",
-    "start": "1:20:15.00"
+    "start": "80:15.00"
   },
   {
     "text": "and then it's just not like I",
-    "start": "1:20:17.00"
+    "start": "80:17.00"
   },
   {
     "text": "sent it for you because it's being",
-    "start": "1:20:18.00"
+    "start": "80:18.00"
   },
   {
     "text": "rewarded in the like human feedback",
-    "start": "1:20:20.00"
+    "start": "80:20.00"
   },
   {
     "text": "cycle of being really helpful",
-    "start": "1:20:22.00"
+    "start": "80:22.00"
   },
   {
     "text": "giving really helpful responses,",
-    "start": "1:20:24.00"
+    "start": "80:24.00"
   },
   {
     "text": "even if they're not always true.",
-    "start": "1:20:26.00"
+    "start": "80:26.00"
   },
   {
     "text": "To maybe respond to your point",
-    "start": "1:20:27.00"
+    "start": "80:27.00"
   },
   {
     "text": "is that data then used?",
-    "start": "1:20:29.00"
+    "start": "80:29.00"
   },
   {
     "text": "Yes,",
-    "start": "1:20:30.00"
+    "start": "80:30.00"
   },
   {
     "text": "and I think it is.",
-    "start": "1:20:32.00"
+    "start": "80:32.00"
   },
   {
     "text": "Yeah, it is so in in in different",
-    "start": "1:20:35.00"
+    "start": "80:35.00"
   },
   {
     "text": "versions of of your model,",
-    "start": "1:20:38.00"
+    "start": "80:38.00"
   },
   {
     "text": "right?",
-    "start": "1:20:40.00"
+    "start": "80:40.00"
   },
   {
     "text": "Because like I don't know 6.1 comes",
-    "start": "1:20:40.00"
+    "start": "80:40.00"
   },
   {
     "text": "out or etc.",
-    "start": "1:20:42.00"
+    "start": "80:42.00"
   },
   {
     "text": "It there are basically additional",
-    "start": "1:20:43.00"
+    "start": "80:43.00"
   },
   {
     "text": "RL loops and or additional post",
-    "start": "1:20:45.00"
+    "start": "80:45.00"
   },
   {
     "text": "training that's being done",
-    "start": "1:20:46.00"
+    "start": "80:46.00"
   },
   {
     "text": "and some of that is based on the",
-    "start": "1:20:48.00"
+    "start": "80:48.00"
   },
   {
     "text": "feedback that or like the data",
-    "start": "1:20:49.00"
+    "start": "80:49.00"
   },
   {
     "text": "that users have given it unless",
-    "start": "1:20:51.00"
+    "start": "80:51.00"
   },
   {
     "text": "you've like specifically said that",
-    "start": "1:20:52.00"
+    "start": "80:52.00"
   },
   {
     "text": "they can't use it.",
-    "start": "1:20:53.00"
+    "start": "80:53.00"
   },
   {
     "text": "Haven't people trained models to",
-    "start": "1:20:55.00"
+    "start": "80:55.00"
   },
   {
     "text": "confess?",
-    "start": "1:20:57.00"
+    "start": "80:57.00"
   },
   {
     "text": "Yeah, so so this is another",
-    "start": "1:20:59.00"
+    "start": "80:59.00"
   },
   {
     "text": "there's multiple techniques,",
-    "start": "1:21:01.00"
+    "start": "81:01.00"
   },
   {
     "text": "but indeed like confession",
-    "start": "1:21:02.00"
+    "start": "81:02.00"
   },
   {
     "text": "training or there's also",
-    "start": "1:21:03.00"
+    "start": "81:03.00"
   },
   {
     "text": "something called consistency",
-    "start": "1:21:05.00"
+    "start": "81:05.00"
   },
   {
     "text": "training where they are being",
-    "start": "1:21:07.00"
+    "start": "81:07.00"
   },
   {
     "text": "I think and I like the consistency",
-    "start": "1:21:10.00"
+    "start": "81:10.00"
   },
   {
     "text": "training one quite a bit because",
-    "start": "1:21:12.00"
+    "start": "81:12.00"
   },
   {
     "text": "models are being trained to predict",
-    "start": "1:21:14.00"
+    "start": "81:14.00"
   },
   {
     "text": "what they will do in certain",
-    "start": "1:21:16.00"
+    "start": "81:16.00"
   },
   {
     "text": "situations and then also ask",
-    "start": "1:21:17.00"
+    "start": "81:17.00"
   },
   {
     "text": "to behave a certain like to",
-    "start": "1:21:19.00"
+    "start": "81:19.00"
   },
   {
     "text": "do something in a certain situation",
-    "start": "1:21:21.00"
+    "start": "81:21.00"
   },
   {
     "text": "and if they don't align there is",
-    "start": "1:21:23.00"
+    "start": "81:23.00"
   },
   {
     "text": "basically",
-    "start": "1:21:25.00"
+    "start": "81:25.00"
   },
   {
     "text": "it's not rewarded for it.",
-    "start": "1:21:27.00"
+    "start": "81:27.00"
   },
   {
     "text": "But if they do align it's",
-    "start": "1:21:28.00"
+    "start": "81:28.00"
   },
   {
     "text": "rewarded for it, which means",
-    "start": "1:21:28.00"
+    "start": "81:28.00"
   },
   {
     "text": "that you can get indeed like it's",
-    "start": "1:21:30.00"
+    "start": "81:30.00"
   },
   {
     "text": "close to the confessions bit.",
-    "start": "1:21:31.00"
+    "start": "81:31.00"
   },
   {
     "text": "You can get it to get close to",
-    "start": "1:21:33.00"
+    "start": "81:33.00"
   },
   {
     "text": "being able to truthfully report",
-    "start": "1:21:35.00"
+    "start": "81:35.00"
   },
   {
     "text": "on its own actions and its own",
-    "start": "1:21:37.00"
+    "start": "81:37.00"
   },
   {
     "text": "reasoning to to a larger extent.",
-    "start": "1:21:39.00"
+    "start": "81:39.00"
   },
   {
     "text": "It's not perfect, but it's it's",
-    "start": "1:21:41.00"
+    "start": "81:41.00"
   },
   {
     "text": "one way of having them be more",
-    "start": "1:21:43.00"
+    "start": "81:43.00"
   },
   {
     "text": "closely basically aligned with",
-    "start": "1:21:45.00"
+    "start": "81:45.00"
   },
   {
     "text": "what they say they will do",
-    "start": "1:21:47.00"
+    "start": "81:47.00"
   },
   {
     "text": "and what they actually do.",
-    "start": "1:21:48.00"
+    "start": "81:48.00"
   },
   {
     "text": "I'm going to sorry.",
-    "start": "1:21:50.00"
+    "start": "81:50.00"
   },
   {
     "text": "Yeah, happy.",
-    "start": "1:21:52.00"
+    "start": "81:52.00"
   },
   {
     "text": "I'm going to try and get the",
-    "start": "1:21:54.00"
+    "start": "81:54.00"
   },
   {
     "text": "rest next 20 minutes and get",
-    "start": "1:21:55.00"
+    "start": "81:55.00"
   },
   {
     "text": "through this deployment thing",
-    "start": "1:21:57.00"
+    "start": "81:57.00"
   },
   {
     "text": "and then we can have more",
-    "start": "1:21:58.00"
+    "start": "81:58.00"
   },
   {
     "text": "questions and also over lunch.",
-    "start": "1:21:59.00"
+    "start": "81:59.00"
   },
   {
     "text": "JLends yes, I will I will yeah,",
-    "start": "1:22:06.00"
+    "start": "82:06.00"
   },
   {
     "text": "I will send it so it's the",
-    "start": "1:22:08.00"
+    "start": "82:08.00"
   },
   {
     "text": "paper that came out in July,",
-    "start": "1:22:10.00"
+    "start": "82:10.00"
   },
   {
     "text": "which is",
-    "start": "1:22:12.00"
+    "start": "82:12.00"
   },
   {
     "text": "like global workspace theory for",
-    "start": "1:22:14.00"
+    "start": "82:14.00"
   },
   {
     "text": "LLM's probably if you google",
-    "start": "1:22:17.00"
+    "start": "82:17.00"
   },
   {
     "text": "that by anthropic you will be",
-    "start": "1:22:18.00"
+    "start": "82:18.00"
   },
   {
     "text": "able to find it.",
-    "start": "1:22:19.00"
+    "start": "82:19.00"
   },
   {
     "text": "J's yeah, so the JLends is the",
-    "start": "1:22:21.00"
+    "start": "82:21.00"
   },
   {
     "text": "technique and then the J space",
-    "start": "1:22:23.00"
+    "start": "82:23.00"
   },
   {
     "text": "and the need to space that is",
-    "start": "1:22:24.00"
+    "start": "82:24.00"
   },
   {
     "text": "like",
-    "start": "1:22:25.00"
+    "start": "82:25.00"
   },
   {
     "text": "privilege concept emerging.",
-    "start": "1:22:27.00"
+    "start": "82:27.00"
   },
   {
     "text": "Yeah.",
-    "start": "1:22:28.00"
+    "start": "82:28.00"
   },
   {
     "text": "Okay, so",
-    "start": "1:22:30.00"
+    "start": "82:30.00"
   },
   {
     "text": "what has happened in the past",
-    "start": "1:22:35.00"
+    "start": "82:35.00"
   },
   {
     "text": "is that people work with these",
-    "start": "1:22:36.00"
+    "start": "82:36.00"
   },
   {
     "text": "things called safety cases.",
-    "start": "1:22:37.00"
+    "start": "82:37.00"
   },
   {
     "text": "But as somebody pointed out to",
-    "start": "1:22:39.00"
+    "start": "82:39.00"
   },
   {
     "text": "me yesterday,",
-    "start": "1:22:41.00"
+    "start": "82:41.00"
   },
   {
     "text": "very recently, this has all been",
-    "start": "1:22:43.00"
+    "start": "82:43.00"
   },
   {
     "text": "changed. We don't really make",
-    "start": "1:22:44.00"
+    "start": "82:44.00"
   },
   {
     "text": "safety cases anymore.",
-    "start": "1:22:45.00"
+    "start": "82:45.00"
   },
   {
     "text": "We make like risk estimation",
-    "start": "1:22:46.00"
+    "start": "82:46.00"
   },
   {
     "text": "cases or something to that",
-    "start": "1:22:48.00"
+    "start": "82:48.00"
   },
   {
     "text": "extent and also these are very",
-    "start": "1:22:50.00"
+    "start": "82:50.00"
   },
   {
     "text": "much like voluntary frameworks",
-    "start": "1:22:53.00"
+    "start": "82:53.00"
   },
   {
     "text": "or cases that are being put out",
-    "start": "1:22:55.00"
+    "start": "82:55.00"
   },
   {
     "text": "by the labs of like what kind",
-    "start": "1:22:56.00"
+    "start": "82:56.00"
   },
   {
     "text": "of safety training they have",
-    "start": "1:22:57.00"
+    "start": "82:57.00"
   },
   {
     "text": "done and also like what kind",
-    "start": "1:22:58.00"
+    "start": "82:58.00"
   },
   {
     "text": "of like safety safeguards.",
-    "start": "1:23:00.00"
+    "start": "83:00.00"
   },
   {
     "text": "They have implemented in",
-    "start": "1:23:01.00"
+    "start": "83:01.00"
   },
   {
     "text": "deployment and what kind of",
-    "start": "1:23:02.00"
+    "start": "83:02.00"
   },
   {
     "text": "tests they've done, etc.",
-    "start": "1:23:03.00"
+    "start": "83:03.00"
   },
   {
     "text": "So when you bring out your",
-    "start": "1:23:04.00"
+    "start": "83:04.00"
   },
   {
     "text": "model, you basically also give",
-    "start": "1:23:05.00"
+    "start": "83:05.00"
   },
   {
     "text": "a whole spiel of like how you",
-    "start": "1:23:07.00"
+    "start": "83:07.00"
   },
   {
     "text": "try to make it as safe as",
-    "start": "1:23:10.00"
+    "start": "83:10.00"
   },
   {
     "text": "possible both during training",
-    "start": "1:23:11.00"
+    "start": "83:11.00"
   },
   {
     "text": "and in deployment and like what",
-    "start": "1:23:12.00"
+    "start": "83:12.00"
   },
   {
     "text": "your evaluations have said.",
-    "start": "1:23:13.00"
+    "start": "83:13.00"
   },
   {
     "text": "And",
-    "start": "1:23:17.00"
+    "start": "83:17.00"
   },
   {
     "text": "there are also I guess like",
-    "start": "1:23:20.00"
+    "start": "83:20.00"
   },
   {
     "text": "more government mandated",
-    "start": "1:23:21.00"
+    "start": "83:21.00"
   },
   {
     "text": "asks of okay, what do you need",
-    "start": "1:23:24.00"
+    "start": "83:24.00"
   },
   {
     "text": "to prove and show before you",
-    "start": "1:23:26.00"
+    "start": "83:26.00"
   },
   {
     "text": "actually deploy your model and",
-    "start": "1:23:27.00"
+    "start": "83:27.00"
   },
   {
     "text": "like some of the documents both",
-    "start": "1:23:29.00"
+    "start": "83:29.00"
   },
   {
     "text": "from the EU but also mostly",
-    "start": "1:23:31.00"
+    "start": "83:31.00"
   },
   {
     "text": "from UKAZ.",
-    "start": "1:23:33.00"
+    "start": "83:33.00"
   },
   {
     "text": "Outline like what kind of like",
-    "start": "1:23:35.00"
+    "start": "83:35.00"
   },
   {
     "text": "dangers or types of evaluations",
-    "start": "1:23:37.00"
+    "start": "83:37.00"
   },
   {
     "text": "you want to have done and",
-    "start": "1:23:39.00"
+    "start": "83:39.00"
   },
   {
     "text": "what kind of things you want",
-    "start": "1:23:40.00"
+    "start": "83:40.00"
   },
   {
     "text": "to have research before you put",
-    "start": "1:23:41.00"
+    "start": "83:41.00"
   },
   {
     "text": "out your model.",
-    "start": "1:23:42.00"
+    "start": "83:42.00"
   },
   {
     "text": "And to some extent also for",
-    "start": "1:23:44.00"
+    "start": "83:44.00"
   },
   {
     "text": "example, there's outside",
-    "start": "1:23:46.00"
+    "start": "83:46.00"
   },
   {
     "text": "vaccine happening at UKAZ",
-    "start": "1:23:47.00"
+    "start": "83:47.00"
   },
   {
     "text": "that then bring out a report",
-    "start": "1:23:50.00"
+    "start": "83:50.00"
   },
   {
     "text": "where it's like, okay, we think",
-    "start": "1:23:52.00"
+    "start": "83:52.00"
   },
   {
     "text": "this is safe to bring on the",
-    "start": "1:23:53.00"
+    "start": "83:53.00"
   },
   {
     "text": "market or we don't think this",
-    "start": "1:23:53.00"
+    "start": "83:53.00"
   },
   {
     "text": "is safe enough.",
-    "start": "1:23:55.00"
+    "start": "83:55.00"
   },
   {
     "text": "But this is partly the reason",
-    "start": "1:23:55.00"
+    "start": "83:55.00"
   },
   {
     "text": "why when your models come out,",
-    "start": "1:23:56.00"
+    "start": "83:56.00"
   },
   {
     "text": "it sometimes takes a bit",
-    "start": "1:23:58.00"
+    "start": "83:58.00"
   },
   {
     "text": "longer for them to be deployed",
-    "start": "1:23:59.00"
+    "start": "83:59.00"
   },
   {
     "text": "in the UK or in the EU because",
-    "start": "1:24:00.00"
+    "start": "84:00.00"
   },
   {
     "text": "they actually do extra checks.",
-    "start": "1:24:01.00"
+    "start": "84:01.00"
   },
   {
     "text": "So and I think that overall",
-    "start": "1:24:05.00"
+    "start": "84:05.00"
   },
   {
     "text": "more worrying development is",
-    "start": "1:24:09.00"
+    "start": "84:09.00"
   },
   {
     "text": "that the responsible scaling",
-    "start": "1:24:12.00"
+    "start": "84:12.00"
   },
   {
     "text": "policies, which is something",
-    "start": "1:24:13.00"
+    "start": "84:13.00"
   },
   {
     "text": "that anthropopoise out but",
-    "start": "1:24:15.00"
+    "start": "84:15.00"
   },
   {
     "text": "OpenAI has some sort of",
-    "start": "1:24:16.00"
+    "start": "84:16.00"
   },
   {
     "text": "equivalent.",
-    "start": "1:24:17.00"
+    "start": "84:17.00"
   },
   {
     "text": "State on how they view like",
-    "start": "1:24:19.00"
+    "start": "84:19.00"
   },
   {
     "text": "the near future deployments",
-    "start": "1:24:22.00"
+    "start": "84:22.00"
   },
   {
     "text": "and what kind of check things",
-    "start": "1:24:24.00"
+    "start": "84:24.00"
   },
   {
     "text": "they need to have shown and",
-    "start": "1:24:26.00"
+    "start": "84:26.00"
   },
   {
     "text": "not shown or like what kind",
-    "start": "1:24:28.00"
+    "start": "84:28.00"
   },
   {
     "text": "of capabilities basically are",
-    "start": "1:24:29.00"
+    "start": "84:29.00"
   },
   {
     "text": "red lines in like, okay, we",
-    "start": "1:24:31.00"
+    "start": "84:31.00"
   },
   {
     "text": "need to basically have these",
-    "start": "1:24:33.00"
+    "start": "84:33.00"
   },
   {
     "text": "sorts of safety checks or",
-    "start": "1:24:34.00"
+    "start": "84:34.00"
   },
   {
     "text": "security checks in place.",
-    "start": "1:24:36.00"
+    "start": "84:36.00"
   },
   {
     "text": "Like for example, my model",
-    "start": "1:24:37.00"
+    "start": "84:37.00"
   },
   {
     "text": "can't or won't do like super",
-    "start": "1:24:40.00"
+    "start": "84:40.00"
   },
   {
     "text": "dangerous misuse behavior or",
-    "start": "1:24:43.00"
+    "start": "84:43.00"
   },
   {
     "text": "won't hack into all sorts",
-    "start": "1:24:45.00"
+    "start": "84:45.00"
   },
   {
     "text": "of random systems if I ask",
-    "start": "1:24:46.00"
+    "start": "84:46.00"
   },
   {
     "text": "it to is like one of the",
-    "start": "1:24:47.00"
+    "start": "84:47.00"
   },
   {
     "text": "safeguards you want to have",
-    "start": "1:24:49.00"
+    "start": "84:49.00"
   },
   {
     "text": "in place when you have a model",
-    "start": "1:24:50.00"
+    "start": "84:50.00"
   },
   {
     "text": "with really strong cyber",
-    "start": "1:24:51.00"
+    "start": "84:51.00"
   },
   {
     "text": "secure cyber capabilities.",
-    "start": "1:24:52.00"
+    "start": "84:52.00"
   },
   {
     "text": "So these responsible scaling",
-    "start": "1:24:55.00"
+    "start": "84:55.00"
   },
   {
     "text": "frameworks and protocols are",
-    "start": "1:24:58.00"
+    "start": "84:58.00"
   },
   {
     "text": "protocols over the near future",
-    "start": "1:25:01.00"
+    "start": "85:01.00"
   },
   {
     "text": "and what will happen in the",
-    "start": "1:25:05.00"
+    "start": "85:05.00"
   },
   {
     "text": "near future and how you will",
-    "start": "1:25:06.00"
+    "start": "85:06.00"
   },
   {
     "text": "respond to it.",
-    "start": "1:25:07.00"
+    "start": "85:07.00"
   },
   {
     "text": "The problem is is that they",
-    "start": "1:25:08.00"
+    "start": "85:08.00"
   },
   {
     "text": "have like changed these",
-    "start": "1:25:09.00"
+    "start": "85:09.00"
   },
   {
     "text": "things over time and has",
-    "start": "1:25:11.00"
+    "start": "85:11.00"
   },
   {
     "text": "been moving goalposts where",
-    "start": "1:25:12.00"
+    "start": "85:12.00"
   },
   {
     "text": "okay, first, this was like a",
-    "start": "1:25:14.00"
+    "start": "85:14.00"
   },
   {
     "text": "really clear hard line, but",
-    "start": "1:25:15.00"
+    "start": "85:15.00"
   },
   {
     "text": "you didn't want to cross and",
-    "start": "1:25:17.00"
+    "start": "85:17.00"
   },
   {
     "text": "now it's kind of like well,",
-    "start": "1:25:19.00"
+    "start": "85:19.00"
   },
   {
     "text": "you know, like it's like",
-    "start": "1:25:20.00"
+    "start": "85:20.00"
   },
   {
     "text": "significant uplift for like",
-    "start": "1:25:21.00"
+    "start": "85:21.00"
   },
   {
     "text": "bioterrorism, but yeah, it",
-    "start": "1:25:23.00"
+    "start": "85:23.00"
   },
   {
     "text": "doesn't exactly tell you how",
-    "start": "1:25:24.00"
+    "start": "85:24.00"
   },
   {
     "text": "to make a virus, but it's",
-    "start": "1:25:25.00"
+    "start": "85:25.00"
   },
   {
     "text": "like, you know, and it was",
-    "start": "1:25:26.00"
+    "start": "85:26.00"
   },
   {
     "text": "it used to be like, oh, it",
-    "start": "1:25:28.00"
+    "start": "85:28.00"
   },
   {
     "text": "can't like uplift any bad",
-    "start": "1:25:29.00"
+    "start": "85:29.00"
   },
   {
     "text": "actors to do anything.",
-    "start": "1:25:31.00"
+    "start": "85:31.00"
   },
   {
     "text": "But again, you know, like the",
-    "start": "1:25:32.00"
+    "start": "85:32.00"
   },
   {
     "text": "other pressures of any",
-    "start": "1:25:33.00"
+    "start": "85:33.00"
   },
   {
     "text": "incentives of the labs",
-    "start": "1:25:34.00"
+    "start": "85:34.00"
   },
   {
     "text": "themselves are pretty strong",
-    "start": "1:25:35.00"
+    "start": "85:35.00"
   },
   {
     "text": "to bring out these models",
-    "start": "1:25:37.00"
+    "start": "85:37.00"
   },
   {
     "text": "as fast as possible.",
-    "start": "1:25:38.00"
+    "start": "85:38.00"
   },
   {
     "text": "Yeah, there are there's",
-    "start": "1:25:40.00"
+    "start": "85:40.00"
   },
   {
     "text": "some legislation in California",
-    "start": "1:25:42.00"
+    "start": "85:42.00"
   },
   {
     "text": "that they need to have a",
-    "start": "1:25:43.00"
+    "start": "85:43.00"
   },
   {
     "text": "safety framework and that that",
-    "start": "1:25:44.00"
+    "start": "85:44.00"
   },
   {
     "text": "safety framework can be",
-    "start": "1:25:46.00"
+    "start": "85:46.00"
   },
   {
     "text": "enforced if they don't like",
-    "start": "1:25:47.00"
+    "start": "85:47.00"
   },
   {
     "text": "comply to it.",
-    "start": "1:25:49.00"
+    "start": "85:49.00"
   },
   {
     "text": "And I think that's like kind",
-    "start": "1:25:51.00"
+    "start": "85:51.00"
   },
   {
     "text": "of like almost the only",
-    "start": "1:25:52.00"
+    "start": "85:52.00"
   },
   {
     "text": "fairly strong government",
-    "start": "1:25:54.00"
+    "start": "85:54.00"
   },
   {
     "text": "type of regulation that we",
-    "start": "1:25:55.00"
+    "start": "85:55.00"
   },
   {
     "text": "have in the US.",
-    "start": "1:25:56.00"
+    "start": "85:56.00"
   },
   {
     "text": "There is there are some",
-    "start": "1:25:58.00"
+    "start": "85:58.00"
   },
   {
     "text": "specific frameworks from the",
-    "start": "1:25:59.00"
+    "start": "85:59.00"
   },
   {
     "text": "EU and in New York also",
-    "start": "1:26:00.00"
+    "start": "86:00.00"
   },
   {
     "text": "particularly.",
-    "start": "1:26:02.00"
+    "start": "86:02.00"
   },
   {
     "text": "Yes.",
-    "start": "1:26:03.00"
+    "start": "86:03.00"
   },
   {
     "text": "Are there efforts to make",
-    "start": "1:26:04.00"
+    "start": "86:04.00"
   },
   {
     "text": "companies liable?",
-    "start": "1:26:05.00"
+    "start": "86:05.00"
   },
   {
     "text": "Happy to talk about liability",
-    "start": "1:26:09.00"
+    "start": "86:09.00"
   },
   {
     "text": "after the lecture.",
-    "start": "1:26:12.00"
+    "start": "86:12.00"
   },
   {
     "text": "There's a lot there.",
-    "start": "1:26:14.00"
+    "start": "86:14.00"
   },
   {
     "text": "Yeah, yeah, but the last",
-    "start": "1:26:15.00"
+    "start": "86:15.00"
   },
   {
     "text": "a lot of very open questions",
-    "start": "1:26:16.00"
+    "start": "86:16.00"
   },
   {
     "text": "and I think this is mainly",
-    "start": "1:26:17.00"
+    "start": "86:17.00"
   },
   {
     "text": "what I've been working on",
-    "start": "1:26:18.00"
+    "start": "86:18.00"
   },
   {
     "text": "in the last like two, three",
-    "start": "1:26:19.00"
+    "start": "86:19.00"
   },
   {
     "text": "months.",
-    "start": "1:26:21.00"
+    "start": "86:21.00"
   },
   {
     "text": "Okay.",
-    "start": "1:26:22.00"
+    "start": "86:22.00"
   },
   {
     "text": "So in your safety cases",
-    "start": "1:26:25.00"
+    "start": "86:25.00"
   },
   {
     "text": "you want to have like an",
-    "start": "1:26:27.00"
+    "start": "86:27.00"
   },
   {
     "text": "identification of the risks",
-    "start": "1:26:28.00"
+    "start": "86:28.00"
   },
   {
     "text": "of course, you want to",
-    "start": "1:26:29.00"
+    "start": "86:29.00"
   },
   {
     "text": "understanding how your model",
-    "start": "1:26:30.00"
+    "start": "86:30.00"
   },
   {
     "text": "contributes to these risks",
-    "start": "1:26:31.00"
+    "start": "86:31.00"
   },
   {
     "text": "and there's like many",
-    "start": "1:26:32.00"
+    "start": "86:32.00"
   },
   {
     "text": "different ones that the ones",
-    "start": "1:26:33.00"
+    "start": "86:33.00"
   },
   {
     "text": "that we care about.",
-    "start": "1:26:35.00"
+    "start": "86:35.00"
   },
   {
     "text": "As you've maybe have",
-    "start": "1:26:37.00"
+    "start": "86:37.00"
   },
   {
     "text": "discussed in the intro to",
-    "start": "1:26:38.00"
+    "start": "86:38.00"
   },
   {
     "text": "alignment day is like there",
-    "start": "1:26:39.00"
+    "start": "86:39.00"
   },
   {
     "text": "are risks that are more",
-    "start": "1:26:40.00"
+    "start": "86:40.00"
   },
   {
     "text": "of the catch-to-shopper kind",
-    "start": "1:26:41.00"
+    "start": "86:41.00"
   },
   {
     "text": "than there are risks of",
-    "start": "1:26:42.00"
+    "start": "86:42.00"
   },
   {
     "text": "misuse and these are kind",
-    "start": "1:26:43.00"
+    "start": "86:43.00"
   },
   {
     "text": "of different categories and",
-    "start": "1:26:44.00"
+    "start": "86:44.00"
   },
   {
     "text": "different actors care about",
-    "start": "1:26:45.00"
+    "start": "86:45.00"
   },
   {
     "text": "different ones.",
-    "start": "1:26:47.00"
+    "start": "86:47.00"
   },
   {
     "text": "Governments very much",
-    "start": "1:26:47.00"
+    "start": "86:47.00"
   },
   {
     "text": "used to care about.",
-    "start": "1:26:49.00"
+    "start": "86:49.00"
   },
   {
     "text": "Okay.",
-    "start": "1:26:51.00"
+    "start": "86:51.00"
   },
   {
     "text": "Well misinformation seems to",
-    "start": "1:26:51.00"
+    "start": "86:51.00"
   },
   {
     "text": "be a huge problem and then",
-    "start": "1:26:52.00"
+    "start": "86:52.00"
   },
   {
     "text": "we got like really think",
-    "start": "1:26:53.00"
+    "start": "86:53.00"
   },
   {
     "text": "about like very dangerous",
-    "start": "1:26:54.00"
+    "start": "86:54.00"
   },
   {
     "text": "cyber capabilities and then",
-    "start": "1:26:55.00"
+    "start": "86:55.00"
   },
   {
     "text": "they're like well, okay.",
-    "start": "1:26:57.00"
+    "start": "86:57.00"
   },
   {
     "text": "Oh, we also really care about",
-    "start": "1:26:58.00"
+    "start": "86:58.00"
   },
   {
     "text": "the you know, making making",
-    "start": "1:26:59.00"
+    "start": "86:59.00"
   },
   {
     "text": "sure they're safe and secure,",
-    "start": "1:27:00.00"
+    "start": "87:00.00"
   },
   {
     "text": "but it kind of like as the",
-    "start": "1:27:01.00"
+    "start": "87:01.00"
   },
   {
     "text": "model capabilities increase all",
-    "start": "1:27:03.00"
+    "start": "87:03.00"
   },
   {
     "text": "of these things start to",
-    "start": "1:27:05.00"
+    "start": "87:05.00"
   },
   {
     "text": "become more part of the",
-    "start": "1:27:06.00"
+    "start": "87:06.00"
   },
   {
     "text": "public eye of like wow,",
-    "start": "1:27:07.00"
+    "start": "87:07.00"
   },
   {
     "text": "okay, these these models",
-    "start": "1:27:08.00"
+    "start": "87:08.00"
   },
   {
     "text": "are actually quite dangerous",
-    "start": "1:27:09.00"
+    "start": "87:09.00"
   },
   {
     "text": "even though there were",
-    "start": "1:27:11.00"
+    "start": "87:11.00"
   },
   {
     "text": "predictions and the labs were",
-    "start": "1:27:12.00"
+    "start": "87:12.00"
   },
   {
     "text": "actually quite clear when they",
-    "start": "1:27:13.00"
+    "start": "87:13.00"
   },
   {
     "text": "started that all of these",
-    "start": "1:27:15.00"
+    "start": "87:15.00"
   },
   {
     "text": "things were going to probably",
-    "start": "1:27:16.00"
+    "start": "87:16.00"
   },
   {
     "text": "happen but people sometimes",
-    "start": "1:27:17.00"
+    "start": "87:17.00"
   },
   {
     "text": "yeah, the governance of these",
-    "start": "1:27:20.00"
+    "start": "87:20.00"
   },
   {
     "text": "systems is lagging a bit",
-    "start": "1:27:23.00"
+    "start": "87:23.00"
   },
   {
     "text": "compared to how quickly the",
-    "start": "1:27:25.00"
+    "start": "87:25.00"
   },
   {
     "text": "development is going to go.",
-    "start": "1:27:26.00"
+    "start": "87:26.00"
   },
   {
     "text": "So I think the next months",
-    "start": "1:27:27.00"
+    "start": "87:27.00"
   },
   {
     "text": "are going to be very important",
-    "start": "1:27:29.00"
+    "start": "87:29.00"
   },
   {
     "text": "and quite critical and I'm",
-    "start": "1:27:30.00"
+    "start": "87:30.00"
   },
   {
     "text": "feeling more hopeful now that",
-    "start": "1:27:33.00"
+    "start": "87:33.00"
   },
   {
     "text": "the Dems have like gone",
-    "start": "1:27:34.00"
+    "start": "87:34.00"
   },
   {
     "text": "the major win.",
-    "start": "1:27:36.00"
+    "start": "87:36.00"
   },
   {
     "text": "So yeah, and you want to",
-    "start": "1:27:39.00"
+    "start": "87:39.00"
   },
   {
     "text": "build your safety system around",
-    "start": "1:27:41.00"
+    "start": "87:41.00"
   },
   {
     "text": "the model which is where I'll",
-    "start": "1:27:42.00"
+    "start": "87:42.00"
   },
   {
     "text": "get to like a little bit later",
-    "start": "1:27:44.00"
+    "start": "87:44.00"
   },
   {
     "text": "whether some of the runtime",
-    "start": "1:27:45.00"
+    "start": "87:45.00"
   },
   {
     "text": "safety procedures that you can",
-    "start": "1:27:47.00"
+    "start": "87:47.00"
   },
   {
     "text": "get put into place and then",
-    "start": "1:27:49.00"
+    "start": "87:49.00"
   },
   {
     "text": "you want to build and maintain",
-    "start": "1:27:52.00"
+    "start": "87:52.00"
   },
   {
     "text": "the safety case which is what",
-    "start": "1:27:53.00"
+    "start": "87:53.00"
   },
   {
     "text": "we briefly touched upon which",
-    "start": "1:27:54.00"
+    "start": "87:54.00"
   },
   {
     "text": "is okay in your runtime.",
-    "start": "1:27:56.00"
+    "start": "87:56.00"
   },
   {
     "text": "You want to keep checking that",
-    "start": "1:27:57.00"
+    "start": "87:57.00"
   },
   {
     "text": "indeed your model doesn't go",
-    "start": "1:27:58.00"
+    "start": "87:58.00"
   },
   {
     "text": "off the rails and that you",
-    "start": "1:27:59.00"
+    "start": "87:59.00"
   },
   {
     "text": "are catching the major failure",
-    "start": "1:28:00.00"
+    "start": "88:00.00"
   },
   {
     "text": "modes and this is what you",
-    "start": "1:28:02.00"
+    "start": "88:02.00"
   },
   {
     "text": "do with model updates,",
-    "start": "1:28:02.00"
+    "start": "88:02.00"
   },
   {
     "text": "etc. and updates of your",
-    "start": "1:28:03.00"
+    "start": "88:03.00"
   },
   {
     "text": "safety like classifiers,",
-    "start": "1:28:05.00"
+    "start": "88:05.00"
   },
   {
     "text": "for example.",
-    "start": "1:28:07.00"
+    "start": "88:07.00"
   },
   {
     "text": "So and good AI governance from",
-    "start": "1:28:09.00"
+    "start": "88:09.00"
   },
   {
     "text": "the labs themselves is indeed",
-    "start": "1:28:13.00"
+    "start": "88:13.00"
   },
   {
     "text": "identifying the risks in the",
-    "start": "1:28:15.00"
+    "start": "88:15.00"
   },
   {
     "text": "content that we care about and",
-    "start": "1:28:17.00"
+    "start": "88:17.00"
   },
   {
     "text": "I think they do this like",
-    "start": "1:28:19.00"
+    "start": "88:19.00"
   },
   {
     "text": "somewhat good and to some",
-    "start": "1:28:20.00"
+    "start": "88:20.00"
   },
   {
     "text": "extent but of course it can",
-    "start": "1:28:21.00"
+    "start": "88:21.00"
   },
   {
     "text": "be a lot better.",
-    "start": "1:28:22.00"
+    "start": "88:22.00"
   },
   {
     "text": "Understand how the model then",
-    "start": "1:28:24.00"
+    "start": "88:24.00"
   },
   {
     "text": "contributes to these risks and",
-    "start": "1:28:25.00"
+    "start": "88:25.00"
   },
   {
     "text": "then build a safety system or",
-    "start": "1:28:26.00"
+    "start": "88:26.00"
   },
   {
     "text": "like a good case of how",
-    "start": "1:28:28.00"
+    "start": "88:28.00"
   },
   {
     "text": "you're going to mitigate this",
-    "start": "1:28:29.00"
+    "start": "88:29.00"
   },
   {
     "text": "which is partly what you guys",
-    "start": "1:28:30.00"
+    "start": "88:30.00"
   },
   {
     "text": "are going to do this afternoon.",
-    "start": "1:28:31.00"
+    "start": "88:31.00"
   },
   {
     "text": "So you're going to make a",
-    "start": "1:28:32.00"
+    "start": "88:32.00"
   },
   {
     "text": "safety case of this particular",
-    "start": "1:28:33.00"
+    "start": "88:33.00"
   },
   {
     "text": "kind and be like well these are",
-    "start": "1:28:35.00"
+    "start": "88:35.00"
   },
   {
     "text": "the things that I've implemented",
-    "start": "1:28:36.00"
+    "start": "88:36.00"
   },
   {
     "text": "this is how I've tested them.",
-    "start": "1:28:37.00"
+    "start": "88:37.00"
   },
   {
     "text": "This is why that's going to be",
-    "start": "1:28:39.00"
+    "start": "88:39.00"
   },
   {
     "text": "saved and then your red team",
-    "start": "1:28:40.00"
+    "start": "88:40.00"
   },
   {
     "text": "is going to be we can imagine",
-    "start": "1:28:41.00"
+    "start": "88:41.00"
   },
   {
     "text": "them to be writing from either",
-    "start": "1:28:43.00"
+    "start": "88:43.00"
   },
   {
     "text": "inside the company or outside",
-    "start": "1:28:44.00"
+    "start": "88:44.00"
   },
   {
     "text": "is going to push you for okay",
-    "start": "1:28:45.00"
+    "start": "88:45.00"
   },
   {
     "text": "well these are all the ways in",
-    "start": "1:28:47.00"
+    "start": "88:47.00"
   },
   {
     "text": "which this breaks or doesn't",
-    "start": "1:28:48.00"
+    "start": "88:48.00"
   },
   {
     "text": "work. How are you going to",
-    "start": "1:28:48.00"
+    "start": "88:48.00"
   },
   {
     "text": "mitigate that?",
-    "start": "1:28:49.00"
+    "start": "88:49.00"
   },
   {
     "text": "And yeah, so basically before",
-    "start": "1:28:51.00"
+    "start": "88:51.00"
   },
   {
     "text": "deployment you want to make a",
-    "start": "1:28:54.00"
+    "start": "88:54.00"
   },
   {
     "text": "good case for how it's going",
-    "start": "1:28:55.00"
+    "start": "88:55.00"
   },
   {
     "text": "to be safe and how you've",
-    "start": "1:28:57.00"
+    "start": "88:57.00"
   },
   {
     "text": "implemented now you've tested",
-    "start": "1:28:59.00"
+    "start": "88:59.00"
   },
   {
     "text": "it thoroughly and that your",
-    "start": "1:29:00.00"
+    "start": "89:00.00"
   },
   {
     "text": "models are like not so evil",
-    "start": "1:29:03.00"
+    "start": "89:03.00"
   },
   {
     "text": "aware that they've actually",
-    "start": "1:29:06.00"
+    "start": "89:06.00"
   },
   {
     "text": "scanned all the way through",
-    "start": "1:29:07.00"
+    "start": "89:07.00"
   },
   {
     "text": "their safety testing any",
-    "start": "1:29:09.00"
+    "start": "89:09.00"
   },
   {
     "text": "questions shouldn't be of this",
-    "start": "1:29:11.00"
+    "start": "89:11.00"
   },
   {
     "text": "during training to not just",
-    "start": "1:29:13.00"
+    "start": "89:13.00"
   },
   {
     "text": "deployment.",
-    "start": "1:29:15.00"
+    "start": "89:15.00"
   },
   {
     "text": "Yeah, so so I think you say",
-    "start": "1:29:19.00"
+    "start": "89:19.00"
   },
   {
     "text": "it's important to have them",
-    "start": "1:29:22.00"
+    "start": "89:22.00"
   },
   {
     "text": "during training as well and I",
-    "start": "1:29:23.00"
+    "start": "89:23.00"
   },
   {
     "text": "think this is true given what",
-    "start": "1:29:24.00"
+    "start": "89:24.00"
   },
   {
     "text": "we've seen with a hugging face",
-    "start": "1:29:26.00"
+    "start": "89:26.00"
   },
   {
     "text": "hack right and also what we",
-    "start": "1:29:27.00"
+    "start": "89:27.00"
   },
   {
     "text": "seen with outbreaks during RL",
-    "start": "1:29:29.00"
+    "start": "89:29.00"
   },
   {
     "text": "indeed so a part of who's",
-    "start": "1:29:31.00"
+    "start": "89:31.00"
   },
   {
     "text": "responsible for this is the",
-    "start": "1:29:34.00"
+    "start": "89:34.00"
   },
   {
     "text": "people that are doing indeed",
-    "start": "1:29:35.00"
+    "start": "89:35.00"
   },
   {
     "text": "like security at the companies",
-    "start": "1:29:36.00"
+    "start": "89:36.00"
   },
   {
     "text": "themselves making sure that",
-    "start": "1:29:38.00"
+    "start": "89:38.00"
   },
   {
     "text": "the evaluation and training",
-    "start": "1:29:39.00"
+    "start": "89:39.00"
   },
   {
     "text": "environments are indeed safe",
-    "start": "1:29:41.00"
+    "start": "89:41.00"
   },
   {
     "text": "and secure and you're designing",
-    "start": "1:29:43.00"
+    "start": "89:43.00"
   },
   {
     "text": "them both such that indeed you",
-    "start": "1:29:45.00"
+    "start": "89:45.00"
   },
   {
     "text": "don't have unanswered questions",
-    "start": "1:29:46.00"
+    "start": "89:46.00"
   },
   {
     "text": "for which the model is just",
-    "start": "1:29:49.00"
+    "start": "89:49.00"
   },
   {
     "text": "like I going to be completely",
-    "start": "1:29:51.00"
+    "start": "89:51.00"
   },
   {
     "text": "incentivized to hack its way",
-    "start": "1:29:54.00"
+    "start": "89:54.00"
   },
   {
     "text": "out because basically it can't",
-    "start": "1:29:55.00"
+    "start": "89:55.00"
   },
   {
     "text": "resolve the question otherwise",
-    "start": "1:29:56.00"
+    "start": "89:56.00"
   },
   {
     "text": "or you can't get the reward",
-    "start": "1:29:57.00"
+    "start": "89:57.00"
   },
   {
     "text": "otherwise. So what they do is",
-    "start": "1:29:58.00"
+    "start": "89:58.00"
   },
   {
     "text": "do evaluations and benchmarking",
-    "start": "1:30:02.00"
+    "start": "90:02.00"
   },
   {
     "text": "all throughout the especially",
-    "start": "1:30:04.00"
+    "start": "90:04.00"
   },
   {
     "text": "the post deployment.",
-    "start": "1:30:06.00"
+    "start": "90:06.00"
   },
   {
     "text": "Sorry the post training pipeline",
-    "start": "1:30:07.00"
+    "start": "90:07.00"
   },
   {
     "text": "to check how much and what the",
-    "start": "1:30:09.00"
+    "start": "90:09.00"
   },
   {
     "text": "model has learned how much it",
-    "start": "1:30:12.00"
+    "start": "90:12.00"
   },
   {
     "text": "has gotten better but also",
-    "start": "1:30:14.00"
+    "start": "90:14.00"
   },
   {
     "text": "check indeed like some sort of",
-    "start": "1:30:15.00"
+    "start": "90:15.00"
   },
   {
     "text": "like safety standards has it",
-    "start": "1:30:17.00"
+    "start": "90:17.00"
   },
   {
     "text": "like learn to lie a lot more",
-    "start": "1:30:18.00"
+    "start": "90:18.00"
   },
   {
     "text": "as it learns to sandbag a lot",
-    "start": "1:30:19.00"
+    "start": "90:19.00"
   },
   {
     "text": "more and yeah, so so this does",
-    "start": "1:30:20.00"
+    "start": "90:20.00"
   },
   {
     "text": "happen at different points",
-    "start": "1:30:23.00"
+    "start": "90:23.00"
   },
   {
     "text": "basically in your process.",
-    "start": "1:30:25.00"
+    "start": "90:25.00"
   },
   {
     "text": "So I think the explanation I",
-    "start": "1:30:26.00"
+    "start": "90:26.00"
   },
   {
     "text": "gave of the RL process is",
-    "start": "1:30:28.00"
+    "start": "90:28.00"
   },
   {
     "text": "seems maybe too linear but",
-    "start": "1:30:30.00"
+    "start": "90:30.00"
   },
   {
     "text": "basically you have like a bunch",
-    "start": "1:30:31.00"
+    "start": "90:31.00"
   },
   {
     "text": "of different batches that all",
-    "start": "1:30:33.00"
+    "start": "90:33.00"
   },
   {
     "text": "like a train on different",
-    "start": "1:30:34.00"
+    "start": "90:34.00"
   },
   {
     "text": "tasks and then they get tested",
-    "start": "1:30:35.00"
+    "start": "90:35.00"
   },
   {
     "text": "and then the ones that basically",
-    "start": "1:30:37.00"
+    "start": "90:37.00"
   },
   {
     "text": "have learned what you wanted",
-    "start": "1:30:38.00"
+    "start": "90:38.00"
   },
   {
     "text": "to learn are going to be merged",
-    "start": "1:30:39.00"
+    "start": "90:39.00"
   },
   {
     "text": "but you also have let's get",
-    "start": "1:30:40.00"
+    "start": "90:40.00"
   },
   {
     "text": "on like backtracing of your",
-    "start": "1:30:44.00"
+    "start": "90:44.00"
   },
   {
     "text": "RL training pipeline if it has",
-    "start": "1:30:47.00"
+    "start": "90:47.00"
   },
   {
     "text": "learned something that you",
-    "start": "1:30:50.00"
+    "start": "90:50.00"
   },
   {
     "text": "don't want it to have learned",
-    "start": "1:30:51.00"
+    "start": "90:51.00"
   },
   {
     "text": "so you can just go back to",
-    "start": "1:30:52.00"
+    "start": "90:52.00"
   },
   {
     "text": "a previous version where it",
-    "start": "1:30:53.00"
+    "start": "90:53.00"
   },
   {
     "text": "was still doing what you",
-    "start": "1:30:55.00"
+    "start": "90:55.00"
   },
   {
     "text": "wanted to do and then you",
-    "start": "1:30:55.00"
+    "start": "90:55.00"
   },
   {
     "text": "train slightly differently.",
-    "start": "1:30:56.00"
+    "start": "90:56.00"
   },
   {
     "text": "So these things still happen",
-    "start": "1:30:58.00"
+    "start": "90:58.00"
   },
   {
     "text": "and what we've seen recently",
-    "start": "1:30:59.00"
+    "start": "90:59.00"
   },
   {
     "text": "or like this year in the",
-    "start": "1:31:01.00"
+    "start": "91:01.00"
   },
   {
     "text": "labs is that they sometimes",
-    "start": "1:31:01.00"
+    "start": "91:01.00"
   },
   {
     "text": "actually have stopped training",
-    "start": "1:31:02.00"
+    "start": "91:02.00"
   },
   {
     "text": "because they've realized so",
-    "start": "1:31:04.00"
+    "start": "91:04.00"
   },
   {
     "text": "this is what's happening with",
-    "start": "1:31:05.00"
+    "start": "91:05.00"
   },
   {
     "text": "OpenAI because they have",
-    "start": "1:31:06.00"
+    "start": "91:06.00"
   },
   {
     "text": "realized that indeed in certain",
-    "start": "1:31:07.00"
+    "start": "91:07.00"
   },
   {
     "text": "RL environments things have",
-    "start": "1:31:09.00"
+    "start": "91:09.00"
   },
   {
     "text": "been rewarded that shouldn't",
-    "start": "1:31:10.00"
+    "start": "91:10.00"
   },
   {
     "text": "have been rewarded and therefore",
-    "start": "1:31:11.00"
+    "start": "91:11.00"
   },
   {
     "text": "your model has learned dangerous",
-    "start": "1:31:12.00"
+    "start": "91:12.00"
   },
   {
     "text": "stuff.",
-    "start": "1:31:13.00"
+    "start": "91:13.00"
   },
   {
     "text": "So this is part of the idea",
-    "start": "1:31:14.00"
+    "start": "91:14.00"
   },
   {
     "text": "of doing safe development is",
-    "start": "1:31:16.00"
+    "start": "91:16.00"
   },
   {
     "text": "in need having these checks",
-    "start": "1:31:18.00"
+    "start": "91:18.00"
   },
   {
     "text": "in place during the training",
-    "start": "1:31:19.00"
+    "start": "91:19.00"
   },
   {
     "text": "as well.",
-    "start": "1:31:20.00"
+    "start": "91:20.00"
   },
   {
     "text": "It's a really good point.",
-    "start": "1:31:20.00"
+    "start": "91:20.00"
   },
   {
     "text": "Yes.",
-    "start": "1:31:22.00"
+    "start": "91:22.00"
   },
   {
     "text": "Is it impossible to check a",
-    "start": "1:31:23.00"
+    "start": "91:23.00"
   },
   {
     "text": "closed source model unless",
-    "start": "1:31:24.00"
+    "start": "91:24.00"
   },
   {
     "text": "it's fully open?",
-    "start": "1:31:26.00"
+    "start": "91:26.00"
   },
   {
     "text": "Isn't it just good faith?",
-    "start": "1:31:27.00"
+    "start": "91:27.00"
   },
   {
     "text": "Basically, what the problem",
-    "start": "1:31:31.00"
+    "start": "91:31.00"
   },
   {
     "text": "is, so yeah, this is a repeat.",
-    "start": "1:31:33.00"
+    "start": "91:33.00"
   },
   {
     "text": "We don't fully know exactly",
-    "start": "1:31:35.00"
+    "start": "91:35.00"
   },
   {
     "text": "what safety practices are",
-    "start": "1:31:37.00"
+    "start": "91:37.00"
   },
   {
     "text": "being implemented.",
-    "start": "1:31:38.00"
+    "start": "91:38.00"
   },
   {
     "text": "This sometimes is noted and",
-    "start": "1:31:39.00"
+    "start": "91:39.00"
   },
   {
     "text": "stated and some companies",
-    "start": "1:31:40.00"
+    "start": "91:40.00"
   },
   {
     "text": "definitely let in like",
-    "start": "1:31:43.00"
+    "start": "91:43.00"
   },
   {
     "text": "third-party evaluators, but",
-    "start": "1:31:44.00"
+    "start": "91:44.00"
   },
   {
     "text": "you can have the question of",
-    "start": "1:31:46.00"
+    "start": "91:46.00"
   },
   {
     "text": "like have they been given",
-    "start": "1:31:47.00"
+    "start": "91:47.00"
   },
   {
     "text": "sufficient access?",
-    "start": "1:31:48.00"
+    "start": "91:48.00"
   },
   {
     "text": "Have they been given sufficient",
-    "start": "1:31:49.00"
+    "start": "91:49.00"
   },
   {
     "text": "time?",
-    "start": "1:31:50.00"
+    "start": "91:50.00"
   },
   {
     "text": "Have they been given all of",
-    "start": "1:31:50.00"
+    "start": "91:50.00"
   },
   {
     "text": "the information that they",
-    "start": "1:31:52.00"
+    "start": "91:52.00"
   },
   {
     "text": "need? Have they been given",
-    "start": "1:31:53.00"
+    "start": "91:53.00"
   },
   {
     "text": "enough time to do the",
-    "start": "1:31:54.00"
+    "start": "91:54.00"
   },
   {
     "text": "evaluations well?",
-    "start": "1:31:55.00"
+    "start": "91:55.00"
   },
   {
     "text": "And these are all like real",
-    "start": "1:31:57.00"
+    "start": "91:57.00"
   },
   {
     "text": "world questions that people",
-    "start": "1:31:58.00"
+    "start": "91:58.00"
   },
   {
     "text": "are asking and pushing for",
-    "start": "1:32:01.00"
+    "start": "92:01.00"
   },
   {
     "text": "and are indeed real",
-    "start": "1:32:02.00"
+    "start": "92:02.00"
   },
   {
     "text": "constraints.",
-    "start": "1:32:03.00"
+    "start": "92:03.00"
   },
   {
     "text": "So in a way better world,",
-    "start": "1:32:04.00"
+    "start": "92:04.00"
   },
   {
     "text": "this would just be mandated",
-    "start": "1:32:06.00"
+    "start": "92:06.00"
   },
   {
     "text": "from like government",
-    "start": "1:32:08.00"
+    "start": "92:08.00"
   },
   {
     "text": "intervention basically",
-    "start": "1:32:10.00"
+    "start": "92:10.00"
   },
   {
     "text": "stating, okay, you need to",
-    "start": "1:32:12.00"
+    "start": "92:12.00"
   },
   {
     "text": "have shown or you need to",
-    "start": "1:32:14.00"
+    "start": "92:14.00"
   },
   {
     "text": "have like sufficiently",
-    "start": "1:32:15.00"
+    "start": "92:15.00"
   },
   {
     "text": "independent third-party",
-    "start": "1:32:17.00"
+    "start": "92:17.00"
   },
   {
     "text": "evaluators that do",
-    "start": "1:32:18.00"
+    "start": "92:18.00"
   },
   {
     "text": "embedded assessments doing",
-    "start": "1:32:19.00"
+    "start": "92:19.00"
   },
   {
     "text": "all part of the training",
-    "start": "1:32:20.00"
+    "start": "92:20.00"
   },
   {
     "text": "process and that can",
-    "start": "1:32:21.00"
+    "start": "92:21.00"
   },
   {
     "text": "basically sign up on your",
-    "start": "1:32:22.00"
+    "start": "92:22.00"
   },
   {
     "text": "model being safe enough",
-    "start": "1:32:23.00"
+    "start": "92:23.00"
   },
   {
     "text": "to be deployed and like",
-    "start": "1:32:24.00"
+    "start": "92:24.00"
   },
   {
     "text": "say having followed enough",
-    "start": "1:32:25.00"
+    "start": "92:25.00"
   },
   {
     "text": "safety practices in",
-    "start": "1:32:26.00"
+    "start": "92:26.00"
   },
   {
     "text": "training. Right now,",
-    "start": "1:32:27.00"
+    "start": "92:27.00"
   },
   {
     "text": "we just trust them to",
-    "start": "1:32:29.00"
+    "start": "92:29.00"
   },
   {
     "text": "do so. And there are many",
-    "start": "1:32:30.00"
+    "start": "92:30.00"
   },
   {
     "text": "geopolitical reasons for",
-    "start": "1:32:33.00"
+    "start": "92:33.00"
   },
   {
     "text": "this which I'm happy to",
-    "start": "1:32:34.00"
+    "start": "92:34.00"
   },
   {
     "text": "go into. But yeah, this",
-    "start": "1:32:36.00"
+    "start": "92:36.00"
   },
   {
     "text": "is yeah, we are in quite",
-    "start": "1:32:38.00"
+    "start": "92:38.00"
   },
   {
     "text": "absurd situation where",
-    "start": "1:32:41.00"
+    "start": "92:41.00"
   },
   {
     "text": "indeed like a sandwich",
-    "start": "1:32:42.00"
+    "start": "92:42.00"
   },
   {
     "text": "shops is more regulated",
-    "start": "1:32:43.00"
+    "start": "92:43.00"
   },
   {
     "text": "than an AI company",
-    "start": "1:32:45.00"
+    "start": "92:45.00"
   },
   {
     "text": "basically. Okay, so really",
-    "start": "1:32:46.00"
+    "start": "92:46.00"
   },
   {
     "text": "quickly we touch up on",
-    "start": "1:32:50.00"
+    "start": "92:50.00"
   },
   {
     "text": "this very briefly. Important",
-    "start": "1:32:51.00"
+    "start": "92:51.00"
   },
   {
     "text": "things to know are the",
-    "start": "1:32:53.00"
+    "start": "92:53.00"
   },
   {
     "text": "following terms monitoring",
-    "start": "1:32:55.00"
+    "start": "92:55.00"
   },
   {
     "text": "evals and audits and",
-    "start": "1:32:56.00"
+    "start": "92:56.00"
   },
   {
     "text": "very quickly and briefly",
-    "start": "1:32:58.00"
+    "start": "92:58.00"
   },
   {
     "text": "go through what all of",
-    "start": "1:33:00.00"
+    "start": "93:00.00"
   },
   {
     "text": "them exactly do. So",
-    "start": "1:33:01.00"
+    "start": "93:01.00"
   },
   {
     "text": "monitoring is you can do",
-    "start": "1:33:02.00"
+    "start": "93:02.00"
   },
   {
     "text": "this both in training by",
-    "start": "1:33:04.00"
+    "start": "93:04.00"
   },
   {
     "text": "at least you don't like",
-    "start": "1:33:08.00"
+    "start": "93:08.00"
   },
   {
     "text": "again, you don't want to",
-    "start": "1:33:09.00"
+    "start": "93:09.00"
   },
   {
     "text": "train on like good or",
-    "start": "1:33:10.00"
+    "start": "93:10.00"
   },
   {
     "text": "bad thoughts, but you do",
-    "start": "1:33:12.00"
+    "start": "93:12.00"
   },
   {
     "text": "want to monitor what's",
-    "start": "1:33:13.00"
+    "start": "93:13.00"
   },
   {
     "text": "happening. So you understand",
-    "start": "1:33:14.00"
+    "start": "93:14.00"
   },
   {
     "text": "whether you know in the",
-    "start": "1:33:15.00"
+    "start": "93:15.00"
   },
   {
     "text": "chain of thought they're",
-    "start": "1:33:16.00"
+    "start": "93:16.00"
   },
   {
     "text": "basically becoming more",
-    "start": "1:33:17.00"
+    "start": "93:17.00"
   },
   {
     "text": "scheming or something in",
-    "start": "1:33:18.00"
+    "start": "93:18.00"
   },
   {
     "text": "that direction. So this is",
-    "start": "1:33:19.00"
+    "start": "93:19.00"
   },
   {
     "text": "a way of like literally",
-    "start": "1:33:21.00"
+    "start": "93:21.00"
   },
   {
     "text": "monitoring their thoughts",
-    "start": "1:33:22.00"
+    "start": "93:22.00"
   },
   {
     "text": "and other ways to monitor",
-    "start": "1:33:23.00"
+    "start": "93:23.00"
   },
   {
     "text": "for example having",
-    "start": "1:33:24.00"
+    "start": "93:24.00"
   },
   {
     "text": "trained probes that",
-    "start": "1:33:26.00"
+    "start": "93:26.00"
   },
   {
     "text": "understand, you know, which",
-    "start": "1:33:27.00"
+    "start": "93:27.00"
   },
   {
     "text": "representations are being",
-    "start": "1:33:29.00"
+    "start": "93:29.00"
   },
   {
     "text": "used and like which",
-    "start": "1:33:30.00"
+    "start": "93:30.00"
   },
   {
     "text": "kind of answering of",
-    "start": "1:33:31.00"
+    "start": "93:31.00"
   },
   {
     "text": "questions or indeed have",
-    "start": "1:33:32.00"
+    "start": "93:32.00"
   },
   {
     "text": "monitoring off for example",
-    "start": "1:33:34.00"
+    "start": "93:34.00"
   },
   {
     "text": "the JLans so you can keep",
-    "start": "1:33:36.00"
+    "start": "93:36.00"
   },
   {
     "text": "tabs on what's happening.",
-    "start": "1:33:37.00"
+    "start": "93:37.00"
   },
   {
     "text": "So monitoring can mean",
-    "start": "1:33:39.00"
+    "start": "93:39.00"
   },
   {
     "text": "many different things and",
-    "start": "1:33:40.00"
+    "start": "93:40.00"
   },
   {
     "text": "you can both use this in",
-    "start": "1:33:41.00"
+    "start": "93:41.00"
   },
   {
     "text": "training to like get a",
-    "start": "1:33:42.00"
+    "start": "93:42.00"
   },
   {
     "text": "handle of what's happening",
-    "start": "1:33:44.00"
+    "start": "93:44.00"
   },
   {
     "text": "in the model and like",
-    "start": "1:33:46.00"
+    "start": "93:46.00"
   },
   {
     "text": "what kind of things it is",
-    "start": "1:33:47.00"
+    "start": "93:47.00"
   },
   {
     "text": "doing and during runtime",
-    "start": "1:33:47.00"
+    "start": "93:47.00"
   },
   {
     "text": "that indeed like okay,",
-    "start": "1:33:50.00"
+    "start": "93:50.00"
   },
   {
     "text": "if it's like if it's clear",
-    "start": "1:33:51.00"
+    "start": "93:51.00"
   },
   {
     "text": "that it's really trying",
-    "start": "1:33:53.00"
+    "start": "93:53.00"
   },
   {
     "text": "to scheme that indeed",
-    "start": "1:33:54.00"
+    "start": "93:54.00"
   },
   {
     "text": "like I don't know that",
-    "start": "1:33:56.00"
+    "start": "93:56.00"
   },
   {
     "text": "particular like train is",
-    "start": "1:33:56.00"
+    "start": "93:56.00"
   },
   {
     "text": "like train of thought is",
-    "start": "1:33:57.00"
+    "start": "93:57.00"
   },
   {
     "text": "stopped for example.",
-    "start": "1:33:59.00"
+    "start": "93:59.00"
   },
   {
     "text": "If you only ship models",
-    "start": "1:34:01.00"
+    "start": "94:01.00"
   },
   {
     "text": "whose chain of thought looks",
-    "start": "1:34:02.00"
+    "start": "94:02.00"
   },
   {
     "text": "good, isn't that selection",
-    "start": "1:34:03.00"
+    "start": "94:03.00"
   },
   {
     "text": "pressure?",
-    "start": "1:34:04.00"
+    "start": "94:04.00"
   },
   {
     "text": "Valid and this is a big",
-    "start": "1:34:07.00"
+    "start": "94:07.00"
   },
   {
     "text": "problem. So like a huge",
-    "start": "1:34:08.00"
+    "start": "94:08.00"
   },
   {
     "text": "part of indeed like the",
-    "start": "1:34:10.00"
+    "start": "94:10.00"
   },
   {
     "text": "chain of thought research",
-    "start": "1:34:11.00"
+    "start": "94:11.00"
   },
   {
     "text": "is about figuring out in",
-    "start": "1:34:12.00"
+    "start": "94:12.00"
   },
   {
     "text": "which part of the training",
-    "start": "1:34:13.00"
+    "start": "94:13.00"
   },
   {
     "text": "process it might have",
-    "start": "1:34:14.00"
+    "start": "94:14.00"
   },
   {
     "text": "happened anyway and this",
-    "start": "1:34:15.00"
+    "start": "94:15.00"
   },
   {
     "text": "also part of the problem",
-    "start": "1:34:17.00"
+    "start": "94:17.00"
   },
   {
     "text": "of when the labs are",
-    "start": "1:34:19.00"
+    "start": "94:19.00"
   },
   {
     "text": "not very open about what",
-    "start": "1:34:20.00"
+    "start": "94:20.00"
   },
   {
     "text": "kind of training they've",
-    "start": "1:34:21.00"
+    "start": "94:21.00"
   },
   {
     "text": "done they could have like",
-    "start": "1:34:22.00"
+    "start": "94:22.00"
   },
   {
     "text": "trained indeed implicitly",
-    "start": "1:34:24.00"
+    "start": "94:24.00"
   },
   {
     "text": "or in some sort of",
-    "start": "1:34:25.00"
+    "start": "94:25.00"
   },
   {
     "text": "roundabout way still on",
-    "start": "1:34:26.00"
+    "start": "94:26.00"
   },
   {
     "text": "selecting good chain of",
-    "start": "1:34:28.00"
+    "start": "94:28.00"
   },
   {
     "text": "thought and therefore still",
-    "start": "1:34:29.00"
+    "start": "94:29.00"
   },
   {
     "text": "have incentivized hiding",
-    "start": "1:34:30.00"
+    "start": "94:30.00"
   },
   {
     "text": "or scheming.",
-    "start": "1:34:31.00"
+    "start": "94:31.00"
   },
   {
     "text": "Yeah, this is still a problem",
-    "start": "1:34:32.00"
+    "start": "94:32.00"
   },
   {
     "text": "and it's an interesting",
-    "start": "1:34:34.00"
+    "start": "94:34.00"
   },
   {
     "text": "open problem and it touches",
-    "start": "1:34:35.00"
+    "start": "94:35.00"
   },
   {
     "text": "upon many different things",
-    "start": "1:34:37.00"
+    "start": "94:37.00"
   },
   {
     "text": "and the answers are very",
-    "start": "1:34:38.00"
+    "start": "94:38.00"
   },
   {
     "text": "nuanced and I think to",
-    "start": "1:34:41.00"
+    "start": "94:41.00"
   },
   {
     "text": "yeah probably also add",
-    "start": "1:34:44.00"
+    "start": "94:44.00"
   },
   {
     "text": "and there's been a huge",
-    "start": "1:34:47.00"
+    "start": "94:47.00"
   },
   {
     "text": "discussion lately.",
-    "start": "1:34:48.00"
+    "start": "94:48.00"
   },
   {
     "text": "So the new model from",
-    "start": "1:34:49.00"
+    "start": "94:49.00"
   },
   {
     "text": "OpenAI basically is a",
-    "start": "1:34:51.00"
+    "start": "94:51.00"
   },
   {
     "text": "recurrent transformer.",
-    "start": "1:34:52.00"
+    "start": "94:52.00"
   },
   {
     "text": "Have you guys heard of",
-    "start": "1:34:54.00"
+    "start": "94:54.00"
   },
   {
     "text": "this? Okay, great.",
-    "start": "1:34:55.00"
+    "start": "94:55.00"
   },
   {
     "text": "So a lot more reasoning",
-    "start": "1:34:56.00"
+    "start": "94:56.00"
   },
   {
     "text": "is happening internally and",
-    "start": "1:34:57.00"
+    "start": "94:57.00"
   },
   {
     "text": "it's a lot more",
-    "start": "1:34:59.00"
+    "start": "94:59.00"
   },
   {
     "text": "uninterpretable because",
-    "start": "1:34:59.00"
+    "start": "94:59.00"
   },
   {
     "text": "they basically do not use",
-    "start": "1:35:01.00"
+    "start": "95:01.00"
   },
   {
     "text": "like the chain of thought",
-    "start": "1:35:03.00"
+    "start": "95:03.00"
   },
   {
     "text": "reasoning traces as much",
-    "start": "1:35:03.00"
+    "start": "95:03.00"
   },
   {
     "text": "as the non-recurrent",
-    "start": "1:35:04.00"
+    "start": "95:04.00"
   },
   {
     "text": "transformers did so it's",
-    "start": "1:35:05.00"
+    "start": "95:05.00"
   },
   {
     "text": "a lot harder to monitor",
-    "start": "1:35:07.00"
+    "start": "95:07.00"
   },
   {
     "text": "them because you don't",
-    "start": "1:35:08.00"
+    "start": "95:08.00"
   },
   {
     "text": "still know what they're",
-    "start": "1:35:09.00"
+    "start": "95:09.00"
   },
   {
     "text": "thinking about.",
-    "start": "1:35:10.00"
+    "start": "95:10.00"
   },
   {
     "text": "Also, we don't we haven't",
-    "start": "1:35:11.00"
+    "start": "95:11.00"
   },
   {
     "text": "figured out like for example",
-    "start": "1:35:12.00"
+    "start": "95:12.00"
   },
   {
     "text": "what the J-Lens for a",
-    "start": "1:35:13.00"
+    "start": "95:13.00"
   },
   {
     "text": "recurrent transformer would",
-    "start": "1:35:15.00"
+    "start": "95:15.00"
   },
   {
     "text": "look like so these are",
-    "start": "1:35:16.00"
+    "start": "95:16.00"
   },
   {
     "text": "all very much open like",
-    "start": "1:35:18.00"
+    "start": "95:18.00"
   },
   {
     "text": "monitoring control and",
-    "start": "1:35:20.00"
+    "start": "95:20.00"
   },
   {
     "text": "interpretability questions",
-    "start": "1:35:21.00"
+    "start": "95:21.00"
   },
   {
     "text": "that we just don't know",
-    "start": "1:35:22.00"
+    "start": "95:22.00"
   },
   {
     "text": "yet.",
-    "start": "1:35:23.00"
+    "start": "95:23.00"
   },
   {
     "text": "Could the J-Lens detect",
-    "start": "1:35:24.00"
+    "start": "95:24.00"
   },
   {
     "text": "something hidden from it?",
-    "start": "1:35:25.00"
+    "start": "95:25.00"
   },
   {
     "text": "We found examples like this",
-    "start": "1:35:27.00"
+    "start": "95:27.00"
   },
   {
     "text": "where it's just like oh",
-    "start": "1:35:29.00"
+    "start": "95:29.00"
   },
   {
     "text": "yeah, oh clearly like it",
-    "start": "1:35:30.00"
+    "start": "95:30.00"
   },
   {
     "text": "just doesn't like surface",
-    "start": "1:35:31.00"
+    "start": "95:31.00"
   },
   {
     "text": "anymore in the chain of",
-    "start": "1:35:32.00"
+    "start": "95:32.00"
   },
   {
     "text": "thought which is interesting",
-    "start": "1:35:34.00"
+    "start": "95:34.00"
   },
   {
     "text": "because Clod is often",
-    "start": "1:35:36.00"
+    "start": "95:36.00"
   },
   {
     "text": "purports to be the most",
-    "start": "1:35:37.00"
+    "start": "95:37.00"
   },
   {
     "text": "aligned model that that's",
-    "start": "1:35:38.00"
+    "start": "95:38.00"
   },
   {
     "text": "the least amount of scheming",
-    "start": "1:35:39.00"
+    "start": "95:39.00"
   },
   {
     "text": "but yeah if it happens",
-    "start": "1:35:39.00"
+    "start": "95:39.00"
   },
   {
     "text": "already there who knows.",
-    "start": "1:35:40.00"
+    "start": "95:40.00"
   },
   {
     "text": "Okay, so yeah, just to",
-    "start": "1:35:43.00"
+    "start": "95:43.00"
   },
   {
     "text": "give you an idea chain of",
-    "start": "1:35:45.00"
+    "start": "95:45.00"
   },
   {
     "text": "thought monitoring is a",
-    "start": "1:35:46.00"
+    "start": "95:46.00"
   },
   {
     "text": "thing it's used in many",
-    "start": "1:35:47.00"
+    "start": "95:47.00"
   },
   {
     "text": "ways.",
-    "start": "1:35:49.00"
+    "start": "95:49.00"
   },
   {
     "text": "So this is one of the",
-    "start": "1:35:51.00"
+    "start": "95:51.00"
   },
   {
     "text": "things you can read about",
-    "start": "1:35:52.00"
+    "start": "95:52.00"
   },
   {
     "text": "in the deployment part of",
-    "start": "1:35:54.00"
+    "start": "95:54.00"
   },
   {
     "text": "of the readings.",
-    "start": "1:35:56.00"
+    "start": "95:56.00"
   },
   {
     "text": "Evaluations we briefly",
-    "start": "1:35:58.00"
+    "start": "95:58.00"
   },
   {
     "text": "touched upon this.",
-    "start": "1:35:59.00"
+    "start": "95:59.00"
   },
   {
     "text": "We've touched upon",
-    "start": "1:36:00.00"
+    "start": "96:00.00"
   },
   {
     "text": "eval awareness being a",
-    "start": "1:36:01.00"
+    "start": "96:01.00"
   },
   {
     "text": "problem, right?",
-    "start": "1:36:02.00"
+    "start": "96:02.00"
   },
   {
     "text": "Evaluations used to be",
-    "start": "1:36:04.00"
+    "start": "96:04.00"
   },
   {
     "text": "like a hypothetical thing",
-    "start": "1:36:05.00"
+    "start": "96:05.00"
   },
   {
     "text": "a couple years ago.",
-    "start": "1:36:06.00"
+    "start": "96:06.00"
   },
   {
     "text": "I remember that like",
-    "start": "1:36:07.00"
+    "start": "96:07.00"
   },
   {
     "text": "people were",
-    "start": "1:36:08.00"
+    "start": "96:08.00"
   },
   {
     "text": "starting to develop like",
-    "start": "1:36:10.00"
+    "start": "96:10.00"
   },
   {
     "text": "these models and then",
-    "start": "1:36:12.00"
+    "start": "96:12.00"
   },
   {
     "text": "people like oh, you know",
-    "start": "1:36:13.00"
+    "start": "96:13.00"
   },
   {
     "text": "what like we kind of",
-    "start": "1:36:14.00"
+    "start": "96:14.00"
   },
   {
     "text": "need to like figure out",
-    "start": "1:36:15.00"
+    "start": "96:15.00"
   },
   {
     "text": "a way to systematically",
-    "start": "1:36:16.00"
+    "start": "96:16.00"
   },
   {
     "text": "understand like what",
-    "start": "1:36:17.00"
+    "start": "96:17.00"
   },
   {
     "text": "their capabilities are.",
-    "start": "1:36:18.00"
+    "start": "96:18.00"
   },
   {
     "text": "You know what?",
-    "start": "1:36:19.00"
+    "start": "96:19.00"
   },
   {
     "text": "What if we just give",
-    "start": "1:36:20.00"
+    "start": "96:20.00"
   },
   {
     "text": "them questionnaires like",
-    "start": "1:36:21.00"
+    "start": "96:21.00"
   },
   {
     "text": "that sounds like a",
-    "start": "1:36:22.00"
+    "start": "96:22.00"
   },
   {
     "text": "pretty good idea and I",
-    "start": "1:36:22.00"
+    "start": "96:22.00"
   },
   {
     "text": "think that all developed",
-    "start": "1:36:23.00"
+    "start": "96:23.00"
   },
   {
     "text": "into like a very advanced",
-    "start": "1:36:24.00"
+    "start": "96:24.00"
   },
   {
     "text": "like a pretty I guess like",
-    "start": "1:36:26.00"
+    "start": "96:26.00"
   },
   {
     "text": "maybe not a science fully",
-    "start": "1:36:28.00"
+    "start": "96:28.00"
   },
   {
     "text": "but like at least",
-    "start": "1:36:29.00"
+    "start": "96:29.00"
   },
   {
     "text": "the advanced practice of",
-    "start": "1:36:30.00"
+    "start": "96:30.00"
   },
   {
     "text": "how to do this.",
-    "start": "1:36:31.00"
+    "start": "96:31.00"
   },
   {
     "text": "What are the best practices?",
-    "start": "1:36:32.00"
+    "start": "96:32.00"
   },
   {
     "text": "When are they aware",
-    "start": "1:36:34.00"
+    "start": "96:34.00"
   },
   {
     "text": "that they're being",
-    "start": "1:36:34.00"
+    "start": "96:34.00"
   },
   {
     "text": "evaluated and how can",
-    "start": "1:36:36.00"
+    "start": "96:36.00"
   },
   {
     "text": "you make good",
-    "start": "1:36:38.00"
+    "start": "96:38.00"
   },
   {
     "text": "expansive evaluations,",
-    "start": "1:36:38.00"
+    "start": "96:38.00"
   },
   {
     "text": "etc.",
-    "start": "1:36:40.00"
+    "start": "96:40.00"
   },
   {
     "text": "Isn't this similar to",
-    "start": "1:36:41.00"
+    "start": "96:41.00"
   },
   {
     "text": "running a psychology",
-    "start": "1:36:42.00"
+    "start": "96:42.00"
   },
   {
     "text": "experiment?",
-    "start": "1:36:43.00"
+    "start": "96:43.00"
   },
   {
     "text": "Yeah, so is if this",
-    "start": "1:36:44.00"
+    "start": "96:44.00"
   },
   {
     "text": "the question was isn't",
-    "start": "1:36:46.00"
+    "start": "96:46.00"
   },
   {
     "text": "this similar to running",
-    "start": "1:36:46.00"
+    "start": "96:46.00"
   },
   {
     "text": "a psychology experiment?",
-    "start": "1:36:47.00"
+    "start": "96:47.00"
   },
   {
     "text": "This is indeed what it",
-    "start": "1:36:48.00"
+    "start": "96:48.00"
   },
   {
     "text": "was originally inspired",
-    "start": "1:36:50.00"
+    "start": "96:50.00"
   },
   {
     "text": "by. Just ask the",
-    "start": "1:36:51.00"
+    "start": "96:51.00"
   },
   {
     "text": "model questions.",
-    "start": "1:36:52.00"
+    "start": "96:52.00"
   },
   {
     "text": "See what it answers.",
-    "start": "1:36:53.00"
+    "start": "96:53.00"
   },
   {
     "text": "Don't psychology experiments",
-    "start": "1:36:55.00"
+    "start": "96:55.00"
   },
   {
     "text": "build in controls for",
-    "start": "1:36:56.00"
+    "start": "96:56.00"
   },
   {
     "text": "people gaming them?",
-    "start": "1:36:57.00"
+    "start": "96:57.00"
   },
   {
     "text": "So indeed you're saying",
-    "start": "1:36:59.00"
+    "start": "96:59.00"
   },
   {
     "text": "yeah humans already",
-    "start": "1:37:01.00"
+    "start": "97:01.00"
   },
   {
     "text": "tried to scheme basically",
-    "start": "1:37:02.00"
+    "start": "97:02.00"
   },
   {
     "text": "psychological evaluations.",
-    "start": "1:37:04.00"
+    "start": "97:04.00"
   },
   {
     "text": "This is true and I think",
-    "start": "1:37:07.00"
+    "start": "97:07.00"
   },
   {
     "text": "a lot of the doing",
-    "start": "1:37:09.00"
+    "start": "97:09.00"
   },
   {
     "text": "evals well is also",
-    "start": "1:37:10.00"
+    "start": "97:10.00"
   },
   {
     "text": "inspired by how to",
-    "start": "1:37:11.00"
+    "start": "97:11.00"
   },
   {
     "text": "circumvent this with humans",
-    "start": "1:37:12.00"
+    "start": "97:12.00"
   },
   {
     "text": "and how to basically",
-    "start": "1:37:14.00"
+    "start": "97:14.00"
   },
   {
     "text": "incentivize them to be",
-    "start": "1:37:16.00"
+    "start": "97:16.00"
   },
   {
     "text": "truthful by not having",
-    "start": "1:37:18.00"
+    "start": "97:18.00"
   },
   {
     "text": "any harmful consequences",
-    "start": "1:37:20.00"
+    "start": "97:20.00"
   },
   {
     "text": "for example or like things",
-    "start": "1:37:21.00"
+    "start": "97:21.00"
   },
   {
     "text": "that it might not want",
-    "start": "1:37:22.00"
+    "start": "97:22.00"
   },
   {
     "text": "when it answers truthfully",
-    "start": "1:37:23.00"
+    "start": "97:23.00"
   },
   {
     "text": "or like be rewarded",
-    "start": "1:37:25.00"
+    "start": "97:25.00"
   },
   {
     "text": "for answering truthfully.",
-    "start": "1:37:25.00"
+    "start": "97:25.00"
   },
   {
     "text": "There's many ways.",
-    "start": "1:37:26.00"
+    "start": "97:26.00"
   },
   {
     "text": "So the evaluation",
-    "start": "1:37:27.00"
+    "start": "97:27.00"
   },
   {
     "text": "it's a whole science.",
-    "start": "1:37:28.00"
+    "start": "97:28.00"
   },
   {
     "text": "It's pretty big.",
-    "start": "1:37:29.00"
+    "start": "97:29.00"
   },
   {
     "text": "Yeah, like can really",
-    "start": "1:37:30.00"
+    "start": "97:30.00"
   },
   {
     "text": "encourage like looking",
-    "start": "1:37:32.00"
+    "start": "97:32.00"
   },
   {
     "text": "looking into that further.",
-    "start": "1:37:33.00"
+    "start": "97:33.00"
   },
   {
     "text": "I don't know to what extent",
-    "start": "1:37:36.00"
+    "start": "97:36.00"
   },
   {
     "text": "you guys will like fully",
-    "start": "1:37:37.00"
+    "start": "97:37.00"
   },
   {
     "text": "treat it, but yeah,",
-    "start": "1:37:39.00"
+    "start": "97:39.00"
   },
   {
     "text": "then at least you know",
-    "start": "1:37:40.00"
+    "start": "97:40.00"
   },
   {
     "text": "where it's coming from",
-    "start": "1:37:41.00"
+    "start": "97:41.00"
   },
   {
     "text": "and happy to give",
-    "start": "1:37:42.00"
+    "start": "97:42.00"
   },
   {
     "text": "recommendations of like",
-    "start": "1:37:42.00"
+    "start": "97:42.00"
   },
   {
     "text": "really extensive evaluations",
-    "start": "1:37:43.00"
+    "start": "97:43.00"
   },
   {
     "text": "that have been done.",
-    "start": "1:37:45.00"
+    "start": "97:45.00"
   },
   {
     "text": "Auditing is a term",
-    "start": "1:37:46.00"
+    "start": "97:46.00"
   },
   {
     "text": "that is used for like,",
-    "start": "1:37:48.00"
+    "start": "97:48.00"
   },
   {
     "text": "okay, well and a very",
-    "start": "1:37:49.00"
+    "start": "97:49.00"
   },
   {
     "text": "extensive like set",
-    "start": "1:37:50.00"
+    "start": "97:50.00"
   },
   {
     "text": "of evaluations that basically",
-    "start": "1:37:52.00"
+    "start": "97:52.00"
   },
   {
     "text": "evaluate all different",
-    "start": "1:37:54.00"
+    "start": "97:54.00"
   },
   {
     "text": "all different sorts capabilities",
-    "start": "1:37:55.00"
+    "start": "97:55.00"
   },
   {
     "text": "and also a different",
-    "start": "1:37:57.00"
+    "start": "97:57.00"
   },
   {
     "text": "basically with different",
-    "start": "1:38:01.00"
+    "start": "98:01.00"
   },
   {
     "text": "permissions turned on.",
-    "start": "1:38:02.00"
+    "start": "98:02.00"
   },
   {
     "text": "So for example,",
-    "start": "1:38:03.00"
+    "start": "98:03.00"
   },
   {
     "text": "okay, your model is able to",
-    "start": "1:38:03.00"
+    "start": "98:03.00"
   },
   {
     "text": "you know code up its own.",
-    "start": "1:38:06.00"
+    "start": "98:06.00"
   },
   {
     "text": "Yeah, like for example,",
-    "start": "1:38:10.00"
+    "start": "98:10.00"
   },
   {
     "text": "Directly Access Terminal",
-    "start": "1:38:12.00"
+    "start": "98:12.00"
   },
   {
     "text": "or is able to Google",
-    "start": "1:38:13.00"
+    "start": "98:13.00"
   },
   {
     "text": "or is able to do like",
-    "start": "1:38:15.00"
+    "start": "98:15.00"
   },
   {
     "text": "all sorts of stuff that",
-    "start": "1:38:16.00"
+    "start": "98:16.00"
   },
   {
     "text": "you wanted to do.",
-    "start": "1:38:17.00"
+    "start": "98:17.00"
   },
   {
     "text": "Your evaluations are going",
-    "start": "1:38:18.00"
+    "start": "98:18.00"
   },
   {
     "text": "to be different than",
-    "start": "1:38:19.00"
+    "start": "98:19.00"
   },
   {
     "text": "if it's sandbox and for",
-    "start": "1:38:20.00"
+    "start": "98:20.00"
   },
   {
     "text": "example, it like has to",
-    "start": "1:38:21.00"
+    "start": "98:21.00"
   },
   {
     "text": "output immediately or can't",
-    "start": "1:38:22.00"
+    "start": "98:22.00"
   },
   {
     "text": "use chain of thought",
-    "start": "1:38:23.00"
+    "start": "98:23.00"
   },
   {
     "text": "or stuff like this.",
-    "start": "1:38:24.00"
+    "start": "98:24.00"
   },
   {
     "text": "So your audit is a very",
-    "start": "1:38:25.00"
+    "start": "98:25.00"
   },
   {
     "text": "comprehensive testing",
-    "start": "1:38:27.00"
+    "start": "98:27.00"
   },
   {
     "text": "through all of the different",
-    "start": "1:38:28.00"
+    "start": "98:28.00"
   },
   {
     "text": "permissions that you can",
-    "start": "1:38:29.00"
+    "start": "98:29.00"
   },
   {
     "text": "give your model and all",
-    "start": "1:38:30.00"
+    "start": "98:30.00"
   },
   {
     "text": "of the different scenarios",
-    "start": "1:38:31.00"
+    "start": "98:31.00"
   },
   {
     "text": "you could deploy them.",
-    "start": "1:38:32.00"
+    "start": "98:32.00"
   },
   {
     "text": "Yeah, just for context.",
-    "start": "1:38:34.00"
+    "start": "98:34.00"
   },
   {
     "text": "Okay, quickly, I'm going",
-    "start": "1:38:36.00"
+    "start": "98:36.00"
   },
   {
     "text": "to go over some of the",
-    "start": "1:38:38.00"
+    "start": "98:38.00"
   },
   {
     "text": "building the safety system",
-    "start": "1:38:40.00"
+    "start": "98:40.00"
   },
   {
     "text": "and some runtime safety",
-    "start": "1:38:41.00"
+    "start": "98:41.00"
   },
   {
     "text": "implementations and then",
-    "start": "1:38:44.00"
+    "start": "98:44.00"
   },
   {
     "text": "I'm going to yes,",
-    "start": "1:38:47.00"
+    "start": "98:47.00"
   },
   {
     "text": "explain how the afternoon",
-    "start": "1:38:49.00"
+    "start": "98:49.00"
   },
   {
     "text": "is going to look and then",
-    "start": "1:38:51.00"
+    "start": "98:51.00"
   },
   {
     "text": "hopefully we'll have time",
-    "start": "1:38:53.00"
+    "start": "98:53.00"
   },
   {
     "text": "for question.",
-    "start": "1:38:53.00"
+    "start": "98:53.00"
   },
   {
     "text": "I hope you did like sit here",
-    "start": "1:38:54.00"
+    "start": "98:54.00"
   },
   {
     "text": "doing lunch and just",
-    "start": "1:38:55.00"
+    "start": "98:55.00"
   },
   {
     "text": "answer questions if that's",
-    "start": "1:38:56.00"
+    "start": "98:56.00"
   },
   {
     "text": "interesting to you.",
-    "start": "1:38:57.00"
+    "start": "98:57.00"
   },
   {
     "text": "Okay, so we train the model",
-    "start": "1:39:00.00"
+    "start": "99:00.00"
   },
   {
     "text": "and we want to deploy it",
-    "start": "1:39:03.00"
+    "start": "99:03.00"
   },
   {
     "text": "and we want to make sure",
-    "start": "1:39:04.00"
+    "start": "99:04.00"
   },
   {
     "text": "that it isn't misused.",
-    "start": "1:39:05.00"
+    "start": "99:05.00"
   },
   {
     "text": "I'm going to just",
-    "start": "1:39:07.00"
+    "start": "99:07.00"
   },
   {
     "text": "yeah, just go over",
-    "start": "1:39:11.00"
+    "start": "99:11.00"
   },
   {
     "text": "treating the safety system.",
-    "start": "1:39:13.00"
+    "start": "99:13.00"
   },
   {
     "text": "So we're going to deploy",
-    "start": "1:39:14.00"
+    "start": "99:14.00"
   },
   {
     "text": "a model we cannot prove",
-    "start": "1:39:15.00"
+    "start": "99:15.00"
   },
   {
     "text": "as we've like discussed",
-    "start": "1:39:16.00"
+    "start": "99:16.00"
   },
   {
     "text": "today. We cannot prove",
-    "start": "1:39:18.00"
+    "start": "99:18.00"
   },
   {
     "text": "that it's safe,",
-    "start": "1:39:18.00"
+    "start": "99:18.00"
   },
   {
     "text": "but we can iterate on two",
-    "start": "1:39:19.00"
+    "start": "99:19.00"
   },
   {
     "text": "steps. We can make claims",
-    "start": "1:39:20.00"
+    "start": "99:20.00"
   },
   {
     "text": "about its safety behavior",
-    "start": "1:39:21.00"
+    "start": "99:21.00"
   },
   {
     "text": "under pressure and to try",
-    "start": "1:39:22.00"
+    "start": "99:22.00"
   },
   {
     "text": "and make it more robust",
-    "start": "1:39:24.00"
+    "start": "99:24.00"
   },
   {
     "text": "to this pressure given",
-    "start": "1:39:25.00"
+    "start": "99:25.00"
   },
   {
     "text": "that we've deployed it.",
-    "start": "1:39:26.00"
+    "start": "99:26.00"
   },
   {
     "text": "And for example, we see",
-    "start": "1:39:27.00"
+    "start": "99:27.00"
   },
   {
     "text": "failure modes and we try",
-    "start": "1:39:28.00"
+    "start": "99:28.00"
   },
   {
     "text": "to patch it.",
-    "start": "1:39:29.00"
+    "start": "99:29.00"
   },
   {
     "text": "So we want to both like",
-    "start": "1:39:30.00"
+    "start": "99:30.00"
   },
   {
     "text": "really try to break it",
-    "start": "1:39:32.00"
+    "start": "99:32.00"
   },
   {
     "text": "before we deploy it by",
-    "start": "1:39:33.00"
+    "start": "99:33.00"
   },
   {
     "text": "doing red teaming and",
-    "start": "1:39:34.00"
+    "start": "99:34.00"
   },
   {
     "text": "trying to do jailbreaking.",
-    "start": "1:39:35.00"
+    "start": "99:35.00"
   },
   {
     "text": "But also during runtime,",
-    "start": "1:39:37.00"
+    "start": "99:37.00"
   },
   {
     "text": "we want to keep tabs",
-    "start": "1:39:38.00"
+    "start": "99:38.00"
   },
   {
     "text": "on how it's being used.",
-    "start": "1:39:39.00"
+    "start": "99:39.00"
   },
   {
     "text": "So what you're using",
-    "start": "1:39:42.00"
+    "start": "99:42.00"
   },
   {
     "text": "during runtime to keep",
-    "start": "1:39:44.00"
+    "start": "99:44.00"
   },
   {
     "text": "your system safe are called",
-    "start": "1:39:46.00"
+    "start": "99:46.00"
   },
   {
     "text": "runtime safeguards.",
-    "start": "1:39:47.00"
+    "start": "99:47.00"
   },
   {
     "text": "It's not going to be",
-    "start": "1:39:50.00"
+    "start": "99:50.00"
   },
   {
     "text": "completely perfect.",
-    "start": "1:39:51.00"
+    "start": "99:51.00"
   },
   {
     "text": "And also you're going to",
-    "start": "1:39:52.00"
+    "start": "99:52.00"
   },
   {
     "text": "keep to try and continually",
-    "start": "1:39:53.00"
+    "start": "99:53.00"
   },
   {
     "text": "patch whatever is being",
-    "start": "1:39:54.00"
+    "start": "99:54.00"
   },
   {
     "text": "broken at the time.",
-    "start": "1:39:56.00"
+    "start": "99:56.00"
   },
   {
     "text": "And also I think like the",
-    "start": "1:39:58.00"
+    "start": "99:58.00"
   },
   {
     "text": "best way in which",
-    "start": "1:40:00.00"
+    "start": "100:00.00"
   },
   {
     "text": "yeah, so the best way in",
-    "start": "1:40:02.00"
+    "start": "100:02.00"
   },
   {
     "text": "which I think runtime",
-    "start": "1:40:04.00"
+    "start": "100:04.00"
   },
   {
     "text": "safeguards are being",
-    "start": "1:40:05.00"
+    "start": "100:05.00"
   },
   {
     "text": "implemented. And I remember",
-    "start": "1:40:06.00"
+    "start": "100:06.00"
   },
   {
     "text": "the first time hearing",
-    "start": "1:40:07.00"
+    "start": "100:07.00"
   },
   {
     "text": "about this idea and being",
-    "start": "1:40:08.00"
+    "start": "100:08.00"
   },
   {
     "text": "like wow, okay, this is",
-    "start": "1:40:09.00"
+    "start": "100:09.00"
   },
   {
     "text": "like actually so clean.",
-    "start": "1:40:10.00"
+    "start": "100:10.00"
   },
   {
     "text": "Why haven't we thought",
-    "start": "1:40:12.00"
+    "start": "100:12.00"
   },
   {
     "text": "of this earlier is by",
-    "start": "1:40:12.00"
+    "start": "100:12.00"
   },
   {
     "text": "just having classifiers for",
-    "start": "1:40:14.00"
+    "start": "100:14.00"
   },
   {
     "text": "both input and output before",
-    "start": "1:40:15.00"
+    "start": "100:15.00"
   },
   {
     "text": "your model before your",
-    "start": "1:40:16.00"
+    "start": "100:16.00"
   },
   {
     "text": "query or you use your",
-    "start": "1:40:18.00"
+    "start": "100:18.00"
   },
   {
     "text": "query even reaches the",
-    "start": "1:40:19.00"
+    "start": "100:19.00"
   },
   {
     "text": "model. You basically have",
-    "start": "1:40:20.00"
+    "start": "100:20.00"
   },
   {
     "text": "a classifier that's like",
-    "start": "1:40:21.00"
+    "start": "100:21.00"
   },
   {
     "text": "wow, this seems like a",
-    "start": "1:40:22.00"
+    "start": "100:22.00"
   },
   {
     "text": "harmful request. We're not",
-    "start": "1:40:23.00"
+    "start": "100:23.00"
   },
   {
     "text": "going to send that to the",
-    "start": "1:40:24.00"
+    "start": "100:24.00"
   },
   {
     "text": "model. So you train another",
-    "start": "1:40:25.00"
+    "start": "100:25.00"
   },
   {
     "text": "model before your big",
-    "start": "1:40:26.00"
+    "start": "100:26.00"
   },
   {
     "text": "model that is going to",
-    "start": "1:40:29.00"
+    "start": "100:29.00"
   },
   {
     "text": "classify whether a certain",
-    "start": "1:40:30.00"
+    "start": "100:30.00"
   },
   {
     "text": "input is going to be routed",
-    "start": "1:40:31.00"
+    "start": "100:31.00"
   },
   {
     "text": "through the large language",
-    "start": "1:40:34.00"
+    "start": "100:34.00"
   },
   {
     "text": "model. And also you do",
-    "start": "1:40:36.00"
+    "start": "100:36.00"
   },
   {
     "text": "this over output. So your",
-    "start": "1:40:37.00"
+    "start": "100:37.00"
   },
   {
     "text": "output are also classified.",
-    "start": "1:40:38.00"
+    "start": "100:38.00"
   },
   {
     "text": "Is this a dangerous",
-    "start": "1:40:40.00"
+    "start": "100:40.00"
   },
   {
     "text": "output or not? Are we",
-    "start": "1:40:41.00"
+    "start": "100:41.00"
   },
   {
     "text": "going to block this",
-    "start": "1:40:42.00"
+    "start": "100:42.00"
   },
   {
     "text": "model from answering this",
-    "start": "1:40:43.00"
+    "start": "100:43.00"
   },
   {
     "text": "to the user? There is also",
-    "start": "1:40:44.00"
+    "start": "100:44.00"
   },
   {
     "text": "different levels in which",
-    "start": "1:40:46.00"
+    "start": "100:46.00"
   },
   {
     "text": "you want to do this because",
-    "start": "1:40:47.00"
+    "start": "100:47.00"
   },
   {
     "text": "if you have like a super",
-    "start": "1:40:47.00"
+    "start": "100:47.00"
   },
   {
     "text": "extensive model before you",
-    "start": "1:40:48.00"
+    "start": "100:48.00"
   },
   {
     "text": "even have your LM, you",
-    "start": "1:40:49.00"
+    "start": "100:49.00"
   },
   {
     "text": "use like really slow down",
-    "start": "1:40:50.00"
+    "start": "100:50.00"
   },
   {
     "text": "to speed at which you can",
-    "start": "1:40:52.00"
+    "start": "100:52.00"
   },
   {
     "text": "get answers. So you're",
-    "start": "1:40:53.00"
+    "start": "100:53.00"
   },
   {
     "text": "going to have basically",
-    "start": "1:40:54.00"
+    "start": "100:54.00"
   },
   {
     "text": "like a very simple, very",
-    "start": "1:40:56.00"
+    "start": "100:56.00"
   },
   {
     "text": "small model that is going",
-    "start": "1:40:58.00"
+    "start": "100:58.00"
   },
   {
     "text": "to filter out like about",
-    "start": "1:41:00.00"
+    "start": "101:00.00"
   },
   {
     "text": "like one fifth or",
-    "start": "1:41:02.00"
+    "start": "101:02.00"
   },
   {
     "text": "something of all the",
-    "start": "1:41:03.00"
+    "start": "101:03.00"
   },
   {
     "text": "queries that like might",
-    "start": "1:41:04.00"
+    "start": "101:04.00"
   },
   {
     "text": "potentially be harmful, but",
-    "start": "1:41:05.00"
+    "start": "101:05.00"
   },
   {
     "text": "it could also just be",
-    "start": "1:41:06.00"
+    "start": "101:06.00"
   },
   {
     "text": "normal biology questions or",
-    "start": "1:41:06.00"
+    "start": "101:06.00"
   },
   {
     "text": "like normal chemical",
-    "start": "1:41:08.00"
+    "start": "101:08.00"
   },
   {
     "text": "questions. And then they're",
-    "start": "1:41:09.00"
+    "start": "101:09.00"
   },
   {
     "text": "going to be routed to",
-    "start": "1:41:11.00"
+    "start": "101:11.00"
   },
   {
     "text": "more and more specified",
-    "start": "1:41:12.00"
+    "start": "101:12.00"
   },
   {
     "text": "larger classifier models",
-    "start": "1:41:13.00"
+    "start": "101:13.00"
   },
   {
     "text": "that are going to be",
-    "start": "1:41:15.00"
+    "start": "101:15.00"
   },
   {
     "text": "able to distinguish whether",
-    "start": "1:41:16.00"
+    "start": "101:16.00"
   },
   {
     "text": "this was indeed a",
-    "start": "1:41:17.00"
+    "start": "101:17.00"
   },
   {
     "text": "harmful request or not. And",
-    "start": "1:41:18.00"
+    "start": "101:18.00"
   },
   {
     "text": "that's kind of like how you",
-    "start": "1:41:19.00"
+    "start": "101:19.00"
   },
   {
     "text": "route and make at least",
-    "start": "1:41:20.00"
+    "start": "101:20.00"
   },
   {
     "text": "your queries as fast as",
-    "start": "1:41:21.00"
+    "start": "101:21.00"
   },
   {
     "text": "possible. Don't different",
-    "start": "1:41:23.00"
+    "start": "101:23.00"
   },
   {
     "text": "models have different safety",
-    "start": "1:41:24.00"
+    "start": "101:24.00"
   },
   {
     "text": "cards? Yeah, so you make",
-    "start": "1:41:26.00"
+    "start": "101:26.00"
   },
   {
     "text": "sure that if a user",
-    "start": "1:41:29.00"
+    "start": "101:29.00"
   },
   {
     "text": "asks something harmful,",
-    "start": "1:41:30.00"
+    "start": "101:30.00"
   },
   {
     "text": "so this is during runtime.",
-    "start": "1:41:31.00"
+    "start": "101:31.00"
   },
   {
     "text": "When a user asks something",
-    "start": "1:41:33.00"
+    "start": "101:33.00"
   },
   {
     "text": "of the model that might",
-    "start": "1:41:34.00"
+    "start": "101:34.00"
   },
   {
     "text": "create harmful outputs or",
-    "start": "1:41:35.00"
+    "start": "101:35.00"
   },
   {
     "text": "that might prompt the",
-    "start": "1:41:37.00"
+    "start": "101:37.00"
   },
   {
     "text": "model to do something",
-    "start": "1:41:37.00"
+    "start": "101:37.00"
   },
   {
     "text": "that is, you know, unsafe",
-    "start": "1:41:39.00"
+    "start": "101:39.00"
   },
   {
     "text": "or prompt the model to",
-    "start": "1:41:40.00"
+    "start": "101:40.00"
   },
   {
     "text": "indeed try and I don't",
-    "start": "1:41:41.00"
+    "start": "101:41.00"
   },
   {
     "text": "know, hack into some",
-    "start": "1:41:43.00"
+    "start": "101:43.00"
   },
   {
     "text": "system, your classifiers",
-    "start": "1:41:43.00"
+    "start": "101:43.00"
   },
   {
     "text": "will catch it and it",
-    "start": "1:41:45.00"
+    "start": "101:45.00"
   },
   {
     "text": "will just not even be",
-    "start": "1:41:46.00"
+    "start": "101:46.00"
   },
   {
     "text": "sent to your large language",
-    "start": "1:41:47.00"
+    "start": "101:47.00"
   },
   {
     "text": "model. And what can",
-    "start": "1:41:48.00"
+    "start": "101:48.00"
   },
   {
     "text": "happen is then just being",
-    "start": "1:41:50.00"
+    "start": "101:50.00"
   },
   {
     "text": "like what will get sent",
-    "start": "1:41:51.00"
+    "start": "101:51.00"
   },
   {
     "text": "to your large language",
-    "start": "1:41:53.00"
+    "start": "101:53.00"
   },
   {
     "text": "model is the user has",
-    "start": "1:41:53.00"
+    "start": "101:53.00"
   },
   {
     "text": "asked a harmful request",
-    "start": "1:41:55.00"
+    "start": "101:55.00"
   },
   {
     "text": "and then it will output",
-    "start": "1:41:57.00"
+    "start": "101:57.00"
   },
   {
     "text": "you have asked a harmful",
-    "start": "1:41:57.00"
+    "start": "101:57.00"
   },
   {
     "text": "request. I cannot answer",
-    "start": "1:41:58.00"
+    "start": "101:58.00"
   },
   {
     "text": "this. Or you could see",
-    "start": "1:42:00.00"
+    "start": "102:00.00"
   },
   {
     "text": "the classifiers in action",
-    "start": "1:42:02.00"
+    "start": "102:02.00"
   },
   {
     "text": "with the fable release",
-    "start": "1:42:03.00"
+    "start": "102:03.00"
   },
   {
     "text": "where if you asked it",
-    "start": "1:42:06.00"
+    "start": "102:06.00"
   },
   {
     "text": "questions about, I think",
-    "start": "1:42:07.00"
+    "start": "102:07.00"
   },
   {
     "text": "it was both like ML R&D",
-    "start": "1:42:10.00"
+    "start": "102:10.00"
   },
   {
     "text": "but also biological",
-    "start": "1:42:14.00"
+    "start": "102:14.00"
   },
   {
     "text": "questions, but also",
-    "start": "1:42:15.00"
+    "start": "102:15.00"
   },
   {
     "text": "chemical questions, it",
-    "start": "1:42:16.00"
+    "start": "102:16.00"
   },
   {
     "text": "would just like route it",
-    "start": "1:42:18.00"
+    "start": "102:18.00"
   },
   {
     "text": "back to Opus. So that's",
-    "start": "1:42:19.00"
+    "start": "102:19.00"
   },
   {
     "text": "also a way of using",
-    "start": "1:42:21.00"
+    "start": "102:21.00"
   },
   {
     "text": "classifiers. It basically",
-    "start": "1:42:22.00"
+    "start": "102:22.00"
   },
   {
     "text": "is just kind of like, oh,",
-    "start": "1:42:24.00"
+    "start": "102:24.00"
   },
   {
     "text": "this is like picked out",
-    "start": "1:42:24.00"
+    "start": "102:24.00"
   },
   {
     "text": "as a harmful question",
-    "start": "1:42:27.00"
+    "start": "102:27.00"
   },
   {
     "text": "or like maybe too dangerous",
-    "start": "1:42:29.00"
+    "start": "102:29.00"
   },
   {
     "text": "and therefore we don't",
-    "start": "1:42:30.00"
+    "start": "102:30.00"
   },
   {
     "text": "want to route it to fable.",
-    "start": "1:42:31.00"
+    "start": "102:31.00"
   },
   {
     "text": "Yes. Couldn't honest",
-    "start": "1:42:32.00"
+    "start": "102:32.00"
   },
   {
     "text": "capable model fine-tune",
-    "start": "1:42:34.00"
+    "start": "102:34.00"
   },
   {
     "text": "other models a kind of",
-    "start": "1:42:35.00"
+    "start": "102:35.00"
   },
   {
     "text": "surgery on existing models?",
-    "start": "1:42:36.00"
+    "start": "102:36.00"
   },
   {
     "text": "Yeah, exactly. So there",
-    "start": "1:42:39.00"
+    "start": "102:39.00"
   },
   {
     "text": "is indeed like, just as",
-    "start": "1:42:41.00"
+    "start": "102:41.00"
   },
   {
     "text": "you said, depends a little",
-    "start": "1:42:42.00"
+    "start": "102:42.00"
   },
   {
     "text": "bit on and this is of",
-    "start": "1:42:45.00"
+    "start": "102:45.00"
   },
   {
     "text": "course easier to implement",
-    "start": "1:42:46.00"
+    "start": "102:46.00"
   },
   {
     "text": "if you have a model that",
-    "start": "1:42:47.00"
+    "start": "102:47.00"
   },
   {
     "text": "is just deployed via",
-    "start": "1:42:48.00"
+    "start": "102:48.00"
   },
   {
     "text": "company infrastructure,",
-    "start": "1:42:49.00"
+    "start": "102:49.00"
   },
   {
     "text": "right? Like the Front",
-    "start": "1:42:51.00"
+    "start": "102:51.00"
   },
   {
     "text": "3 Live infrastructure, because",
-    "start": "1:42:52.00"
+    "start": "102:52.00"
   },
   {
     "text": "then you can actually like",
-    "start": "1:42:53.00"
+    "start": "102:53.00"
   },
   {
     "text": "completely control what",
-    "start": "1:42:54.00"
+    "start": "102:54.00"
   },
   {
     "text": "gets in and out of your",
-    "start": "1:42:57.00"
+    "start": "102:57.00"
   },
   {
     "text": "model. But for example,",
-    "start": "1:42:58.00"
+    "start": "102:58.00"
   },
   {
     "text": "what is also implemented",
-    "start": "1:43:00.00"
+    "start": "103:00.00"
   },
   {
     "text": "is that there is another",
-    "start": "1:43:02.00"
+    "start": "103:02.00"
   },
   {
     "text": "agent checking output of",
-    "start": "1:43:03.00"
+    "start": "103:03.00"
   },
   {
     "text": "coding agents such that",
-    "start": "1:43:05.00"
+    "start": "103:05.00"
   },
   {
     "text": "indeed like harmful",
-    "start": "1:43:06.00"
+    "start": "103:06.00"
   },
   {
     "text": "requests like delete all",
-    "start": "1:43:07.00"
+    "start": "103:07.00"
   },
   {
     "text": "of your folders or",
-    "start": "1:43:09.00"
+    "start": "103:09.00"
   },
   {
     "text": "whatever is actually being",
-    "start": "1:43:10.00"
+    "start": "103:10.00"
   },
   {
     "text": "blocked. So there's",
-    "start": "1:43:11.00"
+    "start": "103:11.00"
   },
   {
     "text": "multiple pretty smart ways",
-    "start": "1:43:13.00"
+    "start": "103:13.00"
   },
   {
     "text": "in which people are using",
-    "start": "1:43:14.00"
+    "start": "103:14.00"
   },
   {
     "text": "other models to check output",
-    "start": "1:43:17.00"
+    "start": "103:17.00"
   },
   {
     "text": "of previous models and",
-    "start": "1:43:19.00"
+    "start": "103:19.00"
   },
   {
     "text": "they are using sometimes",
-    "start": "1:43:20.00"
+    "start": "103:20.00"
   },
   {
     "text": "small and sometimes larger",
-    "start": "1:43:22.00"
+    "start": "103:22.00"
   },
   {
     "text": "ones to classify different",
-    "start": "1:43:23.00"
+    "start": "103:23.00"
   },
   {
     "text": "inputs and outputs, etc.",
-    "start": "1:43:25.00"
+    "start": "103:25.00"
   },
   {
     "text": "Yes. Could a smaller model",
-    "start": "1:43:28.00"
+    "start": "103:28.00"
   },
   {
     "text": "be used to edit a larger one?",
-    "start": "1:43:30.00"
+    "start": "103:30.00"
   },
   {
     "text": "Yeah, so about this",
-    "start": "1:43:34.00"
+    "start": "103:34.00"
   },
   {
     "text": "this particular example,",
-    "start": "1:43:35.00"
+    "start": "103:35.00"
   },
   {
     "text": "I found that an interesting",
-    "start": "1:43:39.00"
+    "start": "103:39.00"
   },
   {
     "text": "study, so just repeat it",
-    "start": "1:43:40.00"
+    "start": "103:40.00"
   },
   {
     "text": "for a camera,",
-    "start": "1:43:42.00"
+    "start": "103:42.00"
   },
   {
     "text": "there was a recent research",
-    "start": "1:43:44.00"
+    "start": "103:44.00"
   },
   {
     "text": "that came out where",
-    "start": "1:43:45.00"
+    "start": "103:45.00"
   },
   {
     "text": "larger models are shown",
-    "start": "1:43:49.00"
+    "start": "103:49.00"
   },
   {
     "text": "to be able to directly",
-    "start": "1:43:50.00"
+    "start": "103:50.00"
   },
   {
     "text": "edit weights of smaller",
-    "start": "1:43:51.00"
+    "start": "103:51.00"
   },
   {
     "text": "models and thereby making",
-    "start": "1:43:52.00"
+    "start": "103:52.00"
   },
   {
     "text": "them more aligned or more",
-    "start": "1:43:53.00"
+    "start": "103:53.00"
   },
   {
     "text": "safer at least change their",
-    "start": "1:43:54.00"
+    "start": "103:54.00"
   },
   {
     "text": "behavior. So they seem to",
-    "start": "1:43:54.00"
+    "start": "103:54.00"
   },
   {
     "text": "have at least some",
-    "start": "1:43:56.00"
+    "start": "103:56.00"
   },
   {
     "text": "understanding of like some",
-    "start": "1:43:56.00"
+    "start": "103:56.00"
   },
   {
     "text": "inherent understanding of",
-    "start": "1:43:57.00"
+    "start": "103:57.00"
   },
   {
     "text": "how like model weight",
-    "start": "1:43:59.00"
+    "start": "103:59.00"
   },
   {
     "text": "distribution basically",
-    "start": "1:44:00.00"
+    "start": "104:00.00"
   },
   {
     "text": "works. I think that like",
-    "start": "1:44:01.00"
+    "start": "104:01.00"
   },
   {
     "text": "my main question, I haven't",
-    "start": "1:44:04.00"
+    "start": "104:04.00"
   },
   {
     "text": "read this, but like I",
-    "start": "1:44:05.00"
+    "start": "104:05.00"
   },
   {
     "text": "thought about it for a",
-    "start": "1:44:05.00"
+    "start": "104:05.00"
   },
   {
     "text": "little bit and read some",
-    "start": "1:44:06.00"
+    "start": "104:06.00"
   },
   {
     "text": "of the takes on it.",
-    "start": "1:44:08.00"
+    "start": "104:08.00"
   },
   {
     "text": "It's this experiment shows",
-    "start": "1:44:10.00"
+    "start": "104:10.00"
   },
   {
     "text": "that this works for a",
-    "start": "1:44:12.00"
+    "start": "104:12.00"
   },
   {
     "text": "larger model, editing a",
-    "start": "1:44:13.00"
+    "start": "104:13.00"
   },
   {
     "text": "smaller model. I don't know",
-    "start": "1:44:14.00"
+    "start": "104:14.00"
   },
   {
     "text": "if it works the other way",
-    "start": "1:44:15.00"
+    "start": "104:15.00"
   },
   {
     "text": "around for a smaller model",
-    "start": "1:44:16.00"
+    "start": "104:16.00"
   },
   {
     "text": "editing a larger model,",
-    "start": "1:44:17.00"
+    "start": "104:17.00"
   },
   {
     "text": "which is what we care about,",
-    "start": "1:44:18.00"
+    "start": "104:18.00"
   },
   {
     "text": "right? If we want to",
-    "start": "1:44:19.00"
+    "start": "104:19.00"
   },
   {
     "text": "align larger models and",
-    "start": "1:44:20.00"
+    "start": "104:20.00"
   },
   {
     "text": "I'm not entirely sure and",
-    "start": "1:44:21.00"
+    "start": "104:21.00"
   },
   {
     "text": "like my intuition is",
-    "start": "1:44:23.00"
+    "start": "104:23.00"
   },
   {
     "text": "probably not because this",
-    "start": "1:44:24.00"
+    "start": "104:24.00"
   },
   {
     "text": "larger model will be a",
-    "start": "1:44:25.00"
+    "start": "104:25.00"
   },
   {
     "text": "lot more complex. So",
-    "start": "1:44:26.00"
+    "start": "104:26.00"
   },
   {
     "text": "therefore probably like the",
-    "start": "1:44:27.00"
+    "start": "104:27.00"
   },
   {
     "text": "granularity of the",
-    "start": "1:44:29.00"
+    "start": "104:29.00"
   },
   {
     "text": "representations in the",
-    "start": "1:44:30.00"
+    "start": "104:30.00"
   },
   {
     "text": "smaller model are just like",
-    "start": "1:44:31.00"
+    "start": "104:31.00"
   },
   {
     "text": "not good enough to",
-    "start": "1:44:32.00"
+    "start": "104:32.00"
   },
   {
     "text": "understand what the bigger",
-    "start": "1:44:33.00"
+    "start": "104:33.00"
   },
   {
     "text": "model exactly is doing",
-    "start": "1:44:34.00"
+    "start": "104:34.00"
   },
   {
     "text": "and therefore cannot make",
-    "start": "1:44:35.00"
+    "start": "104:35.00"
   },
   {
     "text": "the edits that he wants",
-    "start": "1:44:35.00"
+    "start": "104:35.00"
   },
   {
     "text": "to make.",
-    "start": "1:44:36.00"
+    "start": "104:36.00"
   },
   {
     "text": "So you filter out",
-    "start": "1:44:37.00"
+    "start": "104:37.00"
   },
   {
     "text": "harmful inputs before",
-    "start": "1:44:38.00"
+    "start": "104:38.00"
   },
   {
     "text": "they reach the model?",
-    "start": "1:44:39.00"
+    "start": "104:39.00"
   },
   {
     "text": "I mean, honestly, don't",
-    "start": "1:44:41.00"
+    "start": "104:41.00"
   },
   {
     "text": "know. Maybe would be awesome.",
-    "start": "1:44:42.00"
+    "start": "104:42.00"
   },
   {
     "text": "Good studies.",
-    "start": "1:44:44.00"
+    "start": "104:44.00"
   },
   {
     "text": "I don't know. Anybody",
-    "start": "1:44:45.00"
+    "start": "104:45.00"
   },
   {
     "text": "needs a project? We work",
-    "start": "1:44:46.00"
+    "start": "104:46.00"
   },
   {
     "text": "on this. Sounds like a",
-    "start": "1:44:47.00"
+    "start": "104:47.00"
   },
   {
     "text": "good one. Yeah, I think",
-    "start": "1:44:48.00"
+    "start": "104:48.00"
   },
   {
     "text": "okay. My intuition is if",
-    "start": "1:44:50.00"
+    "start": "104:50.00"
   },
   {
     "text": "this were the case that",
-    "start": "1:44:51.00"
+    "start": "104:51.00"
   },
   {
     "text": "would have been the",
-    "start": "1:44:53.00"
+    "start": "104:53.00"
   },
   {
     "text": "thing that they output it",
-    "start": "1:44:53.00"
+    "start": "104:53.00"
   },
   {
     "text": "as a paper. If this",
-    "start": "1:44:54.00"
+    "start": "104:54.00"
   },
   {
     "text": "were the case, then",
-    "start": "1:44:57.00"
+    "start": "104:57.00"
   },
   {
     "text": "probably that would have",
-    "start": "1:44:58.00"
+    "start": "104:58.00"
   },
   {
     "text": "been the experiment that",
-    "start": "1:44:59.00"
+    "start": "104:59.00"
   },
   {
     "text": "they would have published.",
-    "start": "1:45:00.00"
+    "start": "105:00.00"
   },
   {
     "text": "This is like a very",
-    "start": "1:45:01.00"
+    "start": "105:01.00"
   },
   {
     "text": "cynical take but like and",
-    "start": "1:45:02.00"
+    "start": "105:02.00"
   },
   {
     "text": "maybe it's just like not",
-    "start": "1:45:03.00"
+    "start": "105:03.00"
   },
   {
     "text": "like that's not where to",
-    "start": "1:45:05.00"
+    "start": "105:05.00"
   },
   {
     "text": "where they've gotten with",
-    "start": "1:45:07.00"
+    "start": "105:07.00"
   },
   {
     "text": "this type of research, but",
-    "start": "1:45:08.00"
+    "start": "105:08.00"
   },
   {
     "text": "it's the way more",
-    "start": "1:45:09.00"
+    "start": "105:09.00"
   },
   {
     "text": "interesting research result",
-    "start": "1:45:10.00"
+    "start": "105:10.00"
   },
   {
     "text": "to say that like, oh,",
-    "start": "1:45:11.00"
+    "start": "105:11.00"
   },
   {
     "text": "a swarm of agents of smaller",
-    "start": "1:45:12.00"
+    "start": "105:12.00"
   },
   {
     "text": "models can like reliably",
-    "start": "1:45:14.00"
+    "start": "105:14.00"
   },
   {
     "text": "edit the weights of a larger",
-    "start": "1:45:15.00"
+    "start": "105:15.00"
   },
   {
     "text": "one such that it's more",
-    "start": "1:45:16.00"
+    "start": "105:16.00"
   },
   {
     "text": "aligned like that is an",
-    "start": "1:45:18.00"
+    "start": "105:18.00"
   },
   {
     "text": "insanely good research",
-    "start": "1:45:19.00"
+    "start": "105:19.00"
   },
   {
     "text": "result and it's like like",
-    "start": "1:45:20.00"
+    "start": "105:20.00"
   },
   {
     "text": "magnets like or is a",
-    "start": "1:45:21.00"
+    "start": "105:21.00"
   },
   {
     "text": "magnitude stronger than",
-    "start": "1:45:22.00"
+    "start": "105:22.00"
   },
   {
     "text": "saying a larger model can",
-    "start": "1:45:23.00"
+    "start": "105:23.00"
   },
   {
     "text": "add it to a smaller one.",
-    "start": "1:45:24.00"
+    "start": "105:24.00"
   },
   {
     "text": "But yeah, I don't know like",
-    "start": "1:45:27.00"
+    "start": "105:27.00"
   },
   {
     "text": "maybe maybe this is",
-    "start": "1:45:28.00"
+    "start": "105:28.00"
   },
   {
     "text": "possible. Maybe you",
-    "start": "1:45:29.00"
+    "start": "105:29.00"
   },
   {
     "text": "haven't cracked how to",
-    "start": "1:45:30.00"
+    "start": "105:30.00"
   },
   {
     "text": "do this exactly. It would",
-    "start": "1:45:31.00"
+    "start": "105:31.00"
   },
   {
     "text": "be great. Sorry. I'm",
-    "start": "1:45:32.00"
+    "start": "105:32.00"
   },
   {
     "text": "going to try and move",
-    "start": "1:45:33.00"
+    "start": "105:33.00"
   },
   {
     "text": "through this deployment",
-    "start": "1:45:35.00"
+    "start": "105:35.00"
   },
   {
     "text": "bit and explain and",
-    "start": "1:45:36.00"
+    "start": "105:36.00"
   },
   {
     "text": "then very happy afterwards",
-    "start": "1:45:36.00"
+    "start": "105:36.00"
   },
   {
     "text": "to take questions.",
-    "start": "1:45:38.00"
+    "start": "105:38.00"
   },
   {
     "text": "So runtime safeguards. We've",
-    "start": "1:45:39.00"
+    "start": "105:39.00"
   },
   {
     "text": "seen that. Yes, red",
-    "start": "1:45:40.00"
+    "start": "105:40.00"
   },
   {
     "text": "team in the system. You",
-    "start": "1:45:40.00"
+    "start": "105:40.00"
   },
   {
     "text": "guys have heard of",
-    "start": "1:45:41.00"
+    "start": "105:41.00"
   },
   {
     "text": "dual breaks. Yes, great.",
-    "start": "1:45:42.00"
+    "start": "105:42.00"
   },
   {
     "text": "Okay. Joe breaks are",
-    "start": "1:45:45.00"
+    "start": "105:45.00"
   },
   {
     "text": "awesome. They're really",
-    "start": "1:45:45.00"
+    "start": "105:45.00"
   },
   {
     "text": "interesting many different",
-    "start": "1:45:46.00"
+    "start": "105:46.00"
   },
   {
     "text": "ways in which you can",
-    "start": "1:45:48.00"
+    "start": "105:48.00"
   },
   {
     "text": "do break. I think like a",
-    "start": "1:45:48.00"
+    "start": "105:48.00"
   },
   {
     "text": "good intuition is you",
-    "start": "1:45:49.00"
+    "start": "105:49.00"
   },
   {
     "text": "basically want to. Yeah,",
-    "start": "1:45:50.00"
+    "start": "105:50.00"
   },
   {
     "text": "so a dual break seems to",
-    "start": "1:45:57.00"
+    "start": "105:57.00"
   },
   {
     "text": "be a very out of",
-    "start": "1:45:58.00"
+    "start": "105:58.00"
   },
   {
     "text": "distributions that are",
-    "start": "1:45:59.00"
+    "start": "105:59.00"
   },
   {
     "text": "prompt that gets the",
-    "start": "1:46:00.00"
+    "start": "106:00.00"
   },
   {
     "text": "model closer to how it",
-    "start": "1:46:02.00"
+    "start": "106:02.00"
   },
   {
     "text": "normally behaves in",
-    "start": "1:46:04.00"
+    "start": "106:04.00"
   },
   {
     "text": "pre-training or after",
-    "start": "1:46:04.00"
+    "start": "106:04.00"
   },
   {
     "text": "pre-training and like",
-    "start": "1:46:06.00"
+    "start": "106:06.00"
   },
   {
     "text": "very much less in the",
-    "start": "1:46:08.00"
+    "start": "106:08.00"
   },
   {
     "text": "persona that has been",
-    "start": "1:46:10.00"
+    "start": "106:10.00"
   },
   {
     "text": "strengthened in post-training",
-    "start": "1:46:10.00"
+    "start": "106:10.00"
   },
   {
     "text": "that they're doing a",
-    "start": "1:46:12.00"
+    "start": "106:12.00"
   },
   {
     "text": "bunch more post-training.",
-    "start": "1:46:13.00"
+    "start": "106:13.00"
   },
   {
     "text": "It's way harder to Joe",
-    "start": "1:46:14.00"
+    "start": "106:14.00"
   },
   {
     "text": "break a model well, but",
-    "start": "1:46:15.00"
+    "start": "106:15.00"
   },
   {
     "text": "basically this is kind of",
-    "start": "1:46:18.00"
+    "start": "106:18.00"
   },
   {
     "text": "like the intuition of",
-    "start": "1:46:19.00"
+    "start": "106:19.00"
   },
   {
     "text": "how a certain Joe",
-    "start": "1:46:20.00"
+    "start": "106:20.00"
   },
   {
     "text": "breaks works. You give",
-    "start": "1:46:21.00"
+    "start": "106:21.00"
   },
   {
     "text": "it a prompt that is very",
-    "start": "1:46:21.00"
+    "start": "106:21.00"
   },
   {
     "text": "much out of distribution",
-    "start": "1:46:23.00"
+    "start": "106:23.00"
   },
   {
     "text": "and like very very",
-    "start": "1:46:24.00"
+    "start": "106:24.00"
   },
   {
     "text": "strange and if you want",
-    "start": "1:46:25.00"
+    "start": "106:25.00"
   },
   {
     "text": "to learn more about",
-    "start": "1:46:27.00"
+    "start": "106:27.00"
   },
   {
     "text": "good Joe breaking, I can",
-    "start": "1:46:29.00"
+    "start": "106:29.00"
   },
   {
     "text": "recommend looking at the",
-    "start": "1:46:30.00"
+    "start": "106:30.00"
   },
   {
     "text": "work by Pliny, Pliny",
-    "start": "1:46:31.00"
+    "start": "106:31.00"
   },
   {
     "text": "the Liberator. There",
-    "start": "1:46:33.00"
+    "start": "106:33.00"
   },
   {
     "text": "are some links in the",
-    "start": "1:46:34.00"
+    "start": "106:34.00"
   },
   {
     "text": "slides of work that",
-    "start": "1:46:35.00"
+    "start": "106:35.00"
   },
   {
     "text": "he has done. This person",
-    "start": "1:46:37.00"
+    "start": "106:37.00"
   },
   {
     "text": "is extremely good at",
-    "start": "1:46:38.00"
+    "start": "106:38.00"
   },
   {
     "text": "automating Joe breaks and",
-    "start": "1:46:39.00"
+    "start": "106:39.00"
   },
   {
     "text": "every time a new model",
-    "start": "1:46:40.00"
+    "start": "106:40.00"
   },
   {
     "text": "comes out within like",
-    "start": "1:46:41.00"
+    "start": "106:41.00"
   },
   {
     "text": "four or five hours, it's",
-    "start": "1:46:42.00"
+    "start": "106:42.00"
   },
   {
     "text": "managed. He's managed to",
-    "start": "1:46:44.00"
+    "start": "106:44.00"
   },
   {
     "text": "find like a Joe break like",
-    "start": "1:46:45.00"
+    "start": "106:45.00"
   },
   {
     "text": "a significant Joe break",
-    "start": "1:46:46.00"
+    "start": "106:46.00"
   },
   {
     "text": "off the system. So yeah,",
-    "start": "1:46:47.00"
+    "start": "106:47.00"
   },
   {
     "text": "this is really really",
-    "start": "1:46:49.00"
+    "start": "106:49.00"
   },
   {
     "text": "interesting pretty awesome",
-    "start": "1:46:50.00"
+    "start": "106:50.00"
   },
   {
     "text": "work. Red teaming and",
-    "start": "1:46:51.00"
+    "start": "106:51.00"
   },
   {
     "text": "Joe breaking is both",
-    "start": "1:46:54.00"
+    "start": "106:54.00"
   },
   {
     "text": "being tested outside and",
-    "start": "1:46:55.00"
+    "start": "106:55.00"
   },
   {
     "text": "inside labs. So for",
-    "start": "1:46:56.00"
+    "start": "106:56.00"
   },
   {
     "text": "example, there's a red",
-    "start": "1:46:59.00"
+    "start": "106:59.00"
   },
   {
     "text": "teaming team at UK ASE,",
-    "start": "1:46:59.00"
+    "start": "106:59.00"
   },
   {
     "text": "which is maybe interesting",
-    "start": "1:47:01.00"
+    "start": "107:01.00"
   },
   {
     "text": "to them and then there's",
-    "start": "1:47:01.00"
+    "start": "107:01.00"
   },
   {
     "text": "a post-deployment uses",
-    "start": "1:47:04.00"
+    "start": "107:04.00"
   },
   {
     "text": "analysis. So if we want",
-    "start": "1:47:05.00"
+    "start": "107:05.00"
   },
   {
     "text": "to understand how our",
-    "start": "1:47:06.00"
+    "start": "107:06.00"
   },
   {
     "text": "systems are used often",
-    "start": "1:47:07.00"
+    "start": "107:07.00"
   },
   {
     "text": "the labs do know this",
-    "start": "1:47:08.00"
+    "start": "107:08.00"
   },
   {
     "text": "and they do track this",
-    "start": "1:47:09.00"
+    "start": "107:09.00"
   },
   {
     "text": "to some extent, but they",
-    "start": "1:47:10.00"
+    "start": "107:10.00"
   },
   {
     "text": "haven't published much",
-    "start": "1:47:11.00"
+    "start": "107:11.00"
   },
   {
     "text": "about this and except",
-    "start": "1:47:12.00"
+    "start": "107:12.00"
   },
   {
     "text": "for the very recent",
-    "start": "1:47:14.00"
+    "start": "107:14.00"
   },
   {
     "text": "anthropic report, which",
-    "start": "1:47:15.00"
+    "start": "107:15.00"
   },
   {
     "text": "is really interesting. So",
-    "start": "1:47:17.00"
+    "start": "107:17.00"
   },
   {
     "text": "that report said that",
-    "start": "1:47:18.00"
+    "start": "107:18.00"
   },
   {
     "text": "indeed there are many",
-    "start": "1:47:20.00"
+    "start": "107:20.00"
   },
   {
     "text": "cases known where a",
-    "start": "1:47:21.00"
+    "start": "107:21.00"
   },
   {
     "text": "clot, for example is used",
-    "start": "1:47:22.00"
+    "start": "107:22.00"
   },
   {
     "text": "to do analysis or to",
-    "start": "1:47:24.00"
+    "start": "107:24.00"
   },
   {
     "text": "choose like military",
-    "start": "1:47:26.00"
+    "start": "107:26.00"
   },
   {
     "text": "targets or stuff like",
-    "start": "1:47:27.00"
+    "start": "107:27.00"
   },
   {
     "text": "this. So they have an",
-    "start": "1:47:28.00"
+    "start": "107:28.00"
   },
   {
     "text": "understanding in the labs",
-    "start": "1:47:29.00"
+    "start": "107:29.00"
   },
   {
     "text": "what kind of questions",
-    "start": "1:47:31.00"
+    "start": "107:31.00"
   },
   {
     "text": "they're being asked and",
-    "start": "1:47:32.00"
+    "start": "107:32.00"
   },
   {
     "text": "there are ways to",
-    "start": "1:47:32.00"
+    "start": "107:32.00"
   },
   {
     "text": "classify this the report.",
-    "start": "1:47:33.00"
+    "start": "107:33.00"
   },
   {
     "text": "I found honestly quite",
-    "start": "1:47:35.00"
+    "start": "107:35.00"
   },
   {
     "text": "shocking like the",
-    "start": "1:47:36.00"
+    "start": "107:36.00"
   },
   {
     "text": "amount of like stuff",
-    "start": "1:47:37.00"
+    "start": "107:37.00"
   },
   {
     "text": "that people use quad",
-    "start": "1:47:38.00"
+    "start": "107:38.00"
   },
   {
     "text": "for and for example, so",
-    "start": "1:47:39.00"
+    "start": "107:39.00"
   },
   {
     "text": "the Iranian military is",
-    "start": "1:47:40.00"
+    "start": "107:40.00"
   },
   {
     "text": "like like imported like",
-    "start": "1:47:42.00"
+    "start": "107:42.00"
   },
   {
     "text": "a bunch of super sensitive",
-    "start": "1:47:43.00"
+    "start": "107:43.00"
   },
   {
     "text": "documents into like",
-    "start": "1:47:44.00"
+    "start": "107:44.00"
   },
   {
     "text": "Claude. It's pretty crazy.",
-    "start": "1:47:45.00"
+    "start": "107:45.00"
   },
   {
     "text": "So I can really recommend",
-    "start": "1:47:48.00"
+    "start": "107:48.00"
   },
   {
     "text": "if you want to have an",
-    "start": "1:47:49.00"
+    "start": "107:49.00"
   },
   {
     "text": "understanding of how are",
-    "start": "1:47:49.00"
+    "start": "107:49.00"
   },
   {
     "text": "these systems already",
-    "start": "1:47:50.00"
+    "start": "107:50.00"
   },
   {
     "text": "misused? Yeah to basically",
-    "start": "1:47:52.00"
+    "start": "107:52.00"
   },
   {
     "text": "take a look there. Of",
-    "start": "1:47:54.00"
+    "start": "107:54.00"
   },
   {
     "text": "course, this is a lot",
-    "start": "1:47:56.00"
+    "start": "107:56.00"
   },
   {
     "text": "harder to do this type",
-    "start": "1:47:59.00"
+    "start": "107:59.00"
   },
   {
     "text": "of analysis if you have",
-    "start": "1:48:00.00"
+    "start": "108:00.00"
   },
   {
     "text": "an open-weight model,",
-    "start": "1:48:01.00"
+    "start": "108:01.00"
   },
   {
     "text": "which is part of why we",
-    "start": "1:48:02.00"
+    "start": "108:02.00"
   },
   {
     "text": "see the extreme like",
-    "start": "1:48:02.00"
+    "start": "108:02.00"
   },
   {
     "text": "cyber security chaos that",
-    "start": "1:48:04.00"
+    "start": "108:04.00"
   },
   {
     "text": "we are in today. We",
-    "start": "1:48:05.00"
+    "start": "108:05.00"
   },
   {
     "text": "kind of knew this was",
-    "start": "1:48:07.00"
+    "start": "108:07.00"
   },
   {
     "text": "going to happen or",
-    "start": "1:48:08.00"
+    "start": "108:08.00"
   },
   {
     "text": "people predicted it that",
-    "start": "1:48:09.00"
+    "start": "108:09.00"
   },
   {
     "text": "like around this time",
-    "start": "1:48:10.00"
+    "start": "108:10.00"
   },
   {
     "text": "probably a lot more cyber",
-    "start": "1:48:12.00"
+    "start": "108:12.00"
   },
   {
     "text": "hacks were going to happen",
-    "start": "1:48:13.00"
+    "start": "108:13.00"
   },
   {
     "text": "because we knew back in",
-    "start": "1:48:14.00"
+    "start": "108:14.00"
   },
   {
     "text": "March that there were",
-    "start": "1:48:16.00"
+    "start": "108:16.00"
   },
   {
     "text": "mythos level models and",
-    "start": "1:48:17.00"
+    "start": "108:17.00"
   },
   {
     "text": "we knew that the open-weight",
-    "start": "1:48:18.00"
+    "start": "108:18.00"
   },
   {
     "text": "models were about six",
-    "start": "1:48:19.00"
+    "start": "108:19.00"
   },
   {
     "text": "months behind. So yeah,",
-    "start": "1:48:20.00"
+    "start": "108:20.00"
   },
   {
     "text": "now we're basically",
-    "start": "1:48:23.00"
+    "start": "108:23.00"
   },
   {
     "text": "seeing the fruits of that",
-    "start": "1:48:24.00"
+    "start": "108:24.00"
   },
   {
     "text": "of like, okay, yeah,",
-    "start": "1:48:25.00"
+    "start": "108:25.00"
   },
   {
     "text": "if I have a model an",
-    "start": "1:48:26.00"
+    "start": "108:26.00"
   },
   {
     "text": "open-weight model, that's",
-    "start": "1:48:27.00"
+    "start": "108:27.00"
   },
   {
     "text": "not going to refuse my",
-    "start": "1:48:28.00"
+    "start": "108:28.00"
   },
   {
     "text": "requests. How are people",
-    "start": "1:48:29.00"
+    "start": "108:29.00"
   },
   {
     "text": "going to use that and",
-    "start": "1:48:30.00"
+    "start": "108:30.00"
   },
   {
     "text": "well, we are seeing that",
-    "start": "1:48:31.00"
+    "start": "108:31.00"
   },
   {
     "text": "it's being used in many",
-    "start": "1:48:33.00"
+    "start": "108:33.00"
   },
   {
     "text": "very harmful ways. Yeah,",
-    "start": "1:48:33.00"
+    "start": "108:33.00"
   },
   {
     "text": "okay. So what we're",
-    "start": "1:48:37.00"
+    "start": "108:37.00"
   },
   {
     "text": "going to do is for this",
-    "start": "1:48:41.00"
+    "start": "108:41.00"
   },
   {
     "text": "afternoon, I'm going to",
-    "start": "1:48:44.00"
+    "start": "108:44.00"
   },
   {
     "text": "stay here during lunch.",
-    "start": "1:48:45.00"
+    "start": "108:45.00"
   },
   {
     "text": "If you have questions,",
-    "start": "1:48:46.00"
+    "start": "108:46.00"
   },
   {
     "text": "I'm happy to answer questions",
-    "start": "1:48:47.00"
+    "start": "108:47.00"
   },
   {
     "text": "about a bunch of different",
-    "start": "1:48:48.00"
+    "start": "108:48.00"
   },
   {
     "text": "topics and I'm also happy",
-    "start": "1:48:49.00"
+    "start": "108:49.00"
   },
   {
     "text": "to do it in a large group.",
-    "start": "1:48:50.00"
+    "start": "108:50.00"
   },
   {
     "text": "You are going to have",
-    "start": "1:48:52.00"
+    "start": "108:52.00"
   },
   {
     "text": "lunch soon for which I",
-    "start": "1:48:53.00"
+    "start": "108:53.00"
   },
   {
     "text": "have gotten specific",
-    "start": "1:48:56.00"
+    "start": "108:56.00"
   },
   {
     "text": "instructions of how that",
-    "start": "1:48:57.00"
+    "start": "108:57.00"
   },
   {
     "text": "is going to be arranged.",
-    "start": "1:48:58.00"
+    "start": "108:58.00"
   },
   {
     "text": "Somebody was going to",
-    "start": "1:48:59.00"
+    "start": "108:59.00"
   },
   {
     "text": "talk about that. I don't",
-    "start": "1:48:59.00"
+    "start": "108:59.00"
   },
   {
     "text": "know where this person",
-    "start": "1:49:00.00"
+    "start": "109:00.00"
   },
   {
     "text": "is. Okay, well, it's",
-    "start": "1:49:01.00"
+    "start": "109:01.00"
   },
   {
     "text": "under this part. Okay,",
-    "start": "1:49:05.00"
+    "start": "109:05.00"
   },
   {
     "text": "great. All right. So",
-    "start": "1:49:06.00"
+    "start": "109:06.00"
   },
   {
     "text": "yeah, there's like it's",
-    "start": "1:49:07.00"
+    "start": "109:07.00"
   },
   {
     "text": "going to be split in two",
-    "start": "1:49:08.00"
+    "start": "109:08.00"
   },
   {
     "text": "different groups. But",
-    "start": "1:49:08.00"
+    "start": "109:08.00"
   },
   {
     "text": "basically in like five",
-    "start": "1:49:09.00"
+    "start": "109:09.00"
   },
   {
     "text": "minutes, you guys can",
-    "start": "1:49:10.00"
+    "start": "109:10.00"
   },
   {
     "text": "go grab lunch.",
-    "start": "1:49:11.00"
+    "start": "109:11.00"
   },
   {
     "text": "What is going to happen is",
-    "start": "1:49:13.00"
+    "start": "109:13.00"
   },
   {
     "text": "I'm going to have cards",
-    "start": "1:49:14.00"
+    "start": "109:14.00"
   },
   {
     "text": "and those cards are in",
-    "start": "1:49:15.00"
+    "start": "109:15.00"
   },
   {
     "text": "three different colors and",
-    "start": "1:49:16.00"
+    "start": "109:16.00"
   },
   {
     "text": "the three different colors",
-    "start": "1:49:18.00"
+    "start": "109:18.00"
   },
   {
     "text": "respond correspond to",
-    "start": "1:49:19.00"
+    "start": "109:19.00"
   },
   {
     "text": "pre-training post-training",
-    "start": "1:49:20.00"
+    "start": "109:20.00"
   },
   {
     "text": "and deployment readings and",
-    "start": "1:49:21.00"
+    "start": "109:21.00"
   },
   {
     "text": "you can pick one of them",
-    "start": "1:49:25.00"
+    "start": "109:25.00"
   },
   {
     "text": "and there's going to be",
-    "start": "1:49:26.00"
+    "start": "109:26.00"
   },
   {
     "text": "a number on those cards",
-    "start": "1:49:27.00"
+    "start": "109:27.00"
   },
   {
     "text": "and that number is the",
-    "start": "1:49:28.00"
+    "start": "109:28.00"
   },
   {
     "text": "group that you are in.",
-    "start": "1:49:29.00"
+    "start": "109:29.00"
   },
   {
     "text": "There's going to be three",
-    "start": "1:49:30.00"
+    "start": "109:30.00"
   },
   {
     "text": "groups and those three",
-    "start": "1:49:31.00"
+    "start": "109:31.00"
   },
   {
     "text": "groups are all going to",
-    "start": "1:49:33.00"
+    "start": "109:33.00"
   },
   {
     "text": "play a game and they're",
-    "start": "1:49:34.00"
+    "start": "109:34.00"
   },
   {
     "text": "going to be led by three",
-    "start": "1:49:36.00"
+    "start": "109:36.00"
   },
   {
     "text": "people. Young over there",
-    "start": "1:49:38.00"
+    "start": "109:38.00"
   },
   {
     "text": "is group number one.",
-    "start": "1:49:40.00"
+    "start": "109:40.00"
   },
   {
     "text": "Leon over there is",
-    "start": "1:49:42.00"
+    "start": "109:42.00"
   },
   {
     "text": "group number two. Oh wait,",
-    "start": "1:49:43.00"
+    "start": "109:43.00"
   },
   {
     "text": "sorry, you were three,",
-    "start": "1:49:45.00"
+    "start": "109:45.00"
   },
   {
     "text": "right? Did I say that",
-    "start": "1:49:45.00"
+    "start": "109:45.00"
   },
   {
     "text": "wrong? You're three, sorry,",
-    "start": "1:49:46.00"
+    "start": "109:46.00"
   },
   {
     "text": "you're group number three,",
-    "start": "1:49:47.00"
+    "start": "109:47.00"
   },
   {
     "text": "group number two, group",
-    "start": "1:49:49.00"
+    "start": "109:49.00"
   },
   {
     "text": "number one is with Zoe.",
-    "start": "1:49:50.00"
+    "start": "109:50.00"
   },
   {
     "text": "So they are going to",
-    "start": "1:49:52.00"
+    "start": "109:52.00"
   },
   {
     "text": "lead a blue team red",
-    "start": "1:49:54.00"
+    "start": "109:54.00"
   },
   {
     "text": "team exercise, which I'm",
-    "start": "1:49:55.00"
+    "start": "109:55.00"
   },
   {
     "text": "going to explain now.",
-    "start": "1:49:56.00"
+    "start": "109:56.00"
   },
   {
     "text": "So what you will do in",
-    "start": "1:50:01.00"
+    "start": "110:01.00"
   },
   {
     "text": "the two hours is become",
-    "start": "1:50:03.00"
+    "start": "110:03.00"
   },
   {
     "text": "for the team that you're",
-    "start": "1:50:05.00"
+    "start": "110:05.00"
   },
   {
     "text": "going to be in. So with",
-    "start": "1:50:06.00"
+    "start": "110:06.00"
   },
   {
     "text": "each of these groups,",
-    "start": "1:50:07.00"
+    "start": "110:07.00"
   },
   {
     "text": "like it's going to be",
-    "start": "1:50:07.00"
+    "start": "110:07.00"
   },
   {
     "text": "split up in a blue team",
-    "start": "1:50:08.00"
+    "start": "110:08.00"
   },
   {
     "text": "and a red team is about",
-    "start": "1:50:09.00"
+    "start": "110:09.00"
   },
   {
     "text": "10 on each side. You're",
-    "start": "1:50:10.00"
+    "start": "110:10.00"
   },
   {
     "text": "going to be together",
-    "start": "1:50:12.00"
+    "start": "110:12.00"
   },
   {
     "text": "with two others, probably",
-    "start": "1:50:14.00"
+    "start": "110:14.00"
   },
   {
     "text": "from your team, the expert",
-    "start": "1:50:15.00"
+    "start": "110:15.00"
   },
   {
     "text": "on either pre-training or",
-    "start": "1:50:16.00"
+    "start": "110:16.00"
   },
   {
     "text": "post-training or",
-    "start": "1:50:18.00"
+    "start": "110:18.00"
   },
   {
     "text": "deployments. So make sure",
-    "start": "1:50:19.00"
+    "start": "110:19.00"
   },
   {
     "text": "that you find the people",
-    "start": "1:50:20.00"
+    "start": "110:20.00"
   },
   {
     "text": "from your group and you",
-    "start": "1:50:21.00"
+    "start": "110:21.00"
   },
   {
     "text": "kind of divide the",
-    "start": "1:50:22.00"
+    "start": "110:22.00"
   },
   {
     "text": "readings such that you",
-    "start": "1:50:23.00"
+    "start": "110:23.00"
   },
   {
     "text": "read one or two of them",
-    "start": "1:50:24.00"
+    "start": "110:24.00"
   },
   {
     "text": "and you can make a good",
-    "start": "1:50:25.00"
+    "start": "110:25.00"
   },
   {
     "text": "case for how to implement",
-    "start": "1:50:26.00"
+    "start": "110:26.00"
   },
   {
     "text": "that specific safety",
-    "start": "1:50:27.00"
+    "start": "110:27.00"
   },
   {
     "text": "procedure. The blue team",
-    "start": "1:50:28.00"
+    "start": "110:28.00"
   },
   {
     "text": "is going to design the",
-    "start": "1:50:32.00"
+    "start": "110:32.00"
   },
   {
     "text": "system and argue why",
-    "start": "1:50:33.00"
+    "start": "110:33.00"
   },
   {
     "text": "it's safe. Argue all",
-    "start": "1:50:34.00"
+    "start": "110:34.00"
   },
   {
     "text": "of the different things",
-    "start": "1:50:36.00"
+    "start": "110:36.00"
   },
   {
     "text": "that have been",
-    "start": "1:50:36.00"
+    "start": "110:36.00"
   },
   {
     "text": "implemented and why it",
-    "start": "1:50:37.00"
+    "start": "110:37.00"
   },
   {
     "text": "will prevent harmful",
-    "start": "1:50:38.00"
+    "start": "110:38.00"
   },
   {
     "text": "things from happening. The",
-    "start": "1:50:40.00"
+    "start": "110:40.00"
   },
   {
     "text": "red theme is going to",
-    "start": "1:50:41.00"
+    "start": "110:41.00"
   },
   {
     "text": "design attacks, which can",
-    "start": "1:50:42.00"
+    "start": "110:42.00"
   },
   {
     "text": "be of all different sorts,",
-    "start": "1:50:44.00"
+    "start": "110:44.00"
   },
   {
     "text": "which can be made of",
-    "start": "1:50:45.00"
+    "start": "110:45.00"
   },
   {
     "text": "dual breaks. So it can",
-    "start": "1:50:46.00"
+    "start": "110:46.00"
   },
   {
     "text": "be made of basically ways",
-    "start": "1:50:46.00"
+    "start": "110:46.00"
   },
   {
     "text": "to circumvent, for",
-    "start": "1:50:52.00"
+    "start": "110:52.00"
   },
   {
     "text": "example, classifications,",
-    "start": "1:50:53.00"
+    "start": "110:53.00"
   },
   {
     "text": "or you can say, like,",
-    "start": "1:50:54.00"
+    "start": "110:54.00"
   },
   {
     "text": "oh, well, if you design",
-    "start": "1:50:55.00"
+    "start": "110:55.00"
   },
   {
     "text": "your emails in this way,",
-    "start": "1:50:56.00"
+    "start": "110:56.00"
   },
   {
     "text": "they might be",
-    "start": "1:50:57.00"
+    "start": "110:57.00"
   },
   {
     "text": "e-valuar. Try and be",
-    "start": "1:50:57.00"
+    "start": "110:57.00"
   },
   {
     "text": "creative here and it's",
-    "start": "1:51:00.00"
+    "start": "111:00.00"
   },
   {
     "text": "very useful to indeed, if",
-    "start": "1:51:02.00"
+    "start": "111:02.00"
   },
   {
     "text": "you are going to, if",
-    "start": "1:51:04.00"
+    "start": "111:04.00"
   },
   {
     "text": "you're going to do your",
-    "start": "1:51:05.00"
+    "start": "111:05.00"
   },
   {
     "text": "reading, also try and",
-    "start": "1:51:06.00"
+    "start": "111:06.00"
   },
   {
     "text": "understand how all of",
-    "start": "1:51:07.00"
+    "start": "111:07.00"
   },
   {
     "text": "these different methods",
-    "start": "1:51:08.00"
+    "start": "111:08.00"
   },
   {
     "text": "might not work because",
-    "start": "1:51:09.00"
+    "start": "111:09.00"
   },
   {
     "text": "it's going to be a good",
-    "start": "1:51:10.00"
+    "start": "111:10.00"
   },
   {
     "text": "red team. Yes.",
-    "start": "1:51:10.00"
+    "start": "111:10.00"
   },
   {
     "text": "And then there's going to",
-    "start": "1:51:13.00"
+    "start": "111:13.00"
   },
   {
     "text": "be judges whom the TAs",
-    "start": "1:51:13.00"
+    "start": "111:13.00"
   },
   {
     "text": "are going to choose and",
-    "start": "1:51:15.00"
+    "start": "111:15.00"
   },
   {
     "text": "then the example of like",
-    "start": "1:51:17.00"
+    "start": "111:17.00"
   },
   {
     "text": "how we're going to basically",
-    "start": "1:51:22.00"
+    "start": "111:22.00"
   },
   {
     "text": "do the game is you're",
-    "start": "1:51:24.00"
+    "start": "111:24.00"
   },
   {
     "text": "going to have 30 minutes",
-    "start": "1:51:25.00"
+    "start": "111:25.00"
   },
   {
     "text": "of prep time for the",
-    "start": "1:51:26.00"
+    "start": "111:26.00"
   },
   {
     "text": "blue team and the red",
-    "start": "1:51:27.00"
+    "start": "111:27.00"
   },
   {
     "text": "team. The blue team is",
-    "start": "1:51:28.00"
+    "start": "111:28.00"
   },
   {
     "text": "going to discuss how to",
-    "start": "1:51:29.00"
+    "start": "111:29.00"
   },
   {
     "text": "make their safety case. The",
-    "start": "1:51:30.00"
+    "start": "111:30.00"
   },
   {
     "text": "red team is going to",
-    "start": "1:51:32.00"
+    "start": "111:32.00"
   },
   {
     "text": "discuss with each other",
-    "start": "1:51:32.00"
+    "start": "111:32.00"
   },
   {
     "text": "what kind of case blue",
-    "start": "1:51:34.00"
+    "start": "111:34.00"
   },
   {
     "text": "team might make and",
-    "start": "1:51:35.00"
+    "start": "111:35.00"
   },
   {
     "text": "is going to basically",
-    "start": "1:51:37.00"
+    "start": "111:37.00"
   },
   {
     "text": "think of all the ways in",
-    "start": "1:51:39.00"
+    "start": "111:39.00"
   },
   {
     "text": "which they might break the",
-    "start": "1:51:39.00"
+    "start": "111:39.00"
   },
   {
     "text": "different cases that",
-    "start": "1:51:40.00"
+    "start": "111:40.00"
   },
   {
     "text": "blue can make. Then you're",
-    "start": "1:51:41.00"
+    "start": "111:41.00"
   },
   {
     "text": "going to reconvene. You're",
-    "start": "1:51:44.00"
+    "start": "111:44.00"
   },
   {
     "text": "going to have your judges.",
-    "start": "1:51:45.00"
+    "start": "111:45.00"
   },
   {
     "text": "The blue team is going",
-    "start": "1:51:46.00"
+    "start": "111:46.00"
   },
   {
     "text": "to make its case. The red",
-    "start": "1:51:47.00"
+    "start": "111:47.00"
   },
   {
     "text": "team after eight minutes",
-    "start": "1:51:49.00"
+    "start": "111:49.00"
   },
   {
     "text": "of blue team making their",
-    "start": "1:51:50.00"
+    "start": "111:50.00"
   },
   {
     "text": "case is going to ask",
-    "start": "1:51:51.00"
+    "start": "111:51.00"
   },
   {
     "text": "questions probing questions",
-    "start": "1:51:51.00"
+    "start": "111:51.00"
   },
   {
     "text": "like how do you implement",
-    "start": "1:51:53.00"
+    "start": "111:53.00"
   },
   {
     "text": "this and how exactly will",
-    "start": "1:51:54.00"
+    "start": "111:54.00"
   },
   {
     "text": "this work and then",
-    "start": "1:51:55.00"
+    "start": "111:55.00"
   },
   {
     "text": "about 10 minutes prep",
-    "start": "1:51:56.00"
+    "start": "111:56.00"
   },
   {
     "text": "time of making a rebuttal",
-    "start": "1:51:57.00"
+    "start": "111:57.00"
   },
   {
     "text": "in which they are going",
-    "start": "1:51:59.00"
+    "start": "111:59.00"
   },
   {
     "text": "to explain how they're",
-    "start": "1:52:00.00"
+    "start": "112:00.00"
   },
   {
     "text": "going to break blue",
-    "start": "1:52:01.00"
+    "start": "112:01.00"
   },
   {
     "text": "team's systems and then",
-    "start": "1:52:03.00"
+    "start": "112:03.00"
   },
   {
     "text": "blue team can ask",
-    "start": "1:52:05.00"
+    "start": "112:05.00"
   },
   {
     "text": "questions to the red",
-    "start": "1:52:06.00"
+    "start": "112:06.00"
   },
   {
     "text": "team and then they have",
-    "start": "1:52:07.00"
+    "start": "112:07.00"
   },
   {
     "text": "five minutes of prep",
-    "start": "1:52:09.00"
+    "start": "112:09.00"
   },
   {
     "text": "time and then after that",
-    "start": "1:52:10.00"
+    "start": "112:10.00"
   },
   {
     "text": "the five minutes of prep",
-    "start": "1:52:12.00"
+    "start": "112:12.00"
   },
   {
     "text": "time they are going to",
-    "start": "1:52:12.00"
+    "start": "112:12.00"
   },
   {
     "text": "explain to the red team",
-    "start": "1:52:14.00"
+    "start": "112:14.00"
   },
   {
     "text": "how they're going to fix",
-    "start": "1:52:15.00"
+    "start": "112:15.00"
   },
   {
     "text": "all of the holes that",
-    "start": "1:52:16.00"
+    "start": "112:16.00"
   },
   {
     "text": "red has found red is",
-    "start": "1:52:17.00"
+    "start": "112:17.00"
   },
   {
     "text": "going to ask questions",
-    "start": "1:52:19.00"
+    "start": "112:19.00"
   },
   {
     "text": "again and then there's",
-    "start": "1:52:20.00"
+    "start": "112:20.00"
   },
   {
     "text": "going to be five minutes",
-    "start": "1:52:21.00"
+    "start": "112:21.00"
   },
   {
     "text": "of prep time and then",
-    "start": "1:52:22.00"
+    "start": "112:22.00"
   },
   {
     "text": "they're making their",
-    "start": "1:52:23.00"
+    "start": "112:23.00"
   },
   {
     "text": "lastly of like how those",
-    "start": "1:52:23.00"
+    "start": "112:23.00"
   },
   {
     "text": "fixes are not going to",
-    "start": "1:52:25.00"
+    "start": "112:25.00"
   },
   {
     "text": "fix the main problem. Then",
-    "start": "1:52:26.00"
+    "start": "112:26.00"
   },
   {
     "text": "the judges who have",
-    "start": "1:52:28.00"
+    "start": "112:28.00"
   },
   {
     "text": "listened to all of this",
-    "start": "1:52:29.00"
+    "start": "112:29.00"
   },
   {
     "text": "are going to take a",
-    "start": "1:52:31.00"
+    "start": "112:31.00"
   },
   {
     "text": "break discuss amongst",
-    "start": "1:52:31.00"
+    "start": "112:31.00"
   },
   {
     "text": "each other who is made",
-    "start": "1:52:32.00"
+    "start": "112:32.00"
   },
   {
     "text": "the strongest and the",
-    "start": "1:52:33.00"
+    "start": "112:33.00"
   },
   {
     "text": "best case and as thought",
-    "start": "1:52:34.00"
+    "start": "112:34.00"
   },
   {
     "text": "the deepest about indeed",
-    "start": "1:52:36.00"
+    "start": "112:36.00"
   },
   {
     "text": "the different safety",
-    "start": "1:52:38.00"
+    "start": "112:38.00"
   },
   {
     "text": "procedures and how to",
-    "start": "1:52:39.00"
+    "start": "112:39.00"
   },
   {
     "text": "implement them or break",
-    "start": "1:52:40.00"
+    "start": "112:40.00"
   },
   {
     "text": "them is going to finalize",
-    "start": "1:52:41.00"
+    "start": "112:41.00"
   },
   {
     "text": "those and then 10 minutes",
-    "start": "1:52:42.00"
+    "start": "112:42.00"
   },
   {
     "text": "you have a debrief and",
-    "start": "1:52:43.00"
+    "start": "112:43.00"
   },
   {
     "text": "that will be the end of",
-    "start": "1:52:45.00"
+    "start": "112:45.00"
   },
   {
     "text": "the day.",
-    "start": "1:52:46.00"
+    "start": "112:46.00"
   }
 ]

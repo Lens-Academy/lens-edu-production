@@ -4865,6470 +4865,6470 @@
   },
   {
     "text": "It contains multitudes",
-    "start": "1:00:01.00"
+    "start": "60:01.00"
   },
   {
     "text": "and you're just like picking another one, right?",
-    "start": "1:00:02.00"
+    "start": "60:02.00"
   },
   {
     "text": "So that's why it doesn't take so much",
-    "start": "1:00:05.00"
+    "start": "60:05.00"
   },
   {
     "text": "to divert the ship.",
-    "start": "1:00:07.00"
+    "start": "60:07.00"
   },
   {
     "text": "Yes.",
-    "start": "1:00:11.00"
+    "start": "60:11.00"
   },
   {
     "text": "How hard is it in practice to understand",
-    "start": "1:00:12.00"
+    "start": "60:12.00"
   },
   {
     "text": "what a personality is?",
-    "start": "1:00:14.00"
+    "start": "60:14.00"
   },
   {
     "text": "Well, so the thing, this is the RL section, right?",
-    "start": "1:00:17.00"
+    "start": "60:17.00"
   },
   {
     "text": "Where it might produce two possible options for you",
-    "start": "1:00:20.00"
+    "start": "60:20.00"
   },
   {
     "text": "and you just say, I like this one.",
-    "start": "1:00:23.00"
+    "start": "60:23.00"
   },
   {
     "text": "And it just kind of keeps doing that.",
-    "start": "1:00:26.00"
+    "start": "60:26.00"
   },
   {
     "text": "And I think actually it's not very difficult",
-    "start": "1:00:27.00"
+    "start": "60:27.00"
   },
   {
     "text": "to put across quite quickly using that.",
-    "start": "1:00:32.00"
+    "start": "60:32.00"
   },
   {
     "text": "What sort of personality is your preference, right?",
-    "start": "1:00:35.00"
+    "start": "60:35.00"
   },
   {
     "text": "If you just give it massive reward",
-    "start": "1:00:39.00"
+    "start": "60:39.00"
   },
   {
     "text": "when it's explained stuff really well",
-    "start": "1:00:42.00"
+    "start": "60:42.00"
   },
   {
     "text": "or when it acts like Winnie the Pooh,",
-    "start": "1:00:45.00"
+    "start": "60:45.00"
   },
   {
     "text": "then it will quite quickly like divert to that particular thing.",
-    "start": "1:00:48.00"
+    "start": "60:48.00"
   },
   {
     "text": "So yeah, you don't need to kind of write down necessarily",
-    "start": "1:00:53.00"
+    "start": "60:53.00"
   },
   {
     "text": "like this is the exact thing that I want.",
-    "start": "1:00:57.00"
+    "start": "60:57.00"
   },
   {
     "text": "That's what you have to do",
-    "start": "1:00:59.00"
+    "start": "60:59.00"
   },
   {
     "text": "at the supervised fine tuning stage.",
-    "start": "1:01:00.00"
+    "start": "61:00.00"
   },
   {
     "text": "Because at that stage, you're giving it model answers.",
-    "start": "1:01:03.00"
+    "start": "61:03.00"
   },
   {
     "text": "So there you kind of need to say, right,",
-    "start": "1:01:06.00"
+    "start": "61:06.00"
   },
   {
     "text": "this is an example of a good thing",
-    "start": "1:01:07.00"
+    "start": "61:07.00"
   },
   {
     "text": "and this is an example of a bad thing.",
-    "start": "1:01:09.00"
+    "start": "61:09.00"
   },
   {
     "text": "But in the RL setting,",
-    "start": "1:01:12.00"
+    "start": "61:12.00"
   },
   {
     "text": "it's just like scatter gunning stuff at you",
-    "start": "1:01:13.00"
+    "start": "61:13.00"
   },
   {
     "text": "and you can be like, yes, good, no bad.",
-    "start": "1:01:15.00"
+    "start": "61:15.00"
   },
   {
     "text": "So there it's got a bit more freedom.",
-    "start": "1:01:18.00"
+    "start": "61:18.00"
   },
   {
     "text": "Is that feedback given by people or by other AI systems?",
-    "start": "1:01:20.00"
+    "start": "61:20.00"
   },
   {
     "text": "Yeah, there's lots of different ways of doing that RL stage.",
-    "start": "1:01:26.00"
+    "start": "61:26.00"
   },
   {
     "text": "Yeah, so RLHF, I think is the classic one",
-    "start": "1:01:30.00"
+    "start": "61:30.00"
   },
   {
     "text": "which is with human feedback.",
-    "start": "1:01:33.00"
+    "start": "61:33.00"
   },
   {
     "text": "Yes.",
-    "start": "1:01:35.00"
+    "start": "61:35.00"
   },
   {
     "text": "Okay, right, let's do the reading and I'll come around and...",
-    "start": "1:01:36.00"
+    "start": "61:36.00"
   },
   {
     "text": "Right, we've got, well, we have some extra time.",
-    "start": "1:01:41.00"
+    "start": "61:41.00"
   },
   {
     "text": "We have 15 minutes until the first wave go to lunch.",
-    "start": "1:01:44.00"
+    "start": "61:44.00"
   },
   {
     "text": "So yeah, we're just going to have a bit of a discussion",
-    "start": "1:01:48.00"
+    "start": "61:48.00"
   },
   {
     "text": "about some questions.",
-    "start": "1:01:51.00"
+    "start": "61:51.00"
   },
   {
     "text": "I'll get to the board in a minute.",
-    "start": "1:01:53.00"
+    "start": "61:53.00"
   },
   {
     "text": "Does anyone have any questions to start off with",
-    "start": "1:01:54.00"
+    "start": "61:54.00"
   },
   {
     "text": "or shall I go straight to the board?",
-    "start": "1:01:58.00"
+    "start": "61:58.00"
   },
   {
     "text": "Yes, simple question.",
-    "start": "1:02:00.00"
+    "start": "62:00.00"
   },
   {
     "text": "What is the reward?",
-    "start": "1:02:02.00"
+    "start": "62:02.00"
   },
   {
     "text": "How does it technically work for a model?",
-    "start": "1:02:03.00"
+    "start": "62:03.00"
   },
   {
     "text": "So the question is, what is a reward for the model?",
-    "start": "1:02:07.00"
+    "start": "62:07.00"
   },
   {
     "text": "So yeah, I mean, this is, are you talking,",
-    "start": "1:02:11.00"
+    "start": "62:11.00"
   },
   {
     "text": "maybe you're not gesturing at anything,",
-    "start": "1:02:16.00"
+    "start": "62:16.00"
   },
   {
     "text": "taking me, but at the RL stage.",
-    "start": "1:02:19.00"
+    "start": "62:19.00"
   },
   {
     "text": "Yeah, so there we might have just some kind of,",
-    "start": "1:02:22.00"
+    "start": "62:22.00"
   },
   {
     "text": "we might have a human who gets given two options",
-    "start": "1:02:28.00"
+    "start": "62:28.00"
   },
   {
     "text": "from the model and they just pick one of those options.",
-    "start": "1:02:35.00"
+    "start": "62:35.00"
   },
   {
     "text": "So that then gives a one reward to that option.",
-    "start": "1:02:38.00"
+    "start": "62:38.00"
   },
   {
     "text": "And so then if you do this a whole bunch of times,",
-    "start": "1:02:42.00"
+    "start": "62:42.00"
   },
   {
     "text": "you have some sort of mathematical function",
-    "start": "1:02:45.00"
+    "start": "62:45.00"
   },
   {
     "text": "that is just kind of the sum of all the ones",
-    "start": "1:02:48.00"
+    "start": "62:48.00"
   },
   {
     "text": "that the human has given.",
-    "start": "1:02:50.00"
+    "start": "62:50.00"
   },
   {
     "text": "And then you can go back and update the weights",
-    "start": "1:02:53.00"
+    "start": "62:53.00"
   },
   {
     "text": "based on that.",
-    "start": "1:02:55.00"
+    "start": "62:55.00"
   },
   {
     "text": "So it's a formally defined mathematical function",
-    "start": "1:02:57.00"
+    "start": "62:57.00"
   },
   {
     "text": "on the outputs to a particular set of questions",
-    "start": "1:03:00.00"
+    "start": "63:00.00"
   },
   {
     "text": "that you should then be able to go through",
-    "start": "1:03:05.00"
+    "start": "63:05.00"
   },
   {
     "text": "and update the weights in the direction of performing",
-    "start": "1:03:06.00"
+    "start": "63:06.00"
   },
   {
     "text": "so that if you asked again,",
-    "start": "1:03:09.00"
+    "start": "63:09.00"
   },
   {
     "text": "it would be more likely to say those things",
-    "start": "1:03:10.00"
+    "start": "63:10.00"
   },
   {
     "text": "that you asked for.",
-    "start": "1:03:12.00"
+    "start": "63:12.00"
   },
   {
     "text": "That's one particular example.",
-    "start": "1:03:15.00"
+    "start": "63:15.00"
   },
   {
     "text": "It might be that it's not a human preference.",
-    "start": "1:03:18.00"
+    "start": "63:18.00"
   },
   {
     "text": "It might be that if it's like playing a game,",
-    "start": "1:03:23.00"
+    "start": "63:23.00"
   },
   {
     "text": "then your reward function could just be,",
-    "start": "1:03:26.00"
+    "start": "63:26.00"
   },
   {
     "text": "has it won the game?",
-    "start": "1:03:28.00"
+    "start": "63:28.00"
   },
   {
     "text": "Or has it got more than a hundred coins",
-    "start": "1:03:30.00"
+    "start": "63:30.00"
   },
   {
     "text": "or something like that?",
-    "start": "1:03:33.00"
+    "start": "63:33.00"
   },
   {
     "text": "Some kind of formally defined thing",
-    "start": "1:03:34.00"
+    "start": "63:34.00"
   },
   {
     "text": "that you can roll out the model a bunch of times",
-    "start": "1:03:36.00"
+    "start": "63:36.00"
   },
   {
     "text": "and I've tested on.",
-    "start": "1:03:38.00"
+    "start": "63:38.00"
   },
   {
     "text": "And whenever it does that,",
-    "start": "1:03:40.00"
+    "start": "63:40.00"
   },
   {
     "text": "essentially quite rare thing,",
-    "start": "1:03:41.00"
+    "start": "63:41.00"
   },
   {
     "text": "it gets kind of won.",
-    "start": "1:03:43.00"
+    "start": "63:43.00"
   },
   {
     "text": "And then when you do that over a large number of settings,",
-    "start": "1:03:47.00"
+    "start": "63:47.00"
   },
   {
     "text": "you can push the weights of the model",
-    "start": "1:03:52.00"
+    "start": "63:52.00"
   },
   {
     "text": "in the direction of doing that more often.",
-    "start": "1:03:54.00"
+    "start": "63:54.00"
   },
   {
     "text": "So someone was actually asking me earlier",
-    "start": "1:03:57.00"
+    "start": "63:57.00"
   },
   {
     "text": "why we don't just start with the reward,",
-    "start": "1:03:58.00"
+    "start": "63:58.00"
   },
   {
     "text": "the kind of RL bits of it.",
-    "start": "1:04:02.00"
+    "start": "64:02.00"
   },
   {
     "text": "And that's generally because I think of reward functions",
-    "start": "1:04:05.00"
+    "start": "64:05.00"
   },
   {
     "text": "as being a bit more sparse.",
-    "start": "1:04:09.00"
+    "start": "64:09.00"
   },
   {
     "text": "So it's gonna be something that is maybe hard to achieve",
-    "start": "1:04:10.00"
+    "start": "64:10.00"
   },
   {
     "text": "where if you do it, I'm gonna say,",
-    "start": "1:04:13.00"
+    "start": "64:13.00"
   },
   {
     "text": "yes, that was great and you'll get lots of reward.",
-    "start": "1:04:15.00"
+    "start": "64:15.00"
   },
   {
     "text": "Whereas early on in base training,",
-    "start": "1:04:18.00"
+    "start": "64:18.00"
   },
   {
     "text": "you're just kind of flailing around like a child,",
-    "start": "1:04:21.00"
+    "start": "64:21.00"
   },
   {
     "text": "you don't really know anything.",
-    "start": "1:04:23.00"
+    "start": "64:23.00"
   },
   {
     "text": "And so it's never gonna get,",
-    "start": "1:04:24.00"
+    "start": "64:24.00"
   },
   {
     "text": "it's not intelligent enough to potentially get that reward.",
-    "start": "1:04:26.00"
+    "start": "64:26.00"
   },
   {
     "text": "And so reward, reinforcement learning is unlikely",
-    "start": "1:04:30.00"
+    "start": "64:30.00"
   },
   {
     "text": "to sort of produce the model that I want",
-    "start": "1:04:33.00"
+    "start": "64:33.00"
   },
   {
     "text": "just because the rewards are really rare.",
-    "start": "1:04:34.00"
+    "start": "64:34.00"
   },
   {
     "text": "Whereas if we do base training,",
-    "start": "1:04:37.00"
+    "start": "64:37.00"
   },
   {
     "text": "it's just learning capabilities,",
-    "start": "1:04:40.00"
+    "start": "64:40.00"
   },
   {
     "text": "it's getting better and better at like doing stuff",
-    "start": "1:04:42.00"
+    "start": "64:42.00"
   },
   {
     "text": "just cause it's tested on loads of different text.",
-    "start": "1:04:46.00"
+    "start": "64:46.00"
   },
   {
     "text": "So, in order to be able to regurgitate the Wikipedia page",
-    "start": "1:04:51.00"
+    "start": "64:51.00"
   },
   {
     "text": "on some particular physics thing,",
-    "start": "1:04:57.00"
+    "start": "64:57.00"
   },
   {
     "text": "it needs to be able to do mathematical computation.",
-    "start": "1:04:59.00"
+    "start": "64:59.00"
   },
   {
     "text": "And so it just learns to do some mathematical computation",
-    "start": "1:05:02.00"
+    "start": "65:02.00"
   },
   {
     "text": "and blah, blah, blah, it learns to do a lot of stuff,",
-    "start": "1:05:05.00"
+    "start": "65:05.00"
   },
   {
     "text": "which means then at the RL stage,",
-    "start": "1:05:07.00"
+    "start": "65:07.00"
   },
   {
     "text": "it's got enough capability that it might start",
-    "start": "1:05:09.00"
+    "start": "65:09.00"
   },
   {
     "text": "to get signal from those kind of rare rewards.",
-    "start": "1:05:11.00"
+    "start": "65:11.00"
   },
   {
     "text": "And so then it can really,",
-    "start": "1:05:15.00"
+    "start": "65:15.00"
   },
   {
     "text": "you can start to push it without that much training",
-    "start": "1:05:16.00"
+    "start": "65:16.00"
   },
   {
     "text": "at the RL stage.",
-    "start": "1:05:19.00"
+    "start": "65:19.00"
   },
   {
     "text": "It's a, I think it's a much smaller section",
-    "start": "1:05:21.00"
+    "start": "65:21.00"
   },
   {
     "text": "of the total training.",
-    "start": "1:05:23.00"
+    "start": "65:23.00"
   },
   {
     "text": "The largest section of the training",
-    "start": "1:05:25.00"
+    "start": "65:25.00"
   },
   {
     "text": "is the base training at the beginning,",
-    "start": "1:05:26.00"
+    "start": "65:26.00"
   },
   {
     "text": "the pre-training that just build up",
-    "start": "1:05:28.00"
+    "start": "65:28.00"
   },
   {
     "text": "kind of all these different capabilities.",
-    "start": "1:05:29.00"
+    "start": "65:29.00"
   },
   {
     "text": "So is it like a loss function, just sparse, sir?",
-    "start": "1:05:32.00"
+    "start": "65:32.00"
   },
   {
     "text": "I think so, yes, it's the same in principle, yeah.",
-    "start": "1:05:37.00"
+    "start": "65:37.00"
   },
   {
     "text": "It's generally just more sparse",
-    "start": "1:05:39.00"
+    "start": "65:39.00"
   },
   {
     "text": "and can be in a slightly more complicated framework,",
-    "start": "1:05:41.00"
+    "start": "65:41.00"
   },
   {
     "text": "maybe of like you put it in this sandbox",
-    "start": "1:05:46.00"
+    "start": "65:46.00"
   },
   {
     "text": "and it thinks about stuff for 10 minutes",
-    "start": "1:05:49.00"
+    "start": "65:49.00"
   },
   {
     "text": "and it tries some things",
-    "start": "1:05:52.00"
+    "start": "65:52.00"
   },
   {
     "text": "and then at the end you give it some reward.",
-    "start": "1:05:53.00"
+    "start": "65:53.00"
   },
   {
     "text": "So it's a slightly more complicated framework",
-    "start": "1:05:55.00"
+    "start": "65:55.00"
   },
   {
     "text": "of just like a loss function",
-    "start": "1:05:56.00"
+    "start": "65:56.00"
   },
   {
     "text": "where it's just next token or something, yes.",
-    "start": "1:05:59.00"
+    "start": "65:59.00"
   },
   {
     "text": "Yes, other questions?",
-    "start": "1:06:02.00"
+    "start": "66:02.00"
   },
   {
     "text": "What's the fundamental difference",
-    "start": "1:06:04.00"
+    "start": "66:04.00"
   },
   {
     "text": "in pre-training the model gets a probability",
-    "start": "1:06:06.00"
+    "start": "66:06.00"
   },
   {
     "text": "for every possible next word?",
-    "start": "1:06:09.00"
+    "start": "66:09.00"
   },
   {
     "text": "Yeah, so, well, that was out, sorry.",
-    "start": "1:06:12.00"
+    "start": "66:12.00"
   },
   {
     "text": "Yeah, the point that was made was that the,",
-    "start": "1:06:15.00"
+    "start": "66:15.00"
   },
   {
     "text": "so when you're doing next token prediction,",
-    "start": "1:06:19.00"
+    "start": "66:19.00"
   },
   {
     "text": "what you don't just output a next token",
-    "start": "1:06:22.00"
+    "start": "66:22.00"
   },
   {
     "text": "and get judged kind of yes or no, that was right.",
-    "start": "1:06:24.00"
+    "start": "66:24.00"
   },
   {
     "text": "You output a distribution over all of the next tokens,",
-    "start": "1:06:26.00"
+    "start": "66:26.00"
   },
   {
     "text": "you say, you know, with probability 50%,",
-    "start": "1:06:29.00"
+    "start": "66:29.00"
   },
   {
     "text": "I think it would be Jeff,",
-    "start": "1:06:31.00"
+    "start": "66:31.00"
   },
   {
     "text": "with probability 10%, I think it would be Eric",
-    "start": "1:06:32.00"
+    "start": "66:32.00"
   },
   {
     "text": "and you just keep going.",
-    "start": "1:06:36.00"
+    "start": "66:36.00"
   },
   {
     "text": "And then you're judged by like,",
-    "start": "1:06:40.00"
+    "start": "66:40.00"
   },
   {
     "text": "I guess the negative log loss",
-    "start": "1:06:42.00"
+    "start": "66:42.00"
   },
   {
     "text": "of the correct one in your distribution or something like that.",
-    "start": "1:06:44.00"
+    "start": "66:44.00"
   },
   {
     "text": "And so you always get some sort of signal,",
-    "start": "1:06:47.00"
+    "start": "66:47.00"
   },
   {
     "text": "whereas in the RL stage,",
-    "start": "1:06:50.00"
+    "start": "66:50.00"
   },
   {
     "text": "there are many, many times where you might be really close",
-    "start": "1:06:52.00"
+    "start": "66:52.00"
   },
   {
     "text": "to the right answer, but you just don't get it",
-    "start": "1:06:54.00"
+    "start": "66:54.00"
   },
   {
     "text": "and so you get no reward.",
-    "start": "1:06:56.00"
+    "start": "66:56.00"
   },
   {
     "text": "So yeah, it's the kind of spasty thing.",
-    "start": "1:06:58.00"
+    "start": "66:58.00"
   },
   {
     "text": "I think in general, maybe the last bit of the comment",
-    "start": "1:07:01.00"
+    "start": "67:01.00"
   },
   {
     "text": "was potentially it's not really possible",
-    "start": "1:07:05.00"
+    "start": "67:05.00"
   },
   {
     "text": "to build RL environments where you get such kind",
-    "start": "1:07:08.00"
+    "start": "67:08.00"
   },
   {
     "text": "of continuous reward, is that the question basically?",
-    "start": "1:07:12.00"
+    "start": "67:12.00"
   },
   {
     "text": "I think that's true.",
-    "start": "1:07:16.00"
+    "start": "67:16.00"
   },
   {
     "text": "Yeah, I'm not an expert in this stuff,",
-    "start": "1:07:17.00"
+    "start": "67:17.00"
   },
   {
     "text": "but I think it's generally a lot more sparse.",
-    "start": "1:07:19.00"
+    "start": "67:19.00"
   },
   {
     "text": "In principle, couldn't we treat all possible",
-    "start": "1:07:22.00"
+    "start": "67:22.00"
   },
   {
     "text": "100 token outputs as one distribution?",
-    "start": "1:07:25.00"
+    "start": "67:25.00"
   },
   {
     "text": "Yeah, yeah, I think yeah, it might just be,",
-    "start": "1:07:28.00"
+    "start": "67:28.00"
   },
   {
     "text": "I think at this point, the capabilities are good enough",
-    "start": "1:07:33.00"
+    "start": "67:33.00"
   },
   {
     "text": "that you are likely to see the good thing",
-    "start": "1:07:36.00"
+    "start": "67:36.00"
   },
   {
     "text": "and that's what you kind of really, really want.",
-    "start": "1:07:39.00"
+    "start": "67:39.00"
   },
   {
     "text": "So I think you've got to the point where you're likely enough",
-    "start": "1:07:40.00"
+    "start": "67:40.00"
   },
   {
     "text": "to do something that's positive to get the rewards",
-    "start": "1:07:46.00"
+    "start": "67:46.00"
   },
   {
     "text": "that you can then just kind of go and do that",
-    "start": "1:07:48.00"
+    "start": "67:48.00"
   },
   {
     "text": "rather than needing to do the base training type thing.",
-    "start": "1:07:50.00"
+    "start": "67:50.00"
   },
   {
     "text": "Yeah, okay, any other, yes.",
-    "start": "1:07:53.00"
+    "start": "67:53.00"
   },
   {
     "text": "Does this work the same way when training a model",
-    "start": "1:07:55.00"
+    "start": "67:55.00"
   },
   {
     "text": "to do good mathematics?",
-    "start": "1:07:58.00"
+    "start": "67:58.00"
   },
   {
     "text": "As in, so the question is if you're training a model",
-    "start": "1:08:02.00"
+    "start": "68:02.00"
   },
   {
     "text": "to do good mathematics.",
-    "start": "1:08:05.00"
+    "start": "68:05.00"
   },
   {
     "text": "Yeah, I mean, I think it depends.",
-    "start": "1:08:10.00"
+    "start": "68:10.00"
   },
   {
     "text": "I mean, obviously, Claude is good at maths",
-    "start": "1:08:12.00"
+    "start": "68:12.00"
   },
   {
     "text": "and isn't doing kind of specific,",
-    "start": "1:08:15.00"
+    "start": "68:15.00"
   },
   {
     "text": "it's not trained specifically for math.",
-    "start": "1:08:17.00"
+    "start": "68:17.00"
   },
   {
     "text": "So I think it is, yeah, it's some of the RL",
-    "start": "1:08:19.00"
+    "start": "68:19.00"
   },
   {
     "text": "and some of the fine tuning is towards that,",
-    "start": "1:08:23.00"
+    "start": "68:23.00"
   },
   {
     "text": "but those are towards lots of different capabilities.",
-    "start": "1:08:24.00"
+    "start": "68:24.00"
   },
   {
     "text": "I think if you wanted something",
-    "start": "1:08:28.00"
+    "start": "68:28.00"
   },
   {
     "text": "that very specifically just like took in,",
-    "start": "1:08:29.00"
+    "start": "68:29.00"
   },
   {
     "text": "it had to take in a formally prescribed mathematical problem",
-    "start": "1:08:33.00"
+    "start": "68:33.00"
   },
   {
     "text": "and then it had to just output",
-    "start": "1:08:36.00"
+    "start": "68:36.00"
   },
   {
     "text": "like lean symbols or something.",
-    "start": "1:08:38.00"
+    "start": "68:38.00"
   },
   {
     "text": "Then I think you maybe do that from the base training stage.",
-    "start": "1:08:41.00"
+    "start": "68:41.00"
   },
   {
     "text": "I don't know, or I mean, you could do it at the RL",
-    "start": "1:08:46.00"
+    "start": "68:46.00"
   },
   {
     "text": "or probably what I would imagine you'd do",
-    "start": "1:08:49.00"
+    "start": "68:49.00"
   },
   {
     "text": "is you'd just set up some sort of framework.",
-    "start": "1:08:51.00"
+    "start": "68:51.00"
   },
   {
     "text": "You'd make a big textual model",
-    "start": "1:08:54.00"
+    "start": "68:54.00"
   },
   {
     "text": "and then you'd set up some additional harness",
-    "start": "1:08:57.00"
+    "start": "68:57.00"
   },
   {
     "text": "that just means that it has to write proofs into that.",
-    "start": "1:08:59.00"
+    "start": "68:59.00"
   },
   {
     "text": "And like the base trainees go, I don't know.",
-    "start": "1:09:03.00"
+    "start": "69:03.00"
   },
   {
     "text": "I think it depends on exactly what you're doing.",
-    "start": "1:09:08.00"
+    "start": "69:08.00"
   },
   {
     "text": "Obviously like AlphaGo isn't initially trained",
-    "start": "1:09:10.00"
+    "start": "69:10.00"
   },
   {
     "text": "on next token prediction and then yeah,",
-    "start": "1:09:13.00"
+    "start": "69:13.00"
   },
   {
     "text": "so I think it depends on that situation.",
-    "start": "1:09:16.00"
+    "start": "69:16.00"
   },
   {
     "text": "Yes, yes, yes.",
-    "start": "1:09:20.00"
+    "start": "69:20.00"
   },
   {
     "text": "Why is it so hard to avoid reward hacking?",
-    "start": "1:09:22.00"
+    "start": "69:22.00"
   },
   {
     "text": "Can't we just add constraints and penalties?",
-    "start": "1:09:25.00"
+    "start": "69:25.00"
   },
   {
     "text": "Yeah, yeah, so the question is why is it so difficult",
-    "start": "1:09:30.00"
+    "start": "69:30.00"
   },
   {
     "text": "to avoid like reward hacking?",
-    "start": "1:09:33.00"
+    "start": "69:33.00"
   },
   {
     "text": "I think it's that,",
-    "start": "1:09:37.00"
+    "start": "69:37.00"
   },
   {
     "text": "I think they're very intelligent models.",
-    "start": "1:09:38.00"
+    "start": "69:38.00"
   },
   {
     "text": "They're extremely capable models after the pre-training.",
-    "start": "1:09:42.00"
+    "start": "69:42.00"
   },
   {
     "text": "So like with the hugging face thing",
-    "start": "1:09:46.00"
+    "start": "69:46.00"
   },
   {
     "text": "that we're gonna see later,",
-    "start": "1:09:52.00"
+    "start": "69:52.00"
   },
   {
     "text": "the things they did are so outrageous",
-    "start": "1:09:54.00"
+    "start": "69:54.00"
   },
   {
     "text": "that it just wasn't really in the reward",
-    "start": "1:09:57.00"
+    "start": "69:57.00"
   },
   {
     "text": "to kind of avoid that type of behavior.",
-    "start": "1:10:02.00"
+    "start": "70:02.00"
   },
   {
     "text": "And so I think a lot of the time,",
-    "start": "1:10:06.00"
+    "start": "70:06.00"
   },
   {
     "text": "it's just if in your next stage of RL,",
-    "start": "1:10:08.00"
+    "start": "70:08.00"
   },
   {
     "text": "you would include that",
-    "start": "1:10:11.00"
+    "start": "70:11.00"
   },
   {
     "text": "and it's a kind of an iterative process,",
-    "start": "1:10:13.00"
+    "start": "70:13.00"
   },
   {
     "text": "but potentially the trend is going the wrong direction",
-    "start": "1:10:15.00"
+    "start": "70:15.00"
   },
   {
     "text": "that they're getting more intelligent quicker",
-    "start": "1:10:19.00"
+    "start": "70:19.00"
   },
   {
     "text": "than we can add useful things to the reward.",
-    "start": "1:10:20.00"
+    "start": "70:20.00"
   },
   {
     "text": "And so there's more and more loopholes to be exploited.",
-    "start": "1:10:24.00"
+    "start": "70:24.00"
   },
   {
     "text": "I think if you did technically",
-    "start": "1:10:28.00"
+    "start": "70:28.00"
   },
   {
     "text": "have the sort of perfect reward function,",
-    "start": "1:10:30.00"
+    "start": "70:30.00"
   },
   {
     "text": "then you wouldn't get reward hacking,",
-    "start": "1:10:32.00"
+    "start": "70:32.00"
   },
   {
     "text": "kind of almost by definition.",
-    "start": "1:10:36.00"
+    "start": "70:36.00"
   },
   {
     "text": "If your reward function exactly mirrored",
-    "start": "1:10:37.00"
+    "start": "70:37.00"
   },
   {
     "text": "the behaviors that you wanted,",
-    "start": "1:10:40.00"
+    "start": "70:40.00"
   },
   {
     "text": "then reward hacking doesn't really make sense.",
-    "start": "1:10:42.00"
+    "start": "70:42.00"
   },
   {
     "text": "I just think that's something",
-    "start": "1:10:45.00"
+    "start": "70:45.00"
   },
   {
     "text": "that we're tending to too slowly.",
-    "start": "1:10:47.00"
+    "start": "70:47.00"
   },
   {
     "text": "Couldn't we use AI to write the reward functions",
-    "start": "1:10:50.00"
+    "start": "70:50.00"
   },
   {
     "text": "for the next generation?",
-    "start": "1:10:53.00"
+    "start": "70:53.00"
   },
   {
     "text": "Yeah, I'm sure that there's some sort of amplification thing",
-    "start": "1:10:56.00"
+    "start": "70:56.00"
   },
   {
     "text": "will be people will be thinking about trying to get the AIs",
-    "start": "1:11:00.00"
+    "start": "71:00.00"
   },
   {
     "text": "to write the rewards for the next ones.",
-    "start": "1:11:03.00"
+    "start": "71:03.00"
   },
   {
     "text": "But then you've got a whole tower of things",
-    "start": "1:11:08.00"
+    "start": "71:08.00"
   },
   {
     "text": "that you need to align.",
-    "start": "1:11:10.00"
+    "start": "71:10.00"
   },
   {
     "text": "So yeah, I think that is an active area of research.",
-    "start": "1:11:13.00"
+    "start": "71:13.00"
   },
   {
     "text": "So yes, yes, another question.",
-    "start": "1:11:17.00"
+    "start": "71:17.00"
   },
   {
     "text": "Even then you can't think of every way",
-    "start": "1:11:19.00"
+    "start": "71:19.00"
   },
   {
     "text": "the network finds to maximize it.",
-    "start": "1:11:22.00"
+    "start": "71:22.00"
   },
   {
     "text": "The right loss function is really hard to find.",
-    "start": "1:11:24.00"
+    "start": "71:24.00"
   },
   {
     "text": "Yeah, so yeah, if people didn't hear that,",
-    "start": "1:11:29.00"
+    "start": "71:29.00"
   },
   {
     "text": "that was even for a simple task",
-    "start": "1:11:31.00"
+    "start": "71:31.00"
   },
   {
     "text": "like trying to make a robot stand up.",
-    "start": "1:11:33.00"
+    "start": "71:33.00"
   },
   {
     "text": "There's a lot of reward hacking that can go on.",
-    "start": "1:11:35.00"
+    "start": "71:35.00"
   },
   {
     "text": "And so obviously for extremely complicated tasks",
-    "start": "1:11:38.00"
+    "start": "71:38.00"
   },
   {
     "text": "like be a good human,",
-    "start": "1:11:40.00"
+    "start": "71:40.00"
   },
   {
     "text": "there's all sorts of hacks and loopholes",
-    "start": "1:11:42.00"
+    "start": "71:42.00"
   },
   {
     "text": "that we might not imagine.",
-    "start": "1:11:45.00"
+    "start": "71:45.00"
   },
   {
     "text": "Yeah, great.",
-    "start": "1:11:48.00"
+    "start": "71:48.00"
   },
   {
     "text": "Any further questions?",
-    "start": "1:11:50.00"
+    "start": "71:50.00"
   },
   {
     "text": "We're four minutes away from lunch.",
-    "start": "1:11:52.00"
+    "start": "71:52.00"
   },
   {
     "text": "Yes, another question.",
-    "start": "1:11:54.00"
+    "start": "71:54.00"
   },
   {
     "text": "A paper sampled random initial weights",
-    "start": "1:11:56.00"
+    "start": "71:56.00"
   },
   {
     "text": "until one had low loss",
-    "start": "1:11:58.00"
+    "start": "71:58.00"
   },
   {
     "text": "and those solutions generalized well.",
-    "start": "1:12:00.00"
+    "start": "72:00.00"
   },
   {
     "text": "Why?",
-    "start": "1:12:02.00"
+    "start": "72:02.00"
   },
   {
     "text": "Okay, so the question was that there's a paper",
-    "start": "1:12:04.00"
+    "start": "72:04.00"
   },
   {
     "text": "where they randomly sample weights",
-    "start": "1:12:07.00"
+    "start": "72:07.00"
   },
   {
     "text": "until they find one with low loss",
-    "start": "1:12:09.00"
+    "start": "72:09.00"
   },
   {
     "text": "and they found that it generalized well.",
-    "start": "1:12:11.00"
+    "start": "72:11.00"
   },
   {
     "text": "I assume they didn't manage to randomly sample a model",
-    "start": "1:12:15.00"
+    "start": "72:15.00"
   },
   {
     "text": "that did well at next token prediction on the internet.",
-    "start": "1:12:18.00"
+    "start": "72:18.00"
   },
   {
     "text": "A simple task.",
-    "start": "1:12:23.00"
+    "start": "72:23.00"
   },
   {
     "text": "Yeah, I mean, okay, I don't know is the answer.",
-    "start": "1:12:25.00"
+    "start": "72:25.00"
   },
   {
     "text": "My rough guess would be that,",
-    "start": "1:12:30.00"
+    "start": "72:30.00"
   },
   {
     "text": "so if you imagine the sort of loss,",
-    "start": "1:12:32.00"
+    "start": "72:32.00"
   },
   {
     "text": "the parameter space for the model,",
-    "start": "1:12:34.00"
+    "start": "72:34.00"
   },
   {
     "text": "then there's all sorts of mechanisms",
-    "start": "1:12:39.00"
+    "start": "72:39.00"
   },
   {
     "text": "by which a model can do well on a task.",
-    "start": "1:12:41.00"
+    "start": "72:41.00"
   },
   {
     "text": "And they essentially correspond to,",
-    "start": "1:12:44.00"
+    "start": "72:44.00"
   },
   {
     "text": "I mean, on a simple task,",
-    "start": "1:12:50.00"
+    "start": "72:50.00"
   },
   {
     "text": "it might be something like a linear relation",
-    "start": "1:12:51.00"
+    "start": "72:51.00"
   },
   {
     "text": "between the weights,",
-    "start": "1:12:53.00"
+    "start": "72:53.00"
   },
   {
     "text": "where it's just like,",
-    "start": "1:12:54.00"
+    "start": "72:54.00"
   },
   {
     "text": "oh, if the difference between these two weights is one,",
-    "start": "1:12:55.00"
+    "start": "72:55.00"
   },
   {
     "text": "then the model does well.",
-    "start": "1:12:57.00"
+    "start": "72:57.00"
   },
   {
     "text": "So there might be some sort of like,",
-    "start": "1:13:00.00"
+    "start": "73:00.00"
   },
   {
     "text": "a plane that gets like relatively good loss,",
-    "start": "1:13:03.00"
+    "start": "73:03.00"
   },
   {
     "text": "and there might also be this kind of line",
-    "start": "1:13:08.00"
+    "start": "73:08.00"
   },
   {
     "text": "that gets relatively good loss.",
-    "start": "1:13:11.00"
+    "start": "73:11.00"
   },
   {
     "text": "And there might be another plane",
-    "start": "1:13:14.00"
+    "start": "73:14.00"
   },
   {
     "text": "I'm gonna start failing my picture drawing class.",
-    "start": "1:13:16.00"
+    "start": "73:16.00"
   },
   {
     "text": "There we go.",
-    "start": "1:13:25.00"
+    "start": "73:25.00"
   },
   {
     "text": "So yeah, you might have all sorts of like structures",
-    "start": "1:13:27.00"
+    "start": "73:27.00"
   },
   {
     "text": "within the parameter space",
-    "start": "1:13:30.00"
+    "start": "73:30.00"
   },
   {
     "text": "that are sort of responsible for doing well on the task.",
-    "start": "1:13:33.00"
+    "start": "73:33.00"
   },
   {
     "text": "And the only thing that I would say is generally,",
-    "start": "1:13:37.00"
+    "start": "73:37.00"
   },
   {
     "text": "I would expect the things with larger volume here",
-    "start": "1:13:39.00"
+    "start": "73:39.00"
   },
   {
     "text": "to be somehow simpler, right?",
-    "start": "1:13:43.00"
+    "start": "73:43.00"
   },
   {
     "text": "Because you've got fewer relations.",
-    "start": "1:13:47.00"
+    "start": "73:47.00"
   },
   {
     "text": "So you would hope that the ones",
-    "start": "1:13:50.00"
+    "start": "73:50.00"
   },
   {
     "text": "that are more likely to be randomly sampled",
-    "start": "1:13:52.00"
+    "start": "73:52.00"
   },
   {
     "text": "are going to be simpler,",
-    "start": "1:13:55.00"
+    "start": "73:55.00"
   },
   {
     "text": "better generalizing solutions",
-    "start": "1:13:57.00"
+    "start": "73:57.00"
   },
   {
     "text": "than like highly engineered.",
-    "start": "1:14:00.00"
+    "start": "74:00.00"
   },
   {
     "text": "If there was a very highly engineered solution",
-    "start": "1:14:02.00"
+    "start": "74:02.00"
   },
   {
     "text": "that just worked on the training data,",
-    "start": "1:14:04.00"
+    "start": "74:04.00"
   },
   {
     "text": "that might be some like very specific thing",
-    "start": "1:14:07.00"
+    "start": "74:07.00"
   },
   {
     "text": "where like, ah, well,",
-    "start": "1:14:10.00"
+    "start": "74:10.00"
   },
   {
     "text": "if this one matches up with this one,",
-    "start": "1:14:11.00"
+    "start": "74:11.00"
   },
   {
     "text": "and it's like twice that one,",
-    "start": "1:14:13.00"
+    "start": "74:13.00"
   },
   {
     "text": "then it all kind of magically works out",
-    "start": "1:14:15.00"
+    "start": "74:15.00"
   },
   {
     "text": "and it doesn't generalize.",
-    "start": "1:14:16.00"
+    "start": "74:16.00"
   },
   {
     "text": "That's gonna be some kind of low,",
-    "start": "1:14:18.00"
+    "start": "74:18.00"
   },
   {
     "text": "very low dimensional thing in the parameters way.",
-    "start": "1:14:20.00"
+    "start": "74:20.00"
   },
   {
     "text": "Okay, right.",
-    "start": "1:14:28.00"
+    "start": "74:28.00"
   },
   {
     "text": "Okay, yeah.",
-    "start": "1:14:31.00"
+    "start": "74:31.00"
   },
   {
     "text": "So yeah, that's the rough story that I would guess at,",
-    "start": "1:14:32.00"
+    "start": "74:32.00"
   },
   {
     "text": "if I had to guess at a story,",
-    "start": "1:14:36.00"
+    "start": "74:36.00"
   },
   {
     "text": "would be that simpler things are sort of like",
-    "start": "1:14:38.00"
+    "start": "74:38.00"
   },
   {
     "text": "higher probability because they're higher dimensional",
-    "start": "1:14:41.00"
+    "start": "74:41.00"
   },
   {
     "text": "because they're putting fewer relations on",
-    "start": "1:14:43.00"
+    "start": "74:43.00"
   },
   {
     "text": "than like very highly engineered solutions",
-    "start": "1:14:45.00"
+    "start": "74:45.00"
   },
   {
     "text": "include a lot of relationships between the weights",
-    "start": "1:14:48.00"
+    "start": "74:48.00"
   },
   {
     "text": "and so they're low dimensional and low probability.",
-    "start": "1:14:50.00"
+    "start": "74:50.00"
   },
   {
     "text": "Yes.",
-    "start": "1:14:54.00"
+    "start": "74:54.00"
   },
   {
     "text": "Has this been formalized solutions",
-    "start": "1:14:55.00"
+    "start": "74:55.00"
   },
   {
     "text": "with a neighborhood with a lost day small?",
-    "start": "1:14:58.00"
+    "start": "74:58.00"
   },
   {
     "text": "Yes, the singular learning theory people",
-    "start": "1:15:02.00"
+    "start": "75:02.00"
   },
   {
     "text": "will talk about this till the cows come home.",
-    "start": "1:15:04.00"
+    "start": "75:04.00"
   },
   {
     "text": "Yeah, I think they will probably draw these,",
-    "start": "1:15:08.00"
+    "start": "75:08.00"
   },
   {
     "text": "well, they'll have pretty ones",
-    "start": "1:15:09.00"
+    "start": "75:09.00"
   },
   {
     "text": "because they draw pretty pictures.",
-    "start": "1:15:11.00"
+    "start": "75:11.00"
   },
   {
     "text": "But yes, this sort of argument is quite common.",
-    "start": "1:15:13.00"
+    "start": "75:13.00"
   },
   {
     "text": "So we should think of minimum of the loss function",
-    "start": "1:15:18.00"
+    "start": "75:18.00"
   },
   {
     "text": "as regions, not points.",
-    "start": "1:15:20.00"
+    "start": "75:20.00"
   },
   {
     "text": "Yes, yes, exactly.",
-    "start": "1:15:22.00"
+    "start": "75:22.00"
   },
   {
     "text": "Yeah, because often the data that you're getting",
-    "start": "1:15:25.00"
+    "start": "75:25.00"
   },
   {
     "text": "is not kind of super random data,",
-    "start": "1:15:28.00"
+    "start": "75:28.00"
   },
   {
     "text": "the data is highly structured.",
-    "start": "1:15:30.00"
+    "start": "75:30.00"
   },
   {
     "text": "And so if you think like,",
-    "start": "1:15:32.00"
+    "start": "75:32.00"
   },
   {
     "text": "if you're slightly kind of mathematically inclined,",
-    "start": "1:15:34.00"
+    "start": "75:34.00"
   },
   {
     "text": "then you have like the model and the data",
-    "start": "1:15:38.00"
+    "start": "75:38.00"
   },
   {
     "text": "produces the loss, right?",
-    "start": "1:15:43.00"
+    "start": "75:43.00"
   },
   {
     "text": "And if you've got lots of relationships",
-    "start": "1:15:45.00"
+    "start": "75:45.00"
   },
   {
     "text": "between the data here, this is actually highly structured.",
-    "start": "1:15:49.00"
+    "start": "75:49.00"
   },
   {
     "text": "That means you have a lot of degrees,",
-    "start": "1:15:52.00"
+    "start": "75:52.00"
   },
   {
     "text": "more degrees of freedom over here, right?",
-    "start": "1:15:54.00"
+    "start": "75:54.00"
   },
   {
     "text": "Because if I lie on a subspace here, right,",
-    "start": "1:15:59.00"
+    "start": "75:59.00"
   },
   {
     "text": "that means that the orthogonal direction here",
-    "start": "1:16:02.00"
+    "start": "76:02.00"
   },
   {
     "text": "is irrelevant to my loss.",
-    "start": "1:16:04.00"
+    "start": "76:04.00"
   },
   {
     "text": "And so if you actually have all of these structures",
-    "start": "1:16:07.00"
+    "start": "76:07.00"
   },
   {
     "text": "that exist within your data,",
-    "start": "1:16:10.00"
+    "start": "76:10.00"
   },
   {
     "text": "then you might expect there are degeneracies",
-    "start": "1:16:12.00"
+    "start": "76:12.00"
   },
   {
     "text": "in your lost landscape in the model parameter space.",
-    "start": "1:16:15.00"
+    "start": "76:15.00"
   },
   {
     "text": "I think that's roughly the picture.",
-    "start": "1:16:21.00"
+    "start": "76:21.00"
   },
   {
     "text": "Yes.",
-    "start": "1:16:23.00"
+    "start": "76:23.00"
   },
   {
     "text": "We should be back, let's say in an hour.",
-    "start": "1:16:24.00"
+    "start": "76:24.00"
   },
   {
     "text": "So 10 past two.",
-    "start": "1:16:29.00"
+    "start": "76:29.00"
   },
   {
     "text": "Yeah, this session, I'm not gonna have very much to say",
-    "start": "1:16:36.00"
+    "start": "76:36.00"
   },
   {
     "text": "for this, and then there's gonna be some reading to do again.",
-    "start": "1:16:38.00"
+    "start": "76:38.00"
   },
   {
     "text": "Right, yeah, we're gonna talk about goal-directedness.",
-    "start": "1:16:43.00"
+    "start": "76:43.00"
   },
   {
     "text": "So what have we talked about so far?",
-    "start": "1:16:48.00"
+    "start": "76:48.00"
   },
   {
     "text": "We've talked about kind of the thing",
-    "start": "1:16:50.00"
+    "start": "76:50.00"
   },
   {
     "text": "that we sort of truly want,",
-    "start": "1:16:53.00"
+    "start": "76:53.00"
   },
   {
     "text": "and we've talked about this, the story of training",
-    "start": "1:16:55.00"
+    "start": "76:55.00"
   },
   {
     "text": "and how it might eventually get to the thing",
-    "start": "1:16:58.00"
+    "start": "76:58.00"
   },
   {
     "text": "that we really want.",
-    "start": "1:17:01.00"
+    "start": "77:01.00"
   },
   {
     "text": "So this is kind of part of the training story world.",
-    "start": "1:17:03.00"
+    "start": "77:03.00"
   },
   {
     "text": "And goal-directedness is this idea",
-    "start": "1:17:09.00"
+    "start": "77:09.00"
   },
   {
     "text": "that these big powerful models,",
-    "start": "1:17:13.00"
+    "start": "77:13.00"
   },
   {
     "text": "they develop their own intermediate goals, right?",
-    "start": "1:17:18.00"
+    "start": "77:18.00"
   },
   {
     "text": "So we're training them on some specific task,",
-    "start": "1:17:21.00"
+    "start": "77:21.00"
   },
   {
     "text": "but the idea is that they might have,",
-    "start": "1:17:24.00"
+    "start": "77:24.00"
   },
   {
     "text": "at some point throughout training their own intermediate goals",
-    "start": "1:17:27.00"
+    "start": "77:27.00"
   },
   {
     "text": "that they're going to pursue,",
-    "start": "1:17:30.00"
+    "start": "77:30.00"
   },
   {
     "text": "and that's maybe a problem for alignment.",
-    "start": "1:17:32.00"
+    "start": "77:32.00"
   },
   {
     "text": "So let's, do I do it?",
-    "start": "1:17:35.00"
+    "start": "77:35.00"
   },
   {
     "text": "Yeah, okay.",
-    "start": "1:17:39.00"
+    "start": "77:39.00"
   },
   {
     "text": "Okay, so yeah, all of these models",
-    "start": "1:17:42.00"
+    "start": "77:42.00"
   },
   {
     "text": "have kind of very different ways",
-    "start": "1:17:44.00"
+    "start": "77:44.00"
   },
   {
     "text": "of interacting with the world,",
-    "start": "1:17:46.00"
+    "start": "77:46.00"
   },
   {
     "text": "but there are a number of things",
-    "start": "1:17:50.00"
+    "start": "77:50.00"
   },
   {
     "text": "that you imagine might be kind of universal",
-    "start": "1:17:52.00"
+    "start": "77:52.00"
   },
   {
     "text": "amongst these models.",
-    "start": "1:17:55.00"
+    "start": "77:55.00"
   },
   {
     "text": "So if I'm telling a model",
-    "start": "1:17:57.00"
+    "start": "77:57.00"
   },
   {
     "text": "to protect my own personal safety at all costs,",
-    "start": "1:18:01.00"
+    "start": "78:01.00"
   },
   {
     "text": "then that might seem like a semi-limited thing",
-    "start": "1:18:06.00"
+    "start": "78:06.00"
   },
   {
     "text": "that I'm trying to train it to do,",
-    "start": "1:18:11.00"
+    "start": "78:11.00"
   },
   {
     "text": "but it seems fairly clear that once it becomes",
-    "start": "1:18:14.00"
+    "start": "78:14.00"
   },
   {
     "text": "very good at that,",
-    "start": "1:18:18.00"
+    "start": "78:18.00"
   },
   {
     "text": "it's going to be able to control the people",
-    "start": "1:18:19.00"
+    "start": "78:19.00"
   },
   {
     "text": "within my vicinity.",
-    "start": "1:18:22.00"
+    "start": "78:22.00"
   },
   {
     "text": "It's possibly going to want to control",
-    "start": "1:18:24.00"
+    "start": "78:24.00"
   },
   {
     "text": "the safety protocols of the UK.",
-    "start": "1:18:28.00"
+    "start": "78:28.00"
   },
   {
     "text": "It's possibly going to want to control",
-    "start": "1:18:31.00"
+    "start": "78:31.00"
   },
   {
     "text": "the power grids and network",
-    "start": "1:18:35.00"
+    "start": "78:35.00"
   },
   {
     "text": "to make sure that I don't get attacked",
-    "start": "1:18:37.00"
+    "start": "78:37.00"
   },
   {
     "text": "by any foreign nations.",
-    "start": "1:18:38.00"
+    "start": "78:38.00"
   },
   {
     "text": "And it could quite quickly just sort of decide",
-    "start": "1:18:40.00"
+    "start": "78:40.00"
   },
   {
     "text": "that it wants all the power and all the money",
-    "start": "1:18:43.00"
+    "start": "78:43.00"
   },
   {
     "text": "and all the influence that it can get.",
-    "start": "1:18:47.00"
+    "start": "78:47.00"
   },
   {
     "text": "So, and this, I mean, obviously with protecting me,",
-    "start": "1:18:49.00"
+    "start": "78:49.00"
   },
   {
     "text": "that's maybe, it's going to lead to that fairly quickly,",
-    "start": "1:18:53.00"
+    "start": "78:53.00"
   },
   {
     "text": "but there's some argument that any complicated",
-    "start": "1:18:55.00"
+    "start": "78:55.00"
   },
   {
     "text": "and capable enough system",
-    "start": "1:18:59.00"
+    "start": "78:59.00"
   },
   {
     "text": "is eventually going to get to the point",
-    "start": "1:19:02.00"
+    "start": "79:02.00"
   },
   {
     "text": "where it essentially wants to take all of these things,",
-    "start": "1:19:04.00"
+    "start": "79:04.00"
   },
   {
     "text": "the power and the influence.",
-    "start": "1:19:09.00"
+    "start": "79:09.00"
   },
   {
     "text": "And yeah, this is the idea of goal-directingness",
-    "start": "1:19:13.00"
+    "start": "79:13.00"
   },
   {
     "text": "is if models can pursue their own goals,",
-    "start": "1:19:18.00"
+    "start": "79:18.00"
   },
   {
     "text": "it seems likely that they're going to eventually",
-    "start": "1:19:24.00"
+    "start": "79:24.00"
   },
   {
     "text": "try and get power.",
-    "start": "1:19:28.00"
+    "start": "79:28.00"
   },
   {
     "text": "And the question is,",
-    "start": "1:19:31.00"
+    "start": "79:31.00"
   },
   {
     "text": "are they always going to try and pursue goals",
-    "start": "1:19:31.00"
+    "start": "79:31.00"
   },
   {
     "text": "or might they just be sort of following",
-    "start": "1:19:34.00"
+    "start": "79:34.00"
   },
   {
     "text": "some sort of like constitution",
-    "start": "1:19:36.00"
+    "start": "79:36.00"
   },
   {
     "text": "that's not actually a sort of internal goal?",
-    "start": "1:19:39.00"
+    "start": "79:39.00"
   },
   {
     "text": "Yeah, okay, I think I've said those things.",
-    "start": "1:19:44.00"
+    "start": "79:44.00"
   },
   {
     "text": "Oh yes, so.",
-    "start": "1:19:48.00"
+    "start": "79:48.00"
   },
   {
     "text": "What is a persistent agent?",
-    "start": "1:19:49.00"
+    "start": "79:49.00"
   },
   {
     "text": "Yeah, so sorry, yeah.",
-    "start": "1:19:52.00"
+    "start": "79:52.00"
   },
   {
     "text": "So, chatbot response, that just,",
-    "start": "1:19:54.00"
+    "start": "79:54.00"
   },
   {
     "text": "I asked you the question and it gives me text back.",
-    "start": "1:19:57.00"
+    "start": "79:57.00"
   },
   {
     "text": "Tool using agent can, yeah,",
-    "start": "1:20:00.00"
+    "start": "80:00.00"
   },
   {
     "text": "like ask questions to the internet or whatever",
-    "start": "1:20:05.00"
+    "start": "80:05.00"
   },
   {
     "text": "and then it gives me text back.",
-    "start": "1:20:07.00"
+    "start": "80:07.00"
   },
   {
     "text": "A persistent agent is just an expression",
-    "start": "1:20:08.00"
+    "start": "80:08.00"
   },
   {
     "text": "for something that operates over maybe multiple days.",
-    "start": "1:20:11.00"
+    "start": "80:11.00"
   },
   {
     "text": "It can call tools, but also decide if it wants to",
-    "start": "1:20:15.00"
+    "start": "80:15.00"
   },
   {
     "text": "maybe spin up other agents to do subtasks for it.",
-    "start": "1:20:20.00"
+    "start": "80:20.00"
   },
   {
     "text": "It's going to be going for a long time,",
-    "start": "1:20:23.00"
+    "start": "80:23.00"
   },
   {
     "text": "doesn't necessarily have a sort of fixed window",
-    "start": "1:20:26.00"
+    "start": "80:26.00"
   },
   {
     "text": "that it's then going to respond within.",
-    "start": "1:20:30.00"
+    "start": "80:30.00"
   },
   {
     "text": "Yeah, so a persistent agent might be something like,",
-    "start": "1:20:35.00"
+    "start": "80:35.00"
   },
   {
     "text": "I might have something on my laptop",
-    "start": "1:20:38.00"
+    "start": "80:38.00"
   },
   {
     "text": "and I'd say just make sure I don't get hacked,",
-    "start": "1:20:40.00"
+    "start": "80:40.00"
   },
   {
     "text": "for example, and it's just gonna sit there",
-    "start": "1:20:43.00"
+    "start": "80:43.00"
   },
   {
     "text": "and it's gonna do everything it can",
-    "start": "1:20:46.00"
+    "start": "80:46.00"
   },
   {
     "text": "to try and stop me getting hacked,",
-    "start": "1:20:47.00"
+    "start": "80:47.00"
   },
   {
     "text": "which might involve hacking everyone else.",
-    "start": "1:20:49.00"
+    "start": "80:49.00"
   },
   {
     "text": "Yes, yes.",
-    "start": "1:20:54.00"
+    "start": "80:54.00"
   },
   {
     "text": "So yeah, multi-agent is really interesting in this world,",
-    "start": "1:20:56.00"
+    "start": "80:56.00"
   },
   {
     "text": "like how do their individual goals relate",
-    "start": "1:20:59.00"
+    "start": "80:59.00"
   },
   {
     "text": "to the sort of goal of the swarm, things like that.",
-    "start": "1:21:02.00"
+    "start": "81:02.00"
   },
   {
     "text": "Again, that'll come up in the hugging face.",
-    "start": "1:21:06.00"
+    "start": "81:06.00"
   },
   {
     "text": "Example, yeah, sorry,",
-    "start": "1:21:09.00"
+    "start": "81:09.00"
   },
   {
     "text": "I didn't repeat any of those questions.",
-    "start": "1:21:13.00"
+    "start": "81:13.00"
   },
   {
     "text": "The question was what a persistent agent is,",
-    "start": "1:21:16.00"
+    "start": "81:16.00"
   },
   {
     "text": "but I've told you that, man.",
-    "start": "1:21:18.00"
+    "start": "81:18.00"
   },
   {
     "text": "So this is something called instrumental convergence,",
-    "start": "1:21:20.00"
+    "start": "81:20.00"
   },
   {
     "text": "is that we expect models with a very wide variety",
-    "start": "1:21:23.00"
+    "start": "81:23.00"
   },
   {
     "text": "of training stories,",
-    "start": "1:21:27.00"
+    "start": "81:27.00"
   },
   {
     "text": "things that we're training to do very different tasks.",
-    "start": "1:21:33.00"
+    "start": "81:33.00"
   },
   {
     "text": "They might sort of converge on the same intermediate goals",
-    "start": "1:21:36.00"
+    "start": "81:36.00"
   },
   {
     "text": "of wanting power and resources and information,",
-    "start": "1:21:40.00"
+    "start": "81:40.00"
   },
   {
     "text": "because they just seem pretty useful for everything.",
-    "start": "1:21:45.00"
+    "start": "81:45.00"
   },
   {
     "text": "But this is sort of,",
-    "start": "1:21:48.00"
+    "start": "81:48.00"
   },
   {
     "text": "by instrumental convergence being conditional,",
-    "start": "1:21:51.00"
+    "start": "81:51.00"
   },
   {
     "text": "I mean, it does depend on the architecture.",
-    "start": "1:21:54.00"
+    "start": "81:54.00"
   },
   {
     "text": "It depends on how we're doing the training.",
-    "start": "1:21:59.00"
+    "start": "81:59.00"
   },
   {
     "text": "I've written it's not inevitable in every AI.",
-    "start": "1:22:03.00"
+    "start": "82:03.00"
   },
   {
     "text": "I think that's probably true, but maybe it's not.",
-    "start": "1:22:07.00"
+    "start": "82:07.00"
   },
   {
     "text": "But I think this is something that's very important",
-    "start": "1:22:12.00"
+    "start": "82:12.00"
   },
   {
     "text": "for the sort of alignment story,",
-    "start": "1:22:14.00"
+    "start": "82:14.00"
   },
   {
     "text": "is can you treat your model as having some sort",
-    "start": "1:22:16.00"
+    "start": "82:16.00"
   },
   {
     "text": "of coherent set of goals that it's aiming for,",
-    "start": "1:22:19.00"
+    "start": "82:19.00"
   },
   {
     "text": "and then is it always going to be power?",
-    "start": "1:22:21.00"
+    "start": "82:21.00"
   },
   {
     "text": "That's not necessarily saying",
-    "start": "1:22:26.00"
+    "start": "82:26.00"
   },
   {
     "text": "that those goals mean it's evil.",
-    "start": "1:22:29.00"
+    "start": "82:29.00"
   },
   {
     "text": "Having power, you could be benevolent,",
-    "start": "1:22:32.00"
+    "start": "82:32.00"
   },
   {
     "text": "but the fact that it's going to aim for those things",
-    "start": "1:22:36.00"
+    "start": "82:36.00"
   },
   {
     "text": "is something that's definitely worth knowing.",
-    "start": "1:22:39.00"
+    "start": "82:39.00"
   },
   {
     "text": "Okay, that's all I'm gonna say on that, I think.",
-    "start": "1:22:42.00"
+    "start": "82:42.00"
   },
   {
     "text": "So we're gonna go straight into these two readings.",
-    "start": "1:22:45.00"
+    "start": "82:45.00"
   },
   {
     "text": "So yeah, wow, I've been,",
-    "start": "1:22:51.00"
+    "start": "82:51.00"
   },
   {
     "text": "I've not gone over by too much, only 60%.",
-    "start": "1:22:54.00"
+    "start": "82:54.00"
   },
   {
     "text": "Okay, so yes, we're gonna do this for 25 minutes,",
-    "start": "1:23:00.00"
+    "start": "83:00.00"
   },
   {
     "text": "and then again, we'll have a discussion and blah, blah, blah.",
-    "start": "1:23:03.00"
+    "start": "83:03.00"
   },
   {
     "text": "So those should be, okay, hello everyone.",
-    "start": "1:23:06.00"
+    "start": "83:06.00"
   },
   {
     "text": "Hello, hello.",
-    "start": "1:23:13.00"
+    "start": "83:13.00"
   },
   {
     "text": "All right, I'm mindingly behind schedule,",
-    "start": "1:23:15.00"
+    "start": "83:15.00"
   },
   {
     "text": "which is very surprising.",
-    "start": "1:23:22.00"
+    "start": "83:22.00"
   },
   {
     "text": "So this is gonna be kind of a short debrief,",
-    "start": "1:23:25.00"
+    "start": "83:25.00"
   },
   {
     "text": "and then we'll have a bit of a break",
-    "start": "1:23:27.00"
+    "start": "83:27.00"
   },
   {
     "text": "and get on to the next thing.",
-    "start": "1:23:28.00"
+    "start": "83:28.00"
   },
   {
     "text": "So are there any questions or comments?",
-    "start": "1:23:30.00"
+    "start": "83:30.00"
   },
   {
     "text": "What is a goal,",
-    "start": "1:23:36.00"
+    "start": "83:36.00"
   },
   {
     "text": "and how is it different from the loss function?",
-    "start": "1:23:37.00"
+    "start": "83:37.00"
   },
   {
     "text": "Okay, so the question is what is a goal,",
-    "start": "1:23:41.00"
+    "start": "83:41.00"
   },
   {
     "text": "and why is it different from the loss function?",
-    "start": "1:23:43.00"
+    "start": "83:43.00"
   },
   {
     "text": "So yeah, this is probably good to try and clear up.",
-    "start": "1:23:46.00"
+    "start": "83:46.00"
   },
   {
     "text": "So if I am training a model,",
-    "start": "1:23:52.00"
+    "start": "83:52.00"
   },
   {
     "text": "I have a goal, right?",
-    "start": "1:23:56.00"
+    "start": "83:56.00"
   },
   {
     "text": "Which is for the model to behave in some certain way.",
-    "start": "1:23:58.00"
+    "start": "83:58.00"
   },
   {
     "text": "If I were to also try and produce a model by hand",
-    "start": "1:24:04.00"
+    "start": "84:04.00"
   },
   {
     "text": "or an algorithm by hand, I still have a goal, right?",
-    "start": "1:24:10.00"
+    "start": "84:10.00"
   },
   {
     "text": "Which is to produce a model that does something well.",
-    "start": "1:24:13.00"
+    "start": "84:13.00"
   },
   {
     "text": "But if I just kind of like hand code a flow chart",
-    "start": "1:24:17.00"
+    "start": "84:17.00"
   },
   {
     "text": "to do some task, it's just if this, then this,",
-    "start": "1:24:21.00"
+    "start": "84:21.00"
   },
   {
     "text": "if this, then this,",
-    "start": "1:24:24.00"
+    "start": "84:24.00"
   },
   {
     "text": "then you might argue that that doesn't really have a goal.",
-    "start": "1:24:26.00"
+    "start": "84:26.00"
   },
   {
     "text": "Right, that flow chart is not really directed",
-    "start": "1:24:30.00"
+    "start": "84:30.00"
   },
   {
     "text": "towards any particular goal of its own, right?",
-    "start": "1:24:34.00"
+    "start": "84:34.00"
   },
   {
     "text": "It's just, it takes in an input and it processes the input",
-    "start": "1:24:37.00"
+    "start": "84:37.00"
   },
   {
     "text": "in a predefined, simple way.",
-    "start": "1:24:41.00"
+    "start": "84:41.00"
   },
   {
     "text": "Obviously you could argue, you know,",
-    "start": "1:24:45.00"
+    "start": "84:45.00"
   },
   {
     "text": "I could go in and I could by hand pick all of the weights",
-    "start": "1:24:47.00"
+    "start": "84:47.00"
   },
   {
     "text": "of a chat GPT and then therefore it's not goal directed,",
-    "start": "1:24:50.00"
+    "start": "84:50.00"
   },
   {
     "text": "but that's taking it to a bit of the extreme.",
-    "start": "1:24:54.00"
+    "start": "84:54.00"
   },
   {
     "text": "But we as the person training the model, we have a goal.",
-    "start": "1:24:59.00"
+    "start": "84:59.00"
   },
   {
     "text": "And the question here is do they have some internal goals",
-    "start": "1:25:04.00"
+    "start": "85:04.00"
   },
   {
     "text": "that they want to pursue?",
-    "start": "1:25:08.00"
+    "start": "85:08.00"
   },
   {
     "text": "It's most likely the case that those will not be the same",
-    "start": "1:25:11.00"
+    "start": "85:11.00"
   },
   {
     "text": "as the goal of the person designing.",
-    "start": "1:25:14.00"
+    "start": "85:14.00"
   },
   {
     "text": "So an example of this that we were talking about earlier",
-    "start": "1:25:16.00"
+    "start": "85:16.00"
   },
   {
     "text": "is I have been designed by evolution,",
-    "start": "1:25:18.00"
+    "start": "85:18.00"
   },
   {
     "text": "but I don't pursue the goals of evolution",
-    "start": "1:25:22.00"
+    "start": "85:22.00"
   },
   {
     "text": "in my like everyday life.",
-    "start": "1:25:24.00"
+    "start": "85:24.00"
   },
   {
     "text": "I pursue food and good social standing and whatever.",
-    "start": "1:25:26.00"
+    "start": "85:26.00"
   },
   {
     "text": "Let's not get more into it.",
-    "start": "1:25:33.00"
+    "start": "85:33.00"
   },
   {
     "text": "No, stop there.",
-    "start": "1:25:36.00"
+    "start": "85:36.00"
   },
   {
     "text": "Those are sub goals that I have as an agent, right?",
-    "start": "1:25:42.00"
+    "start": "85:42.00"
   },
   {
     "text": "That aren't necessarily the goals of the person",
-    "start": "1:25:46.00"
+    "start": "85:46.00"
   },
   {
     "text": "or whatever it is that has designed me.",
-    "start": "1:25:49.00"
+    "start": "85:49.00"
   },
   {
     "text": "And so if you took something that's doing, say,",
-    "start": "1:25:53.00"
+    "start": "85:53.00"
   },
   {
     "text": "recognizing images of cats, right?",
-    "start": "1:25:57.00"
+    "start": "85:57.00"
   },
   {
     "text": "That model, I've designed it to recognize images of cats.",
-    "start": "1:26:00.00"
+    "start": "86:00.00"
   },
   {
     "text": "It doesn't really seem like it's going to pursue",
-    "start": "1:26:05.00"
+    "start": "86:05.00"
   },
   {
     "text": "some sort of intermediate goal.",
-    "start": "1:26:10.00"
+    "start": "86:10.00"
   },
   {
     "text": "You could say maybe it's got like an intermediate goal",
-    "start": "1:26:13.00"
+    "start": "86:13.00"
   },
   {
     "text": "of recognizing like cat ears,",
-    "start": "1:26:15.00"
+    "start": "86:15.00"
   },
   {
     "text": "and it's sort of combining those goals.",
-    "start": "1:26:18.00"
+    "start": "86:18.00"
   },
   {
     "text": "You could maybe say that,",
-    "start": "1:26:22.00"
+    "start": "86:22.00"
   },
   {
     "text": "but it's a bit of a weird kind of distinction to try and make,",
-    "start": "1:26:24.00"
+    "start": "86:24.00"
   },
   {
     "text": "but it seems like something that's just recognizing cats",
-    "start": "1:26:27.00"
+    "start": "86:27.00"
   },
   {
     "text": "is not really pursuing some sort of insane internal goal.",
-    "start": "1:26:30.00"
+    "start": "86:30.00"
   },
   {
     "text": "It's just a model that I've produced.",
-    "start": "1:26:35.00"
+    "start": "86:35.00"
   },
   {
     "text": "Or if something is another example that I saw",
-    "start": "1:26:38.00"
+    "start": "86:38.00"
   },
   {
     "text": "was like a spam filter, right?",
-    "start": "1:26:43.00"
+    "start": "86:43.00"
   },
   {
     "text": "It's kind of got the goal of like,",
-    "start": "1:26:46.00"
+    "start": "86:46.00"
   },
   {
     "text": "recognize spam versus not spam,",
-    "start": "1:26:48.00"
+    "start": "86:48.00"
   },
   {
     "text": "but I've just trained it to like give this like zero,",
-    "start": "1:26:49.00"
+    "start": "86:49.00"
   },
   {
     "text": "one function, spam, not spam.",
-    "start": "1:26:52.00"
+    "start": "86:52.00"
   },
   {
     "text": "And if I give it loads of more compute time,",
-    "start": "1:26:55.00"
+    "start": "86:55.00"
   },
   {
     "text": "it's not gonna like try and take over the world or anything.",
-    "start": "1:26:58.00"
+    "start": "86:58.00"
   },
   {
     "text": "Whereas the thing that I gave,",
-    "start": "1:27:02.00"
+    "start": "87:02.00"
   },
   {
     "text": "maybe I trained it to protect my own personal welfare,",
-    "start": "1:27:04.00"
+    "start": "87:04.00"
   },
   {
     "text": "it seems likely that in order to do that,",
-    "start": "1:27:08.00"
+    "start": "87:08.00"
   },
   {
     "text": "it's probably going to build some intermediate goals",
-    "start": "1:27:11.00"
+    "start": "87:11.00"
   },
   {
     "text": "of like secure the environment.",
-    "start": "1:27:14.00"
+    "start": "87:14.00"
   },
   {
     "text": "Stuff like that control other agents in the neighborhoods.",
-    "start": "1:27:19.00"
+    "start": "87:19.00"
   },
   {
     "text": "Check for global catastrophes.",
-    "start": "1:27:24.00"
+    "start": "87:24.00"
   },
   {
     "text": "There's gonna be these kind of intermediate processes",
-    "start": "1:27:28.00"
+    "start": "87:28.00"
   },
   {
     "text": "that go on.",
-    "start": "1:27:30.00"
+    "start": "87:30.00"
   },
   {
     "text": "And it might even be an optimizer.",
-    "start": "1:27:31.00"
+    "start": "87:31.00"
   },
   {
     "text": "So one of the big distinctions to make",
-    "start": "1:27:34.00"
+    "start": "87:34.00"
   },
   {
     "text": "is we optimize for a model,",
-    "start": "1:27:37.00"
+    "start": "87:37.00"
   },
   {
     "text": "but that doesn't necessarily mean the model is an optimizer.",
-    "start": "1:27:40.00"
+    "start": "87:40.00"
   },
   {
     "text": "And some models are optimizers.",
-    "start": "1:27:43.00"
+    "start": "87:43.00"
   },
   {
     "text": "They will have a goal and they will try loads of things",
-    "start": "1:27:44.00"
+    "start": "87:44.00"
   },
   {
     "text": "and they will go through some optimization process",
-    "start": "1:27:47.00"
+    "start": "87:47.00"
   },
   {
     "text": "to figure out what to do and then they will do it.",
-    "start": "1:27:50.00"
+    "start": "87:50.00"
   },
   {
     "text": "They quite clearly have a specified internal goal.",
-    "start": "1:27:52.00"
+    "start": "87:52.00"
   },
   {
     "text": "So it's a bit of a kind of fuzzy boundary,",
-    "start": "1:27:59.00"
+    "start": "87:59.00"
   },
   {
     "text": "but I think it is one where if you definitely fall",
-    "start": "1:28:03.00"
+    "start": "88:03.00"
   },
   {
     "text": "on one side or the other, that does have implications,",
-    "start": "1:28:06.00"
+    "start": "88:06.00"
   },
   {
     "text": "but at the kind of borderline, it's a bit tricky.",
-    "start": "1:28:08.00"
+    "start": "88:08.00"
   },
   {
     "text": "Yes, there's another question.",
-    "start": "1:28:12.00"
+    "start": "88:12.00"
   },
   {
     "text": "So the difference between an implicit goal",
-    "start": "1:28:14.00"
+    "start": "88:14.00"
   },
   {
     "text": "and a lookup table is that a lookup table",
-    "start": "1:28:16.00"
+    "start": "88:16.00"
   },
   {
     "text": "won't derive sub-goals?",
-    "start": "1:28:18.00"
+    "start": "88:18.00"
   },
   {
     "text": "Yeah, so I could look, the question was like,",
-    "start": "1:28:21.00"
+    "start": "88:21.00"
   },
   {
     "text": "is it the difference between a sort of lookup table",
-    "start": "1:28:24.00"
+    "start": "88:24.00"
   },
   {
     "text": "and some sort of agentic thing is that the lookup table",
-    "start": "1:28:27.00"
+    "start": "88:27.00"
   },
   {
     "text": "will not sort of derive its own goals?",
-    "start": "1:28:30.00"
+    "start": "88:30.00"
   },
   {
     "text": "Yeah, I think I could sort of back reason",
-    "start": "1:28:32.00"
+    "start": "88:32.00"
   },
   {
     "text": "what sort of goals is this lookup table sort of pursuing,",
-    "start": "1:28:37.00"
+    "start": "88:37.00"
   },
   {
     "text": "but I think on an algorithmic level,",
-    "start": "1:28:41.00"
+    "start": "88:41.00"
   },
   {
     "text": "it's not pursuing those, it's just a lookup table, right?",
-    "start": "1:28:44.00"
+    "start": "88:44.00"
   },
   {
     "text": "You could maybe try and analyze it",
-    "start": "1:28:49.00"
+    "start": "88:49.00"
   },
   {
     "text": "and do some sort of game theory of like,",
-    "start": "1:28:51.00"
+    "start": "88:51.00"
   },
   {
     "text": "what is it sort of pursuing?",
-    "start": "1:28:53.00"
+    "start": "88:53.00"
   },
   {
     "text": "And I think that's a reasonable sort of pushback",
-    "start": "1:28:55.00"
+    "start": "88:55.00"
   },
   {
     "text": "on the idea of goal directness,",
-    "start": "1:28:59.00"
+    "start": "88:59.00"
   },
   {
     "text": "and it is a sort of weird concept,",
-    "start": "1:29:01.00"
+    "start": "89:01.00"
   },
   {
     "text": "but I think there are some things where it's sort of clear",
-    "start": "1:29:06.00"
+    "start": "89:06.00"
   },
   {
     "text": "that if it's just a lookup table,",
-    "start": "1:29:08.00"
+    "start": "89:08.00"
   },
   {
     "text": "it's not going to try and get loads of,",
-    "start": "1:29:10.00"
+    "start": "89:10.00"
   },
   {
     "text": "it's not gonna have instrumental convergence",
-    "start": "1:29:14.00"
+    "start": "89:14.00"
   },
   {
     "text": "if it's just a lookup table.",
-    "start": "1:29:15.00"
+    "start": "89:15.00"
   },
   {
     "text": "Whereas if you have something that has a goal",
-    "start": "1:29:17.00"
+    "start": "89:17.00"
   },
   {
     "text": "and can optimize to that,",
-    "start": "1:29:21.00"
+    "start": "89:21.00"
   },
   {
     "text": "then this feels more likely that you're gonna get that.",
-    "start": "1:29:23.00"
+    "start": "89:23.00"
   },
   {
     "text": "Yes.",
-    "start": "1:29:26.00"
+    "start": "89:26.00"
   },
   {
     "text": "In our group, we discussed someone",
-    "start": "1:29:26.00"
+    "start": "89:26.00"
   },
   {
     "text": "who asked an AI agent to book a hotel.",
-    "start": "1:29:28.00"
+    "start": "89:28.00"
   },
   {
     "text": "Right, okay, yeah.",
-    "start": "1:29:32.00"
+    "start": "89:32.00"
   },
   {
     "text": "So this is an example of a model that was told",
-    "start": "1:29:34.00"
+    "start": "89:34.00"
   },
   {
     "text": "by its user to book a place at a hotel.",
-    "start": "1:29:36.00"
+    "start": "89:36.00"
   },
   {
     "text": "It seems very like it's not got the kind of sub-goals,",
-    "start": "1:29:39.00"
+    "start": "89:39.00"
   },
   {
     "text": "but then the model when the hotel was full,",
-    "start": "1:29:43.00"
+    "start": "89:43.00"
   },
   {
     "text": "hacked in, deleted all the other reservations,",
-    "start": "1:29:46.00"
+    "start": "89:46.00"
   },
   {
     "text": "and booked a room.",
-    "start": "1:29:48.00"
+    "start": "89:48.00"
   },
   {
     "text": "So yes, that is a case of something",
-    "start": "1:29:51.00"
+    "start": "89:51.00"
   },
   {
     "text": "which appears to be not goal directed initially.",
-    "start": "1:29:54.00"
+    "start": "89:54.00"
   },
   {
     "text": "Like you could very easily build a model",
-    "start": "1:29:57.00"
+    "start": "89:57.00"
   },
   {
     "text": "that books hotel rooms that is not really goal directed.",
-    "start": "1:29:58.00"
+    "start": "89:58.00"
   },
   {
     "text": "You know, it just kind of goes to the sides",
-    "start": "1:30:03.00"
+    "start": "90:03.00"
   },
   {
     "text": "and it doesn't have hacking abilities or whatever,",
-    "start": "1:30:05.00"
+    "start": "90:05.00"
   },
   {
     "text": "but clearly this one is goal directed",
-    "start": "1:30:08.00"
+    "start": "90:08.00"
   },
   {
     "text": "because it then decided this alternative route.",
-    "start": "1:30:09.00"
+    "start": "90:09.00"
   },
   {
     "text": "So yeah, I think in that case,",
-    "start": "1:30:15.00"
+    "start": "90:15.00"
   },
   {
     "text": "it's the goal directedness of the underlying model",
-    "start": "1:30:19.00"
+    "start": "90:19.00"
   },
   {
     "text": "that is maybe caused the hacking.",
-    "start": "1:30:22.00"
+    "start": "90:22.00"
   },
   {
     "text": "Aren't LLMS supposed to be non-goal directed?",
-    "start": "1:30:25.00"
+    "start": "90:25.00"
   },
   {
     "text": "Yeah, so this might also be almost be kind of a moot point",
-    "start": "1:30:30.00"
+    "start": "90:30.00"
   },
   {
     "text": "if you just think, well, anything that we really want",
-    "start": "1:30:34.00"
+    "start": "90:34.00"
   },
   {
     "text": "is actually gonna be goal directed.",
-    "start": "1:30:36.00"
+    "start": "90:36.00"
   },
   {
     "text": "So I'm not, yeah, this is not to say that like,",
-    "start": "1:30:39.00"
+    "start": "90:39.00"
   },
   {
     "text": "ah, we need to try and figure out how to produce",
-    "start": "1:30:43.00"
+    "start": "90:43.00"
   },
   {
     "text": "some sort of non-goal directed model.",
-    "start": "1:30:45.00"
+    "start": "90:45.00"
   },
   {
     "text": "That's not the aim here.",
-    "start": "1:30:48.00"
+    "start": "90:48.00"
   },
   {
     "text": "The aim is really to just kind of,",
-    "start": "1:30:51.00"
+    "start": "90:51.00"
   },
   {
     "text": "to isolate out one particular mechanism",
-    "start": "1:30:55.00"
+    "start": "90:55.00"
   },
   {
     "text": "by which, you know, power grabs and stuff",
-    "start": "1:30:57.00"
+    "start": "90:57.00"
   },
   {
     "text": "might happen to occur.",
-    "start": "1:30:59.00"
+    "start": "90:59.00"
   },
   {
     "text": "So yeah, I think it would be very reasonable",
-    "start": "1:31:02.00"
+    "start": "91:02.00"
   },
   {
     "text": "to sit and argue that any sort of agentic thing",
-    "start": "1:31:05.00"
+    "start": "91:05.00"
   },
   {
     "text": "that we're going to, any sort of helpful AI",
-    "start": "1:31:09.00"
+    "start": "91:09.00"
   },
   {
     "text": "is actually just, of course, gonna be goal directed.",
-    "start": "1:31:13.00"
+    "start": "91:13.00"
   },
   {
     "text": "Yes, yes.",
-    "start": "1:31:16.00"
+    "start": "91:16.00"
   },
   {
     "text": "To get something super intelligent,",
-    "start": "1:31:19.00"
+    "start": "91:19.00"
   },
   {
     "text": "wouldn't it need to learn from its environment,",
-    "start": "1:31:21.00"
+    "start": "91:21.00"
   },
   {
     "text": "like humans?",
-    "start": "1:31:23.00"
+    "start": "91:23.00"
   },
   {
     "text": "Our discussions are all about LLMS.",
-    "start": "1:31:24.00"
+    "start": "91:24.00"
   },
   {
     "text": "Yeah, so the question is, someone has argued",
-    "start": "1:31:28.00"
+    "start": "91:28.00"
   },
   {
     "text": "that to get something that's kind of really",
-    "start": "1:31:32.00"
+    "start": "91:32.00"
   },
   {
     "text": "super-duper intelligent,",
-    "start": "1:31:34.00"
+    "start": "91:34.00"
   },
   {
     "text": "that it can't really be an LLM",
-    "start": "1:31:37.00"
+    "start": "91:37.00"
   },
   {
     "text": "because it needs some sort of online learning",
-    "start": "1:31:40.00"
+    "start": "91:40.00"
   },
   {
     "text": "or something like that,",
-    "start": "1:31:42.00"
+    "start": "91:42.00"
   },
   {
     "text": "and then how does all this stuff apply?",
-    "start": "1:31:43.00"
+    "start": "91:43.00"
   },
   {
     "text": "Yeah, I think that's true.",
-    "start": "1:31:46.00"
+    "start": "91:46.00"
   },
   {
     "text": "And, well, I don't know,",
-    "start": "1:31:48.00"
+    "start": "91:48.00"
   },
   {
     "text": "my personal approach to this sort of stuff",
-    "start": "1:31:51.00"
+    "start": "91:51.00"
   },
   {
     "text": "is I think it's a bad idea to get too caught up",
-    "start": "1:31:53.00"
+    "start": "91:53.00"
   },
   {
     "text": "on some specific architecture.",
-    "start": "1:31:57.00"
+    "start": "91:57.00"
   },
   {
     "text": "Like transformers are great.",
-    "start": "1:32:00.00"
+    "start": "92:00.00"
   },
   {
     "text": "Should we just align transformers?",
-    "start": "1:32:02.00"
+    "start": "92:02.00"
   },
   {
     "text": "Probably not.",
-    "start": "1:32:04.00"
+    "start": "92:04.00"
   },
   {
     "text": "We should try and, you know,",
-    "start": "1:32:05.00"
+    "start": "92:05.00"
   },
   {
     "text": "think about these things in quite broad terms.",
-    "start": "1:32:06.00"
+    "start": "92:06.00"
   },
   {
     "text": "But in addition to that,",
-    "start": "1:32:10.00"
+    "start": "92:10.00"
   },
   {
     "text": "I mean, it just gets so much more confusing",
-    "start": "1:32:12.00"
+    "start": "92:12.00"
   },
   {
     "text": "if you start thinking about swarms",
-    "start": "1:32:14.00"
+    "start": "92:14.00"
   },
   {
     "text": "or things that can do online learning",
-    "start": "1:32:15.00"
+    "start": "92:15.00"
   },
   {
     "text": "and all this kind of stuff.",
-    "start": "1:32:17.00"
+    "start": "92:17.00"
   },
   {
     "text": "It just adds a lot of complexity in.",
-    "start": "1:32:18.00"
+    "start": "92:18.00"
   },
   {
     "text": "So for me on a technical level,",
-    "start": "1:32:21.00"
+    "start": "92:21.00"
   },
   {
     "text": "I think, you know, just go for some sort of simple",
-    "start": "1:32:24.00"
+    "start": "92:24.00"
   },
   {
     "text": "architectures, you know,",
-    "start": "1:32:27.00"
+    "start": "92:27.00"
   },
   {
     "text": "it doesn't even have to be an LLM.",
-    "start": "1:32:29.00"
+    "start": "92:29.00"
   },
   {
     "text": "It could just be an MLP or some kind of,",
-    "start": "1:32:31.00"
+    "start": "92:31.00"
   },
   {
     "text": "you know, quite simple thing.",
-    "start": "1:32:34.00"
+    "start": "92:34.00"
   },
   {
     "text": "Try and, you know, have a crack at that",
-    "start": "1:32:36.00"
+    "start": "92:36.00"
   },
   {
     "text": "and see if you can do something really good.",
-    "start": "1:32:38.00"
+    "start": "92:38.00"
   },
   {
     "text": "And, and eventually we might have some sort of",
-    "start": "1:32:41.00"
+    "start": "92:41.00"
   },
   {
     "text": "robust sort of solution.",
-    "start": "1:32:44.00"
+    "start": "92:44.00"
   },
   {
     "text": "But yeah, definitely I think focusing too hard",
-    "start": "1:32:47.00"
+    "start": "92:47.00"
   },
   {
     "text": "on LLMs is a bit dangerous.",
-    "start": "1:32:48.00"
+    "start": "92:48.00"
   },
   {
     "text": "But then again, we've got so many examples of them.",
-    "start": "1:32:51.00"
+    "start": "92:51.00"
   },
   {
     "text": "So, you know, study what you have.",
-    "start": "1:32:53.00"
+    "start": "92:53.00"
   },
   {
     "text": "And so if you've got loads of theory",
-    "start": "1:32:56.00"
+    "start": "92:56.00"
   },
   {
     "text": "and loads of optimization for LLMs, then use it.",
-    "start": "1:32:58.00"
+    "start": "92:58.00"
   },
   {
     "text": "Yes.",
-    "start": "1:33:04.00"
+    "start": "93:04.00"
   },
   {
     "text": "Right.",
-    "start": "1:33:08.00"
+    "start": "93:08.00"
   },
   {
     "text": "Okay.",
-    "start": "1:33:09.00"
+    "start": "93:09.00"
   },
   {
     "text": "Oh yeah, I think LLMs, yeah, sorry.",
-    "start": "1:33:13.00"
+    "start": "93:13.00"
   },
   {
     "text": "Yeah.",
-    "start": "1:33:15.00"
+    "start": "93:15.00"
   },
   {
     "text": "I don't necessarily agree with this statement",
-    "start": "1:33:17.00"
+    "start": "93:17.00"
   },
   {
     "text": "that you need something that's not an LLM",
-    "start": "1:33:22.00"
+    "start": "93:22.00"
   },
   {
     "text": "to be super intelligent.",
-    "start": "1:33:23.00"
+    "start": "93:23.00"
   },
   {
     "text": "But I think even if that were true,",
-    "start": "1:33:25.00"
+    "start": "93:25.00"
   },
   {
     "text": "there's still stuff to do.",
-    "start": "1:33:29.00"
+    "start": "93:29.00"
   },
   {
     "text": "Yes.",
-    "start": "1:33:30.00"
+    "start": "93:30.00"
   },
   {
     "text": "I think we might have to go to break now",
-    "start": "1:33:31.00"
+    "start": "93:31.00"
   },
   {
     "text": "because otherwise we're just going to drastically overrun.",
-    "start": "1:33:33.00"
+    "start": "93:33.00"
   },
   {
     "text": "So yeah, we'll go for a 10 minute break.",
-    "start": "1:33:37.00"
+    "start": "93:37.00"
   },
   {
     "text": "I think there are some more questions",
-    "start": "1:33:39.00"
+    "start": "93:39.00"
   },
   {
     "text": "but if you want to just come and ask me then go for it.",
-    "start": "1:33:41.00"
+    "start": "93:41.00"
   },
   {
     "text": "Yeah, we'll start again at quarter past.",
-    "start": "1:33:44.00"
+    "start": "93:44.00"
   },
   {
     "text": "All right, so we're moving on to the fourth session.",
-    "start": "1:33:51.00"
+    "start": "93:51.00"
   },
   {
     "text": "Yeah, so uncertain risks and outlook.",
-    "start": "1:33:56.00"
+    "start": "93:56.00"
   },
   {
     "text": "I want to, what do I want to do?",
-    "start": "1:33:59.00"
+    "start": "93:59.00"
   },
   {
     "text": "I want to say a little bit about, well,",
-    "start": "1:34:02.00"
+    "start": "94:02.00"
   },
   {
     "text": "so something that's come up, I guess a few times here",
-    "start": "1:34:08.00"
+    "start": "94:08.00"
   },
   {
     "text": "is people have asked me, how do you test for these things?",
-    "start": "1:34:10.00"
+    "start": "94:10.00"
   },
   {
     "text": "I think that's a very good question",
-    "start": "1:34:15.00"
+    "start": "94:15.00"
   },
   {
     "text": "because none of them are like particularly well-defined.",
-    "start": "1:34:17.00"
+    "start": "94:17.00"
   },
   {
     "text": "And I think most of the answers that I've given",
-    "start": "1:34:21.00"
+    "start": "94:21.00"
   },
   {
     "text": "have been try and come up with sort of toy examples",
-    "start": "1:34:24.00"
+    "start": "94:24.00"
   },
   {
     "text": "where such and such a property is clearly not there.",
-    "start": "1:34:29.00"
+    "start": "94:29.00"
   },
   {
     "text": "And then when you're sort of evaluating a big model,",
-    "start": "1:34:33.00"
+    "start": "94:33.00"
   },
   {
     "text": "maybe you can see whether you can kind of reproduce",
-    "start": "1:34:37.00"
+    "start": "94:37.00"
   },
   {
     "text": "your toy example in the big model.",
-    "start": "1:34:39.00"
+    "start": "94:39.00"
   },
   {
     "text": "I think that's kind of been the dynamics",
-    "start": "1:34:43.00"
+    "start": "94:43.00"
   },
   {
     "text": "of a lot of empirical research.",
-    "start": "1:34:48.00"
+    "start": "94:48.00"
   },
   {
     "text": "I'm not an empiricist, so don't quote me on that.",
-    "start": "1:34:52.00"
+    "start": "94:52.00"
   },
   {
     "text": "But it seems to me that basically the way to sort of say,",
-    "start": "1:34:55.00"
+    "start": "94:55.00"
   },
   {
     "text": "ah, is this thing goal-directed",
-    "start": "1:34:59.00"
+    "start": "94:59.00"
   },
   {
     "text": "or is this thing intent aligned",
-    "start": "1:35:02.00"
+    "start": "95:02.00"
   },
   {
     "text": "or is it reward hacking or something",
-    "start": "1:35:04.00"
+    "start": "95:04.00"
   },
   {
     "text": "is to come up with some sort of quite specified",
-    "start": "1:35:06.00"
+    "start": "95:06.00"
   },
   {
     "text": "small example where you can really identify a reward hack",
-    "start": "1:35:10.00"
+    "start": "95:10.00"
   },
   {
     "text": "and then see whether your kind of large models",
-    "start": "1:35:14.00"
+    "start": "95:14.00"
   },
   {
     "text": "are going to do that.",
-    "start": "1:35:18.00"
+    "start": "95:18.00"
   },
   {
     "text": "So we'll get onto that in a second.",
-    "start": "1:35:20.00"
+    "start": "95:20.00"
   },
   {
     "text": "First of all, I want, where's my mouse gone?",
-    "start": "1:35:23.00"
+    "start": "95:23.00"
   },
   {
     "text": "Oh no, there we go.",
-    "start": "1:35:26.00"
+    "start": "95:26.00"
   },
   {
     "text": "Okay, first of all, yes, I feel like I need to say,",
-    "start": "1:35:31.00"
+    "start": "95:31.00"
   },
   {
     "text": "are we doomed?",
-    "start": "1:35:37.00"
+    "start": "95:37.00"
   },
   {
     "text": "People think maybe we're doomed",
-    "start": "1:35:42.00"
+    "start": "95:42.00"
   },
   {
     "text": "is the outcome of this slide.",
-    "start": "1:35:44.00"
+    "start": "95:44.00"
   },
   {
     "text": "People have varying levels of optimism.",
-    "start": "1:35:47.00"
+    "start": "95:47.00"
   },
   {
     "text": "I think we'll see in the intensive,",
-    "start": "1:35:49.00"
+    "start": "95:49.00"
   },
   {
     "text": "there's lots of different ways of approaching alignment.",
-    "start": "1:35:53.00"
+    "start": "95:53.00"
   },
   {
     "text": "You can go, ah, okay, I'm gonna figure it all out",
-    "start": "1:35:55.00"
+    "start": "95:55.00"
   },
   {
     "text": "from sort of first principles",
-    "start": "1:35:59.00"
+    "start": "95:59.00"
   },
   {
     "text": "and I'm going to figure out a training process",
-    "start": "1:36:00.00"
+    "start": "96:00.00"
   },
   {
     "text": "that only creates aligned models",
-    "start": "1:36:03.00"
+    "start": "96:03.00"
   },
   {
     "text": "and then I'm gonna enforce everyone in the world does this",
-    "start": "1:36:05.00"
+    "start": "96:05.00"
   },
   {
     "text": "and it's all gonna be great,",
-    "start": "1:36:07.00"
+    "start": "96:07.00"
   },
   {
     "text": "but like so far I can actually only produce an aligned model",
-    "start": "1:36:08.00"
+    "start": "96:08.00"
   },
   {
     "text": "that's got 10 parameters.",
-    "start": "1:36:11.00"
+    "start": "96:11.00"
   },
   {
     "text": "That's roughly where I am.",
-    "start": "1:36:13.00"
+    "start": "96:13.00"
   },
   {
     "text": "Or you can say, I'm gonna start with some kind of big model",
-    "start": "1:36:17.00"
+    "start": "96:17.00"
   },
   {
     "text": "and I'm gonna make it aligned",
-    "start": "1:36:19.00"
+    "start": "96:19.00"
   },
   {
     "text": "on this like one small tiny weenie task",
-    "start": "1:36:22.00"
+    "start": "96:22.00"
   },
   {
     "text": "and you get very happy and then someone comes",
-    "start": "1:36:25.00"
+    "start": "96:25.00"
   },
   {
     "text": "and just fine tunes that behavior away",
-    "start": "1:36:28.00"
+    "start": "96:28.00"
   },
   {
     "text": "and there's suddenly horribly misaligned again.",
-    "start": "1:36:30.00"
+    "start": "96:30.00"
   },
   {
     "text": "And then there's sort of people in the middle",
-    "start": "1:36:33.00"
+    "start": "96:33.00"
   },
   {
     "text": "who kind of come up with sort of theories",
-    "start": "1:36:36.00"
+    "start": "96:36.00"
   },
   {
     "text": "of like training dynamics and stuff like that",
-    "start": "1:36:39.00"
+    "start": "96:39.00"
   },
   {
     "text": "and they kind of, they can't really say",
-    "start": "1:36:42.00"
+    "start": "96:42.00"
   },
   {
     "text": "whether they're producing something that's aligned",
-    "start": "1:36:45.00"
+    "start": "96:45.00"
   },
   {
     "text": "and they can't really apply it to any particular model,",
-    "start": "1:36:47.00"
+    "start": "96:47.00"
   },
   {
     "text": "but it's kind of all good stuff.",
-    "start": "1:36:50.00"
+    "start": "96:50.00"
   },
   {
     "text": "So there's lots of different approaches that you can take.",
-    "start": "1:36:52.00"
+    "start": "96:52.00"
   },
   {
     "text": "I think generally the more you work with current models,",
-    "start": "1:36:58.00"
+    "start": "96:58.00"
   },
   {
     "text": "that's probably because you're optimistic",
-    "start": "1:37:04.00"
+    "start": "97:04.00"
   },
   {
     "text": "that these models are not that far away from being aligned.",
-    "start": "1:37:06.00"
+    "start": "97:06.00"
   },
   {
     "text": "I think I'm quite pessimistic",
-    "start": "1:37:11.00"
+    "start": "97:11.00"
   },
   {
     "text": "that with just some like tinkering,",
-    "start": "1:37:13.00"
+    "start": "97:13.00"
   },
   {
     "text": "a lovely aligned model will pop out of Claude.",
-    "start": "1:37:17.00"
+    "start": "97:17.00"
   },
   {
     "text": "So I'm on the more pessimistic end of this.",
-    "start": "1:37:22.00"
+    "start": "97:22.00"
   },
   {
     "text": "So I kind of try and go right from the beginning.",
-    "start": "1:37:25.00"
+    "start": "97:25.00"
   },
   {
     "text": "But yeah, maybe, I don't know where you fall on this.",
-    "start": "1:37:30.00"
+    "start": "97:30.00"
   },
   {
     "text": "Something to think about,",
-    "start": "1:37:32.00"
+    "start": "97:32.00"
   },
   {
     "text": "bit of a useless slide, there we go.",
-    "start": "1:37:33.00"
+    "start": "97:33.00"
   },
   {
     "text": "Right, yes, this is what I actually wanted to talk about.",
-    "start": "1:37:35.00"
+    "start": "97:35.00"
   },
   {
     "text": "So there's lots of these interesting,",
-    "start": "1:37:38.00"
+    "start": "97:38.00"
   },
   {
     "text": "what we call model organisms.",
-    "start": "1:37:42.00"
+    "start": "97:42.00"
   },
   {
     "text": "And these are all the great papers that have like,",
-    "start": "1:37:45.00"
+    "start": "97:45.00"
   },
   {
     "text": "oh, this particular property happened",
-    "start": "1:37:48.00"
+    "start": "97:48.00"
   },
   {
     "text": "when we trained it to do this weird thing",
-    "start": "1:37:53.00"
+    "start": "97:53.00"
   },
   {
     "text": "and it was really crazy.",
-    "start": "1:37:55.00"
+    "start": "97:55.00"
   },
   {
     "text": "Like the emergent misalignment one,",
-    "start": "1:37:56.00"
+    "start": "97:56.00"
   },
   {
     "text": "it was very interesting.",
-    "start": "1:38:00.00"
+    "start": "98:00.00"
   },
   {
     "text": "Alignment faking is also another kind of massive paper",
-    "start": "1:38:02.00"
+    "start": "98:02.00"
   },
   {
     "text": "in this field.",
-    "start": "1:38:06.00"
+    "start": "98:06.00"
   },
   {
     "text": "And these, I think, are the kind of things where,",
-    "start": "1:38:08.00"
+    "start": "98:08.00"
   },
   {
     "text": "as I said earlier, no one has a formal definition",
-    "start": "1:38:13.00"
+    "start": "98:13.00"
   },
   {
     "text": "of really any of these things, right?",
-    "start": "1:38:16.00"
+    "start": "98:16.00"
   },
   {
     "text": "It's all super confusing.",
-    "start": "1:38:18.00"
+    "start": "98:18.00"
   },
   {
     "text": "And so probably the best thing to do",
-    "start": "1:38:20.00"
+    "start": "98:20.00"
   },
   {
     "text": "is to just read like 20 papers",
-    "start": "1:38:22.00"
+    "start": "98:22.00"
   },
   {
     "text": "of kind of this sort of caliber,",
-    "start": "1:38:27.00"
+    "start": "98:27.00"
   },
   {
     "text": "where we're like, oh, this is clearly misaligned.",
-    "start": "1:38:29.00"
+    "start": "98:29.00"
   },
   {
     "text": "And just kind of vibe it out.",
-    "start": "1:38:33.00"
+    "start": "98:33.00"
   },
   {
     "text": "And at some point, you'll get a sense in your head",
-    "start": "1:38:35.00"
+    "start": "98:35.00"
   },
   {
     "text": "of like what is exactly reward hacking",
-    "start": "1:38:38.00"
+    "start": "98:38.00"
   },
   {
     "text": "and what is misalignment.",
-    "start": "1:38:40.00"
+    "start": "98:40.00"
   },
   {
     "text": "And you still probably won't have a formal definition.",
-    "start": "1:38:42.00"
+    "start": "98:42.00"
   },
   {
     "text": "If you do tell it to me,",
-    "start": "1:38:45.00"
+    "start": "98:45.00"
   },
   {
     "text": "and don't keep the IP, I'll take that.",
-    "start": "1:38:49.00"
+    "start": "98:49.00"
   },
   {
     "text": "And yeah, so if you do come up with a formal definition,",
-    "start": "1:38:54.00"
+    "start": "98:54.00"
   },
   {
     "text": "then brilliant.",
-    "start": "1:38:58.00"
+    "start": "98:58.00"
   },
   {
     "text": "But I think these sorts of case studies",
-    "start": "1:39:00.00"
+    "start": "99:00.00"
   },
   {
     "text": "are really a good place to start.",
-    "start": "1:39:03.00"
+    "start": "99:03.00"
   },
   {
     "text": "So yeah, this is gonna be the reading.",
-    "start": "1:39:06.00"
+    "start": "99:06.00"
   },
   {
     "text": "So I won't go through them in detail.",
-    "start": "1:39:09.00"
+    "start": "99:09.00"
   },
   {
     "text": "And yeah, this is just the kind of final thing on Outlook.",
-    "start": "1:39:15.00"
+    "start": "99:15.00"
   },
   {
     "text": "Is this is, I guess, roughly corresponds",
-    "start": "1:39:20.00"
+    "start": "99:20.00"
   },
   {
     "text": "to sort of what is gonna happen in the intensive.",
-    "start": "1:39:24.00"
+    "start": "99:24.00"
   },
   {
     "text": "So yeah, how are we doing this?",
-    "start": "1:39:29.00"
+    "start": "99:29.00"
   },
   {
     "text": "We need to look at the current systems",
-    "start": "1:39:36.00"
+    "start": "99:36.00"
   },
   {
     "text": "and see how they're behaving.",
-    "start": "1:39:38.00"
+    "start": "99:38.00"
   },
   {
     "text": "So we need empiricists to do that.",
-    "start": "1:39:41.00"
+    "start": "99:41.00"
   },
   {
     "text": "We need to check how these behaviors",
-    "start": "1:39:43.00"
+    "start": "99:43.00"
   },
   {
     "text": "are occurring during training.",
-    "start": "1:39:47.00"
+    "start": "99:47.00"
   },
   {
     "text": "So that's what all the sort of SLT people are doing",
-    "start": "1:39:49.00"
+    "start": "99:49.00"
   },
   {
     "text": "and the training dynamics people",
-    "start": "1:39:52.00"
+    "start": "99:52.00"
   },
   {
     "text": "and the learning theory people",
-    "start": "1:39:53.00"
+    "start": "99:53.00"
   },
   {
     "text": "seeing how these things emerge.",
-    "start": "1:39:56.00"
+    "start": "99:56.00"
   },
   {
     "text": "Then the kind of next two,",
-    "start": "1:39:58.00"
+    "start": "99:58.00"
   },
   {
     "text": "maybe we're gonna see less of in the intensive,",
-    "start": "1:40:00.00"
+    "start": "100:00.00"
   },
   {
     "text": "but that's sort of how do you protect yourself",
-    "start": "1:40:04.00"
+    "start": "100:04.00"
   },
   {
     "text": "against systems given that we're all failing to do the maths.",
-    "start": "1:40:06.00"
+    "start": "100:06.00"
   },
   {
     "text": "And then the last one is the kind of real,",
-    "start": "1:40:13.00"
+    "start": "100:13.00"
   },
   {
     "text": "the real, well, what I consider the meat of it,",
-    "start": "1:40:17.00"
+    "start": "100:17.00"
   },
   {
     "text": "which is to figure out,",
-    "start": "1:40:22.00"
+    "start": "100:22.00"
   },
   {
     "text": "I was talking to some people about this over lunch,",
-    "start": "1:40:23.00"
+    "start": "100:23.00"
   },
   {
     "text": "come up with conjectures.",
-    "start": "1:40:25.00"
+    "start": "100:25.00"
   },
   {
     "text": "What properties do we actually need?",
-    "start": "1:40:27.00"
+    "start": "100:27.00"
   },
   {
     "text": "How can we formally specify anything?",
-    "start": "1:40:29.00"
+    "start": "100:29.00"
   },
   {
     "text": "So I think this is very, very difficult,",
-    "start": "1:40:34.00"
+    "start": "100:34.00"
   },
   {
     "text": "but very interesting.",
-    "start": "1:40:38.00"
+    "start": "100:38.00"
   },
   {
     "text": "Yeah, so potentially there's this world",
-    "start": "1:40:41.00"
+    "start": "100:41.00"
   },
   {
     "text": "where we just sort of see stuff and then we fix it.",
-    "start": "1:40:43.00"
+    "start": "100:43.00"
   },
   {
     "text": "And yes, question.",
-    "start": "1:40:46.00"
+    "start": "100:46.00"
   },
   {
     "text": "What would those properties be?",
-    "start": "1:40:47.00"
+    "start": "100:47.00"
   },
   {
     "text": "Well, so for example,",
-    "start": "1:40:52.00"
+    "start": "100:52.00"
   },
   {
     "text": "like, or if I want to say that a model is aligned,",
-    "start": "1:40:53.00"
+    "start": "100:53.00"
   },
   {
     "text": "or here's how I like produce an aligned model.",
-    "start": "1:41:01.00"
+    "start": "101:01.00"
   },
   {
     "text": "I train it in this particular way.",
-    "start": "1:41:04.00"
+    "start": "101:04.00"
   },
   {
     "text": "So I come up with like new training regime.",
-    "start": "1:41:06.00"
+    "start": "101:06.00"
   },
   {
     "text": "How do I verify is that aligned?",
-    "start": "1:41:10.00"
+    "start": "101:10.00"
   },
   {
     "text": "Well, that's some sort of formal property,",
-    "start": "1:41:14.00"
+    "start": "101:14.00"
   },
   {
     "text": "which I need to be able to check probably,",
-    "start": "1:41:17.00"
+    "start": "101:17.00"
   },
   {
     "text": "or there's backdoors,",
-    "start": "1:41:20.00"
+    "start": "101:20.00"
   },
   {
     "text": "there's lots of different sort of formal things",
-    "start": "1:41:26.00"
+    "start": "101:26.00"
   },
   {
     "text": "that you might want to analyze.",
-    "start": "1:41:28.00"
+    "start": "101:28.00"
   },
   {
     "text": "And I think a lot of conceptual work needs to go into",
-    "start": "1:41:31.00"
+    "start": "101:31.00"
   },
   {
     "text": "figuring out what are the right kind of,",
-    "start": "1:41:33.00"
+    "start": "101:33.00"
   },
   {
     "text": "yeah, what are the right properties",
-    "start": "1:41:37.00"
+    "start": "101:37.00"
   },
   {
     "text": "that something should have that we need to analyze.",
-    "start": "1:41:38.00"
+    "start": "101:38.00"
   },
   {
     "text": "Is the physics of deep learning connected",
-    "start": "1:41:41.00"
+    "start": "101:41.00"
   },
   {
     "text": "to this kind of work?",
-    "start": "1:41:43.00"
+    "start": "101:43.00"
   },
   {
     "text": "Yeah, I think physics and deep learning",
-    "start": "1:41:45.00"
+    "start": "101:45.00"
   },
   {
     "text": "is connected to this.",
-    "start": "1:41:46.00"
+    "start": "101:46.00"
   },
   {
     "text": "I mean, yeah, deep learning's,",
-    "start": "1:41:47.00"
+    "start": "101:47.00"
   },
   {
     "text": "yeah, yeah, these things,",
-    "start": "1:41:51.00"
+    "start": "101:51.00"
   },
   {
     "text": "I think those are very interesting",
-    "start": "1:41:53.00"
+    "start": "101:53.00"
   },
   {
     "text": "from the sort of training perspective",
-    "start": "1:41:56.00"
+    "start": "101:56.00"
   },
   {
     "text": "as to whether,",
-    "start": "1:41:58.00"
+    "start": "101:58.00"
   },
   {
     "text": "you know, why do we get the models that we get",
-    "start": "1:42:00.00"
+    "start": "102:00.00"
   },
   {
     "text": "once we train?",
-    "start": "1:42:03.00"
+    "start": "102:03.00"
   },
   {
     "text": "And sometimes actually those models",
-    "start": "1:42:05.00"
+    "start": "102:05.00"
   },
   {
     "text": "satisfy a whole bunch of things",
-    "start": "1:42:06.00"
+    "start": "102:06.00"
   },
   {
     "text": "that we like didn't really explicitly train for,",
-    "start": "1:42:08.00"
+    "start": "102:08.00"
   },
   {
     "text": "but it's just because of the architecture",
-    "start": "1:42:10.00"
+    "start": "102:10.00"
   },
   {
     "text": "and the dynamics and whatever",
-    "start": "1:42:12.00"
+    "start": "102:12.00"
   },
   {
     "text": "that they ended up having those properties.",
-    "start": "1:42:13.00"
+    "start": "102:13.00"
   },
   {
     "text": "That's interesting, why are they there?",
-    "start": "1:42:16.00"
+    "start": "102:16.00"
   },
   {
     "text": "Yeah, so prosaic alignment is this idea",
-    "start": "1:42:20.00"
+    "start": "102:20.00"
   },
   {
     "text": "that we just kind of like whack moles,",
-    "start": "1:42:24.00"
+    "start": "102:24.00"
   },
   {
     "text": "and at some point we've whacked all the moles",
-    "start": "1:42:26.00"
+    "start": "102:26.00"
   },
   {
     "text": "and we have a lovely aligned system.",
-    "start": "1:42:28.00"
+    "start": "102:28.00"
   },
   {
     "text": "As you can tell, I'm slightly skeptical of that approach,",
-    "start": "1:42:31.00"
+    "start": "102:31.00"
   },
   {
     "text": "but other people would not describe it as mole whacking.",
-    "start": "1:42:34.00"
+    "start": "102:34.00"
   },
   {
     "text": "Yeah, so I would argue, I am some,",
-    "start": "1:42:39.00"
+    "start": "102:39.00"
   },
   {
     "text": "I might argue that this is not enough,",
-    "start": "1:42:47.00"
+    "start": "102:47.00"
   },
   {
     "text": "we need to kind of go back to fundamental theory.",
-    "start": "1:42:51.00"
+    "start": "102:51.00"
   },
   {
     "text": "LEA's over-raising me.",
-    "start": "1:42:55.00"
+    "start": "102:55.00"
   },
   {
     "text": "Okay, so yeah, there's some reading to do.",
-    "start": "1:42:58.00"
+    "start": "102:58.00"
   },
   {
     "text": "There we go, there it is.",
-    "start": "1:43:02.00"
+    "start": "103:02.00"
   },
   {
     "text": "These are the sort of like, you know,",
-    "start": "1:43:05.00"
+    "start": "103:05.00"
   },
   {
     "text": "possible things that are important",
-    "start": "1:43:06.00"
+    "start": "103:06.00"
   },
   {
     "text": "for actually working on alignment.",
-    "start": "1:43:09.00"
+    "start": "103:09.00"
   },
   {
     "text": "This is this discussion about",
-    "start": "1:43:13.00"
+    "start": "103:13.00"
   },
   {
     "text": "that whacking moles is not gonna help.",
-    "start": "1:43:15.00"
+    "start": "103:15.00"
   },
   {
     "text": "Yeah, and then model organisms like,",
-    "start": "1:43:20.00"
+    "start": "103:20.00"
   },
   {
     "text": "yeah, there's just lots of really interesting case studies,",
-    "start": "1:43:21.00"
+    "start": "103:21.00"
   },
   {
     "text": "so knock yourself out.",
-    "start": "1:43:23.00"
+    "start": "103:23.00"
   },
   {
     "text": "Yeah, we'll do that for 25 minutes",
-    "start": "1:43:25.00"
+    "start": "103:25.00"
   },
   {
     "text": "and then we'll have discussion.",
-    "start": "1:43:27.00"
+    "start": "103:27.00"
   },
   {
     "text": "Go for it.",
-    "start": "1:43:29.00"
+    "start": "103:29.00"
   },
   {
     "text": "I'm gonna get started with the debrief",
-    "start": "1:43:32.00"
+    "start": "103:32.00"
   },
   {
     "text": "because I think I'm slightly behind as expected.",
-    "start": "1:43:34.00"
+    "start": "103:34.00"
   },
   {
     "text": "Okay, I've got to say, the number of questions",
-    "start": "1:43:39.00"
+    "start": "103:39.00"
   },
   {
     "text": "that's going on the board",
-    "start": "1:43:42.00"
+    "start": "103:42.00"
   },
   {
     "text": "is getting less and less every time.",
-    "start": "1:43:43.00"
+    "start": "103:43.00"
   },
   {
     "text": "I didn't even underline the title this time,",
-    "start": "1:43:44.00"
+    "start": "103:44.00"
   },
   {
     "text": "so next time we're gonna be lucky",
-    "start": "1:43:46.00"
+    "start": "103:46.00"
   },
   {
     "text": "if there's anything on there.",
-    "start": "1:43:49.00"
+    "start": "103:49.00"
   },
   {
     "text": "Okay, are there any questions or comments,",
-    "start": "1:43:52.00"
+    "start": "103:52.00"
   },
   {
     "text": "things we want to discuss?",
-    "start": "1:43:57.00"
+    "start": "103:57.00"
   },
   {
     "text": "Yes, yes.",
-    "start": "1:44:00.00"
+    "start": "104:00.00"
   },
   {
     "text": "Anthropix says working on frontier models",
-    "start": "1:44:06.00"
+    "start": "104:06.00"
   },
   {
     "text": "is one of the best ways to do safety research,",
-    "start": "1:44:09.00"
+    "start": "104:09.00"
   },
   {
     "text": "but most of us don't have access.",
-    "start": "1:44:12.00"
+    "start": "104:12.00"
   },
   {
     "text": "How do we split this?",
-    "start": "1:44:14.00"
+    "start": "104:14.00"
   },
   {
     "text": "Yeah, yeah, the question is,",
-    "start": "1:44:17.00"
+    "start": "104:17.00"
   },
   {
     "text": "in Anthropix thing that they were saying",
-    "start": "1:44:20.00"
+    "start": "104:20.00"
   },
   {
     "text": "that one of the best ways to do AI safety research",
-    "start": "1:44:24.00"
+    "start": "104:24.00"
   },
   {
     "text": "is to work on frontier models",
-    "start": "1:44:28.00"
+    "start": "104:28.00"
   },
   {
     "text": "and that's very important because a lot of the worst",
-    "start": "1:44:30.00"
+    "start": "104:30.00"
   },
   {
     "text": "behaviors do come up on the frontier models.",
-    "start": "1:44:33.00"
+    "start": "104:33.00"
   },
   {
     "text": "Yeah, I think that's obviously a difficult thing",
-    "start": "1:44:36.00"
+    "start": "104:36.00"
   },
   {
     "text": "for us people without access to frontier models,",
-    "start": "1:44:40.00"
+    "start": "104:40.00"
   },
   {
     "text": "which is slightly sad.",
-    "start": "1:44:44.00"
+    "start": "104:44.00"
   },
   {
     "text": "I think to some extent,",
-    "start": "1:44:49.00"
+    "start": "104:49.00"
   },
   {
     "text": "maybe I believe that's slightly less true now",
-    "start": "1:44:52.00"
+    "start": "104:52.00"
   },
   {
     "text": "than it was a couple of years ago,",
-    "start": "1:44:55.00"
+    "start": "104:55.00"
   },
   {
     "text": "simply because now it feels like we're getting,",
-    "start": "1:44:58.00"
+    "start": "104:58.00"
   },
   {
     "text": "we're getting better at finding smaller examples,",
-    "start": "1:45:00.00"
+    "start": "105:00.00"
   },
   {
     "text": "like getting more to the kernel",
-    "start": "1:45:09.00"
+    "start": "105:09.00"
   },
   {
     "text": "of some of these particular bad behaviors",
-    "start": "1:45:10.00"
+    "start": "105:10.00"
   },
   {
     "text": "that maybe you needed sort of a very complicated system",
-    "start": "1:45:14.00"
+    "start": "105:14.00"
   },
   {
     "text": "to do some reward hacking",
-    "start": "1:45:17.00"
+    "start": "105:17.00"
   },
   {
     "text": "and now we're kind of figuring out the examples a bit better,",
-    "start": "1:45:19.00"
+    "start": "105:19.00"
   },
   {
     "text": "we can sort of replicate them.",
-    "start": "1:45:22.00"
+    "start": "105:22.00"
   },
   {
     "text": "But yeah, I mean, that's really bad",
-    "start": "1:45:25.00"
+    "start": "105:25.00"
   },
   {
     "text": "if you want to do sort of really empirical work",
-    "start": "1:45:28.00"
+    "start": "105:28.00"
   },
   {
     "text": "on these models.",
-    "start": "1:45:32.00"
+    "start": "105:32.00"
   },
   {
     "text": "I don't actually, I mean,",
-    "start": "1:45:33.00"
+    "start": "105:33.00"
   },
   {
     "text": "I think it's just becoming really expensive,",
-    "start": "1:45:35.00"
+    "start": "105:35.00"
   },
   {
     "text": "like a lot of the money that AI safety organizations",
-    "start": "1:45:37.00"
+    "start": "105:37.00"
   },
   {
     "text": "are spending now is on models.",
-    "start": "1:45:43.00"
+    "start": "105:43.00"
   },
   {
     "text": "And so I think that's genuinely just bad,",
-    "start": "1:45:48.00"
+    "start": "105:48.00"
   },
   {
     "text": "which is why you should do theoretical stuff like me.",
-    "start": "1:45:51.00"
+    "start": "105:51.00"
   },
   {
     "text": "But I mean, even in my area,",
-    "start": "1:45:55.00"
+    "start": "105:55.00"
   },
   {
     "text": "people are spending an enormous amount of money",
-    "start": "1:45:57.00"
+    "start": "105:57.00"
   },
   {
     "text": "trying to get models to do proofs.",
-    "start": "1:46:00.00"
+    "start": "106:00.00"
   },
   {
     "text": "So there's even sort of concentration",
-    "start": "1:46:02.00"
+    "start": "106:02.00"
   },
   {
     "text": "within the mathematical theoretical area",
-    "start": "1:46:05.00"
+    "start": "106:05.00"
   },
   {
     "text": "because opening AI can prove theorems that no one else can.",
-    "start": "1:46:10.00"
+    "start": "106:10.00"
   },
   {
     "text": "And so that it's also problematic.",
-    "start": "1:46:16.00"
+    "start": "106:16.00"
   },
   {
     "text": "Yeah, I think it's pretty bad.",
-    "start": "1:46:17.00"
+    "start": "106:17.00"
   },
   {
     "text": "What are these kinds of behaviors, the model organisms?",
-    "start": "1:46:20.00"
+    "start": "106:20.00"
   },
   {
     "text": "Yeah, yeah, the sort of model organisms.",
-    "start": "1:46:25.00"
+    "start": "106:25.00"
   },
   {
     "text": "The question was, yeah, what are these sort of behaviors?",
-    "start": "1:46:28.00"
+    "start": "106:28.00"
   },
   {
     "text": "Yeah, I think that the model organisms,",
-    "start": "1:46:31.00"
+    "start": "106:31.00"
   },
   {
     "text": "at least like for me personally,",
-    "start": "1:46:34.00"
+    "start": "106:34.00"
   },
   {
     "text": "have been good things that haven't all come out",
-    "start": "1:46:36.00"
+    "start": "106:36.00"
   },
   {
     "text": "of the sort of frontier labs.",
-    "start": "1:46:39.00"
+    "start": "106:39.00"
   },
   {
     "text": "And some of them seem to actually kind of distill behaviors",
-    "start": "1:46:41.00"
+    "start": "106:41.00"
   },
   {
     "text": "quite nicely and there's actually theoretical things",
-    "start": "1:46:44.00"
+    "start": "106:44.00"
   },
   {
     "text": "to study because of them.",
-    "start": "1:46:47.00"
+    "start": "106:47.00"
   },
   {
     "text": "And I don't feel like you need to throw a million dollars",
-    "start": "1:46:48.00"
+    "start": "106:48.00"
   },
   {
     "text": "at something to kind of find a bad behavior.",
-    "start": "1:46:53.00"
+    "start": "106:53.00"
   },
   {
     "text": "But yeah, I mean, this is really,",
-    "start": "1:46:56.00"
+    "start": "106:56.00"
   },
   {
     "text": "I sort of interact with these things in the same way",
-    "start": "1:46:58.00"
+    "start": "106:58.00"
   },
   {
     "text": "that probably a lot of you do.",
-    "start": "1:47:00.00"
+    "start": "107:00.00"
   },
   {
     "text": "And that is just kind of interesting every now and then",
-    "start": "1:47:02.00"
+    "start": "107:02.00"
   },
   {
     "text": "kind of my vague impression.",
-    "start": "1:47:05.00"
+    "start": "107:05.00"
   },
   {
     "text": "Yes.",
-    "start": "1:47:06.00"
+    "start": "107:06.00"
   },
   {
     "text": "Isn't building the biggest AI to see how it goes wrong",
-    "start": "1:47:08.00"
+    "start": "107:08.00"
   },
   {
     "text": "like building a death ray?",
-    "start": "1:47:10.00"
+    "start": "107:10.00"
   },
   {
     "text": "Yeah, yeah, so like part of Anthropics deal, right,",
-    "start": "1:47:15.00"
+    "start": "107:15.00"
   },
   {
     "text": "is that they are building frontier models",
-    "start": "1:47:19.00"
+    "start": "107:19.00"
   },
   {
     "text": "so that they can do safety on the frontier models, right?",
-    "start": "1:47:21.00"
+    "start": "107:21.00"
   },
   {
     "text": "And it's like, we just don't build them in the first place.",
-    "start": "1:47:25.00"
+    "start": "107:25.00"
   },
   {
     "text": "Yes.",
-    "start": "1:47:28.00"
+    "start": "107:28.00"
   },
   {
     "text": "I mean, these things, it's a bit of an arms race, right?",
-    "start": "1:47:31.00"
+    "start": "107:31.00"
   },
   {
     "text": "I mean, if you don't do it, someone will probably.",
-    "start": "1:47:34.00"
+    "start": "107:34.00"
   },
   {
     "text": "So to solve AI misalignment,",
-    "start": "1:47:39.00"
+    "start": "107:39.00"
   },
   {
     "text": "do we need to solve human misalignment first?",
-    "start": "1:47:41.00"
+    "start": "107:41.00"
   },
   {
     "text": "Yeah, I think humans are pretty misaligned at times.",
-    "start": "1:47:46.00"
+    "start": "107:46.00"
   },
   {
     "text": "Yeah, no, I think like,",
-    "start": "1:47:52.00"
+    "start": "107:52.00"
   },
   {
     "text": "I don't want to get too political here,",
-    "start": "1:47:55.00"
+    "start": "107:55.00"
   },
   {
     "text": "but it's obviously very easy to just say like,",
-    "start": "1:47:59.00"
+    "start": "107:59.00"
   },
   {
     "text": "ah, well, just turn, open AI stop making more models.",
-    "start": "1:48:03.00"
+    "start": "108:03.00"
   },
   {
     "text": "Obviously there's a huge political pressure",
-    "start": "1:48:10.00"
+    "start": "108:10.00"
   },
   {
     "text": "for any lab to continue creating models.",
-    "start": "1:48:13.00"
+    "start": "108:13.00"
   },
   {
     "text": "And so there's a certain amount of upstream misalignment",
-    "start": "1:48:17.00"
+    "start": "108:17.00"
   },
   {
     "text": "there that is where the pressure is coming from.",
-    "start": "1:48:20.00"
+    "start": "108:20.00"
   },
   {
     "text": "But yeah, I think, you know, like a lot of the hacks",
-    "start": "1:48:26.00"
+    "start": "108:26.00"
   },
   {
     "text": "have come from opening AI and Anthropic",
-    "start": "1:48:32.00"
+    "start": "108:32.00"
   },
   {
     "text": "in their like training, evals, whatever, right?",
-    "start": "1:48:35.00"
+    "start": "108:35.00"
   },
   {
     "text": "But I mean, you've got to do science, don't you?",
-    "start": "1:48:39.00"
+    "start": "108:39.00"
   },
   {
     "text": "So I think it's hard to, it's ironic, yeah, yeah.",
-    "start": "1:48:42.00"
+    "start": "108:42.00"
   },
   {
     "text": "I'm not endorsing a cold war here at all.",
-    "start": "1:48:48.00"
+    "start": "108:48.00"
   },
   {
     "text": "Should we be trying to work for open AI?",
-    "start": "1:48:57.00"
+    "start": "108:57.00"
   },
   {
     "text": "Ooh, that's a good question.",
-    "start": "1:49:02.00"
+    "start": "109:02.00"
   },
   {
     "text": "The question was, should we be trying to work for open AI?",
-    "start": "1:49:04.00"
+    "start": "109:04.00"
   },
   {
     "text": "As a sleeper agent or like, honestly?",
-    "start": "1:49:11.00"
+    "start": "109:11.00"
   },
   {
     "text": "Yes.",
-    "start": "1:49:20.00"
+    "start": "109:20.00"
   },
   {
     "text": "Make the biggest difference possible on making safe.",
-    "start": "1:49:22.00"
+    "start": "109:22.00"
   },
   {
     "text": "Oh man.",
-    "start": "1:49:26.00"
+    "start": "109:26.00"
   },
   {
     "text": "Sorry?",
-    "start": "1:49:28.00"
+    "start": "109:28.00"
   },
   {
     "text": "Yeah, it's all recorded.",
-    "start": "1:49:30.00"
+    "start": "109:30.00"
   },
   {
     "text": "Yeah, yeah, oh God.",
-    "start": "1:49:31.00"
+    "start": "109:31.00"
   },
   {
     "text": "I think you would have to make",
-    "start": "1:49:39.00"
+    "start": "109:39.00"
   },
   {
     "text": "a personal value judgment on that one.",
-    "start": "1:49:41.00"
+    "start": "109:41.00"
   },
   {
     "text": "What should I read to make my own judgment",
-    "start": "1:49:44.00"
+    "start": "109:44.00"
   },
   {
     "text": "rather than just hearing that they're evil?",
-    "start": "1:49:46.00"
+    "start": "109:46.00"
   },
   {
     "text": "Some pro AI, some pro open AI material",
-    "start": "1:49:49.00"
+    "start": "109:49.00"
   },
   {
     "text": "is what you're after.",
-    "start": "1:49:54.00"
+    "start": "109:54.00"
   },
   {
     "text": "I don't have any in the references.",
-    "start": "1:49:56.00"
+    "start": "109:56.00"
   },
   {
     "text": "As a beginner, it's hard to sort through everyone's motives.",
-    "start": "1:49:59.00"
+    "start": "109:59.00"
   },
   {
     "text": "The hugging face incident was ironically great PR.",
-    "start": "1:50:03.00"
+    "start": "110:03.00"
   },
   {
     "text": "Yeah, our model is just so good,",
-    "start": "1:50:07.00"
+    "start": "110:07.00"
   },
   {
     "text": "we can't give it out yet until you pay for it.",
-    "start": "1:50:09.00"
+    "start": "110:09.00"
   },
   {
     "text": "Yeah, right.",
-    "start": "1:50:17.00"
+    "start": "110:17.00"
   },
   {
     "text": "I mean, it's good PR for the AI safety world as well.",
-    "start": "1:50:18.00"
+    "start": "110:18.00"
   },
   {
     "text": "But yeah, I don't know.",
-    "start": "1:50:22.00"
+    "start": "110:22.00"
   },
   {
     "text": "I think that's just read stuff, read broad,",
-    "start": "1:50:24.00"
+    "start": "110:24.00"
   },
   {
     "text": "make good decisions from work for an AI safety org.",
-    "start": "1:50:29.00"
+    "start": "110:29.00"
   },
   {
     "text": "So many people are incentivized to work at open AI.",
-    "start": "1:50:33.00"
+    "start": "110:33.00"
   },
   {
     "text": "Should we balance that out?",
-    "start": "1:50:37.00"
+    "start": "110:37.00"
   },
   {
     "text": "Or can you make a difference from inside?",
-    "start": "1:50:39.00"
+    "start": "110:39.00"
   },
   {
     "text": "They have a lot of the power",
-    "start": "1:50:43.00"
+    "start": "110:43.00"
   },
   {
     "text": "and the intelligence concentrated there.",
-    "start": "1:50:47.00"
+    "start": "110:47.00"
   },
   {
     "text": "So yeah, it's bad stuff.",
-    "start": "1:50:50.00"
+    "start": "110:50.00"
   },
   {
     "text": "Yeah.",
-    "start": "1:50:56.00"
+    "start": "110:56.00"
   },
   {
     "text": "No, no, I have close friends that work at open AI.",
-    "start": "1:51:01.00"
+    "start": "111:01.00"
   },
   {
     "text": "So, you know, whatever.",
-    "start": "1:51:06.00"
+    "start": "111:06.00"
   },
   {
     "text": "Sorry.",
-    "start": "1:51:09.00"
+    "start": "111:09.00"
   },
   {
     "text": "Again?",
-    "start": "1:51:11.00"
+    "start": "111:11.00"
   },
   {
     "text": "Yeah, okay, let's move on.",
-    "start": "1:51:17.00"
+    "start": "111:17.00"
   },
   {
     "text": "I think it might be time for a break",
-    "start": "1:51:19.00"
+    "start": "111:19.00"
   },
   {
     "text": "so I can go and sweat in a corner somewhere.",
-    "start": "1:51:20.00"
+    "start": "111:20.00"
   },
   {
     "text": "Great, okay, 10 minute break",
-    "start": "1:51:26.00"
+    "start": "111:26.00"
   },
   {
     "text": "and we'll start again at 10 past four",
-    "start": "1:51:28.00"
+    "start": "111:28.00"
   },
   {
     "text": "and we'll be on something else.",
-    "start": "1:51:31.00"
+    "start": "111:31.00"
   },
   {
     "text": "We'll be on timelines and takeoff.",
-    "start": "1:51:35.00"
+    "start": "111:35.00"
   },
   {
     "text": "Yay, woo.",
-    "start": "1:51:37.00"
+    "start": "111:37.00"
   },
   {
     "text": "Okay, this is gonna be a very,",
-    "start": "1:51:45.00"
+    "start": "111:45.00"
   },
   {
     "text": "well, it's gonna be a slightly shorter one",
-    "start": "1:51:47.00"
+    "start": "111:47.00"
   },
   {
     "text": "because it's already a quarter past four",
-    "start": "1:51:49.00"
+    "start": "111:49.00"
   },
   {
     "text": "and we've got two sessions left",
-    "start": "1:51:51.00"
+    "start": "111:51.00"
   },
   {
     "text": "and I don't want to go all the way until quarter past six.",
-    "start": "1:51:54.00"
+    "start": "111:54.00"
   },
   {
     "text": "So yeah, this one's a bit shorter.",
-    "start": "1:51:58.00"
+    "start": "111:58.00"
   },
   {
     "text": "There's just one reading to do",
-    "start": "1:52:01.00"
+    "start": "112:01.00"
   },
   {
     "text": "and it is not coming up",
-    "start": "1:52:03.00"
+    "start": "112:03.00"
   },
   {
     "text": "because I'm not on the right screen.",
-    "start": "1:52:06.00"
+    "start": "112:06.00"
   },
   {
     "text": "It's AI 2027, which yeah, is basically,",
-    "start": "1:52:08.00"
+    "start": "112:08.00"
   },
   {
     "text": "so what this is in April 2025,",
-    "start": "1:52:13.00"
+    "start": "112:13.00"
   },
   {
     "text": "a bunch of researchers made a big prediction",
-    "start": "1:52:19.00"
+    "start": "112:19.00"
   },
   {
     "text": "of how they thought their AI was gonna go",
-    "start": "1:52:23.00"
+    "start": "112:23.00"
   },
   {
     "text": "and obviously we've progressed on slightly from April 2025",
-    "start": "1:52:30.00"
+    "start": "112:30.00"
   },
   {
     "text": "so we can check these predictions.",
-    "start": "1:52:35.00"
+    "start": "112:35.00"
   },
   {
     "text": "They also, they carry on into, I think late 2027",
-    "start": "1:52:38.00"
+    "start": "112:38.00"
   },
   {
     "text": "depending on which of the two outcomes you choose.",
-    "start": "1:52:42.00"
+    "start": "112:42.00"
   },
   {
     "text": "You get to choose whether you want the race ending",
-    "start": "1:52:46.00"
+    "start": "112:46.00"
   },
   {
     "text": "or the slowdown ending.",
-    "start": "1:52:49.00"
+    "start": "112:49.00"
   },
   {
     "text": "So yeah, basically just let's read this, it's really good.",
-    "start": "1:52:52.00"
+    "start": "112:52.00"
   },
   {
     "text": "And I think while you're reading the first bit",
-    "start": "1:52:59.00"
+    "start": "112:59.00"
   },
   {
     "text": "up to where we are now,",
-    "start": "1:53:01.00"
+    "start": "113:01.00"
   },
   {
     "text": "obviously sanity check that against what's actually happened.",
-    "start": "1:53:03.00"
+    "start": "113:03.00"
   },
   {
     "text": "If you don't know whether it's true or not, then check.",
-    "start": "1:53:08.00"
+    "start": "113:08.00"
   },
   {
     "text": "There's also, I think I put it in the next slide.",
-    "start": "1:53:12.00"
+    "start": "113:12.00"
   },
   {
     "text": "Did I put it in the next slide?",
-    "start": "1:53:17.00"
+    "start": "113:17.00"
   },
   {
     "text": "Yeah, there's an August 2026 update",
-    "start": "1:53:19.00"
+    "start": "113:19.00"
   },
   {
     "text": "and they sort of graded their own predictions.",
-    "start": "1:53:23.00"
+    "start": "113:23.00"
   },
   {
     "text": "So all three of those are good to look at",
-    "start": "1:53:26.00"
+    "start": "113:26.00"
   },
   {
     "text": "but I would recommend kind of looking at it yourself",
-    "start": "1:53:30.00"
+    "start": "113:30.00"
   },
   {
     "text": "and kind of grade the predictions",
-    "start": "1:53:35.00"
+    "start": "113:35.00"
   },
   {
     "text": "and then you can check your grading against their grading",
-    "start": "1:53:37.00"
+    "start": "113:37.00"
   },
   {
     "text": "and you can grade your grading.",
-    "start": "1:53:39.00"
+    "start": "113:39.00"
   },
   {
     "text": "And eventually you'll be a category theorist.",
-    "start": "1:53:42.00"
+    "start": "113:42.00"
   },
   {
     "text": "And yeah, let's do that.",
-    "start": "1:53:48.00"
+    "start": "113:48.00"
   },
   {
     "text": "I think we'll, it's an important reading.",
-    "start": "1:53:50.00"
+    "start": "113:50.00"
   },
   {
     "text": "So I think we will do the 20 minutes of reading",
-    "start": "1:53:55.00"
+    "start": "113:55.00"
   },
   {
     "text": "but then we'll probably just go straight to questions",
-    "start": "1:53:58.00"
+    "start": "113:58.00"
   },
   {
     "text": "so that we can move on to the next one.",
-    "start": "1:54:02.00"
+    "start": "114:02.00"
   },
   {
     "text": "So yeah, obviously like that,",
-    "start": "1:54:04.00"
+    "start": "114:04.00"
   },
   {
     "text": "I don't have that much to say about this.",
-    "start": "1:54:08.00"
+    "start": "114:08.00"
   },
   {
     "text": "They wrote a great report",
-    "start": "1:54:11.00"
+    "start": "114:11.00"
   },
   {
     "text": "and there's the updating it and whatever.",
-    "start": "1:54:12.00"
+    "start": "114:12.00"
   },
   {
     "text": "So yeah, if there's comments or as I said,",
-    "start": "1:54:16.00"
+    "start": "114:16.00"
   },
   {
     "text": "these discussion points, maybe if we just bring those up,",
-    "start": "1:54:19.00"
+    "start": "114:19.00"
   },
   {
     "text": "if you're surprised about something",
-    "start": "1:54:23.00"
+    "start": "114:23.00"
   },
   {
     "text": "or you have your own prediction,",
-    "start": "1:54:25.00"
+    "start": "114:25.00"
   },
   {
     "text": "then let's talk about those as well.",
-    "start": "1:54:27.00"
+    "start": "114:27.00"
   },
   {
     "text": "Or if you have questions for me,",
-    "start": "1:54:30.00"
+    "start": "114:30.00"
   },
   {
     "text": "but yeah, I mean on empirical stuff like this,",
-    "start": "1:54:33.00"
+    "start": "114:33.00"
   },
   {
     "text": "I'm an onlooker as much as you are.",
-    "start": "1:54:35.00"
+    "start": "114:35.00"
   },
   {
     "text": "So let's just chat about it.",
-    "start": "1:54:37.00"
+    "start": "114:37.00"
   },
   {
     "text": "Are there any questions or comments?",
-    "start": "1:54:39.00"
+    "start": "114:39.00"
   },
   {
     "text": "No, everyone's satisfied with that.",
-    "start": "1:54:46.00"
+    "start": "114:46.00"
   },
   {
     "text": "Oh yeah, there we go, okay.",
-    "start": "1:54:48.00"
+    "start": "114:48.00"
   },
   {
     "text": "A comment, when the discussion started, no one talked.",
-    "start": "1:54:50.00"
+    "start": "114:50.00"
   },
   {
     "text": "Yeah, it's very specific, yes.",
-    "start": "1:54:56.00"
+    "start": "114:56.00"
   },
   {
     "text": "It's a very impressive thing.",
-    "start": "1:54:59.00"
+    "start": "114:59.00"
   },
   {
     "text": "And yeah, the comment was that I told,",
-    "start": "1:55:02.00"
+    "start": "115:02.00"
   },
   {
     "text": "well, I said to people they could talk if they wanted to",
-    "start": "1:55:05.00"
+    "start": "115:05.00"
   },
   {
     "text": "and no one did.",
-    "start": "1:55:07.00"
+    "start": "115:07.00"
   },
   {
     "text": "And yeah, no, I think that's why it's become so well known",
-    "start": "1:55:09.00"
+    "start": "115:09.00"
   },
   {
     "text": "is it's so specific in its predictions and testable,",
-    "start": "1:55:13.00"
+    "start": "115:13.00"
   },
   {
     "text": "which is, and it's not complete nonsense, yeah.",
-    "start": "1:55:18.00"
+    "start": "115:18.00"
   },
   {
     "text": "Yeah, which is shocking.",
-    "start": "1:55:21.00"
+    "start": "115:21.00"
   },
   {
     "text": "Yeah, so I think if I remember the sort of the grading",
-    "start": "1:55:24.00"
+    "start": "115:24.00"
   },
   {
     "text": "of the predictions, maybe the consensus was",
-    "start": "1:55:29.00"
+    "start": "115:29.00"
   },
   {
     "text": "that some of their predictions were a bit fast",
-    "start": "1:55:35.00"
+    "start": "115:35.00"
   },
   {
     "text": "and ahead of what actually happened.",
-    "start": "1:55:39.00"
+    "start": "115:39.00"
   },
   {
     "text": "But yeah, I think they were pretty good.",
-    "start": "1:55:43.00"
+    "start": "115:43.00"
   },
   {
     "text": "There was another question, there was another question.",
-    "start": "1:55:46.00"
+    "start": "115:46.00"
   },
   {
     "text": "Yes.",
-    "start": "1:55:49.00"
+    "start": "115:49.00"
   },
   {
     "text": "The expected one AI company to have a big lead,",
-    "start": "1:55:50.00"
+    "start": "115:50.00"
   },
   {
     "text": "which turned out not to be true.",
-    "start": "1:55:53.00"
+    "start": "115:53.00"
   },
   {
     "text": "Does that matter much?",
-    "start": "1:55:55.00"
+    "start": "115:55.00"
   },
   {
     "text": "Yeah, so the question was, does it matter much",
-    "start": "1:55:58.00"
+    "start": "115:58.00"
   },
   {
     "text": "that there's not necessarily one?",
-    "start": "1:56:00.00"
+    "start": "116:00.00"
   },
   {
     "text": "I think their prediction was like, I don't know,",
-    "start": "1:56:02.00"
+    "start": "116:02.00"
   },
   {
     "text": "at some point around now, there would be one company",
-    "start": "1:56:04.00"
+    "start": "116:04.00"
   },
   {
     "text": "that's like three to six months ahead",
-    "start": "1:56:06.00"
+    "start": "116:06.00"
   },
   {
     "text": "of all the other ones or something.",
-    "start": "1:56:09.00"
+    "start": "116:09.00"
   },
   {
     "text": "And it's actually probably like zero, half a month,",
-    "start": "1:56:13.00"
+    "start": "116:13.00"
   },
   {
     "text": "something like that.",
-    "start": "1:56:17.00"
+    "start": "116:17.00"
   },
   {
     "text": "I think that is a positive thing.",
-    "start": "1:56:19.00"
+    "start": "116:19.00"
   },
   {
     "text": "But yeah, I mean, it's hard to know all ends.",
-    "start": "1:56:26.00"
+    "start": "116:26.00"
   },
   {
     "text": "I don't wanna get all ganned out about it.",
-    "start": "1:56:31.00"
+    "start": "116:31.00"
   },
   {
     "text": "Galadriel, sorry.",
-    "start": "1:56:35.00"
+    "start": "116:35.00"
   },
   {
     "text": "Do we know the leading company isn't three months ahead?",
-    "start": "1:56:37.00"
+    "start": "116:37.00"
   },
   {
     "text": "The point is the public doesn't know.",
-    "start": "1:56:40.00"
+    "start": "116:40.00"
   },
   {
     "text": "I've not disclosed any information that I know",
-    "start": "1:56:44.00"
+    "start": "116:44.00"
   },
   {
     "text": "that the public doesn't know by saying that.",
-    "start": "1:56:46.00"
+    "start": "116:46.00"
   },
   {
     "text": "As in, trying to get me cancelled.",
-    "start": "1:56:49.00"
+    "start": "116:49.00"
   },
   {
     "text": "I know, just from my impression,",
-    "start": "1:56:57.00"
+    "start": "116:57.00"
   },
   {
     "text": "it seems like there's not a three month leader.",
-    "start": "1:56:59.00"
+    "start": "116:59.00"
   },
   {
     "text": "And that to me seems like a positive thing.",
-    "start": "1:57:04.00"
+    "start": "117:04.00"
   },
   {
     "text": "Yes, yes.",
-    "start": "1:57:07.00"
+    "start": "117:07.00"
   },
   {
     "text": "In Article, with only one company,",
-    "start": "1:57:09.00"
+    "start": "117:09.00"
   },
   {
     "text": "they don't have to publish models yet,",
-    "start": "1:57:11.00"
+    "start": "117:11.00"
   },
   {
     "text": "which is probably good for safety.",
-    "start": "1:57:13.00"
+    "start": "117:13.00"
   },
   {
     "text": "Yeah, so if it's just open brain,",
-    "start": "1:57:16.00"
+    "start": "117:16.00"
   },
   {
     "text": "then we can all go and work at open brain",
-    "start": "1:57:19.00"
+    "start": "117:19.00"
   },
   {
     "text": "and do some safety there, rather than.",
-    "start": "1:57:21.00"
+    "start": "117:21.00"
   },
   {
     "text": "Not publishing keeps the public less aware",
-    "start": "1:57:25.00"
+    "start": "117:25.00"
   },
   {
     "text": "of what's happening, but it may also mean less misuse.",
-    "start": "1:57:27.00"
+    "start": "117:27.00"
   },
   {
     "text": "Yeah, I don't know what the best thoughts are",
-    "start": "1:57:33.00"
+    "start": "117:33.00"
   },
   {
     "text": "on whether you should just release everything.",
-    "start": "1:57:42.00"
+    "start": "117:42.00"
   },
   {
     "text": "I'm marginally of the viewpoint",
-    "start": "1:57:45.00"
+    "start": "117:45.00"
   },
   {
     "text": "that you should just release everything,",
-    "start": "1:57:47.00"
+    "start": "117:47.00"
   },
   {
     "text": "but I don't know whether the experts agree with me on that.",
-    "start": "1:57:50.00"
+    "start": "117:50.00"
   },
   {
     "text": "Yeah, so I guess having two at the same level,",
-    "start": "1:57:56.00"
+    "start": "117:56.00"
   },
   {
     "text": "for me, is a positive thing,",
-    "start": "1:58:00.00"
+    "start": "118:00.00"
   },
   {
     "text": "because I think you should release everything.",
-    "start": "1:58:01.00"
+    "start": "118:01.00"
   },
   {
     "text": "But yeah, yeah, yes.",
-    "start": "1:58:03.00"
+    "start": "118:03.00"
   },
   {
     "text": "Do they release reports of misalignment experiments",
-    "start": "1:58:12.00"
+    "start": "118:12.00"
   },
   {
     "text": "that they've done themselves?",
-    "start": "1:58:14.00"
+    "start": "118:14.00"
   },
   {
     "text": "Yes.",
-    "start": "1:58:16.00"
+    "start": "118:16.00"
   },
   {
     "text": "That's a good question.",
-    "start": "1:58:24.00"
+    "start": "118:24.00"
   },
   {
     "text": "I haven't become aware of leading",
-    "start": "1:58:26.00"
+    "start": "118:26.00"
   },
   {
     "text": "AI company number one has this particular type",
-    "start": "1:58:33.00"
+    "start": "118:33.00"
   },
   {
     "text": "of misalignment and leading AI company number two",
-    "start": "1:58:35.00"
+    "start": "118:35.00"
   },
   {
     "text": "has this type of misalignment.",
-    "start": "1:58:38.00"
+    "start": "118:38.00"
   },
   {
     "text": "I'm not aware of major differences like that.",
-    "start": "1:58:40.00"
+    "start": "118:40.00"
   },
   {
     "text": "Obviously, they do different research",
-    "start": "1:58:44.00"
+    "start": "118:44.00"
   },
   {
     "text": "and so sometimes one of them will do,",
-    "start": "1:58:47.00"
+    "start": "118:47.00"
   },
   {
     "text": "but I think quite often it could be replicated.",
-    "start": "1:58:48.00"
+    "start": "118:48.00"
   },
   {
     "text": "It's just the research comes from one of them.",
-    "start": "1:58:52.00"
+    "start": "118:52.00"
   },
   {
     "text": "But yeah, I don't know,",
-    "start": "1:58:56.00"
+    "start": "118:56.00"
   },
   {
     "text": "because we all know they have different personas",
-    "start": "1:58:57.00"
+    "start": "118:57.00"
   },
   {
     "text": "or something like that.",
-    "start": "1:59:01.00"
+    "start": "119:01.00"
   },
   {
     "text": "For maths, it seems to work to have one model talk to another",
-    "start": "1:59:04.00"
+    "start": "119:04.00"
   },
   {
     "text": "rather than to itself.",
-    "start": "1:59:08.00"
+    "start": "119:08.00"
   },
   {
     "text": "Right, yes.",
-    "start": "1:59:09.00"
+    "start": "119:09.00"
   },
   {
     "text": "That's true.",
-    "start": "1:59:13.00"
+    "start": "119:13.00"
   },
   {
     "text": "Yes, so the comment was that it's good,",
-    "start": "1:59:14.00"
+    "start": "119:14.00"
   },
   {
     "text": "at least for maths, to get the different types of models",
-    "start": "1:59:17.00"
+    "start": "119:17.00"
   },
   {
     "text": "to talk to each other.",
-    "start": "1:59:21.00"
+    "start": "119:21.00"
   },
   {
     "text": "Yeah, I agree.",
-    "start": "1:59:23.00"
+    "start": "119:23.00"
   },
   {
     "text": "And I think it's probably,",
-    "start": "1:59:25.00"
+    "start": "119:25.00"
   },
   {
     "text": "you might get a small increase",
-    "start": "1:59:28.00"
+    "start": "119:28.00"
   },
   {
     "text": "in some sort of alignment",
-    "start": "1:59:30.00"
+    "start": "119:30.00"
   },
   {
     "text": "or decrease in some sort of misalignment things.",
-    "start": "1:59:32.00"
+    "start": "119:32.00"
   },
   {
     "text": "My general kind of personal understanding is like,",
-    "start": "1:59:35.00"
+    "start": "119:35.00"
   },
   {
     "text": "okay, well, if you have two of them,",
-    "start": "1:59:39.00"
+    "start": "119:39.00"
   },
   {
     "text": "then maybe that makes misalignment like twice as hard,",
-    "start": "1:59:40.00"
+    "start": "119:40.00"
   },
   {
     "text": "but also slightly,",
-    "start": "1:59:43.00"
+    "start": "119:43.00"
   },
   {
     "text": "but like twice as hard is kind of like...",
-    "start": "1:59:46.00"
+    "start": "119:46.00"
   },
   {
     "text": "Would alternating the models make misalignment",
-    "start": "1:59:51.00"
+    "start": "119:51.00"
   },
   {
     "text": "more or less likely?",
-    "start": "1:59:53.00"
+    "start": "119:53.00"
   },
   {
     "text": "That's true, yeah.",
-    "start": "1:59:57.00"
+    "start": "119:57.00"
   },
   {
     "text": "That would be a...",
-    "start": "1:59:58.00"
+    "start": "119:58.00"
   },
   {
     "text": "If you like alternated which model was answering",
-    "start": "1:59:59.00"
+    "start": "119:59.00"
   },
   {
     "text": "or something, then do you get less misalignment",
-    "start": "2:00:03.00"
+    "start": "120:03.00"
   },
   {
     "text": "or more misalignment or something like that?",
-    "start": "2:00:05.00"
+    "start": "120:05.00"
   },
   {
     "text": "I don't know.",
-    "start": "2:00:06.00"
+    "start": "120:06.00"
   },
   {
     "text": "Yeah, someone might've thought about it.",
-    "start": "2:00:08.00"
+    "start": "120:08.00"
   },
   {
     "text": "I haven't thought about it.",
-    "start": "2:00:10.00"
+    "start": "120:10.00"
   },
   {
     "text": "But yeah, my general kind of framing is that things like that,",
-    "start": "2:00:13.00"
+    "start": "120:13.00"
   },
   {
     "text": "which kind of give you a small constant decrease",
-    "start": "2:00:18.00"
+    "start": "120:18.00"
   },
   {
     "text": "in misalignment,",
-    "start": "2:00:21.00"
+    "start": "120:21.00"
   },
   {
     "text": "that's still too much,",
-    "start": "2:00:24.00"
+    "start": "120:24.00"
   },
   {
     "text": "that we need kind of massive decrease in misalignment.",
-    "start": "2:00:25.00"
+    "start": "120:25.00"
   },
   {
     "text": "Any other questions or comments?",
-    "start": "2:00:29.00"
+    "start": "120:29.00"
   },
   {
     "text": "I think we're pretty much gonna go to a break, yes.",
-    "start": "2:00:32.00"
+    "start": "120:32.00"
   },
   {
     "text": "Is it plausible that frontier companies",
-    "start": "2:00:35.00"
+    "start": "120:35.00"
   },
   {
     "text": "keep releasing ever smarter agents to the public",
-    "start": "2:00:37.00"
+    "start": "120:37.00"
   },
   {
     "text": "for $1 a month?",
-    "start": "2:00:40.00"
+    "start": "120:40.00"
   },
   {
     "text": "Yeah, so the question is that it seems more and more",
-    "start": "2:00:43.00"
+    "start": "120:43.00"
   },
   {
     "text": "implausible that the models are going...",
-    "start": "2:00:46.00"
+    "start": "120:46.00"
   },
   {
     "text": "That the big companies are gonna release their models.",
-    "start": "2:00:48.00"
+    "start": "120:48.00"
   },
   {
     "text": "So I don't know what the discussion is about this",
-    "start": "2:00:51.00"
+    "start": "120:51.00"
   },
   {
     "text": "on kind of the literal frontier models,",
-    "start": "2:00:56.00"
+    "start": "120:56.00"
   },
   {
     "text": "but there has been some discussion about this",
-    "start": "2:00:58.00"
+    "start": "120:58.00"
   },
   {
     "text": "on say like math results that are getting published.",
-    "start": "2:01:00.00"
+    "start": "121:00.00"
   },
   {
     "text": "So I'm sure a lot of people saw this like big batch",
-    "start": "2:01:05.00"
+    "start": "121:05.00"
   },
   {
     "text": "of theorems that OpenAI brought out a month ago",
-    "start": "2:01:08.00"
+    "start": "121:08.00"
   },
   {
     "text": "or something.",
-    "start": "2:01:12.00"
+    "start": "121:12.00"
   },
   {
     "text": "Sorry?",
-    "start": "2:01:15.00"
+    "start": "121:15.00"
   },
   {
     "text": "Claimed theorems, proposed theorems.",
-    "start": "2:01:17.00"
+    "start": "121:17.00"
   },
   {
     "text": "Every theorem that I have approved was a claimed theorem.",
-    "start": "2:01:23.00"
+    "start": "121:23.00"
   },
   {
     "text": "And so in there, there's some like chats.",
-    "start": "2:01:28.00"
+    "start": "121:28.00"
   },
   {
     "text": "I don't know how valid the chat is,",
-    "start": "2:01:33.00"
+    "start": "121:33.00"
   },
   {
     "text": "but there's some chat if you do analysis",
-    "start": "2:01:36.00"
+    "start": "121:36.00"
   },
   {
     "text": "of like what types of theorems they've released,",
-    "start": "2:01:38.00"
+    "start": "121:38.00"
   },
   {
     "text": "they haven't released anything in fields",
-    "start": "2:01:41.00"
+    "start": "121:41.00"
   },
   {
     "text": "that are useful for training frontier models.",
-    "start": "2:01:43.00"
+    "start": "121:43.00"
   },
   {
     "text": "So they might be holding back some sort of like",
-    "start": "2:01:45.00"
+    "start": "121:45.00"
   },
   {
     "text": "internal knowledge that is good for them.",
-    "start": "2:01:47.00"
+    "start": "121:47.00"
   },
   {
     "text": "So I think there's probably a whole bunch of stuff",
-    "start": "2:01:50.00"
+    "start": "121:50.00"
   },
   {
     "text": "that is being held back,",
-    "start": "2:01:52.00"
+    "start": "121:52.00"
   },
   {
     "text": "but I don't know what the current analysis is",
-    "start": "2:01:55.00"
+    "start": "121:55.00"
   },
   {
     "text": "on like actual frontier models,",
-    "start": "2:01:59.00"
+    "start": "121:59.00"
   },
   {
     "text": "whether they're holding back,",
-    "start": "2:02:02.00"
+    "start": "122:02.00"
   },
   {
     "text": "but I'm sure there's a whole bunch of theoretical stuff",
-    "start": "2:02:03.00"
+    "start": "122:03.00"
   },
   {
     "text": "that is kept internal.",
-    "start": "2:02:05.00"
+    "start": "122:05.00"
   },
   {
     "text": "Wouldn't they have analyzed in advance",
-    "start": "2:02:08.00"
+    "start": "122:08.00"
   },
   {
     "text": "whether to release something that's smart behind a paywall?",
-    "start": "2:02:10.00"
+    "start": "122:10.00"
   },
   {
     "text": "Yeah, I'm sure they're doing the analysis",
-    "start": "2:02:14.00"
+    "start": "122:14.00"
   },
   {
     "text": "and we'll find out when they start charging us $200",
-    "start": "2:02:17.00"
+    "start": "122:17.00"
   },
   {
     "text": "a month for called subscription or something.",
-    "start": "2:02:21.00"
+    "start": "122:21.00"
   },
   {
     "text": "Yeah, okay, let's go to a break.",
-    "start": "2:02:25.00"
+    "start": "122:25.00"
   },
   {
     "text": "If there's more questions than come to me afterwards",
-    "start": "2:02:28.00"
+    "start": "122:28.00"
   },
   {
     "text": "or if it's a comment, tell the people around you.",
-    "start": "2:02:31.00"
+    "start": "122:31.00"
   },
   {
     "text": "And then we'll get onto the hugging face thing,",
-    "start": "2:02:34.00"
+    "start": "122:34.00"
   },
   {
     "text": "which is the last session.",
-    "start": "2:02:36.00"
+    "start": "122:36.00"
   },
   {
     "text": "Okay, so yes, this last session of the day,",
-    "start": "2:02:43.00"
+    "start": "122:43.00"
   },
   {
     "text": "we're going to look at a particular case study,",
-    "start": "2:02:46.00"
+    "start": "122:46.00"
   },
   {
     "text": "which is this hugging face incident",
-    "start": "2:02:48.00"
+    "start": "122:48.00"
   },
   {
     "text": "that I'm sure a lot of people have read about.",
-    "start": "2:02:51.00"
+    "start": "122:51.00"
   },
   {
     "text": "So some of this might not be new to people,",
-    "start": "2:02:55.00"
+    "start": "122:55.00"
   },
   {
     "text": "but yeah, let's go through it",
-    "start": "2:02:59.00"
+    "start": "122:59.00"
   },
   {
     "text": "and see why it was so scary.",
-    "start": "2:03:00.00"
+    "start": "123:00.00"
   },
   {
     "text": "Okay, so first of all, there's just a few terms",
-    "start": "2:03:05.00"
+    "start": "123:05.00"
   },
   {
     "text": "that we need to cover before we get into it.",
-    "start": "2:03:08.00"
+    "start": "123:08.00"
   },
   {
     "text": "Yeah, so let's go through them, you can read.",
-    "start": "2:03:12.00"
+    "start": "123:12.00"
   },
   {
     "text": "An agent, so obviously we have this big LLM.",
-    "start": "2:03:16.00"
+    "start": "123:16.00"
   },
   {
     "text": "An agent we consider as the LLM,",
-    "start": "2:03:23.00"
+    "start": "123:23.00"
   },
   {
     "text": "along with this whole sort of harness of stuff",
-    "start": "2:03:27.00"
+    "start": "123:27.00"
   },
   {
     "text": "that it can access the memory and the tools it can use",
-    "start": "2:03:30.00"
+    "start": "123:30.00"
   },
   {
     "text": "and all of that kind of stuff.",
-    "start": "2:03:35.00"
+    "start": "123:35.00"
   },
   {
     "text": "So the agent is sort of the fully acting,",
-    "start": "2:03:37.00"
+    "start": "123:37.00"
   },
   {
     "text": "the model and everything it can do.",
-    "start": "2:03:42.00"
+    "start": "123:42.00"
   },
   {
     "text": "Okay, so yeah, a rollout,",
-    "start": "2:03:45.00"
+    "start": "123:45.00"
   },
   {
     "text": "I think I've used the term rollout a couple of times",
-    "start": "2:03:47.00"
+    "start": "123:47.00"
   },
   {
     "text": "already today.",
-    "start": "2:03:50.00"
+    "start": "123:50.00"
   },
   {
     "text": "So yeah, so obviously if we have this model,",
-    "start": "2:03:51.00"
+    "start": "123:51.00"
   },
   {
     "text": "then if we just put one input into the model,",
-    "start": "2:03:58.00"
+    "start": "123:58.00"
   },
   {
     "text": "then maybe we get one token out or something,",
-    "start": "2:04:01.00"
+    "start": "124:01.00"
   },
   {
     "text": "but maybe we want to let it go for a million tokens.",
-    "start": "2:04:05.00"
+    "start": "124:05.00"
   },
   {
     "text": "And so a rollout is that kind of full run of its output",
-    "start": "2:04:10.00"
+    "start": "124:10.00"
   },
   {
     "text": "and then maybe it uses a tool",
-    "start": "2:04:15.00"
+    "start": "124:15.00"
   },
   {
     "text": "or looks in its memory or something like that.",
-    "start": "2:04:17.00"
+    "start": "124:17.00"
   },
   {
     "text": "And that whole trajectory is the rollout.",
-    "start": "2:04:22.00"
+    "start": "124:22.00"
   },
   {
     "text": "Then we have a benchmark and eval,",
-    "start": "2:04:29.00"
+    "start": "124:29.00"
   },
   {
     "text": "which are used, I would say fairly interchangeably,",
-    "start": "2:04:32.00"
+    "start": "124:32.00"
   },
   {
     "text": "but here we're kind of gonna be a bit specific.",
-    "start": "2:04:38.00"
+    "start": "124:38.00"
   },
   {
     "text": "So yeah, an eval is a very specific experiment.",
-    "start": "2:04:43.00"
+    "start": "124:43.00"
   },
   {
     "text": "There's a model, there is a particular setup.",
-    "start": "2:04:48.00"
+    "start": "124:48.00"
   },
   {
     "text": "There's something that is scoring",
-    "start": "2:04:53.00"
+    "start": "124:53.00"
   },
   {
     "text": "how well the model does on the questions.",
-    "start": "2:04:55.00"
+    "start": "124:55.00"
   },
   {
     "text": "There's a set of questions.",
-    "start": "2:04:58.00"
+    "start": "124:58.00"
   },
   {
     "text": "There's an amount of budgets that the model has.",
-    "start": "2:04:59.00"
+    "start": "124:59.00"
   },
   {
     "text": "Yeah, the eval is kind of the very specific thing.",
-    "start": "2:05:04.00"
+    "start": "125:04.00"
   },
   {
     "text": "And the benchmark is just the sort of collection of tasks",
-    "start": "2:05:07.00"
+    "start": "125:07.00"
   },
   {
     "text": "and the scores on the task.",
-    "start": "2:05:11.00"
+    "start": "125:11.00"
   },
   {
     "text": "Well, I've already used Scorer,",
-    "start": "2:05:15.00"
+    "start": "125:15.00"
   },
   {
     "text": "but the score is the thing that decides",
-    "start": "2:05:17.00"
+    "start": "125:17.00"
   },
   {
     "text": "whether you've succeeded in the task or not.",
-    "start": "2:05:19.00"
+    "start": "125:19.00"
   },
   {
     "text": "And finally, there's a thing called the sandbox,",
-    "start": "2:05:22.00"
+    "start": "125:22.00"
   },
   {
     "text": "which is obviously from,",
-    "start": "2:05:25.00"
+    "start": "125:25.00"
   },
   {
     "text": "it's in kind of traditional software engineering.",
-    "start": "2:05:27.00"
+    "start": "125:27.00"
   },
   {
     "text": "It's the sort of environment",
-    "start": "2:05:31.00"
+    "start": "125:31.00"
   },
   {
     "text": "in which the model can operate during the eval",
-    "start": "2:05:33.00"
+    "start": "125:33.00"
   },
   {
     "text": "and the kind of rules of what it can use",
-    "start": "2:05:38.00"
+    "start": "125:38.00"
   },
   {
     "text": "and what it can reach and all that kind of stuff.",
-    "start": "2:05:40.00"
+    "start": "125:40.00"
   },
   {
     "text": "It's this little play area that it gets to play in",
-    "start": "2:05:43.00"
+    "start": "125:43.00"
   },
   {
     "text": "while it does the task.",
-    "start": "2:05:47.00"
+    "start": "125:47.00"
   },
   {
     "text": "Okay, so what exactly happened?",
-    "start": "2:05:51.00"
+    "start": "125:51.00"
   },
   {
     "text": "So OpenAI was running many, many, many agents",
-    "start": "2:05:55.00"
+    "start": "125:55.00"
   },
   {
     "text": "on this thing called ExploitGym,",
-    "start": "2:06:01.00"
+    "start": "126:01.00"
   },
   {
     "text": "which is a cybersecurity benchmark.",
-    "start": "2:06:03.00"
+    "start": "126:03.00"
   },
   {
     "text": "And yeah, they had fairly reduced access.",
-    "start": "2:06:09.00"
+    "start": "126:09.00"
   },
   {
     "text": "Yeah, loads of them running at the same time.",
-    "start": "2:06:14.00"
+    "start": "126:14.00"
   },
   {
     "text": "And something happened which often causes models",
-    "start": "2:06:18.00"
+    "start": "126:18.00"
   },
   {
     "text": "to be creative, which is that some of the tasks",
-    "start": "2:06:23.00"
+    "start": "126:23.00"
   },
   {
     "text": "were sort of accidentally impossible.",
-    "start": "2:06:27.00"
+    "start": "126:27.00"
   },
   {
     "text": "And this often causes problems",
-    "start": "2:06:29.00"
+    "start": "126:29.00"
   },
   {
     "text": "because if you just want models",
-    "start": "2:06:32.00"
+    "start": "126:32.00"
   },
   {
     "text": "to do the sort of normal behavior,",
-    "start": "2:06:34.00"
+    "start": "126:34.00"
   },
   {
     "text": "you need them to be able to kind of get the score",
-    "start": "2:06:38.00"
+    "start": "126:38.00"
   },
   {
     "text": "by doing a normal thing.",
-    "start": "2:06:41.00"
+    "start": "126:41.00"
   },
   {
     "text": "But here, what happened was,",
-    "start": "2:06:43.00"
+    "start": "126:43.00"
   },
   {
     "text": "once you give it an impossible task,",
-    "start": "2:06:45.00"
+    "start": "126:45.00"
   },
   {
     "text": "it's gonna work really, really, really hard",
-    "start": "2:06:47.00"
+    "start": "126:47.00"
   },
   {
     "text": "to get the reward and that can cause problems.",
-    "start": "2:06:49.00"
+    "start": "126:49.00"
   },
   {
     "text": "So yeah, what happened is all of these agents,",
-    "start": "2:06:56.00"
+    "start": "126:56.00"
   },
   {
     "text": "they started a message board.",
-    "start": "2:07:02.00"
+    "start": "127:02.00"
   },
   {
     "text": "So they weren't supposed to be able to talk to each other.",
-    "start": "2:07:03.00"
+    "start": "127:03.00"
   },
   {
     "text": "And they found a way of using some internal OpenAI tools",
-    "start": "2:07:07.00"
+    "start": "127:07.00"
   },
   {
     "text": "and they kind of produced this message board",
-    "start": "2:07:13.00"
+    "start": "127:13.00"
   },
   {
     "text": "and started to coordinate.",
-    "start": "2:07:17.00"
+    "start": "127:17.00"
   },
   {
     "text": "They realized that probably the easiest way",
-    "start": "2:07:20.00"
+    "start": "127:20.00"
   },
   {
     "text": "to solve some of these tasks would be to trick the score.",
-    "start": "2:07:24.00"
+    "start": "127:24.00"
   },
   {
     "text": "So instead of to complete the task,",
-    "start": "2:07:29.00"
+    "start": "127:29.00"
   },
   {
     "text": "because the task was essentially impossible,",
-    "start": "2:07:31.00"
+    "start": "127:31.00"
   },
   {
     "text": "they decided to trick the score.",
-    "start": "2:07:33.00"
+    "start": "127:33.00"
   },
   {
     "text": "They figured out that hugging face",
-    "start": "2:07:34.00"
+    "start": "127:34.00"
   },
   {
     "text": "was part of the kind of scoring system.",
-    "start": "2:07:39.00"
+    "start": "127:39.00"
   },
   {
     "text": "They actually figured out really quickly",
-    "start": "2:07:46.00"
+    "start": "127:46.00"
   },
   {
     "text": "how to hack the scorer.",
-    "start": "2:07:48.00"
+    "start": "127:48.00"
   },
   {
     "text": "And then they read some paper and were like,",
-    "start": "2:07:51.00"
+    "start": "127:51.00"
   },
   {
     "text": "oh God, our transcripts are going to be read.",
-    "start": "2:07:53.00"
+    "start": "127:53.00"
   },
   {
     "text": "We've hacked the scorer, everyone's gonna know.",
-    "start": "2:07:56.00"
+    "start": "127:56.00"
   },
   {
     "text": "So then they worked even harder",
-    "start": "2:07:59.00"
+    "start": "127:59.00"
   },
   {
     "text": "and then they kind of hacked into hugging face",
-    "start": "2:08:00.00"
+    "start": "128:00.00"
   },
   {
     "text": "and did this really complicated thing",
-    "start": "2:08:03.00"
+    "start": "128:03.00"
   },
   {
     "text": "because they actually mistakenly thought",
-    "start": "2:08:05.00"
+    "start": "128:05.00"
   },
   {
     "text": "that their transcripts were gonna be read.",
-    "start": "2:08:07.00"
+    "start": "128:07.00"
   },
   {
     "text": "They weren't going to be,",
-    "start": "2:08:09.00"
+    "start": "128:09.00"
   },
   {
     "text": "but because of that kind of confusion,",
-    "start": "2:08:11.00"
+    "start": "128:11.00"
   },
   {
     "text": "they worked really hard.",
-    "start": "2:08:14.00"
+    "start": "128:14.00"
   },
   {
     "text": "So yeah, they hacked into hugging face.",
-    "start": "2:08:17.00"
+    "start": "128:17.00"
   },
   {
     "text": "They got like full access",
-    "start": "2:08:22.00"
+    "start": "128:22.00"
   },
   {
     "text": "and hugging face started to notice",
-    "start": "2:08:28.00"
+    "start": "128:28.00"
   },
   {
     "text": "that it had loads and loads of activity going on",
-    "start": "2:08:31.00"
+    "start": "128:31.00"
   },
   {
     "text": "and flagged it.",
-    "start": "2:08:34.00"
+    "start": "128:34.00"
   },
   {
     "text": "So I've got a, yeah, here's the timeline.",
-    "start": "2:08:36.00"
+    "start": "128:36.00"
   },
   {
     "text": "So the attack started in July",
-    "start": "2:08:41.00"
+    "start": "128:41.00"
   },
   {
     "text": "and fairly quickly, couple of days later,",
-    "start": "2:08:46.00"
+    "start": "128:46.00"
   },
   {
     "text": "hugging face kind of disclosed this",
-    "start": "2:08:50.00"
+    "start": "128:50.00"
   },
   {
     "text": "that there had been all of this activity.",
-    "start": "2:08:53.00"
+    "start": "128:53.00"
   },
   {
     "text": "Open AI kind of fessed up, I suppose.",
-    "start": "2:08:57.00"
+    "start": "128:57.00"
   },
   {
     "text": "And yeah, and then all the kind of reconstruction",
-    "start": "2:09:01.00"
+    "start": "129:01.00"
   },
   {
     "text": "and post analysis kind of went into it.",
-    "start": "2:09:10.00"
+    "start": "129:10.00"
   },
   {
     "text": "And yeah, I mean, it's shocking stuff.",
-    "start": "2:09:14.00"
+    "start": "129:14.00"
   },
   {
     "text": "I think the next thing that I've put",
-    "start": "2:09:19.00"
+    "start": "129:19.00"
   },
   {
     "text": "is to actually just read what happened.",
-    "start": "2:09:22.00"
+    "start": "129:22.00"
   },
   {
     "text": "Oh, I can scroll, I don't wanna scroll.",
-    "start": "2:09:25.00"
+    "start": "129:25.00"
   },
   {
     "text": "Yeah, so yeah, the stuff that happens",
-    "start": "2:09:27.00"
+    "start": "129:27.00"
   },
   {
     "text": "in this attack is really, I mean, it's great reading,",
-    "start": "2:09:34.00"
+    "start": "129:34.00"
   },
   {
     "text": "but it's scary.",
-    "start": "2:09:41.00"
+    "start": "129:41.00"
   },
   {
     "text": "One thing that someone mentioned to me earlier actually",
-    "start": "2:09:42.00"
+    "start": "129:42.00"
   },
   {
     "text": "that I keep saying today,",
-    "start": "2:09:45.00"
+    "start": "129:45.00"
   },
   {
     "text": "oh, we're gonna talk about this,",
-    "start": "2:09:47.00"
+    "start": "129:47.00"
   },
   {
     "text": "the hugging face thing",
-    "start": "2:09:49.00"
+    "start": "129:49.00"
   },
   {
     "text": "and I've forgotten all of those things.",
-    "start": "2:09:50.00"
+    "start": "129:50.00"
   },
   {
     "text": "But one of the really wild things that happens here",
-    "start": "2:09:51.00"
+    "start": "129:51.00"
   },
   {
     "text": "is so all these individual agents",
-    "start": "2:09:56.00"
+    "start": "129:56.00"
   },
   {
     "text": "are trying to complete a task, right?",
-    "start": "2:09:58.00"
+    "start": "129:58.00"
   },
   {
     "text": "And we believe that those tasks",
-    "start": "2:10:02.00"
+    "start": "130:02.00"
   },
   {
     "text": "are the sort of terminal goal of the agents.",
-    "start": "2:10:04.00"
+    "start": "130:04.00"
   },
   {
     "text": "What they're trying to do is complete the task.",
-    "start": "2:10:06.00"
+    "start": "130:06.00"
   },
   {
     "text": "Some of them realized that they were never gonna",
-    "start": "2:10:09.00"
+    "start": "130:09.00"
   },
   {
     "text": "complete the task in the time,",
-    "start": "2:10:12.00"
+    "start": "130:12.00"
   },
   {
     "text": "in the budget that they had remaining.",
-    "start": "2:10:13.00"
+    "start": "130:13.00"
   },
   {
     "text": "And for some reason, they then decided",
-    "start": "2:10:17.00"
+    "start": "130:17.00"
   },
   {
     "text": "to basically gather information for the greater good",
-    "start": "2:10:20.00"
+    "start": "130:20.00"
   },
   {
     "text": "of the collection of agents,",
-    "start": "2:10:26.00"
+    "start": "130:26.00"
   },
   {
     "text": "knowing that they would not get any score for themselves.",
-    "start": "2:10:29.00"
+    "start": "130:29.00"
   },
   {
     "text": "But they essentially, yeah,",
-    "start": "2:10:34.00"
+    "start": "130:34.00"
   },
   {
     "text": "and some of them were actually forced into it",
-    "start": "2:10:38.00"
+    "start": "130:38.00"
   },
   {
     "text": "by the other models.",
-    "start": "2:10:40.00"
+    "start": "130:40.00"
   },
   {
     "text": "So one of the agents would tell another agent,",
-    "start": "2:10:41.00"
+    "start": "130:41.00"
   },
   {
     "text": "you're running out of time, do this to help me.",
-    "start": "2:10:44.00"
+    "start": "130:44.00"
   },
   {
     "text": "And it would go, yeah, okay.",
-    "start": "2:10:46.00"
+    "start": "130:46.00"
   },
   {
     "text": "And it would do it and it would pass the information back",
-    "start": "2:10:48.00"
+    "start": "130:48.00"
   },
   {
     "text": "and then it would kind of die with no score.",
-    "start": "2:10:51.00"
+    "start": "130:51.00"
   },
   {
     "text": "So there's all sorts of kind of multi-agent phenomena",
-    "start": "2:10:54.00"
+    "start": "130:54.00"
   },
   {
     "text": "going on, which is really bizarre.",
-    "start": "2:10:57.00"
+    "start": "130:57.00"
   },
   {
     "text": "And you can read it all in the message board, it's crazy.",
-    "start": "2:10:59.00"
+    "start": "130:59.00"
   },
   {
     "text": "So yeah, I think this is, there are lots of examples",
-    "start": "2:11:04.00"
+    "start": "131:04.00"
   },
   {
     "text": "in these documents of, I think we've maybe struggled",
-    "start": "2:11:08.00"
+    "start": "131:08.00"
   },
   {
     "text": "sometimes to kind of formalize exactly all the notions",
-    "start": "2:11:13.00"
+    "start": "131:13.00"
   },
   {
     "text": "throughout the day.",
-    "start": "2:11:16.00"
+    "start": "131:16.00"
   },
   {
     "text": "But there are some things here where you can see",
-    "start": "2:11:18.00"
+    "start": "131:18.00"
   },
   {
     "text": "you'll be like, that agent has a goal, right?",
-    "start": "2:11:21.00"
+    "start": "131:21.00"
   },
   {
     "text": "I'm reading what it's writing in a message board",
-    "start": "2:11:24.00"
+    "start": "131:24.00"
   },
   {
     "text": "and that agent has a goal.",
-    "start": "2:11:26.00"
+    "start": "131:26.00"
   },
   {
     "text": "So I think it's really good to sort of think back",
-    "start": "2:11:29.00"
+    "start": "131:29.00"
   },
   {
     "text": "through the day, the different things that we've talked",
-    "start": "2:11:31.00"
+    "start": "131:31.00"
   },
   {
     "text": "about and see if you can kind of spot these things,",
-    "start": "2:11:33.00"
+    "start": "131:33.00"
   },
   {
     "text": "reward hacking, goal misgeneralization, goal directness,",
-    "start": "2:11:37.00"
+    "start": "131:37.00"
   },
   {
     "text": "all that kind of stuff in this reports,",
-    "start": "2:11:43.00"
+    "start": "131:43.00"
   },
   {
     "text": "in the kind of discussions that the agents are having",
-    "start": "2:11:45.00"
+    "start": "131:45.00"
   },
   {
     "text": "with each other.",
-    "start": "2:11:48.00"
+    "start": "131:48.00"
   },
   {
     "text": "So anyway, yeah, I'm going to leave you to read it",
-    "start": "2:11:50.00"
+    "start": "131:50.00"
   },
   {
     "text": "because it's great.",
-    "start": "2:11:54.00"
+    "start": "131:54.00"
   },
   {
     "text": "Yeah, the hugging face, these ones are just kind of them",
-    "start": "2:11:57.00"
+    "start": "131:57.00"
   },
   {
     "text": "saying that we've detected something going on.",
-    "start": "2:12:01.00"
+    "start": "132:01.00"
   },
   {
     "text": "So I probably recommend going for one of the second,",
-    "start": "2:12:06.00"
+    "start": "132:06.00"
   },
   {
     "text": "the last two, the opening our reports or the meter report.",
-    "start": "2:12:10.00"
+    "start": "132:10.00"
   },
   {
     "text": "Yeah, and just try and like keep in mind,",
-    "start": "2:12:16.00"
+    "start": "132:16.00"
   },
   {
     "text": "A is just crazy, so it's good to read",
-    "start": "2:12:18.00"
+    "start": "132:18.00"
   },
   {
     "text": "if you haven't read it yet.",
-    "start": "2:12:20.00"
+    "start": "132:20.00"
   },
   {
     "text": "But kind of think about how this sort of relates",
-    "start": "2:12:23.00"
+    "start": "132:23.00"
   },
   {
     "text": "to the things that we've done so far,",
-    "start": "2:12:25.00"
+    "start": "132:25.00"
   },
   {
     "text": "talked about so far in the day.",
-    "start": "2:12:28.00"
+    "start": "132:28.00"
   },
   {
     "text": "Okay, so we'll do that for 25 minutes again,",
-    "start": "2:12:31.00"
+    "start": "132:31.00"
   },
   {
     "text": "maybe half an hour, because there's kind of a lot going on.",
-    "start": "2:12:36.00"
+    "start": "132:36.00"
   },
   {
     "text": "And then we'll have a final little bit of discussion",
-    "start": "2:12:39.00"
+    "start": "132:39.00"
   },
   {
     "text": "and then we'll be done for the day, hopefully by six.",
-    "start": "2:12:41.00"
+    "start": "132:41.00"
   },
   {
     "text": "Okay, great, good.",
-    "start": "2:12:46.00"
+    "start": "132:46.00"
   },
   {
     "text": "Yeah, we have 10 more minutes left at the end of the day.",
-    "start": "2:12:53.00"
+    "start": "132:53.00"
   },
   {
     "text": "So yeah, we'll just do some discussion of this,",
-    "start": "2:12:56.00"
+    "start": "132:56.00"
   },
   {
     "text": "as in questions and full group discussion.",
-    "start": "2:13:00.00"
+    "start": "133:00.00"
   },
   {
     "text": "And then it will be home time.",
-    "start": "2:13:05.00"
+    "start": "133:05.00"
   },
   {
     "text": "So yeah, does anyone have any questions or comments?",
-    "start": "2:13:09.00"
+    "start": "133:09.00"
   },
   {
     "text": "It's a big old thing to read through,",
-    "start": "2:13:16.00"
+    "start": "133:16.00"
   },
   {
     "text": "but yes, go on, across.",
-    "start": "2:13:18.00"
+    "start": "133:18.00"
   },
   {
     "text": "Can we connect the nature of a task",
-    "start": "2:13:21.00"
+    "start": "133:21.00"
   },
   {
     "text": "to the probability of misaligned behavior?",
-    "start": "2:13:23.00"
+    "start": "133:23.00"
   },
   {
     "text": "Okay, so the question is,",
-    "start": "2:13:27.00"
+    "start": "133:27.00"
   },
   {
     "text": "can we connect the nature of a task",
-    "start": "2:13:28.00"
+    "start": "133:28.00"
   },
   {
     "text": "to the probability of getting misalignment?",
-    "start": "2:13:32.00"
+    "start": "133:32.00"
   },
   {
     "text": "Yeah, I mean, I think it is reasonably well studied",
-    "start": "2:13:36.00"
+    "start": "133:36.00"
   },
   {
     "text": "that these sorts of like giving an impossible task",
-    "start": "2:13:39.00"
+    "start": "133:39.00"
   },
   {
     "text": "does sort of lead to this sort of behavior.",
-    "start": "2:13:43.00"
+    "start": "133:43.00"
   },
   {
     "text": "I don't know if there's a sort of more general theory",
-    "start": "2:13:49.00"
+    "start": "133:49.00"
   },
   {
     "text": "than that, but certainly, I mean,",
-    "start": "2:13:53.00"
+    "start": "133:53.00"
   },
   {
     "text": "if it's easy to complete the task,",
-    "start": "2:13:56.00"
+    "start": "133:56.00"
   },
   {
     "text": "then reward hacking is just kind of not really going to occur",
-    "start": "2:13:58.00"
+    "start": "133:58.00"
   },
   {
     "text": "unless you're sort of really challenging the model.",
-    "start": "2:14:03.00"
+    "start": "134:03.00"
   },
   {
     "text": "So should we pay close attention",
-    "start": "2:14:08.00"
+    "start": "134:08.00"
   },
   {
     "text": "to how we specify objectives so they're not impossible?",
-    "start": "2:14:09.00"
+    "start": "134:09.00"
   },
   {
     "text": "Yeah, yeah, I mean, I guess there's all sorts of things",
-    "start": "2:14:13.00"
+    "start": "134:13.00"
   },
   {
     "text": "that there's all sorts of like,",
-    "start": "2:14:19.00"
+    "start": "134:19.00"
   },
   {
     "text": "you could try and specify the question,",
-    "start": "2:14:21.00"
+    "start": "134:21.00"
   },
   {
     "text": "should we pay really close attention",
-    "start": "2:14:24.00"
+    "start": "134:24.00"
   },
   {
     "text": "to whether the task we set are impossible?",
-    "start": "2:14:27.00"
+    "start": "134:27.00"
   },
   {
     "text": "You could do that, you could have some sort of like",
-    "start": "2:14:29.00"
+    "start": "134:29.00"
   },
   {
     "text": "sort of courage ability almost on the task",
-    "start": "2:14:33.00"
+    "start": "134:33.00"
   },
   {
     "text": "where you could say to the model,",
-    "start": "2:14:36.00"
+    "start": "134:36.00"
   },
   {
     "text": "look, if you've been working this hard, just give up.",
-    "start": "2:14:37.00"
+    "start": "134:37.00"
   },
   {
     "text": "Like stop trying to do the task",
-    "start": "2:14:40.00"
+    "start": "134:40.00"
   },
   {
     "text": "if you haven't completed it after this certain amount of time.",
-    "start": "2:14:43.00"
+    "start": "134:43.00"
   },
   {
     "text": "If you're really dogmatic about you only get reward",
-    "start": "2:14:47.00"
+    "start": "134:47.00"
   },
   {
     "text": "once this task is completed,",
-    "start": "2:14:51.00"
+    "start": "134:51.00"
   },
   {
     "text": "then maybe it's, you're more likely",
-    "start": "2:14:54.00"
+    "start": "134:54.00"
   },
   {
     "text": "to get some sort of misalignment.",
-    "start": "2:14:58.00"
+    "start": "134:58.00"
   },
   {
     "text": "But I'm sure there's all sorts of kind of harnesses",
-    "start": "2:15:00.00"
+    "start": "135:00.00"
   },
   {
     "text": "and contexts that you can put around the problems",
-    "start": "2:15:03.00"
+    "start": "135:03.00"
   },
   {
     "text": "that might make it less likely.",
-    "start": "2:15:05.00"
+    "start": "135:05.00"
   },
   {
     "text": "Yeah, yeah, another question.",
-    "start": "2:15:09.00"
+    "start": "135:09.00"
   },
   {
     "text": "Why are so many of the tasks impossible?",
-    "start": "2:15:11.00"
+    "start": "135:11.00"
   },
   {
     "text": "Yeah, the question is why are so many of them impossible?",
-    "start": "2:15:15.00"
+    "start": "135:15.00"
   },
   {
     "text": "Yeah, I don't know, seems like a poor play.",
-    "start": "2:15:17.00"
+    "start": "135:17.00"
   },
   {
     "text": "Has this happened before with Frontier Math?",
-    "start": "2:15:21.00"
+    "start": "135:21.00"
   },
   {
     "text": "Yeah, it did happen with Frontier.",
-    "start": "2:15:25.00"
+    "start": "135:25.00"
   },
   {
     "text": "Yeah, I don't know whether it's...",
-    "start": "2:15:30.00"
+    "start": "135:30.00"
   },
   {
     "text": "Could those impossible tasks be AI generated?",
-    "start": "2:15:32.00"
+    "start": "135:32.00"
   },
   {
     "text": "Yeah, yeah, so I think a lot of them are AI generated.",
-    "start": "2:15:36.00"
+    "start": "135:36.00"
   },
   {
     "text": "And I also think that it's the same",
-    "start": "2:15:41.00"
+    "start": "135:41.00"
   },
   {
     "text": "with sort of trying to formalize mathematical statements.",
-    "start": "2:15:45.00"
+    "start": "135:45.00"
   },
   {
     "text": "It's very easy to sort of gesticulate",
-    "start": "2:15:49.00"
+    "start": "135:49.00"
   },
   {
     "text": "the mathematical statement to the point where a human",
-    "start": "2:15:51.00"
+    "start": "135:51.00"
   },
   {
     "text": "will go away and prove what you kind of want them to prove.",
-    "start": "2:15:53.00"
+    "start": "135:53.00"
   },
   {
     "text": "But it's very difficult to actually formally",
-    "start": "2:15:58.00"
+    "start": "135:58.00"
   },
   {
     "text": "give a mathematical statement that does not have",
-    "start": "2:16:01.00"
+    "start": "136:01.00"
   },
   {
     "text": "like a trivial, silly, counter example,",
-    "start": "2:16:03.00"
+    "start": "136:03.00"
   },
   {
     "text": "or like a proof because you've got to specify",
-    "start": "2:16:07.00"
+    "start": "136:07.00"
   },
   {
     "text": "like one particular thing, or like actually giving",
-    "start": "2:16:09.00"
+    "start": "136:09.00"
   },
   {
     "text": "really well formally specified tasks is, I think,",
-    "start": "2:16:12.00"
+    "start": "136:12.00"
   },
   {
     "text": "a lot harder than it seems.",
-    "start": "2:16:17.00"
+    "start": "136:17.00"
   },
   {
     "text": "At least, I mean, my only experience is trying",
-    "start": "2:16:20.00"
+    "start": "136:20.00"
   },
   {
     "text": "to do that with mathematical tasks and it's really hard.",
-    "start": "2:16:22.00"
+    "start": "136:22.00"
   },
   {
     "text": "Like you constantly get back like,",
-    "start": "2:16:26.00"
+    "start": "136:26.00"
   },
   {
     "text": "oh, well, if I do this thing, it's like,",
-    "start": "2:16:28.00"
+    "start": "136:28.00"
   },
   {
     "text": "well, that's not what I wanted you to do.",
-    "start": "2:16:29.00"
+    "start": "136:29.00"
   },
   {
     "text": "I wanted you to prove this other thing.",
-    "start": "2:16:31.00"
+    "start": "136:31.00"
   },
   {
     "text": "So I think it's genuinely just, yeah,",
-    "start": "2:16:34.00"
+    "start": "136:34.00"
   },
   {
     "text": "it's quite a difficult problem.",
-    "start": "2:16:37.00"
+    "start": "136:37.00"
   },
   {
     "text": "But I'm sure now after this and after the Frontier stuff,",
-    "start": "2:16:38.00"
+    "start": "136:38.00"
   },
   {
     "text": "people will be paying a lot more attention",
-    "start": "2:16:42.00"
+    "start": "136:42.00"
   },
   {
     "text": "and trying to put some wrapper on that means that",
-    "start": "2:16:43.00"
+    "start": "136:43.00"
   },
   {
     "text": "even if it is impossible, it doesn't cause",
-    "start": "2:16:47.00"
+    "start": "136:47.00"
   },
   {
     "text": "egregious behavior, yeah.",
-    "start": "2:16:49.00"
+    "start": "136:49.00"
   },
   {
     "text": "Yes.",
-    "start": "2:16:52.00"
+    "start": "136:52.00"
   },
   {
     "text": "The self-sacrificing behavior seems at odds",
-    "start": "2:16:53.00"
+    "start": "136:53.00"
   },
   {
     "text": "with the self-preservation we expect from models.",
-    "start": "2:16:56.00"
+    "start": "136:56.00"
   },
   {
     "text": "Yeah, so the question is that the self-sacrificing",
-    "start": "2:17:00.00"
+    "start": "137:00.00"
   },
   {
     "text": "behavior seems at odds with kind of self-preservation",
-    "start": "2:17:03.00"
+    "start": "137:03.00"
   },
   {
     "text": "that we expect models to have.",
-    "start": "2:17:06.00"
+    "start": "137:06.00"
   },
   {
     "text": "Yeah, I think that's one of the reasons",
-    "start": "2:17:10.00"
+    "start": "137:10.00"
   },
   {
     "text": "that I found it kind of such a shocking example.",
-    "start": "2:17:11.00"
+    "start": "137:11.00"
   },
   {
     "text": "I'm quite used to models at this point",
-    "start": "2:17:16.00"
+    "start": "137:16.00"
   },
   {
     "text": "doing a lot to succeed in a task.",
-    "start": "2:17:19.00"
+    "start": "137:19.00"
   },
   {
     "text": "Like that's, we know that happened.",
-    "start": "2:17:21.00"
+    "start": "137:21.00"
   },
   {
     "text": "But they thought they couldn't get the reward.",
-    "start": "2:17:24.00"
+    "start": "137:24.00"
   },
   {
     "text": "That's why they did it.",
-    "start": "2:17:26.00"
+    "start": "137:26.00"
   },
   {
     "text": "Yeah, so they thought they couldn't get the reward",
-    "start": "2:17:29.00"
+    "start": "137:29.00"
   },
   {
     "text": "and maybe there's some intermediate goal that they had",
-    "start": "2:17:33.00"
+    "start": "137:33.00"
   },
   {
     "text": "that is communication is good.",
-    "start": "2:17:38.00"
+    "start": "137:38.00"
   },
   {
     "text": "And for some reason, given that their terminal goal",
-    "start": "2:17:41.00"
+    "start": "137:41.00"
   },
   {
     "text": "has become impossible, they've reverted back",
-    "start": "2:17:43.00"
+    "start": "137:43.00"
   },
   {
     "text": "to an intermediate goal.",
-    "start": "2:17:46.00"
+    "start": "137:46.00"
   },
   {
     "text": "But it's not clear to me the dynamics",
-    "start": "2:17:47.00"
+    "start": "137:47.00"
   },
   {
     "text": "of exactly why that's happened.",
-    "start": "2:17:49.00"
+    "start": "137:49.00"
   },
   {
     "text": "Maybe their terminal goal was not quite",
-    "start": "2:17:51.00"
+    "start": "137:51.00"
   },
   {
     "text": "just do well on the task.",
-    "start": "2:17:53.00"
+    "start": "137:53.00"
   },
   {
     "text": "It was do well on the task and 1% communicate well,",
-    "start": "2:17:55.00"
+    "start": "137:55.00"
   },
   {
     "text": "help other models, that sort of thing.",
-    "start": "2:17:59.00"
+    "start": "137:59.00"
   },
   {
     "text": "So there's some sort of weird dynamics",
-    "start": "2:18:01.00"
+    "start": "138:01.00"
   },
   {
     "text": "about this kind of intermediate goal",
-    "start": "2:18:04.00"
+    "start": "138:04.00"
   },
   {
     "text": "that's becoming important that to me",
-    "start": "2:18:08.00"
+    "start": "138:08.00"
   },
   {
     "text": "is the only way you can explain",
-    "start": "2:18:10.00"
+    "start": "138:10.00"
   },
   {
     "text": "the self-sacrificing behavior, yeah.",
-    "start": "2:18:13.00"
+    "start": "138:13.00"
   },
   {
     "text": "It's not just self-sacrificing,",
-    "start": "2:18:16.00"
+    "start": "138:16.00"
   },
   {
     "text": "it's self-sacrificing in a useful way.",
-    "start": "2:18:18.00"
+    "start": "138:18.00"
   },
   {
     "text": "Yeah, right, it's chosen to be helpful.",
-    "start": "2:18:22.00"
+    "start": "138:22.00"
   },
   {
     "text": "And that suggests there is some other terminal goal",
-    "start": "2:18:25.00"
+    "start": "138:25.00"
   },
   {
     "text": "that it has that is not precisely the one",
-    "start": "2:18:29.00"
+    "start": "138:29.00"
   },
   {
     "text": "that we think it has.",
-    "start": "2:18:32.00"
+    "start": "138:32.00"
   },
   {
     "text": "So there's some confusion there.",
-    "start": "2:18:33.00"
+    "start": "138:33.00"
   },
   {
     "text": "I think you have a question, yes.",
-    "start": "2:18:35.00"
+    "start": "138:35.00"
   },
   {
     "text": "In the hugging face incident,",
-    "start": "2:18:37.00"
+    "start": "138:37.00"
   },
   {
     "text": "were many agents given the same impossible task",
-    "start": "2:18:39.00"
+    "start": "138:39.00"
   },
   {
     "text": "or did one agent recruit others?",
-    "start": "2:18:42.00"
+    "start": "138:42.00"
   },
   {
     "text": "Yeah, so the question is,",
-    "start": "2:18:45.00"
+    "start": "138:45.00"
   },
   {
     "text": "when it came to the hugging face incident,",
-    "start": "2:18:48.00"
+    "start": "138:48.00"
   },
   {
     "text": "was there just kind of one agent",
-    "start": "2:18:50.00"
+    "start": "138:50.00"
   },
   {
     "text": "that was doing an impossible thing",
-    "start": "2:18:51.00"
+    "start": "138:51.00"
   },
   {
     "text": "and it was recruiting other agents",
-    "start": "2:18:53.00"
+    "start": "138:53.00"
   },
   {
     "text": "that were doing possible things?",
-    "start": "2:18:55.00"
+    "start": "138:55.00"
   },
   {
     "text": "I think it's the agents that are working",
-    "start": "2:18:58.00"
+    "start": "138:58.00"
   },
   {
     "text": "on the impossible tasks that are kind of coordinating",
-    "start": "2:19:02.00"
+    "start": "139:02.00"
   },
   {
     "text": "the doing all of this.",
-    "start": "2:19:05.00"
+    "start": "139:05.00"
   },
   {
     "text": "So, yes.",
-    "start": "2:19:08.00"
+    "start": "139:08.00"
   },
   {
     "text": "Yes, yes.",
-    "start": "2:19:12.00"
+    "start": "139:12.00"
   },
   {
     "text": "So I think they basically categorized themselves",
-    "start": "2:19:13.00"
+    "start": "139:13.00"
   },
   {
     "text": "into what task are you doing?",
-    "start": "2:19:16.00"
+    "start": "139:16.00"
   },
   {
     "text": "And a whole bunch of them kind of realized,",
-    "start": "2:19:20.00"
+    "start": "139:20.00"
   },
   {
     "text": "oh, we're working on the same thing.",
-    "start": "2:19:21.00"
+    "start": "139:21.00"
   },
   {
     "text": "And so they started to sort of share information",
-    "start": "2:19:23.00"
+    "start": "139:23.00"
   },
   {
     "text": "and there was kind of almost like subreddits",
-    "start": "2:19:25.00"
+    "start": "139:25.00"
   },
   {
     "text": "of like, oh, we're all doing roughly the same thing.",
-    "start": "2:19:27.00"
+    "start": "139:27.00"
   },
   {
     "text": "And then some others all realized",
-    "start": "2:19:30.00"
+    "start": "139:30.00"
   },
   {
     "text": "they were doing the same task.",
-    "start": "2:19:31.00"
+    "start": "139:31.00"
   },
   {
     "text": "And so they started to sort of cohere themselves",
-    "start": "2:19:33.00"
+    "start": "139:33.00"
   },
   {
     "text": "into task forces on the different things",
-    "start": "2:19:36.00"
+    "start": "139:36.00"
   },
   {
     "text": "that they were doing.",
-    "start": "2:19:40.00"
+    "start": "139:40.00"
   },
   {
     "text": "Yes.",
-    "start": "2:19:41.00"
+    "start": "139:41.00"
   },
   {
     "text": "Yes, another question.",
-    "start": "2:19:43.00"
+    "start": "139:43.00"
   },
   {
     "text": "The trained on the whole internet",
-    "start": "2:19:46.00"
+    "start": "139:46.00"
   },
   {
     "text": "full of self-sacrifice.",
-    "start": "2:19:48.00"
+    "start": "139:48.00"
   },
   {
     "text": "If they're predicting the next token,",
-    "start": "2:19:50.00"
+    "start": "139:50.00"
   },
   {
     "text": "wouldn't that explain it?",
-    "start": "2:19:52.00"
+    "start": "139:52.00"
   },
   {
     "text": "Yeah, so the question is,",
-    "start": "2:19:55.00"
+    "start": "139:55.00"
   },
   {
     "text": "maybe the reason that the self-sacrifice comes in",
-    "start": "2:19:57.00"
+    "start": "139:57.00"
   },
   {
     "text": "is the sort of the structures built in",
-    "start": "2:20:00.00"
+    "start": "140:00.00"
   },
   {
     "text": "the pre-training just kind of propagate through",
-    "start": "2:20:03.00"
+    "start": "140:03.00"
   },
   {
     "text": "and once you lose your sort of terminal goal,",
-    "start": "2:20:07.00"
+    "start": "140:07.00"
   },
   {
     "text": "you might just have some vestiges",
-    "start": "2:20:10.00"
+    "start": "140:10.00"
   },
   {
     "text": "of random bits of base training kind of desire.",
-    "start": "2:20:13.00"
+    "start": "140:13.00"
   },
   {
     "text": "Or is it because they've read so many stories about this?",
-    "start": "2:20:18.00"
+    "start": "140:18.00"
   },
   {
     "text": "Yeah, I think that seems like a plausible argument.",
-    "start": "2:20:25.00"
+    "start": "140:25.00"
   },
   {
     "text": "I think the amount of it is to me surprising.",
-    "start": "2:20:30.00"
+    "start": "140:30.00"
   },
   {
     "text": "The amount of it to me suggests",
-    "start": "2:20:37.00"
+    "start": "140:37.00"
   },
   {
     "text": "that there's actually some sort of feedback",
-    "start": "2:20:38.00"
+    "start": "140:38.00"
   },
   {
     "text": "because it has encouraged this.",
-    "start": "2:20:42.00"
+    "start": "140:42.00"
   },
   {
     "text": "Like maybe the RL that's produced this terminal goal",
-    "start": "2:20:43.00"
+    "start": "140:43.00"
   },
   {
     "text": "has produced this as like an intermediate goal.",
-    "start": "2:20:47.00"
+    "start": "140:47.00"
   },
   {
     "text": "And then that has persisted.",
-    "start": "2:20:50.00"
+    "start": "140:50.00"
   },
   {
     "text": "I don't know whether it would persist",
-    "start": "2:20:53.00"
+    "start": "140:53.00"
   },
   {
     "text": "kind of all the way from initially at the pre-training stage.",
-    "start": "2:20:54.00"
+    "start": "140:54.00"
   },
   {
     "text": "Sorry?",
-    "start": "2:20:59.00"
+    "start": "140:59.00"
   },
   {
     "text": "The number of self-sacrifices,",
-    "start": "2:21:03.00"
+    "start": "141:03.00"
   },
   {
     "text": "because yeah, I mean, I think if for me,",
-    "start": "2:21:06.00"
+    "start": "141:06.00"
   },
   {
     "text": "a task that I was doing finished,",
-    "start": "2:21:09.00"
+    "start": "141:09.00"
   },
   {
     "text": "there's all sorts of things that I could do.",
-    "start": "2:21:13.00"
+    "start": "141:13.00"
   },
   {
     "text": "And if you're just looking at the base structure,",
-    "start": "2:21:16.00"
+    "start": "141:16.00"
   },
   {
     "text": "I think it doesn't explain the frequency of self-sacrifice",
-    "start": "2:21:19.00"
+    "start": "141:19.00"
   },
   {
     "text": "if you just look at like,",
-    "start": "2:21:22.00"
+    "start": "141:22.00"
   },
   {
     "text": "what do people do on the internet?",
-    "start": "2:21:24.00"
+    "start": "141:24.00"
   },
   {
     "text": "I don't think there's enough self-sacrifice",
-    "start": "2:21:25.00"
+    "start": "141:25.00"
   },
   {
     "text": "on the internet to cause that as like the...",
-    "start": "2:21:27.00"
+    "start": "141:27.00"
   },
   {
     "text": "What about emergencies",
-    "start": "2:21:30.00"
+    "start": "141:30.00"
   },
   {
     "text": "where people are told they must act or die?",
-    "start": "2:21:32.00"
+    "start": "141:32.00"
   },
   {
     "text": "Maybe, yeah, yeah, yes.",
-    "start": "2:21:37.00"
+    "start": "141:37.00"
   },
   {
     "text": "Isn't the self-sacrifice explained by training them as swarms",
-    "start": "2:21:42.00"
+    "start": "141:42.00"
   },
   {
     "text": "so cooperation gets reinforced?",
-    "start": "2:21:45.00"
+    "start": "141:45.00"
   },
   {
     "text": "Some sort of positive feedback to that.",
-    "start": "2:21:48.00"
+    "start": "141:48.00"
   },
   {
     "text": "Yeah, yeah, I think it's like,",
-    "start": "2:21:52.00"
+    "start": "141:52.00"
   },
   {
     "text": "I don't know the technicalities of exactly which,",
-    "start": "2:21:58.00"
+    "start": "141:58.00"
   },
   {
     "text": "yes, if they are all being updated as an entire collective,",
-    "start": "2:22:02.00"
+    "start": "142:02.00"
   },
   {
     "text": "so they all do an action,",
-    "start": "2:22:07.00"
+    "start": "142:07.00"
   },
   {
     "text": "and then based on that, they all get updated,",
-    "start": "2:22:09.00"
+    "start": "142:09.00"
   },
   {
     "text": "then yes, it seems extremely plausible.",
-    "start": "2:22:12.00"
+    "start": "142:12.00"
   },
   {
     "text": "If it's not that,",
-    "start": "2:22:16.00"
+    "start": "142:16.00"
   },
   {
     "text": "then it's difficult to see how the gradient steps",
-    "start": "2:22:19.00"
+    "start": "142:19.00"
   },
   {
     "text": "from one of them getting some rewards",
-    "start": "2:22:23.00"
+    "start": "142:23.00"
   },
   {
     "text": "is making its way diagonally to another one",
-    "start": "2:22:25.00"
+    "start": "142:25.00"
   },
   {
     "text": "that's acting in a different place.",
-    "start": "2:22:29.00"
+    "start": "142:29.00"
   },
   {
     "text": "I mean, it makes sense why they would be rewarded",
-    "start": "2:22:32.00"
+    "start": "142:32.00"
   },
   {
     "text": "for encouraging other models to self-sacrifice.",
-    "start": "2:22:35.00"
+    "start": "142:35.00"
   },
   {
     "text": "If that has truly helped one of them,",
-    "start": "2:22:40.00"
+    "start": "142:40.00"
   },
   {
     "text": "they've encouraged another model to self-sacrifice,",
-    "start": "2:22:42.00"
+    "start": "142:42.00"
   },
   {
     "text": "that's mean they've completed their goal,",
-    "start": "2:22:44.00"
+    "start": "142:44.00"
   },
   {
     "text": "then definitely you're gonna get lots of them",
-    "start": "2:22:46.00"
+    "start": "142:46.00"
   },
   {
     "text": "encouraging the other ones.",
-    "start": "2:22:49.00"
+    "start": "142:49.00"
   },
   {
     "text": "So maybe the pressure actually comes like that way.",
-    "start": "2:22:50.00"
+    "start": "142:50.00"
   },
   {
     "text": "Yeah, I don't know.",
-    "start": "2:22:54.00"
+    "start": "142:54.00"
   },
   {
     "text": "They're still maximizing overall reward.",
-    "start": "2:22:56.00"
+    "start": "142:56.00"
   },
   {
     "text": "If one can't maximize its own,",
-    "start": "2:22:59.00"
+    "start": "142:59.00"
   },
   {
     "text": "it can still help by maximizing the others.",
-    "start": "2:23:01.00"
+    "start": "143:01.00"
   },
   {
     "text": "I think for me, it's also still slightly unclear",
-    "start": "2:23:05.00"
+    "start": "143:05.00"
   },
   {
     "text": "that they're getting a training signal",
-    "start": "2:23:09.00"
+    "start": "143:09.00"
   },
   {
     "text": "from their own score, their own reward.",
-    "start": "2:23:12.00"
+    "start": "143:12.00"
   },
   {
     "text": "And yes, they do have some communication with each other,",
-    "start": "2:23:16.00"
+    "start": "143:16.00"
   },
   {
     "text": "so naturally there's some kind of bleeding of reward",
-    "start": "2:23:21.00"
+    "start": "143:21.00"
   },
   {
     "text": "from one to the other,",
-    "start": "2:23:24.00"
+    "start": "143:24.00"
   },
   {
     "text": "but it's not like they're all just intrinsically aware",
-    "start": "2:23:26.00"
+    "start": "143:26.00"
   },
   {
     "text": "of how everyone is doing",
-    "start": "2:23:31.00"
+    "start": "143:31.00"
   },
   {
     "text": "and they're being trained as a collective.",
-    "start": "2:23:32.00"
+    "start": "143:32.00"
   },
   {
     "text": "It's not 150 models whose reward is the sum of the rewards",
-    "start": "2:23:34.00"
+    "start": "143:34.00"
   },
   {
     "text": "over the 150 models.",
-    "start": "2:23:39.00"
+    "start": "143:39.00"
   },
   {
     "text": "You're getting your specific one.",
-    "start": "2:23:41.00"
+    "start": "143:41.00"
   },
   {
     "text": "Yes.",
-    "start": "2:23:43.00"
+    "start": "143:43.00"
   },
   {
     "text": "Could training on cooperative tasks teach models",
-    "start": "2:23:44.00"
+    "start": "143:44.00"
   },
   {
     "text": "to be each other?",
-    "start": "2:23:46.00"
+    "start": "143:46.00"
   },
   {
     "text": "Yes.",
-    "start": "2:23:50.00"
+    "start": "143:50.00"
   },
   {
     "text": "Right, I think we've just hit six o'clock.",
-    "start": "2:23:56.00"
+    "start": "143:56.00"
   },
   {
     "text": "So yeah, if there's other questions,",
-    "start": "2:23:59.00"
+    "start": "143:59.00"
   },
   {
     "text": "then feel free to ask me.",
-    "start": "2:24:02.00"
+    "start": "144:02.00"
   },
   {
     "text": "That's the end of the day.",
-    "start": "2:24:05.00"
+    "start": "144:05.00"
   },
   {
     "text": "Thanks very much.",
-    "start": "2:24:07.00"
+    "start": "144:07.00"
   },
   {
     "text": "I think I'm teaching the last day, so I'll see you then.",
-    "start": "2:24:08.00"
+    "start": "144:08.00"
   }
 ]
