@@ -263,13 +263,15 @@ From [*Singular Learning Theory*](https://iliad-intensive.org/learning/singular-
 
 #### Text
 content::
-\## Lecture recording: Singular Learning Theory
+\## Lecture: Singular Learning Theory
 
-The recording of *Singular Learning Theory*, by Kai Ogden (November), will be here before the session starts.
+*By Kai Ogden.* The player plays the sections that fit this slot (54:34 in total) and skips the rest.
 
-Section to watch in this slot: 0:00:27–0:01:54 (why SLT) and 0:02:35–0:55:42 (set-up, degeneracy, learning coefficient). The full lecture is longer than the slot and optional.
-
-%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+#### Video
+source:: [[../../../video_transcripts/iliad-online-singular-learning-theory-kai-ogden]]
+from:: 0:27
+to:: 55:42
+skip:: 1:54-2:35
 
 #### Text
 content::
