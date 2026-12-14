@@ -13,7 +13,7 @@ synced_from:
 content::
 *With your group, 45 minutes.*
 
-Post your questions about **Solomonoff induction and AIXI** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Solomonoff induction and AIXI** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119948942189016) on Iliad's Discord.
 
 #### Text
 content::

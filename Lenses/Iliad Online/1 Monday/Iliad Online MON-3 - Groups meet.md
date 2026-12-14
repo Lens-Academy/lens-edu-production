@@ -18,7 +18,7 @@ content::
 
 Meet your group in your breakout room on the Zoom call. Start with a round of introductions, then take the question.
 
-Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Alignment** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1581955162455417007) on Iliad's Discord.
 
 #### Text
 content::

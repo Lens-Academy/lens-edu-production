@@ -20,7 +20,7 @@ content::
 
 Read the four sections below on your own. They skip the Stego Game, which needs a group in one room.
 
-Post your questions about **Steganography** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Steganography** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119977949995223) on Iliad's Discord.
 
 #### Text
 content::
@@ -79,4 +79,4 @@ Julian Schulz's lecture deck (Slides row, "Steganography") covers the theory, LL
 
 #### Text
 content::
-**Discuss:** Post questions in the topic's thread in **#online-intensive**.
+**Discuss:** Post questions in [the Steganography thread](https://discord.com/channels/1376305163777605774/1582119977949995223).

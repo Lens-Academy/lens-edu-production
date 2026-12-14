@@ -20,7 +20,7 @@ content::
 
 The text below and the recording cover the same ground: read it or watch it, your choice.
 
-Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Alignment** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1581955162455417007) on Iliad's Discord.
 
 #### Text
 content::
@@ -111,4 +111,4 @@ skip:: 13:34-16:46, 17:22-26:15, 40:03-46:43
 
 #### Text
 content::
-**Discuss:** Post questions in the topic's thread in **#online-intensive** while you read or watch.
+**Discuss:** Post questions in [the Alignment thread](https://discord.com/channels/1376305163777605774/1581955162455417007) while you read or watch.

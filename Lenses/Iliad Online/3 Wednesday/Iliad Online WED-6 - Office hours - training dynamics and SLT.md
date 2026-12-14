@@ -18,7 +18,7 @@ content::
 
 Work with your group in your breakout room on the Zoom call. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.
 
-Post your questions about **Training dynamics** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Training dynamics** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119965816000626) on Iliad's Discord.
 
 #### Text
 content::

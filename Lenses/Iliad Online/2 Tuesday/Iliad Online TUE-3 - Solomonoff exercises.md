@@ -19,7 +19,7 @@ content::
 
 Work with your group in your breakout room on the Zoom call. Exercise 4.1 is the main result. It uses the three exercises before it. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.
 
-Post your questions about **Solomonoff induction and AIXI** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Solomonoff induction and AIXI** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119948942189016) on Iliad's Discord.
 
 #### Text
 content::

@@ -20,7 +20,7 @@ content::
 
 The text below and the recording cover the same ground: read it or watch it, your choice.
 
-Post your questions about **Singular learning theory** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Singular learning theory** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119959830597677) on Iliad's Discord.
 
 #### Text
 content::

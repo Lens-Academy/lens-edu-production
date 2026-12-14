@@ -20,7 +20,7 @@ content::
 
 Work with your group in your breakout room on the Zoom call. Do the exercises in order: 3.1 and 3.2 on predicting the future, then 4.1 and 4.2 on representing the past. These exercises are long: read each one fully before you start, and use the solution to check each part before moving on. Office hours are open.
 
-Post your questions about **Computational mechanics** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Computational mechanics** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119973847965798) on Iliad's Discord.
 
 #### Text
 content::
