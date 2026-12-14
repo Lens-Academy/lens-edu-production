@@ -1,0 +1,3290 @@
+[
+  {
+    "text": "Hi, everyone. Welcome to SLT.",
+    "start": "0:18.00"
+  },
+  {
+    "text": "Is this working?",
+    "start": "0:21.00"
+  },
+  {
+    "text": "Up button. Does it work now?",
+    "start": "0:23.00"
+  },
+  {
+    "text": "Oh, OK. Welcome to SLT.",
+    "start": "0:27.00"
+  },
+  {
+    "text": "We've got one day and a lot of content to get through.",
+    "start": "0:31.00"
+  },
+  {
+    "text": "I feel like this is everybody probably says this and then never gets through all the content.",
+    "start": "0:34.00"
+  },
+  {
+    "text": "So we're going to try our best and try and be disciplined.",
+    "start": "0:39.00"
+  },
+  {
+    "text": "This means that like if you have loads and loads of questions during the lecture,",
+    "start": "0:42.00"
+  },
+  {
+    "text": "I might like tell you that we'll answer them afterwards or like come and talk to me at lunchtime or something,",
+    "start": "0:45.00"
+  },
+  {
+    "text": "because we've got a lot to get through.",
+    "start": "0:49.00"
+  },
+  {
+    "text": "So a bit of motivation, like as we saw yesterday, deep learning has like a lot of mysteries",
+    "start": "0:51.00"
+  },
+  {
+    "text": "and we don't really know what's going on.",
+    "start": "0:57.00"
+  },
+  {
+    "text": "There's like some theories you might have seen.",
+    "start": "1:00.00"
+  },
+  {
+    "text": "We've got the you did the physics of deep learning day, which tries to like address some of these questions.",
+    "start": "1:02.00"
+  },
+  {
+    "text": "SLT is another theory of deep learning.",
+    "start": "1:08.00"
+  },
+  {
+    "text": "It's actually a theory of Bayesian statistics, which you might have lots of qualms about",
+    "start": "1:12.00"
+  },
+  {
+    "text": "whether this can really tell us anything about deep learning.",
+    "start": "1:17.00"
+  },
+  {
+    "text": "What I'd like to say is that. This is one way that we might try and approach",
+    "start": "1:21.00"
+  },
+  {
+    "text": "the problem of understanding these mysteries. It doesn't have all of the answers.",
+    "start": "1:27.00"
+  },
+  {
+    "text": "It has some answers in some very specific setups,",
+    "start": "1:32.00"
+  },
+  {
+    "text": "but I think that there's like very interesting things that we can learn from the setting that we do have,",
+    "start": "1:36.00"
+  },
+  {
+    "text": "which is this Bayesian setting and the beginning of the day,",
+    "start": "1:42.00"
+  },
+  {
+    "text": "we're actually not going to talk Bayesian at all.",
+    "start": "1:46.00"
+  },
+  {
+    "text": "But hang on, if I shout, can you still hear me without the microphone?",
+    "start": "1:48.00"
+  },
+  {
+    "text": "Yeah, okay. Let's do that.",
+    "start": "1:52.00"
+  },
+  {
+    "text": "So I think they're recording through a different a different thing.",
+    "start": "1:55.00"
+  },
+  {
+    "text": "Yes.",
+    "start": "2:02.00"
+  },
+  {
+    "text": "This is all the visualizations were codecs, just high codecs.",
+    "start": "2:04.00"
+  },
+  {
+    "text": "I do this. This is basically a HTML format with like JavaScript doing like the funky stuff.",
+    "start": "2:10.00"
+  },
+  {
+    "text": "I can share like the repo or something else.",
+    "start": "2:14.00"
+  },
+  {
+    "text": "Yeah, there's going to be lots of cool visualizations.",
+    "start": "2:17.00"
+  },
+  {
+    "text": "Hopefully this is I think that like it's much easier to create great learning resources now than it ever was before.",
+    "start": "2:19.00"
+  },
+  {
+    "text": "So I think more people should like try and do this.",
+    "start": "2:25.00"
+  },
+  {
+    "text": "But back to like motivation stuff,",
+    "start": "2:27.00"
+  },
+  {
+    "text": "SLT is going to have some answers to some questions in some settings.",
+    "start": "2:30.00"
+  },
+  {
+    "text": "And I think that like what we're going to try and do at the beginning of the day is not do classical SLT.",
+    "start": "2:35.00"
+  },
+  {
+    "text": "We're going to look at degeneracies in deep learning.",
+    "start": "2:41.00"
+  },
+  {
+    "text": "And the kind of moral that SLT gives us is that degeneracies are really important and mostly overlooked in deep learning.",
+    "start": "2:43.00"
+  },
+  {
+    "text": "And SLT deals with these degeneracies in the Bayesian setting",
+    "start": "2:52.00"
+  },
+  {
+    "text": "and is like pretty much like a full theory of Bayesian learning,",
+    "start": "2:56.00"
+  },
+  {
+    "text": "taking into account degeneracies.",
+    "start": "3:01.00"
+  },
+  {
+    "text": "And so we're going to spend a little bit of time looking at how neural networks are degenerate",
+    "start": "3:03.00"
+  },
+  {
+    "text": "and in what ways they're degenerate before we then go into kind of more classical SLT of if you pick up the like canonical textbooks in SLT,",
+    "start": "3:08.00"
+  },
+  {
+    "text": "the kind of stuff that you might find.",
+    "start": "3:17.00"
+  },
+  {
+    "text": "And then what we're not going to do today because there isn't enough time is talk about the more modern SLT agenda from like the last three to five years.",
+    "start": "3:19.00"
+  },
+  {
+    "text": "Where starting with a group in Melbourne,",
+    "start": "3:28.00"
+  },
+  {
+    "text": "they took these like classical ideas from from Watanabe from like this classical SLT theory",
+    "start": "3:31.00"
+  },
+  {
+    "text": "and have created a bunch of estimators and ways that we can estimate the relevant quantities in practice in deep learning settings.",
+    "start": "3:37.00"
+  },
+  {
+    "text": "If you want to know more about that, then Miguel is your guy to talk to.",
+    "start": "3:45.00"
+  },
+  {
+    "text": "He was going to do a lecture if we started this yesterday, but we didn't.",
+    "start": "3:50.00"
+  },
+  {
+    "text": "So he's not going to get to see that lecture.",
+    "start": "3:55.00"
+  },
+  {
+    "text": "But there will be a lecture about that stuff coming out on YouTube in a couple of weeks time because we're running a lecture course on this Oxford at the moment and recording all the lectures.",
+    "start": "3:57.00"
+  },
+  {
+    "text": "So whatever more you want, there's like we can send you to the right resources to find out about it.",
+    "start": "4:04.00"
+  },
+  {
+    "text": "But I think we'll get started straight into the degeneracy section.",
+    "start": "4:09.00"
+  },
+  {
+    "text": "So first thing, I'm sure you've seen this million times, but what's in your network?",
+    "start": "4:13.00"
+  },
+  {
+    "text": "Well, we have some input.",
+    "start": "4:17.00"
+  },
+  {
+    "text": "We have basically a bunch of matrix multiplications that we can view the computer scientists like to draw these diagrams.",
+    "start": "4:19.00"
+  },
+  {
+    "text": "Mathematicians just write matrices multiplied and we have these like multiple hidden layers and into an output.",
+    "start": "4:26.00"
+  },
+  {
+    "text": "I'm sure you've seen this many times, so I'm not going to dwell on this too much.",
+    "start": "4:33.00"
+  },
+  {
+    "text": "But we're going to think about like one, like how do we like formally define these things?",
+    "start": "4:38.00"
+  },
+  {
+    "text": "And well, in order to formally define a neural network, we're going to say that we have some parameters and we're going to call this parameter space W for our cases today.",
+    "start": "4:44.00"
+  },
+  {
+    "text": "We need to assume that our parameter space is compact.",
+    "start": "4:56.00"
+  },
+  {
+    "text": "So every parameter space that I write, we're going to assume that it's compact.",
+    "start": "4:59.00"
+  },
+  {
+    "text": "And this is some subset of R to the D. Now, obviously, in practice, we have computers that can't represent real numbers.",
+    "start": "5:03.00"
+  },
+  {
+    "text": "So all of this is kind of like approximate.",
+    "start": "5:10.00"
+  },
+  {
+    "text": "So I see the like compactness of parameter space as the same kind of issue as like we don't really have real numbers on computers.",
+    "start": "5:12.00"
+  },
+  {
+    "text": "So I wouldn't worry too much about this.",
+    "start": "5:19.00"
+  },
+  {
+    "text": "And anyway, most of us, they were going to be focusing on sub-sets of parameter space, which we can just choose to be compact.",
+    "start": "5:20.00"
+  },
+  {
+    "text": "Isn't that a bit imprecise when the right end is included?",
+    "start": "5:28.00"
+  },
+  {
+    "text": "Oh, yeah. Well, I mean, like it's not equal to forget.",
+    "start": "5:33.00"
+  },
+  {
+    "text": "Imagine there was a little line through it.",
+    "start": "5:37.00"
+  },
+  {
+    "text": "Yeah. And what we're going to think about is this parameter space is going to parameterize some set of functions.",
+    "start": "5:40.00"
+  },
+  {
+    "text": "These functions will be given by the structure of your neural network.",
+    "start": "5:48.00"
+  },
+  {
+    "text": "So you can imagine you have a two layer neural network or something.",
+    "start": "5:51.00"
+  },
+  {
+    "text": "And each of as you like change all of the weights, which are these like numbers inside the matrices that define your neural networks and your biases.",
+    "start": "5:55.00"
+  },
+  {
+    "text": "Then as we change those, we're going to. This is going to work.",
+    "start": "6:04.00"
+  },
+  {
+    "text": "No. If I go over here, we're going to move around in our parameter space as we move around in our parameter space.",
+    "start": "6:08.00"
+  },
+  {
+    "text": "Oh, that's still not working. There we go.",
+    "start": "6:15.00"
+  },
+  {
+    "text": "As you move around in our parameter space, you can see the connections on the neural network are going to change.",
+    "start": "6:17.00"
+  },
+  {
+    "text": "And this is kind of the picture that you should have in mind that while we're learning,",
+    "start": "6:21.00"
+  },
+  {
+    "text": "all we're doing is moving around in parameter space and changing these these connections in our neural network.",
+    "start": "6:24.00"
+  },
+  {
+    "text": "OK, now, how do we really define the neural network?",
+    "start": "6:30.00"
+  },
+  {
+    "text": "Well, we're going to think about it as a map from our parameter space to some space of functions given by we're mostly going to think about it in this form.",
+    "start": "6:33.00"
+  },
+  {
+    "text": "This taking some vector in our parameter space and giving us some function where W is just going to be all of these entries of the matrices.",
+    "start": "6:41.00"
+  },
+  {
+    "text": "Everything we can just flatten into a big long vector or sometimes we're going to think about it as like a list of matrices or something.",
+    "start": "6:51.00"
+  },
+  {
+    "text": "And as we move around, I've got another visualization for you. Where have my mouse is as we move around in our parameter space,",
+    "start": "7:00.00"
+  },
+  {
+    "text": "our connections in our network are going to change.",
+    "start": "7:08.00"
+  },
+  {
+    "text": "And then you can see the function that's implemented by the network is this squiggly line down here.",
+    "start": "7:11.00"
+  },
+  {
+    "text": "And this is the kind of thing that that I want you to visualize.",
+    "start": "7:15.00"
+  },
+  {
+    "text": "OK, so this is going to be like the key object that we're going to study this morning is this parameter function map,",
+    "start": "7:18.00"
+  },
+  {
+    "text": "this map from our parameter space to our functions.",
+    "start": "7:23.00"
+  },
+  {
+    "text": "And this function space here was called like a hypothesis class yesterday by Miguel.",
+    "start": "7:26.00"
+  },
+  {
+    "text": "OK, now, what do we have?",
+    "start": "7:34.00"
+  },
+  {
+    "text": "Well, we have some basic examples we can have like the most simple thing we can do is just take an input and multiply it by a matrix.",
+    "start": "7:37.00"
+  },
+  {
+    "text": "And this is just an example of a shallow linear network.",
+    "start": "7:43.00"
+  },
+  {
+    "text": "If I want to add depth, I just add more matrices.",
+    "start": "7:45.00"
+  },
+  {
+    "text": "This should be all pretty familiar.",
+    "start": "7:48.00"
+  },
+  {
+    "text": "Example two is a deep linear network.",
+    "start": "7:51.00"
+  },
+  {
+    "text": "Now, this is basically the most basic thing that you can do that has more than one matrix.",
+    "start": "7:53.00"
+  },
+  {
+    "text": "And this is going to be a really important example today because we are going to see that we already have degeneracy.",
+    "start": "7:57.00"
+  },
+  {
+    "text": "And you can already kind of see this that the parameter is this map here, B, A, X. B times A is just another matrix.",
+    "start": "8:02.00"
+  },
+  {
+    "text": "But I have some freedom.",
+    "start": "8:11.00"
+  },
+  {
+    "text": "You can think about if you're a physicist, there's some like gauge freedom here to multiply A by some matrix.",
+    "start": "8:13.00"
+  },
+  {
+    "text": "C and B on the right by some matrix C inverse.",
+    "start": "8:17.00"
+  },
+  {
+    "text": "And so I can have B, C inverse and A and C, A giving me exactly the same function as B, A, X.",
+    "start": "8:21.00"
+  },
+  {
+    "text": "So we already see in the most basic thing, we just need to add one more layer and we already have some symmetries and some freedom in our network.",
+    "start": "8:27.00"
+  },
+  {
+    "text": "And so this is going to be a pretty important example.",
+    "start": "8:35.00"
+  },
+  {
+    "text": "OK, so we've got our parameter function map, but really, when we're doing optimization,",
+    "start": "8:39.00"
+  },
+  {
+    "text": "we're using some loss function to tell us which directions in parameter space we need to move in in order to get towards a better function that's going to approximate what we really want to where our data is coming from.",
+    "start": "8:45.00"
+  },
+  {
+    "text": "And the way we're going to do that is we're going to think about a loss landscape and I'm going to define a per example loss function.",
+    "start": "8:57.00"
+  },
+  {
+    "text": "So if we have some data points, so some input X and some output Y that we gather from some real world distribution that we probably don't have access that we don't know anything about other than being able to sample from it.",
+    "start": "9:03.00"
+  },
+  {
+    "text": "And we can define a loss function on each example as how does the prediction of our network vary from the actual output that we observe and from this per example loss function where we can just define a loss function on all of our data points by just taking the average over all the data points.",
+    "start": "9:15.00"
+  },
+  {
+    "text": "But if we want to, we can consider that n going to infinity and thinking about this empirical average going in some limit.",
+    "start": "9:34.00"
+  },
+  {
+    "text": "And this is just going to give us the expectation of the per example loss function over our true data generating distribution and our true data generating distribution queue.",
+    "start": "9:41.00"
+  },
+  {
+    "text": "We probably have no idea what it is.",
+    "start": "9:54.00"
+  },
+  {
+    "text": "In some examples that we're going to cover, we're going to fix it to be something that we know so we can study it more easily.",
+    "start": "9:57.00"
+  },
+  {
+    "text": "But in general, this is going to be like the distribution of human language or something over like all text on the Internet, which we can't write down in a nice way.",
+    "start": "10:02.00"
+  },
+  {
+    "text": "So in deep learning, in practice, we're dealing with LN, which is our kind of good approximation to our population loss.",
+    "start": "10:12.00"
+  },
+  {
+    "text": "And I'm going to use these words empirical loss and population loss.",
+    "start": "10:19.00"
+  },
+  {
+    "text": "And what we're going to see later is that the geometry of the population loss is going to be pretty important in governing the dynamics of training,",
+    "start": "10:22.00"
+  },
+  {
+    "text": "even though every time we sample a data set, we're only going to get some approximation.",
+    "start": "10:30.00"
+  },
+  {
+    "text": "The singularities in this population loss are going to be the important thing.",
+    "start": "10:35.00"
+  },
+  {
+    "text": "OK, so we can train a neural network, some more gimmicky slides.",
+    "start": "10:39.00"
+  },
+  {
+    "text": "This is what I was trying to explain before to have in mind, is that as we move through parameter space, the loss goes down and we're like heading towards our minimum.",
+    "start": "10:46.00"
+  },
+  {
+    "text": "We can see on our level sets. And as we did that, our function kind of fit the points better and better and better and the weights on our neural network to change.",
+    "start": "10:55.00"
+  },
+  {
+    "text": "So this is the picture that you should always keep in mind when you're thinking about training of neural networks.",
+    "start": "11:03.00"
+  },
+  {
+    "text": "OK, now we're ready to talk about degeneracy and we're going to talk about degeneracy in this parameter function map.",
+    "start": "11:09.00"
+  },
+  {
+    "text": "Yes. What's the empirical loss on a fixed data set or an average data set you call LN?",
+    "start": "11:15.00"
+  },
+  {
+    "text": "We're going to fix a data set. So, yeah, so N is like the size of the data set.",
+    "start": "11:23.00"
+  },
+  {
+    "text": "But later we're going to see we're going to like fix a data set of size N and this LN is going to depend on that.",
+    "start": "11:27.00"
+  },
+  {
+    "text": "I'm just kind of like writing that dependence just through its size.",
+    "start": "11:32.00"
+  },
+  {
+    "text": "But actually, it depends on what the actual data set is.",
+    "start": "11:35.00"
+  },
+  {
+    "text": "OK, so now we can talk about degeneracy.",
+    "start": "11:40.00"
+  },
+  {
+    "text": "I think there's a lot of mathematicians in the crowd.",
+    "start": "11:44.00"
+  },
+  {
+    "text": "I'm going to start like taking derivatives and things like function spaces.",
+    "start": "11:46.00"
+  },
+  {
+    "text": "I don't want you to worry about like when these things are well defined and not well defined and whatever.",
+    "start": "11:49.00"
+  },
+  {
+    "text": "Like the point is that this is just going to be this is meant to be like some way of like looking at how neural networks can be degenerate.",
+    "start": "11:53.00"
+  },
+  {
+    "text": "And this is like one framework for doing so the actual like technicalities of this are like not super important as not what we're going to be doing later.",
+    "start": "12:02.00"
+  },
+  {
+    "text": "So like don't stress too much.",
+    "start": "12:10.00"
+  },
+  {
+    "text": "This is just like a useful way to like see in some basic examples when like we have degeneracy and in the basic examples, things should be well defined.",
+    "start": "12:11.00"
+  },
+  {
+    "text": "So don't worry about like, OK, what's like the general case here?",
+    "start": "12:19.00"
+  },
+  {
+    "text": "This is not like some common formalism that like the deep learning community like use a lot.",
+    "start": "12:22.00"
+  },
+  {
+    "text": "So we've had lots of like questions in the past about this, but like don't stress basically.",
+    "start": "12:27.00"
+  },
+  {
+    "text": "OK, so what we're really going to be interested in is the derivative of our parameter function map.",
+    "start": "12:33.00"
+  },
+  {
+    "text": "So we're going to think about are there directions in parameter space that we can move in that mean that the function that is implemented",
+    "start": "12:42.00"
+  },
+  {
+    "text": "doesn't change to first order.",
+    "start": "12:52.00"
+  },
+  {
+    "text": "And the way we can do this is just like very simply writing a directional derivative, basically.",
+    "start": "12:54.00"
+  },
+  {
+    "text": "And we're going to think about the derivative of the parameter function map as it's still like it's now a function that's going to take an X",
+    "start": "12:59.00"
+  },
+  {
+    "text": "and is going to output some give to give you some output.",
+    "start": "13:07.00"
+  },
+  {
+    "text": "Of course, we yeah, this like is going to be defined on like the tangent space.",
+    "start": "13:10.00"
+  },
+  {
+    "text": "So like don't worry too much that like this most of the time our parameter space is just going to be some like linear space.",
+    "start": "13:16.00"
+  },
+  {
+    "text": "We're going to have some vector space or whatever.",
+    "start": "13:24.00"
+  },
+  {
+    "text": "And so you don't like need to work.",
+    "start": "13:26.00"
+  },
+  {
+    "text": "The tangent space is just going to be the same thing.",
+    "start": "13:27.00"
+  },
+  {
+    "text": "This is like not the case.",
+    "start": "13:30.00"
+  },
+  {
+    "text": "If you start looking, you can do some funky things where this isn't the case.",
+    "start": "13:31.00"
+  },
+  {
+    "text": "But for all our examples today, it's going to be everything's going to be vector spaces.",
+    "start": "13:34.00"
+  },
+  {
+    "text": "And so we don't need to worry about like tangent spaces being weird and different.",
+    "start": "13:40.00"
+  },
+  {
+    "text": "And we're going to say that the parameter function map is degenerate.",
+    "start": "13:44.00"
+  },
+  {
+    "text": "If there's some nonzero direction such that if we perturb the parameter function map in this direction,",
+    "start": "13:47.00"
+  },
+  {
+    "text": "but the function that is implemented doesn't change.",
+    "start": "13:52.00"
+  },
+  {
+    "text": "So this is zero by zero.",
+    "start": "13:56.00"
+  },
+  {
+    "text": "I mean the zero function.",
+    "start": "13:57.00"
+  },
+  {
+    "text": "Yes, question.",
+    "start": "14:00.00"
+  },
+  {
+    "text": "Yeah, what's the parameter V? V is like some direction in parameter space.",
+    "start": "14:04.00"
+  },
+  {
+    "text": "Yes.",
+    "start": "14:12.00"
+  },
+  {
+    "text": "But this is OK.",
+    "start": "14:14.00"
+  },
+  {
+    "text": "The parameter function map is degenerate at W if the function that we implement doesn't change at all in the direction V,",
+    "start": "14:15.00"
+  },
+  {
+    "text": "which means that this derivative is like zero as a function independent of X.",
+    "start": "14:23.00"
+  },
+  {
+    "text": "OK, some basic examples we can show that shallow linear networks are nowhere degenerate.",
+    "start": "14:30.00"
+  },
+  {
+    "text": "And so we just like define our shallow linear network.",
+    "start": "14:38.00"
+  },
+  {
+    "text": "OK, we can do like the really easy scalar case and like everything goes up.",
+    "start": "14:41.00"
+  },
+  {
+    "text": "You just need to like do multivariable calculus instead of single variable calculus.",
+    "start": "14:45.00"
+  },
+  {
+    "text": "It's like not much more difficult.",
+    "start": "14:49.00"
+  },
+  {
+    "text": "And so we can look at perturbing our function from some parameter W in an adding T times V.",
+    "start": "14:51.00"
+  },
+  {
+    "text": "And we can just do like the numerator of a derivative.",
+    "start": "15:02.00"
+  },
+  {
+    "text": "And so if you divide by T and then take the limit as T goes to zero, well, there's no more T's.",
+    "start": "15:07.00"
+  },
+  {
+    "text": "Then this is just we divide by the length of V.",
+    "start": "15:12.00"
+  },
+  {
+    "text": "Then this is just V over this like the unit vector V times X just like basic calculus,",
+    "start": "15:16.00"
+  },
+  {
+    "text": "which is nonzero whenever V is not equal to zero.",
+    "start": "15:23.00"
+  },
+  {
+    "text": "I don't know why it says that X equals one.",
+    "start": "15:30.00"
+  },
+  {
+    "text": "OK, don't worry about that.",
+    "start": "15:32.00"
+  },
+  {
+    "text": "So yeah, so this is I guess you could say like, yeah, don't worry about that.",
+    "start": "15:38.00"
+  },
+  {
+    "text": "OK, now general M, we get the same thing.",
+    "start": "15:44.00"
+  },
+  {
+    "text": "And so we can see that this is non-degenerate as long as like V is not equal to zero.",
+    "start": "15:47.00"
+  },
+  {
+    "text": "But that's OK.",
+    "start": "15:52.00"
+  },
+  {
+    "text": "We said that we weren't going to perturb in the direction zero.",
+    "start": "15:53.00"
+  },
+  {
+    "text": "That doesn't really mean anything.",
+    "start": "15:55.00"
+  },
+  {
+    "text": "This is just a pretty simple example.",
+    "start": "15:57.00"
+  },
+  {
+    "text": "OK, deep linear networks.",
+    "start": "15:58.00"
+  },
+  {
+    "text": "So all we do is add depth.",
+    "start": "16:00.00"
+  },
+  {
+    "text": "We don't change anything else.",
+    "start": "16:01.00"
+  },
+  {
+    "text": "We just introduce this like gauge freedom to change things.",
+    "start": "16:03.00"
+  },
+  {
+    "text": "What's going on here?",
+    "start": "16:06.00"
+  },
+  {
+    "text": "OK, well, we do the exact same thing, but we now perturb like along some direction V A V B.",
+    "start": "16:07.00"
+  },
+  {
+    "text": "We can just literally expand the definition of a derivative.",
+    "start": "16:14.00"
+  },
+  {
+    "text": "And if you just work it through, this is like not too complicated.",
+    "start": "16:20.00"
+  },
+  {
+    "text": "You get this expression here at the end.",
+    "start": "16:25.00"
+  },
+  {
+    "text": "And this is only the zero function when this expression holds V V A plus A",
+    "start": "16:27.00"
+  },
+  {
+    "text": "V B equals zero.",
+    "start": "16:37.00"
+  },
+  {
+    "text": "And so away from the origin, we always have a degenerate direction given by A minus B,",
+    "start": "16:40.00"
+  },
+  {
+    "text": "which makes this expression equal to zero.",
+    "start": "16:48.00"
+  },
+  {
+    "text": "But at the origin, we have B is zero and A is zero.",
+    "start": "16:51.00"
+  },
+  {
+    "text": "And so every direction is zero.",
+    "start": "16:56.00"
+  },
+  {
+    "text": "So somehow at the origin, we have like more degenerate directions than we do at any other point in parameter space.",
+    "start": "16:59.00"
+  },
+  {
+    "text": "And this is going to be a common thing.",
+    "start": "17:07.00"
+  },
+  {
+    "text": "Yes.",
+    "start": "17:08.00"
+  },
+  {
+    "text": "Should we think of these as directions where the loss doesn't change?",
+    "start": "17:09.00"
+  },
+  {
+    "text": "Sometimes.",
+    "start": "17:14.00"
+  },
+  {
+    "text": "So if you have we're going to get to think about that.",
+    "start": "17:16.00"
+  },
+  {
+    "text": "But if you have some let's say one parameter family of one parameter family of like parameters",
+    "start": "17:19.00"
+  },
+  {
+    "text": "like weights of your neural network in your parameter space that all give you the exact same function.",
+    "start": "17:30.00"
+  },
+  {
+    "text": "And if your loss doesn't depend on the parameter only depends on the parameter through the function that it implements,",
+    "start": "17:34.00"
+  },
+  {
+    "text": "then your loss won't change.",
+    "start": "17:41.00"
+  },
+  {
+    "text": "But you could have like something more funky where your parameter function map is has a zero derivative.",
+    "start": "17:43.00"
+  },
+  {
+    "text": "But that's not because it's actually constant along some line or some curve,",
+    "start": "17:50.00"
+  },
+  {
+    "text": "but it's just like a higher order behavior and then it might not be the case.",
+    "start": "17:54.00"
+  },
+  {
+    "text": "There's kind of a bunch of exercises that are going to clarify this difference between like loss degeneracy",
+    "start": "17:58.00"
+  },
+  {
+    "text": "and your parameter function map degeneracy.",
+    "start": "18:02.00"
+  },
+  {
+    "text": "We're going to talk about that in a little bit.",
+    "start": "18:05.00"
+  },
+  {
+    "text": "But this is just a basic example that we have degeneracy everywhere in parameter space,",
+    "start": "18:07.00"
+  },
+  {
+    "text": "but some higher degree of degeneracy at some points versus other points.",
+    "start": "18:11.00"
+  },
+  {
+    "text": "And these points where we have higher degree of degeneracy,",
+    "start": "18:16.00"
+  },
+  {
+    "text": "these are like somehow like more degenerate points.",
+    "start": "18:18.00"
+  },
+  {
+    "text": "Sometimes like here this at the origin,",
+    "start": "18:21.00"
+  },
+  {
+    "text": "this is like measure zero within all of your parameter space.",
+    "start": "18:24.00"
+  },
+  {
+    "text": "And so you might think, oh, this like doesn't matter for learning then it's just like some it doesn't happen.",
+    "start": "18:28.00"
+  },
+  {
+    "text": "It's not generic, but we're going to see later as well that these kind of measure zero sets that have higher degeneracy do matter for us.",
+    "start": "18:33.00"
+  },
+  {
+    "text": "Okay. Now we can think of like how can degeneracy arise?",
+    "start": "18:43.00"
+  },
+  {
+    "text": "Yes.",
+    "start": "18:49.00"
+  },
+  {
+    "text": "Is there a tangent space we'd see this counting how many directions are missing?",
+    "start": "18:51.00"
+  },
+  {
+    "text": "Yes.",
+    "start": "18:59.00"
+  },
+  {
+    "text": "Yes.",
+    "start": "19:00.00"
+  },
+  {
+    "text": "Yes.",
+    "start": "19:01.00"
+  },
+  {
+    "text": "Yeah.",
+    "start": "19:02.00"
+  },
+  {
+    "text": "Yeah.",
+    "start": "19:03.00"
+  },
+  {
+    "text": "And like when we get to a lot.",
+    "start": "19:04.00"
+  },
+  {
+    "text": "Yes.",
+    "start": "19:05.00"
+  },
+  {
+    "text": "Yeah.",
+    "start": "19:06.00"
+  },
+  {
+    "text": "Again, like this exact setup is like not super, super important for later.",
+    "start": "19:07.00"
+  },
+  {
+    "text": "And so I wouldn't like stress too much about it.",
+    "start": "19:13.00"
+  },
+  {
+    "text": "Like that.",
+    "start": "19:15.00"
+  },
+  {
+    "text": "The main thing is that we have like some way of understanding that there are some like degeneracies in your networks.",
+    "start": "19:16.00"
+  },
+  {
+    "text": "Okay.",
+    "start": "19:23.00"
+  },
+  {
+    "text": "But the lost landscape degeneracy is what we're really going to care about later.",
+    "start": "19:24.00"
+  },
+  {
+    "text": "It's just that this is like one common way that we can end up getting lost landscape degeneracy.",
+    "start": "19:27.00"
+  },
+  {
+    "text": "Okay.",
+    "start": "19:33.00"
+  },
+  {
+    "text": "So we can like get this kind of degeneracy from symmetry.",
+    "start": "19:34.00"
+  },
+  {
+    "text": "So that's what I talked about by we have this sometimes we have these gauge symmetries, which are like this is just some floor in our parameter ization or not a floor.",
+    "start": "19:37.00"
+  },
+  {
+    "text": "Maybe it's a feature.",
+    "start": "19:47.00"
+  },
+  {
+    "text": "But sometimes these like these symmetries can hold everywhere.",
+    "start": "19:50.00"
+  },
+  {
+    "text": "For example, in this deep linear network, we can like I said, multiply by C and multiply by C inverse everywhere in parameter space.",
+    "start": "19:55.00"
+  },
+  {
+    "text": "But actually, sometimes we get symmetries that are like localized to like one specific point in parameter space.",
+    "start": "20:02.00"
+  },
+  {
+    "text": "And you can see this here that like along.",
+    "start": "20:11.00"
+  },
+  {
+    "text": "We have like these lines of symmetries that as we move our parameter along these lines, the function that's implemented isn't changed.",
+    "start": "20:16.00"
+  },
+  {
+    "text": "But you can and these lines exist everywhere.",
+    "start": "20:24.00"
+  },
+  {
+    "text": "But actually, you could think of something localized such that such as like at the origin.",
+    "start": "20:27.00"
+  },
+  {
+    "text": "If we move along the direction t zero as we change, well, t zero means that a is t and b is zero.",
+    "start": "20:34.00"
+  },
+  {
+    "text": "Well, the function implemented is then always going to be zero.",
+    "start": "20:43.00"
+  },
+  {
+    "text": "And so we have some but this symmetry only exists at the origin.",
+    "start": "20:46.00"
+  },
+  {
+    "text": "This doesn't exist anywhere else.",
+    "start": "20:49.00"
+  },
+  {
+    "text": "Also, along the like exact of the axis.",
+    "start": "20:50.00"
+  },
+  {
+    "text": "So this is something like a localized symmetry.",
+    "start": "20:54.00"
+  },
+  {
+    "text": "And you might actually have something like an infinitesimal symmetry where this purple line is not like a line of equivalent functions.",
+    "start": "20:57.00"
+  },
+  {
+    "text": "But it's just like a direction that we can move along such that the derivative of the parameter function map doesn't have like vanish.",
+    "start": "21:05.00"
+  },
+  {
+    "text": "To first order, but actually might have some second or like higher order behavior at the origin.",
+    "start": "21:13.00"
+  },
+  {
+    "text": "So these are just like some different ways that we can get to generosity in order to get degeneracy in our lost landscape.",
+    "start": "21:17.00"
+  },
+  {
+    "text": "We're more interested in the these kind of like global and localized symmetries, because these kinds of symmetries are the ones that are like going to give you degeneracies in lost landscape when your loss function only depends on the function implemented,",
+    "start": "21:24.00"
+  },
+  {
+    "text": "not the individual parameter that implements it.",
+    "start": "21:41.00"
+  },
+  {
+    "text": "So these are like the important ones.",
+    "start": "21:44.00"
+  },
+  {
+    "text": "But the way I want you to see all of this is like we can have degeneracies.",
+    "start": "21:45.00"
+  },
+  {
+    "text": "They're going to somehow play into the generosity of the lost landscape.",
+    "start": "21:50.00"
+  },
+  {
+    "text": "And this is going to give us lots of interesting learning behavior.",
+    "start": "21:53.00"
+  },
+  {
+    "text": "Yes. From this picture, can you only get the space through these equivalence classes of functions?",
+    "start": "21:58.00"
+  },
+  {
+    "text": "Yes, sometimes.",
+    "start": "22:04.00"
+  },
+  {
+    "text": "But we don't like like I said, this is we don't necessarily want to do this in practice because the degeneracies are like useful for learning.",
+    "start": "22:07.00"
+  },
+  {
+    "text": "This is what we're going to see.",
+    "start": "22:19.00"
+  },
+  {
+    "text": "So if we don't want to kind of like quotient them out or something, because then we get rid of them.",
+    "start": "22:20.00"
+  },
+  {
+    "text": "And these are actually like tell us interesting things about like the neural networks.",
+    "start": "22:25.00"
+  },
+  {
+    "text": "But yeah, I don't know. I haven't thought like a lot about this kind of geometric side of things.",
+    "start": "22:29.00"
+  },
+  {
+    "text": "There's geometers in the room.",
+    "start": "22:32.00"
+  },
+  {
+    "text": "Like maybe have interesting takes on this.",
+    "start": "22:34.00"
+  },
+  {
+    "text": "Yeah.",
+    "start": "22:35.00"
+  },
+  {
+    "text": "Can you explain the difference between these functions and the lost landscape?",
+    "start": "22:36.00"
+  },
+  {
+    "text": "So these functions are the functions implemented by the neural network.",
+    "start": "22:43.00"
+  },
+  {
+    "text": "A lost function is saying how well does this function approximate the function that I really want to learn?",
+    "start": "22:48.00"
+  },
+  {
+    "text": "And those might have like different structures, but they might be important because if I go all the way back to my lost landscape,",
+    "start": "22:55.00"
+  },
+  {
+    "text": "if I go all the way back here, you see that the loss function only depends on W through the function, the parameter function map.",
+    "start": "23:04.00"
+  },
+  {
+    "text": "And so the geometry of this thing is probably going to be important for the geometry of this thing.",
+    "start": "23:16.00"
+  },
+  {
+    "text": "But yeah, the thing is, is not always because of this queue down here, this like real data generating distribution might have some extra structure that will screw things up.",
+    "start": "23:22.00"
+  },
+  {
+    "text": "Like there's other ways that we can introduce degeneracy in the lost landscape that don't just come from degeneracies in our parameter function map.",
+    "start": "23:32.00"
+  },
+  {
+    "text": "These two definitions like not the same, but we're going to get to talking about lost landscape degeneracy.",
+    "start": "23:39.00"
+  },
+  {
+    "text": "And there's like a bunch of exercises that will clarify exactly when these are equivalent and exactly when they're not equivalent.",
+    "start": "23:43.00"
+  },
+  {
+    "text": "So I don't want to say too much now. Where are we? OK.",
+    "start": "23:49.00"
+  },
+  {
+    "text": "Now we can talk about the parameter, the lost landscape.",
+    "start": "23:54.00"
+  },
+  {
+    "text": "And in particular, what I care about is defining some kind of degeneracy in the lost landscape.",
+    "start": "23:58.00"
+  },
+  {
+    "text": "And this is different because now we're going to be talking about second order degeneracy.",
+    "start": "24:05.00"
+  },
+  {
+    "text": "So in a lost landscape, I have some lost function, which I defined earlier.",
+    "start": "24:09.00"
+  },
+  {
+    "text": "And this tells you how different your function that you're implementing is from the real function that you care about.",
+    "start": "24:14.00"
+  },
+  {
+    "text": "This is like some function approximation problem that you're averaging over some data set.",
+    "start": "24:21.00"
+  },
+  {
+    "text": "Maybe you're taking expectation if you really that's what we want to do.",
+    "start": "24:26.00"
+  },
+  {
+    "text": "But in reality, we only have some finite number of samples.",
+    "start": "24:29.00"
+  },
+  {
+    "text": "And our learning problem is to minimize this loss.",
+    "start": "24:33.00"
+  },
+  {
+    "text": "This is like classic optimization.",
+    "start": "24:37.00"
+  },
+  {
+    "text": "But what we're going to be interested in is when does this the minimum of the loss that we care about not have some quadratic approximation?",
+    "start": "24:41.00"
+  },
+  {
+    "text": "When does it vanish to second order?",
+    "start": "24:51.00"
+  },
+  {
+    "text": "So when does this Hessian matrix not invertible?",
+    "start": "24:52.00"
+  },
+  {
+    "text": "And this is how we're going to and positive semi definite.",
+    "start": "24:56.00"
+  },
+  {
+    "text": "Sorry, this positive definite is just saying that it's invertible because we're we're at a minimum.",
+    "start": "25:01.00"
+  },
+  {
+    "text": "OK, and we're going to say that our lost landscape is singular at a minimum or degenerate at a minimum.",
+    "start": "25:07.00"
+  },
+  {
+    "text": "I'm going to use these words interchangeably if our Hessian matrix is not invertible.",
+    "start": "25:15.00"
+  },
+  {
+    "text": "Yes, can the eigenvalues also be zero, no negative rather than positive?",
+    "start": "25:21.00"
+  },
+  {
+    "text": "It can't have negative eigenvalues because we're at a minimum.",
+    "start": "25:27.00"
+  },
+  {
+    "text": "If it has zero eigenvalues, then we're in the degenerate case.",
+    "start": "25:33.00"
+  },
+  {
+    "text": "But we're going to be able to like separate out between some cases where it has zero eigenvalues.",
+    "start": "25:36.00"
+  },
+  {
+    "text": "And it's actually still we can still deal with it.",
+    "start": "25:42.00"
+  },
+  {
+    "text": "And it's OK. And other cases where it's like really bad.",
+    "start": "25:44.00"
+  },
+  {
+    "text": "Yes.",
+    "start": "25:47.00"
+  },
+  {
+    "text": "So for the rest of the lectures, we're going to be talking about the population loss.",
+    "start": "25:51.00"
+  },
+  {
+    "text": "And this is going to be the thing I said right at the start about the population loss geometry being important,",
+    "start": "25:55.00"
+  },
+  {
+    "text": "even though in practice we only ever have access to the empirical one.",
+    "start": "26:00.00"
+  },
+  {
+    "text": "OK, cool.",
+    "start": "26:07.00"
+  },
+  {
+    "text": "Well, shallow linear networks are usually not degenerate.",
+    "start": "26:09.00"
+  },
+  {
+    "text": "And I say usually because this has some we have to have some conditions on our on our true distribution.",
+    "start": "26:15.00"
+  },
+  {
+    "text": "But under some like nice conditions of our true distribution,",
+    "start": "26:22.00"
+  },
+  {
+    "text": "we get exactly this thing where the loss only depends on W through this parameterization.",
+    "start": "26:25.00"
+  },
+  {
+    "text": "And we can work through exactly why.",
+    "start": "26:32.00"
+  },
+  {
+    "text": "Well, the loss is going to be some expectation over the true distribution of our in one dimension,",
+    "start": "26:37.00"
+  },
+  {
+    "text": "sorry, of the difference between our prediction and our true output or like the true data sample that we get.",
+    "start": "26:43.00"
+  },
+  {
+    "text": "If you just expand that out and we can we have some unique minimum that we can just find by minimizing this quadratic.",
+    "start": "26:50.00"
+  },
+  {
+    "text": "And we see that the Hessian, which in this case is just a second derivative, is going to be positive here.",
+    "start": "26:59.00"
+  },
+  {
+    "text": "In general, if we go up in dimensions, then we we're going to get all of this just going up to multivariable calculus.",
+    "start": "27:05.00"
+  },
+  {
+    "text": "And I guess it will depend on.",
+    "start": "27:13.00"
+  },
+  {
+    "text": "Yeah, we need some conditions on our true data to generate a distribution.",
+    "start": "27:17.00"
+  },
+  {
+    "text": "We need this thing to be positive definite.",
+    "start": "27:21.00"
+  },
+  {
+    "text": "OK, what happens in deep linear networks?",
+    "start": "27:24.00"
+  },
+  {
+    "text": "I'm not going to go through the calculations, but you can do those yourself in certain cases.",
+    "start": "27:27.00"
+  },
+  {
+    "text": "But basically, the important thing is that we get lost landscapes that look something like this.",
+    "start": "27:32.00"
+  },
+  {
+    "text": "And this depends on OK, I've like swept some things under the rug here where I'm saying actually,",
+    "start": "27:36.00"
+  },
+  {
+    "text": "what's going on here is this deep linear network is trying to learn a deep linear network that we've already fixed A and B for.",
+    "start": "27:42.00"
+  },
+  {
+    "text": "So the true here, we do actually have access to the true distribution and the true distribution.",
+    "start": "27:51.00"
+  },
+  {
+    "text": "We could say that this linear network is going to try and learn the zero function.",
+    "start": "27:57.00"
+  },
+  {
+    "text": "And if it tries to learn the zero function, you can just write down the loss and you're going to get a lost landscape that looks like this.",
+    "start": "28:02.00"
+  },
+  {
+    "text": "If it's trying to learn a function that's not the zero function, but it's just some linear function that we're going to fix B and A or just like fix some W, which is equal to B times A,",
+    "start": "28:09.00"
+  },
+  {
+    "text": "then we're going to get a lost landscape that looks like this, where the one is just representing.",
+    "start": "28:18.00"
+  },
+  {
+    "text": "We're saying that this is trying to learn the constant.",
+    "start": "28:22.00"
+  },
+  {
+    "text": "This is trying to learn the identity function.",
+    "start": "28:25.00"
+  },
+  {
+    "text": "And then we're going to get slightly different geometry.",
+    "start": "28:30.00"
+  },
+  {
+    "text": "And this kind of exactly boils down to this, this case of like the origin having like more, more degenerate directions here.",
+    "start": "28:32.00"
+  },
+  {
+    "text": "It kind of depends on like what the true distribution is that changes the loss function.",
+    "start": "28:38.00"
+  },
+  {
+    "text": "And the true distribution being one thing gives us this like crossing singularity in the minimum set of the loss.",
+    "start": "28:42.00"
+  },
+  {
+    "text": "And over here, we just have these kind of two branches, which are each of them is like a one parameter family of minimum loss.",
+    "start": "28:49.00"
+  },
+  {
+    "text": "But somehow the geometry is here and here are like quite different, at least at the origin, like away from the origin.",
+    "start": "29:00.00"
+  },
+  {
+    "text": "We kind of have the same behavior at the minimum sense.",
+    "start": "29:06.00"
+  },
+  {
+    "text": "And we're going to like distinguish this much more concretely later.",
+    "start": "29:09.00"
+  },
+  {
+    "text": "But I just the idea of this morning is like give you a flavor of the kinds of degeneracies.",
+    "start": "29:13.00"
+  },
+  {
+    "text": "And we're going to like try and pin these things down.",
+    "start": "29:17.00"
+  },
+  {
+    "text": "Yeah. So the model is fixed by the weights fixed to know we're trying to learn these weights being a.",
+    "start": "29:20.00"
+  },
+  {
+    "text": "I changed from uppercase to lowercase just because I've gone to one like I've gone to like two dimensions.",
+    "start": "29:29.00"
+  },
+  {
+    "text": "Yeah. Like each of these is one dimensional in this case.",
+    "start": "29:35.00"
+  },
+  {
+    "text": "So I'm kind of representing matrices with uppercase is and just what's the difference between the two the true the true distribution.",
+    "start": "29:38.00"
+  },
+  {
+    "text": "Yeah. And it's like not that interesting or important for me to like go through exactly how all the setup and stuff.",
+    "start": "29:49.00"
+  },
+  {
+    "text": "And the point is just that we can fix our parameter function map and have different true distributions and get singular but kind of different kinds of singular geometries.",
+    "start": "29:55.00"
+  },
+  {
+    "text": "But in both cases, we have some degeneracy and the fact that we have some degeneracy is coming from this parameterization.",
+    "start": "30:08.00"
+  },
+  {
+    "text": "Okay. What if I like don't tell you about deep linear networks, but I just tell you that we might have lots of other types of loss functions.",
+    "start": "30:19.00"
+  },
+  {
+    "text": "Well, there's lots of ways that the Hessian could not be invertible at the minimum.",
+    "start": "30:26.00"
+  },
+  {
+    "text": "One way is that we could have some kind of valley.",
+    "start": "30:30.00"
+  },
+  {
+    "text": "And this is the kind of mildest form of degeneracy that we're going to care about today, where we have some zero set that is really a sub manifold of your parameter space.",
+    "start": "30:33.00"
+  },
+  {
+    "text": "This is just the zero set here is just a straight line.",
+    "start": "30:47.00"
+  },
+  {
+    "text": "This is just a subspace. But in the normal direction to the zero set, we actually have quadratic behavior.",
+    "start": "30:50.00"
+  },
+  {
+    "text": "And the quadratic behavior is going to be captured by a positive eigenvalue of your Hessian.",
+    "start": "30:55.00"
+  },
+  {
+    "text": "So this one's going to have one zero eigenvalue and one positive eigenvalue.",
+    "start": "31:00.00"
+  },
+  {
+    "text": "But the zero eigenvalue doesn't tell you everything.",
+    "start": "31:04.00"
+  },
+  {
+    "text": "What we really care about is that this is actually totally like controllable, that it's just some subspace.",
+    "start": "31:08.00"
+  },
+  {
+    "text": "And the zero set itself doesn't have crazy singularities or anything like that.",
+    "start": "31:15.00"
+  },
+  {
+    "text": "So this is the mildest form. We can then kind of go up and do crazy things.",
+    "start": "31:20.00"
+  },
+  {
+    "text": "So this A to the four plus B squared, we have one good direction, which is B squared, and one bad direction, which is A to the four.",
+    "start": "31:24.00"
+  },
+  {
+    "text": "So this is also going to have one positive and one zero eigenvalue, but it's meaningfully different from this case over here.",
+    "start": "31:32.00"
+  },
+  {
+    "text": "This case here is just terrible.",
+    "start": "31:38.00"
+  },
+  {
+    "text": "Well, we've got this because it's just I guess it's got that it's completely flat in one direction and it's got this A to the four behavior.",
+    "start": "31:40.00"
+  },
+  {
+    "text": "And then we have something that's just like completely quartic.",
+    "start": "31:47.00"
+  },
+  {
+    "text": "But notice that all of these, the minimum sets are quite like well-behaved sets.",
+    "start": "31:51.00"
+  },
+  {
+    "text": "These two are just lines at the minimum and these two are just points.",
+    "start": "31:57.00"
+  },
+  {
+    "text": "Whereas we compare that to over here, we have like some actual singularity in the minimum set here in the sense of algebraic geometry.",
+    "start": "32:01.00"
+  },
+  {
+    "text": "This is just like A times B equals zero. And this is just a singularity of a variety.",
+    "start": "32:09.00"
+  },
+  {
+    "text": "OK. All right. I think this is the end of the first presentation.",
+    "start": "32:15.00"
+  },
+  {
+    "text": "It's going to get much more mathematical later and we're going to do proofs and things like that.",
+    "start": "32:21.00"
+  },
+  {
+    "text": "This is just like some visual overview and like intuition as to like what's really going on and how do we get to generacies.",
+    "start": "32:26.00"
+  },
+  {
+    "text": "If the parameter map is to generate the losses, too. But what about the other we round?",
+    "start": "32:34.00"
+  },
+  {
+    "text": "Oh, that's a good question. I'm not sure.",
+    "start": "32:41.00"
+  },
+  {
+    "text": "Yeah. In you will see that in some cases, there's an exercise that shows like when there's like some cases where these things are totally equivalent or that one implies the other.",
+    "start": "32:47.00"
+  },
+  {
+    "text": "But the other like this doesn't go in reverse and you can work through it.",
+    "start": "32:59.00"
+  },
+  {
+    "text": "There's some examples. So I'll point you to the exercise to to work through that.",
+    "start": "33:02.00"
+  },
+  {
+    "text": "Yeah. Is there a different intuition on this slide compared with the last one?",
+    "start": "33:06.00"
+  },
+  {
+    "text": "These are just like other ways that we can have degenerate looking things. And I just want to like point out this one because we're going to come back to this because what we're going to do later is we're going to study the geometry of this loss function.",
+    "start": "33:13.00"
+  },
+  {
+    "text": "And in the case where we have an invertible Hessian, things are going to be easy.",
+    "start": "33:24.00"
+  },
+  {
+    "text": "We're just going to do a quadratic approximation. We're going to truncate a second order and everything's going to work out nicely.",
+    "start": "33:29.00"
+  },
+  {
+    "text": "In this case, we're going to use more spot coordinates. If that means anything, if not, then we're going to get there later.",
+    "start": "33:36.00"
+  },
+  {
+    "text": "And so we can still kind of deal with with this without using any like crazy machinery for the rest of the cases.",
+    "start": "33:44.00"
+  },
+  {
+    "text": "We're going to use resolution of singularities. So you can look forward to that.",
+    "start": "33:50.00"
+  },
+  {
+    "text": "So there's kind of like different tools that we can use resolution of singularities is going to take care of everything that we need it to take care of.",
+    "start": "33:55.00"
+  },
+  {
+    "text": "The more spot is only going to take care of this case where we have quadratic in one direction and like some zero set that is sub manifold of our parameter space.",
+    "start": "34:03.00"
+  },
+  {
+    "text": "And then we're going to have the easy case, which is where we have invertible Hessians.",
+    "start": "34:13.00"
+  },
+  {
+    "text": "And actually that one you're going to do as an exercise. And now we can just do basic second order of just do like Taylor expansion and truncate.",
+    "start": "34:20.00"
+  },
+  {
+    "text": "Let's start the next lecture. Otherwise, we're not going to get through the whole day.",
+    "start": "34:32.00"
+  },
+  {
+    "text": "Hey, great. So I think the main takeaway that like I want from the first section of the day is that our neural network architecture might have some degeneracies.",
+    "start": "34:36.00"
+  },
+  {
+    "text": "And these degeneracies can induce degeneracies in our loss function.",
+    "start": "34:48.00"
+  },
+  {
+    "text": "But from now on, we're going to be talking about optimization and we're really going to get to patient inference.",
+    "start": "34:52.00"
+  },
+  {
+    "text": "But we can think about doing optimization on this loss landscape and we're going to see how these degeneracies play an important role.",
+    "start": "34:57.00"
+  },
+  {
+    "text": "And what we're going to do is remember, we had those all those pictures of like different types of degeneracy.",
+    "start": "35:05.00"
+  },
+  {
+    "text": "And if you think about using the rank of the Hessian, for example, well, there's like lots of ways that you could have the rank of the Hessian being the same.",
+    "start": "35:10.00"
+  },
+  {
+    "text": "For example, if you have a quartic bowl or a bowl where the power is six or eight or ten or something like that, well, your rank of the Hessian is just going to be zero.",
+    "start": "35:19.00"
+  },
+  {
+    "text": "And like this doesn't tell you anything. But the degeneracy is like meaningfully different in each of those.",
+    "start": "35:27.00"
+  },
+  {
+    "text": "And then we have these degeneracies where we actually have like some kind of singularity in our zero set of our loss.",
+    "start": "35:32.00"
+  },
+  {
+    "text": "So we had this like crossing at the minimum for the deep linear network.",
+    "start": "35:38.00"
+  },
+  {
+    "text": "And the point of this lecture is going to be to get some kind of invariant of our loss landscape that's going to tell us how degenerate we are at a minimum.",
+    "start": "35:42.00"
+  },
+  {
+    "text": "This is going to be a local property. So we're going to like focus on local minima and get around this problem of compact parameter space by just zooming into some compact neighborhood of a minimum that we care about.",
+    "start": "35:53.00"
+  },
+  {
+    "text": "And the local learning coefficient is going to be this exact invariant that we care about.",
+    "start": "36:04.00"
+  },
+  {
+    "text": "This is going to be we're going to see in this afternoon that this is a real log canonical threshold from algebraic geometry.",
+    "start": "36:08.00"
+  },
+  {
+    "text": "But for now, that's not going to be obvious. And we're going to focus on like some more intuitive understanding of what this local learning coefficient really is.",
+    "start": "36:14.00"
+  },
+  {
+    "text": "This is the main object in singular learning theory. And this is something that we've managed to we have some estimator for to be able to compute in practice in deep neural networks.",
+    "start": "36:22.00"
+  },
+  {
+    "text": "Although estimator is questionable about how accurate it is.",
+    "start": "36:31.00"
+  },
+  {
+    "text": "And as we will see, this local learning coefficient is only defined at minima, but we can estimate it anywhere.",
+    "start": "36:36.00"
+  },
+  {
+    "text": "And we have no idea what it means to estimate it away from a minimum. So going onwards, in order to define this local learning coefficient, we're going to be thinking about volumes in parameter space.",
+    "start": "36:41.00"
+  },
+  {
+    "text": "And we're going to be thinking about volumes of near optimal parameters.",
+    "start": "36:54.00"
+  },
+  {
+    "text": "So from now on, every loss L that I'm talking about is a population loss. So this is the expectation over our data generating distribution.",
+    "start": "36:59.00"
+  },
+  {
+    "text": "And this population loss might the minimum might not be like take the value zero. So I'm just going to like redefine by just subtracting off whatever its minimum value is just to make sure that we can just talk about K taking the value zero at its minimum and being positive otherwise.",
+    "start": "37:07.00"
+  },
+  {
+    "text": "And I'm going to define. Okay.",
+    "start": "37:24.00"
+  },
+  {
+    "text": "First, we're going to zoom in to some local ball. This B of W star is just going to be some ball, which we're going to make sure doesn't include like other local minima that might have different geometry that are far away.",
+    "start": "37:28.00"
+  },
+  {
+    "text": "So this is just like zoom in like sufficiently like enough. And I'm going to kind of make this more precise later when we get there. But for now, just think of it as like, take this ball around your around your parameter in parameter space.",
+    "start": "37:44.00"
+  },
+  {
+    "text": "And I'm going to define this B, which is bad notation. Sorry about that. B of W star epsilon to be all the parameters in the ball that give you a loss of less than epsilon.",
+    "start": "37:56.00"
+  },
+  {
+    "text": "Which I've represented by this like blue region here. And I've drawn the level sets of this particular loss function. And then what we really care about is the volume of this set. So this is the volume of parameters that give you a loss of less than epsilon.",
+    "start": "38:08.00"
+  },
+  {
+    "text": "So I think of this as like the volume of near optimal parameters in some local neighborhood of a local minimum. And the thing I really care about and the way that we're going to understand degeneracy and thinking about how to quantify degeneracy is to understand that.",
+    "start": "38:23.00"
+  },
+  {
+    "text": "Well, oh, this is going to, okay, as I scale epsilon down, the volume is going to scale down towards zero. But the rate at which it scales down to zero as I change epsilon is going to depend on how degenerate the minimum is.",
+    "start": "38:41.00"
+  },
+  {
+    "text": "And so this is going to be the way that we get a handle on like getting a invariant that's going to tell us about the degeneracy of this particular minimum that we're going to focus on.",
+    "start": "38:55.00"
+  },
+  {
+    "text": "Cool. And when I say volume, the measure that I'm going to use, like for now, we're just going to consider just like taking a regular integral. Yes.",
+    "start": "39:08.00"
+  },
+  {
+    "text": "What is your measure of knowing how degenerate?",
+    "start": "39:20.00"
+  },
+  {
+    "text": "Okay, well, I guess like we do the normal thing in maths where we have some intuitive idea that like this thing is more degenerate than this is more degenerate than this. And then we try and like write down the definition that like matches our intuition.",
+    "start": "39:26.00"
+  },
+  {
+    "text": "And then this like holds up and we have like a thing that we call the measure of degeneracy that should like hold in scenarios where we have like worse intuition.",
+    "start": "39:36.00"
+  },
+  {
+    "text": "Could we measure it by how fast the volume of the balls grows?",
+    "start": "39:44.00"
+  },
+  {
+    "text": "Yeah, exactly. Yeah, exactly. And then we're going to look at the behavior of this volume function. Yes.",
+    "start": "39:51.00"
+  },
+  {
+    "text": "This volume doesn't need to go to zero, right?",
+    "start": "40:00.00"
+  },
+  {
+    "text": "Oh, right. If when you say local minimum, what if the loss is constantly zero along W two?",
+    "start": "40:05.00"
+  },
+  {
+    "text": "Like pick if we have some like space of degenerate subspace of like to Jen of zero loss parameters, I'm saying like we're going to pick one of them that we care about.",
+    "start": "40:13.00"
+  },
+  {
+    "text": "And then we're going to ask the question of how degenerate we are near that one. If we have something like I guess I'm like skipping ahead a little bit.",
+    "start": "40:24.00"
+  },
+  {
+    "text": "If I have something like my zero set is across and I want to ask how degenerate this point is. Well, I can just take my region to be this space.",
+    "start": "40:32.00"
+  },
+  {
+    "text": "But if I want to ask how degenerate this point is, I should take my balls sufficiently small such that it doesn't also include the most degenerate point.",
+    "start": "40:41.00"
+  },
+  {
+    "text": "If I take it to be this big, while we're going to see eventually that what this is going to measure is the like degeneracy of the most degenerate point in the ball that I care about.",
+    "start": "40:49.00"
+  },
+  {
+    "text": "And so because these degeneracies are like isolated in some way, obviously the minimum not isolated, but like the degenerate, the kind of increasing levels of degeneracy are all isolated.",
+    "start": "40:57.00"
+  },
+  {
+    "text": "So you can just kind of like focus on the bit, the one point that you're asking the question of. Yeah. Are we assuming the loss is analytic? Yes, yes, yes, yes.",
+    "start": "41:08.00"
+  },
+  {
+    "text": "Loss is analytic from now on. I think I say this later. But yeah, the loss is going to be analytic. So this is why these degeneracies don't concentrate.",
+    "start": "41:20.00"
+  },
+  {
+    "text": "Okay. Yeah. And this volume, you can just think of like we're in Euclidean space. You just like take an integral as normal. Later, once we have Bayesian inference, we're going to include the prior in this measure when we take the volume.",
+    "start": "41:30.00"
+  },
+  {
+    "text": "But we're also going to see like this afternoon that that doesn't change the theorem that I'm going to tell you.",
+    "start": "41:44.00"
+  },
+  {
+    "text": "Okay, so just to like see visually like some behavior, some more, some more slides as we change the tolerance, which I'm calling Epsilon, the light, this loss is moving up, up and down here, K and L are the same because the minimums at zero.",
+    "start": "41:50.00"
+  },
+  {
+    "text": "And we get like some scaling behavior. But this scaling behavior of the volume is going to change. You can see for a quartic, we're going to like scale more slowly because it's a wide, wider basin.",
+    "start": "42:06.00"
+  },
+  {
+    "text": "And we might have some crossing singularity like this, which is the one that I just drew, which as we scale down, the volume is going to kind of concentrate around, around this cross.",
+    "start": "42:18.00"
+  },
+  {
+    "text": "And these are all going to have like different scaling behaviors. And how are they going to scale? Well, I'm going to show you a theorem that's going to tell us exactly the behavior of V in terms of Epsilon.",
+    "start": "42:29.00"
+  },
+  {
+    "text": "Okay, the regular case. So we spoke about this like invertible Hessian. I'm going to call these model or these local minima, regular local minima.",
+    "start": "42:42.00"
+  },
+  {
+    "text": "And we can, well, you can do a proof later in the exercise that shows that as Epsilon tends to zero, well, the volume is just going to go like Epsilon to the dimension of your parameter space divided by two.",
+    "start": "42:51.00"
+  },
+  {
+    "text": "And this is the basic structure that I care about is that we have some power law of Epsilon and the power that determines this shrinking rate of your volume is just given by basically the dimension of your parameter space.",
+    "start": "43:06.00"
+  },
+  {
+    "text": "But this is only true when your Hessian is invertible. And how are you going to prove that? Well, you're going to take a quadratic approximation and then you can just track all of the lower order terms and make sure that they don't contribute to the volume.",
+    "start": "43:21.00"
+  },
+  {
+    "text": "Yeah, constant depends on all sorts of things, but things like value of the Hessian. If we change our, if we add in a prior or something like to this volume to the volume measure, then that's also going to change the value C.",
+    "start": "43:36.00"
+  },
+  {
+    "text": "But like what we're interested in is the scaling. So it's the power. Okay, cool. Now, what if I go to a degenerate case, but that we can still get a hand on?",
+    "start": "43:52.00"
+  },
+  {
+    "text": "Well, this is the minimally singular case. This is the case where we have a local minimum where the zero set of the loss is a positive dimensional, like a smooth manifold.",
+    "start": "44:05.00"
+  },
+  {
+    "text": "And this is where I said we're going to use more coordinates. So the picture to have in mind is some kind of valley here where we have quadratic behavior in the normal direction to the zero set.",
+    "start": "44:17.00"
+  },
+  {
+    "text": "The zero set I've drawn as a straight line here, but it could be like a curve. It could be something like, you know, this is obviously in a nice number of dimensions that we can visualize.",
+    "start": "44:28.00"
+  },
+  {
+    "text": "In general, this is going to be like some higher dimensional thing. But the point is in the normal direction, we have quadratic behavior.",
+    "start": "44:35.00"
+  },
+  {
+    "text": "And I'm going to let R be the co-dimension of this zero space. And so there are D minus R flat directions and then R quadratic directions.",
+    "start": "44:42.00"
+  },
+  {
+    "text": "And so our Hessian is going to have R positive eigenvalues and D minus R zero eigenvalues.",
+    "start": "44:54.00"
+  },
+  {
+    "text": "And how we what we're going to get for the volume. Well, the D, which was the dimension of the parameter space, just gets replaced with the number of quadratic directions.",
+    "start": "45:02.00"
+  },
+  {
+    "text": "So somehow we've like the volume scaling doesn't see the flat directions. So this goes away.",
+    "start": "45:12.00"
+  },
+  {
+    "text": "So this kind of makes us begin to think that this power of epsilon should be some kind of like effective dimensionality that doesn't see flat directions.",
+    "start": "45:18.00"
+  },
+  {
+    "text": "And this is going to turn out to be like basically what happens. How do we prove this? Well, just a quick sketch is more spot coordinates.",
+    "start": "45:28.00"
+  },
+  {
+    "text": "If we parameterize our zero space zero set with V and we parameterize our normal directions with you, then we just we can write our losses of quadratic form basically on just in the coordinates that give us our quadratic growth.",
+    "start": "45:36.00"
+  },
+  {
+    "text": "And then you just well, you get back the previous situation where we just replaced D with R.",
+    "start": "45:53.00"
+  },
+  {
+    "text": "Yes. Is this measuring volume with a prior and couldn't that change the growth rate? Start with a prior and then we get posteriors and you'll see that this like comes into an integral.",
+    "start": "46:01.00"
+  },
+  {
+    "text": "So our integral is not just integrating over prime space, but we're integrating over prime space weighted by a prior.",
+    "start": "46:12.00"
+  },
+  {
+    "text": "Can this change the value? This can change as long as your prior is positive everywhere, then this is fine. It only changes the constant.",
+    "start": "46:19.00"
+  },
+  {
+    "text": "If your prior takes the value zero at some places, then yes, it can screw things up and then we need like more tools. It's like not very much more complicated.",
+    "start": "46:28.00"
+  },
+  {
+    "text": "But once we get that, we'll kind of point out how the argument changes if your prior is zero at some spaces, some places.",
+    "start": "46:39.00"
+  },
+  {
+    "text": "But for now, the important thing is to remember that or to realize that this power of epsilon is important.",
+    "start": "46:45.00"
+  },
+  {
+    "text": "OK, so we've done regular, we've done strictly.",
+    "start": "46:52.00"
+  },
+  {
+    "text": "So we've done regular and we've done what do I call it minimally singular.",
+    "start": "46:56.00"
+  },
+  {
+    "text": "If I call what about like everything else? Well, everything else could be as complicated as you like, basically.",
+    "start": "47:00.00"
+  },
+  {
+    "text": "And yeah, we might get something that has a zero set of the loss that's well behaved or we might get something that has a zero set of the loss that's like somewhat well behaved like this is just like a basic crossing.",
+    "start": "47:07.00"
+  },
+  {
+    "text": "Or we might get some zero set of the loss that's like badly behaved that we want to try and control.",
+    "start": "47:19.00"
+  },
+  {
+    "text": "And what's the general theorem? Well, the general theorem is that the leading order behavior, we get a power law in epsilon.",
+    "start": "47:25.00"
+  },
+  {
+    "text": "We also have an extra minus negative log term.",
+    "start": "47:34.00"
+  },
+  {
+    "text": "That's like didn't appear in our first two cases that didn't appear because, well, mu was just equal to one in those two cases.",
+    "start": "47:38.00"
+  },
+  {
+    "text": "And so that time disappeared. But this epsilon is going to shrink more slowly than this minus log term.",
+    "start": "47:47.00"
+  },
+  {
+    "text": "So like the thing we would like mostly care about is the is the epsilon.",
+    "start": "47:57.00"
+  },
+  {
+    "text": "OK, and I'm going to call Lambda the local learning coefficient.",
+    "start": "48:05.00"
+  },
+  {
+    "text": "This is the main definition. I'm going to call mu the local multiplicity.",
+    "start": "48:08.00"
+  },
+  {
+    "text": "And you can replace the word local with global by just taking your ball to be all of parameter space.",
+    "start": "48:13.00"
+  },
+  {
+    "text": "And then it's going to be actually the learning coefficient that's associated to the most degenerate point.",
+    "start": "48:20.00"
+  },
+  {
+    "text": "So like this volume scaling here, this leading order, this lambda and mu are real property or properties of like a local minimum.",
+    "start": "48:26.00"
+  },
+  {
+    "text": "But if you have multiple local minima within your region that you're taking the volume of, then it's just going to be those going to be the properties of the most degenerate minimum in that region.",
+    "start": "48:35.00"
+  },
+  {
+    "text": "Question. Can't you just write it as a series and take the lowest power? Yeah.",
+    "start": "48:47.00"
+  },
+  {
+    "text": "This lambda is a real log canonical threshold for our geometry that comes from resolving singularities.",
+    "start": "48:56.00"
+  },
+  {
+    "text": "If those words mean anything to you, then great. If not, you'll find out what they mean later.",
+    "start": "49:02.00"
+  },
+  {
+    "text": "But this is the like the big theorem. Something to point out is that lambda is rational.",
+    "start": "49:08.00"
+  },
+  {
+    "text": "It's like not obvious that it should be rational at all when you just like look at this.",
+    "start": "49:12.00"
+  },
+  {
+    "text": "This is basically a fact of your loss being real analytic.",
+    "start": "49:17.00"
+  },
+  {
+    "text": "I'm not saying that you are not going to get a form of the volume scaling if your loss is not real analytic.",
+    "start": "49:21.00"
+  },
+  {
+    "text": "I'm just saying it like might not look like this. So we can't define a reasonable lambda.",
+    "start": "49:27.00"
+  },
+  {
+    "text": "Like if you found some form of volume scaling for a non-analytic real analytic function or loss function that gave you epsilon to the square root of two, then I think it's like perfectly reasonable to call say that your local learning coefficient in that case was like the square root of two.",
+    "start": "49:30.00"
+  },
+  {
+    "text": "I just can't guarantee that you're going to get a form like this for me to be able to give you a definition.",
+    "start": "49:45.00"
+  },
+  {
+    "text": "And OK, because of uniqueness, well, we've already found that lambda is D over two and mu equals one in the regular case.",
+    "start": "49:50.00"
+  },
+  {
+    "text": "And lambda is R over two and mu equals one in the minimally singular case. And we already did this. OK, yes.",
+    "start": "49:56.00"
+  },
+  {
+    "text": "It's the most singular part to you, the intersection point. The intersection point. Yeah.",
+    "start": "50:07.00"
+  },
+  {
+    "text": "And actually, this is a case where your local learning coefficient is the same at all of these minima, including the most degenerate one.",
+    "start": "50:15.00"
+  },
+  {
+    "text": "But the multiplicity goes up to two at this point. So that's like somewhere you can start thinking about like what multiplicity like it is really.",
+    "start": "50:22.00"
+  },
+  {
+    "text": "Say again. Is the multiplicity just the sum of the powers of the variables? No.",
+    "start": "50:33.00"
+  },
+  {
+    "text": "Yeah, again. Yeah, such that mu appears. Yeah.",
+    "start": "50:43.00"
+  },
+  {
+    "text": "This example, L equals we had before AB squared. Then you have the zero set. So W zero looks like this.",
+    "start": "50:52.00"
+  },
+  {
+    "text": "The origin is has a has multiplicity of two and multiplicity of one everywhere else.",
+    "start": "51:04.00"
+  },
+  {
+    "text": "And the local learning coefficient. Well, the local learning coefficient at a point like this can everyone see, by the way, this too low.",
+    "start": "51:18.00"
+  },
+  {
+    "text": "Let me draw the local learning coefficient around a point like this. Well, what are here? Well, B is two or in two dimensional parameter space.",
+    "start": "51:25.00"
+  },
+  {
+    "text": "I have one. My the dimension or the local dimension like around here of my zero set is one. And so lambda equals the which is two minus one over two.",
+    "start": "51:40.00"
+  },
+  {
+    "text": "So this is lambda equals a half. And every point away from the origin mu equals one at the origin mu equals two.",
+    "start": "51:54.00"
+  },
+  {
+    "text": "So I think this is like a useful example to keep in mind. Cool. So lambda measures the degeneracy at the minimum.",
+    "start": "52:06.00"
+  },
+  {
+    "text": "And you can think of two lambda as some kind of effective dimension for exactly the reasons that I said. Yeah.",
+    "start": "52:13.00"
+  },
+  {
+    "text": "So with the power equal to zero, it's the rank in W is the rank of the Hessian. It's the number of quadratic directions. That's it. Yeah.",
+    "start": "52:18.00"
+  },
+  {
+    "text": "OK, you can prove some bounds on this, which I think you do the upper bound in exercise. The lambda is always bounded between the rank of the Hessian divided by two and the dimension of your parameter space divided by two.",
+    "start": "52:30.00"
+  },
+  {
+    "text": "Most of the time that lower bound tells you nothing because your rank of the Hessian is just zero because we just have a lot of degeneracies.",
+    "start": "52:43.00"
+  },
+  {
+    "text": "So this is like not super useful. But it's useful to note that we can only get more degenerate than the least degenerate case.",
+    "start": "52:49.00"
+  },
+  {
+    "text": "It's like good sanity check that we've done something sensible. OK, cool. And this is the same thing.",
+    "start": "52:55.00"
+  },
+  {
+    "text": "Like you can use like the more spot coordinates for this one and you can use just like a quadratic approximation for the upper bound.",
+    "start": "53:03.00"
+  },
+  {
+    "text": "And basically everything tracks. OK, so now some interpretations we can this interpretation is from the local learning coefficient paper from twenty twenty four from Edmond Lau and Zach Furman.",
+    "start": "53:09.00"
+  },
+  {
+    "text": "So we've already said that we're thinking about our loss being less than epsilon. But what if I'm in a situation now where I want to I'm like I have I know I'm in a region of parameter space with a loss less than epsilon.",
+    "start": "53:23.00"
+  },
+  {
+    "text": "But I want to get to a region of parameter space with a loss of less than epsilon over two. And you can ask how much like information is needed.",
+    "start": "53:35.00"
+  },
+  {
+    "text": "And the important thing here is we're thinking about we're going to be thinking about like log base two because every one you can think of one piece of information is saying, am I in this region or this region?",
+    "start": "53:43.00"
+  },
+  {
+    "text": "And you can keep dividing your parameter space into an ask, am I in this region now or this region now? And the way that we're going to define this is based on the ratio of volumes around parameters less than epsilon and parameters less than epsilon over two.",
+    "start": "53:52.00"
+  },
+  {
+    "text": "OK, if I just plug in my volume scaling before we had negative log, but that can just go inside and become one over epsilon.",
+    "start": "54:08.00"
+  },
+  {
+    "text": "So don't worry about that. And I can just do some basic manipulation. The epsilon to the lambdas cancel, the Cs cancel two to the lambda on the one over two to the lambda just comes out the front.",
+    "start": "54:17.00"
+  },
+  {
+    "text": "And then the one plus order one, you can do some like binomial thing and it just becomes one plus order one on the top.",
+    "start": "54:29.00"
+  },
+  {
+    "text": "And we see that the leading order looks like this as epsilon is going to zero, I should add, which as epsilon goes to zero, you can evaluate this limit. It goes to one.",
+    "start": "54:36.00"
+  },
+  {
+    "text": "And so we get that this goes to the fraction of the volumes goes to two over lambda. And so if I take my logarithms, then we can see that for some small tolerance epsilon, the log of the ratio of these volumes is approximately lambda or goes to lambda as epsilon goes to zero.",
+    "start": "54:47.00"
+  },
+  {
+    "text": "But I'm just going to, if we like consider epsilon being small. So this is like one interpretation is kind of how much more information do I need to go from knowing that I'm within epsilon of my true pram or within a loss of epsilon to a loss of less than epsilon over two.",
+    "start": "55:04.00"
+  },
+  {
+    "text": "And this is a useful thing to think about.",
+    "start": "55:22.00"
+  },
+  {
+    "text": "Okay, time for some statistics.",
+    "start": "55:29.00"
+  },
+  {
+    "text": "Everyone's favorite thing.",
+    "start": "55:45.00"
+  },
+  {
+    "text": "It's funny to be going from doing all everything we just did to like very basic statistics and this is probably going to be like more new for most of you or something.",
+    "start": "55:48.00"
+  },
+  {
+    "text": "But also this lecture is okay, the last lecture I gave on Tuesday, so it was like very well rehearsed.",
+    "start": "55:58.00"
+  },
+  {
+    "text": "This I made the slides yesterday, so it's like far less rehearsed. So we'll see what happens.",
+    "start": "56:04.00"
+  },
+  {
+    "text": "But I get to give it on Tuesday again.",
+    "start": "56:08.00"
+  },
+  {
+    "text": "So you guys like you're the test and then it will go well on Tuesday and the last lecture went well on Tuesday.",
+    "start": "56:10.00"
+  },
+  {
+    "text": "That was the test and now it's you guys. Okay, so what we're now going to talk about learning in particular Bayesian inference and the main object we're going to care about is the free energy, which you might have seen yesterday as well.",
+    "start": "56:15.00"
+  },
+  {
+    "text": "Not yesterday, two days ago as well in your physics of deep learning.",
+    "start": "56:27.00"
+  },
+  {
+    "text": "I'm a bit worried that this might be a slightly different definition.",
+    "start": "56:30.00"
+  },
+  {
+    "text": "I had a brief like scan of the notes that you guys looked at, but I didn't look in detail and I think what I'm going to define is like the equilibrium free energy or something, which might be a bit different to the thing that you saw.",
+    "start": "56:34.00"
+  },
+  {
+    "text": "But yeah, maybe those of you that paid attention in the physics of deep learning and pay attention now will be able to like tell me what the difference is between the free energies that you define then and I'm going to define now.",
+    "start": "56:44.00"
+  },
+  {
+    "text": "Okay, so what did we do in the last lecture? Well, we define the density of states and we computed some expansion that looked like this, which gave us the expansion of the volume as epsilon tends to zero.",
+    "start": "56:58.00"
+  },
+  {
+    "text": "Now, we don't need to worry about volumes. Now we can just focus on the density of states, which is going to give us all the expansions that we want in Bayesian inference.",
+    "start": "57:13.00"
+  },
+  {
+    "text": "Okay, what's Bayesian inference?",
+    "start": "57:21.00"
+  },
+  {
+    "text": "Well, we're moving to the world of statistics. So now everything is going to be distributions. These are all probability distributions. Now, what are we doing?",
+    "start": "57:25.00"
+  },
+  {
+    "text": "Well, we're going to consider all of our data in this lecture to be IID. So this is identically independent and identically distributed.",
+    "start": "57:34.00"
+  },
+  {
+    "text": "So this is like what I was saying about our data coming from some underlying distribution queue.",
+    "start": "57:45.00"
+  },
+  {
+    "text": "So far, we've been talking about input outputs, x, y. Sometimes we're going to talk about conditional distributions. So we're going to say that we have some output, some distribution on y, conditional on some inputs x.",
+    "start": "57:51.00"
+  },
+  {
+    "text": "In the end, we can just think of some joint distribution queue being a distribution over inputs and outputs.",
+    "start": "58:04.00"
+  },
+  {
+    "text": "And you can marginalize over inputs to get the outputs or do whatever you want here. But in general, I'm writing x, but really these might be pairs x, y for input outputs.",
+    "start": "58:10.00"
+  },
+  {
+    "text": "And I'm going to consider a statistical model. This is very similar to my parameterization map that I had before in neural networks.",
+    "start": "58:20.00"
+  },
+  {
+    "text": "But now my parameter space is going to parameterize a family of distributions which are given by probability densities P sub w.",
+    "start": "58:32.00"
+  },
+  {
+    "text": "OK, this is the basic setup and these P sub w distributions we will see on the next slide can come from a parameterization of a neural network.",
+    "start": "58:42.00"
+  },
+  {
+    "text": "But in general, these are the objects we're going to study. And I'm going to define the population and empirical negative log likelihood to be these things here.",
+    "start": "58:50.00"
+  },
+  {
+    "text": "If we focus on the empirical one, forget the negative sign and let's push the sum into the log, then you're going to get a product of P of x i.",
+    "start": "59:00.00"
+  },
+  {
+    "text": "Because x i's are all independent, this is just P of D of all of the data.",
+    "start": "59:13.00"
+  },
+  {
+    "text": "And so this is like the probability that our model is assigning to the data, given some w. So I pick a w and I say, given my w, I get some probability distribution within the family that I picked.",
+    "start": "59:21.00"
+  },
+  {
+    "text": "And I'm saying, how well does that probability distribution predict the data? Like what probability does it assign to the data?",
+    "start": "59:35.00"
+  },
+  {
+    "text": "If it was a good model for the data, it should assign a very high probability to this data actually occurring.",
+    "start": "59:41.00"
+  },
+  {
+    "text": "And if I want to think about this as like a loss or something, then you should instead of trying to maximize, you should try and minimize. Log doesn't change anything to maximizing or minimizing.",
+    "start": "59:47.00"
+  },
+  {
+    "text": "So really what we're trying to do when we're trying to do statistical inference is we're trying to find which parameter w gives me a distribution Pw that is a good approximate approximation to my true distribution Q.",
+    "start": "59:56.00"
+  },
+  {
+    "text": "There's a bit like function approximation, but done in the world of distributions. And really what we're trying to do is minimize this negative log likelihood.",
+    "start": "60:14.00"
+  },
+  {
+    "text": "This is just like an empirical average. So we can define the population version where we just take the expectation over Q.",
+    "start": "60:23.00"
+  },
+  {
+    "text": "Are you assuming anything about the space x lives in tokens or Rd?",
+    "start": "60:32.00"
+  },
+  {
+    "text": "The space, oh, like input output, it depends what you're doing, right? Like you might be. No, no, no, no. Right now we're not assuming anything.",
+    "start": "60:39.00"
+  },
+  {
+    "text": "OK, how do we go from neural networks to statistical models? So there's like loads of ways to do this.",
+    "start": "60:47.00"
+  },
+  {
+    "text": "One way is we can have some inputs x in whatever space you want to take your inputs in.",
+    "start": "60:52.00"
+  },
+  {
+    "text": "These are going to your parameterization map, Fw, normally just gives you output.",
+    "start": "60:59.00"
+  },
+  {
+    "text": "If we want a statistical model, well, we can just say that our output is like our input plus some Gaussian noise with some covariance matrix.",
+    "start": "61:05.00"
+  },
+  {
+    "text": "And well, if we just this makes y into a random variable conditional on x. So this is like a conditional gives us conditional distribution Pw of y given x.",
+    "start": "61:14.00"
+  },
+  {
+    "text": "And because this is epsilon is normal and you're just doing a translation of like a normal distribution, you get another normal distribution.",
+    "start": "61:26.00"
+  },
+  {
+    "text": "This notation I'm using over here, n of y, then like bar FX sigma. This is just the probability density for the normal distribution where y is like the variable.",
+    "start": "61:33.00"
+  },
+  {
+    "text": "And then Fw x is the mean and sigma is the covariance. So this is a multi variable Gaussian distribution.",
+    "start": "61:45.00"
+  },
+  {
+    "text": "And if we compute the negative log likelihood using this, do the calculation, you need to do a bunch of Gaussian things.",
+    "start": "61:52.00"
+  },
+  {
+    "text": "You end up getting that this looks like the mean squared error plus a constant.",
+    "start": "62:04.00"
+  },
+  {
+    "text": "So this is like seems to be like pretty good model in distribution world of what we were doing in function world before where minimizing the negative log likelihood in this setup of going from functions to distributions is the same thing as minimizing the mean squared error, which is exactly how we defined our loss before.",
+    "start": "62:09.00"
+  },
+  {
+    "text": "So this is like the per example loss where I index is the examples constant doesn't do anything. So we don't need to worry about that.",
+    "start": "62:27.00"
+  },
+  {
+    "text": "So this is just like mapping what we did earlier to what we're doing now. Sometimes we call instead of the parameter function map. This was Fw, we might call Pw the parameter distribution map.",
+    "start": "62:35.00"
+  },
+  {
+    "text": "This is one of those cases where if you want to take the derivative with respect to W, things get complicated because tangent space like Pw is a space of distributions.",
+    "start": "62:46.00"
+  },
+  {
+    "text": "So this is somehow your inputs need to be all your entries need to be like positive.",
+    "start": "62:56.00"
+  },
+  {
+    "text": "And so this is like not strictly like the whole of RK. And so we might have some weird tangent space things going on.",
+    "start": "63:02.00"
+  },
+  {
+    "text": "I'm not going to like deal with that. But if you want to think about it, you can.",
+    "start": "63:08.00"
+  },
+  {
+    "text": "OK, now the question is, how do we tell when if I have some true distribution Q and I have my some distribution that I'm approximating Q with Pw,",
+    "start": "63:11.00"
+  },
+  {
+    "text": "how do I know what Pw is a good approximation to Q? Well, OK, I want trying to minimize this negative log likelihood.",
+    "start": "63:24.00"
+  },
+  {
+    "text": "There's information theory tells us that there's something called the KL divergence, which measures how well that how close are two distributions given I know some stuff about one distribution.",
+    "start": "63:32.00"
+  },
+  {
+    "text": "How much like information do I need to like tell if I'm actually in a different distribution or something?",
+    "start": "63:43.00"
+  },
+  {
+    "text": "OK, I don't know any information theory, but this is like my understanding KL divergence.",
+    "start": "63:48.00"
+  },
+  {
+    "text": "You could there's like a different definition, but I think since we've already written down what L is, the easiest way for me to do this is you can like write down a different definition and prove its equivalent to this.",
+    "start": "63:53.00"
+  },
+  {
+    "text": "But I'm just going to like give it to you that the KL divergence is just our negative log likelihood.",
+    "start": "64:03.00"
+  },
+  {
+    "text": "Take away the expectation of log of Q of X and notice that, OK, I don't know why it's written Q of X.",
+    "start": "64:11.00"
+  },
+  {
+    "text": "I think X is meant to be distributed according to Q and this is meant to be X megafact expectation of log of X.",
+    "start": "64:25.00"
+  },
+  {
+    "text": "That would make more sense. OK, ignore the Q inside the log.",
+    "start": "64:31.00"
+  },
+  {
+    "text": "But the point is that this S term here is just independent of W.",
+    "start": "64:36.00"
+  },
+  {
+    "text": "And so minimizing L is the same thing as minimizing the KL divergence.",
+    "start": "64:41.00"
+  },
+  {
+    "text": "But this time, if Q is equal to P of W, you can show that the KL is equal to zero.",
+    "start": "64:49.00"
+  },
+  {
+    "text": "And so you can just think of this as remember before, we will let L be some population, some population loss and then we just like redefined it using K so that its minimum point was zero.",
+    "start": "64:58.00"
+  },
+  {
+    "text": "Like you can just think of this as doing exactly the same thing.",
+    "start": "65:10.00"
+  },
+  {
+    "text": "And I'm going to say that a model is realizable if we can pick some W star that gives us Q. Yes.",
+    "start": "65:15.00"
+  },
+  {
+    "text": "Shouldn't it be log Q of X so the minus sign works out?",
+    "start": "65:20.00"
+  },
+  {
+    "text": "Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yes. Yes. OK. Ignore me. I said the wrong thing before. Yeah.",
+    "start": "65:24.00"
+  },
+  {
+    "text": "On the previous slide, a sigma squared constant and independent of the weights. Yes.",
+    "start": "65:33.00"
+  },
+  {
+    "text": "Oh, like in reality. Wait.",
+    "start": "65:44.00"
+  },
+  {
+    "text": "Right. Yes. Yeah. There's subtlety here. I haven't thought deeply about this exact problem.",
+    "start": "65:52.00"
+  },
+  {
+    "text": "But like, yeah, this is like the normal way that people like do the thing. But you can like pick holes in it probably.",
+    "start": "66:01.00"
+  },
+  {
+    "text": "I'm not a statistician. So this is like my my best effort teaching you stats. OK, cool. Well, we can just define exactly as we did before.",
+    "start": "66:08.00"
+  },
+  {
+    "text": "And then we actually get that K of W is equal to this failed divergence.",
+    "start": "66:22.00"
+  },
+  {
+    "text": "Like the point is that I'm just trying to show you all of the analogs of exactly what we did before, but in the world of distributions.",
+    "start": "66:26.00"
+  },
+  {
+    "text": "But really, you can just think of these as like, L is some loss thing that tells you how good, how bad or how good W is.",
+    "start": "66:32.00"
+  },
+  {
+    "text": "And then K is the same thing, but just like we sent it at zero conventions from before.",
+    "start": "66:40.00"
+  },
+  {
+    "text": "We can pick a minimum and set W zero to be this point where K is zero. Same thing. A regular.",
+    "start": "66:47.00"
+  },
+  {
+    "text": "Regular. This time I'm talking about a regular statistical model is one where the Hessian of L is positive definite in the case where we're realizable, realizable, meaning that there is some W star that makes P of W star equal to Q.",
+    "start": "66:55.00"
+  },
+  {
+    "text": "So we can actually get to our true distribution within our hypothesis class of possible models.",
+    "start": "67:15.00"
+  },
+  {
+    "text": "Then this is just equal to the Fisher information matrix, which I'm not going to define for you.",
+    "start": "67:22.00"
+  },
+  {
+    "text": "But if you've heard of Fisher information matrices before, you might see in like S.L.T. that we define singular statistical models as ones where the Fisher information matrix is not invertible at the minimum.",
+    "start": "67:26.00"
+  },
+  {
+    "text": "That is true, but only in this realizable case where we can actually achieve Q within our class.",
+    "start": "67:37.00"
+  },
+  {
+    "text": "In the case where we can't achieve Q within our class, well, the equivalent thing to do here is to talk about the Hessian, which is why we've been talking about it all day.",
+    "start": "67:43.00"
+  },
+  {
+    "text": "So if you read the first big textbook in singular learning theory, it's not going to talk about the Hessian. It's going to talk about the Fisher information matrix.",
+    "start": "67:51.00"
+  },
+  {
+    "text": "If you read the second big book in singular learning theory, which generalizes the results of the first book to the non realizable case, then it starts talking about Hessian.",
+    "start": "67:57.00"
+  },
+  {
+    "text": "So we just like save ourselves time and having to worry about what Fisher information is.",
+    "start": "68:05.00"
+  },
+  {
+    "text": "And then the same thing, minimally singular and strictly singular is what we spoke about before with the smooth sub manifolds.",
+    "start": "68:11.00"
+  },
+  {
+    "text": "And so all of the kind of formalisms that we were talking about kind of carry over, you just have to remember that W now parameterizes a space of distributions, not a space of functions.",
+    "start": "68:16.00"
+  },
+  {
+    "text": "Okay. What's Bayesian inference? Bayesian inference says we start with a probability distribution over all of our parameters.",
+    "start": "68:28.00"
+  },
+  {
+    "text": "We have some parameter space, which we're going to take to be compact today as we've been doing all day.",
+    "start": "68:37.00"
+  },
+  {
+    "text": "And we're saying that each parameter has in W has some probability initially of being the actual one that we want for our neural network.",
+    "start": "68:41.00"
+  },
+  {
+    "text": "So instead of doing what we like, you know, might do in an actual training, which is initialize our parameters to be at some point in parameter space, we're saying we have some uncertainty about initially about which point in W is going to be the one that we want.",
+    "start": "68:53.00"
+  },
+  {
+    "text": "And so we're going to give some distribution, quantifying that uncertainty.",
+    "start": "69:07.00"
+  },
+  {
+    "text": "Normally you just take this to be like Gaussian around the origin or something like that.",
+    "start": "69:10.00"
+  },
+  {
+    "text": "And then every time we see a data point, so we're going to sample data points from, uh, from Q.",
+    "start": "69:14.00"
+  },
+  {
+    "text": "Okay. I've like changed things a little bit here where I've written Q to the end.",
+    "start": "69:20.00"
+  },
+  {
+    "text": "This just means that each X comes from Q.",
+    "start": "69:24.00"
+  },
+  {
+    "text": "Every time we see a data point, we're going to take a prior and we're going to update it.",
+    "start": "69:28.00"
+  },
+  {
+    "text": "And we're going to use that information, use Bayes, apply Bayes rule to get us a new distribution over all of parameter space that tells us how confident we are in each of the parameters being a good fit for the neural network.",
+    "start": "69:33.00"
+  },
+  {
+    "text": "So the difference in thinking here is that you're always keeping track of your uncertainty that comes from your, the fact.",
+    "start": "69:45.00"
+  },
+  {
+    "text": "Yeah, you're always keeping track of your uncertainty as you see more data.",
+    "start": "69:52.00"
+  },
+  {
+    "text": "And after n data points, so after seeing all of the, uh, dn, we're going to get to some distribution over parameter space given by this formula.",
+    "start": "69:56.00"
+  },
+  {
+    "text": "Um, where P of dn is the probability that our model, so where we fix W,",
+    "start": "70:07.00"
+  },
+  {
+    "text": "assigned to all of the data and you can rewrite that. So P of dn is just this product of P's of Xi by the independence assumption.",
+    "start": "70:16.00"
+  },
+  {
+    "text": "And if you want to, you can just like work through to show that this is equal to e to the negative n ln, remembering that ln was a negative log likelihood.",
+    "start": "70:26.00"
+  },
+  {
+    "text": "Um, so this was like ln, I'll write it down so you can see minus one over n, so ln of W minus nl, uh, one over n, the sum of log P W Xi, where this is i equals one to n.",
+    "start": "70:36.00"
+  },
+  {
+    "text": "So you can just see you plug that in and you get the same thing. Uh, the log does nice things with the exponential and the product and the sum.",
+    "start": "70:59.00"
+  },
+  {
+    "text": "Um, and now we look like some Boltzmann thing from physics that you might have seen if you're a physicist.",
+    "start": "71:06.00"
+  },
+  {
+    "text": "Okay. Uh, what's this on the bottom where we have a distribution, so we need to make sure it's normalized, so it integrates to one.",
+    "start": "71:12.00"
+  },
+  {
+    "text": "So we just divide by the integral of this thing. And we call this zn, there's like loads of different words, the evidence or the partition function, or you might call it the marginal likelihood.",
+    "start": "71:18.00"
+  },
+  {
+    "text": "Those are the three words that I know for it. Um, I'm going to kind of use partition function mainly today.",
+    "start": "71:27.00"
+  },
+  {
+    "text": "And the free energy, we're going to define as negative log of this denominator. Um, okay.",
+    "start": "71:34.00"
+  },
+  {
+    "text": "And any questions so far? Cool. Yes.",
+    "start": "71:42.00"
+  },
+  {
+    "text": "Yes. Yes. Yeah. This is what I say. I don't know what free energy not equilibrium looks like. I don't haven't done physics, but, um, from what I do know is that this is the equilibrium one.",
+    "start": "71:48.00"
+  },
+  {
+    "text": "Someone can enlighten me later about what non equilibrium free energy is.",
+    "start": "72:03.00"
+  },
+  {
+    "text": "Okay. So this is free energy. We, this is integrating over all of parameter space, but we could define some like local version of this partition function and some local version of the free energy by just integrating over some subset of parameter space.",
+    "start": "72:08.00"
+  },
+  {
+    "text": "And this is what I'm going to define here. I'm going to say for some region you which might be all of parameter space, but it might be something less.",
+    "start": "72:26.00"
+  },
+  {
+    "text": "I'm going to say that the local partition function and local free energy are exactly what they were before. But here I'm just instead of writing P W of D and I'm just using the exponential form of that likelihood term.",
+    "start": "72:32.00"
+  },
+  {
+    "text": "And the local free energy is exactly the same. Note that this does this is not the same as doing Bayesian inference on a subset you because our prior is not normalized on you.",
+    "start": "72:46.00"
+  },
+  {
+    "text": "Our prior is only normalized on our whole space. Okay, but that would just change this. You've just got to normalize the price. So you just change it by a constant factor and all will be fine.",
+    "start": "73:00.00"
+  },
+  {
+    "text": "And then that changes the free energy by a additive constant because the factor comes out of the log. Don't worry too much about that. It's going to turn out that what we're going to care about is expanding the free energy up to constant order terms.",
+    "start": "73:10.00"
+  },
+  {
+    "text": "So anything constant order you can just forget about.",
+    "start": "73:23.00"
+  },
+  {
+    "text": "Okay, what does this mean? Well, I can write my posterior distribution as Z N of U divided by Z N. I'm sorry, this is my posterior distribution integrated over you.",
+    "start": "73:28.00"
+  },
+  {
+    "text": "So if I go back to my posterior, if I integrate this over the region U, then the top bit is going to be Z N of U. Okay, so I'm going to write pi N of U to mean the posterior integrated over you.",
+    "start": "73:45.00"
+  },
+  {
+    "text": "And then I can write that as this fraction, which means that I can take the log odds. So this is the log of the ratio of probability mass assigned to two different regions.",
+    "start": "74:04.00"
+  },
+  {
+    "text": "And I can write this as log pi N minus of U minus log pi N of V log pi N of U is this thing log pi N of V is this thing with a U replaced with a V.",
+    "start": "74:16.00"
+  },
+  {
+    "text": "I take the log and then the Z N cancel out and I'm just left with the free energy of V minus the free energy of U. Okay, what what on earth does this mean?",
+    "start": "74:28.00"
+  },
+  {
+    "text": "This means that if the probability assigned to region U is greater than, well, let's do it the other way around.",
+    "start": "74:37.00"
+  },
+  {
+    "text": "If the free energy of V is greater than the free energy of U of these regions, then the right hand side is positive. When is the right hand side positive? Well, it's when this fraction is greater than one.",
+    "start": "74:47.00"
+  },
+  {
+    "text": "And so the probability assigned to region U must be bigger than the probability assigned to region V. Okay, let's like trace that backwards.",
+    "start": "75:04.00"
+  },
+  {
+    "text": "Larger free energy, if one region has a larger free energy than another region, then it has less probability mass assigned to it.",
+    "start": "75:15.00"
+  },
+  {
+    "text": "All the way around, if a region has a smaller free energy than the other region, then it's going to have a larger probability mass.",
+    "start": "75:24.00"
+  },
+  {
+    "text": "So you can think of if our posterior is going to like concentrate eventually around some region of parameter space, then in the limit as N gets really big, this parameter space is going to have the lowest free energy compared to all other regions that we might partition our parameter space into.",
+    "start": "75:32.00"
+  },
+  {
+    "text": "And this is going to be important. So we can see Bayesian inference as like free energy minimization if we think about our region like partitioned. Yes.",
+    "start": "75:55.00"
+  },
+  {
+    "text": "By free energy minimization, do you mean training or going straight to equilibrium? Yes. Yeah.",
+    "start": "76:05.00"
+  },
+  {
+    "text": "Yes, I think so. That's how I think. Yeah. Yeah. It's like at the end, as N has gone all the way to infinity and we've like our posterior has moved around and it's kind of shifted our probability mass around.",
+    "start": "76:20.00"
+  },
+  {
+    "text": "In the end, it's going to like end up at the place and it's going to like settle down where the free energy is.",
+    "start": "76:35.00"
+  },
+  {
+    "text": "How should we read the probability mass at the end? The chance of landing on these parameters?",
+    "start": "76:40.00"
+  },
+  {
+    "text": "What the probability mass represents. Just like which parameters fit our learning problem well.",
+    "start": "76:49.00"
+  },
+  {
+    "text": "You can show that the posterior concentrates around like the maximum likelihood in the infinite data limit.",
+    "start": "76:58.00"
+  },
+  {
+    "text": "And so it's kind of going to this like minimum negative log likelihood sort of like points in parameter space, which were exactly the points that were minimizing this squared error.",
+    "start": "77:07.00"
+  },
+  {
+    "text": "So this is the same thing as like thinking about like learning is minimizing squared error. Yeah.",
+    "start": "77:18.00"
+  },
+  {
+    "text": "But it's not what we're going to show is the way that this like imagine that I have some population loss landscape that has some minimum set.",
+    "start": "77:24.00"
+  },
+  {
+    "text": "That is the cross like my this time my L our classic one is a B squared.",
+    "start": "77:34.00"
+  },
+  {
+    "text": "You can imagine that the posterior is going to like concentrate around these points in parameter space as N goes infinity.",
+    "start": "77:42.00"
+  },
+  {
+    "text": "But what we're going to show is that actually the posterior will put more mass around the more degenerate points.",
+    "start": "77:49.00"
+  },
+  {
+    "text": "But we're going to get there. This is the and it's not so in the regular case when you have a regular minimum that's just quadratic.",
+    "start": "77:56.00"
+  },
+  {
+    "text": "You can show that the posterior is asymptotically normal concentrating around the minimum of this quadratic bowl.",
+    "start": "78:05.00"
+  },
+  {
+    "text": "What singular learning theory does is says if we take away this assumption, then what does what's the asymptotic behavior of the posterior?",
+    "start": "78:15.00"
+  },
+  {
+    "text": "And this is where things get messy and you like read the read Martin now they work and they like this is like the point original motivation behind singular learning theory is like the asymptotics of the posterior distribution.",
+    "start": "78:24.00"
+  },
+  {
+    "text": "Yes. Yeah. We talk about posterior in this case.",
+    "start": "78:34.00"
+  },
+  {
+    "text": "What's the prior here? Okay. Yeah. What's the prior?",
+    "start": "78:43.00"
+  },
+  {
+    "text": "Wait, this is like independent of prior because in the infinite data limit doesn't really matter what you could use a uniform prior and get the same result.",
+    "start": "78:51.00"
+  },
+  {
+    "text": "Maybe there's some pathological ones that you should avoid. Yeah. Put it uniform. Put it Gaussian like you start with some prior in the infinite data limit.",
+    "start": "79:00.00"
+  },
+  {
+    "text": "Your posterior will evolve and like eventually if your negative log likelihood has one minimum and that minimum and it's quadratic around that minimum, then your posterior is just going to be asymptotically normal around that minimum.",
+    "start": "79:11.00"
+  },
+  {
+    "text": "And then the variance is going to shrink down like around it. And then in the absolute limit, it's just going to give you single points with like delta around the exact minimum.",
+    "start": "79:25.00"
+  },
+  {
+    "text": "But for now, we just think of like we have a prior and we like evolve it and we're trying to see like in the end in the limit, which regions of parameter space is this is our posterior giving more mass to.",
+    "start": "79:37.00"
+  },
+  {
+    "text": "And the way we're going to compare this is by looking at the free energy again in this limit of each of these regions in parameter space.",
+    "start": "79:52.00"
+  },
+  {
+    "text": "Okay. How long do I have? Not long. So this is the free energy formula. And yes, as n goes to infinity, this thing is going to go to infinity leading orders n.",
+    "start": "80:01.00"
+  },
+  {
+    "text": "But we're now going to do some things like think about the finite n ratio. Okay. How do I think about this?",
+    "start": "80:15.00"
+  },
+  {
+    "text": "If you look at any SLT resources online, you're going to see like stuff that looks like this. You're going to say they're going to say things like, okay, the free energy of some region, they might probably won't call it region of view.",
+    "start": "80:21.00"
+  },
+  {
+    "text": "They'll just say the free energy of like the whole of parameter space is governed by how well your minimum fits the data plus the learning coefficient times log n.",
+    "start": "80:33.00"
+  },
+  {
+    "text": "And then they kind of throw away low or lower order terms. One thing that you could do is think about the complexity penalty actually including all the lower order terms.",
+    "start": "80:47.00"
+  },
+  {
+    "text": "This is just kind of like the leading part of the complexity penalty. We've like officially we know about the mu minus the mu terms as well, the log log n terms.",
+    "start": "80:55.00"
+  },
+  {
+    "text": "And because we're thinking about the posterior eventually going to parts of the parameter space that have the lowest free energy associated to them in the limit, then okay.",
+    "start": "81:04.00"
+  },
+  {
+    "text": "In the limit, this just means minimize the loss, right? Minimize out, ignore anything like the complexity penalty, ignore your learning coefficient and just find the parameters that give you minimum negatively log likelihood.",
+    "start": "81:22.00"
+  },
+  {
+    "text": "Problem is, what happens if there are lots of parameters that have minimum negative log likelihood? Well, then we need to look at the next order in the expansion.",
+    "start": "81:36.00"
+  },
+  {
+    "text": "And we see that the regions that have a lower learning coefficient will have a lower smaller free energy. And this is how you justify you say things. Okay. And if those are the same, then we go to the next term, which is mu.",
+    "start": "81:45.00"
+  },
+  {
+    "text": "And because of this naughty negative here, we actually need to maximize mu rather than minimize mu if we want to think about regions with lowest free energy.",
+    "start": "82:01.00"
+  },
+  {
+    "text": "And so if I have my our favorite example, our minimum here, well, a region around the origin is going to have a in the limit, a smaller free energy than like some region around points which have a lower multiplicity.",
+    "start": "82:12.00"
+  },
+  {
+    "text": "If you had, you know, some people think about they draw pictures like they draw things like this for the minimum set. And what they're trying to represent by this is that this minimum over here.",
+    "start": "82:32.00"
+  },
+  {
+    "text": "So this I'm drawing W zero, they're trying to represent that this point here, they has like a lower learning coefficient or a higher multiplicity. And the Bayesian posterior is going to concentrate around this point over any other point that we might be able to that we might take.",
+    "start": "82:49.00"
+  },
+  {
+    "text": "And this is the like relationship between the geometry that we saw earlier. It's kind of magical that like this geometry comes into this expansion of the free energy, which is related to Bayesian inference.",
+    "start": "83:09.00"
+  },
+  {
+    "text": "And for regular models where we have our Hessian being invertible, we get this n L n W star plus D over two log n, because we know that lambda is equal to D over two.",
+    "start": "83:25.00"
+  },
+  {
+    "text": "This was known a very long time ago. This is called the Bayesian information criterion, which was proved by Schwartz. And this is like classically used in like classical statistics to figure out like how many dimensions should your model have so you don't overfit and all of these kinds of things.",
+    "start": "83:35.00"
+  },
+  {
+    "text": "So really, what was another is done is like taking this Bayesian information criterion and generalized it and said, no, no, we're thinking about dimensional wrong. We shouldn't be thinking about dimension as being fixed.",
+    "start": "83:52.00"
+  },
+  {
+    "text": "We should be thinking about dimension as varying throughout parameter space based on the degeneracy of the negative log likelihood. Yes.",
+    "start": "84:01.00"
+  },
+  {
+    "text": "So whatever the prior Bayesian learning ends up at these kinds of solutions. Yes. No matter the prior, as long as it's positive everywhere, there's like things get fiddly.",
+    "start": "84:10.00"
+  },
+  {
+    "text": "And as long as there's like a few conditions that you need to not like non-pathological things, basically.",
+    "start": "84:21.00"
+  },
+  {
+    "text": "So it's an inbuilt simplicity bias. That's the argument. Yeah.",
+    "start": "84:29.00"
+  },
+  {
+    "text": "Yeah, because I'm like, I just twisted from the update. Right.",
+    "start": "84:36.00"
+  },
+  {
+    "text": "Then we had a closed form solution for.",
+    "start": "84:40.00"
+  },
+  {
+    "text": "If the singular point has a smaller lambda, why do we concentrate that when everything is positive? Yeah, we know that the we showed before that the Bayesian posterior, we had this thing that log of pi n u over pi n v.",
+    "start": "84:45.00"
+  },
+  {
+    "text": "This is the amount of probability assigned to region u and region v. We just integrate over them equals free energy of v minus the free energy of u.",
+    "start": "85:06.00"
+  },
+  {
+    "text": "If I call this region v and this one u or something like that, then I know that, okay, in the limit as n goes, it's big. This term n l n is the same.",
+    "start": "85:17.00"
+  },
+  {
+    "text": "Okay, I've also assumed another thing that l n has like converged to l at large n that these points actually have. This is a population loss minimum.",
+    "start": "85:30.00"
+  },
+  {
+    "text": "But assume that the first terms are the same for region v and u u and v. Then what do we get? Well, we get that. This is approximately lambda v minus lambda u log n.",
+    "start": "85:40.00"
+  },
+  {
+    "text": "Now, lambda of v is smaller than lambda of u. And therefore, this is negative. If this is negative, that means that this fraction was less than one, which means that lambda of v was great.",
+    "start": "85:59.00"
+  },
+  {
+    "text": "Sorry, the posterior in the region v is greater than the posterior in the region u.",
+    "start": "86:14.00"
+  },
+  {
+    "text": "I think I'm going to do this calculation like the next slide. Yeah, okay, here it is. If we have two regions in parameter space with the same minimum population loss, then at large n, the empirical loss is converged.",
+    "start": "86:20.00"
+  },
+  {
+    "text": "Well, the empirical loss converges to the population loss. So I'm going to throw away these terms or say that they're very small or something. No, not very small. That would be bad because at large enough n, they would become big.",
+    "start": "86:39.00"
+  },
+  {
+    "text": "Yeah, so these terms are going to go away. Then we can compute this log posterior odds, and we get exactly this. And so this is what I was saying. Okay, but here my u and v are like switched around.",
+    "start": "86:49.00"
+  },
+  {
+    "text": "If we have a region that's more degenerate than the other one, then the posterior is going to favor that more degenerate region region. Now, if the regions are just as degenerate, as we saw in the basic cross, right, we had this case, the lambda was the same everywhere.",
+    "start": "87:00.00"
+  },
+  {
+    "text": "And so this term disappears, and then we do the same analysis, but just on this log log n term. But this time, because of the negative sign, everything's the other way around. And we want we choose the one with the higher multiplicity.",
+    "start": "87:16.00"
+  },
+  {
+    "text": "This is where the posterior concentrates. Okay, Bayesian phase transitions. So now we're going to do something a bit dodgy, and we're going to stop thinking about infinite n or this limit.",
+    "start": "87:27.00"
+  },
+  {
+    "text": "And we're going to argue about, look at what happens if we assume that this expansion holds in some regime where n is large, but not infinite. And think about n changing within this regime.",
+    "start": "87:40.00"
+  },
+  {
+    "text": "You might have qualms about whether this holds in reality. I guess there have been some experiments and stuff like matching this to SGD, and we see this kind of thing holds up-ish. Miguel knows lots more details than I do about this kind of stuff.",
+    "start": "87:52.00"
+  },
+  {
+    "text": "But yeah, if you want to do a research project and look at finite n regime of free n, like this kind of stuff, then please be my guest and do this because I haven't seen anything.",
+    "start": "88:09.00"
+  },
+  {
+    "text": "Dimitri Vintrog might have done like a blog post. Okay, what are we going to do? We're going to think about two regions where we can approximate within each of these regions at large n that our free energy in each of these regions looks like this.",
+    "start": "88:20.00"
+  },
+  {
+    "text": "Okay, these are like population free energies and population losses, not empirical ones, but imagine they're empirical ones as well. Then we can do exactly what we did before.",
+    "start": "88:38.00"
+  },
+  {
+    "text": "Now, okay, what if we're at some finite n? Then at some point, maybe I'll draw some pictures for this.",
+    "start": "88:51.00"
+  },
+  {
+    "text": "Okay, here's my loss, L. Here's one minimum, and here's another minimum. And maybe I'll call this one U and this one V, with the regions U and V, like capital U's and V's.",
+    "start": "89:03.00"
+  },
+  {
+    "text": "Yes. Did we do all of this for the global minimum?",
+    "start": "89:23.00"
+  },
+  {
+    "text": "Yeah, we were doing everything in some local region U, which if I restrict, like in the end, this was just like B of W star. All we did was fix a minimum, some minimum point.",
+    "start": "89:28.00"
+  },
+  {
+    "text": "And then we like the free expansion of the free energy just holds. If you just like restrict your view to just some region around a local minimum, just consider your parameters based to only exist there.",
+    "start": "89:40.00"
+  },
+  {
+    "text": "Then this works. So the free energy expansion holds. Okay, if I've got two minima, then this one has, we have lambda V is less than lambda U, because I've just drawn it such.",
+    "start": "89:54.00"
+  },
+  {
+    "text": "And the LN, or L of V, is greater than L of U. So if I write my, the log odds here, at some small n, okay, n is now big, but not too big.",
+    "start": "90:14.00"
+  },
+  {
+    "text": "You can imagine that there's like some ratio between this difference and that difference. At some like reasonably sized n, you can imagine that this term is going to, wait, let's actually do it like this.",
+    "start": "90:42.00"
+  },
+  {
+    "text": "Let's write, we've got n L V minus L U. And let's do, this is like a change in free energy, is n times L V minus L U minus lambda U minus lambda V log n.",
+    "start": "91:03.00"
+  },
+  {
+    "text": "Why have I written it like that? Well, because now L V minus L U, this is going to be positive. And this is also going to be positive.",
+    "start": "91:35.00"
+  },
+  {
+    "text": "Can everyone see, by the way, if I draw down here? Yeah. So this thing here is positive, and this thing here is positive.",
+    "start": "91:49.00"
+  },
+  {
+    "text": "What does that mean? Well, it means that this difference in free energies is going to be positive or negative depending on the relative sizes of these two things, and depending on n.",
+    "start": "92:00.00"
+  },
+  {
+    "text": "So in some like smaller n regime, the log n term, like these things might be equivalently sized. And you can imagine that actually, this is going to be negative at some point.",
+    "start": "92:14.00"
+  },
+  {
+    "text": "If like the rate depending on the ratios between these things and n and log n. But eventually, as I make n really big, what's going to happen?",
+    "start": "92:27.00"
+  },
+  {
+    "text": "Well, the n term is going to dominate the log n term. And eventually, this thing is going to be like much bigger than this thing over here.",
+    "start": "92:35.00"
+  },
+  {
+    "text": "And we're going to end up with the change of free energy being positive. So eventually, our posterior is going to be concentrated around you.",
+    "start": "92:43.00"
+  },
+  {
+    "text": "Eventually, we're going to be over here. However, at some like smaller n, we could have that this expression over here is this change of free energy is actually negative, in which case will be around V.",
+    "start": "92:56.00"
+  },
+  {
+    "text": "And when does that transition happen between most of the posterior being around V to being around you?",
+    "start": "93:07.00"
+  },
+  {
+    "text": "Well, that happens when these two terms are exactly equal, if I've like discarded all my lower order terms.",
+    "start": "93:13.00"
+  },
+  {
+    "text": "And you can just like rearrange this for, well, in theory, solve this for n in order to find that point.",
+    "start": "93:19.00"
+  },
+  {
+    "text": "And this is what we're going to describe as a Bayesian phase transition. There's like obviously a lot of assumptions that went into this, that we're in the rate in the regime where the free energy expansion holds.",
+    "start": "93:27.00"
+  },
+  {
+    "text": "However, the ratios between these things are like sufficiently balanced or whatever that we actually get some ends where the free energy expansion holds.",
+    "start": "93:37.00"
+  },
+  {
+    "text": "But these things like change around as we change it.",
+    "start": "93:49.00"
+  },
+  {
+    "text": "The other way that you can justify it is instead of saying that the lower order terms don't matter because we're at large enough n, you could say something like the lower order terms cancel out for both of these.",
+    "start": "93:56.00"
+  },
+  {
+    "text": "Maybe they're like equal once you like sum them all up.",
+    "start": "94:12.00"
+  },
+  {
+    "text": "This I'm like not sure which one's a better hand wave than the other one. But there's like some stuff going on here that needs justifying.",
+    "start": "94:16.00"
+  },
+  {
+    "text": "Okay, what does this really look like? Okay, I like a pretty picture. Astra made me a nice visualization.",
+    "start": "94:24.00"
+  },
+  {
+    "text": "So if we plot our posterior masses at some like small n, we're going to be around this V, which has a larger learning coefficient, but a higher loss.",
+    "start": "94:30.00"
+  },
+  {
+    "text": "And at some critical n star, which is exactly where these things change, our like posterior moves around and we get to the other one.",
+    "start": "94:42.00"
+  },
+  {
+    "text": "And this we're going to call a Bayesian phase transition. And it can show you why if we train, but maybe we don't train for a lot.",
+    "start": "94:53.00"
+  },
+  {
+    "text": "If you think that gradient descent can be approximated by Bayesian inference, if we train but we don't train for long enough, then we might end up here and not over here.",
+    "start": "95:01.00"
+  },
+  {
+    "text": "But then we're going to get some like transition as these probabilities like switch around of which ones rich region has a larger posterior mass associated to it down to this one.",
+    "start": "95:13.00"
+  },
+  {
+    "text": "So one thing I was saying before, which I don't want you to get confused about is if I have some like super more singular point here, then I said that our posterior is going to concentrate around this more singular point as opposed to a less singular point.",
+    "start": "95:22.00"
+  },
+  {
+    "text": "But now I seem to be saying your posterior is going to go to the less singular point or the less degenerate point versus the more degenerate point.",
+    "start": "95:38.00"
+  },
+  {
+    "text": "That's because these have different losses before I was talking about the case where the loss was equal at least in these two regions.",
+    "start": "95:46.00"
+  },
+  {
+    "text": "And now the loss is different. So don't get confused about this.",
+    "start": "95:52.00"
+  },
+  {
+    "text": "Singular learning theory does not say that invasion inference, we always end up at the most degenerate point.",
+    "start": "95:55.00"
+  },
+  {
+    "text": "We end up at the most degenerate point out of all the points that have minimum loss.",
+    "start": "95:59.00"
+  },
+  {
+    "text": "This is like an important distinction.",
+    "start": "96:05.00"
+  },
+  {
+    "text": "OK, right. All the pictures that I showed, I need to reorder these slides.",
+    "start": "96:07.00"
+  },
+  {
+    "text": "This is exactly what I was talking about before.",
+    "start": "96:12.00"
+  },
+  {
+    "text": "I just mixed up you and be over here.",
+    "start": "96:14.00"
+  },
+  {
+    "text": "And this is this like equation for the critical and star that maybe in theory you can like solve or find an approximate solution to.",
+    "start": "96:17.00"
+  },
+  {
+    "text": "OK, summary.",
+    "start": "96:24.00"
+  },
+  {
+    "text": "What have we got?",
+    "start": "96:25.00"
+  },
+  {
+    "text": "Density of states expansion gives us an expansion for y n, which was related to our partition function only by a constant, e to the minus L W star.",
+    "start": "96:26.00"
+  },
+  {
+    "text": "And then we use that to get the free energy expansion.",
+    "start": "96:38.00"
+  },
+  {
+    "text": "And we think of this as like some fit term and then everything else as some kind of complexity term.",
+    "start": "96:43.00"
+  },
+  {
+    "text": "We're trading off at finite n this fit versus complexity.",
+    "start": "96:51.00"
+  },
+  {
+    "text": "And we're trading this off if you believe that this expansion or an expansion of this form holds at some finite n.",
+    "start": "96:56.00"
+  },
+  {
+    "text": "So, yeah, there's a bunch of things to be careful about here.",
+    "start": "97:02.00"
+  },
+  {
+    "text": "But this is officially the end.",
+    "start": "97:06.00"
+  },
+  {
+    "text": "This is all of singular learning theory I managed to get through in one day.",
+    "start": "97:09.00"
+  },
+  {
+    "text": "But thank you very much.",
+    "start": "97:13.00"
+  },
+  {
+    "text": "And we don't have long. We've got 20 minutes until we need to do feedback forms.",
+    "start": "97:15.00"
+  },
+  {
+    "text": "There are some exercises.",
+    "start": "97:21.00"
+  },
+  {
+    "text": "There's one nice exercise, which I'd actually recommend if you have the energy to do exercises right now.",
+    "start": "97:23.00"
+  },
+  {
+    "text": "20 past five.",
+    "start": "97:30.00"
+  },
+  {
+    "text": "There's one nice one on exploring when phase transitions occur based on.",
+    "start": "97:32.00"
+  },
+  {
+    "text": "Okay, if we already said if we have a higher a higher loss going to a lower loss, but with a more degenerate going to less degenerate,",
+    "start": "97:38.00"
+  },
+  {
+    "text": "like what happens if I change these around and I have actually something that's not very degenerate with high loss",
+    "start": "97:46.00"
+  },
+  {
+    "text": "and then something that's very degenerate with low loss.",
+    "start": "97:54.00"
+  },
+  {
+    "text": "Does Bayesian inference tell us we have a phase transition between these two?",
+    "start": "97:56.00"
+  },
+  {
+    "text": "You can like work through the reasoning.",
+    "start": "97:59.00"
+  },
+  {
+    "text": "What if all of these are the same?",
+    "start": "98:01.00"
+  },
+  {
+    "text": "What if the losses are the same, but then do we ignore this, but then we have Lambda and Mu doing the same kind of competition",
+    "start": "98:03.00"
+  },
+  {
+    "text": "and you can just like think of these kind of cascading down based on what's equal and what's not.",
+    "start": "98:11.00"
+  },
+  {
+    "text": "That's exercise.",
+    "start": "98:16.00"
+  },
+  {
+    "text": "Which one is that?",
+    "start": "98:19.00"
+  },
+  {
+    "text": "Two point three point one.",
+    "start": "98:20.00"
+  },
+  {
+    "text": "No, three point three point one.",
+    "start": "98:22.00"
+  },
+  {
+    "text": "But yeah, I give you the freedom.",
+    "start": "98:25.00"
+  },
+  {
+    "text": "We've got 20 minutes to like ask me questions.",
+    "start": "98:26.00"
+  },
+  {
+    "text": "Slash do that exercise.",
+    "start": "98:29.00"
+  },
+  {
+    "text": "Slash do any exercise that you didn't manage to do earlier or read any parts of the notes that you didn't manage to like read or yeah.",
+    "start": "98:31.00"
+  },
+  {
+    "text": "Talk to Miguel about LLC estimation and SLT in practice and how we really use these things or what the relevance is to alignment.",
+    "start": "98:39.00"
+  },
+  {
+    "text": "But other than that, this is officially all the content.",
+    "start": "98:49.00"
+  },
+  {
+    "text": "Thank you very much.",
+    "start": "98:52.00"
+  }
+]
