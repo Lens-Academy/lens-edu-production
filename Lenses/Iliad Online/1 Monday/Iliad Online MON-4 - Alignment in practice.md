@@ -101,24 +101,13 @@ By this measure, no unlearning method has yet been shown to be both cheap *and* 
 content::
 \## Lecture: Alignment in Practice
 
-*By Margot Stakenborg.* The sections below fit this slot (47:42 in total).
+*By Margot Stakenborg.* The player plays the sections that fit this slot (47:42 in total) and skips the rest.
 
 #### Video
 source:: [[../../../video_transcripts/iliad-online-alignment-in-practice-margot-stakenborg]]
 from:: 0:17
-to:: 13:34
-
-#### Video
-from:: 16:46
-to:: 17:22
-
-#### Video
-from:: 26:15
-to:: 40:03
-
-#### Video
-from:: 46:43
 to:: 1:06:44
+skip:: 13:34-16:46, 17:22-26:15, 40:03-46:43
 
 #### Text
 content::

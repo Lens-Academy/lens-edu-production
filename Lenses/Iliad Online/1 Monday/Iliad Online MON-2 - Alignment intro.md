@@ -58,24 +58,13 @@ Instrumental-convergence arguments depend on assumptions about the objective, en
 content::
 \## Lecture: AI Alignment Introduction
 
-*By George Robinson.* The sections below fit this slot (31:26 in total).
+*By George Robinson.* The player plays the sections that fit this slot (31:26 in total) and skips the rest.
 
 #### Video
 source:: [[../../../video_transcripts/iliad-online-ai-alignment-introduction-george-robinson]]
 from:: 3:42
-to:: 7:24
-
-#### Video
-from:: 16:25
-to:: 24:10
-
-#### Video
-from:: 44:16
-to:: 58:05
-
-#### Video
-from:: 1:16:35
 to:: 1:22:45
+skip:: 7:24-16:25, 24:10-44:16, 58:05-1:16:35
 
 #### Text
 content::
