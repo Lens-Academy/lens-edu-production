@@ -15,7 +15,7 @@ content::
 
 Meet your group in your breakout room on the Zoom call and talk it through.
 
-Post your questions about **Solomonoff induction and AIXI** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Solomonoff induction and AIXI** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119948942189016) on Iliad's Discord.
 
 #### Text
 content::

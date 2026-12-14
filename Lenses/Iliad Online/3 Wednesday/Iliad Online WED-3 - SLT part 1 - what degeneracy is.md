@@ -20,7 +20,7 @@ content::
 
 Work with your group in your breakout room on the Zoom call. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one.
 
-Post your questions about **Singular learning theory** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Singular learning theory** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119959830597677) on Iliad's Discord.
 
 #### Text
 content::

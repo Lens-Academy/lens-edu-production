@@ -18,7 +18,7 @@ content::
 
 Read the text below. The exercises it mentions are on iliad-intensive.org; the next block does two of them with your group.
 
-Post your questions about **Training dynamics** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Training dynamics** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119965816000626) on Iliad's Discord.
 
 #### Text
 content::

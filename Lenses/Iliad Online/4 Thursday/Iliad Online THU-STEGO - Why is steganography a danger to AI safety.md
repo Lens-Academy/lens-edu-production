@@ -15,7 +15,7 @@ content::
 
 Meet your group in your breakout room on the Zoom call and discuss the two prompts below.
 
-Post your questions about **Steganography** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Steganography** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119977949995223) on Iliad's Discord.
 
 #### Text
 content::

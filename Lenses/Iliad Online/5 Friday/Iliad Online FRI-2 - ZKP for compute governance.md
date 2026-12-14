@@ -18,7 +18,7 @@ content::
 
 The reading for this slot is still being written and will be added here. Until then, watch the recording.
 
-Post your questions about **ZKP and verification** in **#online-intensive** on Iliad's Discord.
+Post your questions about **ZKP and verification** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119989027151913) on Iliad's Discord.
 
 #### Text
 content::
@@ -38,4 +38,4 @@ The full lecture is longer than the slot and optional. Watch it before the day i
 
 #### Text
 content::
-**Discuss:** Post questions in **#online-intensive**.
+**Discuss:** Post questions in [the ZKP and verification thread](https://discord.com/channels/1376305163777605774/1582119989027151913).

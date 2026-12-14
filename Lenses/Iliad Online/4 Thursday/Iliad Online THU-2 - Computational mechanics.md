@@ -17,7 +17,7 @@ content::
 
 The reading below and the recording cover the same ground: read it or watch, your choice.
 
-Post your questions about **Computational mechanics** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Computational mechanics** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119973847965798) on Iliad's Discord.
 
 #### Text
 content::
@@ -60,4 +60,4 @@ content::
 
 #### Text
 content::
-**Discuss:** Post questions in the topic's thread in **#online-intensive** while you read or watch.
+**Discuss:** Post questions in [the Computational mechanics thread](https://discord.com/channels/1376305163777605774/1582119973847965798) while you read or watch.
