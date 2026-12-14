@@ -58,11 +58,24 @@ Instrumental-convergence arguments depend on assumptions about the objective, en
 content::
 \## Lecture: AI Alignment Introduction
 
-The recording of *AI Alignment Introduction*, by George Robinson, will be here before the session starts.
+*By George Robinson.* The sections below fit this slot (31:26 in total).
 
-%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+#### Video
+source:: [[../../../video_transcripts/iliad-online-ai-alignment-introduction-george-robinson]]
+from:: 3:42
+to:: 7:24
 
-**Section to watch in this slot** (31:26 in total): 0:03:42 to 0:07:24, the field and the risks; 0:16:25 to 0:24:10, alignment targets; 0:44:16 to 0:58:05, problem decompositions; 1:16:35 to 1:22:45, goal-directedness. The full lecture is longer than the slot and optional: watch the rest before the day if you like.
+#### Video
+from:: 16:25
+to:: 24:10
+
+#### Video
+from:: 44:16
+to:: 58:05
+
+#### Video
+from:: 1:16:35
+to:: 1:22:45
 
 #### Text
 content::

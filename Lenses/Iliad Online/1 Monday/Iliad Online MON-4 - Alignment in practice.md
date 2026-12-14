@@ -101,11 +101,24 @@ By this measure, no unlearning method has yet been shown to be both cheap *and* 
 content::
 \## Lecture: Alignment in Practice
 
-The recording of *Alignment in Practice*, by Margot Stakenborg, will be here before the session starts.
+*By Margot Stakenborg.* The sections below fit this slot (47:42 in total).
 
-%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+#### Video
+source:: [[../../../video_transcripts/iliad-online-alignment-in-practice-margot-stakenborg]]
+from:: 0:17
+to:: 13:34
 
-**Section to watch in this slot** (47:42 in total): 0:00:17 to 0:13:34, opening and prosaic alignment; 0:16:46 to 0:17:22, what pretraining does; 0:26:15 to 0:40:03, dangerous knowledge, data filtering and gradient routing; 0:46:43 to 1:06:44, personas, then post-training. The full lecture is longer than the slot and optional: watch the rest before the day if you like.
+#### Video
+from:: 16:46
+to:: 17:22
+
+#### Video
+from:: 26:15
+to:: 40:03
+
+#### Video
+from:: 46:43
+to:: 1:06:44
 
 #### Text
 content::
