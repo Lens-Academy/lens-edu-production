@@ -354,11 +354,12 @@ See (Hutter et al. 2024): Chapter 2.7 for Kolmogorov complexity, Chapters 3.7�
 content::
 \## Lecture: Solomonoff Induction and AIXI
 
-The recording of *Solomonoff Induction and AIXI*, by David Quarel, will be here before the session starts.
+*By David Quarel.* The player plays the sections that fit this slot (58:56 in total) and skips the rest.
 
-Section to watch in this slot: 0:45:37–1:44:33 (59 minutes). The full lecture is longer and optional: watch it before the day if you like.
-
-%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+#### Video
+source:: [[../../../video_transcripts/iliad-online-solomonoff-induction-aixi-david-quarel]]
+from:: 45:37
+to:: 1:44:33
 
 #### Text
 content::
