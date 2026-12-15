@@ -46,11 +46,10 @@ If someone told you AI progress has hit a wall, how well could you judge that cl
 
 ## Requires
 - [[Compute]]
-- [[../_deprecated/Context Accelerator LOs/Pretraining]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Training vs. inference]]
-- [[../_deprecated/Context Accelerator LOs/Reasoning models]]
+- [[Training vs. inference]]
+%% Pretraining and Reasoning models were listed here as links into _deprecated; add them back once they are live outcomes. %%
 
 ## Lenses
 AI models have become more capable mostly by growing: more compute, more data and more parameters. Scaling laws describe how a model's performance improves as these grow. Start with the next lens: a chapter of the AI Safety Atlas on Sutton's bitter lesson, what scaling laws measure, and the versions of the scaling hypothesis. It also explains why scaling laws are observed patterns rather than laws of nature.

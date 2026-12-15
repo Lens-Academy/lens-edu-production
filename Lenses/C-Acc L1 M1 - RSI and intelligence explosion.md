@@ -1,7 +1,7 @@
 ---
 id: 'bb4ab50c-e41f-4483-bd01-49707efb4fbf'
 title: "RSI and intelligence explosion"
-reading_minutes: 15
+reading_minutes: 14
 tutor_minutes: 0
 tags:
   - wip
