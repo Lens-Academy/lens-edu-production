@@ -44,3 +44,25 @@ source:: [[../Lenses/C-Acc L1 M2 - Engage with AI safety discussions]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M2 - Writing sample week 2]]
 optional:: true
+
+# Submodule: 2.6 Prepare for Meeting 2
+slug:: m2-6-prepare-for-meeting-2
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - Prepare for Meeting 2 - In this module]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - Prepare for Meeting 2 - Goals of this session]]
+optional:: true
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - Prepare for Meeting 2 - Task instruction]]
+optional:: true
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - Prepare for Meeting 2 - Cases]]
+optional:: true
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - Prepare for Meeting 2 - Answer table template]]
+optional:: true
