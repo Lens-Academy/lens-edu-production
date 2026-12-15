@@ -11,7 +11,7 @@ synced_from:
 
 #### Text
 content::
-*With your group, 20 minutes.*
+*Europe and India 12:10-12:30 CET / 16:40-17:00 IST · Americas 11:10-11:30 PT / 14:10-14:30 ET · in your breakout room, 20 minutes*
 
 Meet your group in your breakout room on the Zoom call and talk it through.
 

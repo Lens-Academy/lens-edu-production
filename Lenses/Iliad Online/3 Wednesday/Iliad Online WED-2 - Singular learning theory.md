@@ -16,7 +16,7 @@ source_url: "https://iliad-intensive.org/learning/singular-learning-theory/"
 
 #### Text
 content::
-*Read or watch, 50 minutes.*
+*Europe and India 10:10-11:00 CET / 14:40-15:30 IST · Americas 09:10-10:00 PT / 12:10-13:00 ET · on your own, 50 minutes*
 
 The text below and the recording cover the same ground: read it or watch it, your choice.
 

@@ -11,7 +11,7 @@ synced_from:
 
 #### Text
 content::
-*With your group, 45 minutes.*
+*Europe and India 11:45-12:30 CET / 16:15-17:00 IST · Americas 10:45-11:30 PT / 13:45-14:30 ET · in your breakout room, 45 minutes*
 
 Meet your group in your breakout room on the Zoom call. Each person pitches a draft research question in two minutes. The group reacts. After lunch you write yours down.
 

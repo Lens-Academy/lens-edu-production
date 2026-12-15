@@ -15,7 +15,7 @@ source_url: "https://iliad-intensive.org/agency/solomonoff-induction/"
 
 #### Text
 content::
-*With your group, 60 minutes.*
+*Europe and India 11:10-12:10 CET / 15:40-16:40 IST · Americas 10:10-11:10 PT / 13:10-14:10 ET · in your breakout room, 60 minutes*
 
 Work with your group in your breakout room on the Zoom call. Exercise 4.1 is the main result. It uses the three exercises before it. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.
 

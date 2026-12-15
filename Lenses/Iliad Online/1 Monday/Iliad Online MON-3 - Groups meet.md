@@ -14,7 +14,7 @@ authors:
 
 #### Text
 content::
-*With your group, 30 minutes.*
+*Europe and India 11:10-11:40 CET / 15:40-16:10 IST · Americas 10:10-10:40 PT / 13:10-13:40 ET · in your breakout room, 30 minutes*
 
 Meet your group in your breakout room on the Zoom call. Start with a round of introductions, then take the question.
 

@@ -16,7 +16,7 @@ source_url: "https://iliad-intensive.org/interpretability/computational-mechanic
 
 #### Text
 content::
-*With your group, 80 minutes.*
+*Europe and India 11:10-12:30 CET / 15:40-17:00 IST · Americas 10:10-11:30 PT / 13:10-14:30 ET · in your breakout room, 80 minutes*
 
 Work with your group in your breakout room on the Zoom call. Do the exercises in order: 3.1 and 3.2 on predicting the future, then 4.1 and 4.2 on representing the past. These exercises are long: read each one fully before you start, and use the solution to check each part before moving on. Office hours are open.
 

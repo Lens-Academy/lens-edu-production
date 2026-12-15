@@ -11,7 +11,7 @@ synced_from:
 
 #### Text
 content::
-*A live call, 35 minutes.*
+*Europe and India 14:55-15:30 CET / 19:25-20:00 IST · Americas 13:55-14:30 PT / 16:55-17:30 ET · whole-cohort call, 35 minutes*
 
 #### Text
 content::

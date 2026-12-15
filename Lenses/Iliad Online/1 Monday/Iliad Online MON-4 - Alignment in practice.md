@@ -16,7 +16,7 @@ source_url: "https://iliad-intensive.org/alignment/alignment-in-practice/"
 
 #### Text
 content::
-*Read or watch, 50 minutes.*
+*Europe and India 11:40-12:30 CET / 16:10-17:00 IST · Americas 10:40-11:30 PT / 13:40-14:30 ET · on your own, 50 minutes*
 
 The text below and the recording cover the same ground: read it or watch it, your choice.
 
