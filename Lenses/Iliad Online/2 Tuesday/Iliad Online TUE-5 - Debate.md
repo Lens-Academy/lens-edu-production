@@ -313,7 +313,7 @@ content::
 - *Obstacles to scalable oversight, part 1*, Geoffrey Irving (MISO recording, 84 minutes)
 - *Obstacles to scalable oversight, part 2*, Geoffrey Irving (MISO recording, 68 minutes)
 
-The recordings will be here before the session starts.
+There are no recordings of these for this run: the reading above covers the session.
 
 %% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
 
