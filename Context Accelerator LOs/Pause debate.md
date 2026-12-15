@@ -69,15 +69,15 @@ How well could you weigh up a proposal to pause or slow frontier AI development?
 - [[Expert opinion on AI]]
 
 ## Lenses
-"Pause" can mean anything from a six-month moratorium to a permanent ban, and much of the debate turns on which one is meant. Start with Scott Alexander's summary of a 2023 debate among people who all took AI risk seriously. He sorts their views into five camps. For each camp, notice when the pause would start and end, and which objections land on it and which miss it.
+"Pause" can mean anything from a six-month moratorium to a permanent ban, and much of the debate turns on which one is meant. Start with Scott Alexander's summary of a 2023 debate among people who all took AI risk seriously. He sorts their views into five camps. For each camp, he says when the pause would start and end; as you read, sort which objections land on it and which miss it.
 
-- [[../Lenses/Shut It All Down - Pause For Thought|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
+- [[../Lenses/alexander-pause-for-thought-the-ai-pause-debate|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
 
-The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. Look for why he thinks a pause made little sense in 2023 but slowing down does now. He also lists four levels of global agreement; notice why they get harder to reach towards a full pause.
+The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. He argues that a pause made little sense in 2023, when models were too weak to teach researchers much, but that slowing down does now. He also lists four levels of global agreement, which get harder to reach the closer they come to a full pause.
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
-Proponents of an international halt argue that it could be enforced through chips and datacenters. If you haven't seen how, read this short piece by Eliezer Yudkowsky and Nate Soares, and notice why they think the window for it is closing.
+Proponents of an international halt argue that it could be enforced through chips and datacenters. If you haven't seen how, read this short piece by Eliezer Yudkowsky and Nate Soares, who also argue that the window for it is closing, and say why.
 
 - Optional: [[../Lenses/IABIED - QA - Shut Down Global AI Development|What Would It Take to Shut Down Global AI Development?]]
 

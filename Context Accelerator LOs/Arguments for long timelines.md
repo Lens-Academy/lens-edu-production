@@ -41,7 +41,7 @@ How well could you lay out the case that AGI is further off, and how the other s
 - [[Timeline forecasts]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Jagged capabilities]]
+- [[Jagged capabilities]]
 - [[Arguments for short timelines]]
 
 ## Lenses

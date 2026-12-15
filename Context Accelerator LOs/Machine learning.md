@@ -1,6 +1,6 @@
 ---
 id: 95d58fee-6763-44e1-8418-a9a645e77ef3
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -44,15 +44,15 @@ How well could you explain how a machine learning system learns, and what a mode
 - [[Compute]]
 
 ## Lenses
-Nobody programs a chatbot's behavior rule by rule. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. Notice what the model is given, which numbers change, and what they are changed toward.
+Nobody programs a chatbot's behavior rule by rule. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. It shows what the model is given, which numbers change, and what they are changed toward.
 
 - [[../Lenses/3blue1brown-large-language-models-explained-briefly|Large Language Models explained briefly (3Blue1Brown)]]
 
-Machine learning took over from an older approach in which researchers wrote the rules themselves. If that contrast is new to you, read the first section of Richard Ngo's introduction, "Paradigms of artificial intelligence". Look for what he means by "free parameters".
+Machine learning took over from an older approach in which researchers wrote the rules themselves. If that contrast is new to you, read the first section of Richard Ngo's introduction, "Paradigms of artificial intelligence". He explains what he means by "free parameters".
 
 - Optional: [[../Lenses/ngo-a-short-introduction-to-machine-learning|A short introduction to machine learning (Alignment Forum)]]
 
-What does someone get when a company releases a model's weights? Read this article on OpenAI's open-weight models up to the heading "Open or no, GPT-OSS turns up the heat". Notice what it says the release leaves out.
+What does someone get when a company releases a model's weights? Read this article on OpenAI's open-weight models up to the heading "Open or no, GPT-OSS turns up the heat". It explains what the release leaves out.
 
 - [[../Lenses/smith-openais-new-model-challenges-metas-open-source-dominance|OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)]]
 

@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know how AI is already changing scientific research. This matters because faster science is one of the main benefits people hope to get from AI, and it is also one of the routes to dangerous capabilities. Be aware of the main examples, from predicting the structure of proteins to proving results in mathematics. Be aware too of what still limits how much AI can change research, and of how the same tools can help people design toxins or pathogens.
+Understand how AI is changing scientific research, and what still limits it. Know about the main examples of what AI has done, from predicting the structure of proteins to solving major open problems in mathematics.
 
-Faster science is one of the main reasons people want advanced AI, and some of the same tools could help people make dangerous weapons. If you know real examples, and what still holds AI back, you can follow both sides of that and judge the claims you hear.
+AI doing science is one of the main benefits people hope for, but also enables the most severe dangers. Knowing what AI can already do, and what more advanced AI could do in the future, will inform your ideas about AI's impacts, and allow you to plan for them. 
 
 **What you'll be able to do:**
 - Given one of the **examples**, say in a sentence or two what AI did, in which field, and whether it came from a specialised scientific model or a general-purpose one.
@@ -46,30 +46,39 @@ How well could you describe what AI is already doing in science, and where that 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Machine learning]]
+- [[Machine learning]]
 
 ## Lenses
-AI is already changing how science is done, and faster science is one of the main hopes for AI. Start with the next lens: Machines of Loving Grace, in which Anthropic's CEO, a leading optimist, says why faster science is a main hope for AI. He also says what limits how fast even very smart AI can speed it up: slow experiments, missing data, complexity and human rules. Read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health".
+Start with Machines of Loving Grace, an essay in which Anthropic's CEO, Dario Amodei, presents his optimistic vision on the benefits of AI science. He argues that even very smart AI will be limited in how much it can speed up science by factors like slow experiments, missing data, complexity and human rules. Read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health".
 
 - [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]
 
-General-purpose models now solve open problems in mathematics. In the next lens, Quanta Magazine reports on models from OpenAI and Google DeepMind doing this, and on how mathematicians checked which results were genuine and which were rediscoveries or overclaims. Read it if you haven't followed AI's recent results in mathematics, or how claims about them get checked.
+If you haven't followed AI's recent results in mathematics, also read the next lens, an article from Quanta Magazine. It reports on general-purpose models from OpenAI and Google DeepMind solving open problems, and on how mathematicians checked which results were genuine.
 
 - Optional: [[../Lenses/kakaes-why-the-legendary-erd-s-problems-are-falling-to-ai|Why the Legendary Erdős Problems Are Falling to AI (Quanta Magazine)]]
 
-The AI tools that help design medicines can also lower barriers to biological weapons. In the next lens, the AI Safety Atlas describes a drug-discovery model turned to propose 40,000 toxic molecules in six hours, and chatbots helping non-experts. Read it if these dual-use cases are new to you: the introduction and the "Bio Risk" section only.
+The same AI tools that can be used to design medicines can also lower barriers to the creation of biological weapons. In the next lens, the AI Safety Atlas gives more examples of the dual-use nature of AI science, including a drug-discovery model redirected to propose 40,000 toxic molecules in six hours, and chatbots helping non-experts gather information that would be useful toward creating dangerous pathogens. Read the introduction and "Bio Risk" parts of the lens if these cases are new to you.
 
 - Optional: [[../Lenses/AI Safety Atlas - Risks - Misuse Risks|Misuse Risks]]
 
-So AI can speed up research, but slow experiments, missing data and human rules still limit it, and the same tools can help people design toxins or pathogens. For any example below that you don't know, skim the lens that covers it.
+So AI can speed up research, but it's still limited by slow experiments, missing data and human rules, and the same tools used for valuable discoveries can also help people design toxins or pathogens. The remaining lenses go into more detail about various aspects of AI science. 
 
-- Going further: [[../Lenses/nobelprize-org-nobel-prize-in-chemistry-2024|They have revealed proteins' secrets through computing and artificial intelligence (Nobel Prize)]]: the plain story behind the 2024 chemistry prize, shared between AlphaFold's protein structure predictions and David Baker's computational design of new proteins.
-- Going further: [[../Lenses/quanta-magazine-transformation|A claimed proof of the Riemann hypothesis (Quanta Magazine)]]: the November 2026 announcement by an Anthropic mathematician working with Claude, and the 17-million-line Lean proof that experts have checked.
+- Going further: [[../Lenses/nobelprize-org-nobel-prize-in-chemistry-2024|They have revealed proteins' secrets through computing and artificial intelligence (Nobel Prize)]]: the story behind the 2024 chemistry prize, shared between AlphaFold's protein structure predictions and David Baker's computational design of new proteins.
+- Going further: [[../Lenses/skuse-when-is-a-computer-verified-result-truly-called-a-mathematical-proof|When Is a Computer Verified Result Truly Called a Mathematical Proof? (IEEE Spectrum)]]: the November 2026 proof of the Riemann hypothesis by Anthropic mathematician Levent Alpöge working with Claude, how mathematicians checked its 17-million-line Lean proof in under 48 hours, and why some won't yet call it proven.
 - Going further: [[../Lenses/jes-s-ai-generated-its-first-working-genome-a-tiny-bacteria-killer|AI generated its first working genome: a tiny bacteria killer (Science News)]]: Arc Institute's Evo models designing whole virus genomes, 16 of which worked against E. coli, and why the team kept human viruses out of the training data.
-- Going further: [[../Lenses/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting|GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)]]: how a model that learns from four decades of past weather beat the leading conventional forecast and runs in under a minute. The developer's own account.
+- Going further: [[../Lenses/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting|GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)]]: how a model that learns from four decades of past weather outperforms the leading conventional forecast and runs in under a minute. The developer's own account.
 - Going further: [[../Lenses/gottweis-accelerating-scientific-breakthroughs-with-an-ai-co-scientist|Accelerating scientific breakthroughs with an AI co-scientist (Google Research)]]: agents built on Gemini that search the literature and propose and rank hypotheses; in one case they reached a lab's unpublished finding on antibiotic resistance. The developer's own account.
 
 ## Tests
+#### Question: Open
+id:: 1ba44463-e5c5-41ec-8f67-8b4b38e128ff
+level:: basic
+content:: Scientific research today uses both specialised scientific AI models and general-purpose AI models. How do they differ, and what is an example of each?
+example-answer:: Specialised scientific AI models are built for one specific scientific problem—for example, AlphaFold predicting 3D protein structures or specialized AI weather-forecasting models. General-purpose AI models are built to handle a wide range of tasks across many domains, so improvements carry over across fields—for example, frontier models used as research assistants to search literature, write code, or produce Lean-verified proofs in mathematics.
+assessment-instructions:: Target mental model: A specialised scientific AI model is built for a single specific scientific task, such as AlphaFold predicting protein structures, AI protein design, AI weather forecasting, or AI-designed virus genomes. A general-purpose AI model is built to handle a wide range of tasks across many domains rather than one narrow problem, so improvements in these models spread across fields. In science, general-purpose models are used for broad research work such as searching the literature, writing code, proposing hypotheses, helping with lab work, and proving results in mathematics (including the November 2026 Lean-verified proof of the Riemann hypothesis).
+
+Facts: Recent examples taught in the live LO that are valid answers: (1) Specialised scientific AI: AlphaFold's protein structure predictions (part of the 2024 Nobel Prize in Chemistry), AI protein design, AI weather forecasting, a drug-discovery model turned to generating toxic molecules (2022), and AI-designed virus genomes (bacteriophages, 2025). (2) General-purpose AI in science: general-purpose models acting as research assistants and agents (searching the literature, writing code, proposing hypotheses), helping with lab work, and AI-proved results in mathematics, including the Lean-verified proof of the Riemann hypothesis announced in November 2026.
+
 #### Question: Choice
 id:: 06ff3eac-e581-470f-96b4-af4011fc88de
 content:: Which of these advances in science came from a general-purpose AI model, of the kind people also use for chat and coding, rather than from a model built for one scientific task?

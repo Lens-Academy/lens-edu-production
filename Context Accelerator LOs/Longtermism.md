@@ -1,6 +1,6 @@
 ---
 id: f8d715f6-47f3-449a-9625-2bc3f073149c
-priority: medium
+priority: low
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -58,11 +58,11 @@ How well could you explain longtermism, and how it bears on the case for working
 - [[AI-driven economic growth]]
 
 ## Lenses
-Longtermism is the view that positively influencing the long-term future is a key moral priority. Start with Fin Moorhouse's introduction, which sets out the case in three steps and then gives the main objections. Read "The case for longtermism", then "Other definitions and stronger versions", then "Objections". Notice which step of the argument each objection presses on, and how strong longtermism goes further than the basic view.
+Longtermism is the view that positively influencing the long-term future is a key moral priority. Start with Fin Moorhouse's introduction, which sets out the case in three steps and then gives the main objections. Read "The case for longtermism", then "Other definitions and stronger versions", then "Objections". Each objection presses on one step of the argument, and the definitions section explains how strong longtermism goes further than the basic view.
 
 - [[../Lenses/finm-introduction-to-longtermism|Introduction to Longtermism (EA Forum)]]
 
-The introduction only sketches Holden Karnofsky's claim that this could be the most important century. If the claim is new to you, read his own summary, and look for what he assumes about AI. The summary's 2021 forecasting figures are out of date.
+The introduction only sketches Holden Karnofsky's claim that this could be the most important century. If the claim is new to you, read his own summary, which states what he assumes about AI. The summary's 2021 forecasting figures are out of date.
 
 - Optional: [[../Lenses/The most important century|The most important century (Cold Takes)]]
 
@@ -70,7 +70,7 @@ William MacAskill argues that we are unlikely to live at the most influential ti
 
 - Optional: [[../Lenses/global-priorities-institute-paper-summary-are-we-living-at-the-hinge-of-history-william-macaskill|Paper summary: Are we living at the hinge of history? (Global Priorities Institute)]]
 
-You don't have to be a longtermist to work on AI risk. In the next piece, Scott Alexander argues that the risk is near enough to threaten people alive today. Notice what, in his view, the longtermist framing costs.
+You don't have to be a longtermist to work on AI risk. In the next piece, Scott Alexander argues that the risk is near enough to threaten people alive today. He also argues that the longtermist framing has costs of its own, and says what they are.
 
 - [[../Lenses/alexander-long-termism-vs-existential-risk|Long-Termism vs. Existential Risk (EA Forum)]]
 

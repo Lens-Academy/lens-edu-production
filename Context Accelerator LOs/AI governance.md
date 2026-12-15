@@ -49,15 +49,15 @@ When you read about an AI policy proposal or a company's safety commitment, how 
 - [[Compute]]
 
 ## Lenses
-AI governance is more than laws: companies set their own safety policies, governments regulate and test models, and countries make agreements. For each lever, ask who has to act and what it can reach. Start with this section of the AI Safety Atlas, which sorts governance into company, national and international levels. Read the opening, up to "Corporate Governance", then skip to "Limitations" and read on to "How does international technology governance typically evolve?". Notice what each level can do that the others can't, and where each breaks down. The section's examples go up to 2025.
+AI governance is more than laws: companies set their own safety policies, governments regulate and test models, and countries make agreements. For each lever, ask who has to act and what it can reach. Start with this section of the AI Safety Atlas, which sorts governance into company, national and international levels. Read the opening, up to "Corporate Governance", then skip to "Limitations" and read on to "How does international technology governance typically evolve?". These parts set out what each level can do that the others can't, and where each breaks down. The section's examples go up to 2025.
 
 - [[../Lenses/AI Safety Atlas - Governance - Governance Architectures|Governance Architectures (AI Safety Atlas)]]
 
-Many rules govern how AI is used, not how the most capable models are built. If you're unsure why that matters, read the opening of the next section, up to "Unexpected Capabilities", and then "Governance Targets". Look at the three properties it says a good place to intervene should have.
+Many rules govern how AI is used, not how the most capable models are built. If you're unsure why that matters, read the opening of the next section, up to "Unexpected Capabilities", and then "Governance Targets". It names three properties that a good place to intervene should have.
 
 - Optional: [[../Lenses/AI Safety Atlas - Governance - Governance Problems|Governance Problems (AI Safety Atlas)]]
 
-A rule helps only if someone can check that it's followed and enforce it. If you're unsure what that takes, read "Ensuring Compliance" and "Limitations and Trade-Offs" in the next section. Notice which limits apply no matter who sets the rule.
+A rule helps only if someone can check that it's followed and enforce it. If you're unsure what that takes, read "Ensuring Compliance" and "Limitations and Trade-Offs" in the next section. They cover the limits that apply no matter who sets the rule.
 
 - Optional: [[../Lenses/AI Safety Atlas - Governance - Implementation|Implementation (AI Safety Atlas)]]
 

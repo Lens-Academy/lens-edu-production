@@ -69,21 +69,21 @@ If someone said "if we slow down, China will win", how well could you discuss it
 - [[Pause debate]]
 
 ## Lenses
-People use "If we slow down, China will win" to back quite different plans. Start with Dario Amodei's September 2026 essay, and read only the sections "Pacing Within Democracies" and "Global Pacing". Notice what he thinks limits how far the US can slow down, and which agreements with China he thinks are within reach.
+People use "If we slow down, China will win" to back quite different plans. Start with Dario Amodei's September 2026 essay, and read only the sections "Pacing Within Democracies" and "Global Pacing". He argues that the US lead over China limits how far democracies can slow down, and says which agreements with China he thinks are within reach.
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
-In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of Amodei's view, the "entente" strategy. Look for how he tells an arms race apart from a "suicide race", and ask which of his claims would fail if keeping AI under control turned out to be easy. In his closing "tool AI" proposal, notice what each country does before any agreement.
+In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of Amodei's view, the "entente" strategy. He tells an arms race apart from a "suicide race"; as you read, consider which of his claims would fail if keeping AI under control turned out to be easy. His closing "tool AI" proposal sets out what each country does before any agreement.
 
 - [[../Lenses/tegmark-the-hopium-wars-the-agi-entente-delusion|The Hopium Wars: the AGI Entente Delusion (LessWrong)]]
 
-If you haven't followed how China reacted to the pacing proposals of autumn 2026, this November 2026 survey covers the reactions of officials, commentators and researchers. Notice how it separates objections to the messenger from objections to pacing itself, and how the gap between US and Chinese AI models comes into the argument.
+If you haven't followed how China reacted to the pacing proposals of autumn 2026, this November 2026 survey covers the reactions of officials, commentators and researchers. It separates objections to the messenger from objections to pacing itself, and shows how the gap between US and Chinese AI models comes into the argument.
 
 - Optional: [[../Lenses/sheehan-what-does-china-think-about-an-ai-slowdown|What Does China Think About an AI Slowdown? (Carnegie)]]
 
 Much of the disagreement comes down to three questions: how big and lasting the US lead is, how hard AI is to control, and whether China would go along. The cards give the fullest case for racing, a case that leads don't last, and a closer look at Chinese views on AI risk.
 
-- Going further: [[../Lenses/AIF - Situational Awareness|Situational Awareness (Leopold Aschenbrenner)]]: the 2024 essays that made the case for racing China to superintelligence. The lens points you to essays III–V on the author's site; for this node, read only IIId, "The Free World Must Prevail". It covers decisive military advantage, the authoritarian peril, and why a healthy lead would matter for safety.
+- Going further: [[../Lenses/ahead-iiid-the-free-world-must-prevail|The Free World Must Prevail (Situational Awareness)]]: the 2024 essay by Leopold Aschenbrenner that made the case for racing China to superintelligence. It covers decisive military advantage, the authoritarian peril, and why a healthy lead would matter for safety.
 - Going further: [[../Lenses/arbel-the-ai-race-isnt-real|The AI Race Isn't Real (Lawfare)]]: Yonathan Arbel and Matthew Tokson argue that AI competition has no finish line, that leads leak away through shared ideas, open weights and distillation, and that the race framing rewards speed over caution and invites instability. It doubts that AI will speed up AI research, but it was written in May 2026, before the autumn 2026 reports that this was happening.
 - Going further: [[../Lenses/sheehan-how-china-views-ai-risks-and-what-to-do-about-them|How China Views AI Risks (Carnegie)]]: Matt Sheehan and Scott Singer on China's AI Safety Governance Framework 2.0 (September 2025). The framework adds loss of human control and weapons misuse to the party's long-standing focus on content control. The authors also look at how far development still outweighs safety in Beijing.
 

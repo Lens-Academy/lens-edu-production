@@ -41,7 +41,7 @@ How much have you thought about AI letting a small group take power?
 
 ## Helpful first
 - [[AGI and superintelligence]]
-- [[../_deprecated/Context Accelerator LOs/Sources of AI catastrophe]]
+- [[Sources of AI catastrophe]]
 - [[../_deprecated/Context Accelerator LOs/AI takeover]]
 
 ## Lenses

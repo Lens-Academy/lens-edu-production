@@ -56,7 +56,7 @@ How up to date is your picture of what the most capable AI systems can do?
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Large language models]]
+- [[Large language models]]
 - [[../_deprecated/Context Accelerator LOs/AI agents]]
 - [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 

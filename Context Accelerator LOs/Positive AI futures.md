@@ -4,14 +4,14 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a picture of what a good future after advanced AI could look like: cures for disease, material abundance, much faster science, and futures where many ways of life coexist. Understand one view that some people hold about which future to aim for: that the aim shouldn't be to pick one such picture and build it, but to keep options open until we know more about what is good. Know the main objections to that view too.
+Have a concrete picture of what a good future after advanced AI could look like: cures for most diseases, material abundance, much faster scientific progress, and futures where many ways of life coexist. Know how advanced AI is supposed to make each possible, and what could stop it happening or reaching everyone. Be aware of a debate about how to aim for such a future: some people argue that rather than picking one picture and building it, we should keep options open until we know more about what is good.
 
-Most talk about AI risk is about what could go wrong, but plans are also judged by where they lead. If you know what people hope for, and the debate over whether to aim for one picture or keep options open, you can see what a plan promises and also what it would rule out.
+Most talk about AI risk is about what could go wrong. A concrete sense of what could go right shows what is at stake, and helps you see what a plan promises as well as what it risks.
 
 **What you'll be able to do:**
 - Given one of the **pictures of a good future**, say in a sentence or two what it would involve and how advanced AI is supposed to make it possible.
-- Given one of the **arguments for keeping options open**, or a remark that makes it, say in a sentence or two what it claims.
-- Given one of the **objections to keeping options open**, or a remark that makes it, say in a sentence or two what it claims.
+- Given one of the **pictures of a good future**, name one thing other than AI's capability that could stop it happening or stop it reaching everyone.
+- Given one of the **arguments for keeping options open** or **objections to keeping options open**, or a remark that makes it, say in a sentence or two what it claims.
 - Given a proposal for what to do with the future, say whether it would keep options open or close them off, and name one of the **arguments for keeping options open** or **objections to keeping options open** that bears on it.
 - Given the term "viatopia" in a conversation, recognise it as a name for a state of society that can steer itself toward a very good future, rather than a picture of that future.
 
@@ -20,12 +20,10 @@ Most talk about AI risk is about what could go wrong, but plans are also judged 
 - material abundance and an end to poverty
 - much faster scientific and technological progress
 - a pluralistic future in which many ways of life and many values coexist
-- a long reflection: a period of careful deliberation before making irreversible choices about the future
+- a long reflection: a period of careful deliberation before making irreversible choices about the future, often proposed as a way of keeping options open
 
 **Arguments for keeping options open:**
-- that we may be wrong about what is good (moral uncertainty)
-- that views of what is good have changed a lot over history and may keep improving
-- that people disagree, so one chosen vision would override many of them
+- that we may be wrong about what is good, as past generations were (moral uncertainty)
 - that irreversible choices can't be corrected if they turn out to be wrong
 - that detailed utopias have a poor record and often look bad to others
 
@@ -33,16 +31,15 @@ Most talk about AI risk is about what could go wrong, but plans are also judged 
 - that waiting has costs, since disease and poverty continue in the meantime
 - that an open future may drift into bad outcomes through competition rather than reflection
 - that "keep options open" is too vague to guide decisions
-- that some options, such as the freedom to build world-ending weapons, should be closed off
 
 %% Not covered here: how fast AI could speed up science and growth ([[AI in science]], [[AI-driven economic growth]]); how advanced AI could make values permanent ([[Value lock-in]]); weighing AI's benefits against its risks ([[Benefits vs. risks]]). %%
 
-%% Why this node, and why these parts: We're including this node because people working on AI risk mostly talk about what could go wrong, and learners need a sense of what's at stake on the upside: existential risk is defined by the loss of such a future, and many plans are judged by where they lead. The pictures are the ones that come up most (cures, abundance, faster science, pluralism, a long reflection) and give "a good future" some content. Keeping options open is the main live idea in this area and links to lock-in and endgames; we include the objections so it reads as a view some people hold, not the course's position, and the applied ability because the practical use is judging whether a plan closes off the future. Viatopia stays at recognition level, as the scope note says, because the term is new and not widely used. We left out how plausible fast cures and growth are, how values could get locked in, and the benefit-risk tradeoff, which neighbouring nodes cover. %%
+%% Why this node, and why these parts: We're including this node because people working on AI risk mostly talk about what could go wrong, and learners need a sense of what's at stake on the upside: existential risk is defined by the loss of such a future, and many plans are judged by where they lead. The pictures are the ones that come up most (cures, abundance, faster science, pluralism, a long reflection) and give "a good future" some content. The pictures are the centre of the node, with an ability on what could stop each happening or reaching everyone, since a picture without its obstacles reads as a promise. Keeping options open is one live idea about how to aim for a good future and links to lock-in and endgames, so it gets a smaller share: its arguments and objections at the level of what they claim, so it reads as a view some people hold, not the course's position, and the applied ability because the practical use is judging whether a plan closes off the future. Viatopia stays at recognition level, as the scope note says, because the term is new and not widely used. We left out how plausible fast cures and growth are, how values could get locked in, and the benefit-risk tradeoff, which neighbouring nodes cover. %%
 
 ## Self-check
 How well do you know what people hope a good future with advanced AI would look like, and the debate over whether to aim for one vision or keep options open?
-- I could compare several concrete visions, argue both sides of that debate, and judge whether a given plan would close off the future. → mastered
-- I know some of the visions and that the debate exists, but I couldn't give the arguments on each side. → check
+- I could describe several concrete visions, say how AI would bring each about and what could stand in the way, and argue both sides of that debate. → mastered
+- I know some of the visions, but I couldn't say what could stand in their way or give the arguments on each side of the debate. → check
 - I've heard upbeat claims about what AI could do, but I've never thought about which future to aim for. → prime
 - I haven't really thought about what a good outcome would look like. → learn
 
@@ -57,7 +54,7 @@ What could go right with advanced AI, and should we aim at one picture of it? St
 
 - [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace (Dario Amodei)]]
 
-Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts "viatopia" with both utopia and solving problems one at a time. Notice what he thinks a society needs in order to steer, wherever it ends up.
+Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts "viatopia" with both utopia and solving problems one at a time. Notice what he thinks a society needs in order to steer, wherever it ends up, and which of Amodei's hopes are on his list too.
 
 - [[../Lenses/forethought-what-sort-of-post-superintelligence-society-should-we-aim-for|What sort of post-superintelligence society should we aim for? (Forethought)]]
 
@@ -69,15 +66,15 @@ Keeping options open is a contested aim. The cards add three things: why detaile
 
 - Going further: [[../Lenses/karnofsky-why-describing-utopia-goes-badly|Why Describing Utopia Goes Badly (Cold Takes)]]: Holden Karnofsky on why detailed utopias tend to sound dull, homogeneous and alien, and why abstract visions built on freedom and choice are easier to accept but hard to picture.
 - Going further: [[../Lenses/paulfchristiano-decoupling-deliberation-from-competition|Decoupling deliberation from competition (Alignment Forum)]]: Paul Christiano on how competition could pull our values somewhere that reflection wouldn't, as AI acting on our behalf speeds competition up, and how aligned AI might shield deliberation from competition. Read up to "Appendix: a bunch of random thoughts".
-- Going further: [[../Lenses/wiblin-will-macaskill-on-why-ai-character-matters-even-more-than-you-think|Will MacAskill on the case for viatopia (80,000 Hours Podcast)]]: Rob Wiblin asks whether viatopia is too vague to be useful. MacAskill contrasts it with utopian and problem-by-problem approaches, and explains why he favours spreading power widely. Listen to the chapter "Viatopia: an alternative to utopia" (2:09:30 to 2:39:35).
+- Going further: [[../Lenses/wiblin-will-macaskill-on-why-ai-character-matters-even-more-than-you-think|Will MacAskill on the case for viatopia (80,000 Hours Podcast)]]: Rob Wiblin asks whether viatopia is too vague to be useful. MacAskill contrasts it with utopian and problem-by-problem approaches, and explains why he favours spreading power widely. Read the transcript chapter "Viatopia: an alternative to utopia" (2:09:30 to 2:39:35).
 
 ## Tests
 #### Question: Open
-id:: b8f451bf-e0d7-4632-b5b5-847bbc8c5acb
+id:: 5be6f3c8-47dd-4cc6-a9a5-5f20358fecea
 level:: basic
-content:: One view of what to aim for after advanced AI is to keep options open, rather than pick one picture of a good future and build it. What does this view say we should aim for instead, and what reasons do its supporters give?
-example-answer:: The view says that instead of building a chosen ideal society, we should aim to reach a safe situation in which many different futures are still possible, people can keep reflecting on what is good, and mistakes can still be corrected. Its supporters argue that we may well be wrong about what is good, as people in the past were, and that people disagree, so fixing one vision now could make a mistake permanent or override most people's values.
-assessment-instructions:: Target mental model: Instead of choosing an ideal end state and building it, the view says we should aim for a situation from which a very good future can still be found: catastrophe avoided, many futures still possible, and people able to keep deliberating and correcting course before making irreversible choices. The reasons it gives are that we may be wrong about what is good (views of the good have changed a lot over history and may keep improving), that people disagree, so one chosen vision would override many of them, and that irreversible choices can't be corrected if they turn out to be wrong. A correct answer gives at least one of these reasons.
+content:: Describe two concrete pictures of what a good future after advanced AI could look like, and say how advanced AI is supposed to make each possible.
+example-answer:: One is a world where most diseases are cured and people live much longer, healthy lives, because AI systems do medical research themselves, as virtual scientists working far faster and in far greater numbers than human researchers. Another is material abundance and an end to poverty, because AI can do most work, including work that today needs skilled people, so goods and services become far cheaper and output grows very fast.
+assessment-instructions:: Target mental model: Common pictures of a good future after advanced AI include cures for most diseases and much longer healthy lives; material abundance and an end to poverty; much faster scientific and technological progress; and a pluralistic future in which many ways of life and values coexist. AI is supposed to make the first three possible mainly by doing the work itself, as researchers and workers that can be copied in large numbers and run fast, rather than only as a tool for people; a pluralistic future is something abundance and safety could make room for. A correct answer gives two pictures, each with a plausible account of AI's role.
 
 #### Question: Open
 id:: c1c96d70-866a-45f8-8b2d-d7889a0729ab
@@ -89,6 +86,16 @@ assessment-instructions:: Score out of 100.
 This picture is set out in Dario Amodei's "Machines of Loving Grace" (October 2024), which guesses 50 to 100 years of progress in biology in 5 to 10 years; that figure is his estimate, not a consensus. Don't mark an answer down for adding that experiments and clinical trials would still limit the speed.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "AI would act as the scientists, not just their tools: proposing ideas, designing and running experiments and inventing new methods. Because it could be copied into huge numbers of researchers working in parallel and faster than people, breakthroughs that now depend on a few brilliant people could come far more often."
+
+#### Question: Open
+id:: 815f350c-54eb-4d46-94d4-a9387a41fece
+content:: One picture of a good future is pluralistic: many ways of life and many values coexist, and people can choose among them. Give one way advanced AI could make such a future easier to reach than in the past, and one way it could make it harder. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Easier, any one of: abundance reduces conflict over scarce resources, so groups have less reason to impose their way of life on others; AI makes it cheaper for small communities to be self-sufficient or to build their own institutions; AI could help people understand each other or negotiate agreements; new territory, such as space settlement, could give different groups room to live differently.
+- 50: Harder, any one of: AI could concentrate power in a few companies or governments, which could then impose one vision; AI-powered surveillance or persuasion could make dissent or different ways of life harder; most people relying on the same few AI assistants could make cultures and views more alike; competition could favour whatever way of life grows fastest rather than what people would choose.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "With abundance, groups would have less reason to fight over resources, so they could leave each other alone. But if a few companies or governments control the most powerful AI, they could use it to push one way of life on everyone."
 
 #### Question: Choice
 id:: 1b936a0e-ea48-4d91-aa93-a112940d12a1
@@ -131,17 +138,6 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: c461ac58-ad9d-4fb5-bef8-f29ba1390042
-content:: An AI company proposes training its most capable AI to follow a detailed set of moral principles, chosen after wide public consultation, and giving that AI the final say on major decisions for the next hundred years. Would this keep humanity's options open or close them off? Name one argument that bears on your answer. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 40: Says it would largely close options off: it fixes one set of principles and hands lasting power to one system, so mistakes would be hard to correct for a century, and an AI with the final say might not be removable afterwards. An answer may add that the consultation makes the plan more legitimate, as long as it still concludes that it closes options off.
-- 60: Names an argument that bears on it, any one of: we may be wrong about what is good, and moral views can change a lot in a hundred years; people disagree, and consultation doesn't remove that, so many people's values would be overridden; irreversible choices can't be corrected, and a century of decisions by one system shapes everything after it; detailed visions of the good have a poor record. An objection to keeping options open also counts if the answer says how it bears on this plan, for example that delay has costs, so a plan that settles things now might bring benefits sooner.
-
-Doesn't count if it concludes that the plan keeps options open because the public was consulted.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It closes options off. Even widely consulted principles could be badly wrong by the standards of a few decades later, and an AI with the final say for a century would stop us correcting them."
-
-#### Question: Open
 id:: 4009181b-4e37-486a-ab61-dfbf50cd67dd
 content:: A critic of keeping options open says: "While we deliberate about the future, people go on dying of disease and living in poverty." Suppose a long reflection put off only irreversible choices about the long-term shape of civilisation, such as fixing values for good or redesigning human nature. How far would this objection count against it? Say where it loses force and where it keeps some. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -162,26 +158,6 @@ assessment-instructions:: Score out of 100.
 Doesn't count if the only mechanism is one actor seizing power and imposing its vision, with no part played by competition: that is a different worry from drift through competition. An answer in which competition hands one actor that power does count.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Largely right. Whoever reinvests everything in expansion, or lets AI agents chase profit and influence for them, will outgrow those who pause to reflect, so the future ends up shaped by what wins the competition rather than by what people would choose."
-
-#### Question: Choice
-id:: 0ca02069-8a34-4462-8eb1-aec51eef9d71
-content:: One argument for keeping options open is that irreversible choices can't be corrected if they turn out to be wrong. Does this argument give a reason to ban building weapons able to destroy humanity?
-options::
-- [x] It does, since using such weapons would close off almost every future at once
-- It doesn't, since a ban is itself an option closed off for good
-- It does only for a temporary ban, so the option can later be restored
-- It doesn't, since the argument concerns choices about values, not technologies
-shuffle:: true
-
-#### Question: Open
-id:: 1b7a3c3c-7c9d-45b6-84b0-15380c0c394d
-content:: A critic says "keep options open" is too vague to guide decisions. What is the critic's point? Illustrate it with one real decision about AI or the future where that advice doesn't settle what to do, and say briefly why. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: The point: nearly every choice closes some options and opens others, so the advice doesn't by itself say which to prefer; or it doesn't say which options matter, for how long to keep them, or who decides. Any of these counts.
-- 50: A fitting decision, with a few words on why each path closes off something. Examples: pausing advanced AI (guards against catastrophe, but gives up benefits and may hand ground to less careful developers); releasing powerful models openly (spreads power, but can't be undone); spreading power widely versus a coordinated global project; whether to settle space soon; whether to give AI systems rights; allowing human genetic enhancement.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Almost every choice closes some doors and opens others, so 'keep options open' doesn't say which to pick. A pause on AI keeps us from a catastrophe we can't undo, but it also gives up benefits and may let less careful developers get ahead, and the advice can't weigh those."
 
 #### Question: Choice
 id:: d50f606b-f11a-44f3-baa2-4f6afb774eb2

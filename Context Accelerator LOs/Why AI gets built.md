@@ -1,6 +1,6 @@
 ---
 id: 8c1ae841-e6c4-4631-99d6-8049f61f10b4
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -12,6 +12,7 @@ Any plan to make AI go well has to work with these motives or against them. If y
 - Given one of the **motives for building advanced AI**, or a statement by a company, investor or government that appeals to one, say in a sentence what the motive is and whether it mainly drives companies, governments or both.
 - Given one of the **reasons builders give for going ahead**, say in a sentence or two what it claims and what it assumes about the risks or about other developers.
 - Given a proposal to slow down or change how advanced AI is developed, say which of the **motives for building advanced AI** it would have to overcome, and which actors those motives drive.
+- Given one of the **psychological explanations that critics offer**, say in a sentence what it claims, and give one reason it might not fit a particular builder.
 
 **Motives for building advanced AI:**
 - revenue and profit from AI products
@@ -31,9 +32,14 @@ Any plan to make AI go well has to work with these motives or against them. If y
 - "The risks are overstated, or can be handled as they arise."
 - "Delay has its own costs, in lives and benefits lost."
 
+**Psychological explanations that critics offer:**
+- that risks come to feel normal once a field discusses them routinely
+- that people are over-optimistic about their own plans (the planning fallacy)
+- that people can accept a risk in the abstract without feeling it (a "missing mood")
+
 %% Not covered here: the game theory of racing and the alignment tax ([[AI race dynamics]]); weighing the benefits against the risks ([[Benefits vs. risks]]); the case for speeding AI up (Accelerationism). %%
 
-%% Why this node, and why these parts: The risk case raises an obvious question, "if it's so dangerous, why is everyone building it?", and the answer shapes which strategies can work. The motives list separates the forces because each acts on different actors: a proposal that answers competition between companies (say, shared limits) leaves national security or belief in progress untouched, which is what the third ability tests. The reasons list is there because many builders accept that there is risk and give explicit arguments for going ahead, and those arguments come up constantly in strategy discussions; we keep them at what each claims and assumes, since the debates over them belong to AI race dynamics, Benefits vs. risks, China and slowing down, and Working at AI companies. Successionism is one line because it's a real if minority motive that surprises people. We left out the game theory of racing, how the labs were founded (History of AI safety) and investment figures, which date fast. %%
+%% Why this node, and why these parts: The risk case raises an obvious question, "if it's so dangerous, why is everyone building it?", and the answer shapes which strategies can work. The motives list separates the forces because each acts on different actors: a proposal that answers competition between companies (say, shared limits) leaves national security or belief in progress untouched, which is what the third ability tests. The reasons list is there because many builders accept that there is risk and give explicit arguments for going ahead, and those arguments come up constantly in strategy discussions; we keep them at what each claims and assumes, since the debates over them belong to AI race dynamics, Benefits vs. risks, China and slowing down, and Working at AI companies. Successionism is one line because it's a real if minority motive that surprises people. The psychological explanations are there because the core critics' reading rests on them; they are attributed to critics, they are general human tendencies rather than charges against particular people, and the ability asks for a reason each might not fit, so the node doesn't take sides. We left out the game theory of racing, how the labs were founded (History of AI safety) and investment figures, which date fast. %%
 
 ## Self-check
 If someone asked why companies and governments keep building advanced AI despite the risks, how well could you answer?
@@ -49,11 +55,11 @@ If someone asked why companies and governments keep building advanced AI despite
 - [[AI-driven economic growth]]
 
 ## Lenses
-If many of the people building advanced AI say it could go catastrophically wrong, why do they keep building it? Anthropic's CEO Dario Amodei gives a builder's answer at the end of his essay on AI risk. Read only the last section, "Humanity’s test". Notice who he expects to keep going if one developer stops, and what, in his view, makes even modest limits hard to agree on. He wrote it before proposing to "pace the frontier" in September 2026.
+If many of the people building advanced AI say it could go catastrophically wrong, why do they keep building it? Anthropic's CEO Dario Amodei gives a builder's answer at the end of his essay on AI risk. Read only the last section, "Humanity’s test", where he argues that stopping is untenable: other companies and authoritarian countries would keep going, and the money at stake makes even modest limits hard to agree on. He wrote it before proposing to "pace the frontier" in September 2026.
 
 - [[../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology (Dario Amodei)]]
 
-Builders also say that safety research needs the most capable models. If this argument is new to you, read "The role of frontier models in empirical safety", and look for the trade-off Anthropic says it faces.
+Builders also say that safety research needs the most capable models. If this argument is new to you, read "The role of frontier models in empirical safety", where Anthropic gives its reasons and the trade-off it says this forces on it.
 
 - Optional: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety (Anthropic)]]
 
@@ -86,6 +92,16 @@ As of late 2026: Anthropic's Dario Amodei said in September 2025 there is "a 25%
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They may think someone less careful would build it anyway, so the world is safer if a lab that takes the risk seriously stays at the frontier."
 
+#### Question: Open
+id:: 97ae21df-2320-44c9-b19e-bd285d1f8ae9
+content:: Some critics say that AI leaders who put the chance of catastrophe at 10% or more, yet talk about it calmly while they keep building, show a "missing mood". What does this explanation claim about those leaders? And give one other way to read the same calm manner. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The claim: the leaders accept the risk in the abstract, as a number, but don't feel it the way they would feel a danger they really expected, so it doesn't change what they do as much as their stated estimate would suggest. Accept "they don't viscerally believe their own estimates" or similar. Doesn't count if it says only that they are lying or don't care.
+- 50: Another reading, any one of: public statements are kept calm on purpose, for example so as not to cause panic, lose credibility or alarm investors; people differ in how much emotion they show, so a calm manner says little about what someone believes or feels; the leader may sincerely think that building carefully lowers the risk, so carrying on fits their estimate; the estimate may be a loose guess the leader doesn't hold firmly.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It claims they believe the risk only as a number, without feeling it, so it doesn't change what they do. But they may keep their public tone calm on purpose, to avoid panic or to stay credible, while taking the risk seriously in private."
+
 #### Question: Choice
 id:: 6679f99a-4c9a-450b-9630-eebac807dcfc
 content:: An AI company argues: "If we don't build advanced AI, someone less careful will." Which of these does the argument assume?
@@ -111,7 +127,7 @@ id:: 5e3be65e-2310-4e1b-a692-635464ae0e57
 content:: Someone says that a deal among all the leading AI companies, in every country, to cap how capable their models become, checked by outside auditors, would remove some of the pressure to build ever more capable AI, but not all of it. Name the motive the deal would most directly ease, and one motive it would leave in place, saying whose motive that is. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The deal eases competition between companies: each company's fear that a rival will pull ahead if it holds back (accept also the "if we don't build it, someone less careful will" reason). Doesn't count if it says the deal would end all pressure to build advanced AI.
-- 50: Names a motive that stays and says it is governments', any one of: national security or military advantage; economic growth or competitiveness against other countries. Accept answers that add how it would act, such as governments building AI themselves or pressing companies to break the cap.
+- 50: Names a motive the deal leaves in place and says whose it is, any one of: governments' national security or military advantage, or economic growth and competitiveness against other countries (the deal binds companies, not states); companies' or investors' wish for revenue and returns on the money already spent, which a cap limits but doesn't remove; builders' or funders' expected benefits, belief in progress, hopes for a radically different future, or curiosity and ambition. Accept answers that add how it would act, such as governments building AI themselves or pressing companies to break the cap. Doesn't count if the motive named is competition between companies, or if the answer doesn't say whose motive it is.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The deal removes each company's fear of being overtaken by its rivals. But governments would still want AI for military advantage over other countries, and could build it themselves or push companies to."
@@ -135,16 +151,6 @@ options::
 - Humans should merge with AI so that people are not left behind
 - AI should take over all paid work, freeing people from jobs
 shuffle:: true
-
-#### Question: Open
-id:: 0c205e30-08a8-419a-8182-b10b2ca75713
-content:: Some argue that slowing AI development costs lives, because AI-driven medicine and science would arrive later. Name two things this argument assumes: one about the benefits, and one about the risks that slowing down is meant to reduce. Answer in two sentences.
-assessment-instructions:: Score out of 100.
-- 50: About the benefits: they are large and would arrive meaningfully sooner if AI is developed faster, so time lost means lives lost (not that they would arrive just as surely a little later).
-- 50: About the risks: slowing down would not reduce the risk of catastrophe enough to outweigh the benefits delayed. Accept any one of: the risks are small; extra time wouldn't make AI much safer; a catastrophe isn't likely enough to put the larger, longer-term benefits at stake.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It assumes the benefits are big and come much sooner if we go fast. It also assumes slowing down wouldn't cut the risk of catastrophe by enough to be worth the delay."
 
 #### Question: Open
 id:: e5d6c82e-c667-433c-a3e3-a3153b41fb67
