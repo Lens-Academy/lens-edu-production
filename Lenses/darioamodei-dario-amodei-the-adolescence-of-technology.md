@@ -5,5 +5,8 @@ summary_for_tutor: "Anthropic CEO Dario Amodei's essay confronting the risks of 
 title: "Dario Amodei — The Adolescence of Technology"
 ---
 
+#### Text
+content:: You likely arrived here from one learning outcome, but this reading helps with several: Decomposing AI risks and [Why AI gets built](/courses/context-accelerator/module/c-acc-m2-lvl3/3-3-racing-and-slowing-down#why-ai-gets-built). If you haven't worked on the others yet, we recommend reading the whole text now. It will help you with all of them.
+
 #### Article
 source:: [[../articles/darioamodei-dario-amodei-the-adolescence-of-technology]]

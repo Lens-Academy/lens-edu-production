@@ -13,7 +13,7 @@ Time horizons have become an important part of how people talk about progress in
 - Given one of the **parts of the graph**, say what it means, and use it to read the graph: to find a model's horizon, or to say roughly where the trend would be in a year or two if it continued.
 - Given one of the **reasons for caution**, say in a sentence or two why it limits what the trend shows.
 - Given one of the **common misreadings**, or a new claim that makes the same mistake, say what is wrong with it.
-- When asked, say roughly how long the tasks are that frontier models can complete with 50% success, and how often the horizon has been doubling, as of the date given.
+- When asked, say roughly the highest 50% time horizon METR has measured, and how often the horizon has been doubling, as of the date given.
 
 **Parts of the graph:**
 - task length measured by how long skilled humans take
@@ -51,7 +51,7 @@ If someone showed you METR's graph of the length of tasks AI can do, could you s
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI agents]]
+- [[AI agents]]
 - [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 
 ## Lenses
@@ -59,7 +59,7 @@ One way to measure AI progress is by how long the tasks are that AI agents can c
 
 - Optional: [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]
 
-On METR's graph, the trend is a straight line on a log scale. If you're unsure what a straight line on a log-scale graph means, guess first, then read METR's original write-up to check. The write-up shows the same data on a linear and a log scale, and also explains how tasks are timed based on skilled professionals and how the 50% horizon is estimated. Its figures date from March 2025.
+On METR's graph, the trend is a straight line on a log scale. If you're unsure what a straight line on a log-scale graph means, guess first, then read METR's original write-up to check. The write-up shows the same data on a linear and a log scale, and also explains how tasks are timed based on skilled professionals and how the 50% horizon is estimated. Its text and static figures date from March 2025; its interactive graph is kept up to date.
 
 - Optional: [[../Lenses/AIF - How Long A Task|How Long A Task]]
 
@@ -82,7 +82,7 @@ assessment-instructions:: Target mental model: An AI model's 50% time horizon me
 
 #### Question: Choice
 id:: 1027708e-19e6-4807-8c7f-4da51397a7d0
-content:: As of November 2026, roughly what is the highest 50% time horizon METR has published for an AI model on its task suite?
+content:: As of November 2026, roughly what is the highest 50% time horizon METR has measured and published for an AI model on its task suite? Give the measured figure, not a projection from the trend.
 options::
 - [x] About 17 hours
 - About 1 hour

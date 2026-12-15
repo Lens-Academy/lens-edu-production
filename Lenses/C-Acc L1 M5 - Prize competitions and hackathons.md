@@ -1,6 +1,7 @@
 ---
 id: '95acecfb-021a-4353-a915-bc4a6fa6b77a'
 title: "Prize competitions and hackathons"
+tldr: "Competitions and hackathons are worth following even if you do not take part. Organisers often set out a concrete problem and why it matters, and the submissions show how other people approached it."
 reading_minutes: 2
 tutor_minutes: 0
 tags:

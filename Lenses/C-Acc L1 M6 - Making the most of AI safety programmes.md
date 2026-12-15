@@ -1,6 +1,7 @@
 ---
 id: '525f94bc-6170-47f7-9842-751bdb26772d'
 title: "Making the most of AI Safety programmes"
+tldr: "A programme can give you context, evidence of your abilities and professional relationships. Choose one based on what you are missing, and look at its mentors, its projects and what past participants did next before you apply."
 reading_minutes: 3
 tutor_minutes: 0
 tags:

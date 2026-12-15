@@ -1,6 +1,7 @@
 ---
 id: '1cabf9d9-e379-4944-bb4e-ce9461781a25'
 title: "How to establish what an organisation actually does"
+tldr: "An organisation's official description may lag behind what it actually does. Look at its publications, job adverts and grants, and talk to people who have worked there. Where you cannot find something out, leave a blank."
 reading_minutes: 5
 tutor_minutes: 0
 tags:

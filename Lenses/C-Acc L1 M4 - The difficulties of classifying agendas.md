@@ -1,6 +1,7 @@
 ---
 id: 'f4770ddc-adc1-438e-92c9-426dc6cfe242'
 title: "The difficulties of classifying agendas"
+tldr: "Terms like Agent Foundations, AI Control and Evals name different kinds of things: a research programme, a strategy, a type of measurement. Agendas also overlap and contain one another, which makes the field hard to classify."
 reading_minutes: 3
 tutor_minutes: 0
 tags:

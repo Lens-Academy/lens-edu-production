@@ -1,6 +1,7 @@
 ---
 id: 'e0ba2a7e-14a3-4cff-bbb4-db6d669523f2'
 title: "Existing maps of the field"
+tldr: "The Shallow Review groups technical research into agendas, while the MIT repository organises proposed ways to reduce risk. Each covers areas the other covers less, so compare several maps, starting with an area you already know."
 reading_minutes: 3
 tutor_minutes: 0
 tags:

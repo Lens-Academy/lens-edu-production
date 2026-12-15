@@ -3,11 +3,12 @@ id: '7698e67c-6c48-4490-abfa-39df66484700'
 reading_minutes: 12
 tutor_minutes: 0
 title: "A central AI alignment problem: capabilities generalization, and the sharp left turn"
+tldr: "Evolution selected our ancestors for reproduction, but when humans became generally capable, they invented condoms. Nate Soares expects something similar with AI: at some point its capabilities will carry over to new domains, and its alignment will not."
 tags:
   - wip
 ---
 
-%% Copied on 2026-11-23 from "Sharp left turn" (AI Extinction Risk Foundations, module Fundamental Difficulties) so ConAc can edit it without changing that course. The original's commented-out intro text and question are kept below as comments. Its commented-out tutor chat for that question was not copied. %%
+%% Copied on 2026-11-23 from "Sharp left turn" (AI Extinction Risk Foundations, module Fundamental Difficulties) so C-Acc can edit it without changing that course. The original's commented-out intro text and question are kept below as comments. Its commented-out tutor chat for that question was not copied. %%
 
 %% #### Text
 content:: %%

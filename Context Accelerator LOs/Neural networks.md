@@ -1,6 +1,6 @@
 ---
 id: a870343f-bd51-455a-8ecb-9988a941b3f0
-priority: medium
+priority: low
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -54,15 +54,15 @@ How well could you explain to a friend what a neural network is, and why it beca
 - [[Compute]]
 
 ## Lenses
-Nearly every frontier AI system is a neural network, but the name can mislead. Start with Grant Sanderson's illustrated lesson, which builds a small network that reads handwritten digits. Notice how little a single "neuron" does, and where the network's behaviour is actually stored. Read up to "More Compact Notation", and check the footnote on how far the comparison with the brain goes.
+Nearly every frontier AI system is a neural network, but the name can mislead. Start with Grant Sanderson's illustrated lesson, which builds a small network that reads handwritten digits. It shows how little a single "neuron" does, and that the network's behaviour is stored in its weights and biases. Read up to "More Compact Notation", and check the footnote on how far the comparison with the brain goes.
 
 - [[../Lenses/sanderson-but-what-is-a-neural-network|But what is a Neural Network? (3Blue1Brown)]]
 
-The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three people, each named in a section heading, came together in AlexNet's result. Look for what each one supplied, and why it had been missing before.
+The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three people came together in AlexNet's result: what each one supplied, and why it had been missing before.
 
 - [[../Lenses/lee-why-the-deep-learning-boom-caught-almost-everyone-by-surprise|Why the deep learning boom caught almost everyone by surprise (Understanding AI)]]
 
-The language models behind today's chatbots are neural networks too. If you're unsure how they relate to the digit network, watch the opening of this video on the transformer, the architecture that language models use. Stop at 12:27 ("With all of that as foundation"). Notice what stays the same as in the first lens.
+The language models behind today's chatbots are neural networks too. If you're unsure how they relate to the digit network, watch the opening of this video on the transformer, the architecture that language models use. Stop at 12:35 ("With all of that as foundation"). Much stays the same as in the first lens: layers of simple units whose behaviour comes from learned weights.
 
 - Optional: [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs (3Blue1Brown)]]
 
@@ -119,16 +119,6 @@ options::
 - A type of computer chip built to run language models quickly
 shuffle:: true
 
-#### Question: Choice
-id:: f0167c8b-d89b-4a9b-8bcb-a5019a2d0382
-content:: Which of these AI systems did not use a neural network?
-options::
-- [x] IBM's Deep Blue, which beat the world chess champion in 1997
-- DeepMind's AlphaGo, which beat a top Go professional in 2016
-- the speech recognition in today's phone voice assistants
-- the face recognition used to unlock today's smartphones
-shuffle:: true
-
 #### Question: Open
 id:: dcf5b909-94c5-4053-af5d-9d58cded1b42
 content:: The first trainable neural network was built in the late 1950s, and the method still used to train them was popularised in 1986. Yet neural networks only took over AI after a network called AlexNet won an image-recognition contest by a wide margin in 2012. What had been missing before? Name two things. Answer in a sentence or two.
@@ -158,3 +148,13 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It's the combination: billions of weights across many layers, tuned by training on huge amounts of text and code, add up to something far more capable than any single unit."
+
+#### Question: Open
+id:: 914562bd-086d-4728-9b12-d624f9cbf182
+content:: A speaker says: "With AI, you can't check why a system made a decision, because nobody wrote its rules: they came out of training." A listener objects that this isn't true of every kind of AI. What kind of AI could the listener have in mind, and why doesn't the speaker's point apply to it? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: A kind of AI that isn't a trained neural network: AI whose rules or procedures people wrote by hand. The description alone is enough; examples aren't needed, and naming a particular system earns nothing extra.
+- 50: Why the point doesn't apply: its rules or procedures were written by people, so they can be read and the steps behind a decision traced. Doesn't count if it says only that such systems are simpler, with nothing on their rules being written and readable.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "AI built from rules that people wrote by hand rather than learned in training. Since people wrote the rules, you can read them and trace why it made a decision."

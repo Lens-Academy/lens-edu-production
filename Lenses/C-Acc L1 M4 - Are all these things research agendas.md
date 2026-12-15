@@ -1,6 +1,7 @@
 ---
 id: '6fcd292c-c038-4735-a8b2-f14a360c5245'
 title: "Are all these things research agendas?"
+tldr: "Some research agendas have authors and a plan. Others are separate pieces of work connected by a shared tool, question or strategy. How many agendas you count depends partly on what you want to understand about the field."
 reading_minutes: 8
 tutor_minutes: 0
 tags:

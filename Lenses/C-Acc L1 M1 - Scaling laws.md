@@ -1,6 +1,7 @@
 ---
 id: 'b4afae57-53fe-42ab-bb86-b06209fa3b5f'
 title: "Scaling laws"
+tldr: "Scaling laws let you predict how a model's error falls as you add parameters, data and compute. They do not tell you everything the model will be able to do, or guarantee that the pattern will continue."
 reading_minutes: 10
 tutor_minutes: 0
 glossary_terms:

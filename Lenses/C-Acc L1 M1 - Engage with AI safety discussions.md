@@ -1,6 +1,7 @@
 ---
 id: '27a46042-1bed-4ac8-a73b-bd7e1c3c9dce'
 title: "Engage with AI Safety discussions"
+tldr: "Leave a substantive comment on a LessWrong or EA Forum post about one of this week's topics. You practise explaining your thinking and start a public record of it. If that does not fit your goals, explain an idea to someone in a live conversation instead."
 duration_minutes: 120
 tags:
   - wip
@@ -11,7 +12,7 @@ This assignment has three steps. Everything below provides additional guidance t
 
 **What to do:**
 
-- Choose a post on LessWrong or the EA Forum relevant to one of the topics covered in this module.
+- Choose a post on [LessWrong](https://www.lesswrong.com/) or the [EA Forum](https://forum.effectivealtruism.org/) relevant to one of the topics covered in this module.
 - Leave a substantive comment on the post or contribute to an existing discussion in its comment section.
 - Submit a direct link to your comment below.
 
@@ -76,6 +77,7 @@ LessWrong has a distinctive intellectual culture. Its discussion norms place con
 
 - **Check whether your point has already been discussed.** Many seemingly novel questions and arguments have been explored in earlier posts or comments. Familiarising yourself with these discussions allows you to build on existing work and saves others from having to repeat it. You can use AI tools to help you find relevant discussions, but check the original sources.
 - **Make your reasoning explicit.** Explain what you currently understand, how you arrived at your interpretation and where you get stuck. This helps others identify your actual difficulty and respond to it directly.
+- Read [LessWrong's LLM policy](https://www.lesswrong.com/posts/nQWavk9mnwcv6ScMR).
 - **Consider starting with an [AI Questions Open Thread](https://www.lesswrong.com/w/ai-questions-open-thread/discussion).** If this is your first contribution and you have a broad introductory question, these threads provide a more suitable context for asking it.
 
 **Don't:**
@@ -83,14 +85,12 @@ LessWrong has a distinctive intellectual culture. Its discussion norms place con
 - **Don't argue over definitions alone.** Two people may use the same term differently while having identical expectations about reality. Establish whether the difference in terminology corresponds to a substantive disagreement.
 - **Don't raise an objection without considering its implications.** If you think a particular step in an argument is wrong, explain whether this changes your assessment of the author's conclusion. A local correction can still be useful even if it does not affect the conclusion. Make that distinction explicit.
 - **Don't use confidence to compensate for limited knowledge.** Expressing uncertainty is normal on LessWrong. Making confident claims without sufficient justification makes your reasoning harder to engage with and is likely to attract criticism.
-- **Don't use an LLM to write your comment.** LessWrong wants its readers to be able to engage with the thinking of the person behind the text. New users' submissions are subject to particularly strict moderation, and AI-generated writing is likely to be banned. Direct translation of your own writing from another language is permitted.
 
 **Read more:**
 
 - [New User's Guide to LessWrong](https://www.lesswrong.com/posts/LbbrnRvc9QwjJeics/new-user-s-guide-to-lesswrong)
 - [Frontpage Posting and Commenting Guidelines](https://www.lesswrong.com/posts/tKTcrnKn2YSdxkxKG/frontpage-posting-and-commenting-guidelines)
 - [For Better Commenting, Avoid PONDS](https://www.lesswrong.com/posts/k5TTsuHovbeTWgszD/for-better-commenting-avoid-ponds/)
-- [LessWrong's LLM policy](https://www.lesswrong.com/posts/nQWavk9mnwcv6ScMR)
 </callout>
 
 <callout title="Tips for commenting on the EA Forum" collapse="closed">
@@ -100,17 +100,16 @@ The EA Forum is organised around a shared practical objective: figuring out how 
 
 - **Make concrete predictions where possible.** If you think an intervention would be effective, describe what you expect it to achieve and under what conditions. This gives others a specific claim to evaluate.
 - **Tell authors when their work has been useful to you.** The Forum explicitly encourages this. Authors often have limited information about how their work is being used. Explaining what their work helped you understand or do can provide valuable feedback.
+- Read [EA Forum LLM-use policy.](https://forum.effectivealtruism.org/posts/bxA9fsY9Psgarcq6e/)
 
 **Don't:**
 
 - **Don't treat EA or AI safety as a single decision-making entity.** Statements such as “EA should invest more in X” often obscure who could actually make the proposed decision, what alternatives they have and what trade-offs they face. Identifying the relevant decision-makers makes your argument more actionable.
-- **Don't generate comments to build your reputation.** The EA Forum permits AI-assisted writing and encourages users to disclose when comments are AI-written. However, generating apparently thoughtful responses to accumulate karma can constitute spam and lead to moderation action. For this exercise, write your own comment.
 
 **Read more:**
 
 - [New? Start here](https://forum.effectivealtruism.org/posts/9v2LvLZ93aXf9Wjut/new-start-here)
 - [Guide to norms on the Forum](https://forum.effectivealtruism.org/posts/yND9aGJgobm5dEXqF/guide-to-norms-on-the-forum)
-- [EA Forum LLM-use policy](https://forum.effectivealtruism.org/posts/bxA9fsY9Psgarcq6e/)
 </callout>
 </callout>
 

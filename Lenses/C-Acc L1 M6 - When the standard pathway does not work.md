@@ -1,6 +1,7 @@
 ---
 id: '3db90312-ebd0-4a6e-a31a-5393e4915d2e'
 title: "When the standard pathway does not work"
+tldr: "A rejection tells you little about your abilities. If you keep getting rejected, find out what is going wrong, start doing the work without being hired, or look for other ways to reach the same goal. Decide in advance when you will reassess."
 reading_minutes: 5
 tutor_minutes: 0
 tags:

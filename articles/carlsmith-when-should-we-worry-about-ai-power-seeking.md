@@ -3,7 +3,7 @@ title: "When should we worry about AI power-seeking?"
 source_url: "https://joecarlsmith.substack.com/p/when-should-we-worry-about-ai-power"
 audio-url: "https://www.buzzsprout.com/2034731/episodes/16651469-when-should-we-worry-about-ai-power-seeking.mp3"
 author:
-  - "Joe Carlsmith"
+  - "[Joe Carlsmith](https://joecarlsmith.com/)"
 author_url:
   - "https://joecarlsmith.com/"
 published: 2025-02-19

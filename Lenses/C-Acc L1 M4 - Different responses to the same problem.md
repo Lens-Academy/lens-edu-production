@@ -1,6 +1,7 @@
 ---
 id: '9904252d-86eb-4455-8647-9c65057c43f0'
 title: "Different responses to the same problem"
+tldr: "Researchers who agree on a threat may still address it in different ways. With scheming, some try to prevent it in training, some look for it inside the model, some test for it, and some try to use the model safely despite it."
 reading_minutes: 1
 tutor_minutes: 0
 tags:

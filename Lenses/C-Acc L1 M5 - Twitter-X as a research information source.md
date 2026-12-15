@@ -1,6 +1,7 @@
 ---
 id: '0fbef9cb-144b-4077-bd37-dba4edea5564'
 title: "Twitter/X as a research information source"
+tldr: "AI safety researchers share and discuss results on Twitter/X, and sometimes a thread is the clearest explanation available. A carefully chosen feed can keep you informed in little time, but check important claims against the original evidence."
 reading_minutes: 3
 tutor_minutes: 0
 tags:

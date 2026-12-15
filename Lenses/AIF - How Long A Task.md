@@ -33,7 +33,7 @@ content::
 
 Three pre-read questions.
 
-1. What would you expect is the number, in human-equivalent hours, that their method gave for AIs up to the end of 2025?
+1. METR gives each AI model one number: the length of task, in hours a skilled human engineer would need, that the model finishes on its own half the time. For the best models they had tested by the end of 2025, what would you guess that number is?
 2. What would you guess are the primary things that cause this number to change?
 3. Before you repeat a number like this to someone else, what would you want to know about how it was measured? One or two sentences.
 

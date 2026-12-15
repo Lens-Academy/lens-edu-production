@@ -49,15 +49,15 @@ When you read about an AI policy proposal or a company's safety commitment, how 
 - [[Compute]]
 
 ## Lenses
-AI governance is more than laws: companies set their own safety policies, governments regulate and test models, and countries make agreements. For each lever, ask who has to act and what it can reach. Start with this section of the AI Safety Atlas, which sorts governance into company, national and international levels. Read the opening, up to "Corporate Governance", then skip to "Limitations" and read on to "How does international technology governance typically evolve?". Notice what each level can do that the others can't, and where each breaks down. The section's examples go up to 2025.
+AI governance is more than laws: companies set their own safety policies, governments regulate and test models, and countries make agreements. For each lever, ask who has to act and what it can reach. Start with this section of the AI Safety Atlas, which sorts governance into company, national and international levels. Read the opening, up to "Corporate Governance", then skip to "Limitations" and read on to "How does international technology governance typically evolve?". These parts set out what each level can do that the others can't, and where each breaks down. The section's examples go up to 2025.
 
 - [[../Lenses/AI Safety Atlas - Governance - Governance Architectures|Governance Architectures (AI Safety Atlas)]]
 
-Many rules govern how AI is used, not how the most capable models are built. If you're unsure why that matters, read the opening of the next section, up to "Unexpected Capabilities", and then "Governance Targets". Look at the three properties it says a good place to intervene should have.
+Many rules govern how AI is used, not how the most capable models are built. If you're unsure why that matters, read the opening of the next section, up to "Unexpected Capabilities", and then "Governance Targets". It names three properties that a good place to intervene should have.
 
 - Optional: [[../Lenses/AI Safety Atlas - Governance - Governance Problems|Governance Problems (AI Safety Atlas)]]
 
-A rule helps only if someone can check that it's followed and enforce it. If you're unsure what that takes, read "Ensuring Compliance" and "Limitations and Trade-Offs" in the next section. Notice which limits apply no matter who sets the rule.
+A rule helps only if someone can check that it's followed and enforce it. If you're unsure what that takes, read "Ensuring Compliance" and "Limitations and Trade-Offs" in the next section. They cover the limits that apply no matter who sets the rule.
 
 - Optional: [[../Lenses/AI Safety Atlas - Governance - Implementation|Implementation (AI Safety Atlas)]]
 
@@ -97,12 +97,12 @@ A passing answer could be: "They can bite through reputation: if a company publi
 
 #### Question: Choice
 id:: 9cac7c49-20bd-4a32-8796-bb901a486e7d
-content:: A recognised standards body publishes a technical standard for testing frontier AI models. Who can make a developer follow it?
+content:: A recognised standards body publishes a technical standard for testing frontier AI models. Which of these would make developers legally required to follow it?
 options::
-- [x] A government, by writing it into law or regulation
-- The standards body itself, by fining developers that ignore it
-- A government safety institute, by testing the developer's models against it
-- The other leading developers, once most of them have adopted it
+- [x] A regulation that requires developers to meet the standard
+- The standards body announcing that the standard is final
+- Most of the leading developers adopting it of their own accord
+- A government safety institute using it in its own tests of models
 shuffle:: true
 
 #### Question: Open
@@ -116,13 +116,13 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "The legislature has to pass the law and a regulator has to issue licences and check data centres for unlicensed runs. And since leading developers are in both the US and China, the other would need the same rule, probably through a treaty, or the risk just moves there."
 
 #### Question: Choice
-id:: bb32fa6c-c92d-4dd5-abd0-5d7569528c8d
-content:: The EU AI Act sets rules for providers of general-purpose AI models, such as the companies behind leading chatbots. Which providers do these rules cover?
+id:: 43b3a91c-8ab2-4c68-a76c-466150983567
+content:: A large market passes a law setting safety rules for any company that offers a general-purpose AI model to people there. A leading developer is based in another country and trains its models there. To what extent does the law apply to this developer?
 options::
-- [x] Any that offer their model in the EU, wherever they are based
-- Those based in the EU, along with their branches abroad
-- Those based in the EU or in countries that have adopted the Act
-- Those whose models were trained on computers inside the EU
+- [x] It must follow the rules if it wants to keep offering its models there
+- Not at all, since the developer is based in another country
+- Only once the developer's home country adopts the same rules
+- Only if the developer trains its models on computers in that market
 shuffle:: true
 
 #### Question: Open

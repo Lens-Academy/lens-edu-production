@@ -54,12 +54,16 @@ Fill in the table below. Then we'll go round: 30 seconds each, say whatever you 
 \pagebreak
 ### [0:20-1:00] Case. Part 1
 
+| {fill=#fff2cc} **Important:** the case texts are in the [Cases](<#tab:Cases>) tab, and each team's answer table is in its own tab: [Team 1](<#tab:Team 1>), [Team 2](<#tab:Team 2>), [Team 3](<#tab:Team 3>). |
+|---|
+
 **Exercise structure:**
 1. Read the instruction (2 min)
-2. Choose the case, form a team, and assign the team roles (3 min)
+2. Find your team in the Teams table, and assign the team roles (3 min)
 3. Go to the break-out room
+    - Copy the excerpt of your case from the [Cases](<#tab:Cases>) tab into the "Case text" row of your team's table.
     - Choose one person in your team to write down your thoughts and answers, or choose different people for different steps.
-    - Do choose one person in your team to keep track on time.
+    - Do choose one person in your team to keep track of time.
     - Choose one person from your team to present your solution.
 4. Team work on case solving (35 min): discuss and fill in your team's table. Add question rows if you need more.
 5. Break (10 min).
@@ -90,9 +94,6 @@ You do not need to answer the questions.
 | T1 | | |
 | T2 | | |
 | T3 | | |
-
-| {fill=#fff2cc} **Important:** the case texts are in the [Cases](<#tab:Cases>) tab, and each team's answer table is in its own tab: [Team 1](<#tab:Team 1>), [Team 2](<#tab:Team 2>), [Team 3](<#tab:Team 3>). |
-|---|
 
 ### [1:00-1:10] BREAK
 
@@ -154,12 +155,14 @@ Share what you found meaningful, and help others explore what they found valuabl
 | | | | | |
 | | | | | |
 
+**Feedback form (5 min)**
+Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/survey/1](https://lensacademy.org/courses/context-accelerator/survey/1)
+
 # Tab: Cases
 
 ## Cases
 
-\pagebreak
-### AI awareness case ★☆☆☆☆
+### Case 1. AI awareness case ★☆☆☆☆
 
 | {fill=#d3d5a6} **Why this case:** This relatively straightforward excerpt is a nice starting point for exploring how the analysis framework itself works. The text contains few non-obvious logical transitions, and readers familiar with different perspectives on AI development and risks should generally be able to follow the author's reasoning without a structured analysis.<br><br>Applying the framework to this case allows you to:<br>- Identify gaps in understanding that might otherwise go unnoticed, even when the text seems clear.<br>- Reflect on which elements of the framework help you understand the text better and which questions provide the most explanatory value. |
 |---|
@@ -167,7 +170,7 @@ Share what you found meaningful, and help others explore what they found valuabl
 | {fill=#dbdcc8} <span style="color: #1155cc">*Quickly, There's No Time \| Don't Worry About the Vase*</span> |
 
 \pagebreak
-### Conceptual AI safety case ★★☆☆☆
+### Case 2. Conceptual AI safety case ★★☆☆☆
 
 | {fill=#ffe599} **Why this case:** This excerpt illustrates how familiarity with a general concept (Goodhart's law) can create an illusion of understanding. The authors explicitly identify ambiguous terminology and the failure to distinguish between different mechanisms as reasons why Goodhart effects are often poorly understood. (Source: Categorizing Variants of Goodhart's Law.)<br><br>Applying the framework to this case allows you to:<br>- Recognise when understanding individual terms is insufficient to understand a mechanism.<br>- Identify which distinctions between seemingly similar mechanisms are essential to understanding the authors' reasoning. |
 |---|
@@ -175,7 +178,7 @@ Share what you found meaningful, and help others explore what they found valuabl
 | {fill=#fff2cc} <span style="color: #1155cc">*David Manheim, Scott Garrabrant – Categorizing Variants of Goodhart's Law*</span> |
 
 \pagebreak
-### Technical alignment case ★★★☆☆
+### Case 3. Technical alignment case ★★★☆☆
 
 | {fill=#9fc5e8} **Why this case:** Eliciting Latent Knowledge (ELK) is recognised as a difficult problem to understand within the AI safety community. One source of difficulty is that readers may understand the illustrative examples of ontology mismatch without understanding why they constitute an alignment problem. This difficulty is reflected in Zach Stein-Perlman's discussion with Ajeya Cotra. Richard Ngo also describes ELK as "pretty confusing" and offers an alternative conceptual framing.<br><br>Applying the framework to this case allows you to:<br>- Recognise the gap between understanding an example and understanding the problem it illustrates.<br>- Identify and prioritise gaps in background knowledge that prevent you from reconstructing the authors' reasoning. |
 |---|
@@ -183,7 +186,7 @@ Share what you found meaningful, and help others explore what they found valuabl
 | {fill=#cfe2f3} <span style="color: #1155cc">*Eliciting latent knowledge: How to tell if your eyes deceive you*</span> |
 
 \pagebreak
-### Deconfusion case ★★★☆☆
+### Case 4. Deconfusion case ★★★☆☆
 
 | {fill=#d5a6bd} **Why this case:** This excerpt presents a counterintuitive claim whose justification relies on distinctions between training objectives, preferences and the evaluation of actions. Understanding the argument requires reconstructing several causal links that the author leaves implicit. In the retrospective review of Simulators, the authors (Janus) explicitly discuss how readers misinterpreted the post's claims. Ryan Greenblatt also identifies recurring misconceptions associated with the simulator framing.<br><br>Applying the framework to this case allows you to:<br>- Identify missing steps in an apparently coherent explanation.<br>- Recognise dependencies between questions and prioritise those that unlock further understanding.<br>- Formulate questions that clarify the conditions under which an argument holds. |
 |---|
@@ -191,7 +194,7 @@ Share what you found meaningful, and help others explore what they found valuabl
 | {fill=#ead1dc} <span style="color: #1155cc">*Janus – Simulators (LessWrong)*</span> |
 
 \pagebreak
-### AI governance & policy case ★★★★☆
+### Case 5. AI governance & policy case ★★★★☆
 
 | {fill=#b4a7d6} **Why this case:** This excerpt introduces a different kind of difficulty in understanding texts. Understanding a policy document requires distinguishing between the meaning of its provisions, their practical implications and the assumptions behind them. SB 1047 is a particularly useful example: Brookings documents several widespread misinterpretations of the bill, while Anthropic identifies remaining ambiguities even after multiple revisions.<br><br>Applying the framework to this case allows you to:<br>- Recognise when familiar words carry domain-specific meanings.<br>- Identify which questions require different sources of knowledge: the document itself, legal context or technical expertise.<br>- Distinguish questions about what a text means from questions about whether its underlying assumptions are justified. |
 |---|
@@ -199,7 +202,7 @@ Share what you found meaningful, and help others explore what they found valuabl
 | {fill=#d9d2e9} <span style="color: #1155cc">*Bill Text: CA SB1047 \| 2023-2024 \| Regular Session \| Enrolled \| LegiScan*</span> |
 
 \pagebreak
-### Conceptual AI safety case ★★★★★
+### Case 6. Conceptual AI safety case ★★★★★
 
 | {fill=#d9ead3} **Why this case:** The Sharp Left Turn is an example of an AI safety concept whose difficulty is widely acknowledged within the research community. Mikhail Samin describes recurring misunderstandings, and the DeepMind alignment team devoted a series of posts to unpacking its claims and mechanisms. The author describes a pattern of learning and optimisation that is expected to occur across very different systems and underlie several alignment failure modes. Understanding this pattern requires working with unfamiliar abstractions and reasoning about their interdependencies.<br><br>What you will gain from this case:<br>- An experience of working with a genuinely difficult conceptual text. You should not expect to fully understand the proposed mechanism by the end of the exercise.<br>- Recognise when you can follow an argument without understanding the mechanism it describes.<br>- Formulate questions about highly abstract concepts for which you may lack intuitive models.<br>- Discover what you would need to learn, and in what order, to develop an understanding of the argument. |
 |---|
@@ -216,6 +219,7 @@ Share what you found meaningful, and help others explore what they found valuabl
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
 | {fill=#efefef} **Case index**<br>Read your excerpt *(2 min)* |  |
+| {fill=#efefef} **Case text**<br>Paste the excerpt of your case from the [Cases](<#tab:Cases>) tab here |  |
 | {fill=#cfe2f3} **1. Map the excerpt** | < |
 | {fill=#efefef} **Ideas and claims** *(5 min)*<br>Identify the main ideas and claims in the excerpt. | Idea / claim 1:<br>Idea / claim 2:<br>Idea / claim 3:<br>… |
 | {fill=#efefef} **Logical links** *(5 min)*<br>Identify the connections between them (e.g. one claim serves as an example to, explains, follows from, contradicts another etc). |  |
@@ -239,6 +243,7 @@ Share what you found meaningful, and help others explore what they found valuabl
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
 | {fill=#efefef} **Case index**<br>Read your excerpt *(2 min)* |  |
+| {fill=#efefef} **Case text**<br>Paste the excerpt of your case from the [Cases](<#tab:Cases>) tab here |  |
 | {fill=#cfe2f3} **1. Map the excerpt** | < |
 | {fill=#efefef} **Ideas and claims** *(5 min)*<br>Identify the main ideas and claims in the excerpt. | Idea / claim 1:<br>Idea / claim 2:<br>Idea / claim 3:<br>… |
 | {fill=#efefef} **Logical links** *(5 min)*<br>Identify the connections between them (e.g. one claim serves as an example to, explains, follows from, contradicts another etc). |  |
@@ -262,6 +267,7 @@ Share what you found meaningful, and help others explore what they found valuabl
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
 | {fill=#efefef} **Case index**<br>Read your excerpt *(2 min)* |  |
+| {fill=#efefef} **Case text**<br>Paste the excerpt of your case from the [Cases](<#tab:Cases>) tab here |  |
 | {fill=#cfe2f3} **1. Map the excerpt** | < |
 | {fill=#efefef} **Ideas and claims** *(5 min)*<br>Identify the main ideas and claims in the excerpt. | Idea / claim 1:<br>Idea / claim 2:<br>Idea / claim 3:<br>… |
 | {fill=#efefef} **Logical links** *(5 min)*<br>Identify the connections between them (e.g. one claim serves as an example to, explains, follows from, contradicts another etc). |  |
@@ -284,14 +290,15 @@ Share what you found meaningful, and help others explore what they found valuabl
 ### Before the meeting
 
 **The day before**
-- Open the facilitator tools page: {{Turner: link}}. This week's meeting doc and these notes are there.
+- Open the facilitator tools page: [https://lensacademy.org/navigate](https://lensacademy.org/navigate). This week's meeting doc and these notes are there.
 - Do Week 1, Level 1 of the Context Accelerator yourself, and check you can do its learning outcomes.
 - Read all six cases in the [Cases](<#tab:Cases>) tab, so you know roughly what each is about and how hard it is. The cases are difficult. You don't need to solve them yourself, though trying one or two helps if you have time.
-- Decide how you'll split into teams (see "Teams and cases" below); each team then chooses its case. It should take about a minute at the meeting.
+- Post the cases in your group's Slack channel and ask people to choose one before the meeting (see "Teams and cases" below).
+- From the replies in Slack, fill in the Teams table in the session doc before the meeting: team, members and case number.
 - Plan your welcome, the meeting's goals in your own words, and how you'll present the four discussion norms.
 
 **5 minutes before**
-- Have the feedback form link ready: {{Turner: link}}.
+- Have the feedback form link ready: [https://lensacademy.org/courses/context-accelerator/survey/1](https://lensacademy.org/courses/context-accelerator/survey/1).
 - Sign in to Zoom with the shared facilitator account, check the breakout rooms, and join 5 minutes early.
 
 ### Timeline (120 min)
@@ -319,11 +326,12 @@ This is the first meeting, and people don't know each other yet.
     - Go first yourself, and keep it short. It sets the length and the tone.
     - When time is nearly up, raise your palm to shoulder level; when it's up, show "that's it" with a gesture.
     - Latecomers add themselves to the table and speak at the end of the round.
-- At the end of the round, mention the [Elevator Public Comm Skills Training](https://editor.lensacademy.org/42205342/Lens-Edu/meetings/Context-Accelerator/Elevator-Public-Comm-Skills-Training-doc.md): an optional activity where people practise saying things briefly and to the point.
+- At the end of the round, mention the Elevator Public Comm Skills Training (we'll post the link in #facil-team when it's open): an optional activity where people practise saying things briefly and to the point.
 
 ### The meeting's goals [0:15–0:17]
 - Tell the group the goals of the meeting in your own words, and briefly. Participants see the intended results in the meeting doc.
 - In the reflection, people come back to these intended results and see how far they got.
+- Some participants feel behind on the readings. If it comes up, you can say: "Only Level 1 is needed before each meeting. Our meetings are not reading discussion sessions: we work on a case as a group. The meeting is more challenging if you haven't finished the readings, but you still get value from it."
 
 ### The norms [0:17–0:20]
 - **The norms, for the first time.** Go through the four norms in the meeting doc, in the tone you want to set for the group: each one already says why it matters.
@@ -340,7 +348,9 @@ Someone who could answer all the questions should be able to explain the excerpt
 
 **Explain the task (2 min).** Point people to the tips in the doc: be specific, keep questions open-ended, don't build your own interpretation into the question, focus on understanding.
 
-**Teams and cases (the meeting doc gives 3 minutes, with the roles).** Three teams: with 10–15 people, that's 3–5 in each. Split into teams the way that suits your style and the group: yourself, by agreement, or at random (Zoom can do it). Then invite each team to choose one of the six cases. Teams may choose the same case.
+Set clear expectations: the cases are challenging, the work is intensive, and teams need to manage their time carefully. Not finishing a case is also a valuable experience: in real work, you have a task and run out of time.
+
+**Teams and cases (the meeting doc gives 3 minutes, with the roles).** People choose their case before the meeting, in your group's Slack channel. Form teams by the chosen case: three teams of 3–5 people. If people chose more than three cases, ask some to join another team; if one case has too many people, make two teams on it. If someone hasn't chosen, give them a minute to pick a case, or to join a team whose case interests them. Assign people to the Zoom breakout rooms by hand, following the Teams table.
 
 You can explain the difficulty marks: the stars show each case's difficulty, from ★ to ★★★★★, and the ★★★★★ case is meant to stay partly unclear, as the case itself says. Don't recommend a case.
 
@@ -373,6 +383,7 @@ Remind teams of the time: "15 minutes left", "Break in 3 minutes". You don't nee
     - "Which questions need knowledge from outside the text?"
 
 ### Reflection and the form [1:40–2:00]
+- Reflection is the most valuable part of the meeting. Not producing the answer a team wanted is not a failure; failing to identify what they learned and how to apply it in their actual work is. Help people find what they learned, especially teams that didn't finish.
 - Remind people of the discussion norms first.
 - **Written (5 min):** people go back to today's intended results: how far did they get, how have their views changed, what was most valuable.
 - **Aloud (10 min):** a few people share. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you. Noticing a gap in your knowledge, or a change in your views, is a good outcome.
@@ -382,7 +393,16 @@ Remind teams of the time: "15 minutes left", "Break in 3 minutes". You don't nee
 
 The cases are chosen to be hard. None of them has an obvious answer, and finding a non-obvious one takes real thinking. You don't need to know what good questions about each case look like. Your job is to help teams ask their own, using the tips and the table above. The case texts are in the [Cases](<#tab:Cases>) tab.
 
+Where each case appears in the course, so you know which ones participants may already have read:
+- **Case 1 (Zvi, "Quickly, There's No Time"):** Level 1, 1.4 "AI timelines". The excerpt is part of that lens, so participants should have read it before this meeting.
+- **Case 2 (Goodhart):** Level 1, Unit 3 lens "Categorizing variants of Goodhart's law" (the whole paper). Participants have not met it yet.
+- **Case 6 (sharp left turn):** Level 1, Unit 3 lens "Sharp left turn". The excerpt is part of that lens. Participants have not met it yet.
+- **Cases 3 (Eliciting Latent Knowledge), 4 (Janus, "Simulators") and 5 (California bill SB 1047):** not in this course.
+
+The excerpts use terms that the Week 1 readings do not explain. This is by design: an unknown term is a good terminology question for the team. If a team asks you, you can give this background:
+- **Case 2 (Goodhart):** "the previous work" is Garrabrant's blog post "Goodhart Taxonomy" (2017). "The earlier paradigms" are the other three kinds of Goodhart effect (regressional, extremal and causal), which the same paper explains before this excerpt. "Actor" and "agent" mean the same party here: the one whose behaviour the regulator measures. The whole paper is the Unit 3 lens "Categorizing variants of Goodhart's law".
+
 ### After the meeting
 
-- Fill in the facilitator survey: {{Turner: link, or remove this line if there's none}}.
-- Post in #nav-team what worked and what didn't, especially anything about the timings or the cases.
+- Fill in the facilitator survey: [https://lensacademy.org/courses/context-accelerator/survey/1?audience=facilitator&group=GROUPID](https://lensacademy.org/courses/context-accelerator/survey/1?audience=facilitator&group=GROUPID). %%GROUPID: each group doc's own group id%%
+- Post in #facil-team what worked and what didn't, especially anything about the timings or the cases.

@@ -1,6 +1,7 @@
 ---
 id: '4370dc35-acf9-443c-bdf7-19600704e792'
 title: "Pathways into AI Safety"
+tldr: "Courses, then a fellowship, then a job is an established route for technical researchers, and yours may look different. Most people entering the field need three things: enough AI safety context, evidence that they can do useful work, and people who know them."
 reading_minutes: 10
 tutor_minutes: 0
 tags:

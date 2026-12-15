@@ -1,6 +1,7 @@
 ---
 id: '401c040a-53ad-46bb-ac77-83c1cfe3cc91'
 title: "Career decisions under uncertainty"
+tldr: "The problem you are preparing to solve may change while you prepare. Look for plans that make sense under several AI timelines, ask for more evidence before decisions that are hard to reverse, and decide in advance what would change your mind."
 reading_minutes: 3
 tutor_minutes: 0
 tags:

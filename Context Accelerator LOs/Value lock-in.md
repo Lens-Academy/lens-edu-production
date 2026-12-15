@@ -59,11 +59,11 @@ How well do you know the arguments about whether advanced AI could make values o
 - [[Positive AI futures]]
 
 ## Lenses
-Could advanced AI fix a set of values, or who holds power, so firmly that the future can no longer be corrected? Some researchers count this as an existential risk even if nobody dies. The main argument comes from a report by Lukas Finnveden, Jess Riedel and Carl Shulman. Read the Summary (sections 0.0 to 0.4), section 2.1, and section 3, "Past sources of instability". Notice the conditions that the authors attach to their claim, and whether they call lock-in likely or only feasible. In section 3, look at each way that past regimes have ended, and why it might no longer apply.
+Could advanced AI fix a set of values, or who holds power, so firmly that the future can no longer be corrected? Some researchers count this as an existential risk even if nobody dies. The main argument comes from a report by Lukas Finnveden, Jess Riedel and Carl Shulman. Read the Summary (sections 0.0 to 0.4), section 2.1, and section 3, "Past sources of instability". The authors attach conditions to their claim, and argue that AGI would make lock-in technologically feasible, not that it is likely. Section 3 goes through the ways that past regimes have ended, and why each might no longer apply.
 
 - [[../Lenses/forethought-agi-and-lock-in|AGI and Lock-in (Forethought)]]
 
-If the idea of a future locked in without anyone dying is new to you, watch this video up to "How Can We Make These Technologies Safer?" (10:09). Notice the two things that the video says a regime would need in order to last.
+If the idea of a future locked in without anyone dying is new to you, watch this video up to "How Can We Make These Technologies Safer?" (10:09). The video names two things that a regime would need in order to last.
 
 - Optional: [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever? (Rational Animations)]]
 
@@ -105,16 +105,6 @@ options::
 - It makes little difference, because lock-in depends on surveillance and weapons, not on AI's goals
 - It matters only for lock-in of a misaligned AI's goals, which alignment would rule out
 shuffle:: true
-
-#### Question: Open
-id:: 5d9d19a0-8727-4086-9111-b210c3a0fc36
-content:: The founders of human institutions, such as churches, companies and states, often write down their aims, yet over generations the institutions' values tend to drift. Give one specific way an institution run by AI systems could keep its goals far more stable than human institutions do. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: A specific mechanism, any one of: an AI system's goals are stored as data (its weights or code), so exact copies can be kept and the running systems checked against them or reset to them; many identical copies can check each other or vote, cancelling out random changes in any one; a fresh copy of the original system can be started to decide new or important questions; the AI systems need not age, die or be replaced by a new generation brought up with different values, so the same goals stay in charge.
-
-An answer that only says AI is "more consistent", "more rational" or "follows rules", with no mechanism, doesn't pass. Don't mark an answer down for adding that interpreting the goals in new situations could still cause drift.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Its goals are stored as data, so exact copies can be kept and the running systems compared with them, or reset to them, whenever they start to drift."
 
 #### Question: Choice
 id:: d601f272-d3d5-4428-ac30-b54c2548e922

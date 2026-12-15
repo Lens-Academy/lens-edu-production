@@ -34,15 +34,15 @@ Alignment is a concept that comes up everywhere in AI safety. You'll need to und
 %% Why this node, and why these parts: We're including this node because alignment is the basic term in nearly every argument about existential risk from AI, and many newcomers either equate it with competence or with "not being evil". The alignment-vs-capability distinction is the core of the node, because it is what lets learners see why more capable systems aren't automatically safer and why misbehaviour isn't always a skill gap; classifying example failures is the most direct way to test that they can apply it. The confusions are the common ways people collapse the two. We added the point that the line is blurry in practice so learners don't overlearn a clean split. We left the various senses of alignment, intent alignment's subtleties and the question of whose goals to Definitions of AI alignment and Alignment to whom, and the reasons understanding doesn't imply caring to Understanding vs. caring. %%
 
 ## Self-check
-When an AI does something its makers didn't want, how easily can you tell whether it's an alignment problem or a capability bug?
-- Easily, and I could explain why a smarter AI isn't automatically a safer one. → mastered
-- I know the difference in principle, but real cases would be hard to call. → check
+Suppose an AI does something its makers didn't want, and you know why it happened. Could you say whether that counts as an alignment failure or a capability failure, and why?
+- Yes. I could sort it, give the reason, and explain why a smarter AI isn't automatically a safer one. → mastered
+- I've heard of the difference, but even knowing the cause, I'm often unsure which kind of failure it is. → check
 - I'm not sure what the difference is. → learn
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Agents and goals]]
+- [[Agents and goals]]
 
 ## Lenses
 When an AI system fails to do the intended task, it can be because it lacks competence, or because it competently pursues the wrong goal. Misalignment is the second kind of failure. Start with this article by Paul Christiano, in which he explains the definition of an aligned AI as one that tries to do what its operator wants. 

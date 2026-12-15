@@ -51,10 +51,10 @@ How much have you thought about which important AI safety problems few people wo
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Goodhart's law]]
+- [[Goodhart's law]]
 
 ## Lenses
-Some AI safety problems are legible: leaders and policymakers can see them, so they wouldn't deploy a system while the problem looked unsolved. Others are illegible. Start with the next lens: Wei Dai's short post that names this split. He argues that solving legible problems mainly brings deployment forward, while making an illegible problem legible is nearly as good as solving it. Its comments are optional; skim the top ones for objections.
+Some AI safety problems are legible: leaders and policymakers can see them, so they wouldn't deploy a system while the problem looked unsolved. Others are illegible. Start with the next lens: Wei Dai's short post that names this split. He argues that solving legible problems mainly brings deployment forward, while making an illegible problem legible is nearly as good as solving it. Then read the comments below the post, which push back on parts of his argument.
 
 - [[../Lenses/dai-legible-vs-illegible-ai-safety-problems|Legible vs. Illegible AI Safety Problems (LessWrong)]]
 

@@ -48,7 +48,7 @@ The concept of existential risk comes up all the time in discussions of long-ter
 ## Self-check
 How much does the difference between a catastrophe and an existential catastrophe shape your thinking?
 - I think about it all the time. It shapes what I work on, and I notice it in other people's work. → mastered
-- I know the difference, and it sometimes comes up when I judge a project. → prime
+- I know the difference, and it sometimes comes up when I weigh which risks or causes matter most. → prime
 - I know the terms, but they don't really change what I do. → prime
 - I'm not sure what the difference is. → learn
 
@@ -57,7 +57,7 @@ How much does the difference between a catastrophe and an existential catastroph
 ## Helpful first
 
 ## Lenses
-Nick Bostrom gave the classic definition of an existential risk. Start with section 1 of his paper below. It classifies risks by scope and severity and compares three outcomes from Derek Parfit. You can either stop there or also read section 2 if you're curious about the four classes of existential risk.
+Nick Bostrom gave the classic definition of an existential risk. The excerpts from his paper below also classify risks by scope and severity and compare three outcomes from Derek Parfit.
 
 - [[../Lenses/bostrom-existential-risk-prevention-as-global-priority|Existential Risk Prevention as Global Priority (Nick Bostrom)]]
 

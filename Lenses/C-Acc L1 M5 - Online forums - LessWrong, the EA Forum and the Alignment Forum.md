@@ -1,6 +1,7 @@
 ---
 id: '3fa6d6f6-2b7d-43f9-adc2-a1080c1aaf4c'
 title: "Online forums: LessWrong, the EA Forum and the Alignment Forum"
+tldr: "Many AI safety concepts and research agendas were first discussed in forum posts, and for some topics these discussions make up much of the literature. The comments can be as informative as the posts."
 reading_minutes: 4
 tutor_minutes: 0
 tags:

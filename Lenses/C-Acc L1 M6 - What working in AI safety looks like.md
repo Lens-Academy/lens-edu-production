@@ -1,6 +1,7 @@
 ---
 id: 'dd7755e3-c69d-41aa-9ddb-5bcb26b10b81'
 title: "What working in AI Safety looks like"
+tldr: "AI safety work is more than research and engineering. It also includes policy, fieldbuilding, grantmaking, communications and operations, and in a small organisation the same person may do several of these in one week."
 reading_minutes: 4
 tutor_minutes: 0
 tags:

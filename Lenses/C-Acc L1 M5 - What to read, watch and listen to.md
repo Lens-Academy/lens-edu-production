@@ -1,6 +1,7 @@
 ---
 id: '670dd92e-b459-428d-9dfd-d58c0251e3a0'
 title: "What to read, watch and listen to"
+tldr: "A starting list of blogs, newsletters, channels and podcasts about AI safety. Choose the ones that match your interests, and build a routine you can sustain alongside your work."
 reading_minutes: 2
 tutor_minutes: 0
 tags:

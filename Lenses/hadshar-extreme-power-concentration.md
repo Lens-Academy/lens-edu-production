@@ -5,5 +5,9 @@ summary_for_tutor: "Rose Hadshar's 80,000 Hours problem profile on AI-enabled ex
 title: "Extreme power concentration"
 ---
 
+#### Text
+content:: You likely arrived here from one learning outcome, but this reading helps with several: [Power concentration](/courses/context-accelerator/module/c-acc-m1-lvl3/3-3-how-could-agi-go-wrong#power-concentration) and [Value lock-in](/courses/context-accelerator/module/c-acc-m2-lvl3/3-2-whats-at-stake#value-lock-in). If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
+
 #### Article
 source:: [[../articles/hadshar-extreme-power-concentration]]
+to:: poses serious risks to human flourishing that we should work to avoid.

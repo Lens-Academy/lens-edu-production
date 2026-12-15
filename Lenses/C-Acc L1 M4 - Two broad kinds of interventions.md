@@ -1,6 +1,7 @@
 ---
 id: 'c98de5b9-e2a0-430b-8433-743b52b85c36'
 title: "Two broad kinds of interventions"
+tldr: "One way to sort what can be done about AI risk is into delaying dangerous AI and finding ways to make AI good. Some work does both. In either case, ask how it helps us get to the future we want."
 reading_minutes: 2
 tutor_minutes: 0
 tags:
