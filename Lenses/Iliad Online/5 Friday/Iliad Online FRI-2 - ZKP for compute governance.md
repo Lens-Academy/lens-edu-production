@@ -14,7 +14,7 @@ authors:
 
 #### Text
 content::
-*Read or watch, 80 minutes.*
+*Europe and India 10:10-11:30 CET / 14:40-16:00 IST · Americas 09:10-10:30 PT / 12:10-13:30 ET · on your own, 80 minutes*
 
 The reading for this slot is still being written and will be added here. Until then, watch the recording.
 

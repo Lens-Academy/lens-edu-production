@@ -14,7 +14,7 @@ source_url: "https://iliad-intensive.org/safety/debate/"
 
 #### Text
 content::
-*With your group, 35 minutes.*
+*Europe and India 14:30-15:05 CET / 19:00-19:35 IST · Americas 13:30-14:05 PT / 16:30-17:05 ET · in your breakout room, 35 minutes*
 
 These two exercises have no written solutions. Check your answers with the debate fellows in office hours.
 

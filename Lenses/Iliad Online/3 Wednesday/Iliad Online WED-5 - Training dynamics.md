@@ -14,7 +14,7 @@ source_url: "https://iliad-intensive.org/learning/training-dynamics/"
 
 #### Text
 content::
-*Read, 60 minutes.*
+*Europe and India 13:30-14:30 CET / 18:00-19:00 IST · Americas 12:30-13:30 PT / 15:30-16:30 ET · on your own, 60 minutes*
 
 Read the text below. The exercises it mentions are on iliad-intensive.org; the next block does two of them with your group.
 

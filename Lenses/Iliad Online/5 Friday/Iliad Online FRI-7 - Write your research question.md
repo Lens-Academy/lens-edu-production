@@ -11,7 +11,7 @@ synced_from:
 
 #### Text
 content::
-*On your own, 45 minutes.*
+*Europe and India 14:10-14:55 CET / 18:40-19:25 IST · Americas 13:10-13:55 PT / 16:10-16:55 ET · on your own, 45 minutes*
 
 Write down one research question you would realistically work on, with what you heard from your group before lunch. Say why it matters for safety and what you would do in the first week. About 150 words.
 

@@ -11,6 +11,6 @@ synced_from:
 
 #### Text
 content::
-*A live call, 15 minutes.*
+*Europe and India 11:30-11:45 CET / 16:00-16:15 IST · Americas 10:30-10:45 PT / 13:30-13:45 ET · whole-cohort call, 15 minutes*
 
 Post your questions about **ZKP and verification** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119989027151913) on Iliad's Discord.

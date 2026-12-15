@@ -14,7 +14,7 @@ authors:
 
 #### Text
 content::
-*Read or watch, 60 minutes.*
+*Europe and India 13:30-14:30 CET / 18:00-19:00 IST · Americas 12:30-13:30 PT / 15:30-16:30 ET · on your own, 60 minutes*
 
 The text below and the recording cover the same ground: read it or watch it, your choice.
 

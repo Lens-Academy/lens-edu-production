@@ -11,7 +11,7 @@ synced_from:
 
 #### Text
 content::
-*On your own, 40 minutes.*
+*Europe and India 13:30-14:10 CET / 18:00-18:40 IST · Americas 12:30-13:10 PT / 15:30-16:10 ET · on your own, 40 minutes*
 
 #### Text
 content::

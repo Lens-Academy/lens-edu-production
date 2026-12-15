@@ -11,7 +11,7 @@ synced_from:
 
 #### Text
 content::
-*A live call, 25 minutes.* Bring your questions from the day.
+*Europe and India 15:05-15:30 CET / 19:35-20:00 IST · Americas 14:05-14:30 PT / 17:05-17:30 ET · whole-cohort call, 25 minutes* Bring your questions from the day.
 
 #### Text
 content::

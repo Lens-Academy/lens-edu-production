@@ -14,7 +14,7 @@ source_url: "https://iliad-intensive.org/learning/training-dynamics/"
 
 #### Text
 content::
-*With your group, 35 minutes.*
+*Europe and India 14:30-15:05 CET / 19:00-19:35 IST · Americas 13:30-14:05 PT / 16:30-17:05 ET · in your breakout room, 35 minutes*
 
 Work with your group in your breakout room on the Zoom call. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.
 
