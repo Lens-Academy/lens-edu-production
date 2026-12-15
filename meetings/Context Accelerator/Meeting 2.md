@@ -79,46 +79,29 @@ Reflect on the readings for this week and write a few brief notes in the table b
 ### [0:20-1:00] Case. Part 1
 
 **Exercise structure:**
-1. Read the instruction (2 min)
-2. Form teams by the case you chose before the meeting, and assign the team roles (3 min)
-3. Go to the break-out room
-    - Choose one person in your team to write down your thoughts and answers, or choose different people for different steps.
-    - Do choose one person in your team to keep track of time.
-    - Choose one person from your team to present your solution.
-4. Team work on case solving (35 min): discuss and fill in your team's table. Add question rows if you need more.
-5. Break (10 min).
-6. Presentations and feedback (10 min per group, strict).
+1. Read the instructions (2 min)
+2. Form teams (3 min)
+3. Go to your team's breakout room (5 min)
+    - Decide who is in charge of notes, timing and presentation, and add their names to the table.
+    - Copy the text of your case from the [Cases](<#tab:Cases>) tab into the "Case text" row of your team's table and read it.
+4. Solve the case as a team (24 min): discuss and fill in your team's table step by step. Keep to the time.
+5. Peer review (6 min): comment on the other teams' answers, 3 min per team.
+6. Break (10 min).
+7. Presentations and feedback (10 min per team, strict).
     - Presentation (3 min)
     - Feedback and discussion (7 min).
 
 **Case task:**
 AI safety fellowship and job applications often ask candidates to explain their views and prioritise research directions or interventions. People with different assumptions about AI development and the origins of AI risk can arrive at very different conclusions. However, the quality of their reasoning can be evaluated independently of whether you share their views.
 
-In this case study, you will analyse an applicant's reasoning and check whether their ranking follows from their stated rationale.
-
-Your goal is to evaluate the quality of their reasoning independently of whether you share their views on AI safety.
-
-**The application question**
-
-Imagine that each of the following outcomes is fully achievable. Rank them according to how much you believe achieving them would contribute to the development of safe advanced AI.
-- Increasing the rate of scientific progress by automating ML research.
-- Developing oversight methods for determining whether a given AI model would pursue any of a specified set of unintended objectives.
-- Preventing the unauthorised replication of advanced AI systems.
-- Using AI to accelerate the discovery and development of new medicines.
-- Developing AI systems that reliably improve human understanding of complex mathematical problems.
-- Establishing an internationally enforceable agreement on the development and deployment of frontier AI systems.
-- Giving individuals and organisations effective control over how their personal data is used by AI systems.
-- Making highly capable AI models affordable and accessible to individuals and small organisations.
-
-Explain your reasoning:
-
-**Your task**
-
-Work together to analyse the applicant's response.
+Your team's goal is to analyse one applicant's response to the application question below:
 - Reconstruct the applicant's reasoning on its own terms.
-- Examine whether the reasoning contains logical gaps, inconsistencies, etc.
-- Check whether the ranking reflects the reasoning.
-- Optional: if you have enough time, identify a problem and propose a way to address it while preserving the applicant's underlying position wherever possible.
+- Look for logical gaps and contradictions.
+- Check whether the ranking matches the reasoning.
+- Optional: suggest how to fix a problem without changing the applicant's core views.
+
+| {fill=#f3f3f3} **Application question** *(what the applicant was asked, not your task)*<br><br>Imagine that each of the following outcomes is fully achievable. Rank them according to how much you believe achieving them would contribute to the development of safe advanced AI.<br>- Increasing the rate of scientific progress by automating ML research.<br>- Developing oversight methods for determining whether a given AI model would pursue any of a specified set of unintended objectives.<br>- Preventing the unauthorised replication of advanced AI systems.<br>- Using AI to accelerate the discovery and development of new medicines.<br>- Developing AI systems that reliably improve human understanding of complex mathematical problems.<br>- Establishing an internationally enforceable agreement on the development and deployment of frontier AI systems.<br>- Giving individuals and organisations effective control over how their personal data is used by AI systems.<br>- Making highly capable AI models affordable and accessible to individuals and small organisations.<br><br>Explain your reasoning. |
+|---|
 
 **Tips:**
 - You may disagree with an applicant's expectations and views. Such disagreement does not, in itself, indicate a flaw in their reasoning.
@@ -154,7 +137,7 @@ The session is long and intense. Do take a break.
 | {fill=#f3f3f3} **Goal:** Learn from each other's approaches. Try to recognise transferable heuristics and ideas that can be applied to your future AI safety projects. |
 |---|
 
-**Presentations and discussion (10 min per group)**
+**Presentations and discussion (10 min per team)**
 
 **Presentation (3 min)**
 Present your team's solution to this case. Explain how you came up with this solution and what is particularly important and/or interesting about it.
@@ -164,7 +147,7 @@ Use the presented solution as a starting point for a discussion. Focus on two th
 - Understanding the logic behind the solution;
 - Recognising valuable ideas and transferable approaches.
 
-Ask the presenting group questions, share your interpretations and build on each other's knowledge.
+Ask the presenting team questions, share your interpretations and build on each other's knowledge.
 
 \pagebreak
 ### [1:40-2:00] Reflection + Closing
@@ -207,6 +190,18 @@ Share what you found meaningful, and help others explore what they found valuabl
 ### Feedback form (5 min)
 
 Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/survey/2](https://lensacademy.org/courses/context-accelerator/survey/2)
+
+### Want to keep talking?
+
+If you'd like to continue the conversation after the meeting, join the [coworking room](https://us06web.zoom.us/j/86515425294?pwd=o2l9e8oTnWqLaWU7XkLsaa5ZeMc57t.1). It's open 24/7. The default there is quiet work, so check with the people already in the room. [More about coworking](https://lens-academy.slack.com/archives/C0CQFA2BNDB/p1796765501435199)
+
+### Memes of the week
+
+The winners of the Week 1 meme contest.
+
+![Three panels: a man painting a white fence black, then pointing an AI robot at the job, and the robot painting the whole fence black](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-week-1-meme-fence.png)
+
+![Me at Thanksgiving, the only one who knows the singularity is here: everyone talks about work and the game, while he thinks "Riemann Hypothesis: solved, AGI → ASI: inevitable"](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-week-1-meme-thanksgiving.jpg)
 
 # Tab: Cases
 
@@ -331,10 +326,14 @@ Accelerating ML research ranks last because I expect it to increase competitive 
 
 | {fill=#efefef} **Team index** | T1 |
 |---|---|
+| {fill=#9fc5e8} **Assign roles and read the case** *(5 min)* | < |
 | {fill=#efefef} **In charge of notes** |  |
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
-| {fill=#efefef} **Case index**<br>Read the text of your case *(2 min)* |  |
+| {fill=#efefef} **Case index** |  |
+| {fill=#efefef} **Case text**<br>Paste the text of your case from the [Cases](<#tab:Cases>) tab below and read it | < |
+|  | < |
+| {fill=#9fc5e8} **Case solving** *(24 min)* | < |
 | {fill=#cfe2f3} **Analyse the answer** | < |
 | {fill=#efefef} **Identify the central concern**<br>What does the applicant consider the main obstacle to safe AI development? |  |
 | {fill=#efefef} **Identify the criteria**<br>What makes an outcome more or less valuable according to the applicant? How do they compare different outcomes? |  |
@@ -344,7 +343,7 @@ Accelerating ML research ranks last because I expect it to increase competitive 
 | {fill=#efefef} **Evaluate the ranking**<br>Does the ranking reflect the stated criteria and reasoning?<br>Are comparable outcomes evaluated consistently?<br>Can you identify specific positions in the ranking that the explanation does not support? |  |
 | {fill=#cfe2f3} **Optional (if time allows)** | < |
 | {fill=#efefef} **Propose improvements**<br>What would need to change in the ranking or explanation to address the problems you identified?<br>Can you make these improvements while preserving the applicant's underlying views? |  |
-| {fill=#e6edce} **Peer review**<br>Write your feedback in the designated peer review section of the other team's table.<br>- Read the other team's analysis, referring to the applicant's response if needed.<br>- Check whether the team has sufficiently justified what they identify as an error in reasoning. If you notice a weakness in their justification, suggest how it could be improved.<br>One well-reasoned comment is enough. | < |
+| {fill=#b6d7a8} **Peer review** *(6 min)*<br>Write your feedback in the designated peer review section of the other team's table.<br>- Read the other team's analysis, referring to the applicant's response if needed.<br>- Check whether the team has sufficiently justified what they identify as an error in reasoning. If you notice a weakness in their justification, suggest how it could be improved.<br>One well-reasoned comment is enough. | < |
 | {fill=#d9ead3} **Peer review from Team 2** *(3 min)* |  |
 | {fill=#d9ead3} **Peer review from Team 3** *(3 min)* |  |
 
@@ -354,10 +353,14 @@ Accelerating ML research ranks last because I expect it to increase competitive 
 
 | {fill=#efefef} **Team index** | T2 |
 |---|---|
+| {fill=#9fc5e8} **Assign roles and read the case** *(5 min)* | < |
 | {fill=#efefef} **In charge of notes** |  |
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
-| {fill=#efefef} **Case index**<br>Read the text of your case *(2 min)* |  |
+| {fill=#efefef} **Case index** |  |
+| {fill=#efefef} **Case text**<br>Paste the text of your case from the [Cases](<#tab:Cases>) tab below and read it | < |
+|  | < |
+| {fill=#9fc5e8} **Case solving** *(24 min)* | < |
 | {fill=#cfe2f3} **Analyse the answer** | < |
 | {fill=#efefef} **Identify the central concern**<br>What does the applicant consider the main obstacle to safe AI development? |  |
 | {fill=#efefef} **Identify the criteria**<br>What makes an outcome more or less valuable according to the applicant? How do they compare different outcomes? |  |
@@ -367,7 +370,7 @@ Accelerating ML research ranks last because I expect it to increase competitive 
 | {fill=#efefef} **Evaluate the ranking**<br>Does the ranking reflect the stated criteria and reasoning?<br>Are comparable outcomes evaluated consistently?<br>Can you identify specific positions in the ranking that the explanation does not support? |  |
 | {fill=#cfe2f3} **Optional (if time allows)** | < |
 | {fill=#efefef} **Propose improvements**<br>What would need to change in the ranking or explanation to address the problems you identified?<br>Can you make these improvements while preserving the applicant's underlying views? |  |
-| {fill=#e6edce} **Peer review**<br>Write your feedback in the designated peer review section of the other team's table.<br>- Read the other team's analysis, referring to the applicant's response if needed.<br>- Check whether the team has sufficiently justified what they identify as an error in reasoning. If you notice a weakness in their justification, suggest how it could be improved.<br>One well-reasoned comment is enough. | < |
+| {fill=#b6d7a8} **Peer review** *(6 min)*<br>Write your feedback in the designated peer review section of the other team's table.<br>- Read the other team's analysis, referring to the applicant's response if needed.<br>- Check whether the team has sufficiently justified what they identify as an error in reasoning. If you notice a weakness in their justification, suggest how it could be improved.<br>One well-reasoned comment is enough. | < |
 | {fill=#d9ead3} **Peer review from Team 1** *(3 min)* |  |
 | {fill=#d9ead3} **Peer review from Team 3** *(3 min)* |  |
 
@@ -377,10 +380,14 @@ Accelerating ML research ranks last because I expect it to increase competitive 
 
 | {fill=#efefef} **Team index** | T3 |
 |---|---|
+| {fill=#9fc5e8} **Assign roles and read the case** *(5 min)* | < |
 | {fill=#efefef} **In charge of notes** |  |
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
-| {fill=#efefef} **Case index**<br>Read the text of your case *(2 min)* |  |
+| {fill=#efefef} **Case index** |  |
+| {fill=#efefef} **Case text**<br>Paste the text of your case from the [Cases](<#tab:Cases>) tab below and read it | < |
+|  | < |
+| {fill=#9fc5e8} **Case solving** *(24 min)* | < |
 | {fill=#cfe2f3} **Analyse the answer** | < |
 | {fill=#efefef} **Identify the central concern**<br>What does the applicant consider the main obstacle to safe AI development? |  |
 | {fill=#efefef} **Identify the criteria**<br>What makes an outcome more or less valuable according to the applicant? How do they compare different outcomes? |  |
@@ -390,6 +397,6 @@ Accelerating ML research ranks last because I expect it to increase competitive 
 | {fill=#efefef} **Evaluate the ranking**<br>Does the ranking reflect the stated criteria and reasoning?<br>Are comparable outcomes evaluated consistently?<br>Can you identify specific positions in the ranking that the explanation does not support? |  |
 | {fill=#cfe2f3} **Optional (if time allows)** | < |
 | {fill=#efefef} **Propose improvements**<br>What would need to change in the ranking or explanation to address the problems you identified?<br>Can you make these improvements while preserving the applicant's underlying views? |  |
-| {fill=#e6edce} **Peer review**<br>Write your feedback in the designated peer review section of the other team's table.<br>- Read the other team's analysis, referring to the applicant's response if needed.<br>- Check whether the team has sufficiently justified what they identify as an error in reasoning. If you notice a weakness in their justification, suggest how it could be improved.<br>One well-reasoned comment is enough. | < |
+| {fill=#b6d7a8} **Peer review** *(6 min)*<br>Write your feedback in the designated peer review section of the other team's table.<br>- Read the other team's analysis, referring to the applicant's response if needed.<br>- Check whether the team has sufficiently justified what they identify as an error in reasoning. If you notice a weakness in their justification, suggest how it could be improved.<br>One well-reasoned comment is enough. | < |
 | {fill=#d9ead3} **Peer review from Team 1** *(3 min)* |  |
 | {fill=#d9ead3} **Peer review from Team 2** *(3 min)* |  |
