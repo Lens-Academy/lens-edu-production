@@ -24,17 +24,13 @@ Post your questions about **ZKP and verification** in [its thread in #online-int
 content::
 \## Lecture: Verification: ZKP for compute governance
 
-The recording of *Verification: ZKP for compute governance*, by Pierre Peigné and David Zeidler, will be here before the session starts.
+*By Pierre Peigné and David Zeidler.* The player plays the sections that fit this slot (82:41 in total) and skips the rest.
 
-Section to watch in this slot:
-
-- 0:00:22–0:06:43 Pierre: why verification
-- 0:22:47–0:54:47 Pierre: what to verify and how
-- 1:13:20–1:57:40 David: proof set-up through verifying a matrix multiplication
-
-The full lecture is longer than the slot and optional. Watch it before the day if you like.
-
-%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+#### Video
+source:: [[../../../video_transcripts/iliad-online-verification-zkp-pierre-peigne-david-zeidler]]
+from:: 0:22
+to:: 1:57:40
+skip:: 6:43-22:47, 54:47-1:13:20
 
 #### Text
 content::
