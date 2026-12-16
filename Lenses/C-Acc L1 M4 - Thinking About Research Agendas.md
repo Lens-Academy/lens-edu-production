@@ -1,6 +1,7 @@
 ---
 id: '07a201e0-3c0f-4736-8667-716fed681771'
 title: "Thinking about research agendas"
+tldr: "You do not have to keep track of hundreds of research agendas. Start from the risk you want to reduce, work out what would need to happen for it to occur, and ask how an agenda's results would change that."
 reading_minutes: 6
 tutor_minutes: 0
 tags:

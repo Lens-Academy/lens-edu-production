@@ -83,7 +83,7 @@ assessment-instructions:: Target mental model: In the inside view, a forecaster 
 
 #### Question: Choice
 id:: bfe8e5f8-5276-4706-b63e-6d4213fc5593
-content:: Teams estimating how long a project will take often build a detailed step-by-step plan. How do estimates built this way usually compare with estimates based on how long similar projects took?
+content:: Teams estimating how long a project will take often build a detailed step-by-step plan. How do estimates built from such a plan usually compare with estimates based on how long similar past projects took?
 options::
 - [x] Less accurate, usually expecting the project to finish too soon
 - More accurate, since the plan captures specifics that other projects lack

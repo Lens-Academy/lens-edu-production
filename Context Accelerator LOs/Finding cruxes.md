@@ -61,9 +61,9 @@ How much do cruxes come into how you disagree with people?
 ## Helpful first
 
 ## Lenses
-A crux is a belief that, if it changed, would change your view. Arguing to win tends to hide it. Start with the next lens: the CFAR Handbook's chapter on double crux, a method of looking together for a belief that would change both minds. It gives a five-step algorithm and advice on making the disagreement concrete. Read up to "Double Crux—Further Resources", and skip the Good Faith interlude.
+A crux is a belief that, if it changed, would change your view. Arguing to win tends to hide it. Start with the next lens: the CFAR Handbook's chapter on double crux, a method of looking together for a belief that would change both minds. It gives a five-step algorithm and advice on making the disagreement concrete. Read up to "Double Crux—Further Resources".
 
-- [[../Lenses/ARW - Double Crux|Double Crux (CFAR Handbook)]]
+- [[../Lenses/cfar-duncan-double-crux|Double Crux (CFAR Handbook)]]
 
 That chapter set out the method. The next lens is a short practical guide to its core test: ask "why do you believe that?", then "if that reason weren't true, would you still be as sure?". Its worked examples show beliefs that rest on several reasons.
 

@@ -1,6 +1,6 @@
 ---
 id: aa4c9c20-652e-495d-bdfb-e6b98f661421
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -53,15 +53,15 @@ When someone says an AI system is an "agent" or "wants" something, how well can 
 - [[Large language models]]
 
 ## Lenses
-When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy. Notice what each concept demands of a system, and which ones count a thermostat as an agent. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
+When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy. His four aren't the same as the four senses of "agent" listed in the summary above, though they overlap. He sets out what each concept demands of a system, and which ones count a thermostat as an agent. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
 
 - [[../Lenses/okasha-the-concept-of-agent-in-biology-motivations-and-meanings|The Concept of Agent in Biology (Okasha)]]
 
-Many arguments for AI risk use a behavioural sense of these words: reaching an outcome by whatever route works. In this online supplement to their book, Eliezer Yudkowsky and Nate Soares trace this sense from thermostats through wasps to beavers. Look for what separates a wasp that repeats its script from one that doesn't.
+Many arguments for AI risk use a behavioural sense of these words: reaching an outcome by whatever route works. In this online supplement to their book, Eliezer Yudkowsky and Nate Soares trace this sense from thermostats through wasps to beavers. The difference between a wasp that repeats its script and one that doesn't is at the centre of their account.
 
 - [[../Lenses/IABIED - QA - The Road to Wanting|The Road to Wanting (If Anyone Builds It, Everyone Dies)]]
 
-Companies now sell "AI agents", and engineers use the word for a language model running in a loop with tools. If you haven't seen how such systems are built, read "What are agents?" and "Agents" in this guide, and notice what the guide's definition of an agent is about.
+Companies now sell "AI agents", and engineers use the word for a language model running in a loop with tools. If you haven't seen how such systems are built, read "What are agents?" and "Agents" in this guide. It defines an agent by how the system is put together: a language model that directs its own steps and tool use.
 
 - Optional: [[../Lenses/anthropic-building-effective-ai-agents|Building Effective Agents (Anthropic)]]
 
@@ -73,11 +73,11 @@ The cards below go deeper into three ideas from these readings: wanting judged b
 
 ## Tests
 #### Question: Open
-id:: e49dba45-e9ab-406f-80ea-d54cd95508a5
+id:: 87f860cd-d44c-40f2-9da0-ce8e5c68c0bf
 level:: basic
-content:: People call AI systems "agents" in several different senses. What are the main ones, and what does each require of a system?
-example-answer:: In the decision-theoretic sense, an agent acts as if choosing whatever best achieves a consistent set of preferences. In the adapting-to-obstacles sense, it reaches the same end by different routes when circumstances change; in the planning-loop sense, it repeatedly plans, acts, observes the result and plans again; and in the product sense, it's an AI tool sold to carry out multi-step tasks for a user.
-assessment-instructions:: Target mental model: "Agent" has several senses in common use. In the decision-theoretic sense a system acts as if choosing the actions that best achieve consistent preferences; in the adapting-to-obstacles sense it reaches the same end by different routes when circumstances change; in the planning-loop sense it repeatedly plans, acts, observes the result and plans again; and in the product sense it is an "AI agent" sold as a tool that carries out multi-step tasks for a user.
+content:: Why can two people disagree about whether an AI system is an "agent" without disagreeing about what the system does? Give two senses of the word, and what each requires of a system.
+example-answer:: Because "agent" has several senses and none is the agreed one, so a system can fit one and not another. In one sense, an agent reaches the same end by different routes when circumstances change; in another, it's a program that repeatedly plans, acts, looks at the result and plans again.
+assessment-instructions:: Target mental model: "Agent" has several senses in common use, none of them the agreed definition, so a system can count as an agent in one sense and not in another, and people can disagree about the word while agreeing about the system. The senses include: the decision-theoretic sense (acting as if choosing the actions that best achieve consistent preferences); the adapting-to-obstacles sense (reaching the same end by different routes when circumstances change); the planning-loop sense (repeatedly planning, acting, observing the result and planning again); and the product sense ("AI agents" sold as tools that carry out multi-step tasks for a user). Any two of these, or another sense in common use described accurately, are enough.
 
 #### Question: Open
 id:: a80957a5-e25f-4cee-b233-f17845092ae2

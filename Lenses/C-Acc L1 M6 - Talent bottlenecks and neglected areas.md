@@ -1,6 +1,7 @@
 ---
 id: 'a4be4345-3e2b-4ad6-bfc5-26a542419969'
 title: "Talent bottlenecks and neglected areas"
+tldr: "Ryan Kidd of MATS says technical AI safety is short of research managers, executives, founders and people in support roles. An analysis of 3,654 job postings found that research is the most requested skill, with clear demand for information security, operations and outreach too."
 reading_minutes: 8
 tutor_minutes: 0
 tags:

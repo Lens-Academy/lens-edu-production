@@ -8,7 +8,7 @@ tutor_minutes: 0
 tags:
   - wip
 ---
-%% Copied on 2026-11-23 from "AFSRA - Why Would AI Want to do Bad Things - Instrumental Convergence" so ConAc can edit it without changing that course. The question got a new id, so answers are stored separately from the original lens. %%
+%% Copied on 2026-11-23 from "AFSRA - Why Would AI Want to do Bad Things - Instrumental Convergence" so C-Acc can edit it without changing that course. The question got a new id, so answers are stored separately from the original lens. %%
 
 #### Video
 source:: [[../video_transcripts/robert-miles-ai-safety-why-would-ai-want-to-do-bad-things-instrumental-convergence]]

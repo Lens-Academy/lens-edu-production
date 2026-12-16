@@ -1,6 +1,7 @@
 ---
 id: '4bcbfed9-98b3-48c8-8f5b-7d27afaa29d0'
 title: "Metaculus and forecasting culture"
+tldr: "Many important disagreements in AI safety are about events that have not happened yet. Making forecasts on Metaculus gives you a record that others can check, and that can show you where your judgement is biased."
 reading_minutes: 2
 tutor_minutes: 0
 tags:

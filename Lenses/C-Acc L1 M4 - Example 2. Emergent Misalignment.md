@@ -1,6 +1,7 @@
 ---
 id: '19ea195b-aa85-4350-ae97-71e6a5d0db6d'
 title: "Example 2. Emergent misalignment"
+tldr: "This agenda starts from a surprising experimental result, not from a theory. Researchers ask when emergent misalignment occurs and what causes it. One challenge is establishing how far findings from particular models apply to other AI systems."
 reading_minutes: 5
 tutor_minutes: 0
 tags:

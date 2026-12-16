@@ -104,7 +104,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 64396880-cf3e-4608-8806-9d59d65e2952
-content:: What did the 2023 Statement on AI Risk, organised by the Center for AI Safety, ask for?
+content:: What did the 2023 Statement on AI Risk, organised by the Center for AI Safety and signed by the heads of OpenAI, Google DeepMind and Anthropic, ask for?
 options::
 - [x] No specific action, only that the risk be treated as a global priority
 - A pause of at least six months on training systems beyond GPT-4

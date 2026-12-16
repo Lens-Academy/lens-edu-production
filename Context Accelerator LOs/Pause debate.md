@@ -9,27 +9,17 @@ Understand the main proposals to pause or stop frontier AI development, and why 
 Proposals for a pause differ so much that an objection to one often misses another. If you know what a proposal actually asks for, and which arguments bear on it, you can judge a call to slow down on its merits instead of accepting or dismissing it whole.
 
 **What you'll be able to do:**
-- Given a description of a proposal to pause or slow AI development, say which of the **forms of pause** it is closest to, and what it would stop, who would have to comply and when it would end.
-- Given one of the items in **What a pause would involve**, say in a sentence or two why a pause needs it and what makes it hard to achieve.
+- Given a description of a proposal to pause or slow AI development, say where it stands on each point in **How proposals differ**, and which points it leaves open.
+- Given one of the points in **How proposals differ**, such as how compliance is checked, say in a sentence or two what a proposal has to get right on that point for a pause to work, and what makes that easier or harder.
 - Given one of the **arguments for a pause** or **arguments against a pause**, or a remark that alludes to one, say in a sentence or two what it claims and what the other side's main reply is.
-- Given one of the **arguments against a pause** and one of the **forms of pause**, say how strongly the argument bears on that form, and why.
+- Given one of the **arguments against a pause** and a specific proposal, say how much the argument applies to that proposal, and which features of the proposal make it apply more or less. For example, the worry that rival countries pull ahead applies much less to a pause that every major country has agreed to.
 
-**Forms of pause:**
-- a fixed-length moratorium on training the largest models
-- a voluntary pause by one or more companies
-- a conditional pause, triggered when models reach dangerous capability levels
-- a pause until developers can show their systems are safe
-- an international halt on frontier development, agreed and enforced by states
-- an indefinite stop, or a ban on building superintelligence
-- slowing or "pacing" development rather than stopping it
-- building the ability to pause later, without pausing now
-
-**What a pause would involve:**
-- defining what is paused (such as training runs above a compute threshold)
-- deciding who has to comply
-- verifying that others are complying
-- enforcing it against those who don't
-- deciding when and how it ends
+**How proposals differ:**
+- what the pause stops: training runs above a certain amount of compute, all frontier AI development, or the building of superintelligence. Some proposals only slow development ("pacing") instead of stopping it.
+- who has to take part: one or more companies that choose to, every company in a country under its law, or every major country under an international agreement
+- how anyone checks that the pause is being kept, and what happens to those who break it: the developers can report on themselves, national regulators can inspect them, or an international body can watch for violations, for example by tracking AI chips and data centres
+- when the pause starts: now, or only once AI models reach dangerous capability levels (a "conditional pause"). Some proposals don't pause yet, but build the ability to pause later.
+- when the pause ends: after a fixed time (a "moratorium"), once developers can show their systems are safe, or never (a permanent ban)
 
 **Arguments for a pause:**
 - it buys time for alignment and safety research
@@ -50,7 +40,7 @@ Proposals for a pause differ so much that an objection to one often misses anoth
 
 %% Not covered here: whether slowing down would hand the lead to China ([[China and slowing down]]); how treaties are designed and verified (International AI treaty); why actors race and the alignment tax ([[AI race dynamics]]). %%
 
-%% Why this node, and why these parts: A pause or slowdown is one of the most visible asks in AI safety, from open letters to campaigns, bills, lawsuits and labs' own pacing proposals, and people often dismiss or back "a pause" as a single thing. We're including the forms because the strongest objections (overhang, non-participants, lost benefits) apply very differently to a six-month moratorium, a conditional pause and an indefinite international halt, and the fourth ability tests exactly that. The practical requirements are in because whether any pause works mostly comes down to verification and enforcement, which is also where it connects to compute governance and treaties later. The arguments are the ones that recur in the 2023 pause debate and since, given in terms their holders would use; questions test understanding of them, not which side is right. We left the China case to its own node since it's big enough to need one, treaty design to the Module 4 treaty node, and current pacing proposals to the readings since they date fast. %%
+%% Why this node, and why these parts: A pause or slowdown is one of the most visible asks in AI safety, from open letters to campaigns, bills, lawsuits and labs' own pacing proposals, and people often dismiss or back "a pause" as a single thing. We describe proposals by the choices each has to make (what stops, who complies, how it's checked, when it starts and ends) rather than by a list of named forms, because real proposals combine choices (an international pause until shown safe), and the strongest objections (overhang, non-participants, lost benefits) turn on particular choices; the fourth ability tests exactly that. Checking and enforcement get their own item because whether any pause works mostly comes down to them, which is also where it connects to compute governance and treaties later. The arguments are the ones that recur in the 2023 pause debate and since, given in terms their holders would use; questions test understanding of them, not which side is right. We left the China case to its own node since it's big enough to need one, treaty design to the Module 4 treaty node, and current pacing proposals to the readings since they date fast. %%
 
 ## Self-check
 How well could you weigh up a proposal to pause or slow frontier AI development?
@@ -69,15 +59,15 @@ How well could you weigh up a proposal to pause or slow frontier AI development?
 - [[Expert opinion on AI]]
 
 ## Lenses
-"Pause" can mean anything from a six-month moratorium to a permanent ban, and much of the debate turns on which one is meant. Start with Scott Alexander's summary of a 2023 debate among people who all took AI risk seriously. He sorts their views into five camps. For each camp, notice when the pause would start and end, and which objections land on it and which miss it.
+"Pause" can mean anything from a six-month moratorium to a permanent ban, and much of the debate turns on which one is meant. Start with Scott Alexander's summary of a 2023 debate among people who all took AI risk seriously. He sorts their views into five camps. For each camp, he says when the pause would start and end; as you read, sort which objections land on it and which miss it.
 
-- [[../Lenses/Shut It All Down - Pause For Thought|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
+- [[../Lenses/alexander-pause-for-thought-the-ai-pause-debate|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
 
-The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. Look for why he thinks a pause made little sense in 2023 but slowing down does now. He also lists four levels of global agreement; notice why they get harder to reach towards a full pause.
+The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. He argues that a pause made little sense in 2023, when models were too weak to teach researchers much, but that slowing down does now. He also lists four levels of global agreement, which get harder to reach the closer they come to a full pause. Since the essay, Anthropic has delayed its next pretraining run and OpenAI has proposed a pacing scheme of its own.
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
-Proponents of an international halt argue that it could be enforced through chips and datacenters. If you haven't seen how, read this short piece by Eliezer Yudkowsky and Nate Soares, and notice why they think the window for it is closing.
+Proponents of an international halt argue that it could be enforced through chips and datacenters. If you haven't seen how, read this short piece by Eliezer Yudkowsky and Nate Soares, who also argue that the window for it is closing, and say why.
 
 - Optional: [[../Lenses/IABIED - QA - Shut Down Global AI Development|What Would It Take to Shut Down Global AI Development?]]
 
@@ -165,15 +155,15 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It would delay whatever needs much more capable models than today's, such as AI making new scientific discoveries on its own. Existing models could still be used and built into products, and smaller specialised models, like those for protein design, would carry on."
 
-#### Question: Choice
-id:: 882e09cf-1bd9-4035-8aef-0a164f399602
-content:: Many proposals define what a pause covers by the amount of compute used to train a model, rather than by what the model can do. What is the main advantage of this?
-options::
-- [x] Compute can be measured and checked before a model is trained
-- Compute shows closely which dangerous abilities a model will have
-- A model's abilities can't be tested until after it is released
-- A model's abilities can't be measured with any useful accuracy
-shuffle:: true
+#### Question: Open
+id:: ad304e5e-8261-4bbc-929a-27c2776a0848
+content:: Pause supporters argue that a pause buys time for alignment and safety research. What would have to be true for that extra time to make AI safer, and what is one reason opponents doubt it would? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What would have to be true, any one of: safety research makes real progress during the pause, rather than stalling with it; what it finds is actually used when development resumes; the pause lasts long enough for safety research to catch up with capabilities. Doesn't count if it says only that more time is always better.
+- 50: A reason opponents doubt it, any one of: much safety research needs models more capable than those available during the pause; capabilities could jump when the pause ends, using up the time gained; those who don't join keep advancing, so only the careful developers lose time; a realistic pause may be too short, or too leaky, for research to catch up. Doesn't count if it says only that safety research is useless.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It only helps if safety research actually advances during the pause and its results are used when training resumes. Opponents doubt this because much safety work needs more capable models than the pause allows, and progress may jump once it ends."
 
 #### Question: Open
 id:: e9dc9685-6ef6-426a-b23c-8d08caa469fd

@@ -1,6 +1,7 @@
 ---
 id: '62dacd18-a359-4b8b-8dd5-f10d897fc44d'
 title: "Different expectations lead to different research priorities"
+tldr: "What researchers work on today depends on what they expect from the future. If dangerous capabilities come with early signs, we may be able to learn from failures in weaker systems. If the first serious failure could be catastrophic, more has to be solved in advance."
 reading_minutes: 5
 tutor_minutes: 0
 tags:

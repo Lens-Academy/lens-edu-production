@@ -1,6 +1,7 @@
 ---
 id: '5df95f95-22e1-4caa-9709-5b0e1b1d4b7a'
 title: "Funding and resource allocation"
+tldr: "Philanthropic funding for AI safety is concentrated among a few grantmakers, and Coefficient Giving was by far the largest in 2025. AI companies spend far more on capabilities: OpenAI alone spent 21 times the whole field's safety funding that year."
 reading_minutes: 5
 tutor_minutes: 0
 tags:
@@ -22,7 +23,7 @@ In AI safety, where many organisations depend on philanthropic funding and there
 
 Source: [AISafety.fund, *Graphs*](https://aisafety.fund/graphs?safety=none&with=dc&from=2019&to=2026&chart=grouped)
 
-![Spending in 2025 compared with AI safety funding ($788M): AI data centres $366B (464 times), OpenAI $16.4B (21 times), Google DeepMind $10.8B (14 times), Meta $7.4B (9.4 times), Anthropic $5.57B (7.1 times), xAI $5B (6.3 times), Microsoft $1.8B (2.3 times). Source: AISafety.fund (CC BY-NC-SA 4.0).](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/conac-m5-capabilities-vs-safety-spending-2025.webp)
+![Spending in 2025 compared with AI safety funding ($788M): AI data centres $366B (464 times), OpenAI $16.4B (21 times), Google DeepMind $10.8B (14 times), Meta $7.4B (9.4 times), Anthropic $5.57B (7.1 times), xAI $5B (6.3 times), Microsoft $1.8B (2.3 times). Source: AISafety.fund (CC BY-NC-SA 4.0).](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-m5-capabilities-vs-safety-spending-2025.webp)
 
 The website contains many other informative and interactive graphs, so you may want to set aside some time to explore the data.
 
@@ -57,7 +58,7 @@ to:: this shouldn't substantially change the big-picture numbers.
 content::
 In 2025, Manifund estimates that Coefficient Giving directed approximately $409 million towards AI safety. The next largest established funders were operating at considerably smaller scales.
 
-![Estimated funding directed by selected grantmakers in 2025: Coefficient Giving $409M, Longview Philanthropy $60M, Survival and Flourishing Fund $35M, Macroscopic $30M, AISTOF $15M, Schmidt Sciences $10M, Manifund $6M, Long-Term Future Fund $1.2M. Source: AI Safety Funder Bulletin, November 1, 2026.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/conac-m5-funding-by-grantmaker-2025.webp)
+![Estimated funding directed by selected grantmakers in 2025: Coefficient Giving $409M, Longview Philanthropy $60M, Survival and Flourishing Fund $35M, Macroscopic $30M, AISTOF $15M, Schmidt Sciences $10M, Manifund $6M, Long-Term Future Fund $1.2M. Source: AI Safety Funder Bulletin, November 1, 2026.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-m5-funding-by-grantmaker-2025.webp)
 
 <callout title="Examples of funding strategies" collapse="closed">
 #### Text

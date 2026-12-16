@@ -1,6 +1,7 @@
 ---
 id: 'b4e28f90-4904-4b9c-9628-acffd0a06ff3'
 title: "Opportunities beyond existing background"
+tldr: "Harrison argues that aspiring AI safety researchers should consider other roles, such as research management, fieldbuilding or grantmaking, partly because far more people apply for research positions than there are places. The post also gives reasons to stay in research."
 reading_minutes: 10
 tutor_minutes: 0
 tags:

@@ -1,6 +1,7 @@
 ---
 id: 'b50e19c4-1fe5-469a-961d-9b85b15ec2ba'
 title: "Understanding and evaluating AI Safety organisations"
+tldr: "Understanding what an organisation does, judging its work and deciding how confident you can be are three separate tasks. You can borrow some criteria from grantmakers, but a funder can make twenty risky bets, and you have far fewer careers to try."
 reading_minutes: 4
 tutor_minutes: 0
 tags:

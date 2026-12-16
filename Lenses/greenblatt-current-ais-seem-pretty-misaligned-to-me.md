@@ -5,5 +5,13 @@ summary_for_tutor: "Ryan Greenblatt argues, against the common view that current
 title: "Current AIs seem pretty misaligned to me"
 ---
 
+#### Text
+content:: Read the opening and the first paragraph of "What misalignment have I seen?". The rest of the post is folded.
+
 #### Article
 source:: [[../articles/greenblatt-current-ais-seem-pretty-misaligned-to-me]]
+to:: than is typical for past writing I’ve done.\]_
+
+#### Article
+from:: ## What misalignment have I seen?
+to:: of confidence I express and my interpretation).

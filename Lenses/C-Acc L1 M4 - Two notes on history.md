@@ -1,6 +1,7 @@
 ---
 id: 'b156e805-b368-482b-ac3a-e82a970d9f1a'
 title: "Two notes on history"
+tldr: "The people who identified a problem, found a way to work on it and made it widely known may be different people, years apart. The histories of sparse autoencoders and AI control show why it is worth looking further back than one famous paper."
 reading_minutes: 3
 tutor_minutes: 0
 tags:

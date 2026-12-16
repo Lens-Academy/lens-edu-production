@@ -1,6 +1,7 @@
 ---
 id: '8db863f9-62cd-4d75-a03c-3e95d29cefb0'
 title: "How scientific knowledge accumulates"
+tldr: "Theories of intelligence and learning can say too little about today's AI systems to show that they are safe, and some experimental findings have no theory that explains them. Research agendas differ in how they expect to overcome this."
 reading_minutes: 2
 tutor_minutes: 0
 tags:

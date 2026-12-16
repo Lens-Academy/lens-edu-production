@@ -1,6 +1,7 @@
 ---
 id: '1dda7520-989d-4c5c-94c5-0a5fa6424c15'
 title: "Different ideas about what constitutes progress"
+tldr: "Progress in AI safety can be a clearer concept, a proof, an experiment, a tool, a forecast or a legal argument. When you look at an agenda, ask what results it is working towards and why its authors expect them to help."
 reading_minutes: 6
 tutor_minutes: 0
 tags:

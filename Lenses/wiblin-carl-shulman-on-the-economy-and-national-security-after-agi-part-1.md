@@ -5,3 +5,5 @@ title: "#191 – Carl Shulman on the economy and national security after AGI (Pa
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-the-economy-and-national-security-after-agi-carl-shulman-part-1]]
+from:: 133:30
+to:: 152:06

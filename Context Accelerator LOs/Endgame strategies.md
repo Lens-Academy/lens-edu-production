@@ -1,6 +1,6 @@
 ---
 id: b2201de3-5b30-497c-a729-98142d302e26
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -16,10 +16,10 @@ Most AI safety work, from a research agenda to a push for new rules, is one step
 - When asked, say what Yudkowsky means by a "pivotal use", and why he presents it as a bar that an alignment plan must clear, rather than as advice to attempt such a use.
 
 **Broad strategies:**
-- safety by design
-- safety through control
-- safety through resilience
-- safety through prevention (delaying or stopping dangerous AI)
+- safety by design (making AI systems themselves safe, such as by aligning them)
+- safety through control (safeguards around AI systems that stop them causing harm even if they aren't safe themselves)
+- safety through resilience (making society able to withstand and recover from AI-related harms)
+- safety through prevention (delaying or stopping the development of dangerous AI)
 
 **Plans and proposals:**
 - Plans A to D for misalignment risk (Redwood Research)
@@ -49,23 +49,23 @@ How well do you know the end-to-end plans people have proposed for getting safel
 - [[Theory of change]]
 
 ## Lenses
-A safety evaluation or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis's piece up to "Nuclear risk as a case study", and notice what they count as a finished end state and how they would judge a single intervention.
+A safety evaluation or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis's piece up to "Nuclear risk as a case study", which sets out what they count as a finished end state and how they would judge a single intervention.
 
 - [[../Lenses/convergenceanalysis-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory (Convergence Analysis)]]
 
-Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categories of interventions", and look for what problems remain once the first human-level AI is safe.
+Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categories of interventions", where he sets out the problems that remain once the first human-level AI is safe.
 
 - [[../Lenses/holdenkarnofsky-a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai|A Playbook for AI Risk Reduction (Holden Karnofsky)]]
 
-Ryan Greenblatt picks a different plan depending on how much political will there is. For each plan, note who has to act and how much time it buys.
+Ryan Greenblatt picks a different plan depending on how much political will there is. For each plan, he says who has to act and how much time it buys.
 
 - [[../Lenses/greenblatt-plans-a-b-c-and-d-for-misalignment-risk|Plans A, B, C, and D for misalignment risk (Redwood Research)]]
 
-Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudkowsky's answer, read only points 5 to 7 in "Section A", and notice why he says he doesn't actually advocate his own example.
+Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudkowsky's answer, read only points 5 to 7 in "Section A", where he also explains why he doesn't actually advocate his own example.
 
 - Optional: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]
 
-Other plans rest on governments. If a global halt, a US national project or deterrence by sabotage is new to you, read MIRI's "Executive Summary" from "Off Switch and Halt" to the table in "Outlook". MIRI favours the halt; notice what has to go right in each scenario.
+Other plans rest on governments. If a global halt, a US national project or deterrence by sabotage is new to you, read MIRI's "Executive Summary" from "Off Switch and Halt" to the table in "Outlook". MIRI favours the halt, and the summary says what has to go right in each scenario.
 
 - Optional: [[../Lenses/barnett-ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions|AI Governance to Avoid Extinction (MIRI)]]
 
@@ -136,10 +136,10 @@ A passing answer could be: "No. 1% a year adds up to about a two-in-three chance
 id:: cb3cae03-2994-489d-b9e3-2a1e911c795e
 content:: In Redwood Research's Plan C for misalignment risk, the leading AI company is a few months ahead of its rivals and willing to spend much of that lead on reducing misalignment risk, but the government isn't seriously involved. What does the plan mainly use those months for?
 options::
-- [x] Handing AI safety research over to AI systems quickly, under rough control measures until then
-- Pausing at the current capability level until alignment methods give strong guarantees
-- Helping the government secure a lasting lead over rival countries' AI projects
-- Gathering evidence of risk to win support, rather than handing work to AI
+- [x] Handing safety research to AI quickly, under rough control until then
+- Pausing at the current level until alignment methods give guarantees
+- Helping the government secure a lasting lead over rival countries
+- Using its best AI to stop rivals' projects before they catch up
 shuffle:: true
 
 #### Question: Open

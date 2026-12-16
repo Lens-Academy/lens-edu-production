@@ -1,6 +1,7 @@
 ---
 id: 'ba5f58b3-8d8b-495a-a0ce-81d94244ec35'
 title: "Mapping the AI Safety ecosystem"
+tldr: "You do not need to memorise hundreds of organisations. Use these maps to find out what kinds of work exist, including kinds you have never considered, before you decide what to study or which career to pursue."
 reading_minutes: 4
 tutor_minutes: 0
 tags:

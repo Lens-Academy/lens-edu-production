@@ -5,5 +5,10 @@ summary_for_tutor: "Paul Christiano's argument that AI catastrophe will likely n
 title: "What failure looks like"
 ---
 
+#### Text
+content:: Read Part I, "You get what you measure". The rest of the post is folded.
+
 #### Article
 source:: [[../articles/greaterwrong-what-failure-looks-like]]
+from:: ## Part I: You get what you measure
+to:: in the world, not even a particularly strong one.

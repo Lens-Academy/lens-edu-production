@@ -1,7 +1,8 @@
 ---
 id: '22255d46-6074-40e3-8a17-9dd07c27a7fd'
 title: "Week 5: Writing sample assignment (optional)"
-duration_minutes: 40
+tldr: "Turn your notes from the past weeks into a draft post, on your own or with others on your track. Decide on the main idea and keep only the notes that support it."
+duration_minutes: 180
 tags:
   - wip
 ---

@@ -1,6 +1,7 @@
 ---
 id: '203aaaeb-68bd-4c74-bac7-ef0ef8bac7df'
 title: "What do we mean by intelligence?"
+tldr: "There is no agreed definition of intelligence, and a 2007 collection lists 71 of them. You can use different definitions for different purposes, such as solving problems, optimising across domains or learning new skills efficiently, as long as you say which one you mean."
 reading_minutes: 25
 tutor_minutes: 0
 tags:

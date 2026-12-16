@@ -1,6 +1,6 @@
 ---
 id: 95d58fee-6763-44e1-8418-a9a645e77ef3
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -44,21 +44,24 @@ How well could you explain how a machine learning system learns, and what a mode
 - [[Compute]]
 
 ## Lenses
-Nobody programs a chatbot's behavior rule by rule. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. Notice what the model is given, which numbers change, and what they are changed toward.
+Nobody programs a chatbot's behavior rule by rule. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. It shows what the model is given, which numbers change, and what they are changed toward.
 
 - [[../Lenses/3blue1brown-large-language-models-explained-briefly|Large Language Models explained briefly (3Blue1Brown)]]
 
-Machine learning took over from an older approach in which researchers wrote the rules themselves. If that contrast is new to you, read the first section of Richard Ngo's introduction, "Paradigms of artificial intelligence". Look for what he means by "free parameters".
+Machine learning took over from an older approach in which researchers wrote the rules themselves. If that contrast is new to you, read the first section of Richard Ngo's introduction, "Paradigms of artificial intelligence". He explains what he means by "free parameters".
 
 - Optional: [[../Lenses/ngo-a-short-introduction-to-machine-learning|A short introduction to machine learning (Alignment Forum)]]
 
-What does someone get when a company releases a model's weights? Read this article on OpenAI's open-weight models up to the heading "Open or no, GPT-OSS turns up the heat". Notice what it says the release leaves out.
+What does someone get when a company releases a model's weights? Read this article on OpenAI's open-weight models up to the heading "Open or no, GPT-OSS turns up the heat". It explains what the release leaves out.
 
 - [[../Lenses/smith-openais-new-model-challenges-metas-open-source-dominance|OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)]]
 
-Whoever holds the weights holds the model, so the question of who gets access to them is central to AI security. The cards below look at how developers control access, and at the threat of theft.
+Whoever holds the weights holds the model, so the question of who gets access to them is central to AI security. The AI Safety Atlas describes the range of options for access to a model. At one end, only the company's own staff use it; in the middle, people use it through an online service; at the other end, the weights are released for anyone to download. It also describes the safety measures a developer can apply only while it alone holds the weights. Read from the start to the Ajeya Cotra quote, and the first paragraph of "Internal Access Controls", which explains why stolen weights make those measures irrelevant.
 
-- Going further: [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]: the range of ways to give access to a model, from internal use only, through an API, to fully open weights, and why stolen weights make controls on access irrelevant. Read from the start to the Ajeya Cotra quote, and the first paragraph of "Internal Access Controls".
+- [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]
+
+The card below looks more closely at the threat of theft.
+
 - Going further: [[../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights (RAND)]]: why weights are the "crown jewels" of an AI developer, the range of attackers from opportunistic criminals to nation states, and what labs should do first. Read "Summary" and "Recommendations".
 
 ## Tests
@@ -115,7 +118,7 @@ id:: 9bf336fe-9acf-4af4-bf01-5dd73d24d162
 content:: A developer wants its model to give helpful, honest answers. Why can't the words "be helpful and honest" themselves serve as the training objective? Say what an objective has to be for training to work, and name one thing the developer could use as the objective instead. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Says that an objective has to give a score that can be computed for each output or training example, because training works by adjusting the parameters to improve that score; a goal stated in words doesn't give a number by itself. Accept "it has to be measurable", "something the system can be scored against automatically" or "a number training can push up or down". Doesn't count if it says the model can simply be told the goal and training will follow it.
-- 50: Names a measurable stand-in. Any one of: ratings of answers by human judges (or a model trained to predict those ratings); scores from another AI model that grades answers against written principles; how closely answers match example answers written by people; predicting the next word of text, which is how models first learn language. Accept any other target that gives a computed score.
+- 50: Names a measurable stand-in. Any one of: ratings of answers by human judges (or a model trained to predict those ratings); scores from another AI model that grades answers against written principles; how closely answers match example answers written by people. Accept any other target that gives a computed score and rewards helpful, honest answers. Doesn't count: predicting the next word of text on its own, which teaches language but not helpfulness.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Training needs a score it can calculate for each answer, so it can adjust the numbers to raise it; 'be helpful' isn't a score. The developer could use people's ratings of how helpful answers are."
@@ -139,16 +142,6 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Mostly right: a closed model runs only on the lab's servers, so changing it there changes it for everyone. Downloaded weights are copies the lab can't reach; it can only release a new version, which people may ignore."
-
-#### Question: Choice
-id:: 5f82d297-7d7f-49d2-ab5b-d210d9e6bb13
-content:: In machine learning, the trained system is called a "model". What does "model" mean here?
-options::
-- [x] A function, set by training, that turns inputs into outputs
-- A scaled-down simulation of how the human brain works
-- One release in a company's line of AI products and apps
-- A simplified description of the task, written by its developers
-shuffle:: true
 
 #### Question: Open
 id:: 6d11847b-b4b5-4624-aa09-8149db239e99

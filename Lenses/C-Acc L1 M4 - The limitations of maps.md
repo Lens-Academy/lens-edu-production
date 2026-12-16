@@ -1,6 +1,7 @@
 ---
 id: '841dc623-8ed0-4a16-ba3f-4721aacd1025'
 title: "The limitations of maps"
+tldr: "Maps of AI safety research are hard to keep up to date, and an agenda's place on one tells you little about why its authors pursue it. Reconstructing its theory of change helps you compare agendas, including ones not on any map yet."
 reading_minutes: 2
 tutor_minutes: 0
 tags:

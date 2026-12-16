@@ -1,6 +1,7 @@
 ---
 id: '7016bc7f-5f55-48e8-878e-fd9d54534873'
 title: "Engage with AI Safety discussions"
+tldr: "Comment on another LessWrong or EA Forum post about one of this week's topics, and check whether anyone has replied to your earlier comments."
 duration_minutes: 120
 tags:
   - wip
@@ -13,7 +14,7 @@ This assignment builds on the previous weeks' exercises. You'll contribute to an
 
 **What to do:**
 
-- Choose a post on LessWrong or the EA Forum relevant to one of this week's topics.
+- Choose a post on [LessWrong](https://www.lesswrong.com/) or the [EA Forum](https://forum.effectivealtruism.org/) relevant to one of this week's topics.
 - Leave a substantive comment on the post or contribute to an existing discussion in its comment section.
 - Check whether anyone has replied to your comments from previous weeks. If so, respond if you think it would help continue the conversation.
 - Submit a direct link to this week's comment below.

@@ -1,6 +1,7 @@
 ---
 id: '039ed4f9-f219-4ed0-b880-2963f145071e'
 title: "Choosing a realistic next step"
+tldr: "Many of your career uncertainties can be tested cheaply: try a small research question, show your CV to someone who hires, or talk to people who might use your tool. Choose something you can do in the next seven days."
 reading_minutes: 3
 tutor_minutes: 0
 tags:

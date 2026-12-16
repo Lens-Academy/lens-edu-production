@@ -37,14 +37,14 @@ You need all this to interpret news reports, timelines arguments, and governance
 ## Self-check
 How comfortable are you with claims like "trained on 10²⁶ FLOP" or "has 500,000 H100-equivalents"?
 - Very. I know what each means and could compare two such figures. → mastered
-- I know roughly what compute is, but the units and chip counts lose me. → check
+- I know roughly what compute is, but the units and chip counts lose me. → learn
 - I know AI needs a lot of chips, but not much more. → prime
 - Not at all. → learn
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Training vs. inference]]
+- [[Training vs. inference]]
 
 ## Lenses
 Start with Lennart Heim's article on compute, the chips that supply it, and how it drives AI progress together with data and algorithms. Read sections 1 and 2.1, and skip the trend figures.
@@ -55,7 +55,7 @@ Compute is counted in FLOP, an amount of work, and computational power in FLOP/s
 
 - Optional: [[../Lenses/user-ai-essentials-what-is-compute-and-how-is-it-measured|AI Essentials: What Is Compute and How Is It Measured? (Engine)]]
 
-AI runs on GPUs and other specialized chips rather than on ordinary processors. The next lens, from CSET, explains why: these chips do many calculations in parallel, and only the newest chips are cost-effective at the frontier. Read the parts excerpted in the lens (pp. 3–7 of the full report) if you don't know why AI runs on GPUs. 
+AI runs on GPUs and other specialized chips rather than on ordinary processors. The next lens, from CSET, explains why: these chips do many calculations in parallel, and only the newest chips are cost-effective at the frontier. Read the lens (CSET's short summary of the report) if you don't know why AI runs on GPUs.
 
 - Optional: [[../Lenses/khan-ai-chips-what-they-are-and-why-they-matter|AI Chips: What They Are and Why They Matter (CSET)]]
 

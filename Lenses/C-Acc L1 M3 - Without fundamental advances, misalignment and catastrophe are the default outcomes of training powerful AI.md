@@ -3,6 +3,7 @@ id: 'e306498c-9697-4b3b-b0c5-09f94e6233f3'
 reading_minutes: 6
 tutor_minutes: 0
 title: "Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI"
+tldr: "Gillen and Barnett argue that an AI able to do large-scale scientific research must be goal-directed enough to cause a catastrophe if it is misaligned. They think that, on the current path of AI development, it likely would be."
 tags:
   - wip
 ---

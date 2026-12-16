@@ -41,7 +41,7 @@ How well could you lay out the case that AGI is further off, and how the other s
 - [[Timeline forecasts]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Jagged capabilities]]
+- [[Jagged capabilities]]
 - [[Arguments for short timelines]]
 
 ## Lenses
@@ -53,7 +53,7 @@ In the next lens, a podcast, Rob Wiblin asks which of these arguments still stan
 
 - [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]
 
-One of the abilities AI is missing is the ability to learn on the job. In the next lens, Dwarkesh Patel argues that models can't learn from experience the way a new employee does. Read it if you haven't met this continual-learning argument.
+One of the abilities AI is missing is the ability to learn on the job. In the next lens, from mid-2025, Dwarkesh Patel argues that models can't learn from experience the way a new employee does. Read it if you haven't met this continual-learning argument. Patel has since changed his mind: in November 2026 he wrote that he now expects superintelligence by 2030, mainly because AI is getting good at AI research. Others still make the continual-learning argument, so it is still worth knowing.
 
 - Optional: [[../Lenses/dwarkesh-patel-why-i-dont-think-agi-is-right-around-the-corner|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]
 
@@ -136,7 +136,7 @@ A passing answer could be: "Not well: the arguments say AGI is further off than 
 %% James recommends cutting this: Arguments for short timelines already asks it. %%
 #### Question: Choice
 id:: 6cc4fa5b-4397-4a5c-9f5b-a04f8f7b7847
-content:: Dwarkesh Patel argues that training compute can't keep growing at its current pace much past 2030. If he is right, what does that imply about the chance of AGI arriving in a given year?
+content:: Some argue that training compute can't keep growing at its current pace much past 2030. If they are right, what does that imply about the chance of AGI arriving in a given year?
 options::
 - [x] Higher in each year to about 2030 than in any later year
 - Close to zero in every year after about 2030

@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand that the AI systems that matter most for risk may not be built mainly from large language models, and which risk arguments depend on whether they are. Some researchers expect LLMs to be overtaken by new architectures, more brain-like ways of learning, or far more efficient methods. Steven Byrnes's work on brain-like AGI is one worked example of how the risk picture changes if that happens.
+Understand that the AI systems that matter most for risk may not be built mainly from large language models, and which risk arguments depend on whether they are. Some researchers expect LLMs to be overtaken by new architectures, more brain-like ways of learning, or far more efficient methods. Steven Byrnes's work on brain-like AGI is the worked example: he argues that if that happens, the risk gets worse, not better.
 
 Much current AI safety and governance work assumes that future AI will look like today's LLMs. If you know which parts of that work rest on the assumption, you can judge how robust a plan is, and you won't treat "LLMs won't get there" as the end of the risk argument.
 
@@ -56,17 +56,17 @@ How well could you explain why some researchers expect future AI not to be built
 - [[AI capabilities skepticism]]
 
 ## Lenses
-Much AI safety and governance work assumes that the AI that matters will be built mainly from LLMs. Steven Byrnes, who works on the safety of brain-like AI, expects a different kind of AI instead, and he knows this is a minority view. In this trimmed version of his post, look for what he expects, how little compute he thinks that AI will need, and what that means for slowing AI down, for regulating it and for getting warning.
+Much AI safety and governance work assumes that the AI that matters will be built mainly from LLMs. Steven Byrnes, who works on the safety of brain-like AI, expects a different kind of AI instead, and he knows this is a minority view. In this trimmed version of his post, he sets out what he expects: a new kind of AI that could be trained on very little compute, which would make it hard to slow down or regulate, and would give little warning.
 
 - [[../Lenses/Foom and Doom 1 - Brain in a Box in a Basement|Foom & Doom 1, Brain in a box in a basement (Steven Byrnes)]]
 
-In the next lens, a dialogue, Byrnes explains why he expects such AI to be more dangerous than LLMs, not safer. Notice the contrast he draws between learning by imitating humans and learning by pursuing goals, and the either-or near the end.
+In the next lens, a dialogue, Byrnes explains why he expects such AI to be more dangerous than LLMs, not safer. He contrasts learning by imitating humans, which he thinks doesn't make an AI ruthless, with learning by pursuing goals, which he thinks does. Near the end he sets out two ways superintelligence could arrive, from LLMs changed to learn differently or from a new kind of AI, and argues that both end in learning by pursuing goals.
 
 - [[../Lenses/byrnes-why-we-should-expect-ruthless-sociopath-asi|Why we should expect ruthless sociopath ASI (Steven Byrnes)]]
 
-Byrnes speaks for one side. Richard Sutton, a pioneer of reinforcement learning, also thinks LLMs are a dead end, for reasons of his own. In the next piece, Dwarkesh Patel sets out Sutton's case and then argues back. Notice which of Sutton's points Patel grants. Read it if you haven't yet come across the reply that imitating human text and learning from experience can work together.
+Byrnes speaks for one side. Richard Sutton, a pioneer of reinforcement learning, also thinks LLMs are a dead end, for reasons of his own. In the next piece, Dwarkesh Patel sets out Sutton's case and then argues back. Patel grants several of Sutton's points, such as that LLMs can't learn on the job, and replies that imitating human text and learning from experience can work together.
 
-- Optional: [[../Lenses/patel-some-thoughts-on-the-sutton-interview|Some thoughts on the Sutton interview (Dwarkesh Patel)]]
+- [[../Lenses/patel-some-thoughts-on-the-sutton-interview|Some thoughts on the Sutton interview (Dwarkesh Patel)]]
 
 Each card below takes one route-dependent risk argument, or one proposed alternative to LLMs, further.
 
@@ -134,6 +134,16 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Almost anyone could build it, not just the big labs. Tracking compute only works when training needs huge data centres, so with hardware that cheap and common there'd be nothing to track."
 
 #### Question: Choice
+id:: 38e827ad-1d65-4cf9-8424-ffdbd6bdbdf7
+content:: Steven Byrnes, who works on the safety of brain-like AI, has several worries about a future brain-like kind of AI. Suppose instead that superintelligence comes from scaling up systems built on large language models (LLMs), as most frontier labs expect. Which of his worries would then largely not apply?
+options::
+- [x] That it could be trained on too little computing power to track
+- That it might pursue goals its developers never intended
+- That it might become far more capable than any human
+- That people might use it to seize power or cause great harm
+shuffle:: true
+
+#### Question: Choice
 id:: a413aec9-f561-4980-a354-50c3506548fa
 content:: Open-weight large language models (LLMs whose weights anyone can download) released in 2024–25 were each pretrained on much more language than a typical child hears or reads by age 13. About how many times more?
 options::
@@ -147,7 +157,7 @@ shuffle:: true
 id:: 062d2b3b-65e6-4ea2-80a2-f6618044b868
 content:: One safety technique is to read the step-by-step reasoning that today's reasoning models write out before they answer, to catch plans to deceive or misbehave (chain-of-thought monitoring). What feature of how these LLM-based models reason makes this possible? And how could future AI be built so that this opportunity disappears? One way is enough. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: The feature: the models do hard, multi-step reasoning by writing it out as text in human language, which they read back as they go, so for difficult tasks much of the reasoning has to pass through words people can read. Accept "they think in words or tokens we can read".
+- 50: The feature: the models do hard, multi-step reasoning by writing it out as text in human language, which they read back as they go, so for difficult tasks much of the reasoning has to pass through words people can read. "They think in words we can read" is not enough on its own: the answer must say or clearly imply that the hard reasoning has to go through the written text.
 - 50: Any one of: AI that reasons internally in numbers (vectors) rather than in written text; a kind of AI not built around language at all (for example a brain-like or reinforcement-learning agent, or a world model); training that pushes the written reasoning away from plain language or makes it stop reflecting the real reasoning.
 
 Recent facts: OpenAI reported in September 2026 that GPT-6 Astra's chain of thought is harder to monitor than GPT-5's, and in November 2026 that models are becoming harder to monitor through their chain of thought as they scale. So answers naming a change within LLMs also count.

@@ -50,19 +50,19 @@ When you hear a story of how AI could cause a catastrophe, how easily can you sa
 - [[Existential risk]]
 
 ## Lenses
-People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. Look at what each definition turns on: who intends the harm, and whether the AI knows it is causing it. Notice too why the authors think mistakes are less likely to cause severe harm.
+People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. Each definition turns on who intends the harm, and whether the AI knows it is causing it. The section also explains why the authors think mistakes are less likely to cause severe harm.
 
 - [[../Lenses/shah-google-deepmind-an-approach-to-technical-agi-safety-and-security|An Approach to Technical AGI Safety and Security (Google DeepMind, Alignment Forum)]]
 
-Next, Remco Zwetsloot and Allan Dafoe add structural risk to the older split into misuse and accidents. Read up to the heading "AI's Effect on Structure". Notice what kind of failure they call an accident, and what they say both older views leave out.
+Next, Remco Zwetsloot and Allan Dafoe add structural risk to the older split into misuse and accidents. Read up to the heading "AI's Effect on Structure". They say what kind of failure they call an accident, and what both older views leave out.
 
 - [[../Lenses/zwetsloot-thinking-about-risks-from-ai-accidents-misuse-and-structure|Thinking About Risks From AI: Accidents, Misuse and Structure (Lawfare)]]
 
-If you can't see how an AI that isn't capable enough for its job could feed into a catastrophe, read this short piece on AI in nuclear early warning. Notice why a system might misread a nuclear crisis, and why its overseers might miss the error.
+If you can't see how an AI that isn't capable enough for its job could feed into a catastrophe, read this short piece on AI in nuclear early warning. It explains why a system might misread a nuclear crisis, and why its overseers might miss the error.
 
 - Optional: [What happens if AI goes nuclear? (Chatham House)](https://www.chathamhouse.org/publications/the-world-today/2025-06/what-happens-if-ai-goes-nuclear)
 
-Read the next post if you tend to look for one culprit in each story. Notice why Katja Grace's example needs both the business owner and the AI.
+Read the next post if you tend to look for one culprit in each story. Katja Grace's example is a harm that needs both the business owner and the AI.
 
 - Optional: [[../Lenses/impacts-misalignment-and-misuse-whose-values-are-manifest|Misalignment and misuse: whose values are manifest? (AI Impacts)]]
 
