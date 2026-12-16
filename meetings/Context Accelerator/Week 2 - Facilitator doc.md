@@ -30,7 +30,7 @@ title: Context Accelerator Week 2 Facilitator Doc
 | 0:00–0:10 | Learnings (10-minute timer) | main room |
 | 0:10–0:13 | Your introduction | main room |
 | 0:13–0:20 | Goals (5-minute timer) | main room |
-| 0:20–1:00 | The case: instructions 2 min, teams, cases and roles 3 min, team work 35 min | breakout rooms |
+| 0:20–1:00 | The case: instructions 2 min, teams 3 min, roles and case text 5 min, case solving 24 min, peer review 6 min | breakout rooms |
 | 1:00–1:10 | Break | |
 | 1:10–1:40 | Presentations and discussion: 10 min per team (3 + 7) | main room |
 | 1:40–2:00 | Reflection: written 5 min, aloud 10 min; feedback form 5 min | main room |
@@ -48,7 +48,7 @@ title: Context Accelerator Week 2 Facilitator Doc
 
 ### The case [0:20–1:00]
 
-**The task.** Each team analyses one applicant's answer to a fellowship question: rank eight outcomes by how much they would contribute to safe advanced AI, and explain the ranking. Teams reconstruct the applicant's reasoning on its own terms, look for logical gaps and inconsistencies, and check whether the ranking reflects the reasoning. They evaluate the quality of the reasoning independently of whether they share the applicant's views.
+**The task.** Each team analyses one applicant's answer to a fellowship question: rank eight outcomes by how much they would contribute to safe advanced AI, and explain the ranking. Teams reconstruct the applicant's reasoning on its own terms, look for logical gaps and contradictions, and check whether the ranking matches the reasoning. They evaluate the quality of the reasoning independently of whether they share the applicant's views.
 
 **Explain the task (2 min).** Point people to the tips: disagreement "does not, in itself, indicate a flaw in their reasoning", and "you need to explain what makes the reasoning problematic".
 
@@ -56,9 +56,11 @@ Set clear expectations: the cases are challenging, the work is intensive, and te
 
 **Teams and cases (about a minute).** People choose their case before the meeting, in your group's Slack channel. Form teams by the chosen case: three teams of 3–5 people. If one case has too many people, make two teams on it; if someone hasn't chosen, add them to a smaller team. You can explain the difficulty marks: the stars show each case's difficulty, from ★ to ★★★. Don't recommend a case. Teams may choose the same case.
 
-**Roles.** Each team chooses someone to write, someone to keep time, and someone to present. They work in their own tab of the meeting doc: Team 1, Team 2, Team 3.
+**Roles.** In their breakout room, each team decides who is in charge of notes, timing and presentation, adds their names to the table, and copies the case text into the "Case text" row of their tab. They work in their own tab of the meeting doc: Team 1, Team 2, Team 3.
 
 **In the rooms.** Visit each room. Remind teams of the time: "15 minutes left", "Break in 3 minutes". In Zoom, use "Broadcast message to all" in the breakout rooms panel to reach every room at once. Help with a question rather than an answer.
+
+**Peer review (6 min).** Teams comment on the other teams' answers, 3 min per team. One well-reasoned comment is enough.
 
 Participants may spend considerable time debating whether the applicant's position on AI safety is correct. Such discussions can be valuable, but they should not displace the main purpose of the exercise. When a participant identifies something as an error, ask them to clarify the nature of the claim.
 
@@ -92,6 +94,7 @@ A useful general test: **could someone who shares the applicant's assumptions an
 - **Written (5 min):** people go back to their goals: how far did they get, how have their views changed, what was most valuable.
 - **Aloud (10 min):** a few people share. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
 - **Feedback form (5 min):** everyone fills it in at the meeting. Their feedback is how we improve the course. Keep these 5 minutes even if you run late.
+- **After the meeting:** if people want to keep talking, invite them to the coworking room (the link is at the end of the meeting doc). You don't need to stay.
 
 ### About the cases
 
