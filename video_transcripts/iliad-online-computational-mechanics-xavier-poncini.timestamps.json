@@ -1,0 +1,5750 @@
+[
+  {
+    "text": "Yeah, thanks everyone for coming.",
+    "start": "0:17.00"
+  },
+  {
+    "text": "I guess this is like the second last or third last day, so",
+    "start": "0:19.00"
+  },
+  {
+    "text": "I hope you're all enjoying the intensive so far.",
+    "start": "0:23.00"
+  },
+  {
+    "text": "Today I'm going to be talking a little bit about",
+    "start": "0:27.00"
+  },
+  {
+    "text": "the research program that applies a field of physics, computational mechanics,",
+    "start": "0:31.00"
+  },
+  {
+    "text": "to AI safety, and in particular we'll see how it inputs",
+    "start": "0:35.00"
+  },
+  {
+    "text": "into mechanistic interpretability.",
+    "start": "0:39.00"
+  },
+  {
+    "text": "But before I start, I thought I'd give you a little brief overview of",
+    "start": "0:43.00"
+  },
+  {
+    "text": "the day today. We'll start off with",
+    "start": "0:47.00"
+  },
+  {
+    "text": "a very high level introductory lecture",
+    "start": "0:51.00"
+  },
+  {
+    "text": "that will go for about half an hour, then we'll get into a little bit of the meat",
+    "start": "0:55.00"
+  },
+  {
+    "text": "for 45 minutes with a lecture that follows straight on from that.",
+    "start": "0:59.00"
+  },
+  {
+    "text": "Then we'll take a little bit of a break, we'll work on some exercises",
+    "start": "1:03.00"
+  },
+  {
+    "text": "after that section based on that second lecture.",
+    "start": "1:07.00"
+  },
+  {
+    "text": "We'll have lunch, we'll have another lecture, do some more exercises,",
+    "start": "1:11.00"
+  },
+  {
+    "text": "and at the end we'll end the day nice and easy with doing a little bit of reading,",
+    "start": "1:15.00"
+  },
+  {
+    "text": "a little bit of group discussion. Today",
+    "start": "1:19.00"
+  },
+  {
+    "text": "Gishammo will be helping me, I don't know where he's gone actually,",
+    "start": "1:23.00"
+  },
+  {
+    "text": "but yeah, yeah, come out, wave up. So if you",
+    "start": "1:27.00"
+  },
+  {
+    "text": "have any questions, if there's anything I can't answer, he is your guy.",
+    "start": "1:31.00"
+  },
+  {
+    "text": "Alright, without further ado,",
+    "start": "1:35.00"
+  },
+  {
+    "text": "okay, yeah, so let's get into it.",
+    "start": "1:44.00"
+  },
+  {
+    "text": "So let me maybe start off with a brief outline for",
+    "start": "1:48.00"
+  },
+  {
+    "text": "this section of today. I want to",
+    "start": "1:52.00"
+  },
+  {
+    "text": "wave my hands and gesture a little bit about what computational mechanics",
+    "start": "1:56.00"
+  },
+  {
+    "text": "is, a little bit independently of",
+    "start": "2:00.00"
+  },
+  {
+    "text": "AI safety, and then I want to connect it directly to AI safety. I want to",
+    "start": "2:04.00"
+  },
+  {
+    "text": "show you how using these tools",
+    "start": "2:08.00"
+  },
+  {
+    "text": "can get insight into some questions we may ask about",
+    "start": "2:12.00"
+  },
+  {
+    "text": "the internal structure of the neural networks that we train. Then I want to give you",
+    "start": "2:16.00"
+  },
+  {
+    "text": "a brief overview of where the research program is at, so",
+    "start": "2:20.00"
+  },
+  {
+    "text": "how is computational mechanics providing insight",
+    "start": "2:24.00"
+  },
+  {
+    "text": "into these systems, and then I will like narrow our scope and",
+    "start": "2:28.00"
+  },
+  {
+    "text": "briefly discuss what we'll be talking about today.",
+    "start": "2:32.00"
+  },
+  {
+    "text": "Also maybe just as like a meta point, I'm very",
+    "start": "2:36.00"
+  },
+  {
+    "text": "like chill and happy to answer questions throughout",
+    "start": "2:40.00"
+  },
+  {
+    "text": "the talk, and so if we develop some dialogue throughout",
+    "start": "2:44.00"
+  },
+  {
+    "text": "the lectures, I think that's fantastic.",
+    "start": "2:48.00"
+  },
+  {
+    "text": "Okay, let me start out by saying what is computational mechanics,",
+    "start": "2:54.00"
+  },
+  {
+    "text": "and many have likened it to statistical mechanics,",
+    "start": "2:58.00"
+  },
+  {
+    "text": "which we can think of as making macroscopic",
+    "start": "3:02.00"
+  },
+  {
+    "text": "predictions about the behavior of systems by considering the statistical",
+    "start": "3:06.00"
+  },
+  {
+    "text": "properties of their constituents. So perhaps we have",
+    "start": "3:10.00"
+  },
+  {
+    "text": "some vessel with a bunch of interacting particles,",
+    "start": "3:14.00"
+  },
+  {
+    "text": "the exact maybe positions and momentum of these",
+    "start": "3:18.00"
+  },
+  {
+    "text": "particles are very complicated, but if we consider",
+    "start": "3:22.00"
+  },
+  {
+    "text": "their local interactions statistically, then we can derive some",
+    "start": "3:26.00"
+  },
+  {
+    "text": "high level natural variables that relate to this",
+    "start": "3:30.00"
+  },
+  {
+    "text": "system, for example the temperature and the pressure. In analogy,",
+    "start": "3:34.00"
+  },
+  {
+    "text": "computational mechanics or comp-mec make",
+    "start": "3:38.00"
+  },
+  {
+    "text": "predictions about the behavior of fairly complicated computational",
+    "start": "3:42.00"
+  },
+  {
+    "text": "systems by considering their computational",
+    "start": "3:46.00"
+  },
+  {
+    "text": "properties. So maybe we observe some stream of data",
+    "start": "3:50.00"
+  },
+  {
+    "text": "that looks like a priori fairly opaque to us.",
+    "start": "3:54.00"
+  },
+  {
+    "text": "If we consider the computational properties, it may be",
+    "start": "3:58.00"
+  },
+  {
+    "text": "the case that this simple stream can be explained by very few",
+    "start": "4:02.00"
+  },
+  {
+    "text": "of these so-called predictive or causal states. So some",
+    "start": "4:06.00"
+  },
+  {
+    "text": "questions that are central to computational mechanics,",
+    "start": "4:12.00"
+  },
+  {
+    "text": "how much of the past does a system store,",
+    "start": "4:16.00"
+  },
+  {
+    "text": "how does this system encode this information in its",
+    "start": "4:20.00"
+  },
+  {
+    "text": "internal structure, and finally, how does",
+    "start": "4:24.00"
+  },
+  {
+    "text": "this information affect the system's future behavior.",
+    "start": "4:28.00"
+  },
+  {
+    "text": "And we will consider each of these questions",
+    "start": "4:32.00"
+  },
+  {
+    "text": "for the case of transformers today.",
+    "start": "4:36.00"
+  },
+  {
+    "text": "So computational mechanics places a particular",
+    "start": "4:43.00"
+  },
+  {
+    "text": "emphasis on systems performing optimal prediction",
+    "start": "4:47.00"
+  },
+  {
+    "text": "of a particular stream of data. And so a natural",
+    "start": "4:51.00"
+  },
+  {
+    "text": "question then becomes, what are the convergent",
+    "start": "4:55.00"
+  },
+  {
+    "text": "structures that are relevant for this optimal",
+    "start": "4:59.00"
+  },
+  {
+    "text": "prediction. And so insight on this",
+    "start": "5:03.00"
+  },
+  {
+    "text": "question greatly constrains the search space",
+    "start": "5:07.00"
+  },
+  {
+    "text": "when we're looking internally at the systems. We maybe have some",
+    "start": "5:11.00"
+  },
+  {
+    "text": "answers about what is the internal structure",
+    "start": "5:15.00"
+  },
+  {
+    "text": "of an optimal predictor, and then if we have some like epsilon optimal",
+    "start": "5:19.00"
+  },
+  {
+    "text": "predictor, maybe this answer",
+    "start": "5:23.00"
+  },
+  {
+    "text": "applies particularly well depending on how close",
+    "start": "5:27.00"
+  },
+  {
+    "text": "this predictor is to being optimal.",
+    "start": "5:31.00"
+  },
+  {
+    "text": "So changing gears a little bit, I'm sure",
+    "start": "5:36.00"
+  },
+  {
+    "text": "you have all heard of",
+    "start": "5:40.00"
+  },
+  {
+    "text": "this notion of instrumental and terminal goals. Yes.",
+    "start": "5:44.00"
+  },
+  {
+    "text": "Question. When you say optimal prediction,",
+    "start": "5:48.00"
+  },
+  {
+    "text": "do you mean the structures inside the system or optimal prediction in general?",
+    "start": "5:52.00"
+  },
+  {
+    "text": "Yeah, I'm thinking of a system that is",
+    "start": "5:56.00"
+  },
+  {
+    "text": "predicting some stochastic process, and I'm considering",
+    "start": "6:02.00"
+  },
+  {
+    "text": "it being an optimal predictor if the system",
+    "start": "6:06.00"
+  },
+  {
+    "text": "matches that distribution. This how much a system stores only makes sense",
+    "start": "6:10.00"
+  },
+  {
+    "text": "within a particular physical theory. I think for the",
+    "start": "6:14.00"
+  },
+  {
+    "text": "purposes of this today, we'll be",
+    "start": "6:19.00"
+  },
+  {
+    "text": "thinking about systems in terms of",
+    "start": "6:23.00"
+  },
+  {
+    "text": "the sort of computational abstraction that is",
+    "start": "6:27.00"
+  },
+  {
+    "text": "the architecture of particular neural networks. So we may take",
+    "start": "6:31.00"
+  },
+  {
+    "text": "an RNN, we may take a transformer, and this is the only structure that",
+    "start": "6:35.00"
+  },
+  {
+    "text": "we'll be considering. So",
+    "start": "6:39.00"
+  },
+  {
+    "text": "we have pretty high level arguments",
+    "start": "6:46.00"
+  },
+  {
+    "text": "that suggest that AI systems",
+    "start": "6:50.00"
+  },
+  {
+    "text": "will, suppose an AI system",
+    "start": "6:54.00"
+  },
+  {
+    "text": "has some terminal goal, and here I picked the",
+    "start": "6:58.00"
+  },
+  {
+    "text": "now classic goal, maximise the number of paper clips,",
+    "start": "7:02.00"
+  },
+  {
+    "text": "in order to pursue this goal, there are a bunch of",
+    "start": "7:06.00"
+  },
+  {
+    "text": "instrumental sub-goals that are robustly useful",
+    "start": "7:10.00"
+  },
+  {
+    "text": "independently of what the terminal goal is.",
+    "start": "7:14.00"
+  },
+  {
+    "text": "And so some examples of these are self-preservation,",
+    "start": "7:18.00"
+  },
+  {
+    "text": "of course we can't make more paper clips if we're not around, resource acquisition,",
+    "start": "7:22.00"
+  },
+  {
+    "text": "energy, and compute are robustly",
+    "start": "7:26.00"
+  },
+  {
+    "text": "useful independently of what our terminal goal is, and another",
+    "start": "7:30.00"
+  },
+  {
+    "text": "example is optimal prediction. Our ability",
+    "start": "7:34.00"
+  },
+  {
+    "text": "to make more paper clips will be enhanced if we can",
+    "start": "7:38.00"
+  },
+  {
+    "text": "understand how our world works, if we can understand the moving pieces",
+    "start": "7:42.00"
+  },
+  {
+    "text": "that we'll be interacting with.",
+    "start": "7:46.00"
+  },
+  {
+    "text": "And so computational mechanics",
+    "start": "7:50.00"
+  },
+  {
+    "text": "uses an instrumental sub-goal",
+    "start": "7:54.00"
+  },
+  {
+    "text": "as an AI safety intervention target.",
+    "start": "7:58.00"
+  },
+  {
+    "text": "And so by considering the representations induced by",
+    "start": "8:02.00"
+  },
+  {
+    "text": "optimal predictors, we can",
+    "start": "8:06.00"
+  },
+  {
+    "text": "train this search space for the types of representations",
+    "start": "8:10.00"
+  },
+  {
+    "text": "that we may expect current systems to have",
+    "start": "8:14.00"
+  },
+  {
+    "text": "and also future systems. Another nice",
+    "start": "8:18.00"
+  },
+  {
+    "text": "thing about targeting an instrumental sub-goal is that it's scale",
+    "start": "8:25.00"
+  },
+  {
+    "text": "free. We have found that",
+    "start": "8:29.00"
+  },
+  {
+    "text": "in very toy settings",
+    "start": "8:33.00"
+  },
+  {
+    "text": "targeting these structures of optimal prediction is",
+    "start": "8:37.00"
+  },
+  {
+    "text": "very useful. So these are maybe the pre-human level systems.",
+    "start": "8:41.00"
+  },
+  {
+    "text": "But we imagine that as our",
+    "start": "8:45.00"
+  },
+  {
+    "text": "systems become more and more super-human,",
+    "start": "8:49.00"
+  },
+  {
+    "text": "they will become better and better optimal predictors.",
+    "start": "8:53.00"
+  },
+  {
+    "text": "This line of reasoning amounts to",
+    "start": "8:57.00"
+  },
+  {
+    "text": "believing that this research program will become more and more relevant",
+    "start": "9:01.00"
+  },
+  {
+    "text": "as AI systems scale and capabilities.",
+    "start": "9:05.00"
+  },
+  {
+    "text": "Now this type of",
+    "start": "9:09.00"
+  },
+  {
+    "text": "contrast-scale sensitive approaches",
+    "start": "9:13.00"
+  },
+  {
+    "text": "to AI safety, which by their construction",
+    "start": "9:17.00"
+  },
+  {
+    "text": "imagine a capabilities regime beyond",
+    "start": "9:21.00"
+  },
+  {
+    "text": "which the techniques break down. So an example of this is",
+    "start": "9:25.00"
+  },
+  {
+    "text": "AI control, which is premised",
+    "start": "9:29.00"
+  },
+  {
+    "text": "on the fact that we want to control vaguely human level",
+    "start": "9:33.00"
+  },
+  {
+    "text": "systems. We want to get a lot of intellectual work out of them. But we imagine a regime",
+    "start": "9:37.00"
+  },
+  {
+    "text": "or a time when we have super-human systems that our",
+    "start": "9:41.00"
+  },
+  {
+    "text": "human-made control mechanisms will no longer constrain them. Another example",
+    "start": "9:45.00"
+  },
+  {
+    "text": "of a scale sensitive approach is English chain of thought monitoring.",
+    "start": "9:49.00"
+  },
+  {
+    "text": "It's largely believed that we will transcend this paradigm",
+    "start": "9:53.00"
+  },
+  {
+    "text": "of English chain of thought sometime in the near future. So",
+    "start": "9:57.00"
+  },
+  {
+    "text": "these types of approaches will break down at that scale.",
+    "start": "10:01.00"
+  },
+  {
+    "text": "This is not the case for this approach.",
+    "start": "10:05.00"
+  },
+  {
+    "text": "So where is the research program at?",
+    "start": "10:09.00"
+  },
+  {
+    "text": "So the original paper that we'll read in the afternoon",
+    "start": "10:15.00"
+  },
+  {
+    "text": "was published about two and a half years ago.",
+    "start": "10:19.00"
+  },
+  {
+    "text": "So we're still very early and there's still very",
+    "start": "10:23.00"
+  },
+  {
+    "text": "much to do. And we can break down",
+    "start": "10:27.00"
+  },
+  {
+    "text": "the progress. So one way I like thinking about",
+    "start": "10:31.00"
+  },
+  {
+    "text": "breaking down the progress is in two orthogonal directions.",
+    "start": "10:35.00"
+  },
+  {
+    "text": "The first is for which classes",
+    "start": "10:39.00"
+  },
+  {
+    "text": "of data generating process do we theoretically understand",
+    "start": "10:43.00"
+  },
+  {
+    "text": "the structures relevant for optimal prediction. And then",
+    "start": "10:47.00"
+  },
+  {
+    "text": "the second axis is, so this is kind of like a theoretical",
+    "start": "10:51.00"
+  },
+  {
+    "text": "axis. The second axis is more",
+    "start": "10:55.00"
+  },
+  {
+    "text": "empirical. And this axis is for what",
+    "start": "10:59.00"
+  },
+  {
+    "text": "scale of neural networks have we identified",
+    "start": "11:03.00"
+  },
+  {
+    "text": "the predicted structures of optimal prediction on.",
+    "start": "11:07.00"
+  },
+  {
+    "text": "So taking the first axis,",
+    "start": "11:14.00"
+  },
+  {
+    "text": "so we fix a computable stochastic process and",
+    "start": "11:18.00"
+  },
+  {
+    "text": "consider what other resources required to generate",
+    "start": "11:22.00"
+  },
+  {
+    "text": "this process. So we can",
+    "start": "11:26.00"
+  },
+  {
+    "text": "consider the outermost ring as being those processes generated by",
+    "start": "11:30.00"
+  },
+  {
+    "text": "a probabilistic Turing machine. And then we can look at the",
+    "start": "11:34.00"
+  },
+  {
+    "text": "innermost level at the IID process, which can be",
+    "start": "11:38.00"
+  },
+  {
+    "text": "memoryless and can be implemented",
+    "start": "11:42.00"
+  },
+  {
+    "text": "with very few resources. And then we want",
+    "start": "11:46.00"
+  },
+  {
+    "text": "to sort of slowly transcend sort of",
+    "start": "11:50.00"
+  },
+  {
+    "text": "up this hierarchy to various other processes.",
+    "start": "11:54.00"
+  },
+  {
+    "text": "So I've noted here the class of stochastic",
+    "start": "11:58.00"
+  },
+  {
+    "text": "processes that admit realizations in terms of hidden Markov",
+    "start": "12:02.00"
+  },
+  {
+    "text": "models, which require memory, and then a generalized",
+    "start": "12:06.00"
+  },
+  {
+    "text": "hidden Markov models, which slightly relax",
+    "start": "12:10.00"
+  },
+  {
+    "text": "some conditions on the hidden Markov models.",
+    "start": "12:14.00"
+  },
+  {
+    "text": "And so the idea is that we're going to want to push our understanding",
+    "start": "12:18.00"
+  },
+  {
+    "text": "of the relevant structures outward.",
+    "start": "12:22.00"
+  },
+  {
+    "text": "So now on the empirical side,",
+    "start": "12:26.00"
+  },
+  {
+    "text": "for what scale of neural networks have we identified",
+    "start": "12:32.00"
+  },
+  {
+    "text": "these relevant structures of optimal prediction. And of course",
+    "start": "12:36.00"
+  },
+  {
+    "text": "we're going to be thinking about at a particular",
+    "start": "12:40.00"
+  },
+  {
+    "text": "data structure, quote-unquote, complexity if you like.",
+    "start": "12:44.00"
+  },
+  {
+    "text": "And these results are for",
+    "start": "12:48.00"
+  },
+  {
+    "text": "the HMMs and GHMMs. And so",
+    "start": "12:52.00"
+  },
+  {
+    "text": "for LSTMs, RNNs, and GRUs, we are",
+    "start": "12:56.00"
+  },
+  {
+    "text": "still at the toy scale. But we have made some progress",
+    "start": "13:00.00"
+  },
+  {
+    "text": "at increasing the transformer scale from",
+    "start": "13:04.00"
+  },
+  {
+    "text": "toy, so 10 to the 5, to around",
+    "start": "13:08.00"
+  },
+  {
+    "text": "8 or 9 billion, and",
+    "start": "13:12.00"
+  },
+  {
+    "text": "we have found these relevant structures in",
+    "start": "13:16.00"
+  },
+  {
+    "text": "these open source models, which is",
+    "start": "13:20.00"
+  },
+  {
+    "text": "which is quite nice. And so we're not at the frontier",
+    "start": "13:24.00"
+  },
+  {
+    "text": "scale yet, but we also want to push on this toy",
+    "start": "13:28.00"
+  },
+  {
+    "text": "on this toy side. Why that hierarchy on the last slide?",
+    "start": "13:32.00"
+  },
+  {
+    "text": "How does it relate to other hierarchies? Yes, yes.",
+    "start": "13:36.00"
+  },
+  {
+    "text": "It is like, yeah, it is one way",
+    "start": "13:42.00"
+  },
+  {
+    "text": "to think about processes",
+    "start": "13:46.00"
+  },
+  {
+    "text": "increasing in, if you like, complexity or",
+    "start": "13:50.00"
+  },
+  {
+    "text": "naturality. It is like, it's closely related to",
+    "start": "13:54.00"
+  },
+  {
+    "text": "it's like a probabilistic version of the Chomsky hierarchy. It's not perfect.",
+    "start": "13:58.00"
+  },
+  {
+    "text": "But another way",
+    "start": "14:02.00"
+  },
+  {
+    "text": "I like to think about it is that we go from",
+    "start": "14:06.00"
+  },
+  {
+    "text": "toy processes to processes that are most",
+    "start": "14:10.00"
+  },
+  {
+    "text": "likely to be in the data distribution that a",
+    "start": "14:14.00"
+  },
+  {
+    "text": "large language model was trained on.",
+    "start": "14:18.00"
+  },
+  {
+    "text": "Okay, yeah. Okay, let me, okay,",
+    "start": "14:22.00"
+  },
+  {
+    "text": "I'll say a little bit more about this in the next slide.",
+    "start": "14:26.00"
+  },
+  {
+    "text": "But maybe to give you a sense about how this research program",
+    "start": "14:30.00"
+  },
+  {
+    "text": "applies to",
+    "start": "14:34.00"
+  },
+  {
+    "text": "saying something about neural networks,",
+    "start": "14:38.00"
+  },
+  {
+    "text": "here is an example, a brief sketch of the setup",
+    "start": "14:42.00"
+  },
+  {
+    "text": "in the original paper. We take a hidden",
+    "start": "14:46.00"
+  },
+  {
+    "text": "Markov model and it emits tokens which we train a",
+    "start": "14:50.00"
+  },
+  {
+    "text": "four layer transformer on. Then",
+    "start": "14:54.00"
+  },
+  {
+    "text": "purely, independently of this training,",
+    "start": "14:58.00"
+  },
+  {
+    "text": "for any given input sequence, we",
+    "start": "15:02.00"
+  },
+  {
+    "text": "perform some kind of Bayesian inference",
+    "start": "15:06.00"
+  },
+  {
+    "text": "over the",
+    "start": "15:10.00"
+  },
+  {
+    "text": "hidden structure of the hidden Markov model, conditional on the",
+    "start": "15:14.00"
+  },
+  {
+    "text": "observations. And that induces this geometric",
+    "start": "15:18.00"
+  },
+  {
+    "text": "structure here, where each output sequence corresponds to",
+    "start": "15:22.00"
+  },
+  {
+    "text": "a point. And then once we take our trained",
+    "start": "15:26.00"
+  },
+  {
+    "text": "artifact, we validated that it forms well on the prediction task.",
+    "start": "15:30.00"
+  },
+  {
+    "text": "Then we can feed in sequences emitted from our hidden Markov model",
+    "start": "15:34.00"
+  },
+  {
+    "text": "and then we can probe the internal structure.",
+    "start": "15:38.00"
+  },
+  {
+    "text": "And in this case, we probe residual stream positions",
+    "start": "15:42.00"
+  },
+  {
+    "text": "and we learn an affine map",
+    "start": "15:46.00"
+  },
+  {
+    "text": "to the ground truth",
+    "start": "15:50.00"
+  },
+  {
+    "text": "and find that it does well on the held-out set.",
+    "start": "15:54.00"
+  },
+  {
+    "text": "We have follow-up work doing patching",
+    "start": "15:58.00"
+  },
+  {
+    "text": "and steering and we can see that these",
+    "start": "16:02.00"
+  },
+  {
+    "text": "structures are somewhat functional.",
+    "start": "16:06.00"
+  },
+  {
+    "text": "So each point is a full output string? Yes, exactly.",
+    "start": "16:10.00"
+  },
+  {
+    "text": "Any string induces a single point in the structure",
+    "start": "16:16.00"
+  },
+  {
+    "text": "and I've just plotted all the points up to a certain string length.",
+    "start": "16:20.00"
+  },
+  {
+    "text": "I think maybe it's like eight or something.",
+    "start": "16:24.00"
+  },
+  {
+    "text": "Yes, yes, yes, yes.",
+    "start": "16:28.00"
+  },
+  {
+    "text": "How is the hidden Markov model represented and how would you extract it from a real model?",
+    "start": "16:32.00"
+  },
+  {
+    "text": "How is the hidden Markov model represented? Maybe I did not",
+    "start": "16:36.00"
+  },
+  {
+    "text": "exactly understand your question, but... What does this diagram of the hidden Markov model show?",
+    "start": "16:41.00"
+  },
+  {
+    "text": "This one here? Yeah, we think of this",
+    "start": "16:45.00"
+  },
+  {
+    "text": "as the stochastic process that generates the data",
+    "start": "16:51.00"
+  },
+  {
+    "text": "on which the transformer is trained. Exactly.",
+    "start": "16:55.00"
+  },
+  {
+    "text": "This is like the text, yes. So we generate data with the Markov model",
+    "start": "17:00.00"
+  },
+  {
+    "text": "and see whether the transformer covers it. So yeah, one",
+    "start": "17:04.00"
+  },
+  {
+    "text": "very natural way to predict sequences from this hidden Markov model",
+    "start": "17:10.00"
+  },
+  {
+    "text": "is to take this belief state",
+    "start": "17:14.00"
+  },
+  {
+    "text": "and decode it to the next token probabilities.",
+    "start": "17:18.00"
+  },
+  {
+    "text": "This map is linear, but we'll see that in",
+    "start": "17:22.00"
+  },
+  {
+    "text": "following lectures.",
+    "start": "17:26.00"
+  },
+  {
+    "text": "This example is to gesture at what",
+    "start": "17:31.00"
+  },
+  {
+    "text": "types of insides considering optimal predictors,",
+    "start": "17:35.00"
+  },
+  {
+    "text": "considering the stochastic process",
+    "start": "17:39.00"
+  },
+  {
+    "text": "that generates the data and thinking about the",
+    "start": "17:43.00"
+  },
+  {
+    "text": "representations that would be induced by optimal predictors predicting data from",
+    "start": "17:47.00"
+  },
+  {
+    "text": "this source. And so we can make false or viable",
+    "start": "17:51.00"
+  },
+  {
+    "text": "claims about the internal structure of transformers trained on such processes.",
+    "start": "17:55.00"
+  },
+  {
+    "text": "The labels that are in the diagram are confusing. What do they mean?",
+    "start": "17:59.00"
+  },
+  {
+    "text": "Yeah, you should not understand this diagram end to end.",
+    "start": "18:03.00"
+  },
+  {
+    "text": "We will return to this diagram, so don't worry",
+    "start": "18:09.00"
+  },
+  {
+    "text": "about, I will explain all of the details throughout the course of today.",
+    "start": "18:13.00"
+  },
+  {
+    "text": "Yeah, I should have mentioned that. Yes.",
+    "start": "18:17.00"
+  },
+  {
+    "text": "Now, plotting these two",
+    "start": "18:24.00"
+  },
+  {
+    "text": "orthogonal axes",
+    "start": "18:28.00"
+  },
+  {
+    "text": "in the plane, we have this",
+    "start": "18:32.00"
+  },
+  {
+    "text": "diagram about the progress that we've made so far.",
+    "start": "18:36.00"
+  },
+  {
+    "text": "We started in this zone here,",
+    "start": "18:40.00"
+  },
+  {
+    "text": "training toy transformers on toy processes.",
+    "start": "18:44.00"
+  },
+  {
+    "text": "And now we've extended into the strong regime.",
+    "start": "18:48.00"
+  },
+  {
+    "text": "And maybe I can say a little bit about how we",
+    "start": "18:52.00"
+  },
+  {
+    "text": "did that later today. But the idea is that",
+    "start": "18:56.00"
+  },
+  {
+    "text": "we want to push this Pareto Frontier forward.",
+    "start": "19:00.00"
+  },
+  {
+    "text": "And in particular, we want it to",
+    "start": "19:04.00"
+  },
+  {
+    "text": "enter this safety zone where we're talking about",
+    "start": "19:08.00"
+  },
+  {
+    "text": "where we're validating our",
+    "start": "19:12.00"
+  },
+  {
+    "text": "theory of real processes on",
+    "start": "19:16.00"
+  },
+  {
+    "text": "the strongest commercial models that exist.",
+    "start": "19:20.00"
+  },
+  {
+    "text": "And so, yeah, I'll offer some wild speculation.",
+    "start": "19:24.00"
+  },
+  {
+    "text": "But as the research program is scale-free, as we've",
+    "start": "19:31.00"
+  },
+  {
+    "text": "discussed, one of the motivations for working on this research program",
+    "start": "19:35.00"
+  },
+  {
+    "text": "is to develop the foundations such that future",
+    "start": "19:39.00"
+  },
+  {
+    "text": "automated AI safety researchers can pursue these ideas",
+    "start": "19:43.00"
+  },
+  {
+    "text": "independently. Are you assuming that all a transformer does",
+    "start": "19:47.00"
+  },
+  {
+    "text": "is work out the hidden structure, or is there something else?",
+    "start": "19:51.00"
+  },
+  {
+    "text": "Yeah, so in this setup, we train a transformer",
+    "start": "19:58.00"
+  },
+  {
+    "text": "to predict tokens emitted from a hidden marker model.",
+    "start": "20:02.00"
+  },
+  {
+    "text": "Like, tautologically,",
+    "start": "20:06.00"
+  },
+  {
+    "text": "this transformer will be trained well. It will be very good at",
+    "start": "20:10.00"
+  },
+  {
+    "text": "getting the output distribution, the next token distribution of the hidden marker model.",
+    "start": "20:14.00"
+  },
+  {
+    "text": "And then the question is, what is the internal",
+    "start": "20:18.00"
+  },
+  {
+    "text": "structure that facilitates these predictions?",
+    "start": "20:22.00"
+  },
+  {
+    "text": "And it turns out that in some cases, we have",
+    "start": "20:26.00"
+  },
+  {
+    "text": "evidence for that internal structure being this belief state",
+    "start": "20:30.00"
+  },
+  {
+    "text": "that we at Appraori can predict.",
+    "start": "20:34.00"
+  },
+  {
+    "text": "Okay, so we'll take a slightly",
+    "start": "20:42.00"
+  },
+  {
+    "text": "narrower view today, and we'll consider the class of processes",
+    "start": "20:46.00"
+  },
+  {
+    "text": "generated by hidden marker",
+    "start": "20:50.00"
+  },
+  {
+    "text": "models and generalizations thereof.",
+    "start": "20:54.00"
+  },
+  {
+    "text": "And we'll also consider toy",
+    "start": "20:58.00"
+  },
+  {
+    "text": "transformers, and to a lesser extent, toy",
+    "start": "21:02.00"
+  },
+  {
+    "text": "RNs. Okay, so let me read rate the",
+    "start": "21:06.00"
+  },
+  {
+    "text": "plan. Next up, we'll have a lecture about",
+    "start": "21:13.00"
+  },
+  {
+    "text": "prediction, followed by a break, and then some exercises.",
+    "start": "21:17.00"
+  },
+  {
+    "text": "We'll then break for lunch, and then we'll have a lecture",
+    "start": "21:21.00"
+  },
+  {
+    "text": "that specializes to a particular class of stick-",
+    "start": "21:25.00"
+  },
+  {
+    "text": "I should highlight that this first lecture is completely general.",
+    "start": "21:29.00"
+  },
+  {
+    "text": "Then we will specialize to the class of hidden marker models",
+    "start": "21:33.00"
+  },
+  {
+    "text": "and their generalizations in the follow-up lecture.",
+    "start": "21:37.00"
+  },
+  {
+    "text": "And then we'll do some exercises, and then we'll finish",
+    "start": "21:41.00"
+  },
+  {
+    "text": "with reading the original paper, followed by",
+    "start": "21:45.00"
+  },
+  {
+    "text": "some discussion. Alright, happy to take some",
+    "start": "21:49.00"
+  },
+  {
+    "text": "further questions, if there are any.",
+    "start": "21:56.00"
+  },
+  {
+    "text": "Can you give us an idea of what these structures look like inside the model?",
+    "start": "22:00.00"
+  },
+  {
+    "text": "Yes, yeah, yeah, yeah. So,",
+    "start": "22:04.00"
+  },
+  {
+    "text": "the things that you find are",
+    "start": "22:09.00"
+  },
+  {
+    "text": "posterior distributions over the hidden states of the hidden",
+    "start": "22:13.00"
+  },
+  {
+    "text": "marker model, conditioned on your observations.",
+    "start": "22:17.00"
+  },
+  {
+    "text": "So you want to do the inference that tells you what is the",
+    "start": "22:21.00"
+  },
+  {
+    "text": "distribution of the hidden states, given what I've observed so far.",
+    "start": "22:25.00"
+  },
+  {
+    "text": "And given that this model is Markov, knowing",
+    "start": "22:29.00"
+  },
+  {
+    "text": "the distribution over hidden states is all you need. Yes?",
+    "start": "22:33.00"
+  },
+  {
+    "text": "Does it know what the hidden states are, or does it have to find them as well?",
+    "start": "22:37.00"
+  },
+  {
+    "text": "Yes, so it is only given the observed",
+    "start": "22:41.00"
+  },
+  {
+    "text": "tokens, lowercase a's and b's,",
+    "start": "22:47.00"
+  },
+  {
+    "text": "and in its pursuit of",
+    "start": "22:51.00"
+  },
+  {
+    "text": "predicting the next token, it infers this hidden",
+    "start": "22:55.00"
+  },
+  {
+    "text": "latent structure of the capital A, B, and C",
+    "start": "22:59.00"
+  },
+  {
+    "text": "state. Is the belief state always a simplex with a corner",
+    "start": "23:03.00"
+  },
+  {
+    "text": "for each state? The belief state for an HMM",
+    "start": "23:07.00"
+  },
+  {
+    "text": "always lives on the simplex of a dimension",
+    "start": "23:12.00"
+  },
+  {
+    "text": "less than the hidden states, because it's a probability",
+    "start": "23:16.00"
+  },
+  {
+    "text": "distribution over them. But for generalized hidden marker models,",
+    "start": "23:20.00"
+  },
+  {
+    "text": "we'll relax this condition.",
+    "start": "23:24.00"
+  },
+  {
+    "text": "So it takes in a string, and the belief state is roughly the next token.",
+    "start": "23:28.00"
+  },
+  {
+    "text": "It takes in a string, and then the belief state is the",
+    "start": "23:32.00"
+  },
+  {
+    "text": "probability distribution over the hidden states,",
+    "start": "23:38.00"
+  },
+  {
+    "text": "and then once you have that distribution, all you need",
+    "start": "23:42.00"
+  },
+  {
+    "text": "is a linear map to get the next token from there.",
+    "start": "23:46.00"
+  },
+  {
+    "text": "In general, what counts as an optimal predictor?",
+    "start": "23:50.00"
+  },
+  {
+    "text": "KL0, if you like. Yeah, yeah, yeah.",
+    "start": "23:56.00"
+  },
+  {
+    "text": "So optimal prediction is matching the ground truth",
+    "start": "24:00.00"
+  },
+  {
+    "text": "distribution of the process.",
+    "start": "24:04.00"
+  },
+  {
+    "text": "In this case, a hidden marker model. So it's a philosophical assumption",
+    "start": "24:08.00"
+  },
+  {
+    "text": "that the data comes from some ground truth. Yeah, of course.",
+    "start": "24:12.00"
+  },
+  {
+    "text": "And that is like us and human society.",
+    "start": "24:18.00"
+  },
+  {
+    "text": "But that's still an assumption, right?",
+    "start": "24:22.00"
+  },
+  {
+    "text": "I mean, like the human society and human",
+    "start": "24:27.00"
+  },
+  {
+    "text": "interactions is a process, right? The question is like, how complicated",
+    "start": "24:31.00"
+  },
+  {
+    "text": "is this process? It sure is not",
+    "start": "24:35.00"
+  },
+  {
+    "text": "concisely represented as a hidden marker model, that's for sure.",
+    "start": "24:39.00"
+  },
+  {
+    "text": "But that's why we want to go, we want to look at richer structures.",
+    "start": "24:43.00"
+  },
+  {
+    "text": "Could it fail out of distribution if the training data came",
+    "start": "24:47.00"
+  },
+  {
+    "text": "from a simpler model than the real one? Yes, that is an interesting",
+    "start": "24:51.00"
+  },
+  {
+    "text": "question.",
+    "start": "24:57.00"
+  },
+  {
+    "text": "The question is, what happens if you encounter",
+    "start": "25:01.00"
+  },
+  {
+    "text": "a sequence that is out of distribution relative",
+    "start": "25:05.00"
+  },
+  {
+    "text": "to your training distribution? Yes,",
+    "start": "25:09.00"
+  },
+  {
+    "text": "you're only as good as your training distribution.",
+    "start": "25:13.00"
+  },
+  {
+    "text": "Maybe one thing that we could do",
+    "start": "25:17.00"
+  },
+  {
+    "text": "is like, okay, yeah, let me not go into that direction.",
+    "start": "25:21.00"
+  },
+  {
+    "text": "We can talk later about it if you like.",
+    "start": "25:25.00"
+  },
+  {
+    "text": "Former Kanfi",
+    "start": "25:29.00"
+  },
+  {
+    "text": "handwritten to be such that that is true. I don't think that's true.",
+    "start": "25:34.00"
+  },
+  {
+    "text": "So, we can think of an",
+    "start": "25:38.00"
+  },
+  {
+    "text": "ID process as a very simple hidden marker model.",
+    "start": "25:42.00"
+  },
+  {
+    "text": "And I can handcraft the transformer to always have",
+    "start": "25:46.00"
+  },
+  {
+    "text": "a uniform random process.",
+    "start": "25:50.00"
+  },
+  {
+    "text": "I can always handcraft the transformer to output the logit zero",
+    "start": "25:54.00"
+  },
+  {
+    "text": "and that will assign a uniform probability over my tokens.",
+    "start": "25:58.00"
+  },
+  {
+    "text": "So you're saying that there exists hidden marker models?",
+    "start": "26:02.00"
+  },
+  {
+    "text": "Ah, okay, in that case, yes, yes. I can imagine this. Sorry, yes.",
+    "start": "26:09.00"
+  },
+  {
+    "text": "Could you clarify what you mean by optimality there?",
+    "start": "26:13.00"
+  },
+  {
+    "text": "Well, then you would have to have some optimality up to some threshold.",
+    "start": "26:17.00"
+  },
+  {
+    "text": "And then the question is whether the optimal representations",
+    "start": "26:23.00"
+  },
+  {
+    "text": "that we derive will relate to the representations",
+    "start": "26:27.00"
+  },
+  {
+    "text": "induced inside of this suboptimal implementation.",
+    "start": "26:31.00"
+  },
+  {
+    "text": "Isn't that claim equivalent to an open conjecture in complexity theory?",
+    "start": "26:35.00"
+  },
+  {
+    "text": "Okay, I would like you guys to bite it out in the break.",
+    "start": "26:39.00"
+  },
+  {
+    "text": "Yeah, I would like you guys to bite it out in the break.",
+    "start": "26:43.00"
+  },
+  {
+    "text": "Yeah, I don't think it's super",
+    "start": "26:48.00"
+  },
+  {
+    "text": "proxy for us as maybe a more general point.",
+    "start": "26:52.00"
+  },
+  {
+    "text": "I'll take one more question",
+    "start": "26:56.00"
+  },
+  {
+    "text": "and then we'll break and then, yeah.",
+    "start": "27:00.00"
+  },
+  {
+    "text": "Isn't it always a question of how fine grained your model is and what level you look at?",
+    "start": "27:04.00"
+  },
+  {
+    "text": "Yes, yes. I think this is a very good point",
+    "start": "27:10.00"
+  },
+  {
+    "text": "and it's just a question of what degree",
+    "start": "27:14.00"
+  },
+  {
+    "text": "of explanation is relevant for the transformer",
+    "start": "27:18.00"
+  },
+  {
+    "text": "that is implementing that process. And that is closely related to perhaps the",
+    "start": "27:22.00"
+  },
+  {
+    "text": "accuracy scale. But I have a feeling that tomorrow",
+    "start": "27:26.00"
+  },
+  {
+    "text": "you'll hear a little bit more about this in the world modeling day.",
+    "start": "27:30.00"
+  },
+  {
+    "text": "Let's break for like 2 or 3 minutes.",
+    "start": "27:34.00"
+  },
+  {
+    "text": "No, okay, let's break for 5 minutes and we'll resume",
+    "start": "27:38.00"
+  },
+  {
+    "text": "with the lecture another one at 20 to 11.",
+    "start": "27:42.00"
+  },
+  {
+    "text": "Alrighty, let's get on with it.",
+    "start": "27:46.00"
+  },
+  {
+    "text": "Yeah, this lecture is going to be",
+    "start": "27:55.00"
+  },
+  {
+    "text": "fairly general in nature and we're going to be",
+    "start": "27:59.00"
+  },
+  {
+    "text": "thinking of any general stochastic process.",
+    "start": "28:03.00"
+  },
+  {
+    "text": "And we're going to want to try and think about how",
+    "start": "28:07.00"
+  },
+  {
+    "text": "we can predict the future efficiently",
+    "start": "28:11.00"
+  },
+  {
+    "text": "for this general, this very",
+    "start": "28:15.00"
+  },
+  {
+    "text": "general class of processes, so any such process.",
+    "start": "28:19.00"
+  },
+  {
+    "text": "And in order to do that, we will develop these so-called",
+    "start": "28:23.00"
+  },
+  {
+    "text": "sufficient statistics for prediction.",
+    "start": "28:27.00"
+  },
+  {
+    "text": "Then we're going to want a little bit more of our sufficient statistics.",
+    "start": "28:31.00"
+  },
+  {
+    "text": "We're going to want them to be minimal. So we want to carry around as few",
+    "start": "28:35.00"
+  },
+  {
+    "text": "of these different states as possible.",
+    "start": "28:39.00"
+  },
+  {
+    "text": "And we'll find that an example of a minimal sufficient statistic",
+    "start": "28:43.00"
+  },
+  {
+    "text": "are these so-called causal states.",
+    "start": "28:47.00"
+  },
+  {
+    "text": "Then we'll see that if we are",
+    "start": "28:51.00"
+  },
+  {
+    "text": "occupying some causal state and we observe a new observation",
+    "start": "28:55.00"
+  },
+  {
+    "text": "the dynamic in updating these causal states is very simple.",
+    "start": "28:59.00"
+  },
+  {
+    "text": "It's just a deterministic update.",
+    "start": "29:03.00"
+  },
+  {
+    "text": "And then we'll consider the process of next-door prediction in RNNs",
+    "start": "29:07.00"
+  },
+  {
+    "text": "and transformers and we'll see that these objects must",
+    "start": "29:11.00"
+  },
+  {
+    "text": "maintain the sufficient statistics for prediction.",
+    "start": "29:15.00"
+  },
+  {
+    "text": "Okay, so this slide is just",
+    "start": "29:19.00"
+  },
+  {
+    "text": "a general set up. So we'll be considering",
+    "start": "29:24.00"
+  },
+  {
+    "text": "a discrete time stochastic process",
+    "start": "29:28.00"
+  },
+  {
+    "text": "that emits symbols from some finite alphabet",
+    "start": "29:32.00"
+  },
+  {
+    "text": "calligraphic X. For consecutive times",
+    "start": "29:36.00"
+  },
+  {
+    "text": "I to J, we introduce this",
+    "start": "29:40.00"
+  },
+  {
+    "text": "inclusive notation for the random variable",
+    "start": "29:44.00"
+  },
+  {
+    "text": "and for the corresponding realizations. Often what we'll",
+    "start": "29:48.00"
+  },
+  {
+    "text": "do is we will omit all of this junk,",
+    "start": "29:52.00"
+  },
+  {
+    "text": "the parentheses, the commas, and just",
+    "start": "29:56.00"
+  },
+  {
+    "text": "concatenate strings to represent",
+    "start": "30:00.00"
+  },
+  {
+    "text": "possible past observations or future observations.",
+    "start": "30:04.00"
+  },
+  {
+    "text": "And then we'll be considering the following problem.",
+    "start": "30:08.00"
+  },
+  {
+    "text": "We want to predict the future, let's just say",
+    "start": "30:12.00"
+  },
+  {
+    "text": "n tokens from the previous",
+    "start": "30:16.00"
+  },
+  {
+    "text": "m observations. And the question is how should we do this",
+    "start": "30:20.00"
+  },
+  {
+    "text": "in a memory efficient way?",
+    "start": "30:24.00"
+  },
+  {
+    "text": "Again, we'll start with some set up.",
+    "start": "30:30.00"
+  },
+  {
+    "text": "So here, our calligraphic X star just means the collection",
+    "start": "30:34.00"
+  },
+  {
+    "text": "of all finite length",
+    "start": "30:38.00"
+  },
+  {
+    "text": "observations. And we'll be considering this",
+    "start": "30:42.00"
+  },
+  {
+    "text": "plus set to be all those that occur",
+    "start": "30:46.00"
+  },
+  {
+    "text": "with positive probability. So",
+    "start": "30:50.00"
+  },
+  {
+    "text": "all possible observations that we can see from our",
+    "start": "30:54.00"
+  },
+  {
+    "text": "stochastic process. And then we'll introduce this notion of a statistic",
+    "start": "30:58.00"
+  },
+  {
+    "text": "that takes",
+    "start": "31:02.00"
+  },
+  {
+    "text": "any given sequence and maps it",
+    "start": "31:06.00"
+  },
+  {
+    "text": "to some summary value that stores some information about this statistic.",
+    "start": "31:10.00"
+  },
+  {
+    "text": "And we want to store the information in particular",
+    "start": "31:14.00"
+  },
+  {
+    "text": "that is relevant for prediction. And so we",
+    "start": "31:18.00"
+  },
+  {
+    "text": "introduce this notion of sufficiency",
+    "start": "31:22.00"
+  },
+  {
+    "text": "and a statistic is sufficient",
+    "start": "31:26.00"
+  },
+  {
+    "text": "if two possible",
+    "start": "31:30.00"
+  },
+  {
+    "text": "histories, X and X prime, that share the same statistic",
+    "start": "31:34.00"
+  },
+  {
+    "text": "then we'll share, we'll have the entire",
+    "start": "31:38.00"
+  },
+  {
+    "text": "future distribution be the same.",
+    "start": "31:42.00"
+  },
+  {
+    "text": "Just think of it as a set",
+    "start": "31:46.00"
+  },
+  {
+    "text": "some set, it will have some particular",
+    "start": "31:52.00"
+  },
+  {
+    "text": "structure when we",
+    "start": "31:56.00"
+  },
+  {
+    "text": "specialize. But the details of our aren't really important.",
+    "start": "32:00.00"
+  },
+  {
+    "text": "So",
+    "start": "32:04.00"
+  },
+  {
+    "text": "again, our statistic",
+    "start": "32:08.00"
+  },
+  {
+    "text": "is sufficient for prediction if two inputs",
+    "start": "32:12.00"
+  },
+  {
+    "text": "value the same in our statistic, give rise to the same future",
+    "start": "32:16.00"
+  },
+  {
+    "text": "distribution for all possible futures.",
+    "start": "32:20.00"
+  },
+  {
+    "text": "Because we want to condition things that you'll",
+    "start": "32:29.00"
+  },
+  {
+    "text": "define if we condition on things that aren't allowed.",
+    "start": "32:33.00"
+  },
+  {
+    "text": "And we want to think about",
+    "start": "32:39.00"
+  },
+  {
+    "text": "how we can condense all of these",
+    "start": "32:43.00"
+  },
+  {
+    "text": "pasts into the statistics",
+    "start": "32:49.00"
+  },
+  {
+    "text": "given perfect knowledge of the stochastic process.",
+    "start": "32:53.00"
+  },
+  {
+    "text": "And the idea is like we're imagining that",
+    "start": "32:57.00"
+  },
+  {
+    "text": "our neural network will be doing some, this kind of inference",
+    "start": "33:01.00"
+  },
+  {
+    "text": "implicitly.",
+    "start": "33:05.00"
+  },
+  {
+    "text": "And I hope you'll forgive me and I hope you'll",
+    "start": "33:09.00"
+  },
+  {
+    "text": "appreciate that writing the following suppressing this random variable",
+    "start": "33:13.00"
+  },
+  {
+    "text": "notation is a little bit prettier to look at. So I'll do so",
+    "start": "33:17.00"
+  },
+  {
+    "text": "for the rest of this lecture.",
+    "start": "33:21.00"
+  },
+  {
+    "text": "So sufficient statistics",
+    "start": "33:27.00"
+  },
+  {
+    "text": "aren't the exact objects that we want just yet.",
+    "start": "33:31.00"
+  },
+  {
+    "text": "In particular because they can carry",
+    "start": "33:35.00"
+  },
+  {
+    "text": "distinctions that don't matter for the future",
+    "start": "33:39.00"
+  },
+  {
+    "text": "distribution. So let's consider paths A, B, and C. They both have",
+    "start": "33:43.00"
+  },
+  {
+    "text": "the same distribution over futures, but there may exist a statistic",
+    "start": "33:47.00"
+  },
+  {
+    "text": "that only groups A into some summary R1,",
+    "start": "33:51.00"
+  },
+  {
+    "text": "but groups B and C into some summary R2, and these are",
+    "start": "33:55.00"
+  },
+  {
+    "text": "distinct. This is an example of a statistic that is",
+    "start": "33:59.00"
+  },
+  {
+    "text": "sufficient, but not minimal. And so",
+    "start": "34:03.00"
+  },
+  {
+    "text": "given that we want to make these predictions",
+    "start": "34:07.00"
+  },
+  {
+    "text": "efficiently, we want to merge the",
+    "start": "34:11.00"
+  },
+  {
+    "text": "summary statistic for all paths that give",
+    "start": "34:15.00"
+  },
+  {
+    "text": "rise to the same future distribution. So compared to",
+    "start": "34:19.00"
+  },
+  {
+    "text": "the previous statistic, this one is",
+    "start": "34:23.00"
+  },
+  {
+    "text": "minimal. And so a minimal",
+    "start": "34:27.00"
+  },
+  {
+    "text": "sufficient statistic gives this most coarsest grouping",
+    "start": "34:31.00"
+  },
+  {
+    "text": "of paths that remain sufficient for the future",
+    "start": "34:35.00"
+  },
+  {
+    "text": "prediction. And so if we wanted to",
+    "start": "34:39.00"
+  },
+  {
+    "text": "make even less statistic values,",
+    "start": "34:43.00"
+  },
+  {
+    "text": "we couldn't do so without changing",
+    "start": "34:47.00"
+  },
+  {
+    "text": "the output distribution. And so we can think of",
+    "start": "34:51.00"
+  },
+  {
+    "text": "these sufficient statistics as partitions",
+    "start": "34:58.00"
+  },
+  {
+    "text": "on the set of possible input sequences, and we can consider",
+    "start": "35:02.00"
+  },
+  {
+    "text": "gradations of these statistics.",
+    "start": "35:06.00"
+  },
+  {
+    "text": "So the finest possible statistic is just",
+    "start": "35:10.00"
+  },
+  {
+    "text": "taking the statistic as the identity.",
+    "start": "35:14.00"
+  },
+  {
+    "text": "So every possible, in this case, every possible",
+    "start": "35:18.00"
+  },
+  {
+    "text": "input sequence gets its own specific",
+    "start": "35:22.00"
+  },
+  {
+    "text": "statistic. I should highlight here that in this schematic",
+    "start": "35:26.00"
+  },
+  {
+    "text": "the dots correspond to inputs, and the colors",
+    "start": "35:30.00"
+  },
+  {
+    "text": "correspond to inputs that induce the same",
+    "start": "35:34.00"
+  },
+  {
+    "text": "future distribution. And so we can",
+    "start": "35:38.00"
+  },
+  {
+    "text": "go from the finest to an intermediate coarsening",
+    "start": "35:42.00"
+  },
+  {
+    "text": "by grouping some inputs that have the same future distribution.",
+    "start": "35:46.00"
+  },
+  {
+    "text": "And then the most coarsest sufficient",
+    "start": "35:50.00"
+  },
+  {
+    "text": "statistic is the minimal one where we group all of the inputs",
+    "start": "35:54.00"
+  },
+  {
+    "text": "that have the same color, or that have the same",
+    "start": "35:58.00"
+  },
+  {
+    "text": "future distribution. So",
+    "start": "36:02.00"
+  },
+  {
+    "text": "the minimal sufficient statistics are memory efficient.",
+    "start": "36:06.00"
+  },
+  {
+    "text": "We only, in this example, have to carry around, we only have to",
+    "start": "36:10.00"
+  },
+  {
+    "text": "associate our inputs to three possible values, instead",
+    "start": "36:14.00"
+  },
+  {
+    "text": "of carrying around all of the details of the input.",
+    "start": "36:18.00"
+  },
+  {
+    "text": "So now we'll introduce this notion of a",
+    "start": "36:26.00"
+  },
+  {
+    "text": "causal state, and we will",
+    "start": "36:30.00"
+  },
+  {
+    "text": "think of a causal state",
+    "start": "36:34.00"
+  },
+  {
+    "text": "valued at a given input as the",
+    "start": "36:38.00"
+  },
+  {
+    "text": "set of all other inputs that",
+    "start": "36:42.00"
+  },
+  {
+    "text": "induce the same future distribution as X.",
+    "start": "36:46.00"
+  },
+  {
+    "text": "And we'll think of the values of",
+    "start": "36:50.00"
+  },
+  {
+    "text": "this epsilon as the finite history causal states.",
+    "start": "36:56.00"
+  },
+  {
+    "text": "So I can take any",
+    "start": "37:00.00"
+  },
+  {
+    "text": "possible observation, and then I",
+    "start": "37:04.00"
+  },
+  {
+    "text": "look at the corresponding set of other observations",
+    "start": "37:08.00"
+  },
+  {
+    "text": "that induce the same future distribution.",
+    "start": "37:12.00"
+  },
+  {
+    "text": "And then I don't have to consider",
+    "start": "37:16.00"
+  },
+  {
+    "text": "any of this sort of baroque detail of the",
+    "start": "37:20.00"
+  },
+  {
+    "text": "previous sequences. I can just think about what is",
+    "start": "37:24.00"
+  },
+  {
+    "text": "the causal state equivalence class that any sequence",
+    "start": "37:28.00"
+  },
+  {
+    "text": "induces. And so",
+    "start": "37:32.00"
+  },
+  {
+    "text": "Cosmonotializi has this very",
+    "start": "37:36.00"
+  },
+  {
+    "text": "pithy way of thinking about causal states as recording",
+    "start": "37:40.00"
+  },
+  {
+    "text": "every distinction that makes a difference, where in this",
+    "start": "37:44.00"
+  },
+  {
+    "text": "case a difference is a difference to the future distribution.",
+    "start": "37:48.00"
+  },
+  {
+    "text": "And so we have this fact here that epsilon",
+    "start": "37:52.00"
+  },
+  {
+    "text": "is a minimal sufficient statistic for prediction,",
+    "start": "37:56.00"
+  },
+  {
+    "text": "and we'll explore this result more in the exercises.",
+    "start": "38:00.00"
+  },
+  {
+    "text": "What is the statistic valued in? Real numbers.",
+    "start": "38:04.00"
+  },
+  {
+    "text": "It's valued in sets of inputs.",
+    "start": "38:09.00"
+  },
+  {
+    "text": "So it's just a projection, a relation on the inputs.",
+    "start": "38:13.00"
+  },
+  {
+    "text": "Under any X is just sets",
+    "start": "38:19.00"
+  },
+  {
+    "text": "of inputs, so subsets of the possible then.",
+    "start": "38:23.00"
+  },
+  {
+    "text": "So that's the sort of",
+    "start": "38:30.00"
+  },
+  {
+    "text": "algebraic way of presenting things.",
+    "start": "38:34.00"
+  },
+  {
+    "text": "Here is maybe a nice diagrammatic way of",
+    "start": "38:38.00"
+  },
+  {
+    "text": "viewing things. So we could have",
+    "start": "38:42.00"
+  },
+  {
+    "text": "past sequences that have very, very different structure.",
+    "start": "38:46.00"
+  },
+  {
+    "text": "They may have different",
+    "start": "38:50.00"
+  },
+  {
+    "text": "types of tokens, they may be different lengths, but if we",
+    "start": "38:54.00"
+  },
+  {
+    "text": "condition on them and see that the full future distribution",
+    "start": "38:58.00"
+  },
+  {
+    "text": "is the same, then we group all of these distinct",
+    "start": "39:02.00"
+  },
+  {
+    "text": "pasts into a set, and we think of that",
+    "start": "39:06.00"
+  },
+  {
+    "text": "set as being a causal state.",
+    "start": "39:10.00"
+  },
+  {
+    "text": "So if we have the same future law,",
+    "start": "39:14.00"
+  },
+  {
+    "text": "that implies that it's the same causal state, and if it's the same",
+    "start": "39:18.00"
+  },
+  {
+    "text": "causal state, that implies that this sequence induces",
+    "start": "39:22.00"
+  },
+  {
+    "text": "the same future law.",
+    "start": "39:26.00"
+  },
+  {
+    "text": "Okay, so maybe that was a little bit abstract,",
+    "start": "39:32.00"
+  },
+  {
+    "text": "but let's consider two examples here.",
+    "start": "39:36.00"
+  },
+  {
+    "text": "So let's pick the IID",
+    "start": "39:40.00"
+  },
+  {
+    "text": "process first, and let's just say it emits",
+    "start": "39:44.00"
+  },
+  {
+    "text": "a binary output,",
+    "start": "39:48.00"
+  },
+  {
+    "text": "and each binary output is sampled, of course, independently",
+    "start": "39:52.00"
+  },
+  {
+    "text": "from the same distribution, and with both symbols",
+    "start": "39:56.00"
+  },
+  {
+    "text": "having positive probability. So in this case, there is a single",
+    "start": "40:00.00"
+  },
+  {
+    "text": "causal state, because independently of your",
+    "start": "40:04.00"
+  },
+  {
+    "text": "previous observations, the full future law doesn't",
+    "start": "40:08.00"
+  },
+  {
+    "text": "depend on your observation, so it's the same. So we group",
+    "start": "40:12.00"
+  },
+  {
+    "text": "all of the possible",
+    "start": "40:16.00"
+  },
+  {
+    "text": "sequences into a single causal state. So that's",
+    "start": "40:20.00"
+  },
+  {
+    "text": "fairly empty and boring. Let's now consider",
+    "start": "40:24.00"
+  },
+  {
+    "text": "a richer example, and this process",
+    "start": "40:28.00"
+  },
+  {
+    "text": "again, emits a zero or a one,",
+    "start": "40:32.00"
+  },
+  {
+    "text": "but we have this rule that consecutive zeros",
+    "start": "40:36.00"
+  },
+  {
+    "text": "are forbidden, and",
+    "start": "40:40.00"
+  },
+  {
+    "text": "after a one, either symbol can occur.",
+    "start": "40:44.00"
+  },
+  {
+    "text": "And we also have this rule that no earlier symbols affect emission probabilities,",
+    "start": "40:48.00"
+  },
+  {
+    "text": "except for the last bit. So this",
+    "start": "40:52.00"
+  },
+  {
+    "text": "is a Markov order one process, and so the only thing",
+    "start": "40:56.00"
+  },
+  {
+    "text": "that matters for the future distribution is whether",
+    "start": "41:00.00"
+  },
+  {
+    "text": "the previous string output a zero",
+    "start": "41:04.00"
+  },
+  {
+    "text": "or output a one. And so here we have two causal states",
+    "start": "41:08.00"
+  },
+  {
+    "text": "reflecting this fact. So all these end in a zero, and all these",
+    "start": "41:12.00"
+  },
+  {
+    "text": "end in a one. And we note that there exists",
+    "start": "41:16.00"
+  },
+  {
+    "text": "no consecutive",
+    "start": "41:20.00"
+  },
+  {
+    "text": "zeros in any of them. So we're taking from the collection of",
+    "start": "41:24.00"
+  },
+  {
+    "text": "all possible observations.",
+    "start": "41:28.00"
+  },
+  {
+    "text": "So let's now suppose",
+    "start": "41:35.00"
+  },
+  {
+    "text": "that we have our causal state. Can",
+    "start": "41:39.00"
+  },
+  {
+    "text": "we consistently update our causal state",
+    "start": "41:43.00"
+  },
+  {
+    "text": "given new observations? And so",
+    "start": "41:47.00"
+  },
+  {
+    "text": "one way to think about this is with the following diagram,",
+    "start": "41:51.00"
+  },
+  {
+    "text": "where on the top we have the underlying process",
+    "start": "41:55.00"
+  },
+  {
+    "text": "that just emits tokens. But on the bottom,",
+    "start": "41:59.00"
+  },
+  {
+    "text": "we'll have our coarse graining of the process",
+    "start": "42:03.00"
+  },
+  {
+    "text": "where we think of the nodes as",
+    "start": "42:07.00"
+  },
+  {
+    "text": "corresponding to these predictive states, these causal states.",
+    "start": "42:11.00"
+  },
+  {
+    "text": "And so on the top, we have, we observe",
+    "start": "42:15.00"
+  },
+  {
+    "text": "some previous sequence x,",
+    "start": "42:19.00"
+  },
+  {
+    "text": "and we emit some token a, and we go to the concatenation",
+    "start": "42:23.00"
+  },
+  {
+    "text": "of xa. That's fairly straightforward. But the",
+    "start": "42:27.00"
+  },
+  {
+    "text": "question is whether we can, whether if we map down",
+    "start": "42:31.00"
+  },
+  {
+    "text": "to our causal states, whether this update",
+    "start": "42:35.00"
+  },
+  {
+    "text": "is well defined. And it turns",
+    "start": "42:39.00"
+  },
+  {
+    "text": "out that indeed it is well defined, and",
+    "start": "42:43.00"
+  },
+  {
+    "text": "what we mean by this is that we can pick",
+    "start": "42:47.00"
+  },
+  {
+    "text": "any representative",
+    "start": "42:51.00"
+  },
+  {
+    "text": "observation in our equivalence class, and",
+    "start": "42:55.00"
+  },
+  {
+    "text": "this map delta will produce the same",
+    "start": "42:59.00"
+  },
+  {
+    "text": "corresponding causal state.",
+    "start": "43:03.00"
+  },
+  {
+    "text": "So a corollary of this is",
+    "start": "43:07.00"
+  },
+  {
+    "text": "that the causal state dynamics form a",
+    "start": "43:11.00"
+  },
+  {
+    "text": "partial deterministic automata. So",
+    "start": "43:15.00"
+  },
+  {
+    "text": "once we have our,",
+    "start": "43:19.00"
+  },
+  {
+    "text": "I should also note that it's possibly, there's",
+    "start": "43:23.00"
+  },
+  {
+    "text": "possibly infinitely many states to this automata.",
+    "start": "43:27.00"
+  },
+  {
+    "text": "But what we mean is essentially that if I have my",
+    "start": "43:31.00"
+  },
+  {
+    "text": "causal state, and I observe a new token, there's a deterministic update.",
+    "start": "43:35.00"
+  },
+  {
+    "text": "It's a very simple process of doing",
+    "start": "43:39.00"
+  },
+  {
+    "text": "updating in this coarse grained",
+    "start": "43:43.00"
+  },
+  {
+    "text": "land. Okay, so now",
+    "start": "43:47.00"
+  },
+  {
+    "text": "let's present the proof of this",
+    "start": "43:51.00"
+  },
+  {
+    "text": "proposition. So we must show that the value assigned",
+    "start": "43:55.00"
+  },
+  {
+    "text": "by this delta is independent of the representative",
+    "start": "43:59.00"
+  },
+  {
+    "text": "chosen from this causal state. And so",
+    "start": "44:03.00"
+  },
+  {
+    "text": "let's take two paths, x and x prime,",
+    "start": "44:07.00"
+  },
+  {
+    "text": "that correspond to the same causal state. They have",
+    "start": "44:11.00"
+  },
+  {
+    "text": "the same full future distribution. And suppose that",
+    "start": "44:15.00"
+  },
+  {
+    "text": "xa is allowed.",
+    "start": "44:19.00"
+  },
+  {
+    "text": "Then the predictive equivalence relation,",
+    "start": "44:23.00"
+  },
+  {
+    "text": "given that they have the same causal state, then this next token distribution is going to be the same",
+    "start": "44:27.00"
+  },
+  {
+    "text": "and positive. So x prime a is also possible.",
+    "start": "44:31.00"
+  },
+  {
+    "text": "Now let's consider",
+    "start": "44:35.00"
+  },
+  {
+    "text": "the, now let's condition on xa, and we want to show",
+    "start": "44:39.00"
+  },
+  {
+    "text": "that conditioning on x prime a gives the same",
+    "start": "44:43.00"
+  },
+  {
+    "text": "future distribution. So in this",
+    "start": "44:47.00"
+  },
+  {
+    "text": "first equality, we use the chain rule on",
+    "start": "44:51.00"
+  },
+  {
+    "text": "conditional probabilities. And now we have a numerator",
+    "start": "44:55.00"
+  },
+  {
+    "text": "and denominator that only condition on x. And we can",
+    "start": "44:59.00"
+  },
+  {
+    "text": "now use that x and x prime are in the same causal state equivalence class to just",
+    "start": "45:03.00"
+  },
+  {
+    "text": "swap out x for x prime. And then we can",
+    "start": "45:07.00"
+  },
+  {
+    "text": "again use the chain rule to express this",
+    "start": "45:11.00"
+  },
+  {
+    "text": "fraction in terms of the following conditional.",
+    "start": "45:15.00"
+  },
+  {
+    "text": "And there we see that xa and x",
+    "start": "45:19.00"
+  },
+  {
+    "text": "prime a induce the same future distribution.",
+    "start": "45:23.00"
+  },
+  {
+    "text": "So they correspond to the same",
+    "start": "45:27.00"
+  },
+  {
+    "text": "causal state. So independently",
+    "start": "45:31.00"
+  },
+  {
+    "text": "of the representative, delta maps you",
+    "start": "45:35.00"
+  },
+  {
+    "text": "to the correct causal state.",
+    "start": "45:39.00"
+  },
+  {
+    "text": "So let's now revisit the automata associated",
+    "start": "45:45.00"
+  },
+  {
+    "text": "with our previous examples. The IID process",
+    "start": "45:49.00"
+  },
+  {
+    "text": "is again very simple. We have one",
+    "start": "45:53.00"
+  },
+  {
+    "text": "causal state, and both of our observations 0 and 1",
+    "start": "45:57.00"
+  },
+  {
+    "text": "just take us back to the same causal state.",
+    "start": "46:01.00"
+  },
+  {
+    "text": "The golden mean process on the other hand is slightly more involved.",
+    "start": "46:05.00"
+  },
+  {
+    "text": "We again are forbidding consecutive zeros.",
+    "start": "46:09.00"
+  },
+  {
+    "text": "So suppose we start",
+    "start": "46:13.00"
+  },
+  {
+    "text": "in the causal state epsilon 1.",
+    "start": "46:17.00"
+  },
+  {
+    "text": "We can like, and recall that these causal",
+    "start": "46:21.00"
+  },
+  {
+    "text": "states are defined with respect to what",
+    "start": "46:25.00"
+  },
+  {
+    "text": "was the last observed token, was it a 0 or a 1?",
+    "start": "46:29.00"
+  },
+  {
+    "text": "So if we keep emitting 1's, we just stay in the same epsilon 1.",
+    "start": "46:33.00"
+  },
+  {
+    "text": "But if we observe a 0, then we of course transition",
+    "start": "46:37.00"
+  },
+  {
+    "text": "to epsilon 0.",
+    "start": "46:41.00"
+  },
+  {
+    "text": "And we can't emit a consecutive 0, so there's no 0 self-loop here.",
+    "start": "46:45.00"
+  },
+  {
+    "text": "So we map back to epsilon 1, and we can stay there or go",
+    "start": "46:49.00"
+  },
+  {
+    "text": "whatever we like afterwards.",
+    "start": "46:53.00"
+  },
+  {
+    "text": "So up to this point, things have been",
+    "start": "46:59.00"
+  },
+  {
+    "text": "fairly abstract. We haven't talked about any details",
+    "start": "47:03.00"
+  },
+  {
+    "text": "of the predictors or any specific stochastic processes.",
+    "start": "47:07.00"
+  },
+  {
+    "text": "But we've arrived, or I've argued",
+    "start": "47:11.00"
+  },
+  {
+    "text": "that causal states are the most memory-efficient",
+    "start": "47:15.00"
+  },
+  {
+    "text": "summary of the past, and that given a new",
+    "start": "47:19.00"
+  },
+  {
+    "text": "observation, updating the causal state is very easy. It's just this",
+    "start": "47:23.00"
+  },
+  {
+    "text": "deterministic process. But",
+    "start": "47:27.00"
+  },
+  {
+    "text": "I hear you may retort that modern",
+    "start": "47:31.00"
+  },
+  {
+    "text": "autoregressive neural networks don't in fact predict the entire",
+    "start": "47:35.00"
+  },
+  {
+    "text": "future. They only predict the next token.",
+    "start": "47:39.00"
+  },
+  {
+    "text": "And I think this is completely fair, but",
+    "start": "47:43.00"
+  },
+  {
+    "text": "as we'll see in the following slides, this next token prediction",
+    "start": "47:47.00"
+  },
+  {
+    "text": "induces a distribution over the full future. And if",
+    "start": "47:51.00"
+  },
+  {
+    "text": "the models are doing well at this next token prediction task, which is",
+    "start": "47:55.00"
+  },
+  {
+    "text": "kind of tautologically what they're trained to do, they should care",
+    "start": "47:59.00"
+  },
+  {
+    "text": "about things such as the sufficient statistics",
+    "start": "48:03.00"
+  },
+  {
+    "text": "for the process, and if they care about",
+    "start": "48:07.00"
+  },
+  {
+    "text": "being memory-efficient, they should condense things into",
+    "start": "48:11.00"
+  },
+  {
+    "text": "these minimal sufficient statistics.",
+    "start": "48:15.00"
+  },
+  {
+    "text": "Okay, so let's now consider the",
+    "start": "48:19.00"
+  },
+  {
+    "text": "problem of recurrent next token prediction.",
+    "start": "48:23.00"
+  },
+  {
+    "text": "Namely, I'm going to predict the next",
+    "start": "48:27.00"
+  },
+  {
+    "text": "token by maintaining some",
+    "start": "48:31.00"
+  },
+  {
+    "text": "recurrent memory, which I deterministically update",
+    "start": "48:35.00"
+  },
+  {
+    "text": "and I emit some output.",
+    "start": "48:39.00"
+  },
+  {
+    "text": "And so the hn minus one will represent this hidden",
+    "start": "48:43.00"
+  },
+  {
+    "text": "state, and we'll have some observation xn.",
+    "start": "48:47.00"
+  },
+  {
+    "text": "And the deterministic recurrent updates will be",
+    "start": "48:51.00"
+  },
+  {
+    "text": "these maps f theta and g theta.",
+    "start": "48:55.00"
+  },
+  {
+    "text": "So the f theta will update the hidden state, and then the",
+    "start": "48:59.00"
+  },
+  {
+    "text": "g theta will map the hidden state and the next token",
+    "start": "49:03.00"
+  },
+  {
+    "text": "to the output.",
+    "start": "49:07.00"
+  },
+  {
+    "text": "And so if we fix some hidden state h zero,",
+    "start": "49:11.00"
+  },
+  {
+    "text": "and suppose that the output of the model",
+    "start": "49:15.00"
+  },
+  {
+    "text": "is this exact next token",
+    "start": "49:19.00"
+  },
+  {
+    "text": "prediction of our underlying process,",
+    "start": "49:23.00"
+  },
+  {
+    "text": "then it follows that the recurrent state hn",
+    "start": "49:27.00"
+  },
+  {
+    "text": "minus one xn is a sufficient statistic for",
+    "start": "49:31.00"
+  },
+  {
+    "text": "the entire future. So what this is saying is that",
+    "start": "49:35.00"
+  },
+  {
+    "text": "it doesn't matter if you're myopically predicting the next token,",
+    "start": "49:39.00"
+  },
+  {
+    "text": "you will still require maintaining a",
+    "start": "49:43.00"
+  },
+  {
+    "text": "sufficient statistic over the entire future in your",
+    "start": "49:47.00"
+  },
+  {
+    "text": "recurrent state. So we'll address this",
+    "start": "49:51.00"
+  },
+  {
+    "text": "proof in the exercises.",
+    "start": "50:00.00"
+  },
+  {
+    "text": "But maybe a hand-wavy way",
+    "start": "50:04.00"
+  },
+  {
+    "text": "of thinking about this is that, well,",
+    "start": "50:08.00"
+  },
+  {
+    "text": "we know that",
+    "start": "50:12.00"
+  },
+  {
+    "text": "this RNN is",
+    "start": "50:16.00"
+  },
+  {
+    "text": "an exact predictor, it matches the distribution.",
+    "start": "50:20.00"
+  },
+  {
+    "text": "And it has to, for example, predict the next",
+    "start": "50:24.00"
+  },
+  {
+    "text": "token well in the future. And so the",
+    "start": "50:28.00"
+  },
+  {
+    "text": "components in the recurrent state",
+    "start": "50:32.00"
+  },
+  {
+    "text": "at my current position, let's just say RNN, that are relevant for predicting",
+    "start": "50:36.00"
+  },
+  {
+    "text": "Yn plus one, they must exist in this",
+    "start": "50:40.00"
+  },
+  {
+    "text": "recurrent state now. And they indeed will be updated",
+    "start": "50:44.00"
+  },
+  {
+    "text": "before I get to Yn plus one.",
+    "start": "50:48.00"
+  },
+  {
+    "text": "But they must exist at this position here.",
+    "start": "50:52.00"
+  },
+  {
+    "text": "Because the information about the past is not going to be input",
+    "start": "50:56.00"
+  },
+  {
+    "text": "to it in the intervening observations.",
+    "start": "51:00.00"
+  },
+  {
+    "text": "Okay, again, I hear you.",
+    "start": "51:04.00"
+  },
+  {
+    "text": "You say that, well, the dominant paradigm is not",
+    "start": "51:12.00"
+  },
+  {
+    "text": "in fact RNNs, it's transformers.",
+    "start": "51:16.00"
+  },
+  {
+    "text": "Which maybe I won't belabor the point about",
+    "start": "51:20.00"
+  },
+  {
+    "text": "what a transformer is, I'm sure, through the intensive view",
+    "start": "51:24.00"
+  },
+  {
+    "text": "to learn in detail what it is. But let me give a brief recap.",
+    "start": "51:28.00"
+  },
+  {
+    "text": "So a transformer takes in a sequence of tokens and is",
+    "start": "51:32.00"
+  },
+  {
+    "text": "processed via an ungodly number of layers.",
+    "start": "51:36.00"
+  },
+  {
+    "text": "And each of these layers consists of two things.",
+    "start": "51:40.00"
+  },
+  {
+    "text": "It consists of an attention block, which maps information",
+    "start": "51:44.00"
+  },
+  {
+    "text": "from the past to the future and also",
+    "start": "51:48.00"
+  },
+  {
+    "text": "processes things with an MLP. And this structure is essentially repeated",
+    "start": "51:52.00"
+  },
+  {
+    "text": "until it produced some output sequence.",
+    "start": "51:56.00"
+  },
+  {
+    "text": "And we will be thinking of this output sequence as the next token",
+    "start": "52:00.00"
+  },
+  {
+    "text": "prediction.",
+    "start": "52:04.00"
+  },
+  {
+    "text": "It turns out that we can think of a transformer",
+    "start": "52:08.00"
+  },
+  {
+    "text": "as a particular flavor of",
+    "start": "52:12.00"
+  },
+  {
+    "text": "an RNN, where the hidden state",
+    "start": "52:16.00"
+  },
+  {
+    "text": "is constantly growing as we observe more",
+    "start": "52:20.00"
+  },
+  {
+    "text": "token sequences. And it corresponds to",
+    "start": "52:24.00"
+  },
+  {
+    "text": "the KV cache up to",
+    "start": "52:28.00"
+  },
+  {
+    "text": "the number of observed symbols, n,",
+    "start": "52:32.00"
+  },
+  {
+    "text": "in addition to the next observation.",
+    "start": "52:36.00"
+  },
+  {
+    "text": "And so there are functions,",
+    "start": "52:40.00"
+  },
+  {
+    "text": "deterministic functions, f theta, and g theta",
+    "start": "52:44.00"
+  },
+  {
+    "text": "that in a single forward pass",
+    "start": "52:48.00"
+  },
+  {
+    "text": "update the KV cache and produce the output distribution.",
+    "start": "52:52.00"
+  },
+  {
+    "text": "The KV cache",
+    "start": "52:56.00"
+  },
+  {
+    "text": "is a particular engineering trick",
+    "start": "53:00.00"
+  },
+  {
+    "text": "that the labs use to",
+    "start": "53:04.00"
+  },
+  {
+    "text": "be compute efficient. And it consists of all the",
+    "start": "53:08.00"
+  },
+  {
+    "text": "keys and value vectors from the",
+    "start": "53:12.00"
+  },
+  {
+    "text": "attention mechanism at previous token",
+    "start": "53:16.00"
+  },
+  {
+    "text": "position. And so it turns out that this is all you need",
+    "start": "53:20.00"
+  },
+  {
+    "text": "to compute the next KV cache update",
+    "start": "53:24.00"
+  },
+  {
+    "text": "and the output distribution.",
+    "start": "53:28.00"
+  },
+  {
+    "text": "And so using the result from the previous slide,",
+    "start": "53:32.00"
+  },
+  {
+    "text": "again, transformers with exact next token prediction",
+    "start": "53:36.00"
+  },
+  {
+    "text": "it implies that this, the KV",
+    "start": "53:40.00"
+  },
+  {
+    "text": "cache and the next token is a sufficient statistic",
+    "start": "53:44.00"
+  },
+  {
+    "text": "for the entire future.",
+    "start": "53:48.00"
+  },
+  {
+    "text": "So despite being myopically trained on next tokens",
+    "start": "53:52.00"
+  },
+  {
+    "text": "they will require storage",
+    "start": "53:56.00"
+  },
+  {
+    "text": "of the sufficient statistic for the underlying process.",
+    "start": "54:00.00"
+  },
+  {
+    "text": "So a natural question is",
+    "start": "54:07.00"
+  },
+  {
+    "text": "fine. They will maintain",
+    "start": "54:11.00"
+  },
+  {
+    "text": "sufficient statistics for the entire future",
+    "start": "54:15.00"
+  },
+  {
+    "text": "but need these sufficient statistics be",
+    "start": "54:19.00"
+  },
+  {
+    "text": "minimal. And I feel like we don't",
+    "start": "54:23.00"
+  },
+  {
+    "text": "have heaps of evidence to",
+    "start": "54:27.00"
+  },
+  {
+    "text": "suggest that they are minimal. But here is a",
+    "start": "54:31.00"
+  },
+  {
+    "text": "tentative answer.",
+    "start": "54:35.00"
+  },
+  {
+    "text": "There are cases in which",
+    "start": "54:39.00"
+  },
+  {
+    "text": "the representations inside transformers, inside neural nets",
+    "start": "54:43.00"
+  },
+  {
+    "text": "favor simplicity bias. And there are particular regimes",
+    "start": "54:47.00"
+  },
+  {
+    "text": "in which this may be true. Maybe they are capacity",
+    "start": "54:51.00"
+  },
+  {
+    "text": "constrained. Maybe the regularization",
+    "start": "54:55.00"
+  },
+  {
+    "text": "of the transformer induces these",
+    "start": "54:59.00"
+  },
+  {
+    "text": "more simple representations. And this can be",
+    "start": "55:03.00"
+  },
+  {
+    "text": "either explicit regularization or implicit. And",
+    "start": "55:07.00"
+  },
+  {
+    "text": "these constraints may conspire to",
+    "start": "55:11.00"
+  },
+  {
+    "text": "discard distinctions that are irrelevant for prediction.",
+    "start": "55:15.00"
+  },
+  {
+    "text": "We indeed have particular examples where this is true. But the",
+    "start": "55:19.00"
+  },
+  {
+    "text": "breadth of this claim I think is like maybe",
+    "start": "55:23.00"
+  },
+  {
+    "text": "it needs more",
+    "start": "55:27.00"
+  },
+  {
+    "text": "we need a pro-bed more.",
+    "start": "55:31.00"
+  },
+  {
+    "text": "So one other natural question is",
+    "start": "55:35.00"
+  },
+  {
+    "text": "how might a neural network encode the structure of a causal state",
+    "start": "55:39.00"
+  },
+  {
+    "text": "or of a minimal sufficient statistic?",
+    "start": "55:43.00"
+  },
+  {
+    "text": "The one example we have of a causal state is a very unstructured object.",
+    "start": "55:47.00"
+  },
+  {
+    "text": "It's just a set of input sequences.",
+    "start": "55:51.00"
+  },
+  {
+    "text": "In the following lecture we will specialize to a particular",
+    "start": "55:55.00"
+  },
+  {
+    "text": "type of stochastic process. In particular those that admit",
+    "start": "55:59.00"
+  },
+  {
+    "text": "a GHMM or HMM realization. And we'll find that if we do that",
+    "start": "56:03.00"
+  },
+  {
+    "text": "we can find minimal sufficient",
+    "start": "56:07.00"
+  },
+  {
+    "text": "statistics that have a particular structure that's amenable to",
+    "start": "56:11.00"
+  },
+  {
+    "text": "transformer representations. This is the belief state",
+    "start": "56:15.00"
+  },
+  {
+    "text": "that I mentioned earlier. And then",
+    "start": "56:19.00"
+  },
+  {
+    "text": "we do have some evidence that in some cases these",
+    "start": "56:23.00"
+  },
+  {
+    "text": "representations arise in transformers trained on these processes.",
+    "start": "56:27.00"
+  },
+  {
+    "text": "Do we know of any of these that lead to non-linear representations?",
+    "start": "56:31.00"
+  },
+  {
+    "text": "Yeah, that's a really",
+    "start": "56:37.00"
+  },
+  {
+    "text": "nice question. I don't think",
+    "start": "56:43.00"
+  },
+  {
+    "text": "we have good examples of these.",
+    "start": "56:47.00"
+  },
+  {
+    "text": "I think these would be very interesting objects if we could",
+    "start": "56:51.00"
+  },
+  {
+    "text": "find them. I think maybe one of the problems is",
+    "start": "56:55.00"
+  },
+  {
+    "text": "coming up with",
+    "start": "56:59.00"
+  },
+  {
+    "text": "a non-minimal representation that is somehow canonical.",
+    "start": "57:03.00"
+  },
+  {
+    "text": "And I'd be open to ideas about how we can",
+    "start": "57:07.00"
+  },
+  {
+    "text": "incentivize this. So now",
+    "start": "57:11.00"
+  },
+  {
+    "text": "summarizing a little bit.",
+    "start": "57:20.00"
+  },
+  {
+    "text": "We have established here that for predicting",
+    "start": "57:24.00"
+  },
+  {
+    "text": "the entire future the causal states are the most efficient",
+    "start": "57:28.00"
+  },
+  {
+    "text": "summaries of the past in terms of memory. And that given a",
+    "start": "57:32.00"
+  },
+  {
+    "text": "new observation the causal state is easy to update.",
+    "start": "57:36.00"
+  },
+  {
+    "text": "And also for recurrent next token",
+    "start": "57:40.00"
+  },
+  {
+    "text": "prediction, for example transformers and",
+    "start": "57:44.00"
+  },
+  {
+    "text": "RNNs, if you achieve exact",
+    "start": "57:48.00"
+  },
+  {
+    "text": "next token prediction then they must develop sufficient",
+    "start": "57:52.00"
+  },
+  {
+    "text": "statistics for that particular process for the entire future.",
+    "start": "57:56.00"
+  },
+  {
+    "text": "And we have sort of hand-wavy arguments",
+    "start": "58:00.00"
+  },
+  {
+    "text": "and small examples of where simplicity bias",
+    "start": "58:04.00"
+  },
+  {
+    "text": "suggests that these learned representations approach",
+    "start": "58:08.00"
+  },
+  {
+    "text": "the minimal versions. Alright, that's all",
+    "start": "58:12.00"
+  },
+  {
+    "text": "I had there. So happy to take any questions if you",
+    "start": "58:20.00"
+  },
+  {
+    "text": "have any.",
+    "start": "58:24.00"
+  },
+  {
+    "text": "Yes, yes.",
+    "start": "58:28.00"
+  },
+  {
+    "text": "So the minimal sufficient statistics are not unique.",
+    "start": "58:34.00"
+  },
+  {
+    "text": "There are particular flavors",
+    "start": "58:38.00"
+  },
+  {
+    "text": "of them that we can",
+    "start": "58:42.00"
+  },
+  {
+    "text": "argue that the transformer may",
+    "start": "58:46.00"
+  },
+  {
+    "text": "be incentivized to learn. A, because they're",
+    "start": "58:50.00"
+  },
+  {
+    "text": "fairly easy to learn and B, because they have some",
+    "start": "58:54.00"
+  },
+  {
+    "text": "desirable properties. Namely, for example, for the belief state",
+    "start": "58:58.00"
+  },
+  {
+    "text": "that the next token prediction",
+    "start": "59:02.00"
+  },
+  {
+    "text": "is linearly decodable from these beliefs.",
+    "start": "59:06.00"
+  },
+  {
+    "text": "If I pick an arbitrary,",
+    "start": "59:10.00"
+  },
+  {
+    "text": "maybe even if I pick the causal state,",
+    "start": "59:14.00"
+  },
+  {
+    "text": "the causal state as my minimal sufficient statistic, I would then have to",
+    "start": "59:18.00"
+  },
+  {
+    "text": "maintain a lookup table that says here is my",
+    "start": "59:22.00"
+  },
+  {
+    "text": "causal state, what is the",
+    "start": "59:26.00"
+  },
+  {
+    "text": "corresponding next token prediction if I'm a transformer?",
+    "start": "59:30.00"
+  },
+  {
+    "text": "If they're not unique, can you get different or to martyr for the causal states?",
+    "start": "59:34.00"
+  },
+  {
+    "text": "The automata are,",
+    "start": "59:38.00"
+  },
+  {
+    "text": "yeah. So for a particular model, the automata",
+    "start": "59:43.00"
+  },
+  {
+    "text": "is unique. And for, if you specialize",
+    "start": "59:47.00"
+  },
+  {
+    "text": "to the class of hidden",
+    "start": "59:51.00"
+  },
+  {
+    "text": "mark of models, then for",
+    "start": "59:55.00"
+  },
+  {
+    "text": "stochastic processes that admit such a realization, there is",
+    "start": "59:59.00"
+  },
+  {
+    "text": "a minimal, okay,",
+    "start": "60:03.00"
+  },
+  {
+    "text": "actually maybe I'll leave that to the next lecture actually. But just",
+    "start": "60:07.00"
+  },
+  {
+    "text": "to summarize, the automata is",
+    "start": "60:11.00"
+  },
+  {
+    "text": "unique. If the or to martyr are unique, why aren't all minimal sufficient",
+    "start": "60:15.00"
+  },
+  {
+    "text": "statistics essentially the causal states? Yes,",
+    "start": "60:19.00"
+  },
+  {
+    "text": "so there is like a bijection between, yeah, up the bijection, yeah,",
+    "start": "60:25.00"
+  },
+  {
+    "text": "yeah, yeah, yeah. Alright, if there are no further questions,",
+    "start": "60:29.00"
+  },
+  {
+    "text": "let's proceed with the exercises.",
+    "start": "60:38.00"
+  },
+  {
+    "text": "Alright, yeah, so I hope everyone had a nice lunch.",
+    "start": "60:42.00"
+  },
+  {
+    "text": "This is the final lecture we'll have",
+    "start": "60:50.00"
+  },
+  {
+    "text": "today.",
+    "start": "60:54.00"
+  },
+  {
+    "text": "And so in the first lecture, we",
+    "start": "60:58.00"
+  },
+  {
+    "text": "introduced this very general object, these minimal",
+    "start": "61:02.00"
+  },
+  {
+    "text": "sufficient statistics, which are relevant for any stochastic process.",
+    "start": "61:06.00"
+  },
+  {
+    "text": "In this lecture today, we're going to specialize",
+    "start": "61:10.00"
+  },
+  {
+    "text": "for a particular stochastic process, and we'll see that the",
+    "start": "61:14.00"
+  },
+  {
+    "text": "minimal sufficient statistics admit a very nice description",
+    "start": "61:18.00"
+  },
+  {
+    "text": "in terms of objects that we can very naturally probe for",
+    "start": "61:22.00"
+  },
+  {
+    "text": "inside of the neural networks that are trained on these processes.",
+    "start": "61:26.00"
+  },
+  {
+    "text": "So we'll start off by",
+    "start": "61:30.00"
+  },
+  {
+    "text": "introducing these class of stochastic processes, and these",
+    "start": "61:35.00"
+  },
+  {
+    "text": "are the ones that admit descriptions in terms of the so-called hidden",
+    "start": "61:39.00"
+  },
+  {
+    "text": "mark of models. So we'll introduce these objects, then we'll introduce",
+    "start": "61:43.00"
+  },
+  {
+    "text": "this notion of a belief state, a belief state vector",
+    "start": "61:47.00"
+  },
+  {
+    "text": "and a next token probability vector, and then we'll ask",
+    "start": "61:51.00"
+  },
+  {
+    "text": "of these vectors whether they are sufficient statistics for",
+    "start": "61:55.00"
+  },
+  {
+    "text": "the process. And then finally, we will consider whether",
+    "start": "61:59.00"
+  },
+  {
+    "text": "each of these",
+    "start": "62:03.00"
+  },
+  {
+    "text": "statistics are minimal, and the conditions under which",
+    "start": "62:07.00"
+  },
+  {
+    "text": "they are minimal, and in order to do that, we have to pass to",
+    "start": "62:11.00"
+  },
+  {
+    "text": "a more general object, these so-called generalized HMMs, or GHMMs.",
+    "start": "62:15.00"
+  },
+  {
+    "text": "So let's start off with an intuitive, hand-wavy",
+    "start": "62:19.00"
+  },
+  {
+    "text": "sketch of what a hidden mark of model is.",
+    "start": "62:25.00"
+  },
+  {
+    "text": "Well, a hidden mark of model generates",
+    "start": "62:29.00"
+  },
+  {
+    "text": "some stochastic process that consists of two components.",
+    "start": "62:33.00"
+  },
+  {
+    "text": "The first is a hidden unobserved component",
+    "start": "62:37.00"
+  },
+  {
+    "text": "that evolves according to some Markovian dynamic.",
+    "start": "62:41.00"
+  },
+  {
+    "text": "So, its dynamics only depend on",
+    "start": "62:45.00"
+  },
+  {
+    "text": "the current state and the token that is emitted",
+    "start": "62:49.00"
+  },
+  {
+    "text": "in this transition. The details before that are completely",
+    "start": "62:53.00"
+  },
+  {
+    "text": "irrelevant. And the second is some observed component",
+    "start": "62:57.00"
+  },
+  {
+    "text": "that provides a possibly lossy view of this",
+    "start": "63:01.00"
+  },
+  {
+    "text": "hidden dynamic. And so it's these observed token sequences",
+    "start": "63:05.00"
+  },
+  {
+    "text": "that we'll be training our transformer on,",
+    "start": "63:09.00"
+  },
+  {
+    "text": "and in doing so, we will see that the transformer implicitly learns",
+    "start": "63:13.00"
+  },
+  {
+    "text": "the corresponding hidden dynamic.",
+    "start": "63:17.00"
+  },
+  {
+    "text": "And so, we can think of these hidden Markov",
+    "start": "63:21.00"
+  },
+  {
+    "text": "models in a similar sense to",
+    "start": "63:25.00"
+  },
+  {
+    "text": "Plato's allegory of a cave, whereby the observed token",
+    "start": "63:29.00"
+  },
+  {
+    "text": "symbols can be thought of as being the figures that are",
+    "start": "63:33.00"
+  },
+  {
+    "text": "dancing on the cave wall. And these are the observations that",
+    "start": "63:37.00"
+  },
+  {
+    "text": "we, or let's say the transformer, have access to, and they're being generated by a",
+    "start": "63:41.00"
+  },
+  {
+    "text": "much richer structure on the outside world here",
+    "start": "63:45.00"
+  },
+  {
+    "text": "through this hidden dynamic.",
+    "start": "63:49.00"
+  },
+  {
+    "text": "And what we're going to want, or what we're going to expect of",
+    "start": "63:53.00"
+  },
+  {
+    "text": "transformers doing this prediction on the wall well, is that they may",
+    "start": "63:57.00"
+  },
+  {
+    "text": "come up with theories or an understanding of what's going on",
+    "start": "64:01.00"
+  },
+  {
+    "text": "outside here in order to produce these",
+    "start": "64:05.00"
+  },
+  {
+    "text": "figures on the wall. Okay, that's enough hand waving.",
+    "start": "64:09.00"
+  },
+  {
+    "text": "Let's dive into the formal definition.",
+    "start": "64:13.00"
+  },
+  {
+    "text": "So we'll be considering this so-called Miele type",
+    "start": "64:17.00"
+  },
+  {
+    "text": "HMM, which is edge emitting. So as I transition",
+    "start": "64:21.00"
+  },
+  {
+    "text": "between hidden states, I emit my token on the edges. It's not",
+    "start": "64:25.00"
+  },
+  {
+    "text": "emitted from the hidden state. A Miele type HMM",
+    "start": "64:29.00"
+  },
+  {
+    "text": "consists of the following data. A finite set of hidden states",
+    "start": "64:33.00"
+  },
+  {
+    "text": "S, a finite alphabet X of observed",
+    "start": "64:37.00"
+  },
+  {
+    "text": "symbols, a collection of transition matrices,",
+    "start": "64:41.00"
+  },
+  {
+    "text": "and some initial distribution over",
+    "start": "64:45.00"
+  },
+  {
+    "text": "the hidden states.",
+    "start": "64:49.00"
+  },
+  {
+    "text": "The token indexed",
+    "start": "64:53.00"
+  },
+  {
+    "text": "matrix elements have a very specific form.",
+    "start": "64:57.00"
+  },
+  {
+    "text": "In particular, the ijth element is the conditional",
+    "start": "65:01.00"
+  },
+  {
+    "text": "probability that we're in state Si.",
+    "start": "65:05.00"
+  },
+  {
+    "text": "We transition to the next state j, and in that",
+    "start": "65:09.00"
+  },
+  {
+    "text": "transition we emit the token A.",
+    "start": "65:13.00"
+  },
+  {
+    "text": "And so it's very convenient that we can represent",
+    "start": "65:17.00"
+  },
+  {
+    "text": "these matrix elements in a very, this very cute",
+    "start": "65:21.00"
+  },
+  {
+    "text": "diagram here, whereby I start in state i,",
+    "start": "65:25.00"
+  },
+  {
+    "text": "I transition to state j, and in doing so I emit the token",
+    "start": "65:29.00"
+  },
+  {
+    "text": "A with probability given by the matrix element.",
+    "start": "65:33.00"
+  },
+  {
+    "text": "And so this is a particular choice.",
+    "start": "65:37.00"
+  },
+  {
+    "text": "You may be familiar with another flavor of HMMs, the",
+    "start": "65:41.00"
+  },
+  {
+    "text": "Miele type, but the Miele type",
+    "start": "65:45.00"
+  },
+  {
+    "text": "can express the same class of process with possibly",
+    "start": "65:49.00"
+  },
+  {
+    "text": "fewer number of states.",
+    "start": "65:53.00"
+  },
+  {
+    "text": "Okay, so now we have introduced all of these",
+    "start": "65:58.00"
+  },
+  {
+    "text": "objects. What I want to show now is how we use",
+    "start": "66:02.00"
+  },
+  {
+    "text": "these objects to produce the probability",
+    "start": "66:06.00"
+  },
+  {
+    "text": "distribution over our token sequences.",
+    "start": "66:10.00"
+  },
+  {
+    "text": "So we start with our prior over the states, so this initial",
+    "start": "66:14.00"
+  },
+  {
+    "text": "distribution.",
+    "start": "66:18.00"
+  },
+  {
+    "text": "And given that the underlying hidden dynamic is",
+    "start": "66:22.00"
+  },
+  {
+    "text": "Markovian, all of the relevant information",
+    "start": "66:26.00"
+  },
+  {
+    "text": "is stored in the current hidden state. So all I have to do is condition",
+    "start": "66:30.00"
+  },
+  {
+    "text": "on the state being in i0, and then",
+    "start": "66:34.00"
+  },
+  {
+    "text": "use this probability of transitioning",
+    "start": "66:38.00"
+  },
+  {
+    "text": "to the state i1, and emitting the particular",
+    "start": "66:42.00"
+  },
+  {
+    "text": "token x1 in this realization here.",
+    "start": "66:46.00"
+  },
+  {
+    "text": "Again, I want the",
+    "start": "66:50.00"
+  },
+  {
+    "text": "other term in my product to condition on being in state i1,",
+    "start": "66:54.00"
+  },
+  {
+    "text": "and transition to i2, and emit",
+    "start": "66:58.00"
+  },
+  {
+    "text": "this specific token x2. And I want this to happen",
+    "start": "67:02.00"
+  },
+  {
+    "text": "up until I emit xn here.",
+    "start": "67:06.00"
+  },
+  {
+    "text": "I also want to do sums over all the possible",
+    "start": "67:10.00"
+  },
+  {
+    "text": "hidden states, and",
+    "start": "67:14.00"
+  },
+  {
+    "text": "maybe it's completely obvious to you all",
+    "start": "67:18.00"
+  },
+  {
+    "text": "that this",
+    "start": "67:22.00"
+  },
+  {
+    "text": "kind of complicated expression can be expressed in terms",
+    "start": "67:26.00"
+  },
+  {
+    "text": "of the linear algebraic objects",
+    "start": "67:30.00"
+  },
+  {
+    "text": "introduced in the definition. So we have",
+    "start": "67:34.00"
+  },
+  {
+    "text": "this is our initial vector, and these are the transition matrices",
+    "start": "67:38.00"
+  },
+  {
+    "text": "specific to the token sequence we have",
+    "start": "67:42.00"
+  },
+  {
+    "text": "just observed. This final sum here is",
+    "start": "67:46.00"
+  },
+  {
+    "text": "performed by just multiplying by the",
+    "start": "67:50.00"
+  },
+  {
+    "text": "column vector of all ones. This is the thing that's performing the sum here.",
+    "start": "67:54.00"
+  },
+  {
+    "text": "Yeah,",
+    "start": "67:58.00"
+  },
+  {
+    "text": "you compute this vector, and then",
+    "start": "68:02.00"
+  },
+  {
+    "text": "sum all the elements of this vector. So this vector here",
+    "start": "68:06.00"
+  },
+  {
+    "text": "will be the joint distribution",
+    "start": "68:10.00"
+  },
+  {
+    "text": "of being in the state,",
+    "start": "68:14.00"
+  },
+  {
+    "text": "some final state, and emitting",
+    "start": "68:18.00"
+  },
+  {
+    "text": "this token sequence. And you want to marginalize over that.",
+    "start": "68:22.00"
+  },
+  {
+    "text": "So the key point of this slide",
+    "start": "68:26.00"
+  },
+  {
+    "text": "is that the probabilities are generated by a linear dynamic.",
+    "start": "68:30.00"
+  },
+  {
+    "text": "The probabilities correspond to this very particular matrix element.",
+    "start": "68:34.00"
+  },
+  {
+    "text": "And this will be like the thing that we hold on to when we",
+    "start": "68:38.00"
+  },
+  {
+    "text": "generalize to more general objects.",
+    "start": "68:42.00"
+  },
+  {
+    "text": "So let's return to our trusty example",
+    "start": "68:49.00"
+  },
+  {
+    "text": "of our biased coin.",
+    "start": "68:53.00"
+  },
+  {
+    "text": "In this case, the",
+    "start": "68:57.00"
+  },
+  {
+    "text": "set of hidden states is just the one element",
+    "start": "69:01.00"
+  },
+  {
+    "text": "as zero, and we'll emit either zero or one,",
+    "start": "69:05.00"
+  },
+  {
+    "text": "and there's no choice for the initial hidden state given",
+    "start": "69:09.00"
+  },
+  {
+    "text": "that there's only one of them. The corresponding",
+    "start": "69:13.00"
+  },
+  {
+    "text": "HMM diagram is just we emit zero",
+    "start": "69:17.00"
+  },
+  {
+    "text": "with probability one minus p, and transition back to S zero,",
+    "start": "69:21.00"
+  },
+  {
+    "text": "and similarly we emit a one with probability p",
+    "start": "69:25.00"
+  },
+  {
+    "text": "and transition to M zero. The transition matrices",
+    "start": "69:29.00"
+  },
+  {
+    "text": "are just the probabilities.",
+    "start": "69:33.00"
+  },
+  {
+    "text": "So this is like the least possible structure we can imagine our HMM as having.",
+    "start": "69:39.00"
+  },
+  {
+    "text": "Yeah, yeah, yeah, exactly.",
+    "start": "69:43.00"
+  },
+  {
+    "text": "So there's no memory in this process.",
+    "start": "69:49.00"
+  },
+  {
+    "text": "After every observation we transition back to the same hidden state,",
+    "start": "69:53.00"
+  },
+  {
+    "text": "and so we store no information about past observations.",
+    "start": "69:57.00"
+  },
+  {
+    "text": "So yes, yes. Maybe a more interesting",
+    "start": "70:01.00"
+  },
+  {
+    "text": "example is the so-called zero, one random process",
+    "start": "70:06.00"
+  },
+  {
+    "text": "where the generator cycles through",
+    "start": "70:10.00"
+  },
+  {
+    "text": "three hidden states or three phases.",
+    "start": "70:14.00"
+  },
+  {
+    "text": "If I start here, the first phase is emit",
+    "start": "70:18.00"
+  },
+  {
+    "text": "a one with a hundred percent probability,",
+    "start": "70:22.00"
+  },
+  {
+    "text": "then emit a zero with a hundred percent probability, then emit a one,",
+    "start": "70:26.00"
+  },
+  {
+    "text": "and then emit a random bit, and let's just say",
+    "start": "70:30.00"
+  },
+  {
+    "text": "I wait the emission of a random bit here one",
+    "start": "70:34.00"
+  },
+  {
+    "text": "by probability p. So in this case,",
+    "start": "70:38.00"
+  },
+  {
+    "text": "of course I have my three hidden states,",
+    "start": "70:42.00"
+  },
+  {
+    "text": "my two token emissions, and let's say I choose to",
+    "start": "70:46.00"
+  },
+  {
+    "text": "initialize in the uniform distribution over the hidden states.",
+    "start": "70:50.00"
+  },
+  {
+    "text": "Another way to",
+    "start": "70:54.00"
+  },
+  {
+    "text": "going from the diagram to the",
+    "start": "70:58.00"
+  },
+  {
+    "text": "transition matrices, I can just read off",
+    "start": "71:02.00"
+  },
+  {
+    "text": "the matrix elements.",
+    "start": "71:06.00"
+  },
+  {
+    "text": "And so maybe do an example here.",
+    "start": "71:10.00"
+  },
+  {
+    "text": "So I want to look at the arrows that emit",
+    "start": "71:14.00"
+  },
+  {
+    "text": "a zero, and I want to characterize each",
+    "start": "71:18.00"
+  },
+  {
+    "text": "of these. So with this state order, let's say I start in state",
+    "start": "71:22.00"
+  },
+  {
+    "text": "S0, and the only transition from S0 to anything else is S1,",
+    "start": "71:26.00"
+  },
+  {
+    "text": "so this one here, and the matrix element",
+    "start": "71:30.00"
+  },
+  {
+    "text": "grabs the probability of this transition. So I expect to see",
+    "start": "71:34.00"
+  },
+  {
+    "text": "a one here. When I'm emitting the token zero,",
+    "start": "71:38.00"
+  },
+  {
+    "text": "there are no transitions from S1 to anywhere",
+    "start": "71:42.00"
+  },
+  {
+    "text": "else, so this row is completely zero.",
+    "start": "71:46.00"
+  },
+  {
+    "text": "However, I do emit a zero when I transition from",
+    "start": "71:50.00"
+  },
+  {
+    "text": "SR to S1. So this is the third column",
+    "start": "71:54.00"
+  },
+  {
+    "text": "and the first, sorry, the third row and the first column",
+    "start": "71:58.00"
+  },
+  {
+    "text": "has this matrix element sitting here.",
+    "start": "72:02.00"
+  },
+  {
+    "text": "When you're at state one,",
+    "start": "72:06.00"
+  },
+  {
+    "text": "and transition to SR, you only",
+    "start": "72:10.00"
+  },
+  {
+    "text": "emit a one, and so that's why the",
+    "start": "72:16.00"
+  },
+  {
+    "text": "transition operator associated with emitting a one",
+    "start": "72:20.00"
+  },
+  {
+    "text": "has a non-zero element at the second row and the third",
+    "start": "72:24.00"
+  },
+  {
+    "text": "column. So here I'm only just considering",
+    "start": "72:28.00"
+  },
+  {
+    "text": "the transitions that emit a zero,",
+    "start": "72:32.00"
+  },
+  {
+    "text": "and here I'm only considering emissions that emit a one.",
+    "start": "72:36.00"
+  },
+  {
+    "text": "Okay, so now let's return to",
+    "start": "72:45.00"
+  },
+  {
+    "text": "our problem of prediction, and let's consider",
+    "start": "72:49.00"
+  },
+  {
+    "text": "the problem of next token prediction for the time being.",
+    "start": "72:53.00"
+  },
+  {
+    "text": "And so suppose we observe X from 1 to n, and we want",
+    "start": "72:57.00"
+  },
+  {
+    "text": "to predict the next symbol from our HMM.",
+    "start": "73:01.00"
+  },
+  {
+    "text": "Life is very easy if we knew",
+    "start": "73:05.00"
+  },
+  {
+    "text": "the current hidden state of the HMM.",
+    "start": "73:09.00"
+  },
+  {
+    "text": "Let's just say it's i.",
+    "start": "73:13.00"
+  },
+  {
+    "text": "Then we could simply just marginalize over",
+    "start": "73:17.00"
+  },
+  {
+    "text": "the final state j that my",
+    "start": "73:21.00"
+  },
+  {
+    "text": "transition goes to, and I would get the probability",
+    "start": "73:25.00"
+  },
+  {
+    "text": "associated with A as this particular sum",
+    "start": "73:29.00"
+  },
+  {
+    "text": "over my transition matrix",
+    "start": "73:33.00"
+  },
+  {
+    "text": "for A.",
+    "start": "73:37.00"
+  },
+  {
+    "text": "Unfortunately, when we are initializing",
+    "start": "73:41.00"
+  },
+  {
+    "text": "in some initial distribution, we're not always",
+    "start": "73:45.00"
+  },
+  {
+    "text": "going to know with 100% accuracy what hidden state we are in.",
+    "start": "73:49.00"
+  },
+  {
+    "text": "And so we're going to want to compute",
+    "start": "73:53.00"
+  },
+  {
+    "text": "this posterior probability",
+    "start": "73:57.00"
+  },
+  {
+    "text": "over hidden states. So in particular, we want to",
+    "start": "74:01.00"
+  },
+  {
+    "text": "compute the next token by computing this probability here.",
+    "start": "74:05.00"
+  },
+  {
+    "text": "So suppose I've observed a sequence of tokens,",
+    "start": "74:09.00"
+  },
+  {
+    "text": "what is the corresponding hidden state, what is the",
+    "start": "74:13.00"
+  },
+  {
+    "text": "corresponding probability distribution over hidden states given those",
+    "start": "74:17.00"
+  },
+  {
+    "text": "observations? This is like the core object, and then I can just use",
+    "start": "74:21.00"
+  },
+  {
+    "text": "this object to map me",
+    "start": "74:25.00"
+  },
+  {
+    "text": "to my next token distribution given that",
+    "start": "74:29.00"
+  },
+  {
+    "text": "knowledge of that probability",
+    "start": "74:33.00"
+  },
+  {
+    "text": "distribution. And this is a completely",
+    "start": "74:37.00"
+  },
+  {
+    "text": "central object to our construction, and we define",
+    "start": "74:41.00"
+  },
+  {
+    "text": "a belief state vector whose",
+    "start": "74:45.00"
+  },
+  {
+    "text": "elements correspond to",
+    "start": "74:49.00"
+  },
+  {
+    "text": "the probabilities of being in",
+    "start": "74:53.00"
+  },
+  {
+    "text": "either of the hidden states, conditional on",
+    "start": "74:57.00"
+  },
+  {
+    "text": "observing our sequence x from 1 to n.",
+    "start": "75:01.00"
+  },
+  {
+    "text": "So we think of, yeah, because of",
+    "start": "75:05.00"
+  },
+  {
+    "text": "the assumptions on our process, namely it comes from a hidden marker model.",
+    "start": "75:09.00"
+  },
+  {
+    "text": "All the information about predicting the future",
+    "start": "75:13.00"
+  },
+  {
+    "text": "is condensed into this probability",
+    "start": "75:17.00"
+  },
+  {
+    "text": "distribution over hidden states, and that information is perfectly captured",
+    "start": "75:21.00"
+  },
+  {
+    "text": "by our belief state vector. So this is",
+    "start": "75:25.00"
+  },
+  {
+    "text": "a fairly important object.",
+    "start": "75:35.00"
+  },
+  {
+    "text": "How do we compute it?",
+    "start": "75:39.00"
+  },
+  {
+    "text": "Well, we use Bayes' rule to express",
+    "start": "75:43.00"
+  },
+  {
+    "text": "this conditional in terms of this fraction, and then we can",
+    "start": "75:47.00"
+  },
+  {
+    "text": "just plug our linear algebraic objects in",
+    "start": "75:51.00"
+  },
+  {
+    "text": "to compute these two equations, and we produce",
+    "start": "75:55.00"
+  },
+  {
+    "text": "this object here, where the numerator is",
+    "start": "75:59.00"
+  },
+  {
+    "text": "of course a vector that is then",
+    "start": "76:03.00"
+  },
+  {
+    "text": "normalized by this factor here.",
+    "start": "76:07.00"
+  },
+  {
+    "text": "And so it's a fairly simple",
+    "start": "76:11.00"
+  },
+  {
+    "text": "and natural object in terms of our underlying",
+    "start": "76:15.00"
+  },
+  {
+    "text": "HMM data.",
+    "start": "76:19.00"
+  },
+  {
+    "text": "Now, suppose we have",
+    "start": "76:23.00"
+  },
+  {
+    "text": "observed a token sequence, and",
+    "start": "76:27.00"
+  },
+  {
+    "text": "we see a new observation, and we want to compute",
+    "start": "76:31.00"
+  },
+  {
+    "text": "this new belief. How should we do that?",
+    "start": "76:35.00"
+  },
+  {
+    "text": "Well, it is again like in the",
+    "start": "76:39.00"
+  },
+  {
+    "text": "causal state case, a deterministic process of",
+    "start": "76:43.00"
+  },
+  {
+    "text": "just computing by applying a linear map",
+    "start": "76:47.00"
+  },
+  {
+    "text": "to our old belief state, and then just rescaling.",
+    "start": "76:51.00"
+  },
+  {
+    "text": "And that linear map",
+    "start": "76:55.00"
+  },
+  {
+    "text": "depends on the specific token we observed.",
+    "start": "76:59.00"
+  },
+  {
+    "text": "And so we can think of",
+    "start": "77:03.00"
+  },
+  {
+    "text": "this update as doing some Bayesian update over",
+    "start": "77:07.00"
+  },
+  {
+    "text": "our distribution over hidden states conditional on our new",
+    "start": "77:11.00"
+  },
+  {
+    "text": "observation xn plus one.",
+    "start": "77:15.00"
+  },
+  {
+    "text": "So as we don't have to keep the past around, we can just keep updating this fairly",
+    "start": "77:21.00"
+  },
+  {
+    "text": "simple object. And so now let's",
+    "start": "77:25.00"
+  },
+  {
+    "text": "connect this object into how we would...",
+    "start": "77:33.00"
+  },
+  {
+    "text": "Yes? What's the difference between each i of x1 to n",
+    "start": "77:37.00"
+  },
+  {
+    "text": "and each of x1 to n?",
+    "start": "77:41.00"
+  },
+  {
+    "text": "Yeah, yeah, yeah. A good point. Yeah, great question. Eta i are the",
+    "start": "77:47.00"
+  },
+  {
+    "text": "matrix elements of the vector eta.",
+    "start": "77:51.00"
+  },
+  {
+    "text": "So yeah, this object here is a vector,",
+    "start": "77:55.00"
+  },
+  {
+    "text": "and by looking at the i-th element in that vector",
+    "start": "77:59.00"
+  },
+  {
+    "text": "is a number, and that number is the probability of being in",
+    "start": "78:03.00"
+  },
+  {
+    "text": "S1 condition on the observation.",
+    "start": "78:07.00"
+  },
+  {
+    "text": "Is that just the definition of conditional probability, or is it Bayes' rule?",
+    "start": "78:11.00"
+  },
+  {
+    "text": "This is just a completely trivial step.",
+    "start": "78:15.00"
+  },
+  {
+    "text": "Can you show the first rule up here?",
+    "start": "78:20.00"
+  },
+  {
+    "text": "Yes.",
+    "start": "78:26.00"
+  },
+  {
+    "text": "Now let's focus on the next token prediction problem.",
+    "start": "78:34.00"
+  },
+  {
+    "text": "And as we can define this belief state",
+    "start": "78:38.00"
+  },
+  {
+    "text": "vector, we can also define",
+    "start": "78:42.00"
+  },
+  {
+    "text": "the next token probability vector, which has",
+    "start": "78:46.00"
+  },
+  {
+    "text": "matrix elements, each matrix element of",
+    "start": "78:50.00"
+  },
+  {
+    "text": "p is the probability of the next token",
+    "start": "78:54.00"
+  },
+  {
+    "text": "conditional on our observations.",
+    "start": "78:58.00"
+  },
+  {
+    "text": "This is just a re-expression of the",
+    "start": "79:02.00"
+  },
+  {
+    "text": "formula presented on slide 10, but now we can color in",
+    "start": "79:06.00"
+  },
+  {
+    "text": "the relevant objects with the key players in this game.",
+    "start": "79:10.00"
+  },
+  {
+    "text": "The first player is",
+    "start": "79:14.00"
+  },
+  {
+    "text": "our beliefs, so this yellow object,",
+    "start": "79:18.00"
+  },
+  {
+    "text": "and it enters through our belief state.",
+    "start": "79:22.00"
+  },
+  {
+    "text": "The second player is this next token",
+    "start": "79:26.00"
+  },
+  {
+    "text": "probability vector, and we can,",
+    "start": "79:30.00"
+  },
+  {
+    "text": "as suggested by this expression, we can always",
+    "start": "79:34.00"
+  },
+  {
+    "text": "linearly decode from the beliefs",
+    "start": "79:38.00"
+  },
+  {
+    "text": "the next token distribution associated with",
+    "start": "79:42.00"
+  },
+  {
+    "text": "the process, and this decoding is completely independent of",
+    "start": "79:46.00"
+  },
+  {
+    "text": "observations. So this emission matrix A is just",
+    "start": "79:50.00"
+  },
+  {
+    "text": "a feature of our hidden marker model.",
+    "start": "79:54.00"
+  },
+  {
+    "text": "A few things to highlight",
+    "start": "79:58.00"
+  },
+  {
+    "text": "with this. This map A",
+    "start": "80:05.00"
+  },
+  {
+    "text": "can send two distinct belief states to the",
+    "start": "80:09.00"
+  },
+  {
+    "text": "same next token probability distribution.",
+    "start": "80:13.00"
+  },
+  {
+    "text": "In such situations, we think of the hidden dynamic",
+    "start": "80:17.00"
+  },
+  {
+    "text": "as being richer than",
+    "start": "80:21.00"
+  },
+  {
+    "text": "being described by the paintings",
+    "start": "80:25.00"
+  },
+  {
+    "text": "on the cave walls. Another thing",
+    "start": "80:29.00"
+  },
+  {
+    "text": "is that this A need not be invertible, so we need not be able to",
+    "start": "80:33.00"
+  },
+  {
+    "text": "go from our next token probability",
+    "start": "80:37.00"
+  },
+  {
+    "text": "vector to our beliefs. And this is fairly important",
+    "start": "80:41.00"
+  },
+  {
+    "text": "because, as like a null,",
+    "start": "80:45.00"
+  },
+  {
+    "text": "we imagine that if we're trying to look for signatures inside of our transformer,",
+    "start": "80:49.00"
+  },
+  {
+    "text": "a null hypothesis is that they should maintain representations",
+    "start": "80:53.00"
+  },
+  {
+    "text": "of the next token probability vector almost by",
+    "start": "80:57.00"
+  },
+  {
+    "text": "definition. And if we could get beliefs from",
+    "start": "81:01.00"
+  },
+  {
+    "text": "that next token probability vector, then we've chosen",
+    "start": "81:05.00"
+  },
+  {
+    "text": "our process poorly, because we cannot distinguish between the two representations.",
+    "start": "81:09.00"
+  },
+  {
+    "text": "Okay, so now let's",
+    "start": "81:13.00"
+  },
+  {
+    "text": "recall the notion of a",
+    "start": "81:21.00"
+  },
+  {
+    "text": "sufficient statistic for prediction, namely",
+    "start": "81:25.00"
+  },
+  {
+    "text": "such a statistic. If two distinct input sequences",
+    "start": "81:29.00"
+  },
+  {
+    "text": "are the same, that implies that the full future distribution is",
+    "start": "81:33.00"
+  },
+  {
+    "text": "also the same. Now let's ask the question",
+    "start": "81:37.00"
+  },
+  {
+    "text": "of our new objects. Is the next token",
+    "start": "81:41.00"
+  },
+  {
+    "text": "probability vector a sufficient statistic",
+    "start": "81:45.00"
+  },
+  {
+    "text": "of the history? And the answer is no.",
+    "start": "81:49.00"
+  },
+  {
+    "text": "Indeed, it is the case that the next token probability",
+    "start": "81:53.00"
+  },
+  {
+    "text": "vector would agree if this y was just",
+    "start": "81:57.00"
+  },
+  {
+    "text": "a single token by definition.",
+    "start": "82:01.00"
+  },
+  {
+    "text": "But it need not agree for the full future.",
+    "start": "82:05.00"
+  },
+  {
+    "text": "So it turns out that this next token probability vector",
+    "start": "82:09.00"
+  },
+  {
+    "text": "is not sufficient for the entire future.",
+    "start": "82:13.00"
+  },
+  {
+    "text": "And it suggests that",
+    "start": "82:17.00"
+  },
+  {
+    "text": "a transformer, if it is maintaining sufficient statistics,",
+    "start": "82:21.00"
+  },
+  {
+    "text": "this is not enough.",
+    "start": "82:25.00"
+  },
+  {
+    "text": "If it turns out that for the process, the NTP vector",
+    "start": "82:31.00"
+  },
+  {
+    "text": "is not related to beliefs in the way that I described",
+    "start": "82:35.00"
+  },
+  {
+    "text": "previously. It turns out that",
+    "start": "82:39.00"
+  },
+  {
+    "text": "indeed the belief state",
+    "start": "82:43.00"
+  },
+  {
+    "text": "is a sufficient statistic. It preserves",
+    "start": "82:47.00"
+  },
+  {
+    "text": "the probability of the",
+    "start": "82:51.00"
+  },
+  {
+    "text": "entire future. And it's fairly",
+    "start": "82:55.00"
+  },
+  {
+    "text": "nice to see this explicitly.",
+    "start": "82:59.00"
+  },
+  {
+    "text": "So, again,",
+    "start": "83:03.00"
+  },
+  {
+    "text": "we are using Bayes rule here, where the joint",
+    "start": "83:07.00"
+  },
+  {
+    "text": "is just the concatenation of the",
+    "start": "83:11.00"
+  },
+  {
+    "text": "two sequences divided by",
+    "start": "83:15.00"
+  },
+  {
+    "text": "the thing that we're conditioning on. And now we can just plug in",
+    "start": "83:19.00"
+  },
+  {
+    "text": "our expressions for these two",
+    "start": "83:23.00"
+  },
+  {
+    "text": "probabilities. And then there's one fairly cute",
+    "start": "83:27.00"
+  },
+  {
+    "text": "thing that we can notice.",
+    "start": "83:31.00"
+  },
+  {
+    "text": "This algebraic expression decomposes very neatly between",
+    "start": "83:35.00"
+  },
+  {
+    "text": "past information, so x's, and future information",
+    "start": "83:39.00"
+  },
+  {
+    "text": "y's. So then we group all of the x information",
+    "start": "83:43.00"
+  },
+  {
+    "text": "and that x information is exactly the belief state",
+    "start": "83:47.00"
+  },
+  {
+    "text": "of our process, just sitting nicely there. And it gets",
+    "start": "83:51.00"
+  },
+  {
+    "text": "mapped to the future distribution",
+    "start": "83:55.00"
+  },
+  {
+    "text": "via these product of matrices, which we can think of",
+    "start": "83:59.00"
+  },
+  {
+    "text": "as just a multilinear map. And so",
+    "start": "84:03.00"
+  },
+  {
+    "text": "if it were the case that a distinct",
+    "start": "84:07.00"
+  },
+  {
+    "text": "past x prime induced the same",
+    "start": "84:11.00"
+  },
+  {
+    "text": "belief state, then that same object would sit here",
+    "start": "84:15.00"
+  },
+  {
+    "text": "and would affect the future in exactly the same way.",
+    "start": "84:19.00"
+  },
+  {
+    "text": "So we have that the belief",
+    "start": "84:23.00"
+  },
+  {
+    "text": "state satisfies this sufficiency condition.",
+    "start": "84:27.00"
+  },
+  {
+    "text": "If these belief states are the same,",
+    "start": "84:31.00"
+  },
+  {
+    "text": "then the past influences the future",
+    "start": "84:35.00"
+  },
+  {
+    "text": "in exactly the same way. So the belief",
+    "start": "84:39.00"
+  },
+  {
+    "text": "state is sufficient. Is it minimal?",
+    "start": "84:43.00"
+  },
+  {
+    "text": "And that question is a little more",
+    "start": "84:47.00"
+  },
+  {
+    "text": "thorny. And maybe we",
+    "start": "84:51.00"
+  },
+  {
+    "text": "can explore this first via an example.",
+    "start": "84:55.00"
+  },
+  {
+    "text": "So we have this two state HMM with initial",
+    "start": "84:59.00"
+  },
+  {
+    "text": "distribution transition matrices like so.",
+    "start": "85:03.00"
+  },
+  {
+    "text": "And we note that two",
+    "start": "85:07.00"
+  },
+  {
+    "text": "observations, 0 and 1, give distinct",
+    "start": "85:11.00"
+  },
+  {
+    "text": "beliefs. So these are of course different.",
+    "start": "85:15.00"
+  },
+  {
+    "text": "And we observe that the transition",
+    "start": "85:19.00"
+  },
+  {
+    "text": "matrices satisfy these particular",
+    "start": "85:23.00"
+  },
+  {
+    "text": "properties. Namely that they are eigenvectors",
+    "start": "85:27.00"
+  },
+  {
+    "text": "of the all ones with eigenvalue 1 half.",
+    "start": "85:31.00"
+  },
+  {
+    "text": "And that for any word y,",
+    "start": "85:35.00"
+  },
+  {
+    "text": "this just accumulates the length of the word",
+    "start": "85:39.00"
+  },
+  {
+    "text": "y when we take this product.",
+    "start": "85:43.00"
+  },
+  {
+    "text": "And if we hit this",
+    "start": "85:47.00"
+  },
+  {
+    "text": "expression on the left,",
+    "start": "85:51.00"
+  },
+  {
+    "text": "with our",
+    "start": "85:55.00"
+  },
+  {
+    "text": "belief states,",
+    "start": "85:59.00"
+  },
+  {
+    "text": "we produce the following probability distribution, which just corresponds",
+    "start": "86:03.00"
+  },
+  {
+    "text": "to IID samples of a fair coin.",
+    "start": "86:07.00"
+  },
+  {
+    "text": "So here is a pretty",
+    "start": "86:11.00"
+  },
+  {
+    "text": "dumb example of a HMM",
+    "start": "86:15.00"
+  },
+  {
+    "text": "realization of the IID coin that is not minimal.",
+    "start": "86:19.00"
+  },
+  {
+    "text": "In particular, there are two distinct belief states that",
+    "start": "86:23.00"
+  },
+  {
+    "text": "give rise to the same future distribution.",
+    "start": "86:27.00"
+  },
+  {
+    "text": "And so we want to be considering",
+    "start": "86:31.00"
+  },
+  {
+    "text": "HMM or GHMM realizations of",
+    "start": "86:35.00"
+  },
+  {
+    "text": "our stochastic processes that are minimal in some sense.",
+    "start": "86:39.00"
+  },
+  {
+    "text": "And by considering this minimality,",
+    "start": "86:43.00"
+  },
+  {
+    "text": "minimal dimensionality, we will produce",
+    "start": "86:47.00"
+  },
+  {
+    "text": "beliefs that are minimal and",
+    "start": "86:51.00"
+  },
+  {
+    "text": "sufficient. So in order to",
+    "start": "86:55.00"
+  },
+  {
+    "text": "characterize this minimality, we will have to",
+    "start": "87:03.00"
+  },
+  {
+    "text": "introduce more general",
+    "start": "87:07.00"
+  },
+  {
+    "text": "objects that we minimize by freeing up some",
+    "start": "87:11.00"
+  },
+  {
+    "text": "of the conditions on the hidden Markov models.",
+    "start": "87:15.00"
+  },
+  {
+    "text": "And so these are the so-called",
+    "start": "87:19.00"
+  },
+  {
+    "text": "generalized hidden Markov models.",
+    "start": "87:23.00"
+  },
+  {
+    "text": "And so the basic idea is that",
+    "start": "87:27.00"
+  },
+  {
+    "text": "HMMs are highly constrained",
+    "start": "87:31.00"
+  },
+  {
+    "text": "that their matrix elements must correspond",
+    "start": "87:35.00"
+  },
+  {
+    "text": "to probability. The idea",
+    "start": "87:39.00"
+  },
+  {
+    "text": "of generalized hidden Markov models is to",
+    "start": "87:43.00"
+  },
+  {
+    "text": "throw as much of those constraints away, but maintain",
+    "start": "87:47.00"
+  },
+  {
+    "text": "this property that our token sequences",
+    "start": "87:51.00"
+  },
+  {
+    "text": "are generated by this exact or an analogous",
+    "start": "87:55.00"
+  },
+  {
+    "text": "linear dynamic. So we want to",
+    "start": "87:59.00"
+  },
+  {
+    "text": "throw it as much as we can away, but this is the core that we will try and maintain.",
+    "start": "88:03.00"
+  },
+  {
+    "text": "And so I can speed run through",
+    "start": "88:07.00"
+  },
+  {
+    "text": "all the objects. They're like fairly familiar. We start off with",
+    "start": "88:12.00"
+  },
+  {
+    "text": "a finite alphabet X of observed symbols. We throw away",
+    "start": "88:16.00"
+  },
+  {
+    "text": "the explicit hidden states of the hidden Markov model.",
+    "start": "88:20.00"
+  },
+  {
+    "text": "And instead consider the",
+    "start": "88:24.00"
+  },
+  {
+    "text": "analogous objects as just being vectors in",
+    "start": "88:28.00"
+  },
+  {
+    "text": "a d-dimensional vector space, and transition",
+    "start": "88:32.00"
+  },
+  {
+    "text": "matrices that act on these. We have some initial row vector",
+    "start": "88:36.00"
+  },
+  {
+    "text": "that need not correspond to a probability distribution, and we have",
+    "start": "88:40.00"
+  },
+  {
+    "text": "some final column vector, which again need not be",
+    "start": "88:44.00"
+  },
+  {
+    "text": "all ones. We can then",
+    "start": "88:48.00"
+  },
+  {
+    "text": "introduce this notion of a transition matrix by just marginalizing",
+    "start": "88:52.00"
+  },
+  {
+    "text": "over all of the A's.",
+    "start": "88:56.00"
+  },
+  {
+    "text": "And we want to define an object where all this",
+    "start": "89:00.00"
+  },
+  {
+    "text": "data satisfies the following three conditions. We have",
+    "start": "89:04.00"
+  },
+  {
+    "text": "this eigenvector condition, we have a normalization",
+    "start": "89:08.00"
+  },
+  {
+    "text": "condition, and then we have a positivity condition.",
+    "start": "89:12.00"
+  },
+  {
+    "text": "And these three properties conspire",
+    "start": "89:16.00"
+  },
+  {
+    "text": "to ensure that this matrix element corresponds",
+    "start": "89:20.00"
+  },
+  {
+    "text": "to a valid probability.",
+    "start": "89:24.00"
+  },
+  {
+    "text": "I know this is a lot to absorb in one",
+    "start": "89:28.00"
+  },
+  {
+    "text": "setting, but the exercises will,",
+    "start": "89:32.00"
+  },
+  {
+    "text": "there are some exercises in the second exercise session that we can play with some of these",
+    "start": "89:36.00"
+  },
+  {
+    "text": "ideas with.",
+    "start": "89:40.00"
+  },
+  {
+    "text": "For just for fun, I'll note that the HMM is",
+    "start": "89:44.00"
+  },
+  {
+    "text": "a special case where d is just",
+    "start": "89:48.00"
+  },
+  {
+    "text": "the cardinality of the set of hidden states, our phi is the",
+    "start": "89:52.00"
+  },
+  {
+    "text": "all ones column vector, and",
+    "start": "89:56.00"
+  },
+  {
+    "text": "eta initial is a probability distribution, each",
+    "start": "90:00.00"
+  },
+  {
+    "text": "TA is non-negative, and the transition matrix",
+    "start": "90:04.00"
+  },
+  {
+    "text": "is row stochastic.",
+    "start": "90:08.00"
+  },
+  {
+    "text": "But the general picture I want to have in our minds is something like",
+    "start": "90:12.00"
+  },
+  {
+    "text": "now, in this generalization,",
+    "start": "90:16.00"
+  },
+  {
+    "text": "we have the freedom to describe",
+    "start": "90:20.00"
+  },
+  {
+    "text": "stochastic processes with transition matrices",
+    "start": "90:24.00"
+  },
+  {
+    "text": "that have far fewer dimensions than would be required if we",
+    "start": "90:28.00"
+  },
+  {
+    "text": "required that the matrix elements of our HMM",
+    "start": "90:32.00"
+  },
+  {
+    "text": "have entries that can be interpreted in terms of",
+    "start": "90:36.00"
+  },
+  {
+    "text": "probabilities.",
+    "start": "90:40.00"
+  },
+  {
+    "text": "With this freedom, we will consider",
+    "start": "90:44.00"
+  },
+  {
+    "text": "minimal dimensional objects.",
+    "start": "90:48.00"
+  },
+  {
+    "text": "Now I want to characterize the notion of minimality of",
+    "start": "90:56.00"
+  },
+  {
+    "text": "a G HMM. We will consider",
+    "start": "91:00.00"
+  },
+  {
+    "text": "two spaces. The first is",
+    "start": "91:04.00"
+  },
+  {
+    "text": "the space spanned by all",
+    "start": "91:08.00"
+  },
+  {
+    "text": "possible histories. So that is the all possible",
+    "start": "91:12.00"
+  },
+  {
+    "text": "continuations being hit by",
+    "start": "91:16.00"
+  },
+  {
+    "text": "the initial vector, and then futures, which is",
+    "start": "91:20.00"
+  },
+  {
+    "text": "all possible pasts,",
+    "start": "91:24.00"
+  },
+  {
+    "text": "all possible futures being hit by the final vector.",
+    "start": "91:28.00"
+  },
+  {
+    "text": "And we say that a G HMM is minimal",
+    "start": "91:32.00"
+  },
+  {
+    "text": "dimensional if no lower dimensional",
+    "start": "91:36.00"
+  },
+  {
+    "text": "G HMM realizes this same process.",
+    "start": "91:40.00"
+  },
+  {
+    "text": "And so",
+    "start": "91:44.00"
+  },
+  {
+    "text": "when we have a D dimensional G HMM, so when the",
+    "start": "91:48.00"
+  },
+  {
+    "text": "matrices act on D dimensional",
+    "start": "91:52.00"
+  },
+  {
+    "text": "vector space, this is equivalent",
+    "start": "91:56.00"
+  },
+  {
+    "text": "to the dimension of the history and the dimension of the future",
+    "start": "92:00.00"
+  },
+  {
+    "text": "being equal to D. And so we have this",
+    "start": "92:04.00"
+  },
+  {
+    "text": "really nice theorem from Daniel Opper in his thesis which states that",
+    "start": "92:09.00"
+  },
+  {
+    "text": "if a stochastic process admits a G HMM realization,",
+    "start": "92:13.00"
+  },
+  {
+    "text": "then it also admits a minimal",
+    "start": "92:17.00"
+  },
+  {
+    "text": "dimensional G HMM realization.",
+    "start": "92:21.00"
+  },
+  {
+    "text": "And this proof is constructive, whereby there is some",
+    "start": "92:25.00"
+  },
+  {
+    "text": "procedure where you take",
+    "start": "92:29.00"
+  },
+  {
+    "text": "a G HMM that realizes some stochastic process and",
+    "start": "92:33.00"
+  },
+  {
+    "text": "successfully find a smaller and smaller dimensional representation.",
+    "start": "92:37.00"
+  },
+  {
+    "text": "Okay.",
+    "start": "92:41.00"
+  },
+  {
+    "text": "So now we are finally in a position to",
+    "start": "92:46.00"
+  },
+  {
+    "text": "characterize when the belief",
+    "start": "92:50.00"
+  },
+  {
+    "text": "state is minimal sufficient statistic.",
+    "start": "92:54.00"
+  },
+  {
+    "text": "And that is true if",
+    "start": "92:58.00"
+  },
+  {
+    "text": "the HMM that realizes this stochastic process",
+    "start": "93:02.00"
+  },
+  {
+    "text": "is minimal dimensional among all",
+    "start": "93:06.00"
+  },
+  {
+    "text": "G HMM realizations of the process.",
+    "start": "93:10.00"
+  },
+  {
+    "text": "So if this condition is satisfied, then our belief",
+    "start": "93:14.00"
+  },
+  {
+    "text": "state is minimal sufficient.",
+    "start": "93:18.00"
+  },
+  {
+    "text": "So to see this, suppose we had two supported",
+    "start": "93:22.00"
+  },
+  {
+    "text": "histories, x and x prime, that predicted every",
+    "start": "93:26.00"
+  },
+  {
+    "text": "continuation identically. So plugging in the expressions",
+    "start": "93:30.00"
+  },
+  {
+    "text": "for these conditional probabilities,",
+    "start": "93:34.00"
+  },
+  {
+    "text": "we have the following. And we want to",
+    "start": "93:38.00"
+  },
+  {
+    "text": "see when this object is zero.",
+    "start": "93:42.00"
+  },
+  {
+    "text": "So we collect all, we collect into a matrix",
+    "start": "93:46.00"
+  },
+  {
+    "text": "V all future vectors with",
+    "start": "93:50.00"
+  },
+  {
+    "text": "one column per",
+    "start": "93:54.00"
+  },
+  {
+    "text": "future. And given that the",
+    "start": "93:58.00"
+  },
+  {
+    "text": "by assumption that the HMM is",
+    "start": "94:02.00"
+  },
+  {
+    "text": "minimal, that means that our V",
+    "start": "94:06.00"
+  },
+  {
+    "text": "is full row rank, and hence",
+    "start": "94:10.00"
+  },
+  {
+    "text": "it has a trivial left kernel. So in order for",
+    "start": "94:14.00"
+  },
+  {
+    "text": "this expression to be zero, then that implies",
+    "start": "94:18.00"
+  },
+  {
+    "text": "that these beliefs have to be the same.",
+    "start": "94:22.00"
+  },
+  {
+    "text": "So, said a different way.",
+    "start": "94:26.00"
+  },
+  {
+    "text": "And if",
+    "start": "94:30.00"
+  },
+  {
+    "text": "two beliefs are distinct, then they",
+    "start": "94:34.00"
+  },
+  {
+    "text": "necessarily give rise to distinct future",
+    "start": "94:38.00"
+  },
+  {
+    "text": "distribution.",
+    "start": "94:42.00"
+  },
+  {
+    "text": "So, yes.",
+    "start": "94:48.00"
+  },
+  {
+    "text": "So when two histories have the same belief, they correspond",
+    "start": "94:55.00"
+  },
+  {
+    "text": "to the same distribution, when they're different, they correspond to different distribution. This is",
+    "start": "94:59.00"
+  },
+  {
+    "text": "minimal sufficient.",
+    "start": "95:03.00"
+  },
+  {
+    "text": "Okay. We have introduced",
+    "start": "95:07.00"
+  },
+  {
+    "text": "two forms of minimality, and I just want to",
+    "start": "95:11.00"
+  },
+  {
+    "text": "be clear about, or reiterate where each of these",
+    "start": "95:15.00"
+  },
+  {
+    "text": "pieces are coming from.",
+    "start": "95:19.00"
+  },
+  {
+    "text": "First of all, we have the minimal sufficient statistics. So this is the",
+    "start": "95:23.00"
+  },
+  {
+    "text": "horses partition over the allowed sequences.",
+    "start": "95:27.00"
+  },
+  {
+    "text": "And then we have minimal dimensionality. And this is",
+    "start": "95:31.00"
+  },
+  {
+    "text": "a statement about our chosen realization",
+    "start": "95:35.00"
+  },
+  {
+    "text": "of our stochastic process",
+    "start": "95:39.00"
+  },
+  {
+    "text": "in terms of an HMM.",
+    "start": "95:43.00"
+  },
+  {
+    "text": "And this is the object relative to which our belief states are",
+    "start": "95:47.00"
+  },
+  {
+    "text": "defined. And so if our HMM",
+    "start": "95:51.00"
+  },
+  {
+    "text": "is minimal dimensional among the GHMM's for this",
+    "start": "95:55.00"
+  },
+  {
+    "text": "stochastic process, then it implies that our belief states",
+    "start": "95:59.00"
+  },
+  {
+    "text": "are minimal sufficient statistics.",
+    "start": "96:03.00"
+  },
+  {
+    "text": "And so one really nice",
+    "start": "96:07.00"
+  },
+  {
+    "text": "property of these belief states",
+    "start": "96:13.00"
+  },
+  {
+    "text": "in contrast to the causal states that we introduced",
+    "start": "96:17.00"
+  },
+  {
+    "text": "in the first lecture, is that",
+    "start": "96:21.00"
+  },
+  {
+    "text": "they are, if we pick,",
+    "start": "96:25.00"
+  },
+  {
+    "text": "if we pick our realization well,",
+    "start": "96:29.00"
+  },
+  {
+    "text": "they're low dimensional",
+    "start": "96:33.00"
+  },
+  {
+    "text": "objects that live in the simplex",
+    "start": "96:37.00"
+  },
+  {
+    "text": "for our HMM's and",
+    "start": "96:41.00"
+  },
+  {
+    "text": "a more elaborate object for our GHMM's, but",
+    "start": "96:45.00"
+  },
+  {
+    "text": "it's very easy to go from these belief states to",
+    "start": "96:49.00"
+  },
+  {
+    "text": "the objects that the transformer or a neural net will naturally want to",
+    "start": "96:53.00"
+  },
+  {
+    "text": "characterize, namely the next token or the future distribution.",
+    "start": "96:57.00"
+  },
+  {
+    "text": "These are linearly decodable from our belief states.",
+    "start": "97:01.00"
+  },
+  {
+    "text": "So that's fairly nice.",
+    "start": "97:05.00"
+  },
+  {
+    "text": "And so we have this working hypothesis that",
+    "start": "97:09.00"
+  },
+  {
+    "text": "neural networks trained on generic",
+    "start": "97:13.00"
+  },
+  {
+    "text": "GHMM data, so stochastic processes",
+    "start": "97:17.00"
+  },
+  {
+    "text": "that admit a GHMM realization,",
+    "start": "97:21.00"
+  },
+  {
+    "text": "that these objects will maintain a representation",
+    "start": "97:25.00"
+  },
+  {
+    "text": "of the belief states in",
+    "start": "97:29.00"
+  },
+  {
+    "text": "computing their predictions. And we'll examine supporting evidence",
+    "start": "97:33.00"
+  },
+  {
+    "text": "of this in the reading session. So let me briefly",
+    "start": "97:37.00"
+  },
+  {
+    "text": "summarize. So a belief",
+    "start": "97:43.00"
+  },
+  {
+    "text": "state is a sufficient statistic for prediction",
+    "start": "97:47.00"
+  },
+  {
+    "text": "and it corresponds to the posterior distribution over an HMM's",
+    "start": "97:51.00"
+  },
+  {
+    "text": "hidden states. The next token predictor vector need",
+    "start": "97:55.00"
+  },
+  {
+    "text": "not be sufficient and is a linear readout",
+    "start": "97:59.00"
+  },
+  {
+    "text": "from the beliefs.",
+    "start": "98:03.00"
+  },
+  {
+    "text": "We introduce GHMM's, which generalize HMM's by",
+    "start": "98:07.00"
+  },
+  {
+    "text": "relaxing the entry-wise probabilistic constraint",
+    "start": "98:11.00"
+  },
+  {
+    "text": "on the HMM matrix elements.",
+    "start": "98:15.00"
+  },
+  {
+    "text": "And we do so while retaining this very nice expression for",
+    "start": "98:19.00"
+  },
+  {
+    "text": "the probability distributions in terms of products of",
+    "start": "98:23.00"
+  },
+  {
+    "text": "matrices. But the beliefs need",
+    "start": "98:27.00"
+  },
+  {
+    "text": "not be minimal. The beliefs are specific to a particular GHMM",
+    "start": "98:31.00"
+  },
+  {
+    "text": "or HMM realization. So we must choose the realization",
+    "start": "98:35.00"
+  },
+  {
+    "text": "that is minimal dimensional.",
+    "start": "98:39.00"
+  },
+  {
+    "text": "And when we do this, the beliefs are",
+    "start": "98:43.00"
+  },
+  {
+    "text": "minimal sufficient statistics. And so the",
+    "start": "98:47.00"
+  },
+  {
+    "text": "idea is that when we train a transformer on",
+    "start": "98:51.00"
+  },
+  {
+    "text": "data generated from these processes, that these are the natural",
+    "start": "98:55.00"
+  },
+  {
+    "text": "objects to probe for in the activations of",
+    "start": "98:59.00"
+  },
+  {
+    "text": "our transformer. Alright, that's all I had. So I'm happy to take questions.",
+    "start": "99:03.00"
+  },
+  {
+    "text": "If the matrices are invertible, is everything determined by the next",
+    "start": "99:08.00"
+  },
+  {
+    "text": "token? Yes, that's right. I was just",
+    "start": "99:12.00"
+  },
+  {
+    "text": "saying that it is invertible. Yeah, I believe that's true.",
+    "start": "99:18.00"
+  },
+  {
+    "text": "Is there a relation with pre-training?",
+    "start": "99:24.00"
+  },
+  {
+    "text": "With pre-training? Is there a relation with pre-training?",
+    "start": "99:31.00"
+  },
+  {
+    "text": "Sorry, you said pre-training, right? Pre-training.",
+    "start": "99:35.00"
+  },
+  {
+    "text": "So this is the",
+    "start": "99:41.00"
+  },
+  {
+    "text": "SLT research program. Yeah, I'm",
+    "start": "99:45.00"
+  },
+  {
+    "text": "not familiar with this research program, so hopefully you can tell me",
+    "start": "99:49.00"
+  },
+  {
+    "text": "the connection.",
+    "start": "99:53.00"
+  },
+  {
+    "text": "Alright, well if there are no more questions,",
+    "start": "99:57.00"
+  },
+  {
+    "text": "let's move on to the second",
+    "start": "100:05.00"
+  },
+  {
+    "text": "exercise session.",
+    "start": "100:09.00"
+  }
+]
