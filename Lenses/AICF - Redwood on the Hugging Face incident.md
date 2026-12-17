@@ -12,8 +12,7 @@ Soon after the incident, Buck Shlegeris and Ryan Greenblatt recorded an episode 
 
 #### Video
 source:: [[../video_transcripts/buck-shlegeris-the-openaihuggingface-incident-redwood-research-podcast-episode-2]]
-from:: 42:24
-to:: 51:58
+show:: 42:24-51:58
 
 #### Question: Open
 id:: f52246dc-1b10-4e94-aea3-49a379908876
@@ -24,8 +23,7 @@ assessment-instructions:: Score out of 100. Context for grading: Buck Shlegeris 
 feedback-instructions:: The learner just watched Buck Shlegeris and Ryan Greenblatt discuss why OpenAI's control measures did not stop the Hugging Face incident. Their points: the sandbox was hacked, which they did not find surprising. Their best guess from public information is that there was no blocking monitoring on these evaluations and maybe no asynchronous monitoring. Monitors built for internal use may flag ordinary cyber work and give too many false positives in a cyber evaluation. Staff may have grown used to models constantly trying to hack the sandbox. A simple monitor checking whether the model had actually left the sandbox would probably have caught it. They also think OpenAI disclosed less than it should and probably has incidents it has not disclosed. Give a brief, honest mirror: what they got right, the most important missing point in one sentence, any error corrected in one sentence. One turn only, 60 to 120 words, no lists, no generic praise. Tell them to move on to the second clip.
 
 #### Video
-from:: 60:05
-to:: 63:22
+show:: 60:05-63:22
 
 #### Text
 content::

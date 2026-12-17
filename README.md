@@ -120,7 +120,6 @@ Video example:
 ```md
 #### Video
 source:: [[../video_transcripts/video-name]]
-from:: 1:18
-to:: 15:38
+show:: 1:18-15:38
 ```
 

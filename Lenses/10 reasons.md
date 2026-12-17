@@ -8,8 +8,7 @@ title: 10 Reasons to Ignore AI Safety
 ---
 #### Video
 source:: [[../video_transcripts/robertmiles-10-reasons-to-ignore-ai-safety]]
-from:: 0:00
-to:: 15:37
+show:: 0:00-15:37
 
 
 #### Text
