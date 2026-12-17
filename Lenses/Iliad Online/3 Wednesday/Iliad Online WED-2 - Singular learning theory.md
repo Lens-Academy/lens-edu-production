@@ -269,9 +269,7 @@ content::
 
 #### Video
 source:: [[../../../video_transcripts/iliad-online-singular-learning-theory-kai-ogden]]
-from:: 0:27
-to:: 55:42
-skip:: 1:54-2:35
+show:: 0:27-1:54, 2:35-55:42
 
 #### Text
 content::

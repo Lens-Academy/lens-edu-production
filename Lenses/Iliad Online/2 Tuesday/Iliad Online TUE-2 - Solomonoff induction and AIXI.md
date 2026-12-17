@@ -358,8 +358,7 @@ content::
 
 #### Video
 source:: [[../../../video_transcripts/iliad-online-solomonoff-induction-aixi-david-quarel]]
-from:: 45:37
-to:: 1:44:33
+show:: 45:37-1:44:33
 
 #### Text
 content::
