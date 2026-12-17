@@ -69,11 +69,11 @@ If someone said "if we slow down, China will win", how well could you discuss it
 - [[Pause debate]]
 
 ## Lenses
-People use "If we slow down, China will win" to back quite different plans. Start with Dario Amodei's September 2026 essay, and read only the sections "Pacing Within Democracies" and "Global Pacing". He argues that the US lead over China limits how far democracies can slow down, and says which agreements with China he thinks are within reach.
+People use "If we slow down, China will win" to back quite different plans. Start with Dario Amodei's September 2026 essay, and read only the sections "Pacing Within Democracies" and "Global Pacing". He argues that the US lead over China limits how far democracies can slow down.
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
-In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of Amodei's view, the "entente" strategy. He tells an arms race apart from a "suicide race", in which both sides lose if either one crosses the finish line, and argues that the entente is a suicide race because we are closer to building general AI than to knowing how to control it. His closing "tool AI" proposal sets out what each country does before any agreement.
+In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of Amodei's view, the "entente" strategy. He tells an arms race apart from a "suicide race", in which both sides lose if either one crosses the finish line, and argues that the entente is a suicide race because we are closer to building general AI than to knowing how to control it. In his closing "tool AI" proposal, the US and China each first set safety standards for their own companies, out of self-interest, and only then work together.
 
 - [[../Lenses/tegmark-the-hopium-wars-the-agi-entente-delusion|The Hopium Wars: the AGI Entente Delusion (LessWrong)]]
 

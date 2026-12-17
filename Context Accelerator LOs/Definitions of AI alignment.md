@@ -1,6 +1,6 @@
 ---
 id: 96086c37-2337-4f69-be49-9d9b79ad23ad
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -46,15 +46,15 @@ When someone calls an AI "aligned", or says alignment is going well, how well ca
 - [[Agents and goals]]
 
 ## Lenses
-People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". Look for how it separates narrow from ambitious definitions, and what changes when alignment is defined by what an AI is trying to do rather than by what happens.
+People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". It separates narrow definitions from "ambitious" ones, which ask an AI to adopt a whole set of values, such as a moral theory; that is close to broad alignment, alignment with human values.
 
 - [[../Lenses/ngo-agi-safety-from-first-principles-alignment|AGI safety from first principles: Alignment (Alignment Forum)]]
 
-In the next lens, plex argues that the word's meaning has drifted: from aligning minds far smarter than us, toward getting today's AI products to do roughly what users ask. Notice what would count as progress under each sense. Not everyone agrees that the field has drifted toward the easier sense.
+In the next lens, plex argues that the word's meaning has drifted: from aligning minds far smarter than us, toward getting today's AI products to do roughly what users ask. The post spells out what would count as progress under each sense. Not everyone agrees that the field has drifted toward the easier sense.
 
 - [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment (LessWrong)]]
 
-An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications".
+An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications". He calls his definition "narrower" than others because it is only about what the AI is trying to do, not whether it succeeds: an aligned AI tries to work out what its operator wants, but can still get it wrong.
 
 - Optional: [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 
@@ -68,7 +68,7 @@ Telling these senses apart is mostly a matter of practice. The cards below show 
 id:: 86dea6d2-d513-413d-bc23-708ada1738f0
 level:: basic
 content:: "Alignment" is used in several senses. What does each of these pairs distinguish: intent vs. impact alignment, product vs. superintelligence alignment, and narrow vs. broad alignment?
-example-answer:: Intent alignment asks whether an AI is trying to do what its operator wants, while impact alignment asks whether its actions turn out well, whatever it was trying to do. Product alignment is about getting today's AI products to behave roughly as their makers and users intend, while superintelligence alignment is about making minds far more capable than us pursue goals that make things go well. Narrow alignment is alignment with an operator's wishes; broad alignment is alignment with human values or humanity's interests.
+example-answer:: Intent alignment asks whether an AI is trying to do what its operator wants; impact alignment asks whether its actions turn out well. Product alignment is about today's AI products behaving as intended; superintelligence alignment is about making far more capable systems pursue goals that go well for us. Narrow alignment is with an operator's wishes; broad alignment is with human values.
 assessment-instructions:: Target mental model: Intent alignment concerns what an AI is trying to do (to do what its operator wants), whereas impact alignment concerns what its actions lead to (not taking actions we would judge bad), whatever it was aiming at. Product alignment concerns getting today's AI systems to behave roughly as intended in use, whereas superintelligence alignment concerns making systems far more capable than humans pursue goals such that things go well. Narrow alignment is alignment with a particular operator's wishes (a user's or a developer's), whereas broad alignment is alignment with human values or the interests of humanity as a whole.
 
 #### Question: Open

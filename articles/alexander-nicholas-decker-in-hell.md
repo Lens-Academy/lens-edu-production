@@ -1,7 +1,7 @@
 ---
 title: "Nicholas Decker In Hell"
 author:
-  - "Scott Alexander"
+  - "[Scott Alexander](https://www.astralcodexten.com/)"
 author_url:
   - "https://www.astralcodexten.com/"
 source_url: "https://www.astralcodexten.com/p/nicholas-decker-in-hell"

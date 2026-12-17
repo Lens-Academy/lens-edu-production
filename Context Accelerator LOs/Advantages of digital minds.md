@@ -27,7 +27,7 @@ Debates about AI risk often turn on whether AI could become far smarter than us.
 **What the advantages depend on:**
 - how many chips, and how much energy, are available to run copies
 - the trade-off between running each copy faster and running more copies
-- how much of a task waits on the physical world or on people, which no speed-up can hurry
+- how much of a task depends on slow steps that faster thinking can't speed up, such as physical experiments, building things or waiting for people to respond
 - how long a model can work reliably on its own before it needs correcting
 - whether copies working in different situations would keep the same aims
 - whether humans have the same advantages on their side, through AI systems they control
@@ -73,7 +73,7 @@ Katja Grace questions whether such advantages would be decisive. The lens shows 
 
 The card says more about learning on the job.
 
-- Going further: [[../Lenses/Patel - AI that can't learn on the job (video only)|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]: a mid-2025 video essay on why AI that can't learn on the job is held back, and what could follow if its copies pooled what they learned. The lens shows the video up to 7:42.
+- Going further: [[../Lenses/Patel - AI that can't learn on the job (video only)|AI that can't learn on the job (Dwarkesh Patel)]]: a mid-2025 video essay on why AI that can't learn on the job is held back, and what could follow if its copies pooled what they learned. The lens shows the video up to 7:42.
 
 ## Tests
 

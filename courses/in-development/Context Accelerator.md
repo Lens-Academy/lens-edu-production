@@ -12,7 +12,7 @@ tags: [wip]
 ---
 %%
 Goal: what everyone joining AI safety should know (concepts, claims, skills).
-Targets and discussion: [[../../../Lens/03-Product/ConAc/Context accelerator discussion]]
+Targets and discussion: [[../../../Lens/03-Product/C-Acc/Context accelerator discussion]]
 Luc's wishlist: [[../../../Lens/03-Product/C-Acc/Submissions/Luc - Wishlist, AI-compiled, not vetted (c-acc)]]
 Concept candidates: [[../../../Lens/03-Product/C-Acc/Submissions/Processed/Luc - Context Accelerator concept candidates (c-acc)]]
 The earlier strategy-and-ToC version is archived as [[../archived/ToC Accelerator]].
@@ -21,6 +21,7 @@ The earlier strategy-and-ToC version is archived as [[../archived/ToC Accelerato
 application-survey:: [[../../surveys/Application Form]]
 
 # Module: [[../../modules/C-Acc How this course works]]
+# Module: [[../../modules/C-Acc Common questions]]
 
 
 # Module: [[../../modules/C-Acc L1 M1 Views on AI and its risks|Level 1: Views on AI and its risks]]
@@ -41,21 +42,29 @@ survey:: [[../../surveys/C-Acc Post-Meeting Survey Week 2]]
 facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey Week 2]]
 
 # Module: [[../../modules/C-Acc L1 M3 Understanding the problem|Level 1: Understanding the problem]]
+# Module: [[../../modules/C-Acc L2 M3 Understanding the problem|Level 2]]
+# Module: [[../../modules/C-Acc L3 M3 Understanding the problem|Level 3]]
 # Meeting: Week 3
 survey:: [[../../surveys/C-Acc Post-Meeting Survey]]
 facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 
 # Module: [[../../modules/C-Acc L1 M4 Theories of change for existing approaches|Level 1: Research agendas]]
+# Module: [[../../modules/C-Acc L2 M4 Theories of change for existing approaches|Level 2]]
+# Module: [[../../modules/C-Acc L3 M4 Theories of change for existing approaches|Level 3]]
 # Meeting: Week 4
 survey:: [[../../surveys/C-Acc Post-Meeting Survey]]
 facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 
 # Module: [[../../modules/C-Acc L1 M5 AI Safety ecosystem|Level 1: AI Safety ecosystem]]
+# Module: [[../../modules/C-Acc L2 M5 AI Safety ecosystem|Level 2]]
+# Module: [[../../modules/C-Acc L3 M5 AI Safety ecosystem|Level 3]]
 # Meeting: Week 5
 survey:: [[../../surveys/C-Acc Post-Meeting Survey]]
 facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 
 # Module: [[../../modules/C-Acc L1 M6 High-impact career strategies and expectations|Level 1: Ways to get involved]]
+# Module: [[../../modules/C-Acc L2 M6 High-impact career strategies and expectations|Level 2]]
+# Module: [[../../modules/C-Acc L3 M6 High-impact career strategies and expectations|Level 3]]
 
 
 # Module: [[../../modules/C-Acc AI Safety Term Groups]]

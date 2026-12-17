@@ -1,6 +1,7 @@
 ---
 id: '5c82a93a-aced-4e94-9bdd-771a85b6d962'
 title: "Prepare a writing sample"
+tldr: "Over six weeks, you can turn short weekly notes into a post to use as a writing sample. The exercise is optional for this cohort. For now, read about the four tracks and answer two questions about your plans."
 duration_minutes: 15
 tags:
   - wip
@@ -28,7 +29,7 @@ Even an excellent idea cannot receive recognition if nobody encounters it. This 
 - **Now:** choose a writing track based on your interests.
 - **Weeks 1–4:** work individually. Each week, you will receive a short assignment that produces a set of notes for your future post.
 - **Week 5:** revisit your notes and assemble them into a coherent draft. You can continue working independently or team up with other participants on the same track to write a joint post.
-- **Week 6:** refine your draft and share it with your TA for feedback. Your TA will also recommend where to publish it, taking into account its content, intended audience, and potential contribution.
+- **Week 6:** refine your draft and share it with your TA (one of the course's teaching assistants, not your group's facilitator) for feedback. Your TA will also recommend where to publish it, taking into account its content, intended audience, and potential contribution.
 
 \## Track description
 
@@ -80,7 +81,7 @@ By the end of the course, you will have a structured description of your propose
 - You already have an idea that you would like to implement.
 </callout>
 
-\### Track 4. I tried explaining AI safety
+\### Track 4. My attempt to explain AI safety to others
 
 <callout title="Reflect on your experience of communicating AI safety ideas to other people." collapse="closed">
 Over the first four weeks, you will have opportunities to explain AI safety concepts to other people as part of your required weekly assignments.
@@ -118,7 +119,7 @@ options::
 - Track 1. My learning journey
 - Track 2. List of things I do not know
 - Track 3. You have an idea. Time to explain it.
-- Track 4. I tried explaining AI safety
+- Track 4. My attempt to explain AI safety to others
 - None
 multi:: true
 

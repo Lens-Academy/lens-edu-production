@@ -53,7 +53,7 @@ When someone says an AI system is an "agent" or "wants" something, how well can 
 - [[Large language models]]
 
 ## Lenses
-When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy. His four aren't the same as the four senses of "agent" listed in the summary above, though they overlap. He sets out what each concept demands of a system, and which ones count a thermostat as an agent. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
+When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy. His four aren't the same as the four senses of "agent" listed in the summary above, though they overlap. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
 
 - [[../Lenses/okasha-the-concept-of-agent-in-biology-motivations-and-meanings|The Concept of Agent in Biology (Okasha)]]
 
@@ -122,7 +122,7 @@ shuffle:: true
 id:: 65cd928e-3198-4100-a1e5-8738f95d4365
 content:: Some argue that AI systems able to reliably complete long, many-step tasks in the real world will tend to behave as if they want things, even if no one set out to give them wants. What is the reasoning? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 100: Long tasks in the real world keep running into problems no one foresaw, so a system that reliably completes them has to keep steering towards the end result and find new ways round obstacles; behaving that way is what "wanting" means in this behavioural sense. Any wording that links reliable success on long tasks to persistent, flexible pursuit of an outcome counts. Answers may add that training rewards whatever succeeds at such tasks, so it reinforces this behaviour. Doesn't count if the only reason given is that the systems pick up human desires from human text, or that they come to have feelings.
+- 100: Long tasks in the real world keep running into problems no one foresaw, so a system that reliably completes them has to keep steering towards the end result and find new ways round obstacles; behaving that way is what "wanting" means in this behavioural sense. Any wording that links reliable success on long tasks to persistent, flexible pursuit of an outcome counts. An answer that says only that training rewards whatever succeeds, without saying why succeeding takes persistent steering, gets 50. Doesn't count if the only reason given is that the systems pick up human desires from human text, or that they come to have feelings.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Long tasks keep throwing up surprises, so a system that reliably finishes them has to keep pushing towards the goal and find another route when blocked. That persistent steering is wanting in the behavioural sense."

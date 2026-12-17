@@ -29,8 +29,8 @@ Much AI safety work aims to prevent this outcome, and the worry is often dismiss
 
 **Common confusions:**
 - "An AI would only take over if it hated humans or wanted power for its own sake."
-- "AI takeover means robots turning on the people who built them."
-- "AI takeover means the end of humanity."
+- "AI takeover just means robots turning on the people who built them."
+- "AI takeover would by definition mean the end of humanity."
 
 %% Not covered here: how an AI could actually win against humanity ([[Ability to overpower humanity]]); what would happen to humans after a takeover ([[Outcomes of AI takeover]]); a small group using AI to seize power, and humans losing control without any takeover, beyond telling them apart from takeover ([[Power concentration]]; [[Gradual disempowerment]]). %%
 

@@ -9,7 +9,7 @@ tags:
 ---
 #### Text
 content::
-TBD
+In this short video, Rob Miles compares cyber and bio risks to show why they may appear asymmetric.
 
 #### Video
 source:: [[../video_transcripts/robert-miles-ai-safety-bio-risk-is-not-like-cyber-risk]]

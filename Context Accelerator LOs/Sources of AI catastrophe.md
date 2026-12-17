@@ -50,15 +50,15 @@ When you hear a story of how AI could cause a catastrophe, how easily can you sa
 - [[Existential risk]]
 
 ## Lenses
-People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. Each definition turns on who intends the harm, and whether the AI knows it is causing it. The section also explains why the authors think mistakes are less likely to cause severe harm.
+People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four risk areas are the four sources of catastrophe used here. Each definition turns on who intends the harm, and whether the AI knows it is causing it. The authors think severe harm is much less likely to come from mistakes than from misuse or misalignment.
 
 - [[../Lenses/shah-google-deepmind-an-approach-to-technical-agi-safety-and-security|An Approach to Technical AGI Safety and Security (Google DeepMind, Alignment Forum)]]
 
-Next, Remco Zwetsloot and Allan Dafoe add structural risk to the older split into misuse and accidents. Read up to the heading "AI's Effect on Structure". They say what kind of failure they call an accident, and what both older views leave out.
+Next, Remco Zwetsloot and Allan Dafoe add structural risk to the older split into misuse and accidents. Read up to the heading "AI's Effect on Structure". Their example of an accident is a self-driving car that fails, and they argue that both older views look only at the last step in a chain of causes.
 
 - [[../Lenses/zwetsloot-thinking-about-risks-from-ai-accidents-misuse-and-structure|Thinking About Risks From AI: Accidents, Misuse and Structure (Lawfare)]]
 
-If you can't see how an AI that isn't capable enough for its job could feed into a catastrophe, read this short piece on AI in nuclear early warning. It explains why a system might misread a nuclear crisis, and why its overseers might miss the error.
+If you can't see how an AI that isn't capable enough for its job could feed into a catastrophe, read this short piece on AI in nuclear early warning. There is little data on real nuclear crises for a system to learn from, and its operators may have too little time to challenge what it tells them.
 
 - Optional: [What happens if AI goes nuclear? (Chatham House)](https://www.chathamhouse.org/publications/the-world-today/2025-06/what-happens-if-ai-goes-nuclear)
 
@@ -143,7 +143,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 13b9e200-49a9-48ba-8fa2-2b27c248db7c
-content:: Someone says they're mostly worried about "AI accidents". Which of the four sources of catastrophe might they mean, and why does the word fit more than one? Then say what you could ask them to find out which they mean. Answer in two or three sentences.
+content:: Someone says they're mostly worried about "AI accidents". What two kinds of risk might they mean, and why does the word fit both? Then say what you could ask them to find out which they mean. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: They could mean AI competently pursuing goals nobody intended (misalignment) or mistakes from AI that isn't capable enough, because "accident" covers any harm nobody intended, and both kinds are unintended. Both sources are needed; give 25 if the answer names one and says the word is ambiguous.
 - 50: A question that separates the two, turning on goals versus capability. Any one of: whether they mean an AI that is trying to do the intended thing and fails, or one that is doing something else well; whether a more capable version of the AI would fix the problem; whether the AI was aiming at what its developers wanted.
@@ -165,7 +165,7 @@ A passing answer could be: "If AI were used in nuclear early warning, it could m
 
 #### Question: Open
 id:: 098fff89-1b09-4b3b-9596-69d5a0410283
-content:: A colleague says: "Making AI systems more capable will shrink one of the four sources of catastrophe, but it can make others worse." Which source would greater capability shrink? Then pick one other source and say how greater capability could make it worse. Answer in two or three sentences.
+content:: A colleague says: "Making AI systems more capable will shrink one kind of risk from AI, but it can make others worse." Which kind would greater capability shrink? Then pick one other kind of risk and say how greater capability could make it worse. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Mistakes from lack of capability: a more capable AI errs less at a given job. Don't penalise a caveat that more capable AI tends to be given higher-stakes jobs, so the risk from mistakes may not fall overall.
 - 50: One other source, with how capability makes it worse. Any one of: misuse, because a more capable AI gives people with harmful goals more powerful help (for example with weapons or cyberattacks); misalignment, because a more capable AI is better at pursuing an unintended goal and at getting past oversight; structural risk, because bigger capability gains raise the stakes of racing or speed up the handing of decisions to AI.

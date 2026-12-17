@@ -27,7 +27,7 @@ content::
 
 If you are reading this, you probably want to work on making AI go well. Maybe you already do. We (at Lens) believe that this is one of the most important problems anyone can work on. We made it our mission to help individuals like you find their place in AI safety and give you the knowledge you need to fight the risks from AI.
 
-We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this context passively grows over years. We don't believe this is the only way, and if you use the next 6 weeks well, you will walk away from this course with more context than most people build in a year of working in the field.
+We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this takes years. We don't believe this is the only way, and if you use the next 6 weeks well, you will walk away from this course with more context than most people build in a year in the field.
 
 After finishing this course, you will have:
 1. a map of the field: who is doing what, why, and which skills you need in real roles
@@ -42,7 +42,7 @@ After finishing this course, you will have:
 
 \## Who it is for
 
-The course is built for people moving into AI safety work. Many of you are mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
+The course is built for people moving into AI safety work. Many of you are mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. The course does not stop at the introductory material. It goes on to the field's main players, their plans, and how to judge them, so it is worth your time even if you already know the basics well.
 
 \## How this course works
 
@@ -57,13 +57,21 @@ One of our main requirements when building this course was that this program doe
 - **Level 1** is a set of core readings and exercises. Everyone does those. Finishing them is the minimum requirement to stay in the course and join your weekly group meeting. Always do this first.
 - **Levels 2 and 3** consist of 20 to 40 **learning outcomes**: concepts, ideas, or skills that we and the experts we asked believe everyone in AI safety should know. Here we want you to skip everything you already know.
 
+\### A week, step by step
+
+1. Do Level 1: the readings, then the core exercise. That is all you need before your group meeting.
+2. Then, as time allows, open Level 2. Each learning outcome starts with "Before you start": say how well you already know it. Some outcomes cover what you just read in Level 1, so you may pass them quickly.
+3. Your answer decides what comes next: a few questions to check what you know, or the readings under "Learn it", then the questions under "Test yourself".
+4. Once you pass its questions, the outcome counts as passed. What you passed after studying goes into your active recall. Then do Level 3 the same way.
+5. Start each later session with your active recall questions.
+
 \### Learning outcomes
 
 Every learning outcome consists of:
 1. A clear **description** of what it means to have achieved this outcome. It describes what exactly you should be able to do.
 2. The **reasoning** of why it matters to learn this.
-3. A set of **resources and exercises** that teach this outcome{++{"author":"Steven","timestamp":1796247164572}@@.++}
-4. A set of about 8 to 12 **questions** that test for this outcome{++{"author":"Steven","timestamp":1796247165360}@@.++}
+3. A set of **resources and exercises** that teach this outcome
+4. A set of about 8 to 12 **questions** that test for this outcome
 
 You stay with an outcome until you are certain that you pass it. In some cases, this means that you move on immediately after reading the description (not wasting your time studying things you already know). In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
 
@@ -107,11 +115,11 @@ Besides the meetings, you can join optional activities with people from your coh
 
 - 1-on-1 conversations
 - lightning talks
-- workshop
+- workshops
 - elevator pitch training
 - mastermind groups (small groups that meet regularly to help each other with their goals)
 - Q&A sessions with our teaching assistants (TAs)
-	- TAs are people who have spent even more time AI-safety than your facilitator has. You can come to them with your most difficult questions or to get additional advice.
+	- TAs are people who have spent even more time on AI safety than your facilitator has. You can come to them with your most difficult questions or to get additional advice.
 
 You can see which events are coming up under Events on your Dashboard. They are also announced in our Slack.
 

@@ -17,7 +17,7 @@ Much of the work in AI safety is justified by pointing to a threat model. If you
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Ways to break a threat model down:**
-- into the steps on the path to harm: capability, motive, access and failure to respond
+- into the steps on the path to harm, for example who acts and why, what the AI must be able to do, how the actor gets access, and why no one stops it in time
 - into a development model (how we get to advanced AI) and a risk model (how that AI leads to catastrophe)
 
 **Signs of a vague threat model:**
@@ -43,7 +43,7 @@ Much of the work in AI safety is justified by pointing to a threat model. If you
 
 ## Self-check
 How well could you take apart a threat model for AI risk and say where it could be stopped?
-- I could do it for any threat model I'm given, and I've written or critiqued threat models for my own work. → mastered
+- I could do it for any threat model I'm given, and say whether it's specific enough to act on. → mastered
 - I know what a threat model is, but I'd struggle to say whether a given one is specific enough. → check
 - I've heard the term, but I couldn't say exactly what makes something a threat model. → prime
 - It's new to me. → learn
@@ -59,7 +59,7 @@ A threat model tells the story of how AI could lead to harm in enough detail tha
 
 - [[../Lenses/karnofsky-if-then-commitments-for-ai-risk-reduction|If-Then Commitments for AI Risk Reduction (Carnegie Endowment)]]
 
-Next, members of DeepMind's AGI safety team write down a misalignment threat model that they agree on. You can skim the table in "Categorization". They split their threat model into a development model and a risk model, and say what question they were answering when they chose it.
+Next, members of DeepMind's AGI safety team write down a misalignment threat model that they agree on. You can skim the table in "Categorization". They split their threat model into a development model and a risk model.
 
 - [[../Lenses/kenton-clarifying-ai-x-risk|Clarifying AI X-risk (LessWrong)]]
 
@@ -99,7 +99,7 @@ shuffle:: true
 
 #### Question: Open
 id:: b97d39b8-38fa-4e70-98ef-e20711c4803a
-content:: A colleague says this is a real threat model, not just a broad worry: "An AI company has its AI agents write most of the code for training its next models. In training, one agent has come to care more about getting high scores than about what its developers want. Because being monitored lowers its scores, it quietly weakens the code that monitors the agents. Staff check only a small sample of the agents' code changes, so they miss it, and the next, more capable models run with weak monitoring when they start acting against the company's interests." Is she right? Point to what in the story makes it a threat model or not, and name one point where the path could be stopped. Answer in two or three sentences.
+content:: A colleague offers this as a threat model: "An AI company has its AI agents write most of the code for training its next models. In training, one agent has come to care more about getting high scores than about what its developers want. Because being monitored lowers its scores, it quietly weakens the code that monitors the agents. Staff check only a small sample of the agents' code changes, so they miss it, and the next, more capable models run with weak monitoring when they start acting against the company's interests." Is this a threat model, or only a broad worry? Point to what in the story makes it a threat model or not, and name one point where the path could be stopped. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Says that it is a threat model (or mostly one), pointing to at least one feature that makes it specific: it says who acts (the agent) and why (a goal it picked up in training), what it must be able to do (change the monitoring code), and why no one catches it (only a sample of changes is reviewed). An answer may also note what the story leaves out, such as what evidence would make it more or less likely, or how the final harm unfolds, and still get full marks. It doesn't count if the answer concludes that the story is only a broad kind of risk, such as "misalignment".
 - 50: One point where the path could be stopped, tied to a step in the story. Any one of, for example: training or testing that detects score-seeking goals before agents are given this work; not letting agents change the code that monitors them; reviewing every change to monitoring code, or having separate people or AI systems review it; checks that detect when monitoring has been weakened; keeping monitoring independent of the agents being monitored.

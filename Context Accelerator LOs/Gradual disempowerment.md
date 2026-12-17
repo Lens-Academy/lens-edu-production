@@ -1,6 +1,6 @@
 ---
 id: 73ed07c1-f1b1-4b05-a893-029392ff16bc
-priority: high
+priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -55,11 +55,11 @@ How well could you explain the worry that humans could lose control to AI gradua
 - [[AI scenarios]]
 
 ## Lenses
-Most stories of AI catastrophe have a moment when control is lost: a misaligned AI seizes it, or a small group grabs it. Could control slip away with no such moment? Start with the 2025 paper that named this worry, and read the Executive Summary, Section 1 and Section 5 ("Mutual Reinforcement"). Notice what the authors call "implicit" alignment, and look in Section 5 for why the economy, states and culture might not keep each other in check. Sections 3.1 and 4.1 show what culture and states now get from people.
+Most stories of AI catastrophe have a moment when control is lost: a misaligned AI seizes it, or a small group grabs it. Could control slip away with no such moment? Start with the 2025 paper that named this worry, and read the Executive Summary, Section 1 and Section 5 ("Mutual Reinforcement"). The authors argue that the economy, states and culture now serve people largely because they depend on people taking part, which they call "implicit" alignment. Section 5 argues that once AI makes people less needed, these systems might stop keeping each other in check. Sections 3.1 and 4.1 show what culture and states now get from people.
 
 - [[../Lenses/1-gradual-disempowerment-systemic-existential-risks-from-incremental-ai-development|Gradual Disempowerment (Kulveit et al.)]]
 
-The worry has an earlier form. If you haven't read Paul Christiano's "What failure looks like", or don't remember it, read Part I, "You get what you measure". Notice why he expects no moment when people agree that things have gone wrong.
+The worry has an earlier form. If you haven't read Paul Christiano's "What failure looks like", or don't remember it, read Part I, "You get what you measure". He expects no moment when people agree that things have gone wrong, because the measures we can see keep looking good while what we care about slips away.
 
 - Optional: [[../Lenses/greaterwrong-what-failure-looks-like|What failure looks like (Paul Christiano)]]
 
@@ -123,8 +123,8 @@ shuffle:: true
 id:: 02f59bf6-dd89-44f2-b123-b12fabf7e00f
 content:: Over two decades, banks, insurers and then financial regulators hand more of their decisions to AI systems, each step approved because it cuts costs and errors. The AI systems do what their operators ask. In the end the rules of the financial system are written and enforced by AI systems that no official understands well enough to change, and citizens have no effective say over the rules. Did control pass in a single takeover, in many separate handoffs, or some other way? Which kinds of safeguard could have stopped the process, given your answer? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 40: Many separate handoffs: each was a reasonable decision by those in charge, no one chose the overall outcome, and no AI or group seized control.
-- 60: What it means for safeguards, any one of: safeguards that look for one bad actor or one event (detecting an AI trying to seize power, preventing a coup, shutting down a rogue system, making each AI obey its operator) wouldn't have been triggered, since every step was approved and the AIs did as asked; stopping it would need something that tracks or limits the cumulative shift across many decisions, such as measuring how much is handed to AI, keeping people able to understand and override the systems, or coordination to resist the pressure to automate.
+- 20: Many separate handoffs: each was a reasonable decision by those in charge, no one chose the overall outcome, and no AI or group seized control.
+- 80: What it means for safeguards, any one of: safeguards that look for one bad actor or one event (detecting an AI trying to seize power, preventing a coup, shutting down a rogue system, making each AI obey its operator) wouldn't have been triggered, since every step was approved and the AIs did as asked; stopping it would need something that tracks or limits the cumulative shift across many decisions, such as measuring how much is handed to AI, keeping people able to understand and override the systems, or coordination to resist the pressure to automate.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Many handoffs: each one was a sensible, approved decision, and no one seized anything. So safeguards that watch for an AI or a group grabbing control wouldn't have fired; you'd need something that tracks how much is being handed over across all those decisions."
@@ -159,11 +159,11 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It's a fair point: a slow change gives time to study it and pass laws, and AI advisers could help. But each step looks sensible and the economy looks great, and anyone who holds back is outcompeted, so noticing may not be enough to stop it."
 
 #### Question: Choice
-id:: 391156ec-151d-42b6-905f-2a9adcd74a8d
-content:: Some critics argue that gradual disempowerment is a serious risk mainly when AI systems are misaligned or when a small group uses AI to concentrate power. If these critics are right, what follows for safety work?
+id:: 185488e2-a57c-4657-bd1c-b7cb9357ebf3
+content:: Some critics argue that the convincing versions of the gradual disempowerment story really depend on AI being misaligned or on a small group seizing power. Which scenario would people who hold the worry offer to show it doesn't?
 options::
-- [x] Work on those two problems would also deal with most of this risk
-- Gradual disempowerment would need safeguards of its own beyond those two areas
-- Gradual loss of control would be impossible while AI systems obey their operators
-- The remaining risk would mostly concern jobs, so labour policy would be the main response
+- [x] Every AI obeys its operator and no group seizes power, yet states and firms stop needing people
+- A small group uses obedient AI systems to take over the government and rule without elections
+- AI systems hide their real goals from their makers until they are able to take control
+- Many people lose their jobs to AI, but governments pay them enough to live comfortably
 shuffle:: true

@@ -46,9 +46,9 @@ When two well-informed people disagree about AI risk, how easily can you find wh
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Risk argument structure]]
+- [[Risk argument structure]]
 - [[Finding cruxes]]
-- [[../_deprecated/Context Accelerator LOs/Alignment difficulty debate]]
+- [[Alignment difficulty debate]]
 
 ## Lenses
 People who work on AI safety disagree sharply about how risky AI is and what to do about it. Start with the next lens: a talk by Jesse Hoogland of Timaeus, who borrows a split from geology, catastrophist versus uniformitarian, to map the field. He names the core crux, how discontinuous AI progress is, and shows how each side sees risk. Read or watch from "It's two centuries later", where it turns from geology to AI, up to where he moves on to concrete research agendas.

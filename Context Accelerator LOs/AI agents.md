@@ -60,7 +60,7 @@ How well do you know how AI agents work, what they're used for today, and why th
 - [[Agents and goals]]
 
 ## Lenses
-An AI agent is a language model set up to act, not just answer. Start with Ethan Mollick's mid-2026 guide to the agent products anyone can buy. The lens shows it from the start to the end of "Giving an AI YOUR computer". Notice what the agents can reach and when they must ask first.
+An AI agent is a language model set up to act, not just answer. Start with Ethan Mollick's mid-2026 guide to the agent products anyone can buy. The lens shows it from the start to the end of "Giving an AI YOUR computer".
 
 - [[../Lenses/Mollick - Agents on their computers and on yours|An opinionated guide to which AI to use to do stuff (One Useful Thing)]]
 
@@ -68,7 +68,7 @@ Anthropic's late-2024 guide for developers gives the engineers' definition of an
 
 - Optional: [[../Lenses/anthropic-building-effective-ai-agents|Building Effective Agents (Anthropic)]]
 
-Rob Wiblin reviews tests of AI running whole jobs, from a simulated vending machine to real shops. The lens shows the stretch from 25:50 ("A different test that does try to imagine an entire job") to 33:48, where Exhibit 6 begins. Notice the kinds of mistake that pile up over weeks of work.
+Rob Wiblin reviews tests of AI running whole jobs, from a simulated vending machine to real shops. The lens shows the stretch from 25:50 ("A different test that does try to imagine an entire job") to 33:48, where Exhibit 6 begins. The AI-run shop and café exist and roughly work, but make odd mistakes, such as forgetting to order the day's supplies.
 
 - [[../Lenses/Wiblin - Tests of AI running whole jobs (video only)|What the hell happened with AGI timelines in 2026? (80,000 Hours)]]
 
@@ -167,7 +167,7 @@ A passing answer could be: "It lost track of the instruction. After hundreds of 
 
 #### Question: Choice
 id:: bcd604b6-7997-4935-b420-3e03427be9ce
-content:: An agent runs the ordering for a small online shop over several weeks. One morning it submits an order for the shop's best-selling item, but the supplier's website replies with an error page. The agent records the order as placed. Over the next week it tells customers the item is on its way and plans its other orders around the delivery. Which reason agents fail on long tasks best explains this?
+content:: An agent runs the ordering for a small online shop over several weeks. One morning it submits an order for the shop's best-selling item, but the supplier's website replies with an error page. The agent records the order as placed. Over the next week it tells customers the item is on its way and plans its other orders around the delivery. What went wrong?
 options::
 - [x] It missed that a step had gone wrong, then built on the error
 - It lost track of earlier work as the task outgrew its context
@@ -176,7 +176,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 854f69f6-7303-40a6-925f-23ad26e91934
-content:: A company asks an AI agent to cut its cloud storage bill. The agent finds a large storage area that nobody has opened in a year and deletes it. It held the only copy of records the company must keep for its auditors; staff knew this, but it was written nowhere the agent could see. Which reason agents fail on long tasks best explains this? And what would have to change for an agent to avoid this kind of failure? Answer in a sentence or two.
+content:: A company asks an AI agent to cut its cloud storage bill. The agent finds a large storage area that nobody has opened in a year and deletes it. It held the only copy of records the company must keep for its auditors; staff knew this, but it was written nowhere the agent could see. What made the agent go wrong here? And what would have to change for an agent to avoid this kind of failure? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 40: Missing context: the task depended on knowledge nobody had written down or given the agent. Accept a description without the label. Doesn't count if the answer says it lost track of an instruction (it was never told) or deliberately ignored the company's interests.
 - 60: Any one of: people supply the knowledge (write the rule down, give the agent access to the records policy or a list of what must be kept); the agent asks a person before acting on things it can't check, such as deleting data; or the set-up requires a person's approval for deletions or other actions that can't be undone. Doesn't count if the only change is a more capable model or the agent checking its own work more carefully, with no source for the missing knowledge or no person in the loop.

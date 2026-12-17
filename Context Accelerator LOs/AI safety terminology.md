@@ -59,7 +59,7 @@ The Atlas uses "AI safety" in a broad sense. Next, in a March 2024 piece, Semafo
 
 - [[../Lenses/albergotti-the-risks-of-expanding-the-definition-of-ai-safety|The risks of expanding the definition of 'AI safety' (Semafor)]]
 
-If "AI security" is unfamiliar, read the UK government's February 2025 announcement renaming its AI Safety Institute. Here "security" means guarding against AI being used for attacks and crime, not only protecting AI systems, and the announcement says which risks the renamed institute leaves aside.
+If "AI security" is unfamiliar, read the UK government's February 2025 announcement renaming its AI Safety Institute. Here "security" means guarding against AI being used for attacks and crime, not only protecting AI systems, and the announcement says the renamed institute won't focus on bias or freedom of speech.
 
 - Optional: [[../Lenses/technology-tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change|Tackling AI security risks (GOV.UK)]]
 
@@ -78,8 +78,8 @@ None of these labels has fixed edges, so look past the name to the work. The car
 id:: 302e6171-cdc6-4405-846a-290e7e226a3e
 level:: basic
 content:: "AI safety", "AI ethics" and "responsible AI" are often used for overlapping work. What does each usually refer to, and which kind of group mainly uses it?
-example-answer:: AI safety means preventing harm from AI; the catastrophic-risk community and frontier labs' safety teams mainly mean catastrophic harm from advanced AI, though governments and companies also use it for almost any AI harm. AI ethics is the label of many academics and civil-society groups working on harms from AI already in use, such as bias and lack of accountability. Responsible AI is the term companies and governments use for the principles, review processes and compliance that govern how they build and use AI.
-assessment-instructions:: Target mental model: AI safety is work to prevent harm from AI; the catastrophic-risk community and frontier labs' safety teams mainly mean preventing catastrophic harm from advanced AI, but governments and companies also use the term for any AI harm or for keeping products from giving harmful outputs. AI ethics is used mainly by academics and civil society working on harms from AI already in use, such as bias, unfairness, privacy and accountability. Responsible AI is used mainly by companies and governments for the principles, governance and compliance that shape how AI is built and used.
+example-answer:: AI safety means preventing harm from AI; the catastrophic-risk community and frontier labs' safety teams mainly mean catastrophic harm from advanced AI, though governments and companies also use it for almost any AI harm. AI ethics is the label of many academics and civil-society groups working on harms from AI already in use, such as bias and lack of accountability; the term also covers wider questions, such as how AI systems should reason about right and wrong. Responsible AI is the term companies and governments use for the principles, review processes and compliance that govern how they build and use AI.
+assessment-instructions:: Target mental model: AI safety is work to prevent harm from AI; the catastrophic-risk community and frontier labs' safety teams mainly mean preventing catastrophic harm from advanced AI, but governments and companies also use the term for any AI harm or for keeping products from giving harmful outputs. AI ethics is used mainly by academics and civil society working on harms from AI already in use, such as bias, unfairness, privacy and accountability; the term also covers wider questions, such as how AI systems should reason about right and wrong. Responsible AI is used mainly by companies and governments for the principles, governance and compliance that shape how AI is built and used.
 
 #### Question: Choice
 id:: 48e2178b-78c9-4fc3-b20a-d6ef3fc8f84f

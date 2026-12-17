@@ -9,7 +9,7 @@ tags:
 ---
 #### Text
 content::
-TBD
+In this short video, Rob Miles offers a useful intuition pump for thinking about differences in information processing speeds.
 
 #### Video
 source:: [[../video_transcripts/robert-miles-ai-safety-to-ai-well-be-like-plants]]
