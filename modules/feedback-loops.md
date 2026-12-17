@@ -61,7 +61,7 @@ sidebar_author:: Rob Miles
 optional:: true
 #### Video
 source:: [[../video_transcripts/computerphile-ai-self-improvement]]
-to:: 6:32
+show:: start-6:32
 
 # Lens:
 optional:: true

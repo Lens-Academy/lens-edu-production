@@ -10,8 +10,7 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-skills-of-a-time-lord]]
-from:: 0:00
-to:: 9:39
+show:: 0:00-9:39
 
 #### Text
 content::

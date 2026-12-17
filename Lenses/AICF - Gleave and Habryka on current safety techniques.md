@@ -14,8 +14,7 @@ You will watch about 22 minutes in two parts: the moderator's setup and Gleave's
 
 #### Video
 source:: [[../video_transcripts/far-ai-are-current-ai-safety-techniques-enough-adam-gleave-far-ai-oliver-habryka-lightcone]]
-from:: 1:11
-to:: 10:24
+show:: 1:11-10:24
 
 #### Question: Open
 id:: 0a9a3cb3-f0b2-49ad-b3d3-480770d6de0b
@@ -26,8 +25,7 @@ assessment-instructions:: Score out of 100. Context for grading: in a 2026 FAR.A
 feedback-instructions:: The learner just watched the moderator's setup and Adam Gleave's opening in the FAR.AI debate and is stating Gleave's main claim from memory. Gleave's main points: the incident was preventable at three layers (fixing the misalignment, control such as monitoring, and incident response), none of this needed a research breakthrough, the gap is between research and how developers implement it, and careful use of existing techniques could bring his P(doom) from about 15 percent to under 2 percent up to clearly superhuman systems. He also points to the lab boasting about a cyber benchmark six weeks after the incident as a sign that incentives point the wrong way. Give a brief, honest mirror: say what they got right without inflation, name the most important missing point in one sentence, and correct any error in one sentence. One turn only, 50 to 100 words, no lists, no generic praise. Tell them to watch Habryka's reply next.
 
 #### Video
-from:: 10:24
-to:: 23:02
+show:: 10:24-23:02
 
 #### Question: Open
 id:: ec6518a0-c0ab-4c50-ab77-b72a12ec454f

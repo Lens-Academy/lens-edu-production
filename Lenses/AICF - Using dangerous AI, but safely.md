@@ -17,7 +17,7 @@ Robert Miles explains the idea behind AI control and walks through the experimen
 
 #### Video
 source:: [[../video_transcripts/robert-miles-ai-safety-using-dangerous-ai-but-safely]]
-to:: 4:40.3
+show:: start-4:40.3
 
 #### Question: Open
 id:: 81d7dd3e-5283-45b5-8441-20f408005afd
@@ -47,8 +47,7 @@ content::
 \## Part 3: the first protocols
 
 #### Video
-from:: 12:50
-to:: 17:41.2
+show:: 12:50-17:41.2
 
 #### Question: Open
 id:: 3794863c-f23b-460a-bf24-a5fe3bf18066
@@ -83,8 +82,7 @@ content::
 \## Part 4: using the trusted model as a monitor
 
 #### Video
-from:: 17:16.8
-to:: 21:07.9
+show:: 17:16.8-21:07.9
 
 #### Text
 content::
@@ -109,8 +107,7 @@ content::
 \## Part 5: using the untrusted model as a monitor
 
 #### Video
-from:: 20:54.8
-to:: 27:39.1
+show:: 20:54.8-27:39.1
 
 #### Text
 content::
@@ -143,8 +140,7 @@ content::
 \## Part 6: where this leaves us
 
 #### Video
-from:: 27:39.1
-to:: 29:31
+show:: 27:39.1-29:31
 
 #### Question: Open
 id:: 01221594-0cd4-48e7-9159-e0864105e7a0

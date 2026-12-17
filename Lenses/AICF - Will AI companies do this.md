@@ -19,9 +19,7 @@ Two terms from the interview:
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-controlling-ai-that-wants-to-take-over-so-we-can-use-it-anyway-buck-shlegeris]]
-from:: 61:14.6
-to:: 77:43.6
-skip:: 64:45.7-77:04.4
+show:: 61:14.6-64:45.7, 77:04.4-77:43.6
 
 #### Question: Open
 id:: 5329100b-6c43-4b3a-9d84-0dc0dac6ce6e

@@ -8,4 +8,4 @@ tutor_minutes: 0
 
 #### Video
 source:: [[../video_transcripts/dwarkesh-patel-why-i-dont-think-agi-is-right-around-the-corner]]
-to:: 7:42
+show:: start-7:42

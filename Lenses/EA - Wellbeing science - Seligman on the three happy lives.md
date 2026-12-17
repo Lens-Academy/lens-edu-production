@@ -14,8 +14,7 @@ Martin Seligman is a psychologist at the University of Pennsylvania and a former
 
 #### Video
 source:: [[../video_transcripts/authentic-happiness-martin-seligman-the-new-era-of-positive-psychology]]
-from:: 5:39.4
-to:: 20:31
+show:: 5:39.4-20:31
 
 #### Text
 content::

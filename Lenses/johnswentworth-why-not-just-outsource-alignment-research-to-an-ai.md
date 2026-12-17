@@ -12,8 +12,7 @@ to:: "I recommend it as a warmup for this post:"
 
 #### Video
 source:: [[../video_transcripts/lauris-beinerts-the-expert-short-comedy-sketch]]
-from:: 0:00
-to:: 7:24
+show:: 0:00-7:24
 
 #### Article
 from:: "> The Client: “We need you to draw seven red lines"

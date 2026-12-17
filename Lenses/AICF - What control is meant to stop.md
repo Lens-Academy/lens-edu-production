@@ -20,8 +20,7 @@ If you would rather read than watch, click the transcript button beside any vide
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-controlling-ai-that-wants-to-take-over-so-we-can-use-it-anyway-buck-shlegeris]]
-from:: 1:51.7
-to:: 5:46.0
+show:: 1:51.7-5:46.0
 
 #### Question: Open
 id:: 275d1dc8-c89d-4791-8e13-7c95c310c401

@@ -16,8 +16,7 @@ A participant has just spoken. You have about three seconds to choose what to do
 
 #### Video
 source:: [[../video_transcripts/lens-academy-taking-shares]]
-from:: 0:00
-to:: 7:30
+show:: 0:00-7:30
 
 #### Text
 content::

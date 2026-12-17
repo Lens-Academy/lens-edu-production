@@ -19,8 +19,7 @@ At the end of a May 2025 talk, Mary Phuong, who works on AI control at Google De
 #### Video
 optional:: true
 source:: [[../video_transcripts/far-ai-mary-phuong-ai-control-addressing-risks-from-agentic-internal-deployments-technical-ai-policy]]
-from:: 13:03.5
-to:: 15:00.5
+show:: 13:03.5-15:00.5
 
 #### Question: Open
 optional:: true

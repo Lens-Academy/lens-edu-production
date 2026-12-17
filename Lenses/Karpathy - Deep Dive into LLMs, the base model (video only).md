@@ -8,5 +8,4 @@ tutor_minutes: 0
 
 #### Video
 source:: [[../video_transcripts/andrej-karpathy-deep-dive-into-llms-like-chatgpt]]
-from:: 42:50.9
-to:: 60:56.6
+show:: 42:50.9-60:56.6

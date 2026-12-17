@@ -10,8 +10,7 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-the-steps-of-facilitation]]
-from:: 0:00
-to:: 12:05
+show:: 0:00-12:05
 
 #### Text
 content::

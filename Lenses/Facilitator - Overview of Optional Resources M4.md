@@ -16,8 +16,7 @@ Optional resources for Module 4, for those who want to go deeper on in-session c
 
 #### Video
 source:: [[../video_transcripts/lens-academy-following-aliveness]]
-from:: 0:00
-to:: 4:43
+show:: 0:00-4:43
 
 #### Text
 content::
@@ -27,8 +26,7 @@ Working with "the delta": the difference between what you expected and what you'
 
 #### Video
 source:: [[../video_transcripts/lens-academy-naming-the-elephant]]
-from:: 0:00
-to:: 5:47
+show:: 0:00-5:47
 
 #### Text
 content::
@@ -38,8 +36,7 @@ Calling out what's unspoken in the space.
 
 #### Video
 source:: [[../video_transcripts/lens-academy-skills-of-a-time-lord]]
-from:: 0:00
-to:: 9:39
+show:: 0:00-9:39
 
 #### Text
 content::
@@ -49,8 +46,7 @@ Modifying exercises for different lengths of time.
 
 #### Video
 source:: [[../video_transcripts/lens-academy-the-steps-of-facilitation]]
-from:: 0:00
-to:: 12:05
+show:: 0:00-12:05
 
 #### Text
 content::

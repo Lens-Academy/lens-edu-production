@@ -75,6 +75,5 @@ Here's an excerpt from a video about what exponential processes feel like.
 
 #### Video
 source:: [[../video_transcripts/ai-in-context-were-not-ready-for-superintelligence]]
-from:: 6:05
-to:: 7:22
+show:: 6:05-7:22
 optional:: true

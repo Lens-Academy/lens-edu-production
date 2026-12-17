@@ -37,8 +37,7 @@ source:: [[../../video_transcripts/kurzgesagt-ai-humanitys-final-invention]]
 optional:: true
 
 ## Video-excerpt
-from:: 0:00
-to:: 5:00
+show:: 0:00-5:00
 
 # Chat: Quiz on Video
 instructions::

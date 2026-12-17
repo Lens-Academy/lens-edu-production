@@ -10,7 +10,7 @@ tutor_minutes: 8
 ---
 #### Video
 source:: [[../video_transcripts/robertmiles-the-other-ai-alignment-problem-mesa-optimizers-and-inner-alignment]]
-to:: 22:18
+show:: start-22:18
 
 #### Question: Open
 id:: ebe44e19-8a2b-4b08-bf00-110fb8ffcc41
