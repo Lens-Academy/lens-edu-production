@@ -51,10 +51,6 @@ content::
 source:: [[../../../video_transcripts/iliad-online-computational-mechanics-xavier-poncini]]
 show:: 27:51-56:34, 1:00:47-1:24:48
 
-#### Video
-source:: [[../../../video_transcripts/iliad-online-computational-mechanics-xavier-poncini]]
-show:: 27:51-56:34, 1:00:47-1:24:48
-
 #### Text
 content::
 \## Further watching
