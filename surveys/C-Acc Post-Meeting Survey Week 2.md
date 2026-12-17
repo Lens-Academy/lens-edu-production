@@ -4,7 +4,7 @@ title: C-Acc Post-Meeting Survey Week 2
 ---
 
 #### Text
-content:: Thanks for coming! Six short questions, about three minutes. Your answers are saved with your name and read by the Lens course team, so we can fix things before your next meeting. We share them with the course writers without names. Your facilitator never sees your name next to anything you write. Submitting also counts toward the survey part of your course score.
+content:: Thanks for coming! Seven short questions, about three minutes. Your answers are saved with your name and read by the Lens course team, so we can fix things before your next meeting. We share them with the course writers without names. Your facilitator never sees your name next to anything you write. Submitting also counts toward the survey part of your course score.
 
 #### Rating
 key:: cacc_meeting_useful
@@ -46,6 +46,15 @@ key:: navigator_feedback
 content:: Is there anything your facilitator could do differently to make these meetings more useful for you?
 description:: Optional. Your facilitator sees a summary of the group's answers once at least 3 people have written something, and the comments themselves, without names, a week after the course ends.
 max-chars:: 1000
+
+#### Choice
+key:: cacc_noticed_change
+content:: Did you notice anything change in this week's session because of last week's feedback?
+options::
+- Yes
+- No
+- Not sure
+required:: true
 
 #### Choice
 key:: cacc_fit_disappointed
