@@ -17,6 +17,10 @@ content::
 content::
 \## The AI safety ecosystem
 
-Work through sections 5.1 to 5.5 of this Lens module. It maps the organisations of the field, how to tell what an organisation actually does, where the money goes, the events and norms of the community, and how to stay informed. About 37 minutes.
+Work through these five sections from a Lens module. They map the organisations of the field, how to tell what an organisation actually does, where the money goes, the events and norms of the community, and how to stay informed. About 37 minutes in all. Each section opens on its own page, so come back here for the next one.
 
-<card>[[../../../modules/C-Acc L1 M5 AI Safety ecosystem]]</card>
+- [5.1 The organisational landscape](https://lensacademy.org/module/c-acc-m5-lvl1/m5-1-organisational-landscape)
+- [5.2 Understanding and evaluating organisations](https://lensacademy.org/module/c-acc-m5-lvl1/m5-2-understanding-and-evaluating-organisations)
+- [5.3 Funding and resource allocation](https://lensacademy.org/module/c-acc-m5-lvl1/m5-3-funding-and-resource-allocation)
+- [5.4 Events and networking culture](https://lensacademy.org/module/c-acc-m5-lvl1/m5-4-events-and-networking-culture)
+- [5.5 Staying informed about AI safety](https://lensacademy.org/module/c-acc-m5-lvl1/m5-5-staying-informed)
