@@ -1,7 +1,8 @@
 ---
 id: '8ba83b4f-e928-4648-8c42-649a592b9ac6'
 title: "Week 1: Writing sample assignment (optional)"
-duration_minutes: 40
+tldr: "Write the first notes for your track: explain an idea from this week, pin down something you do not understand, test your project idea against different views of AI risk, or plan your four conversations."
+duration_minutes: 180
 tags:
   - wip
 ---
@@ -118,7 +119,7 @@ optional:: true
 
 </callout>
 
-<callout title="Track 4. I tried explaining AI safety" tone="blue" collapse="closed">
+<callout title="Track 4. My attempt to explain AI safety to others" tone="blue" collapse="closed">
 
 #### Text
 content::

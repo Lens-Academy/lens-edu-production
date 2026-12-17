@@ -1,7 +1,7 @@
 ---
 title: "the void"
 author:
-  - "nostalgebraist"
+  - "[nostalgebraist](https://www.lesswrong.com/users/nostalgebraist)"
 author_url:
   - "https://www.lesswrong.com/users/nostalgebraist"
 source_url: "https://www.tumblr.com/nostalgebraist/785766737747574784/the-void"

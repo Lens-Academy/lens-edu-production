@@ -52,7 +52,7 @@ If someone asked for the theory of change behind a project, how well could you l
 - [[Finding cruxes]]
 
 ## Lenses
-A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. Each time he asks "Concretely, how does one achieve that?" he adds a step, and he names the opposite way of planning.
+A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. Each time he asks "Concretely, how does one achieve that?" he adds a step. He calls the opposite way of planning, forward from what you can do, a "theory of action", and treats it as a mistake.
 
 - [[../Lenses/swartz-theory-of-change-aaron-swartzs-raw-thought|Theory of Change and Backchaining (Aaron Swartz)]]
 
@@ -60,7 +60,7 @@ The next lens, from Charity Entrepreneurship, is about building a chain and chec
 
 - [[../Lenses/alexander-nailing-the-basics-theories-of-change second half|How to build a theory of change (Charity Entrepreneurship)]]
 
-Working backward needs a clear goal, and the goal for AI is distant and unclear. In this short post, Davis Kingsley uses chess to argue for a different approach. He says when he thinks backchaining stops working, and what he suggests doing first.
+Working backward needs a clear goal, and the goal for AI is distant and unclear. In this short post, Davis Kingsley uses chess to argue for a different approach. He argues that backchaining stops working when the goal is too far off to plan back from, and suggests building general advantage first.
 
 - [[../Lenses/kingsley-backchaining-in-strategy|Backchaining in Strategy (LessWrong)]]
 

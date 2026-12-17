@@ -2,7 +2,7 @@
 title: "Janus' Simulators"
 source_url: https://www.astralcodexten.com/p/janus-simulators
 author:
-  - "Scott Alexander"
+  - "[Scott Alexander](https://www.astralcodexten.com/)"
 author_url:
   - "https://www.astralcodexten.com/"
 published: 2023-01-26

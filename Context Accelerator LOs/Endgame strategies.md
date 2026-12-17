@@ -61,11 +61,11 @@ Ryan Greenblatt picks a different plan depending on how much political will ther
 
 - [[../Lenses/greenblatt-plans-a-b-c-and-d-for-misalignment-risk|Plans A, B, C, and D for misalignment risk (Redwood Research)]]
 
-Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudkowsky's answer, read only points 5 to 7 in "Section A", where he also explains why he doesn't actually advocate his own example.
+Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudkowsky's answer, read only points 5 to 7 in "Section A", where he also says that his own example, burning all GPUs, is an illustration of the power needed and not a plan he advocates.
 
 - Optional: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]
 
-Other plans rest on governments. If a global halt, a US national project or deterrence by sabotage is new to you, read MIRI's "Executive Summary" from "Off Switch and Halt" to the table in "Outlook". MIRI favours the halt, and the summary says what has to go right in each scenario.
+Other plans rest on governments. If a global halt, a US national project or deterrence by sabotage is new to you, read MIRI's "Executive Summary" from "Off Switch and Halt" to the table in "Outlook". MIRI favours the halt.
 
 - Optional: [[../Lenses/barnett-ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions|AI Governance to Avoid Extinction (MIRI)]]
 

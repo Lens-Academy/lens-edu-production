@@ -11,7 +11,7 @@ People often assume that an AI smart enough to be dangerous would also be smart 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what the orthogonality thesis claims, using the difference between intelligence and final goals.
 - When asked, say in a sentence or two why the thesis says "almost any" goal rather than any goal, giving one kind of goal that its proponents accept may not combine with every level of intelligence.
-- When asked, say in a sentence or two why the thesis is a claim about what is possible rather than what is likely, and what question it leaves to arguments about how AI systems are built and trained.
+- When asked, say in a sentence or two why showing that a goal is possible for a highly intelligent mind doesn't show that such a mind is likely to have it, and what question that leaves to arguments about how AI systems are built and trained.
 - When asked, say in two or three sentences what people who make AI risk arguments use the thesis to show, including what it implies about whether an AI with good goals is possible.
 - Given a claim that a sufficiently intelligent AI would have some particular final goal, good or bad, say what the thesis implies about the claim and what further argument the claim would need. For example: "a superintelligence would value knowledge for its own sake", or "any superintelligence will end up wanting only to survive".
 - Given one of the **common misreadings**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
@@ -33,7 +33,7 @@ People often assume that an AI smart enough to be dangerous would also be smart 
 
 ## Self-check
 How well could you explain the orthogonality thesis, and what it does and doesn't imply about the goals of advanced AI?
-- I could explain it to a skeptic, correct common misreadings of it, and answer the main objections to it. → mastered
+- I could explain it to a skeptic, answer the main objections to it, and say what other premises the AI risk argument needs alongside it. → mastered
 - I know roughly what it claims, but I'd struggle with the objections or with what it leaves open. → check
 - I've heard of it, but I couldn't explain it. → prime
 - It's new to me. → learn
@@ -76,7 +76,7 @@ assessment-instructions:: Target mental model: Intelligence (skill at prediction
 id:: 6e2714e5-74ec-48a8-a93b-c267b01fa07c
 content:: A journalist writes: "According to the orthogonality thesis, an advanced AI will probably end up with some random, alien goal, since almost all possible goals are alien to us." How far does the thesis support this? And what decides which goals a trained AI actually ends up with? Answer in a sentence or two for each.
 assessment-instructions:: Score out of 100.
-- 50: The thesis doesn't support the "probably": it says only that almost any goal is possible at any level of intelligence, not which goals are likely, so it gives no reason by itself to expect random or alien goals. Accept answers adding that other arguments might still make unintended goals likely, as long as they don't credit that to the thesis. Doesn't count if it says the thesis does make random or alien goals likely.
+- 50: The thesis isn't enough to support the "probably": it rules out that such goals are impossible for an advanced AI, but it says nothing about which goals are likely, so by itself it gives no reason to expect random or alien goals. Accept answers adding that other arguments might still make unintended goals likely, as long as they don't credit that to the thesis. Doesn't count if it says the thesis does make random or alien goals likely.
 - 50: What it depends on: how the system is built and trained, any one of: its training data, the objective or reward it is trained on, the training methods, the developers' choices, or the pressures that select which systems get built. Accept "that is a separate question, answered by arguments about training" if the answer names training or design as what settles it.
 
 If the answer is correct by a route these elements don't list, give it full marks.

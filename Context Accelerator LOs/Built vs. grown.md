@@ -61,7 +61,7 @@ How well could you explain how a modern AI system's behavior comes about, and ho
 - [[Machine learning]]
 
 ## Lenses
-Ordinary software does what its programmers wrote. Modern AI is made differently: developers set up the conditions, and training produces the rest. Start with this essay by Eliezer Yudkowsky and Nate Soares. It's adapted from their book, which argues that superintelligence built with today's methods would kill everyone. They say which parts of an AI engineers make and understand, and why they compare the numbers inside an AI to a person's DNA.
+Ordinary software does what its programmers wrote. Modern AI is made differently: developers set up the conditions, and training produces the rest. Start with this essay by Eliezer Yudkowsky and Nate Soares. It's adapted from their book, which argues that superintelligence built with today's methods would kill everyone. They argue that engineers understand the process that grows an AI, but not the numbers it produces: like a person's DNA, the numbers are in plain view, yet reading them doesn't tell you how the AI will think or act.
 
 - [[../Lenses/AI Is Grown, Not Built|AI Is Grown, Not Built (The Atlantic)]]
 

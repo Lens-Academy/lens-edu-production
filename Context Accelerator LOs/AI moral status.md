@@ -19,8 +19,8 @@ Some AI companies have started taking steps for their models' welfare, while oth
 - moral status (being a moral patient)
 - consciousness (there being something it is like to be the system)
 - sentience (the capacity for experiences that feel good or bad)
-- agency as a possible basis for moral status without consciousness
-- AI welfare (model welfare)
+- agency (having goals and preferences of one's own), which some think could ground moral status without consciousness
+- AI welfare, or model welfare (how well things go for an AI system, if it has interests, and the steps taken to protect them)
 
 **Kinds of evidence:**
 - what models say about their own experiences
@@ -30,7 +30,7 @@ Some AI companies have started taking steps for their models' welfare, while oth
 
 **Views on AI moral status:**
 - that current systems are probably not conscious, but future ones could be
-- that consciousness depends on biology, so AI built on computers can't have it
+- that consciousness is tied to biology, so AI running on computers is unlikely to have it, or can't
 - that the uncertainty is reason enough to take cheap precautions now
 - that AI which seems conscious is a danger because it misleads people, whatever the truth
 
@@ -64,15 +64,15 @@ How well could you explain the debate over whether AI systems could have experie
 - [[AI alignment]]
 
 ## Lenses
-Could an AI system be someone rather than something, and how would we tell? Start with this 2024 profile from 80,000 Hours. Read from "Humanity may soon grapple with many AI systems that could be conscious" to the end of "We don't know how to assess the moral status of AI systems". It separates consciousness, sentience and agency, and explains why it puts little weight on what models say about themselves.
+Could an AI system be someone rather than something, and how would we tell? Start with this 2024 profile from 80,000 Hours. Read from "Humanity may soon grapple with many AI systems that could be conscious" to the end of "We don't know how to assess the moral status of AI systems". It separates consciousness, sentience and agency, and puts little weight on what models say about themselves, since they learn to talk about inner states from human writing.
 
 - [[../Lenses/fenwick-moral-status-of-digital-minds|Moral status of digital minds (80,000 Hours)]]
 
-Researchers disagree about what to do while the question is open. Robert Long, lead author of "Taking AI Welfare Seriously", makes the case for acting now. Read his post if the argument is new to you; he explains why he thinks neither kind of mistake is the cautious one.
+Researchers disagree about what to do while the question is open. Robert Long, lead author of "Taking AI Welfare Seriously", makes the case for acting now. Read his post if the argument is new to you; he argues that neither kind of mistake, wrongly granting moral status or wrongly denying it, is the cautious one.
 
 - Optional: [[../Lenses/long-we-should-take-ai-welfare-seriously|We should take AI welfare seriously (Experience Machines)]]
 
-Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose it; it sets out whose wellbeing he is most concerned about.
+Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose it. His central worry is that many people will come to believe AI is conscious and campaign for AI rights and welfare.
 
 - Optional: [[../Lenses/mustafa-suleyman-we-must-build-ai-for-people-not-to-be-a-person|We must build AI for people; not to be a person (Mustafa Suleyman)]]
 
@@ -143,13 +143,13 @@ options::
 shuffle:: true
 
 #### Question: Choice
-id:: 846d462d-9a58-4421-95b4-cb77749b5834
-content:: A researcher who takes the precautionary view on AI welfare puts the chance that a particular deployed model is sentient at about 5%. What does that view imply about low-cost steps to protect the model's welfare?
+id:: cefa9ade-d9be-4c34-86b5-cfb930d90055
+content:: A researcher puts the chance that a particular deployed model is sentient at about 5%. Even so, she argues that its developer should take some low-cost steps to protect the model's welfare now. Which reasoning fits her view?
 options::
-- [x] Take them now, since a modest chance matters when the steps are cheap
-- Treat it fully as a moral patient, since any real chance requires that
-- Wait until the model is more likely than not to be sentient
-- Wait until reliable scientific tests for sentience have been developed
+- [x] A modest chance of a serious harm is worth acting on when the steps cost little
+- Any real chance of sentience means the model has full moral status
+- Taking the steps will help show whether the model is sentient
+- The steps will make users trust the developer's safety claims more
 shuffle:: true
 
 #### Question: Open

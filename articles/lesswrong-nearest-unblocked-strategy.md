@@ -1,7 +1,7 @@
 ---
 title: "Nearest unblocked strategy"
 author:
-  - "Eliezer Yudkowsky"
+  - "[Eliezer Yudkowsky](https://www.yudkowsky.net/)"
 author_url:
   - "https://www.yudkowsky.net/"
 source_url: "https://www.lesswrong.com/w/nearest-unblocked-strategy"

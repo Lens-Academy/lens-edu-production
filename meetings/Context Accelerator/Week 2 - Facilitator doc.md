@@ -16,7 +16,7 @@ title: Context Accelerator Week 2 Facilitator Doc
 - Open the facilitator tools page: [https://lensacademy.org/navigate](https://lensacademy.org/navigate).
 - Do Week 2, Level 1 of the Context Accelerator yourself, and check you can do its learning outcomes.
 - Read the case task and all five cases in the Cases tab of the meeting doc, so you know roughly what each applicant argues and how hard it is. Then read "About the cases" below.
-- Post the cases in your group's Slack channel and ask people to choose one before the meeting (see "Teams and cases" below).
+- Remind your group in Slack to read the cases in the course (2.6 Prepare for Meeting 2) and choose one before the meeting (see "Teams and cases" below).
 - Plan your introduction: why we're here today, what we'll do, and a reminder of the discussion norms, in your own words.
 
 **5 minutes before**

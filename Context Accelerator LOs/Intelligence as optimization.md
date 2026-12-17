@@ -55,11 +55,11 @@ Many arguments about AI risk rest on a particular picture of intelligence: not s
 
 - [[../Lenses/Optimization and the Singularity|Optimization and the Singularity]]
 
-In the next post, Yudkowsky turns this idea into a definition of intelligence. He explains what Deep Blue, the beaver and evolution each lack, and why he divides by the resources used.
+In the next post, Yudkowsky turns this idea into a definition of intelligence. Deep Blue and the beaver each optimize in only one domain, while evolution works across many but wastefully, which is why he divides by the resources used.
 
 - [[../Lenses/Efficient Cross-Domain Optimization|Efficient Cross-Domain Optimization]]
 
-The Level 1 reading on what we mean by intelligence set this definition beside others, such as Legg and Hutter's and Chollet's. Proponents of the optimization framing draw a conclusion about the human range: on the scale of possible minds, the village idiot and Einstein sit close together. In the next post, Scott Alexander lays out this argument, then weighs it against how chess programs actually improved. He sets out what each of his theories would imply for how quickly AI moves through the human range.
+The Level 1 reading on what we mean by intelligence set this definition beside others, such as Legg and Hutter's and Chollet's. Proponents of the optimization framing draw a conclusion about the human range: on the scale of possible minds, the village idiot and Einstein sit close together. In the next post, Scott Alexander lays out this argument, then weighs it against how chess programs actually improved.
 
 - [[../Lenses/alexander-where-the-falling-einstein-meets-the-rising-mouse|Where The Falling Einstein Meets The Rising Mouse (Slate Star Codex)]]
 

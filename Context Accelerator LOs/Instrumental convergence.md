@@ -52,11 +52,11 @@ How well could you explain why AI systems with very different goals might all tr
 - [[Orthogonality thesis]]
 
 ## Lenses
-The video by Rob Miles in this module's first level introduced the idea that some subgoals help with almost any final goal. Nick Bostrom's paper gives the classic statement of it. Read section 2, "Instrumental convergence", and the Conclusions; notice how strong a claim he makes, and when he thinks a subgoal isn't worth pursuing.
+The video by Rob Miles in this module's first level introduced the idea that some subgoals help with almost any final goal. Nick Bostrom's paper gives the classic statement of it. The lens shows section 2, "Instrumental convergence", and the Conclusions. He claims only that these subgoals would be pursued by agents with a wide range of final goals, and gives cases where one isn't worth pursuing.
 
-- [[../Lenses/bostrom-the-superintelligent-will-motivation-and-instrumental-rationality-in-advanced-artificial-agents|The Superintelligent Will (Nick Bostrom)]]
+- [[../Lenses/Bostrom - Instrumental convergence (section 2 and Conclusions)|The Superintelligent Will (Nick Bostrom)]]
 
-Katja Grace of AI Impacts sets out doubts about the standard argument for AI risk. Read the three sections in the lens, and notice that she questions how strong the incentives that Bostrom describes are in practice, not whether they exist.
+Katja Grace of AI Impacts sets out doubts about the standard argument for AI risk. Read the three sections in the lens. She questions how strong the incentives that Bostrom describes are in practice, not whether they exist.
 
 - [[../Lenses/Grace - Weaker pressures toward power-seeking|Counterarguments to the basic AI x-risk case (Katja Grace, AI Impacts)]]
 

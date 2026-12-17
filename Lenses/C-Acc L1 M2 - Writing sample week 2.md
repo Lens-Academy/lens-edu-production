@@ -1,6 +1,7 @@
 ---
 id: 'b59ef6d6-7fd9-49b4-bccb-5741139e6c3a'
 title: "Week 2: Writing sample assignment (optional)"
+tldr: "Tracks 1 and 2 repeat last week's task with an idea from this week. Track 3 asks what success would look like for your project, and track 4 asks what you learned from your first two conversations."
 duration_minutes: 180
 tags:
   - wip
@@ -114,7 +115,7 @@ optional:: true
 
 </callout>
 
-<callout title="Track 4. I tried explaining AI safety" tone="blue" collapse="closed">
+<callout title="Track 4. My attempt to explain AI safety to others" tone="blue" collapse="closed">
 
 #### Text
 content::

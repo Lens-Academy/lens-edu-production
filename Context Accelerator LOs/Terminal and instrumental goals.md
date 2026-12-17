@@ -95,16 +95,6 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: a6c5678e-68b8-4d89-91f9-0fa6d5ebc2d9
-content:: A parent works night shifts at a job they dislike, only to pay for their child's medical treatment. If the job were threatened, how hard would you expect them to fight to keep it? And what would lead them to give it up? Answer in a sentence or two for each.
-assessment-instructions:: Score out of 100.
-- 50: They would fight hard, perhaps very hard: a goal held only as a means can be pursued as strongly as the end it serves calls for, and here the end matters a great deal to them. Doesn't count if the answer says they would let the job go easily because they don't value it for itself.
-- 50: What would lead them to give it up, any one of: the treatment no longer needs paying for (it ends, or someone else pays); a better way to pay for it turns up, such as a better-paid or less unpleasant job, or insurance; the job stops being able to pay for it. The point is that they would drop it once it stops serving the end or something serves the end better, not because they care little about it.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Very hard, because their child's treatment depends on it. They'd drop it as soon as the treatment was paid for some other way, or a better job came along."
-
-#### Question: Open
 id:: 05637836-cda0-4e80-b19e-5e050f40d6aa
 content:: Can an agent have more than one terminal goal at the same time? Give an example from a person or an AI system, and say what the agent does when two of its terminal goals conflict. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
@@ -113,15 +103,6 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Yes. A person can value both their health and time with friends for their own sake; when a late night out clashes with sleep, they weigh how much of each they'd lose and sometimes choose one, sometimes the other."
-
-#### Question: Choice
-id:: 83d1fb6f-c590-4f36-bf5c-ad2985896924
-content:: An old man began saving money decades ago to provide for his family. His children are now wealthy, he has far more than he could spend, and the size of his savings makes no difference to how safe he feels. Yet he still saves nearly every penny and is upset by any spending. Which description of his saving fits best?
-options::
-- [x] Saving began as a means for him and has come to be wanted for its own sake
-- Saving is still a means for him, serving the goal he had when he started
-- Saving is a means for him to feeling safe, as money is wanted only for what it brings
-shuffle:: true
 
 #### Question: Open
 id:: a0ded9f5-8a93-4137-85b6-3a4e46de010d

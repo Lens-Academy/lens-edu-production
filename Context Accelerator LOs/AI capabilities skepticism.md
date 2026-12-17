@@ -50,11 +50,11 @@ How well do you know the common arguments that current AI is overhyped?
 - [[AI as normal technology]]
 
 ## Lenses
-The Level 1 reading on the three AI pills was blunt about people who dismiss AI. This node looks more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". The essay shows that the two camps are answering different questions.
+The Level 1 reading on the three AI pills was blunt about people who dismiss AI. Here we look more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts AI's critics into two camps, "AI is fake and sucks" and "AI is real and dangerous", and argues that the first camp is wrong.
 
 - [[../Lenses/newton-the-phony-comforts-of-ai-skepticism|The phony comforts of AI skepticism (Platformer)]]
 
-Within days came a reply from Gary Marcus, a cognitive scientist and leading critic of language models. He says which parts of Newton's description he rejects, restates what he claims about language models, and says whether he thinks AI could be dangerous.
+Within days came a reply from Gary Marcus, a cognitive scientist and leading critic of language models. He rejects being put in the "AI is fake" camp, restates his view that language models won't lead to general AI without new ideas, and says AI is already dangerous.
 
 - [[../Lenses/marcus-hard-forked-casey-newtons-distorted-portrait-of-gary-marcus-and-ai-skepticism|Hard-forked! Casey Newton's distorted portrait of Gary Marcus and AI skepticism (Gary Marcus)]]
 
@@ -100,7 +100,7 @@ A passing answer could be: "It claims language models stitch together word seque
 
 #### Question: Open
 id:: 59e36314-17dd-4cdd-b3c3-ffc5956c0412
-content:: Suppose the critics are right that language models have no real understanding of what they say. How much would that reduce concern that AI agents built on such models could cause serious harm? Give the reason, saying what the potential for harm depends on. Answer in a sentence or two.
+content:: Suppose the critics are right that language models have no real understanding of what they say. How much would that reduce concern that AI agents built on such models could cause serious harm, and why? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Little or not at all, because the potential for harm depends on what a system can do (its capabilities, and the access or power it is given), not on whether it understands in a human sense. Any one of these also counts as the reason: code that breaks into a network does the damage whether or not its writer understood it; a chess engine beats every human without understanding chess the way humans do. Also accept that lacking understanding would matter only insofar as it limits what the systems can do. Doesn't count if the answer says lacking understanding would make such systems much safer.
 
@@ -117,21 +117,11 @@ options::
 - Models produce their reasoning one token at a time, like the rest of their text
 shuffle:: true
 
-#### Question: Choice
-id:: 18a76dce-f05e-4e5f-9909-c62ce7baedc8
-content:: When researchers warn that an AI benchmark may be "contaminated", what problem do they mean?
-options::
-- [x] Its test questions, or close copies of them, were in the model's training data
-- Its answer key contains errors, so some correct answers are marked wrong
-- Its makers report only the best of many runs of each model
-- Its questions are so easy that leading models score near the top
-shuffle:: true
-
 #### Question: Open
 id:: d451b06d-bccf-4a36-a64b-d7d5cd0189d3
-content:: AI benchmark scores have often risen faster than AI's usefulness in real jobs. Apart from test questions leaking into training data, give one reason benchmark scores can overstate real-world ability. Then say what a common version of this skeptical view concludes that the evidence doesn't support. Answer in two or three sentences.
+content:: AI benchmark scores have often risen faster than AI's usefulness in real jobs. Give one reason benchmark scores can overstate real-world ability. Then give one conclusion that people sometimes draw from this, which goes further than the evidence supports. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: A reason, any one of: benchmarks use well-specified tasks with clear, checkable answers, while real work is messy, open-ended or needs context and judgment; real jobs chain many steps over long periods, where errors add up and reliability matters; developers tune models to do well on popular benchmarks; benchmarks test isolated skills, not working inside an organisation with its tools and people.
+- 50: A reason, any one of: test questions, or close copies of them, end up in models' training data; benchmarks use well-specified tasks with clear, checkable answers, while real work is messy, open-ended or needs context and judgment; real jobs chain many steps over long periods, where errors add up and reliability matters; developers tune models to do well on popular benchmarks; benchmarks test isolated skills, not working inside an organisation with its tools and people.
 - 50: The overreach, any one of: that AI capabilities aren't really improving; that benchmark results are meaningless; that the abilities are fake or AI can't do real work. Measures closer to real work have also risen, so overstated scores need discounting, not dismissing.
 
 As of December 2026, independent measures closer to real work, such as METR's measurements of how long the tasks AI agents can complete are, have kept rising, and AI tools are widely used in real software work.

@@ -58,7 +58,7 @@ How well could you explain longtermism, and how it bears on the case for working
 - [[AI-driven economic growth]]
 
 ## Lenses
-Longtermism is the view that positively influencing the long-term future is a key moral priority. Start with Fin Moorhouse's introduction, which sets out the case in three steps and then gives the main objections. Read "The case for longtermism", then "Other definitions and stronger versions", then "Objections". Each objection presses on one step of the argument, and the definitions section explains how strong longtermism goes further than the basic view.
+Longtermism is the view that positively influencing the long-term future is a key moral priority. Start with Fin Moorhouse's introduction, which sets out the case in three steps and then gives the main objections. Read "The case for longtermism", then "Other definitions and stronger versions", then "Objections". Each objection presses on one step of the argument, and the definitions section shows that strong longtermism goes further than the basic view: it holds that in the most important decisions we face, the best options are almost always the ones aimed at the far future.
 
 - [[../Lenses/finm-introduction-to-longtermism|Introduction to Longtermism (EA Forum)]]
 
@@ -77,7 +77,7 @@ You don't have to be a longtermist to work on AI risk. In the next piece, Scott 
 The cards below add the full case for longtermism, and doubts about it from inside effective altruism and from a philosopher outside it.
 
 - Going further: [[../Lenses/EA Intro - What We Owe the Future Chapter 1|What We Owe the Future, Chapter 1]]: William MacAskill's opening chapter makes the three-step case at book length, from "Future People Count" through the size and value of the future to "Our Moment in History".
-- Going further: [[../Lenses/EA Intro - Probably Not a Longtermist|Why I am probably not a longtermist]]: Denise Melchin, from within effective altruism, gives her doubts about the quality and length of the long-term future and about our ability to influence it, and says what would change her mind.
+- Going further: [[../Lenses/EA Intro - Probably Not a Longtermist|Why I am probably not a longtermist]]: Denise Melchin, from within effective altruism, gives her doubts about the quality and length of the long-term future and about our ability to influence it.
 - Going further: [[../Lenses/setiya-the-new-moral-mathematics|The New Moral Mathematics (Boston Review)]]: Kieran Setiya, a philosopher at MIT, reviews MacAskill's case for longtermism. He argues that it rests on a contested claim, that adding people with good lives makes the world better, and that once you accept it, tiny chances of extinction outweigh everything else, even when you are unsure which moral view is right. The lens shows only the parts about longtermism.
 
 ## Tests

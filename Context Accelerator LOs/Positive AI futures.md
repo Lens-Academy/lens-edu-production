@@ -50,15 +50,15 @@ How well do you know what people hope a good future with advanced AI would look 
 - [[AI in science]]
 
 ## Lenses
-What could go right with advanced AI, and should we aim at one picture of it? Start with a sketch by Dario Amodei, Anthropic's CEO, of what powerful AI could do if things go well. Read the opening, up to "Basic assumptions and framework", then section 1, "Biology and health", from "But I think that pessimistic perspective" to the end of the section. Look for what he means by a "compressed 21st century". Section 3, "Economic development and poverty", is optional: read it if you want his picture of abundance.
+What could go right with advanced AI, and should we aim at one picture of it? Start with a sketch by Dario Amodei, Anthropic's CEO, of what powerful AI could do if things go well. Read the opening, up to "Basic assumptions and framework", then section 1, "Biology and health", from "But I think that pessimistic perspective" to the end of the section. By a "compressed 21st century" he means AI bringing 50 to 100 years of progress in biology within 5 to 10 years. Section 3, "Economic development and poverty", is optional: read it if you want his picture of abundance.
 
 - [[../Lenses/amodei-machines-of-loving-grace|Machines of Loving Grace (Dario Amodei)]]
 
-Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts "viatopia" with both utopia and solving problems one at a time. Notice what he thinks a society needs in order to steer, wherever it ends up, and which of Amodei's hopes are on his list too.
+Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts "viatopia", a society on track for a near-best future, whatever that turns out to be, with both utopia and solving problems one at a time.
 
 - [[../Lenses/forethought-what-sort-of-post-superintelligence-society-should-we-aim-for|What sort of post-superintelligence society should we aim for? (Forethought)]]
 
-MacAskill names the long reflection as one form that viatopia could take. If that idea is new to you, watch the end of Toby Ord's talk on The Precipice, from about 16:09 ("What we do with our future is up to us"). Notice what Ord puts first.
+MacAskill names the long reflection as one form that viatopia could take. If that idea is new to you, watch the end of Toby Ord's talk on The Precipice, from about 16:09 ("What we do with our future is up to us"). Ord puts reaching safety first, before the long reflection.
 
 - Optional: [[../Lenses/effective-altruism-the-precipice-existential-risk-and-the-future-of-humanity-toby-ord-ea-global-virtual-2020|The Precipice (Toby Ord, EA Global 2020)]]
 
