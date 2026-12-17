@@ -62,9 +62,7 @@ content::
 
 #### Video
 source:: [[../../../video_transcripts/iliad-online-ai-alignment-introduction-george-robinson]]
-from:: 3:42
-to:: 1:22:45
-skip:: 7:24-16:25, 24:10-44:16, 58:05-1:16:35
+show:: 3:42-7:24, 16:25-24:10, 44:16-58:05, 1:16:35-1:22:45
 
 #### Text
 content::

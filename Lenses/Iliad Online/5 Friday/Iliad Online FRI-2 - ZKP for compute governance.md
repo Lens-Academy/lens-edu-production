@@ -28,9 +28,7 @@ content::
 
 #### Video
 source:: [[../../../video_transcripts/iliad-online-verification-zkp-pierre-peigne-david-zeidler]]
-from:: 0:22
-to:: 1:57:40
-skip:: 6:43-22:47, 54:47-1:13:20
+show:: 0:22-6:43, 22:47-54:47, 1:13:20-1:57:40
 
 #### Text
 content::
