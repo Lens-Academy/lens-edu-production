@@ -8,5 +8,4 @@ tutor_minutes: 0
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-what-the-hell-happened-with-agi-timelines-in-2026]]
-from:: 25:50.5
-to:: 33:48.5
+show:: 25:50.5-33:48.5

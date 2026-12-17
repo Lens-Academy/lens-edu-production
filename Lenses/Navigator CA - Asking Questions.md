@@ -16,8 +16,7 @@ One of the most useful skills in facilitation. Weak questions (*"any thoughts?"*
 
 #### Video
 source:: [[../video_transcripts/jonathan-sandling-my-top-5-questioning-techniques-for-teachers-generate-more-discussion-debate-in-your-lessons]]
-from:: 0:00
-to:: 9:30
+show:: 0:00-9:30
 
 #### Text
 content::

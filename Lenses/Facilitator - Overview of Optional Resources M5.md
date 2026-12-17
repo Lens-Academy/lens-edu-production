@@ -16,8 +16,7 @@ Optional resources for Module 5, for those who want to go deeper on hard moments
 
 #### Video
 source:: [[../video_transcripts/lens-academy-naming-the-elephant]]
-from:: 0:00
-to:: 5:47
+show:: 0:00-5:47
 
 #### Text
 content::

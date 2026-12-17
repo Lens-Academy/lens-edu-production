@@ -10,8 +10,7 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-methods-of-leadership]]
-from:: 0:00
-to:: 9:45
+show:: 0:00-9:45
 
 #### Text
 content::

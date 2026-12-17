@@ -14,8 +14,7 @@ In the second half of the talk from the previous lens, Spira moves from a claim 
 
 #### Video
 source:: [[../video_transcripts/science-and-nonduality-your-nature-is-happiness-rupert-spira]]
-from:: 17:40
-to:: 39:44
+show:: 17:40-39:44
 
 #### Question: Open
 id:: 733a0c25-3353-4132-8235-0b1a0de30048

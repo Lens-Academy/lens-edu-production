@@ -45,8 +45,7 @@ In a 2025 interview, Rob Wiblin of 80,000 Hours asked Buck Shlegeris, who works 
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-controlling-ai-that-wants-to-take-over-so-we-can-use-it-anyway-buck-shlegeris]]
-from:: 98:51.0
-to:: 102:37.5
+show:: 98:51.0-102:37.5
 
 #### Question: Open
 id:: a9909222-3174-464b-b6ce-b2aa408a797b

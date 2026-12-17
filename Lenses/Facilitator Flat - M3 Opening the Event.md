@@ -10,8 +10,7 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-opening-the-event]]
-from:: 0:00
-to:: 5:59
+show:: 0:00-5:59
 
 #### Text
 content::

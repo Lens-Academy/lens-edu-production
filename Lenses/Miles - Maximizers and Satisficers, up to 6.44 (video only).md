@@ -8,5 +8,4 @@ tutor_minutes: 0
 
 #### Video
 source:: [[../video_transcripts/robertmiles-ai-that-doesnt-try-too-hard-maximizers-and-satisficers]]
-from:: 0:00
-to:: 6:44.17
+show:: 0:00-6:44.17

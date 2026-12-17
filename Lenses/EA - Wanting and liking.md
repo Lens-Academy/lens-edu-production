@@ -16,8 +16,7 @@ Two terms you will hear. **Liking** is the pleasure of a reward when you actuall
 
 #### Video
 source:: [[../video_transcripts/neurocracy-dr-kent-berridge-the-difference-between-a-like-and-a-want]]
-from:: 0:00
-to:: 5:58
+show:: 0:00-5:58
 
 <callout title="How far does this apply to people?" tone="amber">
 #### Text

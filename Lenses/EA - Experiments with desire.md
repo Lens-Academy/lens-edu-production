@@ -42,7 +42,7 @@ content::
 
 #### Video
 source:: [[../video_transcripts/ted-a-simple-way-to-break-a-bad-habit-judson-brewer-ted]]
-from:: 3:09
+show:: 3:09-end
 
 #### Text
 content::

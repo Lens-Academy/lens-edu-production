@@ -22,8 +22,7 @@ We end with a parable by Scott Alexander, animated by Rational Animations and na
 
 #### Video
 source:: [[../video_transcripts/rationalanimations-the-goddess-of-everything-else]]
-from:: 0:00
-to:: 15:53
+show:: 0:00-15:53
 
 #### Text
 content::

@@ -14,8 +14,7 @@ To convey that vibe, watch the video about an imagined future where people are f
 
 #### Video
 source:: [[../video_transcripts/tomscott-the-artificial-intelligence-that-deleted-a-century]]
-from:: 0:00
-to:: 6:15
+show:: 0:00-6:15
 
 #### Text
 content::

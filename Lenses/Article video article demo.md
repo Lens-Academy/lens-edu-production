@@ -17,8 +17,7 @@ to:: "irreversible [global catastrophe]"
 
 #### Video
 source:: [[../video_transcripts/kurzgesagt-ai-humanitys-final-invention]]
-from:: 0:00
-to:: 0:30
+show:: 0:00-0:30
 
 %% Article and video source inheritance are separate. The next article segment still remembers the previous article source, even though we put a video in between. %%
 #### Article

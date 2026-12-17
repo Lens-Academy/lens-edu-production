@@ -19,8 +19,7 @@ The four below are about this platform rather than about AI safety, so each take
 
 #### Video
 source:: [[../video_transcripts/kurzgesagt-ai-humanitys-final-invention]]
-from:: 0:00
-to:: 0:45
+show:: 0:00-0:45
 
 #### Question: Choice
 id:: 724ab18c-21f9-45b8-be63-061af6f3477b

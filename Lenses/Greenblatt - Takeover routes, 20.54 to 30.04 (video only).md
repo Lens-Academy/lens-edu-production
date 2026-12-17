@@ -8,5 +8,4 @@ tutor_minutes: 0
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-the-4-most-plausible-ai-takeover-scenarios-ryan-greenblatt-chief-scientist-at-redwood-research]]
-from:: 20:54.72
-to:: 30:04.48
+show:: 20:54.72-30:04.48

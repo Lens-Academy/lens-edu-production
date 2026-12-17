@@ -22,8 +22,7 @@ The last five minutes of a session matter disproportionately. People remember be
 
 #### Video
 source:: [[../video_transcripts/lens-academy-the-elegant-finale]]
-from:: 0:00
-to:: 10:09
+show:: 0:00-10:09
 
 #### Text
 content::

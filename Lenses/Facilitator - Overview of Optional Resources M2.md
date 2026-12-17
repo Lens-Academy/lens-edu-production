@@ -16,8 +16,7 @@ Optional resources for Module 2, for those who want to go deeper on the learning
 
 #### Video
 source:: [[../video_transcripts/osmosis-from-elsevier-blended-learning-flipped-classroom]]
-from:: 0:00
-to:: 6:08
+show:: 0:00-6:08
 
 #### Text
 content::

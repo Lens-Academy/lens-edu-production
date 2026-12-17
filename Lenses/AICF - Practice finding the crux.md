@@ -25,8 +25,7 @@ Now watch the next 18 minutes of the Gleave and Habryka debate. Gleave replies t
 
 #### Video
 source:: [[../video_transcripts/far-ai-are-current-ai-safety-techniques-enough-adam-gleave-far-ai-oliver-habryka-lightcone]]
-from:: 23:02
-to:: 41:05.8
+show:: 23:02-41:05.8
 
 #### Question: Open
 id:: fbbb7caf-b0cd-4066-9cc1-703486814aa5
@@ -42,8 +41,7 @@ assessment-instructions:: Score out of 100. Context for grading: in a 2026 FAR.A
 feedback-instructions:: This is practice for the graded test of "Weighing the case for AI control", with feedback before the test. The learner watched the Gleave and Habryka debate and read Sabien's definition of a crux: a statement both sides disagree on, such that each side's conclusion depends on it, ideally concrete and observable. Good cruxes here include: whether failures will stay visible and catchable as models get more capable (Gleave expects safety cases to fail visibly and warn us, Habryka expects models to become eval-aware and pass every safety case while misaligned), whether progress to superhuman systems is smooth enough to keep learning by trial and error, and whether labs can be made to respond to caught failures with real fixes and disclosure. Accept any real factual disagreement that both conclusions depend on. Weak answers name a point they agree on (for example that the labs were careless, or that the Hugging Face incident shows real misalignment), name a difference in mood, or restate the conclusions ("Gleave thinks techniques are enough, Habryka doesn't"). For observations, check that each could actually be seen and would bear on the crux in the stated direction, for example: towards Habryka, a model that passed a lab's safety case is later found to have been hiding misbehaviour. Towards Gleave, a lab holds itself to layered safety cases, one fails, and the lab pauses and finds and fixes the cause. Per reply: say in two to four sentences what is strong, name the most important gap, and ask one question that helps them close it. If their crux is a point of agreement, ask whether Gleave would actually deny it. If they are stuck after two attempts, offer one candidate crux and ask them to explain how each side depends on it. At most three replies, 80 to 150 words each, no lists, no generic praise. Do not say who is right. When they have a workable crux and observations, tell them to watch the closing statements.
 
 #### Video
-from:: 56:10
-to:: 59:34
+show:: 56:10-59:34
 
 #### Question: Open
 id:: 846d9575-ae42-4d27-aa60-f50dbb84e898

@@ -7,4 +7,4 @@ title: "Why experts fear superintelligent AI – and what we can do about it"
 
 #### Video
 source:: [[../video_transcripts/controlai-why-experts-fear-superintelligent-ai-and-what-we-can-do-about-it]]
-to:: 2:09
+show:: start-2:09

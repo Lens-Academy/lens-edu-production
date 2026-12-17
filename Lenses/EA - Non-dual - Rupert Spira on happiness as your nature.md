@@ -16,8 +16,7 @@ In this talk at the Science and Nonduality conference he first guides the audien
 
 #### Video
 source:: [[../video_transcripts/science-and-nonduality-your-nature-is-happiness-rupert-spira]]
-from:: 0:28
-to:: 17:11
+show:: 0:28-17:11
 
 #### Text
 content::

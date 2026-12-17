@@ -9,7 +9,7 @@ content::
 Please watch this Kurzgesagt video:
 #### Video
 source:: [[../video_transcripts/kurzgesagt-ai-humanitys-final-invention]]
-to:: 14:49
+show:: start-14:49
 #### Text
 content::
 What surprised you or stood out to you while watching this video?

@@ -10,8 +10,7 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-virtual-introductions]]
-from:: 0:00
-to:: 4:49
+show:: 0:00-4:49
 
 #### Text
 content::

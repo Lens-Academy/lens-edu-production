@@ -15,8 +15,7 @@ In this talk at ControlConf 2025, an AI control conference,[^cite-hebbar-control
 
 #### Video
 source:: [[../video_transcripts/far-ai-vivek-hebbar-low-stakes-control-controlconf]]
-from:: 0:00
-to:: 16:28
+show:: 0:00-16:28
 
 #### Question: Open
 id:: 0ec07687-8a63-4cb0-957c-74a33e2faf36
@@ -73,8 +72,7 @@ feedback-instructions:: The learner just read the introduction of "Diffuse AI Co
 
 #### Video
 source:: [[../video_transcripts/far-ai-vivek-hebbar-low-stakes-control-controlconf]]
-from:: 16:28
-to:: 30:00
+show:: 16:28-30:00
 optional:: true
 
 </callout>

@@ -25,7 +25,7 @@ Next, and optional, the neuroscientist Anil Seth, in the second half of a TED ta
 
 #### Video
 source:: [[../video_transcripts/ted-your-brain-hallucinates-your-conscious-reality-anil-seth-ted]]
-from:: 8:53
+show:: 8:53-end
 optional:: true
 
 #### Text

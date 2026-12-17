@@ -28,8 +28,7 @@ feedback-instructions:: The learner is writing a prediction before following Loc
 
 #### Video
 source:: [[../video_transcripts/loch-kelly-how-loch-kelly-found-effortless-mindfulness-and-how-it-changed-his-life-w-guided-micro-meditation]]
-from:: 20:51
-to:: 35:58
+show:: 20:51-35:58
 
 #### Text
 content::

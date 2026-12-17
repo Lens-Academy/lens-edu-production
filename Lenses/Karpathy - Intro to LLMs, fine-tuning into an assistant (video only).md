@@ -8,5 +8,4 @@ tutor_minutes: 0
 
 #### Video
 source:: [[../video_transcripts/andrej-karpathy-1hr-talk-intro-to-large-language-models]]
-from:: 14:14
-to:: 21:05
+show:: 14:14-21:05

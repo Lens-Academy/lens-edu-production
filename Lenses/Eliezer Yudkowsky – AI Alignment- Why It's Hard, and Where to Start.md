@@ -21,8 +21,7 @@ Yudkowsky compares alignment to rocket science and cryptography. In both, the sy
 
 #### Video
 source:: [[../video_transcripts/machineintelligenceresearchinstitute-eliezer-yudkowsky-ai-alignment-why-its-hard-and-where-to-start]]
-from:: 42:53
-to:: 60:01
+show:: 42:53-60:01
 
 #### Text
 content::

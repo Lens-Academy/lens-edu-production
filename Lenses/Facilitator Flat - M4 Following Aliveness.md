@@ -10,8 +10,7 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-following-aliveness]]
-from:: 0:00
-to:: 4:43
+show:: 0:00-4:43
 
 #### Text
 content::

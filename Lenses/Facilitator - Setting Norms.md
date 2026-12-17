@@ -29,8 +29,7 @@ These are the norms that cohorts commonly land on, plus what each one is solving
 
 #### Video
 source:: [[../video_transcripts/lens-academy-establishing-norms-and-agreements]]
-from:: 0:00
-to:: 11:46
+show:: 0:00-11:46
 
 #### Text
 content::
