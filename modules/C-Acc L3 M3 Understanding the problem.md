@@ -36,3 +36,9 @@ slug:: 3-4-how-hard-is-alignment
 ## LO: [[../Context Accelerator LOs/Classic arguments and LLMs]]
 ## LO: [[../Context Accelerator LOs/Alignment difficulty debate]]
 
+# Submodule: 3.5 Your feedback
+slug:: 3-5-feedback
+
+## Lens:
+source:: [[../Lenses/C-Acc - Week 3 Levels 2 and 3 feedback]]
+

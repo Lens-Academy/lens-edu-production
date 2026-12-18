@@ -66,3 +66,9 @@ optional:: true
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M2 - Prepare for Meeting 2 - Answer table template]]
 optional:: true
+
+# Submodule: 2.7 Your feedback
+slug:: m2-7-feedback
+
+## Lens:
+source:: [[../Lenses/C-Acc - Week 2 Level 1 feedback]]

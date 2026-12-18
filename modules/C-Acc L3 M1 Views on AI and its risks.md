@@ -31,3 +31,9 @@ slug:: 3-3-how-could-agi-go-wrong
 ## LO: [[../Context Accelerator LOs/Schools of thought]]
 ## LO: [[../Context Accelerator LOs/Pre-paradigmatic alignment]]
 ## LO: [[../Context Accelerator LOs/Legible vs. illegible problems]]
+
+# Submodule: 3.4 Your feedback
+slug:: 3-4-feedback
+
+## Lens:
+source:: [[../Lenses/C-Acc - Week 1 Level 3 feedback]]
