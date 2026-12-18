@@ -31,9 +31,8 @@ content::
 \## Part 2: the experiment
 
 #### Video
-from:: 4:22.6
-to:: 12:50
-skip:: 5:12.3-8:34.7 "Miles reads example problems from the dataset"
+show:: 4:22.6-5:12.3, 8:34.7-12:50
+%% The gap 5:12.3-8:34.7 leaves out Miles reading example problems from the dataset. %%
 
 #### Question: Open
 id:: 5757a6a6-49c7-4e31-bb19-2e69b20b3deb

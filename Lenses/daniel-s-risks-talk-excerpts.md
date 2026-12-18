@@ -8,6 +8,5 @@ duration_minutes: 15
 
 #### Video
 source:: [[../video_transcripts/effective-altruism-s-risks-why-they-are-the-worst-existential-risks-and-how-to-prevent-them-max-daniel]]
-from:: 1:11.5
-to:: 25:28.4
-skip:: 9:57-20:00.4 "Prioritization criteria and whether s-risks are technologically possible"
+show:: 1:11.5-9:57, 20:00.4-25:28.4
+%% The gap 9:57-20:00.4 leaves out the prioritization criteria and whether s-risks are technologically possible. %%
