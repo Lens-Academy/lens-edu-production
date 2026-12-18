@@ -8,6 +8,4 @@ tutor_minutes: 0
 
 #### Video
 source:: [[../video_transcripts/andrej-karpathy-deep-dive-into-llms-like-chatgpt]]
-from:: 130:59.5
-to:: 173:34.8
-skip:: 146:20.1-162:06.2 "DeepSeek-R1 and thinking models, in the Reasoning models outcome"
+show:: 130:59.5-146:20.1, 162:06.2-173:34.8

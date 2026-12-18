@@ -8,5 +8,5 @@ content:: You likely arrived here from one learning outcome, but this video help
 
 #### Video
 source:: [[../video_transcripts/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5]]
-to:: 20:18
-skip:: 12:35-19:45.7 "How words become vectors, in detail"
+show:: start-12:35, 19:45.7-20:18
+%% The gap 12:35-19:45.7 leaves out how words become vectors, in detail. %%
