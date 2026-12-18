@@ -20,6 +20,26 @@ source:: [[../Lenses/C-Acc L1 M1 - Perspectives and disagreements]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Representative text for each doctrine]]
 
+## Lens:
+source:: [[../Lenses/aisafety-what-open-letters-have-been-written-about-ai-safety]]
+optional:: true
+hide:: true
+
+## Lens:
+source:: [[../Lenses/ojorgensen-disagreements-about-alignment-why-and-how-we-should-try-to-solve-them]]
+optional:: true
+hide:: true
+
+## Lens:
+source:: [[../Lenses/dai-legible-vs-illegible-ai-safety-problems]]
+optional:: true
+hide:: true
+
+## Lens:
+source:: [[../Lenses/englander-epistemic-modesty-and-how-i-think-about-ai-risk]]
+optional:: true
+hide:: true
+
 # Submodule: 1.2 Scaling laws
 slug:: m1-2-scaling-laws
 
@@ -59,3 +79,31 @@ source:: [[../Lenses/C-Acc L1 M1 - Choose your writing track]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Writing sample week 1]]
 optional:: true
+
+# Submodule: 1.6 Prepare for Meeting 1
+slug:: m1-6-prepare-for-meeting-1
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - In this module]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - Goals of this session]]
+optional:: true
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - Task instruction]]
+optional:: true
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - Cases]]
+optional:: true
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - Answer table template]]
+optional:: true
+
+# Submodule: 1.7 Your feedback
+slug:: m1-7-feedback
+
+## Lens:
+source:: [[../Lenses/C-Acc - Week 1 Level 1 feedback]]

@@ -62,3 +62,9 @@ source:: [[../Lenses/C-Acc L1 M3 - Engage with AI safety discussions]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Writing sample week 3]]
 optional:: true
+
+# Submodule: 3.5 Your feedback
+slug:: m3-5-feedback
+
+## Lens:
+source:: [[../Lenses/C-Acc - Week 3 Level 1 feedback]]
