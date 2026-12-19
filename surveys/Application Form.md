@@ -101,6 +101,15 @@ content:: Where are you based most of the time (City, Country)?
 description:: You can name a few places if you are meaningfully located there.
 short:: true
 
+#### Choice
+key:: us_citizen
+content:: Are you a US citizen?
+description:: Some AI policy roles need US security clearance, so this helps us point you to opportunities. It never affects your application.
+options::
+- Yes
+- No
+- Prefer not to say
+
 #### Text
 content:: ### Career and intention
 
