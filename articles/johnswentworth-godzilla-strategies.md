@@ -42,7 +42,7 @@ What I like about the Godzilla analogy is that it gives a strategic intuition wh
 
 Response:
 
-![](https://www.greaterwrong.com/proxy-assets/5PSBG1ND5EPTMBOGUECD4CV136)
+![[attachments/johnswentworth-godzilla-strategies-fig1.png]]
 
 Oops
 
@@ -50,7 +50,7 @@ Oops
 
 Response:
 
-![](https://www.greaterwrong.com/proxy-assets/5A0CMQNFV2C2S47AAK2SFNLGO0)
+![[attachments/johnswentworth-godzilla-strategies-fig2.png]]
 
 RAAARRRRRRR!
 

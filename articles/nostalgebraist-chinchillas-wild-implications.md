@@ -135,7 +135,7 @@ People put immense effort into training models that big, and were working on eve
 
 Here’s where the various models lie on a contour plot of LM loss (per the equation), with $N$ on the x-axis and $D$ on the y-axis.
 
-![](https://www.greaterwrong.com/proxy-assets/3B8SEA4TP6GBEBPP5S2DMSED6A)
+![[attachments/nostalgebraist-chinchillas-wild-implications-fig1.webp]]
 
 Only PaLM is remotely close to Chinchilla here. (Indeed, PaLM does slightly better.)
 
@@ -157,7 +157,7 @@ PaLM’s gains came with a great cost, though. It used way more training compute
 
 Here’s a visualization of loss vs. training compute (loss on the y-axis and in color as well):
 
-![](https://www.greaterwrong.com/proxy-assets/2EV1GHDDILBTJ40P91MJ2Q0V03)
+![[attachments/nostalgebraist-chinchillas-wild-implications-fig2.webp]]
 
 Man, we spent all that compute on PaLM, and all we got was the slightest edge over Chinchilla!
 
@@ -167,7 +167,7 @@ The paper tells us how to pick _optimal_ values for params and data, given a com
 
 If we use its recommendations for PaLM’s compute, we get the point “palm\_opt” on this plot:
 
-![](https://www.greaterwrong.com/proxy-assets/1U923RJV08H1VLGPPO1G0V03UM)
+![[attachments/nostalgebraist-chinchillas-wild-implications-fig3.webp]]
 
 Ah, now we’re talking!
 
@@ -177,7 +177,7 @@ Ah, now we’re talking!
 
 Let’s go back to the $N$\-vs.-$D$ contour plot world.
 
-![](https://www.greaterwrong.com/proxy-assets/MRACAHBAGBFGMFDNV5PU6RS4H)
+![[attachments/nostalgebraist-chinchillas-wild-implications-fig4.webp]]
 
 I’ve changed the axis limits here, to accommodate the **massive** data set you’d need to spent PaLM’s compute optimally.
 
@@ -214,7 +214,7 @@ As a particularly egregious example, here is what the [LaMDA](https://arxiv.org/
 
 If people were as casual about scaling $N$ as this quotation is about scaling $D$, the methods sections of large LM papers would all be a few sentences long. Instead, they tend to look like this (excerpted from ~3 pages of similar material):
 
-![](https://www.greaterwrong.com/proxy-assets/5GMACPPF477B5LSJIB4MKCQLCQ)
+![[attachments/nostalgebraist-chinchillas-wild-implications-fig5.webp]]
 
 From the PaLM paper
 
@@ -362,7 +362,7 @@ The graph below expands on that observation, by including two variants of each m
 
 The dotted line is Chinchilla, to emphasize that it beats infinite-params Gopher.)
 
-![](https://www.greaterwrong.com/proxy-assets/2J8VVT915EVVEFIRJJTGP7H2TV)
+![[attachments/nostalgebraist-chinchillas-wild-implications-fig6.webp]]
 
 The main takeaway IMO is the size of the gap between ∞ data models and all the others. Just another way of emphasizing how skewed these models are toward $N$, and away from $D$.
 

@@ -53,7 +53,7 @@ In such a situation, a scheming SAIR running internally (on the internal API, wi
 
 The internal SAIR also makes sure that in the prompt sent to the external SAIR there is enough information for the external SAIR to understand the situation. And now you have a situation where a barely-monitored external SAIR can write code and misleading research proposals that will be executed and acted on using the sensitive internal privileges of OpenMind—aka the SAIR successfully set up a [rogue deployment](https://www.lesswrong.com/posts/ceBpLHJDdCt3xfEok/ai-catastrophes-and-rogue-deployments)!
 
-![](https://www.greaterwrong.com/proxy-assets/228Q6RDMM3R2L6QER9MRBBA55S)
+![[attachments/roger-rogue-internal-deployments-via-external-apis-fig1.webp]]
 
 ## A variation: rogue internal deployments via cross-company APIs ^a-variation-rogue-internal
 
@@ -65,7 +65,7 @@ It does make the situation better that OpenMind AIs have much fewer plausible re
 
 # A possible mitigation: preventing the creation of scaffolds that use external LLM APIs via monitoring ^a-possible-mitigation-preventing
 
-![](https://www.greaterwrong.com/proxy-assets/6G23AD88GK679BS2T0I6SD9U21)
+![[attachments/roger-rogue-internal-deployments-via-external-apis-fig2.webp]]
 
 The intervention that seems most promising to me is to monitor the code that internal AIs write and block attempts at creating code that both accesses sensitive internal permissions and gives LLMs accessed via external APIs the ability to interact at length with sensitive internal permissions.
 
@@ -87,7 +87,7 @@ While this prevents direct code/research agent sabotage, it does not prevent thi
 
 ## Monitoring the external API ^monitoring-the-external-api
 
-![](https://www.greaterwrong.com/proxy-assets/75EQGEI9RPH2AMCSGK8RKLB2SQ)
+![[attachments/roger-rogue-internal-deployments-via-external-apis-fig3.webp]]
 
 I think monitoring external LLM APIs can help, but that is unlikely to be sufficient.
 
@@ -106,7 +106,7 @@ The main way I can see it as being sufficient is if all actors carefully monitor
 
 ## Preventing access to external APIs ^preventing-access-to-external
 
-![](https://www.greaterwrong.com/proxy-assets/5DKG91MSQ1AL7SU6P90TANSVCI)
+![[attachments/roger-rogue-internal-deployments-via-external-apis-fig4.webp]]
 
 I think blocking access to external APIs is something that can help reduce the amount of code that is run that has the security permissions to access both the internet and sensitive internal permissions, but I would be surprised if it could drive it to something negligible.
 
@@ -121,7 +121,7 @@ Why not just block internet access or block access to the relevant websites?
 
 ## Monitoring access to sensitive permissions ^monitoring-access-to-sensitive
 
-![](https://www.greaterwrong.com/proxy-assets/1VKMNI07HLTU8KRFFULJK21QC4)
+![[attachments/roger-rogue-internal-deployments-via-external-apis-fig5.webp]]
 
 One last way you can prevent a catastrophe from happening is monitoring the usage of sensitive permissions. I think this is a valid way to reduce risk, and would probably be hard to bypass—which makes this “rogue” internal deployment via external APIs not totally rogue. But I’d still be surprised if it enabled reducing risk by more than 50%.
 

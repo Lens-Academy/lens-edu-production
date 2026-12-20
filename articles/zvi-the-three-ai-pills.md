@@ -249,7 +249,7 @@ Yet I am not a superhuman persuader, so many find my arguments unconvincing.
 
 No, seriously, as in Adi [is citing the highlighted passage](https://x.com/adi_baradwaj/status/2076104545869222260) as if this was not very obviously true, my lord, how can you think this is not going to happen in a scenario where AI capabilities continue to develop apace, if anything 2035 seems crazy slow:
 
-![](https://www.greaterwrong.com/proxy-assets/29O6L3G4RCK6CH07E1O2BK1FUE)
+![[attachments/zvi-the-three-ai-pills-fig1.webp]]
 
 This just isn’t much of a threshold. Nor does it require that the AI do this from pure text box versus what a human can do in person. It just says that, given access to similar tools, the AI will be able to do considerably better than any human. How could you not think this, given the rest of the scenario, [even if all it does](https://x.com/RyanGreenblatt/status/2076379635429097948) is have all the advantages and skills of the various different humans, plus the ability to process a lot more information a lot faster?
 

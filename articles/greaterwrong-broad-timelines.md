@@ -24,7 +24,7 @@ But we don’t need to wait for certainty. I want to explore what happens if we 
 
 I’ll conclude that taking the uncertainty seriously has real implications for how one can contribute to making this AI transition go well. And it has even more implications for how we act together — for our portfolio of work aimed towards this end.
 
-![](https://www.greaterwrong.com/proxy-assets/3NQBNOCPUJO16QI76M3R1L2V7S)
+![[attachments/ord-broad-timelines-fig1.webp|Header image for Broad Timelines]]
 
 ## AI Timelines
 
@@ -62,7 +62,7 @@ While experts continue to disagree on when AI will start having transformative i
 
 Here’s a nice graph 80,000 Hours put together of how the average forecasted time until AGI on the Metaculus prediction site has shortened from about 50 years to about 5 years in just a 5-year window:
 
-![](https://www.greaterwrong.com/proxy-assets/1854DFKQC3FO21D1LSBQE1L6D6)
+![[attachments/ord-broad-timelines-fig2.webp|80,000 Hours graph of the Metaculus forecast for AGI shortening from about 50 years away to about 5 years away]]
 
 ## Broad Timelines
 
@@ -80,7 +80,7 @@ And second, many of these people themselves have a broad distribution over AI ti
 
 Kokotajlo has done a great job of being extremely transparent about his timelines, showing his predictions (along with their uncertainty) for a variety of different levels of powerful AI. Here is [his current probability distribution](https://www.aifuturesmodel.com/forecast/daniel-01-26-26?timeline=TED-AI&show=atc) for when we will have an AI system that is “At least as good as top human experts at virtually all cognitive tasks”:
 
-![](https://www.greaterwrong.com/proxy-assets/1J17JFC6SAKM1UUFCSOEKANEI0)
+![[attachments/ord-broad-timelines-fig3.webp|Daniel Kokotajlo's probability distribution for AI at least as good as top human experts at virtually all cognitive tasks]]
 
 His distribution has its peak (the mode) in 2028, but because the distribution is heavily skewed towards the right, there is only a 27% chance of it happening by that point. His median year is 2030. And his 80% interval (from the 10th to 90th centile) is from 2027 to some point after 2050.
 
@@ -88,41 +88,41 @@ This is a broad distribution. I think someone’s 80% interval is a decent way o
 
 He’s not the only one with such a broad distribution. Here are the forecasts of Daniel Kokotajlo, Ajeya Cotra, and Ege Erdil [from 2023](https://www.greaterwrong.com/posts/K2D45BNxnZjdpSX2j/ai-timelines), forecasting: “In what year would AI systems be able to replace 99% of current fully remote jobs?”:
 
-![](https://www.greaterwrong.com/proxy-assets/1OJ8BO9OKFRGO0L8KH9MENKS38)
+![[attachments/ord-broad-timelines-fig4.webp|Overlapping 2023 timeline distributions of Daniel Kokotajlo, Ajeya Cotra and Ege Erdil]]
 
 Note that all three have the same kind of shape, just stretched differently. And despite their very different medians they actually have a lot of overlap (which this transparent shading brings out). This shows both that each expert has a broad distribution and that the expert community on the whole has an even broader one. Indeed, I think you could do a lot worse than just taking a mixture model of these three experts’ views. Interestingly, since 2023, Kokotajlo’s distribution has shifted to the right and [Erdil’s](https://epoch.ai/gradient-updates/the-case-for-multi-decade-ai-timelines) to the left.
 
 Here’s an illustrative distribution for AGI timelines used [by Ben Todd](https://80000hours.org/ai/guide/when-will-agi-arrive/) of 80,000 Hours:
 
-![](https://www.greaterwrong.com/proxy-assets/582534PSDF1L7H2N3EJ9UT84CN)
+![[attachments/ord-broad-timelines-fig5.webp|Illustrative distribution for AGI timelines used by Ben Todd]]
 
 Dwarkesh Patel reproduced it in his [post about AI timelines](https://www.dwarkesh.com/p/timelines-june-2025), saying that it pretty much represented his own uncertainty, giving his median date of 2032 for AI that “learns on the job as easily, organically, seamlessly, and quickly as a human, for any white-collar work.”
 
 Here is Metaculus’s [current community estimate for when AGI will be developed](https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/). Synthesizing the community’s collective uncertainty, it is very broad and has this same characteristic shape:
 
-![](https://www.greaterwrong.com/proxy-assets/6HU96SL5TF6MADGJUI4ID1V8RH)
+![[attachments/ord-broad-timelines-fig6.webp|Metaculus community forecast distribution for when AGI will be developed]]
 
 Here is Epoch AI’s [summary of leading estimates](https://epoch.ai/blog/literature-review-of-transformative-artificial-intelligence-timelines) of AI timelines from 2023:
 
-![](https://www.greaterwrong.com/proxy-assets/4CORGC04G6IDTA11RI07FGKH0E)
+![[attachments/ord-broad-timelines-fig7.webp|Epoch AI summary of leading transformative AI timeline estimates as cumulative probabilities]]
 
 These look a bit different as they are represented as cumulative probabilities of reaching transformative AI by a given time. But they are all very broad. Take a look at the range of years between when they cross 10% to when they cross 90%. Every single one has an 80%-interval at least 50 years wide.
 
 What about researchers working on AI capabilities? [Grace et al](https://aiimpacts.org/wp-content/uploads/2023/04/Thousands_of_AI_authors_on_the_future_of_AI.pdf) surveyed thousands of AI researchers who were presenting at their top academic conferences. They surveyed the researchers in 2022 (blue) and 2023 (red) about when “unaided machines can accomplish every task better and more cheaply than human workers”:
 
-![](https://www.greaterwrong.com/proxy-assets/7GVQ1Q3ADG5JTKE31ULI4K0978)
+![[attachments/ord-broad-timelines-fig8.webp|AI researcher survey forecasts from 2022 (blue) and 2023 (red), individual thin lines and aggregate thick lines]]
 
 You can see the wild variation in individual forecasts (the thin lines) and that the timelines became about 30% shorter in a single year. But vast uncertainty remains. The aggregate community forecasts (the thick lines) have 80% intervals ranging from years to centuries.
 
 I think everyone should have a distribution that is roughly this shape. Here’s mine:
 
-![](https://www.greaterwrong.com/proxy-assets/2EQFM1L3IVNH0KE7H7M46P8PB9)
+![[attachments/ord-broad-timelines-fig9.webp|Toby Ord's own probability distribution for transformative AI]]
 
 It is for transformative AI, loosely defined as AI that would be powerful enough to take over the world were it misaligned, and which is doubling the rate of scientific and technological progress. It’s a similar shape to Kokotajlo’s, but broader, with a median of 2038 and an 80% interval ranging from 3 years to 100 years.
 
 Let’s return to where we started, with Daniel Kokotajlo’s distribution for AI that is “At least as good as top human experts at virtually all cognitive tasks”:
 
-![](https://www.greaterwrong.com/proxy-assets/4I65U8BIQSLDP0R80PET2EO6R8)
+![[attachments/ord-broad-timelines-fig3.webp|Daniel Kokotajlo's probability distribution for AI at least as good as top human experts at virtually all cognitive tasks]]
 
 While we often express our timelines as single numbers (such as the mode or the median), I don’t think that’s a helpful approach here. Look at that graph. What number sums it up? Its only real feature is the peak, but Kokotajlo is saying it is unlikely to happen by then (just a 27% chance). The median is often a better number to give, but here it is at a relatively undistinguished point on the graph (in 4 years’ time) and saying ‘4 years’ would obscure his point that he thinks there is a 10% chance it is within 1 year and a 10% chance it is beyond 25 years.
 
@@ -142,7 +142,7 @@ As well as being bad for communication, compressing one’s uncertainty into a s
 
 For example Kokotajlo’s distribution implies a 28% chance transformative AI will happen during the current presidential term, a 35% chance it will happen in the next term, a 13% chance it will be the one after that, with 24% left over spread among ever more distant terms:
 
-![](https://www.greaterwrong.com/proxy-assets/3AJT371P5K17KEKIFDO53PGRB2)
+![[attachments/ord-broad-timelines-fig11.webp|Kokotajlo's distribution split by US presidential term]]
 
 These are very different scenarios and it would clearly be a mistake to just act as if the second one were correct since it is the most likely. That would eliminate the possibility of hedging against transformative AI coming soon, and of taking advantage of worlds where it comes late.
 

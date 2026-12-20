@@ -27,7 +27,7 @@ Add discussion note here:
 
 I often use what I’ll call the “safety-usefulness tradeoff model”, which is: developers face a tradeoff between “safety” and “usefulness” of an AI deployment, and the developer has only limited willingness or ability to sacrifice usefulness for the sake of safety. This model assumes that developers choose whether to take safety-relevant actions based on their cost efficiency, i.e., the marginal safety gain relative to the cost. However, that is not necessarily true. In this post, I spell out different stories for how developers choose what safety-relevant actions to take, in order to clarify when this model is relevant and how strategies for reducing AI risk are affected when its assumptions don’t hold.
 
-![image.png](https://www.greaterwrong.com/proxy-assets/5UPDRNHES8BAPB198VDSP27D8H)
+![[attachments/buck-efficient-tradeoffs-and-the-safety-usefulness-tradeoff--fig1.png|image.png]]
 
 The model suggests two ways a safety-concerned person can increase safety:
 

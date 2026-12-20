@@ -228,7 +228,7 @@ I’m definitely not saying that it will be easy to develop the future scary par
 
 It takes a lot of work to get past that threshold! Especially given the existence of LLMs. (That is: the next paradigm will struggle to get much attention, or make much money, until the next paradigm is doing things that LLMs can’t do—and LLMs can do a lot!)
 
-![](https://www.greaterwrong.com/proxy-assets/254U0IE0CIFU8KF6NJ1TBH8NEI)
+![[attachments/byrnes-foom-doom-1-brain-in-a-box-in-a-basement-fig1.webp]]
 
 Why do I think getting to “relevant at all” takes most of the work? This comes down to a key disanalogy between LLMs and brain-like AGI, one which I’ll discuss much more in the [next post](https://www.greaterwrong.com/posts/bnnKGSCHJghAvqPjS/foom-and-doom-2-technical-alignment-is-hard).
 
@@ -242,7 +242,7 @@ For brain-like AGI, all the potential blockers to ASI that I can imagine, would 
 
 Instead of imitation learning, a better analogy is to AlphaZero, in that the model starts from scratch and has to laboriously work its way up to human-level understanding. It can’t just regurgitate human-level understanding for free. And I think that, if it can climb up to human-level understanding, it can climb _past_ human-level understanding too, with a trivial amount of extra R&D work and more training time—just as, by analogy, it takes a lot of work to get AlphaZero to the level of a skilled human, but then takes very little _extra_ work to make it strongly superhuman.
 
-![](https://www.greaterwrong.com/proxy-assets/2VQHI4LC2ECG4B6Q0NFURSIE59)
+![[attachments/byrnes-foom-doom-1-brain-in-a-box-in-a-basement-fig2.webp]]
 
 Imitation learning, e.g. LLM pretraining ([§2.3.2 of the next post](https://www.greaterwrong.com/posts/bnnKGSCHJghAvqPjS/foom-and-doom-2-technical-alignment-is-hard#2_3_2_LLM_pretraining_magically_transmutes_observations_into_behavior__in_a_way_that_is_profoundly_disanalogous_to_how_brains_work)), _starts_ at human-level understanding, getting that part “for free”. Whereas in the absence of imitation learning, the model needs to climb its way up to human-level understanding. And once it can do that, I think it shouldn’t take much new R&D (if any) to climb _past_ human-level understanding.
 
@@ -270,7 +270,7 @@ I wind up feeling like the wall-clock time between the new paradigm being “see
 
 Specifically, on the low side, I wouldn’t rule out the possibility that a _single training run_ is the first to surpass both the “clearly relevant to AGI” threshold and the ASI threshold, in which case they would happen basically simultaneously (perhaps within the same week).
 
-![](https://www.greaterwrong.com/proxy-assets/25GR5M2UI17CA5KNUQKJMNF3PI)
+![[attachments/byrnes-foom-doom-1-brain-in-a-box-in-a-basement-fig3.webp]]
 
 _Source: [waitbutwhy](https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-2.html)_
 
@@ -360,7 +360,7 @@ I don’t really see any of these things working, at least not in the form that 
 
 Moreover, the continuous learning nature of the future paradigm (see [§1 of “Sharp Left Turn” discourse: An opinionated review](https://www.greaterwrong.com/posts/2yLyT6kB7BQvTfEuZ/sharp-left-turn-discourse-an-opinionated-review#1__Background__Autonomous_learning)) would mean that “AI capabilities” are hard to pin down through capabilities elicitation—the AI might not understand something when you test it, but then later it could figure it out.
 
-![](https://www.greaterwrong.com/proxy-assets/4A1JARH0FKM47DG1155PRMKPLH)
+![[attachments/byrnes-foom-doom-1-brain-in-a-box-in-a-basement-fig4.webp]]
 
 In continuous learning, the notion of pinning down the capabilities of an AI—e.g. its skill at cybersecurity—becomes more fraught, because it’s a moving target.
 
