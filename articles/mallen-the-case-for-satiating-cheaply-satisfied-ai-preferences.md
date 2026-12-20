@@ -70,7 +70,7 @@ There’s nothing intrinsically dangerous about an AI having cheaply-satisfied u
 
 We can draw an analogy to human hunger. Ancestral selection pressures shaped humans to care a lot about getting sufficient nutrition. Today, hunger is relatively cheaply satisfied. Even though we wouldn’t say that hunger is an “aligned” motivation, it’s completely compatible with being a good person. Nonetheless, if you were to put almost anyone in a situation where they needed to lie, cheat, or steal in order to eat, they would likely do it. So, most stable forms of human organization try to ensure that their constituents have the ability to meet their basic needs cooperatively. We would similarly like to avoid our AIs needing to do immoral or subversive actions in order to attain their basic cheaply-satisfied wants.
 
-![](https://www.greaterwrong.com/proxy-assets/547VIPS6BDDOJR9R88GM83MNPD)
+![[attachments/mallen-the-case-for-satiating-cheaply-satisfied-ai-preferenc-fig1.webp]]
 
 _The Roman Empire’s_ [cura annonae](https://en.wikipedia.org/wiki/Cura_annonae) _(‘care of the grain’)—free food distributed to citizens—was one of history’s most enduring examples of satiating cheaply-satisfied preferences to maintain political stability. Feeding people was cheap relative to the cost of urban unrest. It arguably also_ [_increased people’s economic productivity_](https://claude.ai/share/eeb72bcc-304e-4390-a812-4f54bea2666f) _(though some claim it caused people to become more idle)._
 

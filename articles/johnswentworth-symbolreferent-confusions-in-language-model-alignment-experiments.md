@@ -27,7 +27,7 @@ Add discussion note here:
 
 **Simon Strawman**: Here’s an example shamelessly ripped off from [Zack’s recent post](https://www.lesswrong.com/posts/pYWA7hYJmXnuyby33/alignment-implications-of-llm-successes-a-debate-in-one-act), showing corrigibility in a language model:
 
-![](https://www.greaterwrong.com/proxy-assets/25HP949QH554365RVJJT6ACUQP)
+![[attachments/johnswentworth-symbolreferent-confusions-in-language-model-a-fig1.webp]]
 
 **Me**: … what is this example supposed to show exactly?
 
@@ -87,7 +87,7 @@ Note that it would _not_ necessarily tell us about corrigibility of systems usin
 
 **Gullible Strawman (“Gus”)**: Hold up now! Simon, I don’t think you’ve made a strong enough case for the example which opened this post. Here it is again:
 
-![](https://www.greaterwrong.com/proxy-assets/25HP949QH554365RVJJT6ACUQP)
+![[attachments/johnswentworth-symbolreferent-confusions-in-language-model-a-fig1.webp]]
 
 Thinking about what this assistant would do as a component of an agentic system like AutoGPT is… not wrong, exactly, but kind of an outmoded way of thinking about it. It’s trying to shoehorn the language model into an agentic frame. The fashionable way to think about language models is not as agents in their own right, but rather as [simulators](https://www.lesswrong.com/posts/vJFdjigzmcXMhNTsx/simulators).
 

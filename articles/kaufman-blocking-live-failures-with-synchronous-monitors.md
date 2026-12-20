@@ -44,7 +44,7 @@ After this grace period elapses, damage begins accumulating. The **rate of damag
 
 Accumulating damage can take two different forms: **damage already dealt** and **costs of recovery.** For example, API key compromise leads to a constant bleed of lost money/compute. When the compromise is detected this damage cannot be reversed, but it can be stopped equally easily at any time by disabling the key. On the other hand, access credential compromise might not directly cause any harm by the time it is detected, but the longer the compromise has persisted the more widespread and costly the cleanup will be.
 
-![](https://www.greaterwrong.com/proxy-assets/748S6MIB7NNT4T44PC717J5RS2)
+![[attachments/kaufman-blocking-live-failures-with-synchronous-monitors-fig1.webp]]
 
 Asynchronous monitors are the least effective for damage prevention against threats that have low attack latency and very high rates of damage, either via damage dealt or costs of recovery. These are threats which are still very damaging even if they are detected very shortly after they take place, because large amounts of damage have already been dealt or recovery from the attack has already become very costly. We call these threats **live failures.**
 

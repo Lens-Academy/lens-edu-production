@@ -31,14 +31,14 @@ Lo que me gusta de la analogía de Godzilla es que ofrece una intuición muy aju
 
 Respuesta:
 
-![](https://www.greaterwrong.com/proxy-assets/5PSBG1ND5EPTMBOGUECD4CV136)
+![[attachments/johnswentworth-godzilla-strategies-fig1.png]]
 
 
 "Vale, pero ¿y si lo implementáramos realmente bien?", insiste el ingenioso científico. 
 
 Respuesta:
 
-![](https://www.greaterwrong.com/proxy-assets/5A0CMQNFV2C2S47AAK2SFNLGO0)
+![[attachments/johnswentworth-godzilla-strategies-fig2.png]]
 
 
 El ingenioso científico protesta: . "¡No te estás tomando mis ideas en serio! Dime por lo menos _cómo_ fallaría mi plan."
