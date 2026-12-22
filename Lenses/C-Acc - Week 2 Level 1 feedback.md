@@ -2,7 +2,7 @@
 id: '93642bd9-a717-4460-abcd-237f04f164d7'
 title: Your feedback on Level 1
 tldr: Tell us how Level 1 of Week 2 went, so we can improve it.
-summary_for_tutor: Feedback page at the end of Level 1 of Week 2 (What success looks like) of the AI Safety Context Accelerator. The learner rates the level and says what one thing they would change. The answers are for the course team. Do not grade them or argue with them. If the learner asks for help, help them put their own view into words.
+summary_for_tutor: Feedback page at the end of Level 1 of Week 2 (What success looks like) of the AI Safety Context Accelerator. The learner rates the level, says what one thing they would change, and can add anything else. The answers are for the course team. Do not grade them or argue with them. If the learner asks for help, help them put their own view into words.
 reading_minutes: 2
 tutor_minutes: 0
 ---

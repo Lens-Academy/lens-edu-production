@@ -5,8 +5,17 @@ title: "Level 1: AI Safety ecosystem"
 tags:
   - wip
 ---
+# Submodule: In this module
+slug:: m5-in-this-module
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Introduction]]
+
 # Submodule: 5.1 The organisational landscape
 slug:: m5-1-organisational-landscape
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - The organisational landscape - In this submodule]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - The size and growth of the field]]
@@ -16,6 +25,9 @@ source:: [[../Lenses/C-Acc L1 M5 - Mapping the AI safety ecosystem]]
 
 # Submodule: 5.2 Understanding and evaluating organisations
 slug:: m5-2-understanding-and-evaluating-organisations
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Understanding and evaluating organisations - In this submodule]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - Understanding and evaluating AI safety organisations]]
@@ -30,11 +42,17 @@ source:: [[../Lenses/C-Acc L1 M5 - A few useful habits]]
 slug:: m5-3-funding-and-resource-allocation
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Funding and resource allocation - In this submodule]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - Funding and resource allocation]]
 optional:: true
 
 # Submodule: 5.4 Events and networking culture
 slug:: m5-4-events-and-networking-culture
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Events and networking culture - In this submodule]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - The role of networking in AI safety]]
@@ -50,6 +68,9 @@ optional:: true
 slug:: m5-5-staying-informed
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Staying informed about AI Safety - In this submodule]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - Online forums - LessWrong, the EA Forum and the Alignment Forum]]
 
 ## Lens:
@@ -63,6 +84,12 @@ source:: [[../Lenses/C-Acc L1 M5 - What to read, watch and listen to]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - Twitter-X as a research information source]]
+
+# Submodule: What we want you to take away
+slug:: m5-what-we-want-you-to-take-away
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - What we want you to take away]]
 
 # Submodule: 5.6 Exercises
 slug:: m5-6-exercises

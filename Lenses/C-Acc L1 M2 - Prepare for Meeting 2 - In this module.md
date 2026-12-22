@@ -1,6 +1,6 @@
 ---
 id: '0438b945-32b3-4a7c-ba04-5065cdeddabf'
-title: "In this module"
+title: "In this submodule"
 tldr: "Looking through the cases before the meeting is optional, and you do not need to solve them. It helps to read the meeting's goal and the task, and to know which cases would be your first and second choice."
 duration_minutes: 3
 summary_for_tutor: "How to prepare for the group meeting of this week: why the course has cases, and what to do before the meeting. Looking through the cases is optional, and nobody solves them in advance. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
@@ -11,7 +11,7 @@ tags:
 
 #### Text
 content::
-In this section, you will find the cases you will be working on during the meeting dedicated to this module.
+In this submodule, you will find the cases you will be working on during the meeting dedicated to this module.
 
 As you may have already noticed, readings, exercises, and cases serve different purposes:
 

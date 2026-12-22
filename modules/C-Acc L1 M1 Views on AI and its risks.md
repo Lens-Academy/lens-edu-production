@@ -5,6 +5,12 @@ title: "Level 1: Views on AI and its risks"
 tags:
   - wip
 ---
+# Submodule: In this module
+slug:: m1-in-this-module
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Introduction]]
+
 # Submodule: 1.1 Perspectives and disagreements
 slug:: m1-1-different-views
 
@@ -13,6 +19,9 @@ source:: [[../Learning Outcomes/Three doctrines on AI's future]]
 
 ## Learning Outcome:
 source:: [[../Learning Outcomes/Disagreement in a pre-paradigmatic field]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Perspectives and disagreements - In this submodule]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Perspectives and disagreements]]
@@ -47,6 +56,9 @@ slug:: m1-2-scaling-laws
 source:: [[../Learning Outcomes/Scope of scaling laws]]
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Scaling laws - In this submodule]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Scaling laws]]
 
 # Submodule: 1.3 RSI and intelligence explosion
@@ -54,6 +66,9 @@ slug:: m1-3-rsi-in-theory-and-practice
 
 ## Learning Outcome:
 source:: [[../Learning Outcomes/Recursive self-improvement risks]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - RSI and intelligence explosion - In this submodule]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - RSI and intelligence explosion]]
@@ -65,7 +80,22 @@ slug:: m1-4-ai-timelines
 source:: [[../Learning Outcomes/Preparing for short timelines]]
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - AI timelines - In this submodule]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - AI timelines]]
+
+# Submodule: A note on the examples we use throughout this course
+slug:: m1-note-on-the-examples
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - A note on the examples we use throughout this course]]
+
+# Submodule: What we want you to take away
+slug:: m1-what-we-want-you-to-take-away
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - What we want you to take away]]
 
 # Submodule: 1.5 Exercises
 slug:: m1-5-exercises

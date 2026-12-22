@@ -5,8 +5,17 @@ title: "Level 1: Understanding the problem"
 tags:
   - wip
 ---
-# Submodule: 3.1 Cognitive superpowers
-slug:: m3-1-cognitive-superpowers
+# Submodule: In this module
+slug:: m3-in-this-module
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Introduction]]
+
+# Submodule: 3.1 Asymmetries in capabilities and risks
+slug:: m3-1-asymmetries-in-capabilities-and-risks
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Asymmetries in capabilities and risks - In this submodule]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Sources of advantage for digital agents over biological agents]]
@@ -22,6 +31,9 @@ source:: [[../Lenses/C-Acc L1 M3 - Asymmetric risks]]
 
 # Submodule: 3.2 Fundamental difficulties
 slug:: m3-2-fundamental-difficulties
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Fundamental difficulties - In this submodule]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI]]
@@ -45,6 +57,9 @@ source:: [[../Lenses/C-Acc L1 M3 - Sharp left turn]]
 slug:: m3-3-challenges-we-face
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Challenges we face - In this submodule]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Alignment faking]]
 
 ## Lens:
@@ -52,6 +67,12 @@ source:: [[../Lenses/C-Acc L1 M3 - Emergent misalignment]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Goal misgeneralisation]]
+
+# Submodule: What we want you to take away
+slug:: m3-what-we-want-you-to-take-away
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - What we want you to take away]]
 
 # Submodule: 3.4 Exercises
 slug:: m3-4-exercises
