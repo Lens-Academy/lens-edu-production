@@ -5,6 +5,12 @@ title: "Level 1: Views on AI and its risks"
 tags:
   - wip
 ---
+# Submodule: In this module
+slug:: m1-in-this-module
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - In this module]]
+
 # Submodule: 1.1 Perspectives and disagreements
 slug:: m1-1-different-views
 
