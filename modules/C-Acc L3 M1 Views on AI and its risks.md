@@ -2,8 +2,6 @@
 id: '23a243eb-55f3-423b-ad91-a67fb7ed314c'
 slug: c-acc-m1-lvl3
 title: "Level 3"
-tags:
-  - wip
 ---
 # Submodule: 3.1 Weighing forecasts
 slug:: 3-1-weighing-forecasts-and-disagreements

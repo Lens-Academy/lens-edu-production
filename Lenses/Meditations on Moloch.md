@@ -14,7 +14,7 @@ The failure of alignment is not always a result of technical incompetence: often
 
 #### Article
 source:: [[../articles/alexander-meditations-on-moloch]]
-from:: "Allen Ginsberg’s famous"
+from:: "*Also available as podcast"
 to:: "brains and imagination?"
 
 #### Article
@@ -123,10 +123,7 @@ to:: "thousand blind windows!)*"
 
 #### Article
 from:: "Remember: Moloch can’t agree even to this 99.99999% victory."
-to:: "victory and not ours."
 
-#### Article
-from:: "“Gnon” is [Nick Land"
 to:: "Gnon-intentional)."
 
 #### Article
@@ -135,10 +132,7 @@ to:: "Orthogonality_thesis)."
 
 #### Article
 from:: "As far as I can tell"
-to:: "NEVER DO THAT."
 
-#### Article
-from:: "Warg Franklin analyzes"
 to:: "talked about above."
 
 #### Article
@@ -163,10 +157,7 @@ to:: "unconstrained by natural law."
 
 #### Article
 from:: "To expect God to care"
-to:: "to try to kill God."
 
-#### Article
-from:: "The Universe is a dark and foreboding place"
 to:: "is a god of humans."
 
 #### Article

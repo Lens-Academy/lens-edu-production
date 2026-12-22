@@ -4,8 +4,6 @@ title: "Asymmetric risks"
 tldr: "An AI that is good at hacking is probably also good at defending against hacking. Robert Miles argues that biology is different: a virus spreads on its own, while vaccines have to be made and delivered in billions of doses."
 reading_minutes: 2
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::

@@ -28,7 +28,7 @@
     "start": "0:01.86"
   },
   {
-    "text": "sleep",
+    "text": "sleep,",
     "start": "0:02.10"
   },
   {
@@ -64,11 +64,11 @@
     "start": "0:03.87"
   },
   {
-    "text": "day",
+    "text": "day.",
     "start": "0:03.96"
   },
   {
-    "text": "not",
+    "text": "Not",
     "start": "0:04.17"
   },
   {
@@ -84,11 +84,11 @@
     "start": "0:05.01"
   },
   {
-    "text": "anyone",
+    "text": "anyone.",
     "start": "0:05.16"
   },
   {
-    "text": "for",
+    "text": "For",
     "start": "0:06.98"
   },
   {
@@ -100,35 +100,27 @@
     "start": "0:08.13"
   },
   {
-    "text": "talk",
+    "text": "talk,",
     "start": "0:08.76"
   },
   {
-    "text": "word",
+    "text": "we'll",
     "start": "0:09.03"
   },
   {
-    "text": "and",
-    "start": "0:09.24"
-  },
-  {
-    "text": "we",
-    "start": "0:09.36"
+    "text": "be",
+    "start": "0:09.30"
   },
   {
     "text": "discussing",
     "start": "0:09.42"
   },
   {
-    "text": "s",
+    "text": "s-risks.",
     "start": "0:09.84"
   },
   {
-    "text": "risks",
-    "start": "0:10.17"
-  },
-  {
-    "text": "effective",
+    "text": "Effective",
     "start": "0:11.09"
   },
   {
@@ -188,15 +180,15 @@
     "start": "0:16.47"
   },
   {
-    "text": "interventions",
+    "text": "interventions.",
     "start": "0:16.77"
   },
   {
-    "text": "of",
+    "text": "Of",
     "start": "0:17.40"
   },
   {
-    "text": "these",
+    "text": "these,",
     "start": "0:17.64"
   },
   {
@@ -256,11 +248,11 @@
     "start": "0:22.14"
   },
   {
-    "text": "far",
+    "text": "far.",
     "start": "0:22.71"
   },
   {
-    "text": "in",
+    "text": "In",
     "start": "0:22.74"
   },
   {
@@ -272,7 +264,7 @@
     "start": "0:24.08"
   },
   {
-    "text": "talk",
+    "text": "talk,",
     "start": "0:25.08"
   },
   {
@@ -286,14 +278,6 @@
   {
     "text": "will",
     "start": "0:26.25"
-  },
-  {
-    "text": "have",
-    "start": "0:26.37"
-  },
-  {
-    "text": "will",
-    "start": "0:26.55"
   },
   {
     "text": "make",
@@ -364,7 +348,7 @@
     "start": "0:32.55"
   },
   {
-    "text": "futures",
+    "text": "futures,",
     "start": "0:33.03"
   },
   {
@@ -372,12 +356,8 @@
     "start": "0:33.90"
   },
   {
-    "text": "s",
+    "text": "s-risks,",
     "start": "0:34.20"
-  },
-  {
-    "text": "risks",
-    "start": "0:34.38"
   },
   {
     "text": "and",
@@ -404,7 +384,7 @@
     "start": "0:36.54"
   },
   {
-    "text": "for",
+    "text": "for,",
     "start": "0:36.93"
   },
   {
@@ -440,7 +420,7 @@
     "start": "0:39.90"
   },
   {
-    "text": "far",
+    "text": "far,",
     "start": "0:40.11"
   },
   {
@@ -460,7 +440,7 @@
     "start": "0:41.61"
   },
   {
-    "text": "risk",
+    "text": "risk.",
     "start": "0:41.82"
   },
   {
@@ -492,15 +472,15 @@
     "start": "0:45.03"
   },
   {
-    "text": "foundational",
+    "text": "Foundational",
     "start": "0:45.33"
   },
   {
-    "text": "research",
+    "text": "Research",
     "start": "0:45.90"
   },
   {
-    "text": "institute",
+    "text": "Institute,",
     "start": "0:46.23"
   },
   {
@@ -560,15 +540,11 @@
     "start": "0:50.79"
   },
   {
-    "text": "distinct",
-    "start": "0:51.03"
-  },
-  {
-    "text": "extinction",
+    "text": "extinction.",
     "start": "0:51.84"
   },
   {
-    "text": "before",
+    "text": "Before",
     "start": "0:52.64"
   },
   {
@@ -584,7 +560,7 @@
     "start": "0:54.24"
   },
   {
-    "text": "altruism",
+    "text": "altruism,",
     "start": "0:54.63"
   },
   {
@@ -620,7 +596,7 @@
     "start": "0:56.91"
   },
   {
-    "text": "separately",
+    "text": "separately,",
     "start": "0:57.24"
   },
   {
@@ -632,7 +608,7 @@
     "start": "0:58.62"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "0:58.98"
   },
   {
@@ -684,11 +660,11 @@
     "start": "1:02.85"
   },
   {
-    "text": "NGO",
+    "text": "NGO.",
     "start": "1:03.12"
   },
   {
-    "text": "without",
+    "text": "Without",
     "start": "1:04.01"
   },
   {
@@ -696,7 +672,7 @@
     "start": "1:05.01"
   },
   {
-    "text": "ado",
+    "text": "ado,",
     "start": "1:05.22"
   },
   {
@@ -708,7 +684,7 @@
     "start": "1:05.73"
   },
   {
-    "text": "mark",
+    "text": "Max",
     "start": "1:05.85"
   },
   {
@@ -720,11 +696,11 @@
     "start": "1:06.57"
   },
   {
-    "text": "stage",
+    "text": "stage.",
     "start": "1:06.66"
   },
   {
-    "text": "yes",
+    "text": "Yes,",
     "start": "1:12.14"
   },
   {
@@ -732,11 +708,11 @@
     "start": "1:13.14"
   },
   {
-    "text": "thanks",
+    "text": "thanks,",
     "start": "1:13.47"
   },
   {
-    "text": "Roxanne",
+    "text": "Roxanne,",
     "start": "1:14.01"
   },
   {
@@ -748,11 +724,11 @@
     "start": "1:14.70"
   },
   {
-    "text": "introduction",
+    "text": "introduction.",
     "start": "1:14.91"
   },
   {
-    "text": "thanks",
+    "text": "Thanks",
     "start": "1:15.45"
   },
   {
@@ -764,7 +740,7 @@
     "start": "1:16.47"
   },
   {
-    "text": "me",
+    "text": "me,",
     "start": "1:16.89"
   },
   {
@@ -800,7 +776,7 @@
     "start": "1:19.41"
   },
   {
-    "text": "here",
+    "text": "here.",
     "start": "1:19.44"
   },
   {
@@ -856,7 +832,7 @@
     "start": "1:25.68"
   },
   {
-    "text": "future",
+    "text": "future,",
     "start": "1:25.86"
   },
   {
@@ -864,15 +840,11 @@
     "start": "1:26.04"
   },
   {
-    "text": "at",
+    "text": "s-risks.",
     "start": "1:26.43"
   },
   {
-    "text": "risk",
-    "start": "1:27.06"
-  },
-  {
-    "text": "and",
+    "text": "And",
     "start": "1:27.39"
   },
   {
@@ -888,7 +860,7 @@
     "start": "1:29.25"
   },
   {
-    "text": "efforts",
+    "text": "s-risks",
     "start": "1:30.03"
   },
   {
@@ -896,7 +868,7 @@
     "start": "1:30.66"
   },
   {
-    "text": "about",
+    "text": "about,",
     "start": "1:30.90"
   },
   {
@@ -940,19 +912,19 @@
     "start": "1:34.98"
   },
   {
-    "text": "pretty",
+    "text": "British",
     "start": "1:35.13"
   },
   {
-    "text": "serious",
+    "text": "series",
     "start": "1:35.67"
   },
   {
-    "text": "black",
+    "text": "Black",
     "start": "1:36.15"
   },
   {
-    "text": "mirror",
+    "text": "Mirror,",
     "start": "1:36.45"
   },
   {
@@ -980,11 +952,11 @@
     "start": "1:37.86"
   },
   {
-    "text": "seen",
+    "text": "seen.",
     "start": "1:38.01"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "1:39.95"
   },
   {
@@ -1000,7 +972,7 @@
     "start": "1:41.61"
   },
   {
-    "text": "scenario",
+    "text": "scenario,",
     "start": "1:41.85"
   },
   {
@@ -1036,11 +1008,11 @@
     "start": "1:45.63"
   },
   {
-    "text": "environments",
+    "text": "environments.",
     "start": "1:46.14"
   },
   {
-    "text": "in",
+    "text": "In",
     "start": "1:46.74"
   },
   {
@@ -1048,7 +1020,7 @@
     "start": "1:47.18"
   },
   {
-    "text": "way",
+    "text": "way,",
     "start": "1:48.18"
   },
   {
@@ -1100,7 +1072,7 @@
     "start": "1:53.43"
   },
   {
-    "text": "devices",
+    "text": "devices,",
     "start": "1:53.97"
   },
   {
@@ -1116,11 +1088,11 @@
     "start": "1:55.38"
   },
   {
-    "text": "wide",
+    "text": "white",
     "start": "1:55.74"
   },
   {
-    "text": "exit",
+    "text": "egg-shaped",
     "start": "1:55.92"
   },
   {
@@ -1152,11 +1124,11 @@
     "start": "1:57.87"
   },
   {
-    "text": "here",
+    "text": "here.",
     "start": "1:57.96"
   },
   {
-    "text": "behind",
+    "text": "Behind",
     "start": "1:58.82"
   },
   {
@@ -1168,7 +1140,7 @@
     "start": "2:00.36"
   },
   {
-    "text": "device",
+    "text": "device,",
     "start": "2:00.75"
   },
   {
@@ -1184,11 +1156,11 @@
     "start": "2:01.35"
   },
   {
-    "text": "maps",
+    "text": "Matt.",
     "start": "2:01.56"
   },
   {
-    "text": "maps",
+    "text": "Matt's",
     "start": "2:02.15"
   },
   {
@@ -1228,11 +1200,11 @@
     "start": "2:06.89"
   },
   {
-    "text": "assistants",
+    "text": "assistants.",
     "start": "2:07.89"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "2:08.43"
   },
   {
@@ -1276,7 +1248,7 @@
     "start": "2:13.62"
   },
   {
-    "text": "everyone",
+    "text": "everyone,",
     "start": "2:13.71"
   },
   {
@@ -1356,11 +1328,11 @@
     "start": "2:21.51"
   },
   {
-    "text": "owners",
+    "text": "owners.",
     "start": "2:21.81"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "2:22.31"
   },
   {
@@ -1368,7 +1340,7 @@
     "start": "2:24.05"
   },
   {
-    "text": "on",
+    "text": "in",
     "start": "2:25.05"
   },
   {
@@ -1376,7 +1348,7 @@
     "start": "2:25.20"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "2:25.35"
   },
   {
@@ -1384,11 +1356,11 @@
     "start": "2:25.86"
   },
   {
-    "text": "uploads",
+    "text": "upload",
     "start": "2:26.67"
   },
   {
-    "text": "greater",
+    "text": "Greta,",
     "start": "2:27.03"
   },
   {
@@ -1408,7 +1380,7 @@
     "start": "2:28.26"
   },
   {
-    "text": "here",
+    "text": "here,",
     "start": "2:28.41"
   },
   {
@@ -1428,11 +1400,11 @@
     "start": "2:30.21"
   },
   {
-    "text": "this",
+    "text": "this.",
     "start": "2:30.45"
   },
   {
-    "text": "she",
+    "text": "She",
     "start": "2:30.66"
   },
   {
@@ -1504,11 +1476,11 @@
     "start": "2:35.07"
   },
   {
-    "text": "assistant",
+    "text": "assistant.",
     "start": "2:35.55"
   },
   {
-    "text": "in",
+    "text": "In",
     "start": "2:36.29"
   },
   {
@@ -1528,7 +1500,7 @@
     "start": "2:38.34"
   },
   {
-    "text": "will",
+    "text": "will,",
     "start": "2:38.58"
   },
   {
@@ -1552,7 +1524,7 @@
     "start": "2:39.48"
   },
   {
-    "text": "compliant",
+    "text": "compliant,",
     "start": "2:39.69"
   },
   {
@@ -1592,11 +1564,11 @@
     "start": "2:44.13"
   },
   {
-    "text": "greater",
+    "text": "Greta.",
     "start": "2:44.34"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "2:45.65"
   },
   {
@@ -1636,7 +1608,7 @@
     "start": "2:48.54"
   },
   {
-    "text": "seconds",
+    "text": "seconds,",
     "start": "2:48.87"
   },
   {
@@ -1652,7 +1624,7 @@
     "start": "2:50.58"
   },
   {
-    "text": "greater",
+    "text": "Greta",
     "start": "2:50.96"
   },
   {
@@ -1660,12 +1632,8 @@
     "start": "2:52.13"
   },
   {
-    "text": "in",
+    "text": "endures",
     "start": "2:53.13"
-  },
-  {
-    "text": "yours",
-    "start": "2:53.25"
   },
   {
     "text": "many",
@@ -1684,11 +1652,11 @@
     "start": "2:54.42"
   },
   {
-    "text": "confinement",
+    "text": "confinement.",
     "start": "2:55.29"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "2:58.49"
   },
   {
@@ -1732,19 +1700,19 @@
     "start": "3:01.59"
   },
   {
-    "text": "scenario",
+    "text": "scenario.",
     "start": "3:02.13"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "3:02.76"
   },
   {
-    "text": "now",
+    "text": "now,",
     "start": "3:03.05"
   },
   {
-    "text": "fortunately",
+    "text": "fortunately,",
     "start": "3:04.05"
   },
   {
@@ -1752,7 +1720,7 @@
     "start": "3:04.62"
   },
   {
-    "text": "course",
+    "text": "course,",
     "start": "3:04.89"
   },
   {
@@ -1788,15 +1756,15 @@
     "start": "3:08.61"
   },
   {
-    "text": "realized",
+    "text": "realized,",
     "start": "3:08.76"
   },
   {
-    "text": "right",
+    "text": "right?",
     "start": "3:09.42"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "3:10.05"
   },
   {
@@ -1832,7 +1800,7 @@
     "start": "3:14.40"
   },
   {
-    "text": "unfold",
+    "text": "unfold,",
     "start": "3:14.70"
   },
   {
@@ -1868,7 +1836,7 @@
     "start": "3:17.16"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "3:17.52"
   },
   {
@@ -1880,11 +1848,11 @@
     "start": "3:18.57"
   },
   {
-    "text": "form",
+    "text": "form.",
     "start": "3:18.78"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "3:19.20"
   },
   {
@@ -1904,11 +1872,11 @@
     "start": "3:20.16"
   },
   {
-    "text": "here",
+    "text": "here.",
     "start": "3:20.31"
   },
   {
-    "text": "however",
+    "text": "However,",
     "start": "3:20.84"
   },
   {
@@ -1976,7 +1944,7 @@
     "start": "3:28.68"
   },
   {
-    "text": "of",
+    "text": "of,",
     "start": "3:29.28"
   },
   {
@@ -2024,7 +1992,7 @@
     "start": "3:34.65"
   },
   {
-    "text": "worse",
+    "text": "worse,",
     "start": "3:35.43"
   },
   {
@@ -2048,12 +2016,8 @@
     "start": "3:37.38"
   },
   {
-    "text": "as",
+    "text": "s-risks.",
     "start": "3:37.86"
-  },
-  {
-    "text": "risks",
-    "start": "3:38.04"
   },
   {
     "text": "I'll",
@@ -2080,7 +2044,7 @@
     "start": "3:43.26"
   },
   {
-    "text": "are",
+    "text": "are,",
     "start": "3:43.95"
   },
   {
@@ -2112,7 +2076,7 @@
     "start": "3:47.09"
   },
   {
-    "text": "risks",
+    "text": "risks,",
     "start": "3:48.09"
   },
   {
@@ -2120,15 +2084,11 @@
     "start": "3:48.45"
   },
   {
-    "text": "ex",
+    "text": "x-risks.",
     "start": "3:48.66"
   },
   {
-    "text": "risks",
-    "start": "3:48.96"
-  },
-  {
-    "text": "and",
+    "text": "And",
     "start": "3:49.38"
   },
   {
@@ -2160,7 +2120,7 @@
     "start": "3:51.45"
   },
   {
-    "text": "talk",
+    "text": "talk,",
     "start": "3:51.60"
   },
   {
@@ -2184,7 +2144,7 @@
     "start": "3:53.40"
   },
   {
-    "text": "why",
+    "text": "why,",
     "start": "3:53.43"
   },
   {
@@ -2196,12 +2156,8 @@
     "start": "3:54.81"
   },
   {
-    "text": "as",
+    "text": "altruists,",
     "start": "3:55.26"
-  },
-  {
-    "text": "risk",
-    "start": "3:55.44"
   },
   {
     "text": "we",
@@ -2228,12 +2184,8 @@
     "start": "3:57.36"
   },
   {
-    "text": "at",
+    "text": "s-risks",
     "start": "3:57.63"
-  },
-  {
-    "text": "risk",
-    "start": "3:57.90"
   },
   {
     "text": "and",
@@ -2256,11 +2208,11 @@
     "start": "3:59.67"
   },
   {
-    "text": "this",
+    "text": "this.",
     "start": "3:59.82"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "4:01.76"
   },
   {
@@ -2288,16 +2240,12 @@
     "start": "4:04.35"
   },
   {
-    "text": "them",
+    "text": "them,",
     "start": "4:04.59"
   },
   {
-    "text": "as",
+    "text": "s-risks",
     "start": "4:05.01"
-  },
-  {
-    "text": "risks",
-    "start": "4:05.36"
   },
   {
     "text": "will",
@@ -2336,11 +2284,11 @@
     "start": "4:08.99"
   },
   {
-    "text": "risks",
+    "text": "risks.",
     "start": "4:09.99"
   },
   {
-    "text": "as",
+    "text": "As",
     "start": "4:10.29"
   },
   {
@@ -2352,7 +2300,7 @@
     "start": "4:11.34"
   },
   {
-    "text": "recall",
+    "text": "recall,",
     "start": "4:11.46"
   },
   {
@@ -2424,12 +2372,8 @@
     "start": "4:19.56"
   },
   {
-    "text": "earth",
+    "text": "Earth-originating",
     "start": "4:20.28"
-  },
-  {
-    "text": "originating",
-    "start": "4:20.67"
   },
   {
     "text": "intelligent",
@@ -2464,15 +2408,19 @@
     "start": "4:25.26"
   },
   {
-    "text": "curtailed",
+    "text": "curtail",
     "start": "4:25.92"
   },
   {
-    "text": "potential",
+    "text": "its",
+    "start": "4:26.34"
+  },
+  {
+    "text": "potential.",
     "start": "4:26.77"
   },
   {
-    "text": "boström",
+    "text": "Bostrom",
     "start": "4:28.32"
   },
   {
@@ -2480,7 +2428,7 @@
     "start": "4:29.32"
   },
   {
-    "text": "suggested",
+    "text": "suggested,",
     "start": "4:29.74"
   },
   {
@@ -2516,7 +2464,7 @@
     "start": "4:32.41"
   },
   {
-    "text": "risk",
+    "text": "risk,",
     "start": "4:33.22"
   },
   {
@@ -2600,7 +2548,7 @@
     "start": "4:40.42"
   },
   {
-    "text": "does",
+    "text": "the",
     "start": "4:40.78"
   },
   {
@@ -2628,11 +2576,11 @@
     "start": "4:42.67"
   },
   {
-    "text": "dimensions",
+    "text": "dimensions.",
     "start": "4:43.00"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "4:43.18"
   },
   {
@@ -2700,7 +2648,7 @@
     "start": "4:51.19"
   },
   {
-    "text": "about",
+    "text": "about.",
     "start": "4:51.46"
   },
   {
@@ -2720,7 +2668,7 @@
     "start": "4:54.70"
   },
   {
-    "text": "boström",
+    "text": "Bostrom's",
     "start": "4:54.97"
   },
   {
@@ -2732,11 +2680,11 @@
     "start": "4:56.14"
   },
   {
-    "text": "here",
+    "text": "here.",
     "start": "4:56.65"
   },
   {
-    "text": "you",
+    "text": "You",
     "start": "4:57.01"
   },
   {
@@ -2752,11 +2700,11 @@
     "start": "4:58.27"
   },
   {
-    "text": "risk",
+    "text": "risk's",
     "start": "4:58.57"
   },
   {
-    "text": "go",
+    "text": "scope",
     "start": "4:58.81"
   },
   {
@@ -2772,15 +2720,15 @@
     "start": "5:00.61"
   },
   {
-    "text": "axis",
+    "text": "axis.",
     "start": "5:00.91"
   },
   {
-    "text": "that",
+    "text": "That",
     "start": "5:01.39"
   },
   {
-    "text": "is",
+    "text": "is,",
     "start": "5:01.57"
   },
   {
@@ -2792,7 +2740,7 @@
     "start": "5:02.47"
   },
   {
-    "text": "asked",
+    "text": "ask",
     "start": "5:02.50"
   },
   {
@@ -2840,15 +2788,15 @@
     "start": "5:06.55"
   },
   {
-    "text": "realized",
+    "text": "realized.",
     "start": "5:06.76"
   },
   {
-    "text": "is",
+    "text": "Is",
     "start": "5:07.15"
   },
   {
-    "text": "a",
+    "text": "it",
     "start": "5:07.96"
   },
   {
@@ -2872,15 +2820,15 @@
     "start": "5:09.04"
   },
   {
-    "text": "individuals",
+    "text": "individuals?",
     "start": "5:09.16"
   },
   {
-    "text": "is",
+    "text": "Is",
     "start": "5:09.85"
   },
   {
-    "text": "that",
+    "text": "it",
     "start": "5:10.09"
   },
   {
@@ -2900,7 +2848,7 @@
     "start": "5:11.44"
   },
   {
-    "text": "region",
+    "text": "region,",
     "start": "5:12.10"
   },
   {
@@ -2924,7 +2872,7 @@
     "start": "5:13.60"
   },
   {
-    "text": "earth",
+    "text": "Earth,",
     "start": "5:13.81"
   },
   {
@@ -2944,7 +2892,7 @@
     "start": "5:14.65"
   },
   {
-    "text": "case",
+    "text": "case,",
     "start": "5:14.83"
   },
   {
@@ -2960,7 +2908,7 @@
     "start": "5:16.45"
   },
   {
-    "text": "earth",
+    "text": "Earth",
     "start": "5:16.63"
   },
   {
@@ -2970,14 +2918,6 @@
   {
     "text": "some",
     "start": "5:17.29"
-  },
-  {
-    "text": "of",
-    "start": "5:18.07"
-  },
-  {
-    "text": "you",
-    "start": "5:18.34"
   },
   {
     "text": "or",
@@ -2996,11 +2936,11 @@
     "start": "5:19.33"
   },
   {
-    "text": "generations",
+    "text": "generations?",
     "start": "5:19.75"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "5:20.44"
   },
   {
@@ -3016,12 +2956,8 @@
     "start": "5:22.48"
   },
   {
-    "text": "I",
+    "text": "dimension",
     "start": "5:22.81"
-  },
-  {
-    "text": "mentioned",
-    "start": "5:22.90"
   },
   {
     "text": "is",
@@ -3032,11 +2968,11 @@
     "start": "5:23.53"
   },
   {
-    "text": "severity",
+    "text": "severity.",
     "start": "5:24.34"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "5:24.85"
   },
   {
@@ -3048,7 +2984,7 @@
     "start": "5:25.84"
   },
   {
-    "text": "ask",
+    "text": "ask,",
     "start": "5:25.96"
   },
   {
@@ -3076,7 +3012,7 @@
     "start": "5:28.06"
   },
   {
-    "text": "affected",
+    "text": "affected,",
     "start": "5:28.24"
   },
   {
@@ -3092,27 +3028,23 @@
     "start": "5:29.53"
   },
   {
-    "text": "be",
+    "text": "the",
     "start": "5:29.86"
   },
   {
-    "text": "out",
-    "start": "5:30.04"
+    "text": "outcome",
+    "start": "5:30.10"
   },
   {
-    "text": "can",
-    "start": "5:30.16"
-  },
-  {
-    "text": "be",
+    "text": "be?",
     "start": "5:30.40"
   },
   {
-    "text": "for",
+    "text": "For",
     "start": "5:30.93"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "5:31.93"
   },
   {
@@ -3132,7 +3064,7 @@
     "start": "5:33.61"
   },
   {
-    "text": "crash",
+    "text": "crash,",
     "start": "5:33.79"
   },
   {
@@ -3164,11 +3096,11 @@
     "start": "5:36.19"
   },
   {
-    "text": "crash",
+    "text": "crash.",
     "start": "5:36.34"
   },
   {
-    "text": "if",
+    "text": "If",
     "start": "5:36.58"
   },
   {
@@ -3176,7 +3108,7 @@
     "start": "5:37.21"
   },
   {
-    "text": "happens",
+    "text": "happens,",
     "start": "5:37.81"
   },
   {
@@ -3196,11 +3128,11 @@
     "start": "5:38.65"
   },
   {
-    "text": "bad",
+    "text": "bad.",
     "start": "5:38.98"
   },
   {
-    "text": "you",
+    "text": "You",
     "start": "5:39.22"
   },
   {
@@ -3208,11 +3140,11 @@
     "start": "5:39.46"
   },
   {
-    "text": "die",
+    "text": "die.",
     "start": "5:39.67"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "5:39.94"
   },
   {
@@ -3236,7 +3168,7 @@
     "start": "5:41.92"
   },
   {
-    "text": "severity",
+    "text": "severity,",
     "start": "5:42.19"
   },
   {
@@ -3264,7 +3196,7 @@
     "start": "5:44.41"
   },
   {
-    "text": "scope",
+    "text": "scope,",
     "start": "5:45.04"
   },
   {
@@ -3320,11 +3252,11 @@
     "start": "5:48.91"
   },
   {
-    "text": "affected",
+    "text": "affected.",
     "start": "5:49.51"
   },
   {
-    "text": "however",
+    "text": "However,",
     "start": "5:51.42"
   },
   {
@@ -3364,19 +3296,19 @@
     "start": "5:57.10"
   },
   {
-    "text": "severity",
+    "text": "severity,",
     "start": "5:57.46"
   },
   {
-    "text": "right",
+    "text": "right?",
     "start": "5:58.11"
   },
   {
-    "text": "for",
+    "text": "For",
     "start": "5:59.11"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "5:59.35"
   },
   {
@@ -3388,11 +3320,11 @@
     "start": "6:00.30"
   },
   {
-    "text": "farming",
+    "text": "farming.",
     "start": "6:01.30"
   },
   {
-    "text": "we",
+    "text": "We",
     "start": "6:01.95"
   },
   {
@@ -3404,7 +3336,7 @@
     "start": "6:03.55"
   },
   {
-    "text": "that",
+    "text": "that,",
     "start": "6:03.94"
   },
   {
@@ -3412,7 +3344,7 @@
     "start": "6:04.36"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "6:04.66"
   },
   {
@@ -3424,11 +3356,11 @@
     "start": "6:05.83"
   },
   {
-    "text": "of",
+    "text": "of,",
     "start": "6:06.04"
   },
   {
-    "text": "say",
+    "text": "say,",
     "start": "6:06.31"
   },
   {
@@ -3436,7 +3368,7 @@
     "start": "6:06.58"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "6:07.36"
   },
   {
@@ -3520,15 +3452,15 @@
     "start": "6:16.42"
   },
   {
-    "text": "place",
+    "text": "place,",
     "start": "6:16.45"
   },
   {
-    "text": "right",
+    "text": "right?",
     "start": "6:16.90"
   },
   {
-    "text": "this",
+    "text": "This",
     "start": "6:17.14"
   },
   {
@@ -3608,11 +3540,11 @@
     "start": "6:22.36"
   },
   {
-    "text": "vegan",
+    "text": "vegan.",
     "start": "6:22.66"
   },
   {
-    "text": "another",
+    "text": "Another",
     "start": "6:23.46"
   },
   {
@@ -3756,11 +3688,11 @@
     "start": "6:33.52"
   },
   {
-    "text": "crash",
+    "text": "crash.",
     "start": "6:33.67"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "6:33.94"
   },
   {
@@ -3780,7 +3712,7 @@
     "start": "6:35.38"
   },
   {
-    "text": "which",
+    "text": "with",
     "start": "6:35.89"
   },
   {
@@ -3828,15 +3760,15 @@
     "start": "6:41.50"
   },
   {
-    "text": "crash",
+    "text": "crash.",
     "start": "6:41.77"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "6:42.04"
   },
   {
-    "text": "asterisks",
+    "text": "s-risks",
     "start": "6:43.80"
   },
   {
@@ -3852,15 +3784,15 @@
     "start": "6:45.25"
   },
   {
-    "text": "which",
+    "text": "which,",
     "start": "6:46.12"
   },
   {
-    "text": "was",
+    "text": "with",
     "start": "6:46.39"
   },
   {
-    "text": "back",
+    "text": "respect",
     "start": "6:46.69"
   },
   {
@@ -3872,7 +3804,7 @@
     "start": "6:47.05"
   },
   {
-    "text": "severity",
+    "text": "severity,",
     "start": "6:47.23"
   },
   {
@@ -3900,11 +3832,11 @@
     "start": "6:48.97"
   },
   {
-    "text": "farming",
+    "text": "farming,",
     "start": "6:49.72"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "6:50.05"
   },
   {
@@ -3952,7 +3884,7 @@
     "start": "6:53.89"
   },
   {
-    "text": "non-existence",
+    "text": "non-existence,",
     "start": "6:54.16"
   },
   {
@@ -4012,11 +3944,11 @@
     "start": "6:59.89"
   },
   {
-    "text": "farming",
+    "text": "farming,",
     "start": "7:00.31"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "7:00.67"
   },
   {
@@ -4096,11 +4028,11 @@
     "start": "7:08.68"
   },
   {
-    "text": "universe",
+    "text": "universe.",
     "start": "7:08.83"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "7:09.30"
   },
   {
@@ -4112,7 +4044,7 @@
     "start": "7:10.51"
   },
   {
-    "text": "why",
+    "text": "why,",
     "start": "7:10.84"
   },
   {
@@ -4136,7 +4068,7 @@
     "start": "7:12.46"
   },
   {
-    "text": "talk",
+    "text": "talk,",
     "start": "7:12.61"
   },
   {
@@ -4144,7 +4076,7 @@
     "start": "7:12.79"
   },
   {
-    "text": "claims",
+    "text": "claim",
     "start": "7:13.15"
   },
   {
@@ -4152,7 +4084,7 @@
     "start": "7:13.81"
   },
   {
-    "text": "asterisks",
+    "text": "s-risks",
     "start": "7:14.14"
   },
   {
@@ -4172,7 +4104,7 @@
     "start": "7:15.76"
   },
   {
-    "text": "risks",
+    "text": "risks.",
     "start": "7:16.48"
   },
   {
@@ -4200,7 +4132,7 @@
     "start": "7:18.94"
   },
   {
-    "text": "define",
+    "text": "defined",
     "start": "7:19.66"
   },
   {
@@ -4268,11 +4200,11 @@
     "start": "7:25.30"
   },
   {
-    "text": "scope",
+    "text": "scope.",
     "start": "7:25.63"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "7:28.17"
   },
   {
@@ -4292,7 +4224,7 @@
     "start": "7:29.95"
   },
   {
-    "text": "this",
+    "text": "this,",
     "start": "7:30.58"
   },
   {
@@ -4332,7 +4264,7 @@
     "start": "7:33.28"
   },
   {
-    "text": "risk",
+    "text": "risk,",
     "start": "7:33.97"
   },
   {
@@ -4392,11 +4324,11 @@
     "start": "7:38.32"
   },
   {
-    "text": "before",
+    "text": "before.",
     "start": "7:38.62"
   },
   {
-    "text": "this",
+    "text": "This",
     "start": "7:38.68"
   },
   {
@@ -4424,11 +4356,11 @@
     "start": "7:41.10"
   },
   {
-    "text": "risks",
+    "text": "risks.",
     "start": "7:42.10"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "7:42.40"
   },
   {
@@ -4440,7 +4372,7 @@
     "start": "7:43.78"
   },
   {
-    "text": "risk",
+    "text": "risks",
     "start": "7:43.99"
   },
   {
@@ -4468,7 +4400,7 @@
     "start": "7:46.77"
   },
   {
-    "text": "life",
+    "text": "alive",
     "start": "7:47.77"
   },
   {
@@ -4492,7 +4424,7 @@
     "start": "7:49.21"
   },
   {
-    "text": "generations",
+    "text": "generations,",
     "start": "7:49.57"
   },
   {
@@ -4532,15 +4464,11 @@
     "start": "7:54.40"
   },
   {
-    "text": "tan",
+    "text": "pan-generational",
     "start": "7:54.55"
   },
   {
-    "text": "generational",
-    "start": "7:54.88"
-  },
-  {
-    "text": "scope",
+    "text": "scope,",
     "start": "7:55.60"
   },
   {
@@ -4576,7 +4504,7 @@
     "start": "7:58.63"
   },
   {
-    "text": "boström",
+    "text": "Bostrom",
     "start": "7:59.29"
   },
   {
@@ -4584,7 +4512,7 @@
     "start": "7:59.77"
   },
   {
-    "text": "crushing",
+    "text": "crushing,",
     "start": "8:00.01"
   },
   {
@@ -4644,11 +4572,11 @@
     "start": "8:05.23"
   },
   {
-    "text": "individuals",
+    "text": "individuals.",
     "start": "8:05.59"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "8:06.22"
   },
   {
@@ -4692,11 +4620,11 @@
     "start": "8:11.32"
   },
   {
-    "text": "extinction",
+    "text": "extinction.",
     "start": "8:11.47"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "8:12.10"
   },
   {
@@ -4756,44 +4684,24 @@
     "start": "8:17.77"
   },
   {
-    "text": "already",
+    "text": "already,",
     "start": "8:18.40"
   },
   {
-    "text": "right",
+    "text": "right?",
     "start": "8:18.73"
   },
   {
-    "text": "they",
+    "text": "They",
     "start": "8:19.60"
-  },
-  {
-    "text": "are",
-    "start": "8:19.81"
-  },
-  {
-    "text": "they",
-    "start": "8:19.93"
-  },
-  {
-    "text": "are",
-    "start": "8:20.35"
-  },
-  {
-    "text": "they",
-    "start": "8:20.50"
   },
   {
     "text": "have",
     "start": "8:21.46"
   },
   {
-    "text": "pom",
+    "text": "pan-generational",
     "start": "8:21.58"
-  },
-  {
-    "text": "generational",
-    "start": "8:21.82"
   },
   {
     "text": "scope",
@@ -4856,7 +4764,7 @@
     "start": "8:26.53"
   },
   {
-    "text": "future",
+    "text": "future,",
     "start": "8:26.68"
   },
   {
@@ -4900,15 +4808,15 @@
     "start": "8:29.86"
   },
   {
-    "text": "valuable",
+    "text": "valuable.",
     "start": "8:30.28"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "8:30.70"
   },
   {
-    "text": "asterisks",
+    "text": "s-risks",
     "start": "8:32.64"
   },
   {
@@ -4928,7 +4836,7 @@
     "start": "8:35.32"
   },
   {
-    "text": "exponential",
+    "text": "existential",
     "start": "8:35.35"
   },
   {
@@ -4976,11 +4884,11 @@
     "start": "8:40.45"
   },
   {
-    "text": "risk",
+    "text": "risk.",
     "start": "8:41.38"
   },
   {
-    "text": "they",
+    "text": "They",
     "start": "8:41.56"
   },
   {
@@ -5052,19 +4960,15 @@
     "start": "8:47.92"
   },
   {
-    "text": "this",
+    "text": "disvalue,",
     "start": "8:48.16"
-  },
-  {
-    "text": "value",
-    "start": "8:48.40"
   },
   {
     "text": "such",
     "start": "8:48.70"
   },
   {
-    "text": "as",
+    "text": "as,",
     "start": "8:49.12"
   },
   {
@@ -5072,7 +4976,7 @@
     "start": "8:49.30"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "8:49.48"
   },
   {
@@ -5084,15 +4988,15 @@
     "start": "8:50.47"
   },
   {
-    "text": "suffering",
+    "text": "suffering.",
     "start": "8:50.95"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "8:51.67"
   },
   {
-    "text": "risks",
+    "text": "s-risks",
     "start": "8:52.02"
   },
   {
@@ -5152,11 +5056,11 @@
     "start": "8:59.24"
   },
   {
-    "text": "universe",
+    "text": "universe.",
     "start": "9:00.14"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "9:00.56"
   },
   {
@@ -5180,11 +5084,11 @@
     "start": "9:02.54"
   },
   {
-    "text": "black",
+    "text": "Black",
     "start": "9:03.29"
   },
   {
-    "text": "Moreau",
+    "text": "Mirror",
     "start": "9:03.50"
   },
   {
@@ -5216,20 +5120,12 @@
     "start": "9:05.87"
   },
   {
-    "text": "creator",
+    "text": "Greta",
     "start": "9:06.38"
   },
   {
-    "text": "and",
-    "start": "9:07.22"
-  },
-  {
-    "text": "viewers",
+    "text": "endures",
     "start": "9:07.52"
-  },
-  {
-    "text": "are",
-    "start": "9:07.85"
   },
   {
     "text": "solitary",
@@ -5260,7 +5156,7 @@
     "start": "9:09.86"
   },
   {
-    "text": "life",
+    "text": "life,",
     "start": "9:10.04"
   },
   {
@@ -5316,7 +5212,7 @@
     "start": "9:14.21"
   },
   {
-    "text": "upload",
+    "text": "uploads",
     "start": "9:14.45"
   },
   {
@@ -5328,11 +5224,11 @@
     "start": "9:15.56"
   },
   {
-    "text": "universe",
+    "text": "universe.",
     "start": "9:15.71"
   },
   {
-    "text": "or",
+    "text": "Or",
     "start": "9:16.10"
   },
   {
@@ -5376,7 +5272,7 @@
     "start": "9:21.20"
   },
   {
-    "text": "much",
+    "text": "much,",
     "start": "9:21.23"
   },
   {
@@ -5388,7 +5284,7 @@
     "start": "9:21.89"
   },
   {
-    "text": "scope",
+    "text": "scope,",
     "start": "9:22.10"
   },
   {
@@ -5432,11 +5328,11 @@
     "start": "9:27.86"
   },
   {
-    "text": "galaxy",
+    "text": "galaxy.",
     "start": "9:28.01"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "9:31.57"
   },
   {
@@ -5464,19 +5360,15 @@
     "start": "9:34.67"
   },
   {
-    "text": "as",
+    "text": "s-risks",
     "start": "9:35.33"
   },
   {
-    "text": "risks",
-    "start": "9:35.81"
-  },
-  {
-    "text": "are",
+    "text": "are.",
     "start": "9:36.41"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "9:36.56"
   },
   {
@@ -5500,12 +5392,8 @@
     "start": "9:38.71"
   },
   {
-    "text": "and",
+    "text": "involuntary",
     "start": "9:39.71"
-  },
-  {
-    "text": "voluntary",
-    "start": "9:39.86"
   },
   {
     "text": "suffering",
@@ -5524,7 +5412,7 @@
     "start": "9:41.09"
   },
   {
-    "text": "scale",
+    "text": "scale,",
     "start": "9:41.75"
   },
   {
@@ -5568,7 +5456,7 @@
     "start": "9:45.62"
   },
   {
-    "text": "earth",
+    "text": "Earth",
     "start": "9:45.86"
   },
   {
@@ -5576,11 +5464,11 @@
     "start": "9:45.89"
   },
   {
-    "text": "far",
+    "text": "far.",
     "start": "9:46.40"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "9:46.67"
   },
   {
@@ -5612,7 +5500,7 @@
     "start": "9:49.15"
   },
   {
-    "text": "risk",
+    "text": "risk,",
     "start": "9:50.15"
   },
   {
@@ -5620,11 +5508,15 @@
     "start": "9:50.65"
   },
   {
+    "text": "a",
+    "start": "9:51.15"
+  },
+  {
     "text": "distinct",
     "start": "9:51.65"
   },
   {
-    "text": "subplots",
+    "text": "subclass",
     "start": "9:52.43"
   },
   {
@@ -5648,15 +5540,15 @@
     "start": "9:54.22"
   },
   {
-    "text": "risk",
+    "text": "risk.",
     "start": "9:55.22"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "9:57.58"
   },
   {
-    "text": "far",
+    "text": "far,",
     "start": "9:58.58"
   },
   {
@@ -5680,7 +5572,7 @@
     "start": "10:01.01"
   },
   {
-    "text": "term",
+    "text": "term.",
     "start": "10:01.96"
   },
   {
@@ -5712,11 +5604,11 @@
     "start": "10:04.94"
   },
   {
-    "text": "possibility",
+    "text": "possibility.",
     "start": "10:05.06"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "10:05.69"
   },
   {
@@ -5736,12 +5628,8 @@
     "start": "10:08.00"
   },
   {
-    "text": "relevant",
+    "text": "relevant,",
     "start": "10:08.27"
-  },
-  {
-    "text": "is",
-    "start": "10:08.42"
   },
   {
     "text": "as",
@@ -5752,8 +5640,12 @@
     "start": "10:09.19"
   },
   {
-    "text": "altruists",
+    "text": "altruists,",
     "start": "10:10.19"
+  },
+  {
+    "text": "is:",
+    "start": "10:10.50"
   },
   {
     "text": "is",
@@ -5764,20 +5656,12 @@
     "start": "10:11.14"
   },
   {
-    "text": "X",
+    "text": "x-risk,",
     "start": "10:12.14"
   },
   {
-    "text": "risk",
-    "start": "10:12.32"
-  },
-  {
-    "text": "as",
+    "text": "s-risks,",
     "start": "10:12.62"
-  },
-  {
-    "text": "risks",
-    "start": "10:13.37"
   },
   {
     "text": "something",
@@ -5792,11 +5676,11 @@
     "start": "10:14.93"
   },
   {
-    "text": "do",
+    "text": "do?",
     "start": "10:15.20"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "10:15.50"
   },
   {
@@ -5804,12 +5688,16 @@
     "start": "10:15.77"
   },
   {
-    "text": "so",
+    "text": "so,",
     "start": "10:16.25"
   },
   {
-    "text": "it's",
+    "text": "is",
     "start": "10:16.49"
+  },
+  {
+    "text": "it",
+    "start": "10:16.63"
   },
   {
     "text": "something",
@@ -5824,11 +5712,11 @@
     "start": "10:17.48"
   },
   {
-    "text": "do",
+    "text": "do?",
     "start": "10:17.51"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "10:17.93"
   },
   {
@@ -5864,11 +5752,11 @@
     "start": "10:21.77"
   },
   {
-    "text": "correctly",
+    "text": "correctly.",
     "start": "10:22.28"
   },
   {
-    "text": "because",
+    "text": "Because",
     "start": "10:23.59"
   },
   {
@@ -5900,12 +5788,8 @@
     "start": "10:28.13"
   },
   {
-    "text": "and",
+    "text": "involuntary",
     "start": "10:28.61"
-  },
-  {
-    "text": "voluntary",
-    "start": "10:28.82"
   },
   {
     "text": "suffering",
@@ -5924,7 +5808,7 @@
     "start": "10:29.90"
   },
   {
-    "text": "thing",
+    "text": "thing,",
     "start": "10:30.20"
   },
   {
@@ -5964,12 +5848,8 @@
     "start": "10:33.08"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "10:33.92"
-  },
-  {
-    "text": "risk",
-    "start": "10:34.07"
   },
   {
     "text": "is",
@@ -5984,11 +5864,11 @@
     "start": "10:34.61"
   },
   {
-    "text": "thing",
+    "text": "thing.",
     "start": "10:34.85"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "10:35.23"
   },
   {
@@ -5996,7 +5876,7 @@
     "start": "10:36.23"
   },
   {
-    "text": "course",
+    "text": "course,",
     "start": "10:36.38"
   },
   {
@@ -6028,24 +5908,20 @@
     "start": "10:38.51"
   },
   {
-    "text": "algorithm",
+    "text": "altruism.",
     "start": "10:38.99"
   },
   {
-    "text": "that",
+    "text": "That",
     "start": "10:39.29"
   },
   {
-    "text": "is",
+    "text": "is,",
     "start": "10:40.19"
   },
   {
     "text": "you",
     "start": "10:40.37"
-  },
-  {
-    "text": "just",
-    "start": "10:40.85"
   },
   {
     "text": "don't",
@@ -6096,15 +5972,11 @@
     "start": "10:43.76"
   },
   {
-    "text": "do",
+    "text": "do.",
     "start": "10:43.94"
   },
   {
-    "text": "you're",
-    "start": "10:44.27"
-  },
-  {
-    "text": "we're",
+    "text": "We're",
     "start": "10:44.63"
   },
   {
@@ -6140,15 +6012,15 @@
     "start": "10:48.14"
   },
   {
-    "text": "do",
+    "text": "do,",
     "start": "10:48.29"
   },
   {
-    "text": "right",
+    "text": "right?",
     "start": "10:48.41"
   },
   {
-    "text": "we",
+    "text": "We",
     "start": "10:48.59"
   },
   {
@@ -6176,7 +6048,7 @@
     "start": "10:50.66"
   },
   {
-    "text": "cost",
+    "text": "cost,",
     "start": "10:51.35"
   },
   {
@@ -6220,7 +6092,7 @@
     "start": "10:54.11"
   },
   {
-    "text": "time",
+    "text": "time,",
     "start": "10:54.44"
   },
   {
@@ -6260,11 +6132,11 @@
     "start": "10:59.09"
   },
   {
-    "text": "have",
+    "text": "have.",
     "start": "10:59.24"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "10:59.42"
   },
   {
@@ -6284,7 +6156,7 @@
     "start": "11:01.28"
   },
   {
-    "text": "is",
+    "text": "is,",
     "start": "11:01.46"
   },
   {
@@ -6300,7 +6172,7 @@
     "start": "11:02.03"
   },
   {
-    "text": "I",
+    "text": "I'd",
     "start": "11:02.18"
   },
   {
@@ -6316,7 +6188,7 @@
     "start": "11:02.78"
   },
   {
-    "text": "us",
+    "text": "is:",
     "start": "11:03.11"
   },
   {
@@ -6328,12 +6200,8 @@
     "start": "11:04.04"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "11:05.03"
-  },
-  {
-    "text": "risk",
-    "start": "11:05.18"
   },
   {
     "text": "meet",
@@ -6348,11 +6216,11 @@
     "start": "11:06.29"
   },
   {
-    "text": "bar",
+    "text": "bar?",
     "start": "11:06.68"
   },
   {
-    "text": "or",
+    "text": "For",
     "start": "11:07.32"
   },
   {
@@ -6372,12 +6240,16 @@
     "start": "11:08.10"
   },
   {
-    "text": "us",
+    "text": "us,",
     "start": "11:08.25"
   },
   {
     "text": "could",
     "start": "11:08.40"
+  },
+  {
+    "text": "it",
+    "start": "11:08.58"
   },
   {
     "text": "be",
@@ -6440,7 +6312,7 @@
     "start": "11:12.98"
   },
   {
-    "text": "asterisk",
+    "text": "s-risks,",
     "start": "11:13.98"
   },
   {
@@ -6484,7 +6356,7 @@
     "start": "11:17.34"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "11:17.52"
   },
   {
@@ -6492,15 +6364,15 @@
     "start": "11:17.70"
   },
   {
-    "text": "things",
+    "text": "sense?",
     "start": "11:18.15"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "11:19.04"
   },
   {
-    "text": "this",
+    "text": "this,",
     "start": "11:21.47"
   },
   {
@@ -6508,20 +6380,12 @@
     "start": "11:22.47"
   },
   {
-    "text": "course",
+    "text": "course,",
     "start": "11:22.65"
   },
   {
     "text": "is",
     "start": "11:22.68"
-  },
-  {
-    "text": "a",
-    "start": "11:23.10"
-  },
-  {
-    "text": "it's",
-    "start": "11:23.13"
   },
   {
     "text": "a",
@@ -6536,7 +6400,7 @@
     "start": "11:23.70"
   },
   {
-    "text": "question",
+    "text": "question,",
     "start": "11:24.48"
   },
   {
@@ -6588,11 +6452,11 @@
     "start": "11:29.64"
   },
   {
-    "text": "today",
+    "text": "today.",
     "start": "11:30.06"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "11:30.21"
   },
   {
@@ -6616,7 +6480,7 @@
     "start": "11:32.91"
   },
   {
-    "text": "of",
+    "text": "a",
     "start": "11:33.45"
   },
   {
@@ -6624,7 +6488,11 @@
     "start": "11:33.63"
   },
   {
-    "text": "is",
+    "text": "it",
+    "start": "11:33.83"
+  },
+  {
+    "text": "is,",
     "start": "11:34.02"
   },
   {
@@ -6680,7 +6548,7 @@
     "start": "11:37.14"
   },
   {
-    "text": "here",
+    "text": "here,",
     "start": "11:37.62"
   },
   {
@@ -6704,7 +6572,7 @@
     "start": "11:39.87"
   },
   {
-    "text": "argument",
+    "text": "argument,",
     "start": "11:40.23"
   },
   {
@@ -6724,7 +6592,7 @@
     "start": "11:41.49"
   },
   {
-    "text": "work",
+    "text": "work,",
     "start": "11:42.18"
   },
   {
@@ -6744,11 +6612,11 @@
     "start": "11:43.80"
   },
   {
-    "text": "asterisk",
+    "text": "s-risks.",
     "start": "11:44.22"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "11:44.64"
   },
   {
@@ -6776,15 +6644,15 @@
     "start": "11:46.62"
   },
   {
-    "text": "follows",
+    "text": "follows.",
     "start": "11:46.77"
   },
   {
-    "text": "first",
+    "text": "First",
     "start": "11:47.13"
   },
   {
-    "text": "premise",
+    "text": "premise:",
     "start": "11:47.88"
   },
   {
@@ -6824,28 +6692,24 @@
     "start": "11:50.91"
   },
   {
-    "text": "risks",
+    "text": "risks.",
     "start": "11:51.12"
   },
   {
-    "text": "second",
+    "text": "Second",
     "start": "11:51.62"
   },
   {
-    "text": "premise",
+    "text": "premise:",
     "start": "11:52.62"
   },
   {
-    "text": "well",
+    "text": "well,",
     "start": "11:52.83"
   },
   {
-    "text": "as",
+    "text": "s-risks",
     "start": "11:53.73"
-  },
-  {
-    "text": "risks",
-    "start": "11:54.00"
   },
   {
     "text": "by",
@@ -6864,19 +6728,19 @@
     "start": "11:55.23"
   },
   {
-    "text": "words",
+    "text": "worst",
     "start": "11:55.44"
   },
   {
-    "text": "risk",
+    "text": "risks.",
     "start": "11:55.65"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "11:55.95"
   },
   {
-    "text": "conclusion",
+    "text": "conclusion,",
     "start": "11:56.52"
   },
   {
@@ -6888,7 +6752,7 @@
     "start": "11:57.36"
   },
   {
-    "text": "think",
+    "text": "think:",
     "start": "11:57.48"
   },
   {
@@ -6924,15 +6788,11 @@
     "start": "11:59.22"
   },
   {
-    "text": "at",
+    "text": "s-risks.",
     "start": "11:59.52"
   },
   {
-    "text": "risk",
-    "start": "11:59.79"
-  },
-  {
-    "text": "now",
+    "text": "Now,",
     "start": "12:00.89"
   },
   {
@@ -6952,7 +6812,7 @@
     "start": "12:03.00"
   },
   {
-    "text": "one",
+    "text": "one,",
     "start": "12:03.39"
   },
   {
@@ -6996,11 +6856,11 @@
     "start": "12:07.14"
   },
   {
-    "text": "way",
+    "text": "way.",
     "start": "12:07.26"
   },
   {
-    "text": "one",
+    "text": "One",
     "start": "12:07.67"
   },
   {
@@ -7068,23 +6928,15 @@
     "start": "12:13.50"
   },
   {
-    "text": "of",
-    "start": "12:13.74"
-  },
-  {
-    "text": "your",
-    "start": "12:14.16"
-  },
-  {
     "text": "ethical",
     "start": "12:14.40"
   },
   {
-    "text": "worldview",
+    "text": "worldview.",
     "start": "12:15.03"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "12:15.48"
   },
   {
@@ -7096,7 +6948,7 @@
     "start": "12:16.11"
   },
   {
-    "text": "think",
+    "text": "think,",
     "start": "12:16.50"
   },
   {
@@ -7128,7 +6980,7 @@
     "start": "12:18.90"
   },
   {
-    "text": "future",
+    "text": "future,",
     "start": "12:19.02"
   },
   {
@@ -7184,7 +7036,7 @@
     "start": "12:25.74"
   },
   {
-    "text": "outcomes",
+    "text": "outcomes,",
     "start": "12:26.55"
   },
   {
@@ -7200,11 +7052,11 @@
     "start": "12:28.26"
   },
   {
-    "text": "maximum",
+    "text": "maximin",
     "start": "12:28.58"
   },
   {
-    "text": "principle",
+    "text": "principle,",
     "start": "12:29.58"
   },
   {
@@ -7216,12 +7068,8 @@
     "start": "12:30.42"
   },
   {
-    "text": "priority",
+    "text": "prioritarianism",
     "start": "12:30.69"
-  },
-  {
-    "text": "Arianism",
-    "start": "12:31.47"
   },
   {
     "text": "applied",
@@ -7240,15 +7088,15 @@
     "start": "12:33.18"
   },
   {
-    "text": "future",
+    "text": "future.",
     "start": "12:33.36"
   },
   {
-    "text": "this",
+    "text": "This,",
     "start": "12:33.95"
   },
   {
-    "text": "however",
+    "text": "however,",
     "start": "12:34.95"
   },
   {
@@ -7288,11 +7136,11 @@
     "start": "12:37.74"
   },
   {
-    "text": "today",
+    "text": "today.",
     "start": "12:37.77"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "12:38.31"
   },
   {
@@ -7324,7 +7172,7 @@
     "start": "12:41.52"
   },
   {
-    "text": "principles",
+    "text": "principles,",
     "start": "12:41.76"
   },
   {
@@ -7368,12 +7216,8 @@
     "start": "12:45.03"
   },
   {
-    "text": "at",
+    "text": "s-risks,",
     "start": "12:45.15"
-  },
-  {
-    "text": "risk",
-    "start": "12:45.30"
   },
   {
     "text": "but",
@@ -7412,11 +7256,11 @@
     "start": "12:47.19"
   },
   {
-    "text": "about",
+    "text": "about.",
     "start": "12:47.43"
   },
   {
-    "text": "what",
+    "text": "What",
     "start": "12:48.02"
   },
   {
@@ -7448,7 +7292,7 @@
     "start": "12:50.16"
   },
   {
-    "text": "they",
+    "text": "there",
     "start": "12:50.79"
   },
   {
@@ -7500,7 +7344,7 @@
     "start": "12:56.25"
   },
   {
-    "text": "then",
+    "text": "than",
     "start": "12:56.61"
   },
   {
@@ -7512,7 +7356,7 @@
     "start": "12:58.08"
   },
   {
-    "text": "dimension",
+    "text": "dimensions",
     "start": "12:58.29"
   },
   {
@@ -7544,19 +7388,19 @@
     "start": "13:00.48"
   },
   {
-    "text": "far",
+    "text": "far,",
     "start": "13:00.72"
   },
   {
-    "text": "right",
+    "text": "right?",
     "start": "13:00.98"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "13:01.98"
   },
   {
-    "text": "far",
+    "text": "far,",
     "start": "13:02.31"
   },
   {
@@ -7572,7 +7416,7 @@
     "start": "13:03.57"
   },
   {
-    "text": "at",
+    "text": "at,",
     "start": "13:03.87"
   },
   {
@@ -7592,7 +7436,7 @@
     "start": "13:05.07"
   },
   {
-    "text": "realized",
+    "text": "realized,",
     "start": "13:05.61"
   },
   {
@@ -7600,20 +7444,16 @@
     "start": "13:06.15"
   },
   {
-    "text": "that",
+    "text": "bad",
     "start": "13:07.02"
   },
   {
-    "text": "will",
-    "start": "13:07.32"
+    "text": "the",
+    "start": "13:07.41"
   },
   {
-    "text": "be",
-    "start": "13:07.59"
-  },
-  {
-    "text": "out",
-    "start": "13:07.71"
+    "text": "outcome",
+    "start": "13:07.67"
   },
   {
     "text": "can",
@@ -7652,11 +7492,11 @@
     "start": "13:10.65"
   },
   {
-    "text": "scope",
+    "text": "scope.",
     "start": "13:11.46"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "13:11.73"
   },
   {
@@ -7668,16 +7508,12 @@
     "start": "13:13.65"
   },
   {
-    "text": "sense",
+    "text": "sense,",
     "start": "13:13.83"
   },
   {
-    "text": "as",
+    "text": "s-risks",
     "start": "13:14.16"
-  },
-  {
-    "text": "risks",
-    "start": "13:14.43"
   },
   {
     "text": "are",
@@ -7692,11 +7528,11 @@
     "start": "13:15.63"
   },
   {
-    "text": "risks",
+    "text": "risks.",
     "start": "13:15.84"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "13:16.32"
   },
   {
@@ -7708,7 +7544,7 @@
     "start": "13:17.22"
   },
   {
-    "text": "ends",
+    "text": "sense,",
     "start": "13:18.00"
   },
   {
@@ -7740,7 +7576,7 @@
     "start": "13:20.70"
   },
   {
-    "text": "true",
+    "text": "true,",
     "start": "13:20.85"
   },
   {
@@ -7776,7 +7612,7 @@
     "start": "13:24.30"
   },
   {
-    "text": "do",
+    "text": "do,",
     "start": "13:24.33"
   },
   {
@@ -7804,11 +7640,11 @@
     "start": "13:26.40"
   },
   {
-    "text": "relevant",
+    "text": "relevant.",
     "start": "13:26.46"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "13:26.82"
   },
   {
@@ -7848,7 +7684,7 @@
     "start": "13:29.61"
   },
   {
-    "text": "criteria",
+    "text": "criteria,",
     "start": "13:29.97"
   },
   {
@@ -7864,16 +7700,8 @@
     "start": "13:31.14"
   },
   {
-    "text": "getting",
+    "text": "already",
     "start": "13:31.23"
-  },
-  {
-    "text": "the",
-    "start": "13:31.41"
-  },
-  {
-    "text": "Arizer",
-    "start": "13:32.31"
   },
   {
     "text": "getting",
@@ -7904,15 +7732,15 @@
     "start": "13:33.87"
   },
   {
-    "text": "EI",
+    "text": "EA",
     "start": "13:33.90"
   },
   {
-    "text": "community",
+    "text": "community.",
     "start": "13:34.17"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "13:35.30"
   },
   {
@@ -7932,7 +7760,7 @@
     "start": "13:36.66"
   },
   {
-    "text": "it's",
+    "text": "if",
     "start": "13:36.96"
   },
   {
@@ -7940,11 +7768,11 @@
     "start": "13:37.41"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "13:37.89"
   },
   {
-    "text": "risk",
+    "text": "is",
     "start": "13:38.10"
   },
   {
@@ -7968,7 +7796,7 @@
     "start": "13:39.75"
   },
   {
-    "text": "do",
+    "text": "do,",
     "start": "13:39.90"
   },
   {
@@ -7992,7 +7820,7 @@
     "start": "13:40.77"
   },
   {
-    "text": "at",
+    "text": "at:",
     "start": "13:40.89"
   },
   {
@@ -8024,23 +7852,19 @@
     "start": "13:43.92"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "13:44.52"
-  },
-  {
-    "text": "risks",
-    "start": "13:44.82"
   },
   {
     "text": "are",
     "start": "13:45.24"
   },
   {
-    "text": "realized",
+    "text": "realized?",
     "start": "13:45.78"
   },
   {
-    "text": "how",
+    "text": "How",
     "start": "13:46.49"
   },
   {
@@ -8056,7 +7880,7 @@
     "start": "13:48.18"
   },
   {
-    "text": "them",
+    "text": "them,",
     "start": "13:48.96"
   },
   {
@@ -8068,7 +7892,7 @@
     "start": "13:50.04"
   },
   {
-    "text": "words",
+    "text": "words,",
     "start": "13:50.22"
   },
   {
@@ -8084,11 +7908,11 @@
     "start": "13:51.27"
   },
   {
-    "text": "it",
+    "text": "it?",
     "start": "13:51.42"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "13:51.57"
   },
   {
@@ -8100,7 +7924,7 @@
     "start": "13:53.16"
   },
   {
-    "text": "if",
+    "text": "is",
     "start": "13:53.85"
   },
   {
@@ -8108,11 +7932,11 @@
     "start": "13:54.08"
   },
   {
-    "text": "endeavor",
+    "text": "endeavor?",
     "start": "13:55.08"
   },
   {
-    "text": "are",
+    "text": "Are",
     "start": "13:55.47"
   },
   {
@@ -8152,36 +7976,12 @@
     "start": "13:57.99"
   },
   {
-    "text": "it",
+    "text": "it?",
     "start": "13:58.59"
   },
   {
-    "text": "how",
+    "text": "How",
     "start": "13:58.86"
-  },
-  {
-    "text": "many",
-    "start": "13:59.37"
-  },
-  {
-    "text": "attention",
-    "start": "13:59.64"
-  },
-  {
-    "text": "is",
-    "start": "14:00.18"
-  },
-  {
-    "text": "it",
-    "start": "14:00.39"
-  },
-  {
-    "text": "already",
-    "start": "14:00.57"
-  },
-  {
-    "text": "how",
-    "start": "14:00.84"
   },
   {
     "text": "much",
@@ -8204,15 +8004,15 @@
     "start": "14:02.22"
   },
   {
-    "text": "getting",
+    "text": "getting,",
     "start": "14:02.49"
   },
   {
-    "text": "right",
+    "text": "right?",
     "start": "14:03.95"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "14:04.95"
   },
   {
@@ -8256,12 +8056,8 @@
     "start": "14:07.44"
   },
   {
-    "text": "priority",
+    "text": "prioritarian",
     "start": "14:07.74"
-  },
-  {
-    "text": "Rhian",
-    "start": "14:08.16"
   },
   {
     "text": "or",
@@ -8284,11 +8080,11 @@
     "start": "14:09.54"
   },
   {
-    "text": "have",
+    "text": "have,",
     "start": "14:09.69"
   },
   {
-    "text": "like",
+    "text": "like,",
     "start": "14:09.84"
   },
   {
@@ -8328,11 +8124,11 @@
     "start": "14:11.73"
   },
   {
-    "text": "outcomes",
+    "text": "outcomes.",
     "start": "14:11.91"
   },
   {
-    "text": "if",
+    "text": "If,",
     "start": "14:12.45"
   },
   {
@@ -8340,7 +8136,7 @@
     "start": "14:12.72"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "14:13.56"
   },
   {
@@ -8356,7 +8152,7 @@
     "start": "14:15.03"
   },
   {
-    "text": "zero",
+    "text": "zero,",
     "start": "14:15.30"
   },
   {
@@ -8400,11 +8196,11 @@
     "start": "14:17.76"
   },
   {
-    "text": "them",
+    "text": "them,",
     "start": "14:18.15"
   },
   {
-    "text": "and",
+    "text": "then",
     "start": "14:18.42"
   },
   {
@@ -8444,11 +8240,11 @@
     "start": "14:20.67"
   },
   {
-    "text": "it",
+    "text": "it.",
     "start": "14:20.88"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "14:21.00"
   },
   {
@@ -8480,7 +8276,7 @@
     "start": "14:22.86"
   },
   {
-    "text": "probability",
+    "text": "probability,",
     "start": "14:23.52"
   },
   {
@@ -8500,12 +8296,8 @@
     "start": "14:25.14"
   },
   {
-    "text": "neglected",
+    "text": "neglectedness",
     "start": "14:25.29"
-  },
-  {
-    "text": "notes",
-    "start": "14:25.80"
   },
   {
     "text": "of",
@@ -8516,12 +8308,8 @@
     "start": "14:26.16"
   },
   {
-    "text": "s",
+    "text": "s-risks,",
     "start": "14:26.46"
-  },
-  {
-    "text": "risks",
-    "start": "14:26.64"
   },
   {
     "text": "and",
@@ -8576,11 +8364,11 @@
     "start": "14:32.16"
   },
   {
-    "text": "talk",
+    "text": "talk.",
     "start": "14:32.28"
   },
   {
-    "text": "what",
+    "text": "What",
     "start": "14:35.36"
   },
   {
@@ -8604,15 +8392,11 @@
     "start": "14:37.29"
   },
   {
-    "text": "s",
+    "text": "s-risks?",
     "start": "14:37.56"
   },
   {
-    "text": "risks",
-    "start": "14:37.77"
-  },
-  {
-    "text": "what",
+    "text": "What",
     "start": "14:38.87"
   },
   {
@@ -8640,12 +8424,8 @@
     "start": "14:41.16"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "14:41.64"
-  },
-  {
-    "text": "risks",
-    "start": "14:41.88"
   },
   {
     "text": "are",
@@ -8692,15 +8472,11 @@
     "start": "14:47.79"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "14:48.00"
   },
   {
-    "text": "intelligent",
-    "start": "14:48.48"
-  },
-  {
-    "text": "AI",
+    "text": "AI,",
     "start": "14:49.05"
   },
   {
@@ -8792,15 +8568,15 @@
     "start": "14:57.84"
   },
   {
-    "text": "them",
+    "text": "them.",
     "start": "14:57.93"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "14:58.29"
   },
   {
-    "text": "I'd",
+    "text": "I'll",
     "start": "14:58.55"
   },
   {
@@ -8828,7 +8604,7 @@
     "start": "15:00.84"
   },
   {
-    "text": "true",
+    "text": "true,",
     "start": "15:00.99"
   },
   {
@@ -8836,7 +8612,7 @@
     "start": "15:01.23"
   },
   {
-    "text": "we'll",
+    "text": "will",
     "start": "15:01.47"
   },
   {
@@ -8868,7 +8644,7 @@
     "start": "15:04.68"
   },
   {
-    "text": "have",
+    "text": "have,",
     "start": "15:04.80"
   },
   {
@@ -8896,12 +8672,8 @@
     "start": "15:06.30"
   },
   {
-    "text": "s.res",
+    "text": "s-risks",
     "start": "15:06.78"
-  },
-  {
-    "text": "contexts",
-    "start": "15:07.23"
   },
   {
     "text": "are",
@@ -8928,11 +8700,11 @@
     "start": "15:09.66"
   },
   {
-    "text": "them",
+    "text": "them.",
     "start": "15:09.87"
   },
   {
-    "text": "the",
+    "text": "The",
     "start": "15:10.97"
   },
   {
@@ -8952,11 +8724,11 @@
     "start": "15:12.84"
   },
   {
-    "text": "that",
+    "text": "that,",
     "start": "15:13.02"
   },
   {
-    "text": "well",
+    "text": "well,",
     "start": "15:13.29"
   },
   {
@@ -8972,16 +8744,8 @@
     "start": "15:14.46"
   },
   {
-    "text": "s",
+    "text": "s-risks,",
     "start": "15:14.58"
-  },
-  {
-    "text": "rates",
-    "start": "15:14.76"
-  },
-  {
-    "text": "there",
-    "start": "15:15.03"
   },
   {
     "text": "they",
@@ -8997,22 +8761,14 @@
   },
   {
     "text": "too",
-    "start": "15:16.02"
-  },
-  {
-    "text": "too",
     "start": "15:16.44"
   },
   {
-    "text": "absurd",
+    "text": "absurd.",
     "start": "15:16.83"
   },
   {
-    "text": "it",
-    "start": "15:17.22"
-  },
-  {
-    "text": "we",
+    "text": "We",
     "start": "15:17.61"
   },
   {
@@ -9040,7 +8796,7 @@
     "start": "15:19.50"
   },
   {
-    "text": "yet",
+    "text": "yet,",
     "start": "15:19.65"
   },
   {
@@ -9080,7 +8836,7 @@
     "start": "15:22.65"
   },
   {
-    "text": "scales",
+    "text": "scales,",
     "start": "15:23.19"
   },
   {
@@ -9092,11 +8848,11 @@
     "start": "15:23.76"
   },
   {
-    "text": "think",
+    "text": "think.",
     "start": "15:23.94"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "15:24.15"
   },
   {
@@ -9104,7 +8860,7 @@
     "start": "15:25.25"
   },
   {
-    "text": "fact",
+    "text": "fact,",
     "start": "15:26.25"
   },
   {
@@ -9128,7 +8884,7 @@
     "start": "15:27.77"
   },
   {
-    "text": "ideas",
+    "text": "ideas,",
     "start": "15:28.77"
   },
   {
@@ -9136,7 +8892,7 @@
     "start": "15:29.13"
   },
   {
-    "text": "have",
+    "text": "had",
     "start": "15:29.31"
   },
   {
@@ -9156,16 +8912,12 @@
     "start": "15:31.23"
   },
   {
-    "text": "reaction",
+    "text": "reaction,",
     "start": "15:32.07"
   },
   {
     "text": "that",
     "start": "15:32.22"
-  },
-  {
-    "text": "are",
-    "start": "15:32.76"
   },
   {
     "text": "this",
@@ -9184,7 +8936,7 @@
     "start": "15:33.36"
   },
   {
-    "text": "Collective",
+    "text": "speculative,",
     "start": "15:34.20"
   },
   {
@@ -9220,11 +8972,11 @@
     "start": "15:36.48"
   },
   {
-    "text": "on",
+    "text": "on.",
     "start": "15:36.69"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "15:37.19"
   },
   {
@@ -9268,15 +9020,11 @@
     "start": "15:42.33"
   },
   {
-    "text": "intuitive",
-    "start": "15:42.54"
-  },
-  {
-    "text": "intuitions",
+    "text": "intuitions,",
     "start": "15:43.08"
   },
   {
-    "text": "because",
+    "text": "because,",
     "start": "15:43.62"
   },
   {
@@ -9312,7 +9060,7 @@
     "start": "15:46.65"
   },
   {
-    "text": "aware",
+    "text": "aware,",
     "start": "15:47.16"
   },
   {
@@ -9388,7 +9136,7 @@
     "start": "15:54.56"
   },
   {
-    "text": "assessment",
+    "text": "assessments",
     "start": "15:56.00"
   },
   {
@@ -9496,11 +9244,11 @@
     "start": "16:06.90"
   },
   {
-    "text": "considered",
+    "text": "considering.",
     "start": "16:07.02"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "16:07.47"
   },
   {
@@ -9524,7 +9272,7 @@
     "start": "16:10.50"
   },
   {
-    "text": "happened",
+    "text": "happened,",
     "start": "16:10.71"
   },
   {
@@ -9552,7 +9300,7 @@
     "start": "16:12.66"
   },
   {
-    "text": "precedent",
+    "text": "precedent,",
     "start": "16:13.26"
   },
   {
@@ -9572,7 +9320,7 @@
     "start": "16:15.06"
   },
   {
-    "text": "intuitively",
+    "text": "intuitively,",
     "start": "16:15.44"
   },
   {
@@ -9580,19 +9328,15 @@
     "start": "16:16.61"
   },
   {
-    "text": "under",
+    "text": "underestimating",
     "start": "16:17.61"
-  },
-  {
-    "text": "estimating",
-    "start": "16:17.91"
   },
   {
     "text": "their",
     "start": "16:18.54"
   },
   {
-    "text": "probability",
+    "text": "probability,",
     "start": "16:18.87"
   },
   {
@@ -9612,11 +9356,11 @@
     "start": "16:21.09"
   },
   {
-    "text": "heuristics",
+    "text": "heuristic.",
     "start": "16:21.75"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "16:22.41"
   },
   {
@@ -9652,7 +9396,7 @@
     "start": "16:25.08"
   },
   {
-    "text": "reaction",
+    "text": "reaction,",
     "start": "16:25.65"
   },
   {
@@ -9672,11 +9416,11 @@
     "start": "16:26.64"
   },
   {
-    "text": "examine",
+    "text": "examine,",
     "start": "16:27.03"
   },
   {
-    "text": "okay",
+    "text": "okay,",
     "start": "16:27.99"
   },
   {
@@ -9716,15 +9460,11 @@
     "start": "16:31.05"
   },
   {
-    "text": "at",
+    "text": "s-risks?",
     "start": "16:31.26"
   },
   {
-    "text": "risk",
-    "start": "16:31.44"
-  },
-  {
-    "text": "and",
+    "text": "And",
     "start": "16:31.65"
   },
   {
@@ -9812,7 +9552,7 @@
     "start": "16:40.10"
   },
   {
-    "text": "unfold",
+    "text": "unfold,",
     "start": "16:41.10"
   },
   {
@@ -9844,7 +9584,7 @@
     "start": "16:43.95"
   },
   {
-    "text": "two",
+    "text": "too",
     "start": "16:44.25"
   },
   {
@@ -9892,15 +9632,11 @@
     "start": "16:49.05"
   },
   {
-    "text": "as",
+    "text": "s-risks.",
     "start": "16:49.44"
   },
   {
-    "text": "risks",
-    "start": "16:49.65"
-  },
-  {
-    "text": "this",
+    "text": "This",
     "start": "16:50.15"
   },
   {
@@ -9940,11 +9676,11 @@
     "start": "16:52.86"
   },
   {
-    "text": "possibilities",
+    "text": "possibilities.",
     "start": "16:53.25"
   },
   {
-    "text": "there",
+    "text": "There",
     "start": "16:53.73"
   },
   {
@@ -9960,7 +9696,7 @@
     "start": "16:54.93"
   },
   {
-    "text": "unknowns",
+    "text": "unknowns,",
     "start": "16:55.65"
   },
   {
@@ -9980,7 +9716,7 @@
     "start": "16:57.27"
   },
   {
-    "text": "yet",
+    "text": "yet,",
     "start": "16:57.75"
   },
   {
@@ -10008,28 +9744,12 @@
     "start": "16:59.04"
   },
   {
-    "text": "as",
+    "text": "s-risks.",
     "start": "16:59.34"
   },
   {
-    "text": "risk",
-    "start": "16:59.52"
-  },
-  {
-    "text": "but",
+    "text": "But",
     "start": "16:59.79"
-  },
-  {
-    "text": "there",
-    "start": "17:00.36"
-  },
-  {
-    "text": "are",
-    "start": "17:01.23"
-  },
-  {
-    "text": "some",
-    "start": "17:01.35"
   },
   {
     "text": "there",
@@ -10072,11 +9792,11 @@
     "start": "17:04.92"
   },
   {
-    "text": "Ezra's",
+    "text": "s-risk",
     "start": "17:05.16"
   },
   {
-    "text": "territory",
+    "text": "territory,",
     "start": "17:05.52"
   },
   {
@@ -10088,7 +9808,7 @@
     "start": "17:06.68"
   },
   {
-    "text": "too",
+    "text": "two",
     "start": "17:07.68"
   },
   {
@@ -10108,19 +9828,15 @@
     "start": "17:09.42"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "17:10.10"
   },
   {
-    "text": "intelligent",
-    "start": "17:11.10"
-  },
-  {
-    "text": "AI",
+    "text": "AI.",
     "start": "17:11.64"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "17:12.65"
   },
   {
@@ -10172,19 +9888,11 @@
     "start": "17:17.91"
   },
   {
-    "text": "subjected",
-    "start": "17:18.75"
-  },
-  {
-    "text": "the",
-    "start": "17:18.96"
-  },
-  {
     "text": "subjective",
     "start": "17:19.47"
   },
   {
-    "text": "experience",
+    "text": "experience,",
     "start": "17:20.01"
   },
   {
@@ -10212,7 +9920,7 @@
     "start": "17:22.53"
   },
   {
-    "text": "suffer",
+    "text": "suffer,",
     "start": "17:22.71"
   },
   {
@@ -10252,7 +9960,7 @@
     "start": "17:25.80"
   },
   {
-    "text": "animals",
+    "text": "animals,",
     "start": "17:26.52"
   },
   {
@@ -10288,7 +9996,7 @@
     "start": "17:30.21"
   },
   {
-    "text": "beings",
+    "text": "beings,",
     "start": "17:30.33"
   },
   {
@@ -10300,7 +10008,7 @@
     "start": "17:31.37"
   },
   {
-    "text": "program",
+    "text": "programs",
     "start": "17:32.37"
   },
   {
@@ -10312,15 +10020,11 @@
     "start": "17:33.51"
   },
   {
-    "text": "silicon",
+    "text": "silicon-based",
     "start": "17:33.81"
   },
   {
-    "text": "based",
-    "start": "17:34.29"
-  },
-  {
-    "text": "hardware",
+    "text": "hardware,",
     "start": "17:34.47"
   },
   {
@@ -10364,11 +10068,11 @@
     "start": "17:38.58"
   },
   {
-    "text": "about",
+    "text": "about.",
     "start": "17:38.82"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "17:38.97"
   },
   {
@@ -10388,7 +10092,7 @@
     "start": "17:41.07"
   },
   {
-    "text": "settled",
+    "text": "settled,",
     "start": "17:41.25"
   },
   {
@@ -10412,7 +10116,7 @@
     "start": "17:44.22"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "17:44.52"
   },
   {
@@ -10444,16 +10148,12 @@
     "start": "17:46.53"
   },
   {
-    "text": "our",
+    "text": "artificial",
     "start": "17:46.83"
   },
   {
-    "text": "social",
-    "start": "17:47.52"
-  },
-  {
-    "text": "sentence",
-    "start": "17:47.70"
+    "text": "sentience",
+    "start": "17:47.61"
   },
   {
     "text": "is",
@@ -10464,15 +10164,15 @@
     "start": "17:48.27"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "17:48.96"
   },
   {
-    "text": "príncipe",
+    "text": "principle.",
     "start": "17:49.11"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "17:49.56"
   },
   {
@@ -10520,11 +10220,11 @@
     "start": "17:53.10"
   },
   {
-    "text": "about",
+    "text": "about.",
     "start": "17:53.43"
   },
   {
-    "text": "now",
+    "text": "Now,",
     "start": "17:54.32"
   },
   {
@@ -10564,11 +10264,11 @@
     "start": "17:57.81"
   },
   {
-    "text": "realized",
+    "text": "realized?",
     "start": "17:58.02"
   },
   {
-    "text": "this",
+    "text": "This",
     "start": "17:58.37"
   },
   {
@@ -10584,7 +10284,7 @@
     "start": "17:59.91"
   },
   {
-    "text": "clear",
+    "text": "clear,",
     "start": "18:00.69"
   },
   {
@@ -10656,7 +10356,7 @@
     "start": "18:08.34"
   },
   {
-    "text": "sentience",
+    "text": "sentience,",
     "start": "18:08.94"
   },
   {
@@ -10692,7 +10392,7 @@
     "start": "18:11.28"
   },
   {
-    "text": "emulation",
+    "text": "emulation:",
     "start": "18:11.52"
   },
   {
@@ -10720,7 +10420,7 @@
     "start": "18:15.45"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "18:15.87"
   },
   {
@@ -10776,11 +10476,11 @@
     "start": "18:21.66"
   },
   {
-    "text": "it",
+    "text": "it.",
     "start": "18:21.75"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "18:21.90"
   },
   {
@@ -10792,7 +10492,7 @@
     "start": "18:23.76"
   },
   {
-    "text": "technology",
+    "text": "technology,",
     "start": "18:23.88"
   },
   {
@@ -10844,7 +10544,7 @@
     "start": "18:27.87"
   },
   {
-    "text": "it",
+    "text": "it,",
     "start": "18:28.08"
   },
   {
@@ -10874,18 +10574,6 @@
   {
     "text": "at",
     "start": "18:30.18"
-  },
-  {
-    "text": "have",
-    "start": "18:30.39"
-  },
-  {
-    "text": "looked",
-    "start": "18:30.60"
-  },
-  {
-    "text": "at",
-    "start": "18:30.84"
   },
   {
     "text": "this",
@@ -10928,11 +10616,11 @@
     "start": "18:34.89"
   },
   {
-    "text": "technology",
+    "text": "technology.",
     "start": "18:35.04"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "18:35.34"
   },
   {
@@ -10960,7 +10648,7 @@
     "start": "18:38.70"
   },
   {
-    "text": "uncertainties",
+    "text": "uncertainties,",
     "start": "18:39.06"
   },
   {
@@ -11040,11 +10728,11 @@
     "start": "18:47.25"
   },
   {
-    "text": "future",
+    "text": "future.",
     "start": "18:47.52"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "18:47.91"
   },
   {
@@ -11112,7 +10800,7 @@
     "start": "18:57.75"
   },
   {
-    "text": "sentience",
+    "text": "sentience.",
     "start": "18:58.53"
   },
   {
@@ -11148,19 +10836,15 @@
     "start": "19:01.80"
   },
   {
-    "text": "development",
+    "text": "development,",
     "start": "19:02.16"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "19:02.31"
   },
   {
-    "text": "intelligent",
-    "start": "19:02.91"
-  },
-  {
-    "text": "AI",
+    "text": "AI,",
     "start": "19:03.42"
   },
   {
@@ -11212,11 +10896,11 @@
     "start": "19:06.09"
   },
   {
-    "text": "community",
+    "text": "community.",
     "start": "19:06.33"
   },
   {
-    "text": "if",
+    "text": "If",
     "start": "19:06.81"
   },
   {
@@ -11248,15 +10932,11 @@
     "start": "19:09.42"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "19:09.54"
   },
   {
-    "text": "intelligent",
-    "start": "19:09.78"
-  },
-  {
-    "text": "AI",
+    "text": "AI,",
     "start": "19:10.26"
   },
   {
@@ -11284,19 +10964,15 @@
     "start": "19:13.47"
   },
   {
-    "text": "super",
+    "text": "Superintelligence.",
     "start": "19:13.65"
   },
   {
-    "text": "intelligence",
-    "start": "19:14.25"
-  },
-  {
-    "text": "and",
+    "text": "And",
     "start": "19:14.79"
   },
   {
-    "text": "I",
+    "text": "I'd",
     "start": "19:15.00"
   },
   {
@@ -11312,12 +10988,8 @@
     "start": "19:16.74"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "19:17.60"
-  },
-  {
-    "text": "intelligent",
-    "start": "19:18.60"
   },
   {
     "text": "AI",
@@ -11384,15 +11056,15 @@
     "start": "19:25.50"
   },
   {
-    "text": "Ezra's",
+    "text": "s-risk",
     "start": "19:25.74"
   },
   {
-    "text": "territory",
+    "text": "territory.",
     "start": "19:26.10"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "19:26.61"
   },
   {
@@ -11400,7 +11072,7 @@
     "start": "19:27.12"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "19:27.30"
   },
   {
@@ -11432,7 +11104,7 @@
     "start": "19:30.18"
   },
   {
-    "text": "our",
+    "text": "out",
     "start": "19:30.60"
   },
   {
@@ -11464,7 +11136,7 @@
     "start": "19:33.51"
   },
   {
-    "text": "universe",
+    "text": "universe,",
     "start": "19:33.63"
   },
   {
@@ -11492,19 +11164,15 @@
     "start": "19:35.91"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "19:36.35"
   },
   {
-    "text": "intelligent",
-    "start": "19:37.35"
-  },
-  {
-    "text": "AI",
+    "text": "AI.",
     "start": "19:37.86"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "19:38.01"
   },
   {
@@ -11560,12 +11228,8 @@
     "start": "19:44.76"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "19:44.79"
-  },
-  {
-    "text": "intelligent",
-    "start": "19:45.36"
   },
   {
     "text": "AI",
@@ -11596,19 +11260,15 @@
     "start": "19:48.00"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "19:48.27"
-  },
-  {
-    "text": "risk",
-    "start": "19:48.99"
   },
   {
     "text": "scenarios",
     "start": "19:49.44"
   },
   {
-    "text": "has",
+    "text": "have",
     "start": "19:50.01"
   },
   {
@@ -11624,7 +11284,7 @@
     "start": "19:50.76"
   },
   {
-    "text": "boström",
+    "text": "Bostrom",
     "start": "19:51.06"
   },
   {
@@ -11632,12 +11292,8 @@
     "start": "19:51.57"
   },
   {
-    "text": "super",
+    "text": "Superintelligence",
     "start": "19:51.78"
-  },
-  {
-    "text": "intelligence",
-    "start": "19:52.05"
   },
   {
     "text": "and",
@@ -11668,11 +11324,11 @@
     "start": "19:54.72"
   },
   {
-    "text": "crime",
+    "text": "crime.",
     "start": "19:55.14"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "19:55.47"
   },
   {
@@ -11724,11 +11380,11 @@
     "start": "19:58.59"
   },
   {
-    "text": "ideas",
+    "text": "ideas.",
     "start": "19:59.01"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "20:00.91"
   },
   {
@@ -11736,7 +11392,7 @@
     "start": "20:01.30"
   },
   {
-    "text": "fact",
+    "text": "fact,",
     "start": "20:01.99"
   },
   {
@@ -11780,7 +11436,7 @@
     "start": "20:05.80"
   },
   {
-    "text": "future",
+    "text": "future,",
     "start": "20:06.10"
   },
   {
@@ -11824,12 +11480,8 @@
     "start": "20:09.76"
   },
   {
-    "text": "as",
+    "text": "s-risks",
     "start": "20:09.79"
-  },
-  {
-    "text": "risks",
-    "start": "20:10.42"
   },
   {
     "text": "are",
@@ -11864,11 +11516,11 @@
     "start": "20:13.96"
   },
   {
-    "text": "them",
+    "text": "them.",
     "start": "20:14.23"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "20:14.41"
   },
   {
@@ -11896,15 +11548,11 @@
     "start": "20:17.08"
   },
   {
-    "text": "objections",
+    "text": "objection.",
     "start": "20:17.38"
   },
   {
-    "text": "or",
-    "start": "20:18.10"
-  },
-  {
-    "text": "maybe",
+    "text": "Maybe",
     "start": "20:18.22"
   },
   {
@@ -11916,11 +11564,11 @@
     "start": "20:18.67"
   },
   {
-    "text": "that",
+    "text": "that,",
     "start": "20:19.27"
   },
   {
-    "text": "okay",
+    "text": "okay,",
     "start": "20:19.30"
   },
   {
@@ -11944,7 +11592,7 @@
     "start": "20:21.43"
   },
   {
-    "text": "capabilities",
+    "text": "capabilities,",
     "start": "20:22.15"
   },
   {
@@ -11972,12 +11620,8 @@
     "start": "20:23.86"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "20:24.73"
-  },
-  {
-    "text": "risks",
-    "start": "20:25.03"
   },
   {
     "text": "are",
@@ -11992,11 +11636,11 @@
     "start": "20:25.72"
   },
   {
-    "text": "unlikely",
+    "text": "unlikely.",
     "start": "20:25.87"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "20:26.02"
   },
   {
@@ -12008,11 +11652,11 @@
     "start": "20:26.86"
   },
   {
-    "text": "think",
+    "text": "think,",
     "start": "20:27.19"
   },
   {
-    "text": "okay",
+    "text": "okay,",
     "start": "20:27.52"
   },
   {
@@ -12028,7 +11672,7 @@
     "start": "20:29.83"
   },
   {
-    "text": "suffering",
+    "text": "suffering,",
     "start": "20:29.89"
   },
   {
@@ -12060,11 +11704,11 @@
     "start": "20:31.39"
   },
   {
-    "text": "outcome",
+    "text": "outcome.",
     "start": "20:31.72"
   },
   {
-    "text": "even",
+    "text": "Even",
     "start": "20:32.50"
   },
   {
@@ -12092,7 +11736,7 @@
     "start": "20:34.20"
   },
   {
-    "text": "capabilities",
+    "text": "capabilities,",
     "start": "20:35.20"
   },
   {
@@ -12140,11 +11784,11 @@
     "start": "20:40.33"
   },
   {
-    "text": "realized",
+    "text": "realized.",
     "start": "20:40.45"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "20:40.84"
   },
   {
@@ -12156,7 +11800,7 @@
     "start": "20:41.29"
   },
   {
-    "text": "think",
+    "text": "think,",
     "start": "20:41.56"
   },
   {
@@ -12164,7 +11808,7 @@
     "start": "20:41.74"
   },
   {
-    "text": "all",
+    "text": "all,",
     "start": "20:42.46"
   },
   {
@@ -12196,7 +11840,7 @@
     "start": "20:44.74"
   },
   {
-    "text": "hm",
+    "text": "agent,",
     "start": "20:45.25"
   },
   {
@@ -12272,11 +11916,11 @@
     "start": "20:51.46"
   },
   {
-    "text": "suffering",
+    "text": "suffering.",
     "start": "20:51.52"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "20:51.97"
   },
   {
@@ -12320,11 +11964,11 @@
     "start": "20:56.41"
   },
   {
-    "text": "unlikely",
+    "text": "unlikely.",
     "start": "20:56.62"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "20:57.27"
   },
   {
@@ -12332,7 +11976,7 @@
     "start": "20:58.27"
   },
   {
-    "text": "again",
+    "text": "again,",
     "start": "20:58.51"
   },
   {
@@ -12360,7 +12004,7 @@
     "start": "21:01.27"
   },
   {
-    "text": "bit",
+    "text": "bit,",
     "start": "21:01.45"
   },
   {
@@ -12400,7 +12044,7 @@
     "start": "21:03.61"
   },
   {
-    "text": "one",
+    "text": "one,",
     "start": "21:03.79"
   },
   {
@@ -12420,7 +12064,7 @@
     "start": "21:05.02"
   },
   {
-    "text": "implausible",
+    "text": "implausible,",
     "start": "21:05.17"
   },
   {
@@ -12440,15 +12084,15 @@
     "start": "21:06.55"
   },
   {
-    "text": "Edgeworth",
+    "text": "s-risk",
     "start": "21:06.82"
   },
   {
-    "text": "territory",
+    "text": "territory.",
     "start": "21:07.18"
   },
   {
-    "text": "there",
+    "text": "There",
     "start": "21:07.69"
   },
   {
@@ -12468,7 +12112,7 @@
     "start": "21:09.61"
   },
   {
-    "text": "routes",
+    "text": "routes,",
     "start": "21:09.82"
   },
   {
@@ -12484,11 +12128,11 @@
     "start": "21:10.90"
   },
   {
-    "text": "argue",
+    "text": "argue.",
     "start": "21:11.05"
   },
   {
-    "text": "the",
+    "text": "The",
     "start": "21:11.55"
   },
   {
@@ -12504,12 +12148,16 @@
     "start": "21:12.97"
   },
   {
-    "text": "as",
+    "text": "is",
     "start": "21:13.09"
   },
   {
-    "text": "asterisks",
-    "start": "21:13.36"
+    "text": "that",
+    "start": "21:13.27"
+  },
+  {
+    "text": "s-risks",
+    "start": "21:13.68"
   },
   {
     "text": "could",
@@ -12524,11 +12172,11 @@
     "start": "21:14.86"
   },
   {
-    "text": "accident",
+    "text": "accident.",
     "start": "21:15.19"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "21:15.99"
   },
   {
@@ -12576,11 +12224,11 @@
     "start": "21:21.10"
   },
   {
-    "text": "following",
+    "text": "following.",
     "start": "21:21.61"
   },
   {
-    "text": "imagine",
+    "text": "Imagine",
     "start": "21:22.71"
   },
   {
@@ -12644,7 +12292,7 @@
     "start": "21:29.14"
   },
   {
-    "text": "minds",
+    "text": "minds,",
     "start": "21:29.65"
   },
   {
@@ -12672,7 +12320,7 @@
     "start": "21:32.20"
   },
   {
-    "text": "animals",
+    "text": "animals,",
     "start": "21:32.98"
   },
   {
@@ -12788,11 +12436,11 @@
     "start": "21:44.44"
   },
   {
-    "text": "suffering",
+    "text": "suffering.",
     "start": "21:44.56"
   },
   {
-    "text": "in",
+    "text": "In",
     "start": "21:45.04"
   },
   {
@@ -12804,7 +12452,7 @@
     "start": "21:46.27"
   },
   {
-    "text": "case",
+    "text": "case,",
     "start": "21:46.66"
   },
   {
@@ -12832,7 +12480,7 @@
     "start": "21:49.06"
   },
   {
-    "text": "sentient",
+    "text": "sentient,",
     "start": "21:49.42"
   },
   {
@@ -12844,7 +12492,7 @@
     "start": "21:50.47"
   },
   {
-    "text": "suffer",
+    "text": "suffer,",
     "start": "21:50.74"
   },
   {
@@ -12896,11 +12544,11 @@
     "start": "21:57.82"
   },
   {
-    "text": "communication",
+    "text": "communication.",
     "start": "21:58.18"
   },
   {
-    "text": "the",
+    "text": "The",
     "start": "21:58.83"
   },
   {
@@ -12916,7 +12564,7 @@
     "start": "22:00.69"
   },
   {
-    "text": "asterisks",
+    "text": "s-risks",
     "start": "22:01.89"
   },
   {
@@ -12944,24 +12592,8 @@
     "start": "22:04.39"
   },
   {
-    "text": "are",
+    "text": "is",
     "start": "22:04.45"
-  },
-  {
-    "text": "the",
-    "start": "22:05.46"
-  },
-  {
-    "text": "toy",
-    "start": "22:06.46"
-  },
-  {
-    "text": "example",
-    "start": "22:07.18"
-  },
-  {
-    "text": "if",
-    "start": "22:07.84"
   },
   {
     "text": "the",
@@ -12988,7 +12620,7 @@
     "start": "22:09.16"
   },
   {
-    "text": "maximizer",
+    "text": "maximizer,",
     "start": "22:09.64"
   },
   {
@@ -13012,7 +12644,7 @@
     "start": "22:12.13"
   },
   {
-    "text": "idea",
+    "text": "idea:",
     "start": "22:12.76"
   },
   {
@@ -13052,12 +12684,8 @@
     "start": "22:15.22"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "22:15.52"
-  },
-  {
-    "text": "intelligent",
-    "start": "22:16.15"
   },
   {
     "text": "AI",
@@ -13080,11 +12708,11 @@
     "start": "22:18.81"
   },
   {
-    "text": "goal",
+    "text": "goal,",
     "start": "22:19.81"
   },
   {
-    "text": "the",
+    "text": "a",
     "start": "22:20.02"
   },
   {
@@ -13128,11 +12756,11 @@
     "start": "22:23.89"
   },
   {
-    "text": "evil",
+    "text": "evil?",
     "start": "22:24.55"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "22:24.88"
   },
   {
@@ -13164,7 +12792,7 @@
     "start": "22:27.70"
   },
   {
-    "text": "argued",
+    "text": "argued,",
     "start": "22:27.82"
   },
   {
@@ -13180,19 +12808,11 @@
     "start": "22:29.59"
   },
   {
-    "text": "paper",
+    "text": "paperclip",
     "start": "22:29.65"
   },
   {
-    "text": "to",
-    "start": "22:29.92"
-  },
-  {
-    "text": "love",
-    "start": "22:30.10"
-  },
-  {
-    "text": "Maximizer",
+    "text": "maximizer",
     "start": "22:30.22"
   },
   {
@@ -13212,7 +12832,7 @@
     "start": "22:31.45"
   },
   {
-    "text": "extinction",
+    "text": "extinction,",
     "start": "22:31.66"
   },
   {
@@ -13248,7 +12868,7 @@
     "start": "22:35.14"
   },
   {
-    "text": "birds",
+    "text": "Earth",
     "start": "22:35.32"
   },
   {
@@ -13280,12 +12900,8 @@
     "start": "22:37.57"
   },
   {
-    "text": "paper",
+    "text": "paperclips,",
     "start": "22:37.81"
-  },
-  {
-    "text": "clips",
-    "start": "22:38.02"
   },
   {
     "text": "because",
@@ -13296,7 +12912,7 @@
     "start": "22:38.83"
   },
   {
-    "text": "ones",
+    "text": "would",
     "start": "22:39.01"
   },
   {
@@ -13328,12 +12944,8 @@
     "start": "22:41.32"
   },
   {
-    "text": "paper",
+    "text": "paperclips",
     "start": "22:41.50"
-  },
-  {
-    "text": "clips",
-    "start": "22:41.71"
   },
   {
     "text": "and",
@@ -13356,19 +12968,15 @@
     "start": "22:43.09"
   },
   {
-    "text": "for",
-    "start": "22:43.45"
-  },
-  {
     "text": "human",
     "start": "22:44.14"
   },
   {
-    "text": "survival",
+    "text": "survival.",
     "start": "22:44.38"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "22:44.77"
   },
   {
@@ -13400,11 +13008,11 @@
     "start": "22:48.43"
   },
   {
-    "text": "worry",
+    "text": "worry,",
     "start": "22:48.94"
   },
   {
-    "text": "well",
+    "text": "well,",
     "start": "22:49.84"
   },
   {
@@ -13412,7 +13020,7 @@
     "start": "22:50.58"
   },
   {
-    "text": "is",
+    "text": "if",
     "start": "22:51.58"
   },
   {
@@ -13424,19 +13032,15 @@
     "start": "22:52.00"
   },
   {
-    "text": "paper",
+    "text": "paperclip",
     "start": "22:52.03"
   },
   {
-    "text": "clip",
-    "start": "22:52.27"
-  },
-  {
-    "text": "Maximizer",
+    "text": "maximizer",
     "start": "22:52.48"
   },
   {
-    "text": "run",
+    "text": "runs,",
     "start": "22:53.16"
   },
   {
@@ -13444,7 +13048,7 @@
     "start": "22:54.16"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "22:54.76"
   },
   {
@@ -13452,7 +13056,7 @@
     "start": "22:55.15"
   },
   {
-    "text": "simulations",
+    "text": "simulations,",
     "start": "22:55.72"
   },
   {
@@ -13468,7 +13072,7 @@
     "start": "22:57.16"
   },
   {
-    "text": "purposes",
+    "text": "purposes,",
     "start": "22:57.82"
   },
   {
@@ -13496,23 +13100,19 @@
     "start": "22:59.74"
   },
   {
-    "text": "paper",
+    "text": "paperclip",
     "start": "23:00.49"
   },
   {
-    "text": "clip",
-    "start": "23:00.76"
-  },
-  {
-    "text": "production",
+    "text": "production?",
     "start": "23:01.06"
   },
   {
-    "text": "or",
+    "text": "Or",
     "start": "23:01.63"
   },
   {
-    "text": "maybe",
+    "text": "maybe,",
     "start": "23:02.07"
   },
   {
@@ -13564,7 +13164,7 @@
     "start": "23:07.45"
   },
   {
-    "text": "function",
+    "text": "function,",
     "start": "23:08.14"
   },
   {
@@ -13572,19 +13172,15 @@
     "start": "23:08.41"
   },
   {
-    "text": "paper",
+    "text": "a",
     "start": "23:09.22"
   },
   {
-    "text": "to",
-    "start": "23:10.09"
+    "text": "paperclip",
+    "start": "23:10.18"
   },
   {
-    "text": "the",
-    "start": "23:10.27"
-  },
-  {
-    "text": "Maximizer",
+    "text": "maximizer",
     "start": "23:10.33"
   },
   {
@@ -13616,12 +13212,8 @@
     "start": "23:13.63"
   },
   {
-    "text": "sub",
+    "text": "subprograms",
     "start": "23:14.26"
-  },
-  {
-    "text": "programs",
-    "start": "23:14.83"
   },
   {
     "text": "or",
@@ -13648,7 +13240,7 @@
     "start": "23:17.62"
   },
   {
-    "text": "instrumental",
+    "text": "instrumentally",
     "start": "23:17.80"
   },
   {
@@ -13676,15 +13268,11 @@
     "start": "23:21.16"
   },
   {
-    "text": "paper",
+    "text": "paperclips.",
     "start": "23:21.25"
   },
   {
-    "text": "clips",
-    "start": "23:21.40"
-  },
-  {
-    "text": "so",
+    "text": "So",
     "start": "23:21.76"
   },
   {
@@ -13718,10 +13306,6 @@
   {
     "text": "additional",
     "start": "23:25.42"
-  },
-  {
-    "text": "examples",
-    "start": "23:25.87"
   },
   {
     "text": "assumptions",
@@ -13800,7 +13384,7 @@
     "start": "23:35.38"
   },
   {
-    "text": "extinction",
+    "text": "extinction,",
     "start": "23:35.92"
   },
   {
@@ -13808,8 +13392,12 @@
     "start": "23:36.34"
   },
   {
-    "text": "exact",
+    "text": "in",
     "start": "23:36.64"
+  },
+  {
+    "text": "fact",
+    "start": "23:36.85"
   },
   {
     "text": "to",
@@ -13836,11 +13424,11 @@
     "start": "23:38.98"
   },
   {
-    "text": "worse",
+    "text": "worse.",
     "start": "23:39.43"
   },
   {
-    "text": "finally",
+    "text": "Finally,",
     "start": "23:41.19"
   },
   {
@@ -13872,12 +13460,16 @@
     "start": "23:44.14"
   },
   {
-    "text": "route",
+    "text": "route,",
     "start": "23:44.35"
   },
   {
-    "text": "asteroth",
+    "text": "that",
     "start": "23:45.93"
+  },
+  {
+    "text": "s-risks",
+    "start": "23:46.43"
   },
   {
     "text": "could",
@@ -13908,7 +13500,7 @@
     "start": "23:48.34"
   },
   {
-    "text": "conflict",
+    "text": "conflict,",
     "start": "23:48.43"
   },
   {
@@ -13934,10 +13526,6 @@
   {
     "text": "case",
     "start": "23:51.52"
-  },
-  {
-    "text": "then",
-    "start": "23:51.61"
   },
   {
     "text": "that",
@@ -13977,14 +13565,6 @@
   },
   {
     "text": "competing",
-    "start": "23:57.12"
-  },
-  {
-    "text": "a",
-    "start": "23:58.12"
-  },
-  {
-    "text": "competing",
     "start": "23:58.30"
   },
   {
@@ -14008,12 +13588,8 @@
     "start": "23:59.95"
   },
   {
-    "text": "resources",
+    "text": "resources,",
     "start": "24:00.16"
-  },
-  {
-    "text": "that",
-    "start": "24:00.76"
   },
   {
     "text": "this",
@@ -14028,12 +13604,8 @@
     "start": "24:01.93"
   },
   {
-    "text": "negative",
+    "text": "negative-sum",
     "start": "24:02.46"
-  },
-  {
-    "text": "some",
-    "start": "24:03.46"
   },
   {
     "text": "dynamics",
@@ -14060,7 +13632,7 @@
     "start": "24:05.47"
   },
   {
-    "text": "outcomes",
+    "text": "outcomes,",
     "start": "24:05.68"
   },
   {
@@ -14092,10 +13664,6 @@
     "start": "24:08.89"
   },
   {
-    "text": "actually",
-    "start": "24:09.00"
-  },
-  {
     "text": "actively",
     "start": "24:10.00"
   },
@@ -14112,11 +13680,11 @@
     "start": "24:11.95"
   },
   {
-    "text": "outcomes",
+    "text": "outcomes.",
     "start": "24:12.19"
   },
   {
-    "text": "they",
+    "text": "They",
     "start": "24:12.82"
   },
   {
@@ -14152,7 +13720,7 @@
     "start": "24:15.34"
   },
   {
-    "text": "out-compete",
+    "text": "outcompete",
     "start": "24:15.61"
   },
   {
@@ -14164,15 +13732,15 @@
     "start": "24:16.96"
   },
   {
-    "text": "agents",
+    "text": "agents.",
     "start": "24:17.11"
   },
   {
-    "text": "for",
+    "text": "For",
     "start": "24:17.65"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "24:18.64"
   },
   {
@@ -14188,11 +13756,11 @@
     "start": "24:19.96"
   },
   {
-    "text": "wars",
+    "text": "wars.",
     "start": "24:20.17"
   },
   {
-    "text": "the",
+    "text": "The",
     "start": "24:21.21"
   },
   {
@@ -14240,12 +13808,8 @@
     "start": "24:26.74"
   },
   {
-    "text": "blood",
+    "text": "bloodshed",
     "start": "24:26.89"
-  },
-  {
-    "text": "Chett",
-    "start": "24:27.17"
   },
   {
     "text": "implicated",
@@ -14256,7 +13820,7 @@
     "start": "24:28.52"
   },
   {
-    "text": "them",
+    "text": "them,",
     "start": "24:28.73"
   },
   {
@@ -14268,7 +13832,7 @@
     "start": "24:29.48"
   },
   {
-    "text": "words",
+    "text": "wars",
     "start": "24:30.11"
   },
   {
@@ -14312,11 +13876,11 @@
     "start": "24:34.31"
   },
   {
-    "text": "involved",
+    "text": "involved.",
     "start": "24:34.76"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "24:36.04"
   },
   {
@@ -14360,7 +13924,7 @@
     "start": "24:43.22"
   },
   {
-    "text": "in",
+    "text": "in,",
     "start": "24:43.25"
   },
   {
@@ -14384,7 +13948,7 @@
     "start": "24:45.38"
   },
   {
-    "text": "fact",
+    "text": "fact,",
     "start": "24:45.82"
   },
   {
@@ -14464,7 +14028,7 @@
     "start": "24:54.05"
   },
   {
-    "text": "community",
+    "text": "community,",
     "start": "24:54.17"
   },
   {
@@ -14484,15 +14048,11 @@
     "start": "24:55.64"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "24:55.70"
   },
   {
-    "text": "intelligent",
-    "start": "24:55.97"
-  },
-  {
-    "text": "AI",
+    "text": "AI,",
     "start": "24:56.51"
   },
   {
@@ -14544,15 +14104,11 @@
     "start": "25:02.09"
   },
   {
-    "text": "s",
+    "text": "s-risk.",
     "start": "25:02.30"
   },
   {
-    "text": "risk",
-    "start": "25:02.57"
-  },
-  {
-    "text": "and",
+    "text": "And",
     "start": "25:02.87"
   },
   {
@@ -14632,7 +14188,7 @@
     "start": "25:12.14"
   },
   {
-    "text": "motivations",
+    "text": "motivations,",
     "start": "25:12.68"
   },
   {
@@ -14652,7 +14208,7 @@
     "start": "25:14.45"
   },
   {
-    "text": "hatred",
+    "text": "hatred,",
     "start": "25:14.72"
   },
   {
@@ -14672,15 +14228,11 @@
     "start": "25:17.18"
   },
   {
-    "text": "s",
+    "text": "s-risks.",
     "start": "25:17.36"
   },
   {
-    "text": "risks",
-    "start": "25:17.66"
-  },
-  {
-    "text": "so",
+    "text": "So",
     "start": "25:18.02"
   },
   {
@@ -14716,12 +14268,8 @@
     "start": "25:20.09"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "25:20.24"
-  },
-  {
-    "text": "risks",
-    "start": "25:20.99"
   },
   {
     "text": "are",
@@ -14752,11 +14300,11 @@
     "start": "25:23.45"
   },
   {
-    "text": "than",
+    "text": "than,",
     "start": "25:23.81"
   },
   {
-    "text": "say",
+    "text": "say,",
     "start": "25:24.05"
   },
   {
@@ -14772,19 +14320,15 @@
     "start": "25:26.00"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "25:26.24"
   },
   {
-    "text": "intelligent",
-    "start": "25:26.57"
-  },
-  {
-    "text": "AI",
+    "text": "AI.",
     "start": "25:27.08"
   },
   {
-    "text": "now",
+    "text": "Now,",
     "start": "25:28.78"
   },
   {
@@ -14792,7 +14336,7 @@
     "start": "25:29.78"
   },
   {
-    "text": "course",
+    "text": "course,",
     "start": "25:29.93"
   },
   {
@@ -14808,12 +14352,8 @@
     "start": "25:31.28"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "25:31.31"
-  },
-  {
-    "text": "risks",
-    "start": "25:31.58"
   },
   {
     "text": "isn't",
@@ -14844,11 +14384,11 @@
     "start": "25:34.43"
   },
   {
-    "text": "address",
+    "text": "address.",
     "start": "25:34.52"
   },
   {
-    "text": "as",
+    "text": "As",
     "start": "25:34.76"
   },
   {
@@ -14856,20 +14396,12 @@
     "start": "25:35.09"
   },
   {
-    "text": "said",
+    "text": "said,",
     "start": "25:35.21"
   },
   {
     "text": "we",
     "start": "25:35.42"
-  },
-  {
-    "text": "all",
-    "start": "25:35.57"
-  },
-  {
-    "text": "we",
-    "start": "25:35.72"
   },
   {
     "text": "also",
@@ -14884,7 +14416,7 @@
     "start": "25:36.80"
   },
   {
-    "text": "ask",
+    "text": "ask:",
     "start": "25:36.92"
   },
   {
@@ -14916,15 +14448,11 @@
     "start": "25:40.19"
   },
   {
-    "text": "s",
+    "text": "s-risks?",
     "start": "25:40.49"
   },
   {
-    "text": "risks",
-    "start": "25:40.73"
-  },
-  {
-    "text": "and",
+    "text": "And",
     "start": "25:41.09"
   },
   {
@@ -14932,7 +14460,7 @@
     "start": "25:41.50"
   },
   {
-    "text": "fact",
+    "text": "fact,",
     "start": "25:42.50"
   },
   {
@@ -14964,15 +14492,11 @@
     "start": "25:44.12"
   },
   {
-    "text": "task",
+    "text": "task.",
     "start": "25:44.47"
   },
   {
-    "text": "it's",
-    "start": "25:45.47"
-  },
-  {
-    "text": "we",
+    "text": "We",
     "start": "25:46.24"
   },
   {
@@ -15008,11 +14532,11 @@
     "start": "25:49.01"
   },
   {
-    "text": "here",
+    "text": "here.",
     "start": "25:49.46"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "25:49.93"
   },
   {
@@ -15044,12 +14568,8 @@
     "start": "25:54.32"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "25:54.86"
-  },
-  {
-    "text": "risk",
-    "start": "25:54.98"
   },
   {
     "text": "is",
@@ -15076,11 +14596,11 @@
     "start": "25:57.14"
   },
   {
-    "text": "today",
+    "text": "today.",
     "start": "25:57.44"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "25:57.65"
   },
   {
@@ -15124,23 +14644,15 @@
     "start": "26:01.52"
   },
   {
-    "text": "with",
+    "text": "reducing",
     "start": "26:02.06"
   },
   {
-    "text": "using",
-    "start": "26:02.45"
-  },
-  {
-    "text": "s",
+    "text": "s-risk.",
     "start": "26:02.84"
   },
   {
-    "text": "risk",
-    "start": "26:02.96"
-  },
-  {
-    "text": "so",
+    "text": "So",
     "start": "26:03.55"
   },
   {
@@ -15156,7 +14668,7 @@
     "start": "26:05.18"
   },
   {
-    "text": "that",
+    "text": "said,",
     "start": "26:05.39"
   },
   {
@@ -15172,12 +14684,8 @@
     "start": "26:07.82"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "26:08.18"
-  },
-  {
-    "text": "risk",
-    "start": "26:08.42"
   },
   {
     "text": "could",
@@ -15192,16 +14700,12 @@
     "start": "26:08.99"
   },
   {
-    "text": "or",
+    "text": "are",
     "start": "26:09.44"
   },
   {
-    "text": "super",
-    "start": "26:09.71"
-  },
-  {
-    "text": "intelligent",
-    "start": "26:10.64"
+    "text": "superintelligent",
+    "start": "26:10.18"
   },
   {
     "text": "AI",
@@ -15224,11 +14728,11 @@
     "start": "26:12.56"
   },
   {
-    "text": "way",
+    "text": "way.",
     "start": "26:12.77"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "26:12.95"
   },
   {
@@ -15260,8 +14764,12 @@
     "start": "26:16.12"
   },
   {
-    "text": "SFG",
+    "text": "AI",
     "start": "26:17.12"
+  },
+  {
+    "text": "safety",
+    "start": "26:17.48"
   },
   {
     "text": "as",
@@ -15300,15 +14808,11 @@
     "start": "26:22.31"
   },
   {
-    "text": "s",
+    "text": "s-risk.",
     "start": "26:22.82"
   },
   {
-    "text": "risk",
-    "start": "26:23.00"
-  },
-  {
-    "text": "so",
+    "text": "So",
     "start": "26:23.56"
   },
   {
@@ -15328,7 +14832,7 @@
     "start": "26:25.16"
   },
   {
-    "text": "example",
+    "text": "example,",
     "start": "26:25.31"
   },
   {
@@ -15364,12 +14868,8 @@
     "start": "26:27.65"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "26:27.77"
-  },
-  {
-    "text": "risks",
-    "start": "26:28.19"
   },
   {
     "text": "arising",
@@ -15396,11 +14896,11 @@
     "start": "26:31.52"
   },
   {
-    "text": "of",
+    "text": "of,",
     "start": "26:31.67"
   },
   {
-    "text": "say",
+    "text": "say,",
     "start": "26:32.30"
   },
   {
@@ -15428,11 +14928,11 @@
     "start": "26:34.67"
   },
   {
-    "text": "conflict",
+    "text": "conflict.",
     "start": "26:35.03"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "26:35.48"
   },
   {
@@ -15448,7 +14948,7 @@
     "start": "26:37.22"
   },
   {
-    "text": "air",
+    "text": "AI",
     "start": "26:37.40"
   },
   {
@@ -15480,12 +14980,8 @@
     "start": "26:39.98"
   },
   {
-    "text": "the",
+    "text": "multipolar",
     "start": "26:40.67"
-  },
-  {
-    "text": "polar",
-    "start": "26:40.85"
   },
   {
     "text": "AI",
@@ -15568,15 +15064,11 @@
     "start": "26:49.04"
   },
   {
-    "text": "s",
+    "text": "s-risk.",
     "start": "26:49.55"
   },
   {
-    "text": "risk",
-    "start": "26:50.00"
-  },
-  {
-    "text": "similar",
+    "text": "Similar",
     "start": "26:50.68"
   },
   {
@@ -15592,7 +15084,7 @@
     "start": "26:52.37"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "26:52.58"
   },
   {
@@ -15604,11 +15096,11 @@
     "start": "26:53.84"
   },
   {
-    "text": "safety",
+    "text": "safety.",
     "start": "26:53.96"
   },
   {
-    "text": "that",
+    "text": "That",
     "start": "26:55.06"
   },
   {
@@ -15672,7 +15164,7 @@
     "start": "26:59.30"
   },
   {
-    "text": "undertaking",
+    "text": "undertaken",
     "start": "26:59.87"
   },
   {
@@ -15680,19 +15172,15 @@
     "start": "27:01.84"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "27:02.84"
-  },
-  {
-    "text": "risk",
-    "start": "27:03.11"
   },
   {
     "text": "by",
     "start": "27:03.41"
   },
   {
-    "text": "accident",
+    "text": "accident,",
     "start": "27:03.62"
   },
   {
@@ -15704,15 +15192,15 @@
     "start": "27:04.34"
   },
   {
-    "text": "sense",
+    "text": "sense.",
     "start": "27:04.40"
   },
   {
-    "text": "they",
+    "text": "They",
     "start": "27:04.64"
   },
   {
-    "text": "are",
+    "text": "aren't",
     "start": "27:04.82"
   },
   {
@@ -15732,15 +15220,11 @@
     "start": "27:06.56"
   },
   {
-    "text": "s",
+    "text": "s-risk.",
     "start": "27:07.43"
   },
   {
-    "text": "risk",
-    "start": "27:07.88"
-  },
-  {
-    "text": "and",
+    "text": "And",
     "start": "27:08.21"
   },
   {
@@ -15760,24 +15244,16 @@
     "start": "27:09.65"
   },
   {
-    "text": "a",
-    "start": "27:09.89"
-  },
-  {
-    "text": "particular",
+    "text": "particular,",
     "start": "27:10.12"
   },
   {
-    "text": "say",
+    "text": "say,",
     "start": "27:11.12"
   },
   {
-    "text": "sub",
+    "text": "subproblems",
     "start": "27:11.39"
-  },
-  {
-    "text": "problems",
-    "start": "27:11.81"
   },
   {
     "text": "within",
@@ -15788,7 +15264,7 @@
     "start": "27:12.95"
   },
   {
-    "text": "a",
+    "text": "AI",
     "start": "27:13.58"
   },
   {
@@ -15824,20 +15300,12 @@
     "start": "27:17.03"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "27:17.27"
   },
   {
-    "text": "risks",
-    "start": "27:17.75"
-  },
-  {
-    "text": "to",
+    "text": "specifically",
     "start": "27:18.14"
-  },
-  {
-    "text": "physically",
-    "start": "27:18.26"
   },
   {
     "text": "and",
@@ -15872,11 +15340,11 @@
     "start": "27:20.39"
   },
   {
-    "text": "already",
+    "text": "already.",
     "start": "27:20.72"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "27:21.22"
   },
   {
@@ -15884,7 +15352,7 @@
     "start": "27:22.22"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "27:22.43"
   },
   {
@@ -15968,7 +15436,7 @@
     "start": "27:28.91"
   },
   {
-    "text": "possible",
+    "text": "possible,",
     "start": "27:29.06"
   },
   {
@@ -16000,7 +15468,7 @@
     "start": "27:33.86"
   },
   {
-    "text": "of",
+    "text": "of,",
     "start": "27:34.07"
   },
   {
@@ -16020,7 +15488,7 @@
     "start": "27:36.98"
   },
   {
-    "text": "uncontrolled",
+    "text": "uncontrolled,",
     "start": "27:37.91"
   },
   {
@@ -16060,7 +15528,7 @@
     "start": "27:41.69"
   },
   {
-    "text": "failing",
+    "text": "failing,",
     "start": "27:41.93"
   },
   {
@@ -16108,11 +15576,11 @@
     "start": "27:46.67"
   },
   {
-    "text": "create",
+    "text": "create,",
     "start": "27:47.03"
   },
   {
-    "text": "say",
+    "text": "say,",
     "start": "27:47.39"
   },
   {
@@ -16140,15 +15608,11 @@
     "start": "27:51.47"
   },
   {
-    "text": "sub",
+    "text": "subprograms.",
     "start": "27:52.01"
   },
   {
-    "text": "programs",
-    "start": "27:52.31"
-  },
-  {
-    "text": "if",
+    "text": "If",
     "start": "27:52.79"
   },
   {
@@ -16188,8 +15652,12 @@
     "start": "27:55.88"
   },
   {
-    "text": "ASAP",
+    "text": "AI",
     "start": "27:56.27"
+  },
+  {
+    "text": "safety,",
+    "start": "27:56.60"
   },
   {
     "text": "we",
@@ -16208,23 +15676,19 @@
     "start": "27:57.65"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "27:58.52"
   },
   {
-    "text": "risks",
-    "start": "27:58.76"
-  },
-  {
-    "text": "specifically",
+    "text": "specifically.",
     "start": "27:59.60"
   },
   {
-    "text": "of",
+    "text": "Of",
     "start": "28:00.37"
   },
   {
-    "text": "course",
+    "text": "course,",
     "start": "28:01.66"
   },
   {
@@ -16244,7 +15708,7 @@
     "start": "28:03.59"
   },
   {
-    "text": "abroad",
+    "text": "broad",
     "start": "28:03.95"
   },
   {
@@ -16288,7 +15752,7 @@
     "start": "28:11.03"
   },
   {
-    "text": "levels",
+    "text": "levers",
     "start": "28:11.12"
   },
   {
@@ -16308,11 +15772,11 @@
     "start": "28:12.50"
   },
   {
-    "text": "for",
+    "text": "far",
     "start": "28:12.62"
   },
   {
-    "text": "future",
+    "text": "future,",
     "start": "28:12.80"
   },
   {
@@ -16352,15 +15816,11 @@
     "start": "28:15.32"
   },
   {
-    "text": "at",
+    "text": "s-risk.",
     "start": "28:15.50"
   },
   {
-    "text": "risk",
-    "start": "28:15.95"
-  },
-  {
-    "text": "so",
+    "text": "So",
     "start": "28:16.19"
   },
   {
@@ -16368,7 +15828,7 @@
     "start": "28:17.56"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "28:18.56"
   },
   {
@@ -16424,7 +15884,7 @@
     "start": "28:23.72"
   },
   {
-    "text": "point",
+    "text": "point,",
     "start": "28:24.32"
   },
   {
@@ -16432,7 +15892,7 @@
     "start": "28:26.11"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "28:27.11"
   },
   {
@@ -16472,16 +15932,12 @@
     "start": "28:30.47"
   },
   {
-    "text": "negative",
+    "text": "negative-sum",
     "start": "28:30.80"
   },
   {
-    "text": "number",
-    "start": "28:31.58"
-  },
-  {
-    "text": "nameks",
-    "start": "28:31.88"
+    "text": "dynamics",
+    "start": "28:31.73"
   },
   {
     "text": "that",
@@ -16504,15 +15960,15 @@
     "start": "28:33.59"
   },
   {
-    "text": "ezarik",
+    "text": "s-risk",
     "start": "28:33.95"
   },
   {
-    "text": "territory",
+    "text": "territory.",
     "start": "28:34.34"
   },
   {
-    "text": "similarly",
+    "text": "Similarly,",
     "start": "28:34.99"
   },
   {
@@ -16560,12 +16016,8 @@
     "start": "28:40.13"
   },
   {
-    "text": "s",
+    "text": "s-risks,",
     "start": "28:40.28"
-  },
-  {
-    "text": "risks",
-    "start": "28:40.55"
   },
   {
     "text": "we",
@@ -16668,7 +16120,7 @@
     "start": "28:49.64"
   },
   {
-    "text": "beings",
+    "text": "beings,",
     "start": "28:50.00"
   },
   {
@@ -16708,15 +16160,11 @@
     "start": "28:52.82"
   },
   {
-    "text": "at",
+    "text": "s-risk.",
     "start": "28:53.57"
   },
   {
-    "text": "risk",
-    "start": "28:53.72"
-  },
-  {
-    "text": "that",
+    "text": "That",
     "start": "28:54.88"
   },
   {
@@ -16728,7 +16176,7 @@
     "start": "28:56.03"
   },
   {
-    "text": "said",
+    "text": "said,",
     "start": "28:56.06"
   },
   {
@@ -16800,15 +16248,11 @@
     "start": "29:01.25"
   },
   {
-    "text": "s",
+    "text": "s-risk.",
     "start": "29:01.49"
   },
   {
-    "text": "risk",
-    "start": "29:01.88"
-  },
-  {
-    "text": "so",
+    "text": "So",
     "start": "29:02.12"
   },
   {
@@ -16828,7 +16272,7 @@
     "start": "29:04.10"
   },
   {
-    "text": "do",
+    "text": "do,",
     "start": "29:04.25"
   },
   {
@@ -16876,7 +16320,7 @@
     "start": "29:07.97"
   },
   {
-    "text": "there",
+    "text": "there,",
     "start": "29:08.12"
   },
   {
@@ -16888,11 +16332,11 @@
     "start": "29:09.20"
   },
   {
-    "text": "say",
+    "text": "say,",
     "start": "29:09.41"
   },
   {
-    "text": "okay",
+    "text": "okay,",
     "start": "29:10.13"
   },
   {
@@ -16904,7 +16348,7 @@
     "start": "29:10.79"
   },
   {
-    "text": "Mehta",
+    "text": "meta",
     "start": "29:11.03"
   },
   {
@@ -16944,15 +16388,11 @@
     "start": "29:14.18"
   },
   {
-    "text": "s",
+    "text": "s-risks.",
     "start": "29:14.39"
   },
   {
-    "text": "risks",
-    "start": "29:14.60"
-  },
-  {
-    "text": "and",
+    "text": "And",
     "start": "29:14.96"
   },
   {
@@ -16960,7 +16400,7 @@
     "start": "29:15.08"
   },
   {
-    "text": "fact",
+    "text": "fact,",
     "start": "29:15.41"
   },
   {
@@ -17012,7 +16452,7 @@
     "start": "29:18.23"
   },
   {
-    "text": "foundational",
+    "text": "Foundational",
     "start": "29:18.44"
   },
   {
@@ -17020,11 +16460,11 @@
     "start": "29:18.89"
   },
   {
-    "text": "Institute",
+    "text": "Institute.",
     "start": "29:19.22"
   },
   {
-    "text": "now",
+    "text": "Now,",
     "start": "29:21.40"
   },
   {
@@ -17048,7 +16488,7 @@
     "start": "29:25.37"
   },
   {
-    "text": "collectability",
+    "text": "tractability",
     "start": "29:25.97"
   },
   {
@@ -17068,11 +16508,11 @@
     "start": "29:27.29"
   },
   {
-    "text": "about",
+    "text": "about.",
     "start": "29:27.44"
   },
   {
-    "text": "this",
+    "text": "This",
     "start": "29:27.50"
   },
   {
@@ -17120,12 +16560,8 @@
     "start": "29:32.12"
   },
   {
-    "text": "s",
+    "text": "s-risk,",
     "start": "29:32.45"
-  },
-  {
-    "text": "risk",
-    "start": "29:32.66"
   },
   {
     "text": "but",
@@ -17136,7 +16572,7 @@
     "start": "29:33.44"
   },
   {
-    "text": "question",
+    "text": "question:",
     "start": "29:34.28"
   },
   {
@@ -17160,11 +16596,11 @@
     "start": "29:35.75"
   },
   {
-    "text": "support",
+    "text": "support?",
     "start": "29:36.20"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "29:36.79"
   },
   {
@@ -17172,7 +16608,7 @@
     "start": "29:37.79"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "29:38.63"
   },
   {
@@ -17216,12 +16652,8 @@
     "start": "29:42.50"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "29:42.95"
-  },
-  {
-    "text": "risk",
-    "start": "29:43.10"
   },
   {
     "text": "off",
@@ -17232,11 +16664,11 @@
     "start": "29:43.67"
   },
   {
-    "text": "ground",
+    "text": "ground?",
     "start": "29:43.85"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "29:44.06"
   },
   {
@@ -17268,11 +16700,11 @@
     "start": "29:46.31"
   },
   {
-    "text": "that",
+    "text": "that,",
     "start": "29:46.46"
   },
   {
-    "text": "well",
+    "text": "well,",
     "start": "29:46.70"
   },
   {
@@ -17280,7 +16712,7 @@
     "start": "29:47.36"
   },
   {
-    "text": "these",
+    "text": "this",
     "start": "29:47.69"
   },
   {
@@ -17320,7 +16752,7 @@
     "start": "29:50.39"
   },
   {
-    "text": "on",
+    "text": "on,",
     "start": "29:50.51"
   },
   {
@@ -17352,11 +16784,11 @@
     "start": "29:53.00"
   },
   {
-    "text": "people",
+    "text": "people.",
     "start": "29:53.18"
   },
   {
-    "text": "in",
+    "text": "In",
     "start": "29:53.57"
   },
   {
@@ -17364,7 +16796,7 @@
     "start": "29:53.66"
   },
   {
-    "text": "words",
+    "text": "words,",
     "start": "29:53.81"
   },
   {
@@ -17372,12 +16804,8 @@
     "start": "29:54.02"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "29:54.29"
-  },
-  {
-    "text": "risks",
-    "start": "29:54.50"
   },
   {
     "text": "are",
@@ -17460,11 +16888,11 @@
     "start": "30:01.43"
   },
   {
-    "text": "them",
+    "text": "them.",
     "start": "30:01.70"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "30:02.06"
   },
   {
@@ -17504,7 +16932,7 @@
     "start": "30:05.18"
   },
   {
-    "text": "worry",
+    "text": "worry,",
     "start": "30:06.17"
   },
   {
@@ -17548,11 +16976,11 @@
     "start": "30:09.02"
   },
   {
-    "text": "pessimistic",
+    "text": "pessimistic.",
     "start": "30:09.65"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "30:09.92"
   },
   {
@@ -17580,12 +17008,8 @@
     "start": "30:11.90"
   },
   {
-    "text": "a",
+    "text": "AI",
     "start": "30:12.11"
-  },
-  {
-    "text": "a",
-    "start": "30:12.14"
   },
   {
     "text": "safety",
@@ -17604,11 +17028,11 @@
     "start": "30:14.99"
   },
   {
-    "text": "assessment",
+    "text": "assessment.",
     "start": "30:15.98"
   },
   {
-    "text": "if",
+    "text": "If",
     "start": "30:16.48"
   },
   {
@@ -17636,7 +17060,7 @@
     "start": "30:19.31"
   },
   {
-    "text": "ago",
+    "text": "ago,",
     "start": "30:19.34"
   },
   {
@@ -17684,12 +17108,8 @@
     "start": "30:24.74"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "30:25.07"
-  },
-  {
-    "text": "intelligent",
-    "start": "30:25.37"
   },
   {
     "text": "AI",
@@ -17700,11 +17120,11 @@
     "start": "30:26.09"
   },
   {
-    "text": "ridiculed",
+    "text": "ridiculed,",
     "start": "30:26.86"
   },
   {
-    "text": "dismissed",
+    "text": "dismissed,",
     "start": "30:27.86"
   },
   {
@@ -17724,7 +17144,7 @@
     "start": "30:30.41"
   },
   {
-    "text": "as",
+    "text": "as,",
     "start": "30:31.13"
   },
   {
@@ -17732,7 +17152,7 @@
     "start": "30:31.43"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "30:31.97"
   },
   {
@@ -17756,7 +17176,7 @@
     "start": "30:33.56"
   },
   {
-    "text": "anything",
+    "text": "anything,",
     "start": "30:33.83"
   },
   {
@@ -17768,11 +17188,11 @@
     "start": "30:35.03"
   },
   {
-    "text": "that",
+    "text": "that.",
     "start": "30:35.15"
   },
   {
-    "text": "today",
+    "text": "Today",
     "start": "30:35.89"
   },
   {
@@ -17836,12 +17256,8 @@
     "start": "30:44.30"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "30:44.36"
-  },
-  {
-    "text": "intelligent",
-    "start": "30:44.66"
   },
   {
     "text": "AI",
@@ -17876,11 +17292,11 @@
     "start": "30:48.44"
   },
   {
-    "text": "crime",
+    "text": "crime.",
     "start": "30:49.31"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "30:49.58"
   },
   {
@@ -17924,8 +17340,12 @@
     "start": "30:53.45"
   },
   {
-    "text": "Asst",
+    "text": "AI",
     "start": "30:53.78"
+  },
+  {
+    "text": "safety",
+    "start": "30:54.12"
   },
   {
     "text": "field",
@@ -18012,7 +17432,7 @@
     "start": "31:03.68"
   },
   {
-    "text": "mainstream",
+    "text": "mainstream,",
     "start": "31:03.86"
   },
   {
@@ -18032,16 +17452,16 @@
     "start": "31:05.09"
   },
   {
-    "text": "exactly",
+    "text": "acceptable",
     "start": "31:05.30"
   },
   {
-    "text": "to",
-    "start": "31:05.84"
+    "text": "discourse,",
+    "start": "31:06.02"
   },
   {
-    "text": "discourse",
-    "start": "31:06.02"
+    "text": "that",
+    "start": "31:06.62"
   },
   {
     "text": "we",
@@ -18068,11 +17488,11 @@
     "start": "31:09.25"
   },
   {
-    "text": "them",
+    "text": "them.",
     "start": "31:09.79"
   },
   {
-    "text": "last",
+    "text": "Last",
     "start": "31:12.06"
   },
   {
@@ -18084,7 +17504,7 @@
     "start": "31:13.27"
   },
   {
-    "text": "least",
+    "text": "least,",
     "start": "31:13.39"
   },
   {
@@ -18100,27 +17520,19 @@
     "start": "31:14.23"
   },
   {
-    "text": "neglected",
+    "text": "neglectedness",
     "start": "31:14.59"
-  },
-  {
-    "text": "mess",
-    "start": "31:15.19"
   },
   {
     "text": "of",
     "start": "31:15.34"
   },
   {
-    "text": "s",
+    "text": "s-risk?",
     "start": "31:15.46"
   },
   {
-    "text": "risk",
-    "start": "31:15.61"
-  },
-  {
-    "text": "so",
+    "text": "So",
     "start": "31:16.32"
   },
   {
@@ -18132,7 +17544,7 @@
     "start": "31:17.77"
   },
   {
-    "text": "said",
+    "text": "said,",
     "start": "31:18.07"
   },
   {
@@ -18164,7 +17576,7 @@
     "start": "31:21.73"
   },
   {
-    "text": "extra",
+    "text": "x-risk",
     "start": "31:22.00"
   },
   {
@@ -18180,12 +17592,8 @@
     "start": "31:23.77"
   },
   {
-    "text": "at",
+    "text": "s-risk,",
     "start": "31:24.37"
-  },
-  {
-    "text": "risk",
-    "start": "31:24.70"
   },
   {
     "text": "so",
@@ -18196,12 +17604,8 @@
     "start": "31:25.81"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "31:26.56"
-  },
-  {
-    "text": "risk",
-    "start": "31:26.65"
   },
   {
     "text": "is",
@@ -18216,11 +17620,11 @@
     "start": "31:27.34"
   },
   {
-    "text": "neglected",
+    "text": "neglected.",
     "start": "31:27.88"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "31:28.36"
   },
   {
@@ -18256,30 +17660,6 @@
     "start": "31:30.25"
   },
   {
-    "text": "are",
-    "start": "31:31.21"
-  },
-  {
-    "text": "getting",
-    "start": "31:31.39"
-  },
-  {
-    "text": "not",
-    "start": "31:31.81"
-  },
-  {
-    "text": "less",
-    "start": "31:32.05"
-  },
-  {
-    "text": "they",
-    "start": "31:32.26"
-  },
-  {
-    "text": "they",
-    "start": "31:32.53"
-  },
-  {
     "text": "get",
     "start": "31:32.92"
   },
@@ -18296,11 +17676,11 @@
     "start": "31:33.88"
   },
   {
-    "text": "than",
+    "text": "than,",
     "start": "31:34.21"
   },
   {
-    "text": "say",
+    "text": "say,",
     "start": "31:34.48"
   },
   {
@@ -18308,15 +17688,15 @@
     "start": "31:35.05"
   },
   {
-    "text": "risk",
+    "text": "risk.",
     "start": "31:35.65"
   },
   {
-    "text": "in",
+    "text": "In",
     "start": "31:35.77"
   },
   {
-    "text": "fact",
+    "text": "fact,",
     "start": "31:36.04"
   },
   {
@@ -18336,7 +17716,7 @@
     "start": "31:37.90"
   },
   {
-    "text": "on",
+    "text": "in",
     "start": "31:38.50"
   },
   {
@@ -18384,7 +17764,7 @@
     "start": "31:43.93"
   },
   {
-    "text": "risk",
+    "text": "risk,",
     "start": "31:44.59"
   },
   {
@@ -18412,11 +17792,11 @@
     "start": "31:47.56"
   },
   {
-    "text": "untrue",
+    "text": "untrue.",
     "start": "31:47.71"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "31:48.37"
   },
   {
@@ -18424,7 +17804,7 @@
     "start": "31:48.99"
   },
   {
-    "text": "fact",
+    "text": "fact,",
     "start": "31:49.99"
   },
   {
@@ -18468,12 +17848,8 @@
     "start": "31:56.32"
   },
   {
-    "text": "s",
+    "text": "s-risk,",
     "start": "31:56.47"
-  },
-  {
-    "text": "risk",
-    "start": "31:56.86"
   },
   {
     "text": "there",
@@ -18544,19 +17920,15 @@
     "start": "32:04.60"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "32:05.32"
   },
   {
-    "text": "risk",
-    "start": "32:05.71"
-  },
-  {
-    "text": "specifically",
+    "text": "specifically.",
     "start": "32:05.98"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "32:06.85"
   },
   {
@@ -18572,15 +17944,15 @@
     "start": "32:08.08"
   },
   {
-    "text": "foundational",
+    "text": "Foundational",
     "start": "32:08.17"
   },
   {
-    "text": "research",
+    "text": "Research",
     "start": "32:08.65"
   },
   {
-    "text": "institute",
+    "text": "Institute",
     "start": "32:08.80"
   },
   {
@@ -18596,7 +17968,7 @@
     "start": "32:09.94"
   },
   {
-    "text": "a",
+    "text": "EA",
     "start": "32:10.24"
   },
   {
@@ -18606,10 +17978,6 @@
   {
     "text": "which",
     "start": "32:11.17"
-  },
-  {
-    "text": "FM",
-    "start": "32:11.38"
   },
   {
     "text": "at",
@@ -18656,15 +18024,11 @@
     "start": "32:16.84"
   },
   {
-    "text": "s",
+    "text": "s-risk.",
     "start": "32:17.17"
   },
   {
-    "text": "risk",
-    "start": "32:17.62"
-  },
-  {
-    "text": "so",
+    "text": "So",
     "start": "32:20.43"
   },
   {
@@ -18672,7 +18036,7 @@
     "start": "32:21.43"
   },
   {
-    "text": "summarize",
+    "text": "summarize,",
     "start": "32:21.49"
   },
   {
@@ -18716,16 +18080,12 @@
     "start": "32:29.05"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "32:29.62"
   },
   {
-    "text": "risk",
-    "start": "32:29.74"
-  },
-  {
-    "text": "of",
-    "start": "32:29.95"
+    "text": "is",
+    "start": "32:29.85"
   },
   {
     "text": "the",
@@ -18744,7 +18104,7 @@
     "start": "32:30.73"
   },
   {
-    "text": "do",
+    "text": "do.",
     "start": "32:30.76"
   },
   {
@@ -18800,7 +18160,7 @@
     "start": "32:35.44"
   },
   {
-    "text": "questions",
+    "text": "questions,",
     "start": "32:36.19"
   },
   {
@@ -18816,7 +18176,7 @@
     "start": "32:37.51"
   },
   {
-    "text": "probability",
+    "text": "probability,",
     "start": "32:37.99"
   },
   {
@@ -18836,23 +18196,19 @@
     "start": "32:39.67"
   },
   {
-    "text": "neglected",
+    "text": "neglectedness",
     "start": "32:39.85"
   },
   {
-    "text": "not",
-    "start": "32:40.30"
+    "text": "of",
+    "start": "32:40.35"
   },
   {
-    "text": "assess",
-    "start": "32:40.45"
+    "text": "s-risk.",
+    "start": "32:40.61"
   },
   {
-    "text": "risk",
-    "start": "32:40.69"
-  },
-  {
-    "text": "but",
+    "text": "But",
     "start": "32:41.01"
   },
   {
@@ -18868,12 +18224,8 @@
     "start": "32:42.40"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "32:42.61"
-  },
-  {
-    "text": "risks",
-    "start": "32:43.45"
   },
   {
     "text": "are",
@@ -18896,11 +18248,11 @@
     "start": "32:45.31"
   },
   {
-    "text": "than",
+    "text": "than,",
     "start": "32:45.70"
   },
   {
-    "text": "say",
+    "text": "say,",
     "start": "32:45.91"
   },
   {
@@ -18916,11 +18268,11 @@
     "start": "32:47.17"
   },
   {
-    "text": "super-intelligent",
+    "text": "superintelligent",
     "start": "32:48.33"
   },
   {
-    "text": "AI",
+    "text": "AI,",
     "start": "32:49.33"
   },
   {
@@ -18936,7 +18288,7 @@
     "start": "32:50.26"
   },
   {
-    "text": "weren't",
+    "text": "warrant",
     "start": "32:50.59"
   },
   {
@@ -18952,11 +18304,11 @@
     "start": "32:51.76"
   },
   {
-    "text": "attention",
+    "text": "attention.",
     "start": "32:52.30"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "32:52.45"
   },
   {
@@ -18988,7 +18340,7 @@
     "start": "32:57.21"
   },
   {
-    "text": "path",
+    "text": "paths",
     "start": "32:58.21"
   },
   {
@@ -19012,11 +18364,11 @@
     "start": "32:59.38"
   },
   {
-    "text": "ethnic",
+    "text": "s-risk",
     "start": "32:59.62"
   },
   {
-    "text": "territory",
+    "text": "territory,",
     "start": "32:59.98"
   },
   {
@@ -19036,7 +18388,7 @@
     "start": "33:01.51"
   },
   {
-    "text": "unknowns",
+    "text": "unknowns,",
     "start": "33:02.26"
   },
   {
@@ -19056,7 +18408,7 @@
     "start": "33:04.96"
   },
   {
-    "text": "involves",
+    "text": "involve",
     "start": "33:05.41"
   },
   {
@@ -19092,11 +18444,11 @@
     "start": "33:08.86"
   },
   {
-    "text": "beings",
+    "text": "beings.",
     "start": "33:09.25"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "33:09.52"
   },
   {
@@ -19116,7 +18468,7 @@
     "start": "33:11.44"
   },
   {
-    "text": "think",
+    "text": "think,",
     "start": "33:11.80"
   },
   {
@@ -19144,11 +18496,11 @@
     "start": "33:14.95"
   },
   {
-    "text": "extension",
+    "text": "existential",
     "start": "33:15.28"
   },
   {
-    "text": "risk",
+    "text": "risk,",
     "start": "33:15.91"
   },
   {
@@ -19160,11 +18512,11 @@
     "start": "33:16.96"
   },
   {
-    "text": "wrists",
+    "text": "risk",
     "start": "33:17.23"
   },
   {
-    "text": "cross",
+    "text": "cause",
     "start": "33:17.68"
   },
   {
@@ -19208,15 +18560,11 @@
     "start": "33:23.18"
   },
   {
-    "text": "s",
+    "text": "s-risk.",
     "start": "33:24.08"
   },
   {
-    "text": "risk",
-    "start": "33:24.23"
-  },
-  {
-    "text": "because",
+    "text": "Because",
     "start": "33:24.49"
   },
   {
@@ -19240,7 +18588,7 @@
     "start": "33:27.68"
   },
   {
-    "text": "right",
+    "text": "right,",
     "start": "33:28.04"
   },
   {
@@ -19288,15 +18636,11 @@
     "start": "33:31.37"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "33:31.64"
   },
   {
-    "text": "risk",
-    "start": "33:31.79"
-  },
-  {
-    "text": "territory",
+    "text": "territory,",
     "start": "33:32.03"
   },
   {
@@ -19312,7 +18656,7 @@
     "start": "33:33.77"
   },
   {
-    "text": "areas",
+    "text": "areas,",
     "start": "33:34.52"
   },
   {
@@ -19352,10 +18696,6 @@
     "start": "33:38.42"
   },
   {
-    "text": "or",
-    "start": "33:38.60"
-  },
-  {
     "text": "wiping",
     "start": "33:39.29"
   },
@@ -19368,7 +18708,7 @@
     "start": "33:39.92"
   },
   {
-    "text": "life",
+    "text": "life,",
     "start": "33:40.70"
   },
   {
@@ -19432,7 +18772,7 @@
     "start": "33:45.71"
   },
   {
-    "text": "much",
+    "text": "much,",
     "start": "33:45.86"
   },
   {
@@ -19484,15 +18824,15 @@
     "start": "33:50.09"
   },
   {
-    "text": "suffering",
+    "text": "suffering.",
     "start": "33:50.21"
   },
   {
-    "text": "there",
+    "text": "So",
     "start": "33:50.83"
   },
   {
-    "text": "on",
+    "text": "in",
     "start": "33:51.83"
   },
   {
@@ -19500,7 +18840,7 @@
     "start": "33:51.92"
   },
   {
-    "text": "end",
+    "text": "sense,",
     "start": "33:52.10"
   },
   {
@@ -19520,15 +18860,11 @@
     "start": "33:54.35"
   },
   {
-    "text": "s",
+    "text": "s-risks",
     "start": "33:54.59"
   },
   {
-    "text": "risks",
-    "start": "33:54.95"
-  },
-  {
-    "text": "before",
+    "text": "before,",
     "start": "33:55.40"
   },
   {
@@ -19576,8 +18912,12 @@
     "start": "33:58.61"
   },
   {
-    "text": "ARS",
+    "text": "AI",
     "start": "33:59.48"
+  },
+  {
+    "text": "risk",
+    "start": "33:59.72"
   },
   {
     "text": "cause",
@@ -19604,19 +18944,19 @@
     "start": "34:01.25"
   },
   {
-    "text": "extra",
+    "text": "x-risk",
     "start": "34:01.49"
   },
   {
-    "text": "Scott",
+    "text": "cause",
     "start": "34:02.18"
   },
   {
-    "text": "areas",
+    "text": "areas.",
     "start": "34:02.48"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "34:03.91"
   },
   {
@@ -19628,7 +18968,7 @@
     "start": "34:05.18"
   },
   {
-    "text": "end",
+    "text": "sense,",
     "start": "34:05.60"
   },
   {
@@ -19672,7 +19012,7 @@
     "start": "34:09.35"
   },
   {
-    "text": "extra",
+    "text": "x-risk",
     "start": "34:09.47"
   },
   {
@@ -19700,12 +19040,8 @@
     "start": "34:12.14"
   },
   {
-    "text": "s",
+    "text": "s-risk,",
     "start": "34:12.32"
-  },
-  {
-    "text": "risk",
-    "start": "34:12.74"
   },
   {
     "text": "but",
@@ -19760,20 +19096,16 @@
     "start": "34:19.33"
   },
   {
-    "text": "forward",
+    "text": "for",
     "start": "34:20.33"
   },
   {
-    "text": "using",
-    "start": "34:20.72"
+    "text": "reducing",
+    "start": "34:20.78"
   },
   {
-    "text": "s",
-    "start": "34:20.90"
-  },
-  {
-    "text": "risk",
-    "start": "34:21.14"
+    "text": "s-risk",
+    "start": "34:21.06"
   },
   {
     "text": "and",
@@ -19828,11 +19160,11 @@
     "start": "34:26.36"
   },
   {
-    "text": "goal",
+    "text": "goal.",
     "start": "34:26.84"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "34:27.02"
   },
   {
@@ -19844,7 +19176,7 @@
     "start": "34:28.94"
   },
   {
-    "text": "argue",
+    "text": "argue,",
     "start": "34:29.09"
   },
   {
@@ -19852,7 +19184,7 @@
     "start": "34:29.12"
   },
   {
-    "text": "some",
+    "text": "sum,",
     "start": "34:29.69"
   },
   {
@@ -19864,7 +19196,7 @@
     "start": "34:30.44"
   },
   {
-    "text": "foundational",
+    "text": "Foundational",
     "start": "34:31.40"
   },
   {
@@ -19872,7 +19204,7 @@
     "start": "34:31.82"
   },
   {
-    "text": "Institute",
+    "text": "Institute,",
     "start": "34:32.15"
   },
   {
@@ -19892,7 +19224,7 @@
     "start": "34:33.62"
   },
   {
-    "text": "focus",
+    "text": "focus,",
     "start": "34:33.89"
   },
   {
@@ -19908,7 +19240,7 @@
     "start": "34:35.96"
   },
   {
-    "text": "niche",
+    "text": "niche,",
     "start": "34:36.50"
   },
   {
@@ -19960,7 +19292,7 @@
     "start": "34:40.94"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "34:41.15"
   },
   {
@@ -19972,7 +19304,7 @@
     "start": "34:41.48"
   },
   {
-    "text": "niche",
+    "text": "niche,",
     "start": "34:41.69"
   },
   {
@@ -20044,19 +19376,15 @@
     "start": "34:50.60"
   },
   {
-    "text": "at",
+    "text": "s-risk.",
     "start": "34:50.84"
   },
   {
-    "text": "risk",
-    "start": "34:51.20"
-  },
-  {
-    "text": "so",
+    "text": "So",
     "start": "34:52.27"
   },
   {
-    "text": "does",
+    "text": "that",
     "start": "34:53.27"
   },
   {
@@ -20064,11 +19392,11 @@
     "start": "34:53.75"
   },
   {
-    "text": "beings",
+    "text": "being",
     "start": "34:53.93"
   },
   {
-    "text": "that",
+    "text": "said,",
     "start": "34:54.23"
   },
   {
@@ -20120,12 +19448,8 @@
     "start": "34:59.42"
   },
   {
-    "text": "s",
+    "text": "s-risk.",
     "start": "34:59.51"
-  },
-  {
-    "text": "risk",
-    "start": "34:59.72"
   },
   {
     "text": "I",
@@ -20172,12 +19496,8 @@
     "start": "35:04.16"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "35:04.82"
-  },
-  {
-    "text": "risk",
-    "start": "35:04.97"
   },
   {
     "text": "is",
@@ -20204,7 +19524,7 @@
     "start": "35:07.04"
   },
   {
-    "text": "resources",
+    "text": "resources.",
     "start": "35:07.22"
   },
   {
@@ -20232,7 +19552,7 @@
     "start": "35:10.10"
   },
   {
-    "text": "this",
+    "text": "this,",
     "start": "35:10.37"
   },
   {
@@ -20256,7 +19576,7 @@
     "start": "35:13.19"
   },
   {
-    "text": "youths",
+    "text": "views",
     "start": "35:13.76"
   },
   {
@@ -20272,7 +19592,7 @@
     "start": "35:14.51"
   },
   {
-    "text": "extent",
+    "text": "extent,",
     "start": "35:14.66"
   },
   {
@@ -20316,7 +19636,7 @@
     "start": "35:18.68"
   },
   {
-    "text": "complex",
+    "text": "complex,",
     "start": "35:19.10"
   },
   {
@@ -20356,11 +19676,11 @@
     "start": "35:22.94"
   },
   {
-    "text": "them",
+    "text": "them.",
     "start": "35:23.09"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "35:23.47"
   },
   {
@@ -20372,7 +19692,7 @@
     "start": "35:24.77"
   },
   {
-    "text": "realistically",
+    "text": "realistically,",
     "start": "35:25.16"
   },
   {
@@ -20416,7 +19736,7 @@
     "start": "35:29.51"
   },
   {
-    "text": "future",
+    "text": "future,",
     "start": "35:29.66"
   },
   {
@@ -20464,7 +19784,7 @@
     "start": "35:33.38"
   },
   {
-    "text": "do",
+    "text": "do,",
     "start": "35:33.53"
   },
   {
@@ -20480,7 +19800,7 @@
     "start": "35:34.76"
   },
   {
-    "text": "us",
+    "text": "us,",
     "start": "35:34.97"
   },
   {
@@ -20548,7 +19868,7 @@
     "start": "35:40.31"
   },
   {
-    "text": "community",
+    "text": "community,",
     "start": "35:40.52"
   },
   {
@@ -20592,11 +19912,11 @@
     "start": "35:43.34"
   },
   {
-    "text": "situation",
+    "text": "situation.",
     "start": "35:43.61"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "35:43.82"
   },
   {
@@ -20656,7 +19976,7 @@
     "start": "35:47.96"
   },
   {
-    "text": "for",
+    "text": "far",
     "start": "35:48.17"
   },
   {
@@ -20668,11 +19988,11 @@
     "start": "35:48.89"
   },
   {
-    "text": "community",
+    "text": "community.",
     "start": "35:49.37"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "35:50.32"
   },
   {
@@ -20684,11 +20004,11 @@
     "start": "35:51.95"
   },
   {
-    "text": "for",
+    "text": "far",
     "start": "35:52.04"
   },
   {
-    "text": "future",
+    "text": "future,",
     "start": "35:52.22"
   },
   {
@@ -20700,7 +20020,7 @@
     "start": "35:52.82"
   },
   {
-    "text": "metaphor",
+    "text": "metaphor,",
     "start": "35:53.75"
   },
   {
@@ -20744,11 +20064,11 @@
     "start": "35:57.83"
   },
   {
-    "text": "journey",
+    "text": "journey.",
     "start": "35:58.10"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "35:58.63"
   },
   {
@@ -20804,7 +20124,7 @@
     "start": "36:03.05"
   },
   {
-    "text": "train",
+    "text": "frame",
     "start": "36:04.15"
   },
   {
@@ -20848,11 +20168,11 @@
     "start": "36:08.78"
   },
   {
-    "text": "utopia",
+    "text": "utopia.",
     "start": "36:09.02"
   },
   {
-    "text": "in",
+    "text": "In",
     "start": "36:09.97"
   },
   {
@@ -20860,11 +20180,11 @@
     "start": "36:10.97"
   },
   {
-    "text": "sense",
+    "text": "sense,",
     "start": "36:11.30"
   },
   {
-    "text": "however",
+    "text": "however,",
     "start": "36:11.60"
   },
   {
@@ -20892,11 +20212,11 @@
     "start": "36:13.73"
   },
   {
-    "text": "apt",
+    "text": "apt.",
     "start": "36:13.94"
   },
   {
-    "text": "we",
+    "text": "We",
     "start": "36:14.21"
   },
   {
@@ -20916,7 +20236,7 @@
     "start": "36:15.35"
   },
   {
-    "text": "journey",
+    "text": "journey,",
     "start": "36:15.62"
   },
   {
@@ -20940,19 +20260,11 @@
     "start": "36:17.45"
   },
   {
-    "text": "hard",
+    "text": "hard-to-traverse",
     "start": "36:17.87"
   },
   {
-    "text": "to",
-    "start": "36:18.29"
-  },
-  {
-    "text": "traverse",
-    "start": "36:18.56"
-  },
-  {
-    "text": "territory",
+    "text": "territory,",
     "start": "36:18.86"
   },
   {
@@ -21032,11 +20344,11 @@
     "start": "36:26.84"
   },
   {
-    "text": "day",
+    "text": "day.",
     "start": "36:27.02"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "36:27.11"
   },
   {
@@ -21104,7 +20416,7 @@
     "start": "36:34.76"
   },
   {
-    "text": "vehicle",
+    "text": "vehicle,",
     "start": "36:34.85"
   },
   {
@@ -21172,11 +20484,11 @@
     "start": "36:41.15"
   },
   {
-    "text": "wheel",
+    "text": "wheel.",
     "start": "36:41.39"
   },
   {
-    "text": "some",
+    "text": "Some",
     "start": "36:41.80"
   },
   {
@@ -21220,11 +20532,11 @@
     "start": "36:46.55"
   },
   {
-    "text": "thunderstorm",
+    "text": "thunderstorm.",
     "start": "36:46.67"
   },
   {
-    "text": "others",
+    "text": "Others",
     "start": "36:47.27"
   },
   {
@@ -21280,11 +20592,11 @@
     "start": "36:52.67"
   },
   {
-    "text": "sunshine",
+    "text": "sunshine.",
     "start": "36:53.50"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "36:54.50"
   },
   {
@@ -21332,7 +20644,7 @@
     "start": "37:01.31"
   },
   {
-    "text": "do",
+    "text": "do,",
     "start": "37:01.61"
   },
   {
@@ -21436,7 +20748,7 @@
     "start": "37:10.09"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "37:11.09"
   },
   {
@@ -21468,11 +20780,11 @@
     "start": "37:12.86"
   },
   {
-    "text": "outcome",
+    "text": "outcome.",
     "start": "37:13.22"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "37:13.64"
   },
   {
@@ -21488,15 +20800,15 @@
     "start": "37:14.75"
   },
   {
-    "text": "hard",
+    "text": "hard.",
     "start": "37:14.99"
   },
   {
-    "text": "by",
+    "text": "By",
     "start": "37:15.23"
   },
   {
-    "text": "contrast",
+    "text": "contrast,",
     "start": "37:15.44"
   },
   {
@@ -21544,7 +20856,7 @@
     "start": "37:19.07"
   },
   {
-    "text": "from",
+    "text": "in",
     "start": "37:19.22"
   },
   {
@@ -21552,11 +20864,11 @@
     "start": "37:19.31"
   },
   {
-    "text": "vehicle",
+    "text": "vehicle.",
     "start": "37:19.43"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "37:19.88"
   },
   {
@@ -21588,7 +20900,7 @@
     "start": "37:23.69"
   },
   {
-    "text": "offer",
+    "text": "offer:",
     "start": "37:23.72"
   },
   {
@@ -21688,7 +21000,7 @@
     "start": "37:32.00"
   },
   {
-    "text": "vehicle",
+    "text": "vehicle,",
     "start": "37:32.24"
   },
   {
@@ -21706,10 +21018,6 @@
   {
     "text": "some",
     "start": "37:34.13"
-  },
-  {
-    "text": "some",
-    "start": "37:34.99"
   },
   {
     "text": "way",
@@ -21744,7 +21052,7 @@
     "start": "37:38.92"
   },
   {
-    "text": "railing",
+    "text": "derailing",
     "start": "37:39.92"
   },
   {
@@ -21752,7 +21060,7 @@
     "start": "37:40.64"
   },
   {
-    "text": "vehicle",
+    "text": "vehicle,",
     "start": "37:40.73"
   },
   {
@@ -21764,7 +21072,7 @@
     "start": "37:41.33"
   },
   {
-    "text": "into",
+    "text": "to",
     "start": "37:41.81"
   },
   {
@@ -21788,15 +21096,15 @@
     "start": "37:43.25"
   },
   {
-    "text": "all",
+    "text": "all.",
     "start": "37:43.40"
   },
   {
-    "text": "thank",
+    "text": "Thank",
     "start": "37:44.62"
   },
   {
-    "text": "you",
+    "text": "you.",
     "start": "37:45.62"
   },
   {
@@ -21804,15 +21112,15 @@
     "start": "37:51.01"
   },
   {
-    "text": "the",
+    "text": "The",
     "start": "38:02.91"
   },
   {
-    "text": "iPad",
+    "text": "iPad.",
     "start": "38:03.91"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "38:04.24"
   },
   {
@@ -21828,7 +21136,7 @@
     "start": "38:04.72"
   },
   {
-    "text": "already",
+    "text": "already,",
     "start": "38:05.02"
   },
   {
@@ -21856,7 +21164,7 @@
     "start": "38:06.85"
   },
   {
-    "text": "visible",
+    "text": "Bizzabo",
     "start": "38:07.03"
   },
   {
@@ -21868,32 +21176,8 @@
     "start": "38:07.81"
   },
   {
-    "text": "Boston",
+    "text": "boston.eaglobal.org/polls.",
     "start": "38:07.93"
-  },
-  {
-    "text": "da",
-    "start": "38:08.44"
-  },
-  {
-    "text": "global",
-    "start": "38:08.83"
-  },
-  {
-    "text": "org",
-    "start": "38:09.25"
-  },
-  {
-    "text": "slash",
-    "start": "38:09.70"
-  },
-  {
-    "text": "polls",
-    "start": "38:10.09"
-  },
-  {
-    "text": "um",
-    "start": "38:12.45"
   },
   {
     "text": "I'll",
@@ -21940,7 +21224,7 @@
     "start": "38:15.88"
   },
   {
-    "text": "asking",
+    "text": "asking,",
     "start": "38:16.12"
   },
   {
@@ -21992,24 +21276,12 @@
     "start": "38:20.44"
   },
   {
-    "text": "s",
+    "text": "s-risks,",
     "start": "38:20.56"
-  },
-  {
-    "text": "risks",
-    "start": "38:20.80"
   },
   {
     "text": "but",
     "start": "38:21.19"
-  },
-  {
-    "text": "you",
-    "start": "38:21.37"
-  },
-  {
-    "text": "know",
-    "start": "38:21.55"
   },
   {
     "text": "would",
@@ -22040,7 +21312,7 @@
     "start": "38:23.62"
   },
   {
-    "text": "clarity",
+    "text": "clarity,",
     "start": "38:23.71"
   },
   {
@@ -22048,7 +21320,7 @@
     "start": "38:24.06"
   },
   {
-    "text": "is",
+    "text": "is:",
     "start": "38:25.06"
   },
   {
@@ -22060,16 +21332,8 @@
     "start": "38:25.93"
   },
   {
-    "text": "resides",
+    "text": "risks,",
     "start": "38:26.73"
-  },
-  {
-    "text": "you",
-    "start": "38:27.73"
-  },
-  {
-    "text": "know",
-    "start": "38:28.60"
   },
   {
     "text": "a",
@@ -22084,20 +21348,12 @@
     "start": "38:29.26"
   },
   {
-    "text": "emulation",
+    "text": "emulation,",
     "start": "38:29.47"
   },
   {
     "text": "and",
     "start": "38:29.65"
-  },
-  {
-    "text": "you",
-    "start": "38:30.28"
-  },
-  {
-    "text": "know",
-    "start": "38:30.82"
   },
   {
     "text": "running",
@@ -22108,15 +21364,11 @@
     "start": "38:31.38"
   },
   {
-    "text": "up",
+    "text": "uploaded",
     "start": "38:32.38"
   },
   {
-    "text": "loaded",
-    "start": "38:32.56"
-  },
-  {
-    "text": "brains",
+    "text": "brains,",
     "start": "38:32.86"
   },
   {
@@ -22132,11 +21384,11 @@
     "start": "38:33.43"
   },
   {
-    "text": "other",
+    "text": "other,",
     "start": "38:33.67"
   },
   {
-    "text": "yeah",
+    "text": "yeah,",
     "start": "38:34.98"
   },
   {
@@ -22152,7 +21404,7 @@
     "start": "38:36.82"
   },
   {
-    "text": "asterisk",
+    "text": "s-risk",
     "start": "38:37.00"
   },
   {
@@ -22180,11 +21432,11 @@
     "start": "38:39.46"
   },
   {
-    "text": "visualize",
+    "text": "visualize?",
     "start": "38:39.58"
   },
   {
-    "text": "particularly",
+    "text": "Particularly,",
     "start": "38:42.00"
   },
   {
@@ -22296,7 +21548,7 @@
     "start": "38:47.95"
   },
   {
-    "text": "you",
+    "text": "it",
     "start": "38:48.07"
   },
   {
@@ -22304,11 +21556,11 @@
     "start": "38:48.25"
   },
   {
-    "text": "manifest",
+    "text": "manifest.",
     "start": "38:48.31"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "38:49.77"
   },
   {
@@ -22334,10 +21586,6 @@
   {
     "text": "that",
     "start": "38:52.93"
-  },
-  {
-    "text": "artificial",
-    "start": "38:53.26"
   },
   {
     "text": "the",
@@ -22372,23 +21620,15 @@
     "start": "38:56.65"
   },
   {
-    "text": "and",
+    "text": "involve",
     "start": "38:57.04"
-  },
-  {
-    "text": "wall",
-    "start": "38:57.34"
-  },
-  {
-    "text": "of",
-    "start": "38:57.55"
   },
   {
     "text": "artificial",
     "start": "38:57.70"
   },
   {
-    "text": "sentience",
+    "text": "sentience,",
     "start": "38:58.21"
   },
   {
@@ -22424,10 +21664,6 @@
     "start": "39:01.36"
   },
   {
-    "text": "it",
-    "start": "39:01.51"
-  },
-  {
     "text": "artificial",
     "start": "39:02.49"
   },
@@ -22456,15 +21692,15 @@
     "start": "39:05.71"
   },
   {
-    "text": "challenges",
+    "text": "challenges.",
     "start": "39:06.19"
   },
   {
-    "text": "for",
+    "text": "For",
     "start": "39:06.67"
   },
   {
-    "text": "instance",
+    "text": "instance,",
     "start": "39:06.85"
   },
   {
@@ -22524,11 +21760,11 @@
     "start": "39:11.98"
   },
   {
-    "text": "beings",
+    "text": "beings.",
     "start": "39:12.40"
   },
   {
-    "text": "there",
+    "text": "There",
     "start": "39:12.70"
   },
   {
@@ -22560,12 +21796,8 @@
     "start": "39:15.22"
   },
   {
-    "text": "silicon",
+    "text": "silicon-based",
     "start": "39:15.42"
-  },
-  {
-    "text": "based",
-    "start": "39:16.42"
   },
   {
     "text": "substrates",
@@ -22588,15 +21820,11 @@
     "start": "39:18.69"
   },
   {
-    "text": "substrate",
-    "start": "39:19.69"
-  },
-  {
-    "text": "substrates",
+    "text": "substrates.",
     "start": "39:20.11"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "39:20.74"
   },
   {
@@ -22632,7 +21860,7 @@
     "start": "39:24.85"
   },
   {
-    "text": "areas",
+    "text": "areas,",
     "start": "39:24.97"
   },
   {
@@ -22668,7 +21896,7 @@
     "start": "39:30.28"
   },
   {
-    "text": "value",
+    "text": "value,",
     "start": "39:30.85"
   },
   {
@@ -22688,15 +21916,11 @@
     "start": "39:32.23"
   },
   {
-    "text": "fat",
+    "text": "fat-tail",
     "start": "39:32.41"
   },
   {
-    "text": "tail",
-    "start": "39:32.80"
-  },
-  {
-    "text": "distribution",
+    "text": "distribution,",
     "start": "39:33.04"
   },
   {
@@ -22732,7 +21956,7 @@
     "start": "39:36.73"
   },
   {
-    "text": "War",
+    "text": "war",
     "start": "39:36.91"
   },
   {
@@ -22756,11 +21980,11 @@
     "start": "39:38.14"
   },
   {
-    "text": "on",
+    "text": "on.",
     "start": "39:38.26"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "39:38.38"
   },
   {
@@ -22836,11 +22060,11 @@
     "start": "39:45.52"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "39:46.00"
   },
   {
-    "text": "expectation",
+    "text": "expectation,",
     "start": "39:46.12"
   },
   {
@@ -22872,7 +22096,7 @@
     "start": "39:48.16"
   },
   {
-    "text": "outcomes",
+    "text": "outcomes,",
     "start": "39:48.37"
   },
   {
@@ -22892,7 +22116,7 @@
     "start": "39:49.93"
   },
   {
-    "text": "these",
+    "text": "these,",
     "start": "39:50.14"
   },
   {
@@ -22904,7 +22128,7 @@
     "start": "39:50.86"
   },
   {
-    "text": "reasons",
+    "text": "reasons,",
     "start": "39:51.19"
   },
   {
@@ -22916,11 +22140,11 @@
     "start": "39:52.33"
   },
   {
-    "text": "sentience",
+    "text": "sentience.",
     "start": "39:53.26"
   },
   {
-    "text": "that",
+    "text": "That",
     "start": "39:53.56"
   },
   {
@@ -22928,7 +22152,7 @@
     "start": "39:54.43"
   },
   {
-    "text": "said",
+    "text": "said,",
     "start": "39:54.73"
   },
   {
@@ -22952,7 +22176,7 @@
     "start": "39:56.08"
   },
   {
-    "text": "scenarios",
+    "text": "scenarios,",
     "start": "39:56.38"
   },
   {
@@ -23016,11 +22240,11 @@
     "start": "40:06.67"
   },
   {
-    "text": "heartache",
+    "text": "hard",
     "start": "40:06.79"
   },
   {
-    "text": "of",
+    "text": "takeoff,",
     "start": "40:07.24"
   },
   {
@@ -23064,7 +22288,7 @@
     "start": "40:10.48"
   },
   {
-    "text": "Europe",
+    "text": "future,",
     "start": "40:10.93"
   },
   {
@@ -23128,7 +22352,7 @@
     "start": "40:18.16"
   },
   {
-    "text": "purposes",
+    "text": "purposes,",
     "start": "40:18.49"
   },
   {
@@ -23158,14 +22382,6 @@
   {
     "text": "maybe",
     "start": "40:21.34"
-  },
-  {
-    "text": "aren't",
-    "start": "40:21.58"
-  },
-  {
-    "text": "s",
-    "start": "40:22.06"
   },
   {
     "text": "don't",
@@ -23212,7 +22428,7 @@
     "start": "40:27.19"
   },
   {
-    "text": "sentience",
+    "text": "sentience,",
     "start": "40:27.88"
   },
   {
@@ -23222,10 +22438,6 @@
   {
     "text": "what",
     "start": "40:28.78"
-  },
-  {
-    "text": "we",
-    "start": "40:29.20"
   },
   {
     "text": "may",
@@ -23252,11 +22464,11 @@
     "start": "40:30.79"
   },
   {
-    "text": "farming",
+    "text": "farming.",
     "start": "40:31.36"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "40:31.45"
   },
   {
@@ -23304,7 +22516,7 @@
     "start": "40:35.68"
   },
   {
-    "text": "way",
+    "text": "way,",
     "start": "40:35.89"
   },
   {
@@ -23356,27 +22568,15 @@
     "start": "40:40.45"
   },
   {
-    "text": "first",
+    "text": "focus",
     "start": "40:41.11"
   },
   {
-    "text": "use",
-    "start": "40:41.35"
-  },
-  {
-    "text": "on",
+    "text": "on,",
     "start": "40:41.56"
   },
   {
-    "text": "kind",
-    "start": "40:41.77"
-  },
-  {
-    "text": "of",
-    "start": "40:42.04"
-  },
-  {
-    "text": "say",
+    "text": "say,",
     "start": "40:42.22"
   },
   {
@@ -23384,20 +22584,16 @@
     "start": "40:42.79"
   },
   {
-    "text": "goals",
+    "text": "goals,",
     "start": "40:43.45"
   },
   {
-    "text": "and",
+    "text": "and,",
     "start": "40:43.99"
   },
   {
-    "text": "yeah",
+    "text": "yeah,",
     "start": "40:44.94"
-  },
-  {
-    "text": "create",
-    "start": "40:45.94"
   },
   {
     "text": "inadvertently",
@@ -23420,7 +22616,7 @@
     "start": "40:48.58"
   },
   {
-    "text": "suffering",
+    "text": "suffering,",
     "start": "40:48.94"
   },
   {
@@ -23464,7 +22660,7 @@
     "start": "40:51.37"
   },
   {
-    "text": "in",
+    "text": "in,",
     "start": "40:51.82"
   },
   {
@@ -23472,12 +22668,8 @@
     "start": "40:52.21"
   },
   {
-    "text": "example",
+    "text": "example,",
     "start": "40:52.54"
-  },
-  {
-    "text": "be",
-    "start": "40:52.84"
   },
   {
     "text": "the",
@@ -23488,11 +22680,11 @@
     "start": "40:53.38"
   },
   {
-    "text": "industry",
+    "text": "industry.",
     "start": "40:53.65"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "40:54.24"
   },
   {
@@ -23524,14 +22716,6 @@
     "start": "40:57.43"
   },
   {
-    "text": "kind",
-    "start": "40:57.58"
-  },
-  {
-    "text": "of",
-    "start": "40:58.00"
-  },
-  {
     "text": "out",
     "start": "40:58.09"
   },
@@ -23558,10 +22742,6 @@
   {
     "text": "actually",
     "start": "40:59.05"
-  },
-  {
-    "text": "have",
-    "start": "40:59.23"
   },
   {
     "text": "extend",
@@ -23600,23 +22780,11 @@
     "start": "41:02.68"
   },
   {
-    "text": "you",
-    "start": "41:02.71"
-  },
-  {
-    "text": "know",
-    "start": "41:03.28"
-  },
-  {
-    "text": "a",
-    "start": "41:03.37"
-  },
-  {
     "text": "silicon",
     "start": "41:03.40"
   },
   {
-    "text": "substrate",
+    "text": "substrate,",
     "start": "41:03.88"
   },
   {
@@ -23660,11 +22828,11 @@
     "start": "41:06.73"
   },
   {
-    "text": "are",
+    "text": "are.",
     "start": "41:06.88"
   },
   {
-    "text": "can",
+    "text": "Can",
     "start": "41:07.06"
   },
   {
@@ -23722,14 +22890,6 @@
   {
     "text": "that",
     "start": "41:10.45"
-  },
-  {
-    "text": "you",
-    "start": "41:10.78"
-  },
-  {
-    "text": "know",
-    "start": "41:11.14"
   },
   {
     "text": "is",
@@ -23796,11 +22956,11 @@
     "start": "41:14.35"
   },
   {
-    "text": "it",
+    "text": "it?",
     "start": "41:14.62"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "41:15.70"
   },
   {
@@ -23832,8 +22992,12 @@
     "start": "41:19.93"
   },
   {
-    "text": "discussing",
+    "text": "discussed",
     "start": "41:20.20"
+  },
+  {
+    "text": "in",
+    "start": "41:20.56"
   },
   {
     "text": "the",
@@ -23848,12 +23012,8 @@
     "start": "41:21.76"
   },
   {
-    "text": "mind",
+    "text": "mind:",
     "start": "41:21.79"
-  },
-  {
-    "text": "of",
-    "start": "41:22.15"
   },
   {
     "text": "imagine",
@@ -23876,7 +23036,7 @@
     "start": "41:24.97"
   },
   {
-    "text": "brain",
+    "text": "brain,",
     "start": "41:25.30"
   },
   {
@@ -23892,7 +23052,7 @@
     "start": "41:27.07"
   },
   {
-    "text": "once",
+    "text": "once,",
     "start": "41:27.25"
   },
   {
@@ -23908,7 +23068,7 @@
     "start": "41:28.54"
   },
   {
-    "text": "step",
+    "text": "step,",
     "start": "41:28.57"
   },
   {
@@ -23916,19 +23076,15 @@
     "start": "41:28.87"
   },
   {
-    "text": "silicon",
+    "text": "silicon-based",
     "start": "41:29.59"
   },
   {
-    "text": "based",
-    "start": "41:30.43"
-  },
-  {
-    "text": "hardware",
+    "text": "hardware.",
     "start": "41:30.64"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "41:30.88"
   },
   {
@@ -23996,11 +23152,11 @@
     "start": "41:37.96"
   },
   {
-    "text": "function",
+    "text": "function.",
     "start": "41:38.14"
   },
   {
-    "text": "it",
+    "text": "It",
     "start": "41:38.74"
   },
   {
@@ -24040,7 +23196,7 @@
     "start": "41:43.27"
   },
   {
-    "text": "sentient",
+    "text": "sentient,",
     "start": "41:43.99"
   },
   {
@@ -24084,11 +23240,11 @@
     "start": "41:46.87"
   },
   {
-    "text": "way",
+    "text": "way.",
     "start": "41:47.02"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "41:47.23"
   },
   {
@@ -24104,11 +23260,11 @@
     "start": "41:48.10"
   },
   {
-    "text": "ryu",
+    "text": "really",
     "start": "41:48.43"
   },
   {
-    "text": "imagine",
+    "text": "imagine,",
     "start": "41:49.14"
   },
   {
@@ -24120,7 +23276,7 @@
     "start": "41:51.22"
   },
   {
-    "text": "step",
+    "text": "step,",
     "start": "41:51.46"
   },
   {
@@ -24176,7 +23332,7 @@
     "start": "41:57.04"
   },
   {
-    "text": "sense",
+    "text": "sense,",
     "start": "41:57.34"
   },
   {
@@ -24240,7 +23396,7 @@
     "start": "42:04.06"
   },
   {
-    "text": "condition",
+    "text": "transition",
     "start": "42:04.18"
   },
   {
@@ -24252,7 +23408,7 @@
     "start": "42:05.17"
   },
   {
-    "text": "say",
+    "text": "say,",
     "start": "42:05.29"
   },
   {
@@ -24260,7 +23416,7 @@
     "start": "42:05.53"
   },
   {
-    "text": "well",
+    "text": "well,",
     "start": "42:05.74"
   },
   {
@@ -24308,15 +23464,15 @@
     "start": "42:11.61"
   },
   {
-    "text": "same",
+    "text": "same.",
     "start": "42:12.61"
   },
   {
-    "text": "after",
+    "text": "After",
     "start": "42:12.88"
   },
   {
-    "text": "all",
+    "text": "all,",
     "start": "42:13.42"
   },
   {
@@ -24332,7 +23488,7 @@
     "start": "42:13.92"
   },
   {
-    "text": "processing",
+    "text": "processing,",
     "start": "42:14.40"
   },
   {
@@ -24360,40 +23516,20 @@
     "start": "42:16.68"
   },
   {
-    "text": "brain",
+    "text": "brain.",
     "start": "42:16.77"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "42:17.52"
   },
   {
-    "text": "yeah",
+    "text": "yeah,",
     "start": "42:17.73"
   },
   {
     "text": "but",
     "start": "42:18.69"
-  },
-  {
-    "text": "but",
-    "start": "42:18.87"
-  },
-  {
-    "text": "they",
-    "start": "42:19.20"
-  },
-  {
-    "text": "are",
-    "start": "42:19.50"
-  },
-  {
-    "text": "there",
-    "start": "42:19.53"
-  },
-  {
-    "text": "over",
-    "start": "42:20.16"
   },
   {
     "text": "there",
@@ -24424,7 +23560,7 @@
     "start": "42:21.84"
   },
   {
-    "text": "and",
+    "text": "in",
     "start": "42:22.32"
   },
   {
@@ -24452,11 +23588,11 @@
     "start": "42:25.50"
   },
   {
-    "text": "question",
+    "text": "question.",
     "start": "42:25.77"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "42:26.39"
   },
   {
@@ -24474,10 +23610,6 @@
   {
     "text": "brains",
     "start": "42:29.82"
-  },
-  {
-    "text": "and",
-    "start": "42:30.12"
   },
   {
     "text": "do",
@@ -24508,7 +23640,7 @@
     "start": "42:32.01"
   },
   {
-    "text": "suffer",
+    "text": "suffer,",
     "start": "42:32.04"
   },
   {
@@ -24556,11 +23688,11 @@
     "start": "42:36.00"
   },
   {
-    "text": "advantageous",
+    "text": "advantageous,",
     "start": "42:36.12"
   },
   {
-    "text": "say",
+    "text": "say,",
     "start": "42:36.45"
   },
   {
@@ -24572,12 +23704,8 @@
     "start": "42:37.32"
   },
   {
-    "text": "super",
+    "text": "superintelligence",
     "start": "42:37.71"
-  },
-  {
-    "text": "intelligence",
-    "start": "42:38.28"
   },
   {
     "text": "to",
@@ -24624,7 +23752,7 @@
     "start": "42:41.94"
   },
   {
-    "text": "suffer",
+    "text": "suffer,",
     "start": "42:42.27"
   },
   {
@@ -24646,14 +23774,6 @@
   {
     "text": "them",
     "start": "42:44.13"
-  },
-  {
-    "text": "you",
-    "start": "42:44.37"
-  },
-  {
-    "text": "know",
-    "start": "42:45.09"
   },
   {
     "text": "exist",
@@ -24688,11 +23808,11 @@
     "start": "42:47.13"
   },
   {
-    "text": "feeling",
+    "text": "feeling?",
     "start": "42:47.52"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "42:48.20"
   },
   {
@@ -24768,7 +23888,7 @@
     "start": "42:56.97"
   },
   {
-    "text": "field",
+    "text": "field,",
     "start": "42:57.15"
   },
   {
@@ -24778,10 +23898,6 @@
   {
     "text": "see",
     "start": "42:58.50"
-  },
-  {
-    "text": "it",
-    "start": "42:58.68"
   },
   {
     "text": "that",
@@ -24800,7 +23916,7 @@
     "start": "43:00.42"
   },
   {
-    "text": "threatened",
+    "text": "driven",
     "start": "43:00.69"
   },
   {
@@ -24816,15 +23932,15 @@
     "start": "43:02.22"
   },
   {
-    "text": "techniques",
+    "text": "techniques.",
     "start": "43:02.61"
   },
   {
-    "text": "that",
+    "text": "That",
     "start": "43:03.09"
   },
   {
-    "text": "is",
+    "text": "is,",
     "start": "43:03.66"
   },
   {
@@ -24850,10 +23966,6 @@
   {
     "text": "the",
     "start": "43:08.34"
-  },
-  {
-    "text": "the",
-    "start": "43:09.27"
   },
   {
     "text": "knowledge",
@@ -24884,10 +23996,6 @@
     "start": "43:13.08"
   },
   {
-    "text": "a",
-    "start": "43:13.26"
-  },
-  {
     "text": "system",
     "start": "43:13.29"
   },
@@ -24912,7 +24020,7 @@
     "start": "43:15.12"
   },
   {
-    "text": "system",
+    "text": "system,",
     "start": "43:15.21"
   },
   {
@@ -24984,10 +24092,6 @@
     "start": "43:21.84"
   },
   {
-    "text": "a",
-    "start": "43:22.20"
-  },
-  {
     "text": "trial",
     "start": "43:22.23"
   },
@@ -24996,7 +24100,7 @@
     "start": "43:22.71"
   },
   {
-    "text": "error",
+    "text": "error,",
     "start": "43:22.95"
   },
   {
@@ -25032,11 +24136,11 @@
     "start": "43:26.64"
   },
   {
-    "text": "is",
+    "text": "it's",
     "start": "43:26.79"
   },
   {
-    "text": "doing",
+    "text": "doing,",
     "start": "43:27.06"
   },
   {
@@ -25056,11 +24160,11 @@
     "start": "43:28.86"
   },
   {
-    "text": "capabilities",
+    "text": "capabilities.",
     "start": "43:28.92"
   },
   {
-    "text": "now",
+    "text": "Now,",
     "start": "43:29.61"
   },
   {
@@ -25144,18 +24248,6 @@
     "start": "43:38.85"
   },
   {
-    "text": "are",
-    "start": "43:39.62"
-  },
-  {
-    "text": "should",
-    "start": "43:41.48"
-  },
-  {
-    "text": "be",
-    "start": "43:42.48"
-  },
-  {
     "text": "should",
     "start": "43:42.66"
   },
@@ -25188,11 +24280,11 @@
     "start": "43:44.76"
   },
   {
-    "text": "extent",
+    "text": "extent.",
     "start": "43:44.97"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "43:45.39"
   },
   {
@@ -25220,7 +24312,7 @@
     "start": "43:46.35"
   },
   {
-    "text": "currency",
+    "text": "current",
     "start": "43:46.41"
   },
   {
@@ -25256,11 +24348,11 @@
     "start": "43:51.33"
   },
   {
-    "text": "extent",
+    "text": "extent.",
     "start": "43:51.84"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "43:52.35"
   },
   {
@@ -25288,7 +24380,7 @@
     "start": "43:54.74"
   },
   {
-    "text": "architecture",
+    "text": "architecture,",
     "start": "43:55.74"
   },
   {
@@ -25348,7 +24440,7 @@
     "start": "44:02.55"
   },
   {
-    "text": "sense",
+    "text": "sense,",
     "start": "44:02.79"
   },
   {
@@ -25372,7 +24464,7 @@
     "start": "44:04.41"
   },
   {
-    "text": "signal",
+    "text": "signal,",
     "start": "44:05.34"
   },
   {
@@ -25480,11 +24572,11 @@
     "start": "44:17.37"
   },
   {
-    "text": "extent",
+    "text": "extent.",
     "start": "44:17.55"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "44:18.09"
   },
   {
@@ -25496,7 +24588,7 @@
     "start": "44:18.78"
   },
   {
-    "text": "way",
+    "text": "way,",
     "start": "44:19.02"
   },
   {
@@ -25520,7 +24612,7 @@
     "start": "44:20.00"
   },
   {
-    "text": "way",
+    "text": "way,",
     "start": "44:21.00"
   },
   {
@@ -25532,7 +24624,7 @@
     "start": "44:22.14"
   },
   {
-    "text": "mentioned",
+    "text": "mentioned,",
     "start": "44:22.35"
   },
   {
@@ -25540,11 +24632,11 @@
     "start": "44:22.77"
   },
   {
-    "text": "sufferings",
+    "text": "suffering",
     "start": "44:23.52"
   },
   {
-    "text": "or",
+    "text": "serves",
     "start": "44:24.24"
   },
   {
@@ -25564,15 +24656,15 @@
     "start": "44:25.76"
   },
   {
-    "text": "function",
+    "text": "function,",
     "start": "44:26.76"
   },
   {
-    "text": "types",
+    "text": "helps",
     "start": "44:27.42"
   },
   {
-    "text": "of",
+    "text": "us",
     "start": "44:27.60"
   },
   {
@@ -25588,11 +24680,11 @@
     "start": "44:29.10"
   },
   {
-    "text": "world",
+    "text": "world.",
     "start": "44:29.13"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "44:29.37"
   },
   {
@@ -25600,7 +24692,7 @@
     "start": "44:29.67"
   },
   {
-    "text": "fact",
+    "text": "fact,",
     "start": "44:29.79"
   },
   {
@@ -25644,10 +24736,6 @@
     "start": "44:32.82"
   },
   {
-    "text": "of",
-    "start": "44:33.00"
-  },
-  {
     "text": "difficulties",
     "start": "44:33.27"
   },
@@ -25660,7 +24748,7 @@
     "start": "44:34.14"
   },
   {
-    "text": "reason",
+    "text": "reason,",
     "start": "44:34.26"
   },
   {
@@ -25670,10 +24758,6 @@
   {
     "text": "they",
     "start": "44:35.15"
-  },
-  {
-    "text": "they",
-    "start": "44:36.83"
   },
   {
     "text": "don't",
@@ -25692,11 +24776,11 @@
     "start": "44:39.56"
   },
   {
-    "text": "outcomes",
+    "text": "outcomes.",
     "start": "44:40.56"
   },
   {
-    "text": "right",
+    "text": "Right,",
     "start": "44:42.32"
   },
   {
@@ -25704,7 +24788,7 @@
     "start": "44:43.32"
   },
   {
-    "text": "yeah",
+    "text": "yeah,",
     "start": "44:45.14"
   },
   {
@@ -25732,7 +24816,7 @@
     "start": "44:47.82"
   },
   {
-    "text": "discussion",
+    "text": "discussion,",
     "start": "44:48.57"
   },
   {
@@ -25780,11 +24864,11 @@
     "start": "44:51.06"
   },
   {
-    "text": "one",
+    "text": "one.",
     "start": "44:51.21"
   },
   {
-    "text": "a",
+    "text": "A",
     "start": "44:51.45"
   },
   {
@@ -25812,7 +24896,7 @@
     "start": "44:53.34"
   },
   {
-    "text": "know",
+    "text": "know:",
     "start": "44:53.55"
   },
   {
@@ -25856,7 +24940,7 @@
     "start": "44:58.71"
   },
   {
-    "text": "estrus",
+    "text": "s-risks,",
     "start": "44:58.89"
   },
   {
@@ -25904,7 +24988,7 @@
     "start": "45:02.88"
   },
   {
-    "text": "prefer",
+    "text": "prefer,",
     "start": "45:03.12"
   },
   {
@@ -25944,11 +25028,11 @@
     "start": "45:06.81"
   },
   {
-    "text": "suffering",
+    "text": "suffering.",
     "start": "45:07.32"
   },
   {
-    "text": "they",
+    "text": "They",
     "start": "45:07.83"
   },
   {
@@ -25996,11 +25080,11 @@
     "start": "45:11.58"
   },
   {
-    "text": "negative",
+    "text": "negative.",
     "start": "45:11.79"
   },
   {
-    "text": "it's",
+    "text": "It's",
     "start": "45:12.26"
   },
   {
@@ -26104,15 +25188,11 @@
     "start": "45:20.16"
   },
   {
-    "text": "s",
+    "text": "s-risk.",
     "start": "45:20.43"
   },
   {
-    "text": "risk",
-    "start": "45:20.64"
-  },
-  {
-    "text": "is",
+    "text": "Is",
     "start": "45:20.91"
   },
   {
@@ -26144,15 +25224,11 @@
     "start": "45:24.06"
   },
   {
-    "text": "s",
+    "text": "s-risks?",
     "start": "45:24.18"
   },
   {
-    "text": "risks",
-    "start": "45:24.45"
-  },
-  {
-    "text": "so",
+    "text": "So",
     "start": "45:25.16"
   },
   {
@@ -26180,11 +25256,11 @@
     "start": "45:31.41"
   },
   {
-    "text": "use",
+    "text": "views,",
     "start": "45:32.07"
   },
   {
-    "text": "they're",
+    "text": "there",
     "start": "45:32.28"
   },
   {
@@ -26200,11 +25276,7 @@
     "start": "45:33.66"
   },
   {
-    "text": "a",
-    "start": "45:34.20"
-  },
-  {
-    "text": "Prudential",
+    "text": "prudential",
     "start": "45:34.23"
   },
   {
@@ -26224,7 +25296,7 @@
     "start": "45:36.60"
   },
   {
-    "text": "Preferences",
+    "text": "preferences",
     "start": "45:36.78"
   },
   {
@@ -26236,11 +25308,11 @@
     "start": "45:37.65"
   },
   {
-    "text": "agents",
+    "text": "agents.",
     "start": "45:37.95"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "45:38.46"
   },
   {
@@ -26280,11 +25352,11 @@
     "start": "45:41.76"
   },
   {
-    "text": "think",
+    "text": "think,",
     "start": "45:42.15"
   },
   {
-    "text": "oh",
+    "text": "oh,",
     "start": "45:42.39"
   },
   {
@@ -26396,7 +25468,7 @@
     "start": "45:50.82"
   },
   {
-    "text": "exist",
+    "text": "exist,",
     "start": "45:51.09"
   },
   {
@@ -26412,7 +25484,7 @@
     "start": "45:53.25"
   },
   {
-    "text": "has",
+    "text": "has,",
     "start": "45:53.52"
   },
   {
@@ -26424,11 +25496,11 @@
     "start": "45:54.03"
   },
   {
-    "text": "reason",
+    "text": "reason,",
     "start": "45:54.21"
   },
   {
-    "text": "of",
+    "text": "a",
     "start": "45:54.66"
   },
   {
@@ -26444,7 +25516,7 @@
     "start": "45:55.59"
   },
   {
-    "text": "exist",
+    "text": "exist,",
     "start": "45:56.37"
   },
   {
@@ -26464,15 +25536,15 @@
     "start": "45:57.57"
   },
   {
-    "text": "me",
+    "text": "me,",
     "start": "45:57.75"
   },
   {
-    "text": "or",
+    "text": "oh",
     "start": "45:57.99"
   },
   {
-    "text": "well",
+    "text": "well,",
     "start": "45:58.23"
   },
   {
@@ -26492,7 +25564,7 @@
     "start": "46:00.18"
   },
   {
-    "text": "not",
+    "text": "not,",
     "start": "46:00.42"
   },
   {
@@ -26516,7 +25588,7 @@
     "start": "46:01.20"
   },
   {
-    "text": "forth",
+    "text": "forth,",
     "start": "46:01.29"
   },
   {
@@ -26544,7 +25616,7 @@
     "start": "46:02.82"
   },
   {
-    "text": "Prudential",
+    "text": "prudential",
     "start": "46:03.26"
   },
   {
@@ -26572,11 +25644,11 @@
     "start": "46:06.18"
   },
   {
-    "text": "account",
+    "text": "account.",
     "start": "46:06.84"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "46:07.17"
   },
   {
@@ -26680,11 +25752,11 @@
     "start": "46:17.10"
   },
   {
-    "text": "account",
+    "text": "account.",
     "start": "46:17.76"
   },
   {
-    "text": "that",
+    "text": "That",
     "start": "46:18.09"
   },
   {
@@ -26692,7 +25764,7 @@
     "start": "46:18.75"
   },
   {
-    "text": "said",
+    "text": "said,",
     "start": "46:19.05"
   },
   {
@@ -26756,14 +25828,6 @@
     "start": "46:27.33"
   },
   {
-    "text": "would",
-    "start": "46:27.54"
-  },
-  {
-    "text": "be",
-    "start": "46:28.32"
-  },
-  {
     "text": "intrinsically",
     "start": "46:28.35"
   },
@@ -26780,16 +25844,12 @@
     "start": "46:32.04"
   },
   {
-    "text": "non-existence",
+    "text": "non-existence.",
     "start": "46:32.43"
   },
   {
-    "text": "that",
+    "text": "That",
     "start": "46:33.18"
-  },
-  {
-    "text": "they",
-    "start": "46:33.57"
   },
   {
     "text": "seem",
@@ -26808,11 +25868,11 @@
     "start": "46:34.80"
   },
   {
-    "text": "me",
+    "text": "me.",
     "start": "46:34.86"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "46:35.13"
   },
   {
@@ -26824,7 +25884,7 @@
     "start": "46:35.79"
   },
   {
-    "text": "time",
+    "text": "pump",
     "start": "46:36.27"
   },
   {
@@ -26840,7 +25900,7 @@
     "start": "46:36.75"
   },
   {
-    "text": "be",
+    "text": "be:",
     "start": "46:36.93"
   },
   {
@@ -26866,10 +25926,6 @@
   {
     "text": "between",
     "start": "46:39.18"
-  },
-  {
-    "text": "in",
-    "start": "46:40.04"
   },
   {
     "text": "one",
@@ -26904,7 +25960,7 @@
     "start": "46:41.93"
   },
   {
-    "text": "torture",
+    "text": "torture,",
     "start": "46:42.17"
   },
   {
@@ -26920,11 +25976,11 @@
     "start": "46:43.04"
   },
   {
-    "text": "prefer",
+    "text": "prefer?",
     "start": "46:43.13"
   },
   {
-    "text": "it",
+    "text": "It",
     "start": "46:43.49"
   },
   {
@@ -26936,7 +25992,7 @@
     "start": "46:44.60"
   },
   {
-    "text": "clear",
+    "text": "clear,",
     "start": "46:44.81"
   },
   {
@@ -26948,7 +26004,7 @@
     "start": "46:45.50"
   },
   {
-    "text": "get",
+    "text": "guess,",
     "start": "46:46.13"
   },
   {
@@ -26984,7 +26040,7 @@
     "start": "46:48.17"
   },
   {
-    "text": "sleep",
+    "text": "sleep,",
     "start": "46:48.29"
   },
   {
@@ -27004,7 +26060,7 @@
     "start": "46:49.73"
   },
   {
-    "text": "all",
+    "text": "all,",
     "start": "46:50.00"
   },
   {
@@ -27032,11 +26088,11 @@
     "start": "46:52.01"
   },
   {
-    "text": "sense",
+    "text": "sense.",
     "start": "46:52.13"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "46:53.02"
   },
   {
@@ -27092,14 +26148,6 @@
     "start": "46:58.04"
   },
   {
-    "text": "you",
-    "start": "46:58.25"
-  },
-  {
-    "text": "know",
-    "start": "46:58.73"
-  },
-  {
     "text": "the",
     "start": "46:58.85"
   },
@@ -27112,7 +26160,7 @@
     "start": "46:59.48"
   },
   {
-    "text": "philosophy",
+    "text": "philosophy,",
     "start": "46:59.75"
   },
   {
@@ -27132,15 +26180,15 @@
     "start": "47:01.07"
   },
   {
-    "text": "one",
+    "text": "one,",
     "start": "47:01.31"
   },
   {
-    "text": "is",
+    "text": "is.",
     "start": "47:01.52"
   },
   {
-    "text": "but",
+    "text": "But",
     "start": "47:02.45"
   },
   {
@@ -27208,14 +26256,6 @@
     "start": "47:07.13"
   },
   {
-    "text": "you",
-    "start": "47:07.46"
-  },
-  {
-    "text": "know",
-    "start": "47:08.24"
-  },
-  {
     "text": "the",
     "start": "47:08.33"
   },
@@ -27232,12 +26272,8 @@
     "start": "47:09.11"
   },
   {
-    "text": "super",
+    "text": "superintelligent",
     "start": "47:09.20"
-  },
-  {
-    "text": "intelligent",
-    "start": "47:09.44"
   },
   {
     "text": "AI",
@@ -27296,11 +26332,11 @@
     "start": "47:13.79"
   },
   {
-    "text": "computers",
+    "text": "computers.",
     "start": "47:13.94"
   },
   {
-    "text": "what",
+    "text": "What",
     "start": "47:14.65"
   },
   {
@@ -27324,7 +26360,7 @@
     "start": "47:16.25"
   },
   {
-    "text": "case",
+    "text": "case,",
     "start": "47:16.31"
   },
   {
@@ -27336,15 +26372,15 @@
     "start": "47:17.24"
   },
   {
-    "text": "have",
+    "text": "haven't",
     "start": "47:17.36"
   },
   {
-    "text": "themselves",
+    "text": "solved",
     "start": "47:17.51"
   },
   {
-    "text": "more",
+    "text": "moral",
     "start": "47:17.96"
   },
   {
@@ -27356,11 +26392,11 @@
     "start": "47:18.74"
   },
   {
-    "text": "time",
+    "text": "time?",
     "start": "47:18.86"
   },
   {
-    "text": "yeah",
+    "text": "Yeah,",
     "start": "47:19.07"
   },
   {
@@ -27396,7 +26432,7 @@
     "start": "47:22.19"
   },
   {
-    "text": "question",
+    "text": "question,",
     "start": "47:22.64"
   },
   {
@@ -27456,7 +26492,7 @@
     "start": "47:27.77"
   },
   {
-    "text": "convergence",
+    "text": "convergence,",
     "start": "47:29.05"
   },
   {
@@ -27468,7 +26504,7 @@
     "start": "47:30.23"
   },
   {
-    "text": "were",
+    "text": "not",
     "start": "47:30.44"
   },
   {
@@ -27492,11 +26528,11 @@
     "start": "47:33.35"
   },
   {
-    "text": "detail",
+    "text": "detail.",
     "start": "47:33.50"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "47:33.89"
   },
   {
@@ -27568,7 +26604,7 @@
     "start": "47:38.81"
   },
   {
-    "text": "disagreements",
+    "text": "disagreements,",
     "start": "47:39.52"
   },
   {
@@ -27604,11 +26640,11 @@
     "start": "47:41.93"
   },
   {
-    "text": "them",
+    "text": "them.",
     "start": "47:42.29"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "47:42.71"
   },
   {
@@ -27688,7 +26724,7 @@
     "start": "47:51.26"
   },
   {
-    "text": "convergence",
+    "text": "convergence,",
     "start": "47:51.50"
   },
   {
@@ -27736,7 +26772,7 @@
     "start": "47:55.79"
   },
   {
-    "text": "structures",
+    "text": "structures,",
     "start": "47:56.48"
   },
   {
@@ -27816,7 +26852,7 @@
     "start": "48:06.86"
   },
   {
-    "text": "youth",
+    "text": "views",
     "start": "48:07.25"
   },
   {
@@ -27840,11 +26876,11 @@
     "start": "48:08.96"
   },
   {
-    "text": "way",
+    "text": "way.",
     "start": "48:09.47"
   },
   {
-    "text": "we",
+    "text": "We",
     "start": "48:09.62"
   },
   {
@@ -27860,10 +26896,6 @@
     "start": "48:10.28"
   },
   {
-    "text": "find",
-    "start": "48:11.27"
-  },
-  {
     "text": "some",
     "start": "48:11.66"
   },
@@ -27876,7 +26908,7 @@
     "start": "48:12.23"
   },
   {
-    "text": "constructive",
+    "text": "constructive,",
     "start": "48:12.46"
   },
   {
@@ -27920,15 +26952,11 @@
     "start": "48:17.45"
   },
   {
-    "text": "negative",
+    "text": "negative-sum",
     "start": "48:17.48"
   },
   {
-    "text": "some",
-    "start": "48:18.35"
-  },
-  {
-    "text": "dynamics",
+    "text": "dynamics,",
     "start": "48:18.77"
   },
   {
@@ -27968,7 +26996,7 @@
     "start": "48:22.36"
   },
   {
-    "text": "compromises",
+    "text": "compromises,",
     "start": "48:23.36"
   },
   {
@@ -28016,11 +27044,11 @@
     "start": "48:28.67"
   },
   {
-    "text": "parties",
+    "text": "parties.",
     "start": "48:28.82"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "48:29.56"
   },
   {
@@ -28036,7 +27064,7 @@
     "start": "48:31.67"
   },
   {
-    "text": "up",
+    "text": "up,",
     "start": "48:31.85"
   },
   {
@@ -28072,22 +27100,6 @@
     "start": "48:34.67"
   },
   {
-    "text": "the",
-    "start": "48:35.06"
-  },
-  {
-    "text": "you",
-    "start": "48:35.45"
-  },
-  {
-    "text": "know",
-    "start": "48:35.99"
-  },
-  {
-    "text": "that",
-    "start": "48:36.02"
-  },
-  {
     "text": "very",
     "start": "48:36.23"
   },
@@ -28104,7 +27116,7 @@
     "start": "48:37.22"
   },
   {
-    "text": "question",
+    "text": "question,",
     "start": "48:37.70"
   },
   {
@@ -28136,12 +27148,8 @@
     "start": "48:41.72"
   },
   {
-    "text": "s",
+    "text": "s-risks,",
     "start": "48:41.87"
-  },
-  {
-    "text": "risks",
-    "start": "48:42.02"
   },
   {
     "text": "is",
@@ -28176,11 +27184,11 @@
     "start": "48:43.82"
   },
   {
-    "text": "Fri",
+    "text": "FRI?",
     "start": "48:43.94"
   },
   {
-    "text": "how",
+    "text": "How",
     "start": "48:44.24"
   },
   {
@@ -28208,15 +27216,15 @@
     "start": "48:45.41"
   },
   {
-    "text": "forward",
+    "text": "forward?",
     "start": "48:45.62"
   },
   {
-    "text": "so",
+    "text": "So",
     "start": "48:45.80"
   },
   {
-    "text": "yeah",
+    "text": "yeah,",
     "start": "48:46.79"
   },
   {
@@ -28256,7 +27264,7 @@
     "start": "48:49.67"
   },
   {
-    "text": "website",
+    "text": "website,",
     "start": "48:49.73"
   },
   {
@@ -28276,7 +27284,7 @@
     "start": "48:51.23"
   },
   {
-    "text": "research",
+    "text": "research,",
     "start": "48:51.41"
   },
   {
@@ -28302,6 +27310,10 @@
   {
     "text": "with",
     "start": "48:53.39"
+  },
+  {
+    "text": "us",
+    "start": "48:53.61"
   },
   {
     "text": "by",
@@ -28336,7 +27348,7 @@
     "start": "48:57.09"
   },
   {
-    "text": "me",
+    "text": "me.",
     "start": "48:57.33"
   },
   {
@@ -28376,11 +27388,11 @@
     "start": "48:59.55"
   },
   {
-    "text": "lunch",
+    "text": "lunch.",
     "start": "49:00.00"
   },
   {
-    "text": "and",
+    "text": "And",
     "start": "49:00.18"
   },
   {
@@ -28408,10 +27420,6 @@
     "start": "49:02.91"
   },
   {
-    "text": "a",
-    "start": "49:03.45"
-  },
-  {
     "text": "contribute",
     "start": "49:03.69"
   },
@@ -28424,7 +27432,7 @@
     "start": "49:04.44"
   },
   {
-    "text": "research",
+    "text": "research,",
     "start": "49:04.47"
   },
   {
@@ -28496,12 +27504,8 @@
     "start": "49:10.41"
   },
   {
-    "text": "s",
+    "text": "s-risk,",
     "start": "49:10.74"
-  },
-  {
-    "text": "risk",
-    "start": "49:10.98"
   },
   {
     "text": "could",
@@ -28512,7 +27516,7 @@
     "start": "49:12.06"
   },
   {
-    "text": "us",
+    "text": "us,",
     "start": "49:12.30"
   },
   {
@@ -28528,12 +27532,8 @@
     "start": "49:14.25"
   },
   {
-    "text": "s",
+    "text": "s-risk",
     "start": "49:15.03"
-  },
-  {
-    "text": "risk",
-    "start": "49:15.18"
   },
   {
     "text": "in",
@@ -28548,11 +27548,11 @@
     "start": "49:16.62"
   },
   {
-    "text": "ways",
+    "text": "ways.",
     "start": "49:16.77"
   },
   {
-    "text": "thanks",
+    "text": "Thanks",
     "start": "49:17.87"
   },
   {
@@ -28560,11 +27560,11 @@
     "start": "49:18.87"
   },
   {
-    "text": "much",
+    "text": "much.",
     "start": "49:18.96"
   },
   {
-    "text": "really",
+    "text": "Really",
     "start": "49:18.99"
   },
   {
@@ -28576,7 +27576,7 @@
     "start": "49:19.98"
   },
   {
-    "text": "talk",
+    "text": "talk.",
     "start": "49:20.07"
   },
   {

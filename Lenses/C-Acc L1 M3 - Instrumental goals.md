@@ -5,8 +5,6 @@ tldr: >-
   You can predict that a stranger will accept money without knowing what he wants, because money helps with almost any goal. In the same way, an AI with almost any goal has reasons to avoid being shut down, keep its goals, improve itself and gather resources.
 reading_minutes: 14
 tutor_minutes: 0
-tags:
-  - wip
 ---
 %% Copied on 2026-11-23 from "AFSRA - Why Would AI Want to do Bad Things - Instrumental Convergence" so C-Acc can edit it without changing that course. The question got a new id, so answers are stored separately from the original lens. %%
 

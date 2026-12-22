@@ -8,5 +8,5 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/alexander-janus-simulators]]
-from:: ## I. The Maskless Shoggoth On The Left
+from:: ### This post isn't exactly about AI, but bear with me
 to:: all over again.

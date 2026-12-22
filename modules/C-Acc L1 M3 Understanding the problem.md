@@ -2,8 +2,6 @@
 id: 'e2f1aad9-181e-441f-a036-26f4682ef417'
 slug: c-acc-m3-lvl1
 title: "Level 1: Understanding the problem"
-tags:
-  - wip
 ---
 # Submodule: In this module
 slug:: m3-in-this-module

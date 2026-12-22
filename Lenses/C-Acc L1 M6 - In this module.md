@@ -4,8 +4,6 @@ title: "In this module"
 tldr: "Apply the tools from this course to your own career: talent needs and neglected areas, pathways into the field, training programmes, and career decisions under uncertainty. The unit ends with what we would like you to remember and a look back at the whole course. Choose a realistic next step. Take it. Repeat."
 reading_minutes: 11
 tutor_minutes: 0
-tags:
-  - wip
 ---
 %% Text from intros.docx (21 Dec 2026). %%
 

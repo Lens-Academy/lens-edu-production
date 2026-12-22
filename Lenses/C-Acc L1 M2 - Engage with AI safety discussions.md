@@ -3,8 +3,6 @@ id: 'e13b53bf-3b5b-474f-b720-d15d57afa54a'
 title: "Engage with AI Safety discussions"
 tldr: "Comment on another LessWrong or EA Forum post, this time about one of this week's topics, and check whether anyone has replied to last week's comment."
 duration_minutes: 120
-tags:
-  - wip
 ---
 #### Text
 content::

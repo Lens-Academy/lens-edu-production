@@ -5,8 +5,6 @@ tldr: >-
   A theory of change spells out how an intervention's activities are supposed to lead to the results you want, and which assumptions, mechanisms and risks that chain depends on. For AI interventions it is harder to build, because AI systems can pursue objectives in unintended ways.
 reading_minutes: 8
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Article
 source:: [[../articles/gss-the-theory-of-change-process-guidance-for-outcome-delivery-plans-government-analysis-function]]

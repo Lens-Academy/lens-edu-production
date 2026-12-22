@@ -8,7 +8,7 @@ content:: You likely arrived here from one learning outcome, but this reading he
 
 #### Article
 source:: [[../articles/karnofsky-if-then-commitments-for-ai-risk-reduction]]
-from:: ### Introduction ^introduction
+from:: ![If-Then Commitments for AI Risk Reduction]
 to:: as opposed to clearly present. Some existing voluntary commitments from companies reflect this principle.[^cite-30]
 
 #### Article

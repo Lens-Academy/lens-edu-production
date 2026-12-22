@@ -2,8 +2,6 @@
 id: '2fb15c30-9f48-4e69-9229-8d3d887f0c4f'
 slug: c-acc-m2-lvl1
 title: "Level 1: What success looks like"
-tags:
-  - wip
 ---
 # Submodule: In this module
 slug:: m2-in-this-module

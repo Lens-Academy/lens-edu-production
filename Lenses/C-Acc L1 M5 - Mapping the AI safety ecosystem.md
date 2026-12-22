@@ -4,8 +4,6 @@ title: "Mapping the AI Safety ecosystem"
 tldr: "You do not need to memorise hundreds of organisations. Use these maps to find out what kinds of work exist, including kinds you have never considered, before you decide what to study or which career to pursue."
 reading_minutes: 4
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Article
 source:: [[../articles/mcdoodles-aisafety-world-is-a-map-of-the-ais-ecosystem]]

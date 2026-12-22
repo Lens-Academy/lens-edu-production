@@ -4,8 +4,6 @@ title: "RSI and intelligence explosion"
 tldr: "Recursive self-improvement means AI doing the work of building better AI. Leading AI companies are working towards it, and researchers disagree about how quickly it could develop, whether it would lead to explosive growth and what risks it would create."
 reading_minutes: 14
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::

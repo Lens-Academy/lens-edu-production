@@ -3,8 +3,6 @@ id: 'c2cb6a9b-dc84-4211-b526-3e14b5dd096e'
 title: "Week 3: Writing sample assignment (optional)"
 tldr: "Tracks 1 and 2 repeat the same task with an idea from this week. Track 3 works backwards from your project's success to what would need to happen first, and track 4 looks closely at one moment from your third conversation."
 duration_minutes: 180
-tags:
-  - wip
 ---
 %% Time estimate is provisional. %%
 

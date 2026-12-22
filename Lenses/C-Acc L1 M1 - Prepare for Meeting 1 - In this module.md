@@ -4,8 +4,6 @@ title: "In this module"
 tldr: "Looking through the cases before the meeting is optional, and you do not need to solve them. It helps to read the meeting's goal and the task, and to know which cases would be your first and second choice."
 duration_minutes: 3
 summary_for_tutor: "How to prepare for the group meeting of this week: why the course has cases, and what to do before the meeting. Looking through the cases is optional, and nobody solves them in advance. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
-tags:
-  - wip
 ---
 %% Text from Slava (14 Dec), word for word. Week 1 copy of [[C-Acc L1 M2 - Prepare for Meeting 2 - In this module]] (18 Dec), so Week 1 has its own lens id. %%
 

@@ -4,8 +4,6 @@ title: "To AI, we'll be like plants"
 tldr: "Sped up, a vine looks almost like an animal. Robert Miles suggests that an AI thinking at the speed of electronics would see us the way we see plants: alive, but too slow to matter."
 reading_minutes: 1
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::

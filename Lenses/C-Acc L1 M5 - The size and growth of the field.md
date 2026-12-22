@@ -4,8 +4,6 @@ title: "The size and growth of the field"
 tldr: "AI safety is a small field that is growing fast. Stephen McAleese estimates about 400 full-time equivalents in 2022 and about 1,100 in 2025, with roughly ten per organisation on average."
 reading_minutes: 2
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::

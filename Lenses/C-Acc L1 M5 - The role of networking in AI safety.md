@@ -4,8 +4,6 @@ title: "The role of networking in AI Safety"
 tldr: "Networking is mostly meeting people you like and helping them out. You can build it into things you already do, such as commenting on forums or reading papers with others. At EA Global, it is normal to ask people you have never met for a meeting."
 reading_minutes: 3
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::

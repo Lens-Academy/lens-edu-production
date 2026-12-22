@@ -4,8 +4,6 @@ title: "Cases"
 tldr: "Six short excerpts to choose from, on topics from AI timelines to AI regulation and the sharp left turn. Each one has a difficulty rating and a note on why it was chosen."
 duration_minutes: 20
 summary_for_tutor: "The six case excerpts for the Week 1 group meeting, copied from the meeting doc, each with why it was chosen and its difficulty in stars. In the meeting, teams write the questions a reader would need to understand their excerpt. They do not answer them. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
-tags:
-  - wip
 ---
 %% Copied word for word from the Cases tab of [[../meetings/Context Accelerator/Meeting 1]]. The doc's coloured boxes are callouts here: the "Why this case" box and the excerpt box of each case share one colour, as in the doc. Replaces James's lens "Prepare for Meeting 1: the cases" (12 Dec). %%
 

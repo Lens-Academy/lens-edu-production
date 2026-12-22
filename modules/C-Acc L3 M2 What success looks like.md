@@ -2,8 +2,6 @@
 id: '26b6c8e5-25b6-4354-88de-fffcf9e55cb6'
 slug: c-acc-m2-lvl3
 title: "Level 3"
-tags:
-  - wip
 ---
 # Submodule: 3.1 Taking stock of AI
 slug:: 3-1-taking-stock-of-ai

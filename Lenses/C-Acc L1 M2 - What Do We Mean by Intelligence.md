@@ -4,8 +4,6 @@ title: "What do we mean by intelligence?"
 tldr: "There is no agreed definition of intelligence, and a 2007 collection lists 71 of them. You can use different definitions for different purposes, such as solving problems, optimising across domains or learning new skills efficiently, as long as you say which one you mean."
 reading_minutes: 25
 tutor_minutes: 0
-tags:
-  - wip
 ---
 
 #### Text
@@ -18,7 +16,7 @@ If you look through their collection, you'll notice that people use the same wor
 
 #### Article
 source:: [[../articles/legg-universal-intelligence-a-definition-of-machine-intelligence]]
-from:: A fundamental problem in artificial intelligence is that nobody really knows
+from:: ## Abstract
 to:: significantly different to humans.
 
 #### Article

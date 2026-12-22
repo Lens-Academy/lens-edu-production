@@ -3,8 +3,6 @@ id: '5c82a93a-aced-4e94-9bdd-771a85b6d962'
 title: "Prepare a writing sample"
 tldr: "Over six weeks, you can turn short weekly notes into a post to use as a writing sample. The exercise is optional for this cohort. For now, read about the four tracks and answer two questions about your plans."
 duration_minutes: 15
-tags:
-  - wip
 ---
 #### Text
 content::

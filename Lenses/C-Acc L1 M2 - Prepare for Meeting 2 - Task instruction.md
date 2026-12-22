@@ -4,8 +4,6 @@ title: "Task instruction"
 tldr: "Your team analyses how one applicant ranked eight outcomes by their contribution to safe advanced AI. You look for gaps and contradictions in the reasoning, whether or not you agree with the conclusion."
 duration_minutes: 5
 summary_for_tutor: "The instructions for the case exercise in the Week 2 group meeting, copied from the meeting doc: how the exercise runs, the application question the applicants answered, what teams do with an applicant's response, tips, and what counts as an error in reasoning. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
-tags:
-  - wip
 ---
 %% Copied word for word from "Case. Part 1" of the Session Doc in [[../meetings/Context Accelerator/Meeting 2]], without the Teams table and the box about the doc's tabs. The doc's grey box with the application question is a callout here, and "Cases tab" is plain text instead of a link. %%
 

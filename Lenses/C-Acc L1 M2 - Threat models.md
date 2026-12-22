@@ -5,8 +5,6 @@ tldr: >-
   A threat model is a specific story of how AI could cause harm. A good one shows where you could step in to stop it, and gives research and strategy a direction even if the story is partly wrong.
 reading_minutes: 5
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Article
 source:: [[../articles/alignmentforum-threat-models-ai]]

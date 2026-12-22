@@ -12,8 +12,6 @@ glossary_terms:
   - "[[../glossary/Multimodal]]"
   - "[[../glossary/Neural network]]"
   - "[[../glossary/Large language model]]"
-tags:
-  - wip
 ---
 
 #### Article
