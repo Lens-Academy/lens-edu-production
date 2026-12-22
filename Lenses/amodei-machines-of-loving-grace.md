@@ -12,7 +12,7 @@ content:: You likely arrived here from one learning outcome, but this reading he
 
 #### Article
 source:: [[../articles/Amodei-machines-of-loving-grace]]
-from:: I think and talk a lot about the risks of powerful AI.
+from:: How AI Could Transform the World for the Better
 to:: but it is worth reflecting on how much the world will change even if biology is the *only* area to be successfully accelerated by AI.
 
 #### Article

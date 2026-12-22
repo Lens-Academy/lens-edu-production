@@ -80,16 +80,6 @@ content:: What is the basic tradeoff in deciding how fast to develop advanced AI
 example-answer:: Going faster could bring AI's benefits, such as new medicines, sooner, so delay has a real cost in lives; going slower could leave more time to make AI safe and lower the chance of a catastrophe. People who disagree are partly disagreeing about facts, such as how likely a catastrophe is and how much going slower would reduce it, and partly about values, such as how much future generations count compared with people alive now.
 assessment-instructions:: Target mental model: Developing advanced AI faster could bring its benefits, such as medical advances, sooner, so delay has real costs, including lives; developing it more slowly could leave more time to make it safe and lower the chance of a catastrophe. Disagreement about which is better turns partly on questions of fact, such as how likely a catastrophe is, how much going slower would reduce that risk, and how large and how soon the benefits would be. It also turns on questions of value, such as how much weight future generations get compared with people alive now, or how much risk it's acceptable to impose on others.
 
-#### Question: Open
-id:: 9a406df2-a420-410e-8bc2-8b6bf32bc9af
-content:: Someone says: "Even a very high chance that advanced AI causes a catastrophe wouldn't, by itself, show that we should wait longer before building it." Suppose that safe advanced AI, once built, would greatly reduce deaths from disease and other dangers. Explain why this claim can be right, and say what else the case for waiting depends on. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Says that waiting has its own ongoing cost, any one of: people keep dying of disease or ageing during the wait; other catastrophes, such as pandemics or nuclear war, can happen during the wait; the benefits arrive later.
-- 50: Says the case for waiting depends on how much the wait would lower the risk of catastrophe (how quickly safety improves), compared with that cost, so a high risk that waiting won't lower gives no reason to wait. Any equivalent counts, such as "what matters is how fast the risk falls, not how high it starts".
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Waiting isn't free: people keep dying of disease, and other disasters can happen, while we wait. So what matters is whether waiting lowers the risk by enough to outweigh those costs; if the risk stays high however long we wait, waiting only adds the costs."
-
 #### Question: Choice
 id:: 846ef3d6-c72d-4c09-a39e-e593584148aa
 content:: The "astronomical waste" argument starts from the enormous value lost for every year that humanity's settlement of space is delayed. For someone who gives equal weight to all future generations, what does it conclude should come first?

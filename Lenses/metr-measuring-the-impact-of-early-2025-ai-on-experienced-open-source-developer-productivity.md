@@ -4,7 +4,7 @@ title: "Measuring the Impact of Early-2025 AI on Experienced Open-Source Develop
 ---
 
 #### Text
-content:: You likely arrived here from one learning outcome, but this reading helps with several: [[../Context Accelerator LOs/AI capabilities skepticism|AI capabilities skepticism]] and [[../Context Accelerator LOs/Automated AI research|Automated AI research]]. If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
+content:: You likely arrived here from one learning outcome, but this reading helps with several: [AI capabilities skepticism](/courses/context-accelerator/module/c-acc-m2-lvl3/3-1-taking-stock-of-ai#ai-capabilities-skepticism) and [Automated AI research](/courses/context-accelerator/module/c-acc-m1-lvl2/2-3-how-soon-and-how-fast#automated-ai-research). If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
 
 #### Article
 source:: [[../articles/metr-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity]]
