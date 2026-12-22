@@ -8,7 +8,7 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "In this report we argue that AI systems capable"
+from:: "A pdf version of this report is available"
 to:: "current trajectory of AI development."
 
 #### Article
@@ -59,11 +59,7 @@ to:: "adversarial robustness problem."
 #### Article
 source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
 from:: "Powerful AIs should be behaviorally modeled"
-to:: "constraints are misspecified."
 
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "Section 3: Hard tasks require learning new things"
 to:: "humans-in-the-loop)."
 
 #### Article

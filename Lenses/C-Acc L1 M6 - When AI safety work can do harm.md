@@ -4,8 +4,6 @@ title: "When AI Safety work can do harm"
 tldr: "AI safety work can succeed on its own terms and still have bad consequences. For example, a method for understanding AI might also make it easier to build more capable AI. Before you commit, think through how your work could help and how it could do harm."
 reading_minutes: 4
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::

@@ -4,8 +4,6 @@ title: "Less obvious norms and practices of the AI Safety community"
 tldr: "Some common practices in AI safety are often left unexplained, such as asking people you have never met for a one-on-one, making requests that may be refused, stating how confident you are, and looking for the belief a disagreement depends on."
 reading_minutes: 5
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::

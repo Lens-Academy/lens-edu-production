@@ -4,8 +4,6 @@ title: "Cases"
 tldr: "Five applicants rank the same eight outcomes and explain their reasoning. Choose the case you would like to analyse. Each one has a difficulty rating."
 duration_minutes: 15
 summary_for_tutor: "The five cases for the Week 2 group meeting, copied from the meeting doc. Each is an applicant's ranking of eight outcomes with their reasoning, and its difficulty in stars. In the meeting, teams evaluate the quality of the reasoning, not whether they agree with it. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
-tags:
-  - wip
 ---
 %% Copied word for word from the Cases tab of [[../meetings/Context Accelerator/Meeting 2]]. %%
 

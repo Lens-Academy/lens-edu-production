@@ -2,8 +2,6 @@
 id: 'fc74419d-33ec-480c-80a8-f84dbca4cda3'
 slug: c-acc-m3-lvl2
 title: "Level 2"
-tags:
-  - wip
 ---
 # Submodule: 2.1 How models are trained
 slug:: 2-1-how-models-are-trained

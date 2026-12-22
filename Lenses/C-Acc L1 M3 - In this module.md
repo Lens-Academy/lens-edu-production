@@ -4,8 +4,6 @@ title: "In this module"
 tldr: "What makes safe advanced AI a difficult problem? This unit looks at asymmetries in capabilities and risks, at problems we can anticipate in theory, such as instrumental convergence and Goodhart's law, and at problems found in existing systems, such as alignment faking and emergent misalignment."
 reading_minutes: 7
 tutor_minutes: 0
-tags:
-  - wip
 ---
 %% Text from intros.docx (21 Dec 2026). %%
 

@@ -4,8 +4,6 @@ title: "In this module"
 tldr: "This unit looks at AI safety as an ecosystem of people and organisations: its size, how to find out what an organisation actually does and how good its work is, funding, networking and community norms, and how to stay informed. Before each part, ask why you want to know this and how you could use it."
 reading_minutes: 13
 tutor_minutes: 0
-tags:
-  - wip
 ---
 %% Text from intros.docx (21 Dec 2026). %%
 

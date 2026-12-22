@@ -6,5 +6,5 @@ summary_for_tutor: "Abstract of the paper by Aleksandr Bowkis, Marie Davidsen Bu
 
 #### Article
 source:: [[../articles/bowkis-automated-alignment-is-harder-than-you-think]]
-from:: A leading proposal for aligning artificial superintelligence (ASI)
+from:: ###### Abstract
 to:: both face novel challenges in the context of automated alignment.

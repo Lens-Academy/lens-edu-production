@@ -7,7 +7,7 @@ summary_for_tutor: "Excerpt from John Wentworth's 2023 post: the warmup and the 
 
 #### Article
 source:: [[../articles/johnswentworth-why-not-just-outsource-alignment-research-to-an-ai]]
-from:: "If you haven’t seen “The Expert” before"
+from:: "## Warmup: The Expert"
 to:: "I recommend it as a warmup for this post:"
 
 #### Video

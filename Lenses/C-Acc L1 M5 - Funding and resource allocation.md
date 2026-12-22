@@ -4,8 +4,6 @@ title: "Funding and resource allocation"
 tldr: "Philanthropic funding for AI safety is concentrated among a few grantmakers, and Coefficient Giving was by far the largest in 2025. AI companies spend far more on capabilities: OpenAI alone spent 21 times the whole field's safety funding that year."
 reading_minutes: 5
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::

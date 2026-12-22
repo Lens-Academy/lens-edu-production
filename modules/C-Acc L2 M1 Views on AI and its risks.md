@@ -2,8 +2,6 @@
 id: '87ded553-4481-4b1d-a4d4-ecf251dac97b'
 slug: c-acc-m1-lvl2
 title: "Level 2"
-tags:
-  - wip
 ---
 # Submodule: 2.1 The worry about AI
 slug:: 2-1-what-is-the-worry

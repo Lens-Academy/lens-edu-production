@@ -5,7 +5,6 @@ tldr: "Why the course exists, your goals, how units, levels and learning outcome
 summary_for_tutor: "Intro to the Context Accelerator: why it exists, the learner's goals (three ungraded reflection questions), how units, levels, learning outcomes and active recall work, the weekly group meeting and optional activities. Before each group meeting, learners need only Level 1 of that week's unit; Levels 2 and 3 are optional, as time allows, and can be finished after the course."
 reading_minutes: 18
 tutor_minutes: 0
-tags: [wip]
 ---
 
 #### Text

@@ -4,8 +4,6 @@ title: "In this module"
 tldr: "AI safety is a pre-paradigmatic field: researchers disagree on its most basic questions. This unit looks at what that means, at three doctrines on the future of AI, and at how views differ on scaling laws, recursive self-improvement and AI timelines. You do not need a position on every disagreement, but you need to be able to navigate them."
 reading_minutes: 10
 tutor_minutes: 0
-tags:
-  - wip
 ---
 %% Text from intros.docx (21 Dec 2026). %%
 

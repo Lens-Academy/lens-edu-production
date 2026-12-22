@@ -33,6 +33,10 @@ So I decided to visualize what the net direction of updates were over the last f
 
 So here is a visualization of AGI forecasts. Criteria for inclusion were: the person has made at least 2 forecasts, they gave specific dates, they gave a sense of confidence interval/uncertainty, and their definitions of AGI are similar.
 
+![[attachments/dschwarz-agi-timelines-2023-2026-chart.gif|Animated chart of median AGI forecasts by 15 forecasters, stepping through ~2023, early 2025, late 2025 and April 2026, with years 2026 to 2046 on the horizontal axis]]
+
+*Predictions for when most cognitive labor will be fully automated. Icons are medians, with approximate confidence intervals.*
+
 Some major caveats. Everyone has different definitions of AGI. (That is a big advantage of everyone forecasting [the same question on Metaculus](https://www.metaculus.com/questions/3479/date-weakly-general-ai-is-publicly-known/), or the 2025 or [2026 AI forecast survey](https://forecast2026.ai/) run by AI Digest.) Often individual people even use different definitions of AGI at different times for their own forecasts. I included data points above if I judged that their definition was substantially similar to:
 
 > AGI: Most purely cognitive labor is automatable at better quality, speed, and cost than humans.

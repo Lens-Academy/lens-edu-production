@@ -4,8 +4,6 @@ title: "A few useful habits"
 tldr: "Work out what an organisation is doing before you judge it, read critical assessments as well as favourable ones, and keep track of what you could not find out. Sometimes that is the most useful result."
 reading_minutes: 2
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::

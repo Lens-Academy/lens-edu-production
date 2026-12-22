@@ -4,8 +4,6 @@ title: "What makes the world safe?"
 tldr: "Safety can come from how AI is designed, from controlling it, from society's ability to recover, or from not building some systems at all. Which work seems most valuable depends on the future you want and on how you expect the field to reach a solution."
 reading_minutes: 15
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::
@@ -44,7 +42,7 @@ One possibility is that we are missing a handful of fundamental insights. Once d
 
 #### Article
 source:: [[../articles/ngo-intuitions-about-solving-hard-problems]]
-from:: Here’s a heuristic which plays an important role in my reasoning about solving hard scientific problems
+from:: **Solving hard scientific problems usually requires compelling insights**
 to:: or formal logic, where I’m not sure if there were any big insights that could be grasped in advance of actually seeing the formalisms in action.
 
 #### Text

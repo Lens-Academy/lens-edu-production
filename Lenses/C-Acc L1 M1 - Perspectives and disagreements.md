@@ -17,8 +17,6 @@ glossary_terms:
   - "[[../glossary/Sam Altman]]"
   - "[[../glossary/Geoffrey Hinton]]"
   - "[[../glossary/Pre-paradigmatic]]"
-tags:
-  - wip
 ---
 #### Text
 content::
@@ -117,13 +115,13 @@ content::
 
 If you'd like to explore these problems further, here are three essays with three different perspectives:
 
-<card>[[../Lenses/ojorgensen-disagreements-about-alignment-why-and-how-we-should-try-to-solve-them]]</card>
+<card allow-external>[[../Lenses/ojorgensen-disagreements-about-alignment-why-and-how-we-should-try-to-solve-them]]</card>
 > This one explores why we should not expect fundamental disagreements in AI alignment to resolve themselves through ordinary scientific progress. And what the research community could do about it.
 
-<card>[[../Lenses/dai-legible-vs-illegible-ai-safety-problems]]</card>
+<card allow-external>[[../Lenses/dai-legible-vs-illegible-ai-safety-problems]]</card>
 > This short post explores a consequence of the field's lack of shared understanding: some important safety problems may be difficult for researchers, funders, and decision-makers to recognise or appreciate. Dai argues that making such problems more understandable may be as important as solving them, and that focusing on more easily recognised problems could sometimes do more harm than good.
 
-<card>[[../Lenses/englander-epistemic-modesty-and-how-i-think-about-ai-risk]]</card>
+<card allow-external>[[../Lenses/englander-epistemic-modesty-and-how-i-think-about-ai-risk]]</card>
 > This essay approaches the problem from an individual's perspective. How should you form your own views when experts who have studied a question far longer than you have still disagree? Englander discusses how to weigh your own assessment of arguments against other people's opinions, and how to reason about your uncertainty when you cannot confidently evaluate everything yourself.
 
 **What does navigating disagreements look like in practice?**

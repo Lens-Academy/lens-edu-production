@@ -4,8 +4,6 @@ title: "Answer table template"
 tldr: "The table your team fills in during the meeting. You map the excerpt's ideas and how they connect, write questions about them, and select the two to five most valuable ones."
 duration_minutes: 3
 summary_for_tutor: "The table each team fills in during the Week 1 group meeting, copied from the meeting doc: team roles, mapping the excerpt's ideas, claims and logical links, questions about terminology, ideas and implicit assumptions, the selected questions, and peer review. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
-tags:
-  - wip
 ---
 %% Copied from the Team 1 tab of [[../meetings/Context Accelerator/Meeting 1]], in the same layout as the Week 2 lens. Changed only where the doc's table is specific to Team 1 or to the doc: "T1" left empty, "Peer review from Team 2 / Team 3" became "Peer review from another team", and the link to the Cases tab is removed, its text kept. %%
 

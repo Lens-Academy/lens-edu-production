@@ -3,8 +3,6 @@ id: '27a46042-1bed-4ac8-a73b-bd7e1c3c9dce'
 title: "Engage with AI Safety discussions"
 tldr: "Leave a substantive comment on a LessWrong or EA Forum post about one of this week's topics. You practise explaining your thinking and start a public record of it. If that does not fit your goals, explain an idea to someone in a live conversation instead."
 duration_minutes: 120
-tags:
-  - wip
 ---
 #### Text
 content::

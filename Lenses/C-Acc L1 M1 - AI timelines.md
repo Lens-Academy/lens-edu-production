@@ -4,8 +4,6 @@ title: "AI timelines"
 tldr: "After METR's report on faster AI progress at Anthropic, several forecasters now expect superintelligence sooner. Zvi Mowshowitz puts full automation of AI research in 2027 at under 50%, and argues that a good plan has to work whether or not it happens by then."
 reading_minutes: 22
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Article
 source:: [[../articles/thezvi-quickly-theres-no-time]]

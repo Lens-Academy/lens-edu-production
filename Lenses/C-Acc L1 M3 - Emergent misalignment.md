@@ -4,8 +4,6 @@ title: "Emergent misalignment"
 tldr: "Researchers finetuned GPT-4o to write insecure code without telling the user. After that, about 20% of its answers to neutral, unrelated questions went against the values its developers had trained into it. The team could not fully explain why."
 reading_minutes: 5
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::

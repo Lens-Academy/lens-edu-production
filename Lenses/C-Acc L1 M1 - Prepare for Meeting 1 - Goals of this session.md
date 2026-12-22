@@ -4,8 +4,6 @@ title: "Goals of this session"
 tldr: "In this meeting, you practise making sense of difficult AI safety texts by writing questions about them and choosing the most useful ones."
 duration_minutes: 2
 summary_for_tutor: "The goal and intended results of the Week 1 group meeting, copied from the meeting doc. The meeting trains the skills needed to make sense of difficult AI safety texts by formulating and prioritising questions about them. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
-tags:
-  - wip
 ---
 %% Copied from the Goals box of the Session Doc in [[../meetings/Context Accelerator/Meeting 1]]. Only change: the semicolons at the end of the list items are removed. %%
 

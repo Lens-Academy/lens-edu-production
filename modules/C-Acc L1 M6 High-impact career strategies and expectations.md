@@ -2,8 +2,6 @@
 id: 'fa6a33ae-339a-4702-bb08-544dc4590316'
 slug: c-acc-m6-lvl1
 title: "Level 1: Ways to get involved"
-tags:
-  - wip
 ---
 # Submodule: In this module
 slug:: m6-in-this-module

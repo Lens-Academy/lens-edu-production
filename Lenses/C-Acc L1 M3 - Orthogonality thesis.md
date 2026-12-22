@@ -4,8 +4,6 @@ title: "Orthogonality thesis"
 tldr: "The orthogonality thesis says that an agent of any level of intelligence could pursue almost any goal, even making paperclips. If so, it is possible to build a nice AI, but an AI built with the wrong goal will not decide to be nice just because it is smart."
 reading_minutes: 13
 tutor_minutes: 0
-tags:
-  - wip
 ---
 
 #### Article

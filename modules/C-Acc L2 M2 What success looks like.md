@@ -2,8 +2,6 @@
 id: '12ddfe3b-5588-4175-8791-1bdfc10d7eb4'
 slug: c-acc-m2-lvl2
 title: "Level 2"
-tags:
-  - wip
 ---
 # Submodule: 2.1 What AI is and how it's made
 slug:: 2-1-what-ai-is-and-how-its-made

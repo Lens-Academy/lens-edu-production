@@ -4,8 +4,6 @@ title: "In this module"
 tldr: "Where do disagreements in AI safety come from? This unit looks at four sources: how we define intelligence, what capabilities we expect, how we reason about systems that do not exist yet, and what world we are trying to reach. It then introduces theories of change and threat models for reasoning about interventions despite these disagreements."
 reading_minutes: 7
 tutor_minutes: 0
-tags:
-  - wip
 ---
 %% Text from intros.docx (21 Dec 2026). %%
 

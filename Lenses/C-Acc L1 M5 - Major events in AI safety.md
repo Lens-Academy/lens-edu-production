@@ -4,8 +4,6 @@ title: "Major events in AI Safety"
 tldr: "You do not need to be an expert to go to an AI safety conference. This overview covers community conferences, academic workshops and retreats, and what you can follow online if you cannot attend."
 reading_minutes: 4
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Article
 source:: [[../articles/safetyapprentice-conferences-events-the-safety-apprentice]]
