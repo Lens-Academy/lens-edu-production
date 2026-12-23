@@ -1559,7 +1559,7 @@ Voluntary reporting mechanisms for whistleblowers can provide useful intelligenc
 National leaders can improve the effectiveness of whistleblower programs by promoting the reporting of concealed compute as a patriotic or humanitarian duty. While domestic programs can use whistleblower programs, international verification benefits most from these efforts, as they provide intelligence otherwise inaccessible to foreign inspectors. Even carefully compartmentalized state projects will likely involve many personnel, creating opportunities for disclosure even if individuals are selected for discretion.
 
 Table 1: Domestic round-up.  
-Key: $\bullet$ = very useful for this purpose; $\circ$ = somewhat useful, but can’t be relied on.
+Key: ∙ = very useful for this purpose; ∘ = somewhat useful, but can’t be relied on.
 
 | #H100-equivalents | 100,000 | 10,000 | 1,000 | 100 | 16 | 1 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1568,20 +1568,20 @@ Key: $\bullet$ = very useful for this purpose; $\circ$ = somewhat useful, but ca
 | Days to Monitored Threshold | 0.001 | 0.012 | 0.1 | 1.2 | 7.3 | 116.9 |
 | Days to Strict Threshold | 0.1 | 1.2 | 11.7 | 116.9 | 730.7 | 11691.0 |
 | Days to register clusters | Day 1 | Day 1 | Day 10 | Day 100 | Year 2 | Never |
-| Mandatory reporting of CCCs | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet |  |
-| Supply chain tracking | ∙\bullet | ∙\bullet | ∙\bullet | ∘\circ | ∘\circ |  |
-| Inspections | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet | ∘\circ |  |
-| Storage and compensation programs |  |  | ∘\circ | ∙\bullet | ∙\bullet |  |
-| Satellite and aerial surveillance | ∙\bullet | ∙\bullet | ∘\circ |  |  |  |
-| Electrical Power Monitoring | ∘\circ | ∘\circ |  |  |  |  |
-| Human intelligence and interviews | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet | ∘\circ |  |
-| Firmware-based chip tracking |  |  |  | ∘\circ | ∘\circ |  |
-| Sting operations |  |  |  | ∙\bullet | ∙\bullet |  |
-| Black market monitoring |  |  | ∘\circ | ∙\bullet | ∙\bullet |  |
-| Whistleblower programs | ∘\circ | ∘\circ | ∘\circ | ∘\circ | ∘\circ |  |
+| Mandatory reporting of CCCs | ∙ | ∙ | ∙ | ∙ | ∙ |  |
+| Supply chain tracking | ∙ | ∙ | ∙ | ∘ | ∘ |  |
+| Inspections | ∙ | ∙ | ∙ | ∙ | ∘ |  |
+| Storage and compensation programs |  |  | ∘ | ∙ | ∙ |  |
+| Satellite and aerial surveillance | ∙ | ∙ | ∘ |  |  |  |
+| Electrical Power Monitoring | ∘ | ∘ |  |  |  |  |
+| Human intelligence and interviews | ∙ | ∙ | ∙ | ∙ | ∘ |  |
+| Firmware-based chip tracking |  |  |  | ∘ | ∘ |  |
+| Sting operations |  |  |  | ∙ | ∙ |  |
+| Black market monitoring |  |  | ∘ | ∙ | ∙ |  |
+| Whistleblower programs | ∘ | ∘ | ∘ | ∘ | ∘ |  |
 
 Table 2: International verification.  
-Key: $\bullet$ = very useful for this purpose; $\circ$ = somewhat useful, but can’t be relied on.
+Key: ∙ = very useful for this purpose; ∘ = somewhat useful, but can’t be relied on.
 
 | #H100-equivalents | 100,000 | 10,000 | 1,000 | 100 | 16 | 1 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1590,17 +1590,17 @@ Key: $\bullet$ = very useful for this purpose; $\circ$ = somewhat useful, but ca
 | Days to Monitored Threshold | 0.001 | 0.012 | 0.1 | 1.2 | 7.3 | 116.9 |
 | Days to Strict Threshold | 0.1 | 1.2 | 11.7 | 116.9 | 730.7 | 11691.0 |
 | Days to register clusters | Day 1 | Day 1 | Day 10 | Day 100 | Year 2 | Never |
-| Mandatory reporting of CCCs | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet |  |
-| Supply chain tracking | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet |  |
-| Inspections | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet | ∘\circ |  |
-| Storage and compensation programs | ∘\circ | ∘\circ | ∘\circ | ∘\circ | ∘\circ |  |
-| Satellite and aerial surveillance | ∙\bullet | ∙\bullet | ∘\circ |  |  |  |
-| Electrical Power Monitoring | ∙\bullet | ∙\bullet |  |  |  |  |
-| Human intelligence and interviews | ∘\circ | ∘\circ | ∘\circ | ∘\circ | ∘\circ |  |
-| Firmware-based chip tracking |  |  |  | ∘\circ | ∘\circ |  |
+| Mandatory reporting of CCCs | ∙ | ∙ | ∙ | ∙ | ∙ |  |
+| Supply chain tracking | ∙ | ∙ | ∙ | ∙ | ∙ |  |
+| Inspections | ∙ | ∙ | ∙ | ∙ | ∘ |  |
+| Storage and compensation programs | ∘ | ∘ | ∘ | ∘ | ∘ |  |
+| Satellite and aerial surveillance | ∙ | ∙ | ∘ |  |  |  |
+| Electrical Power Monitoring | ∙ | ∙ |  |  |  |  |
+| Human intelligence and interviews | ∘ | ∘ | ∘ | ∘ | ∘ |  |
+| Firmware-based chip tracking |  |  |  | ∘ | ∘ |  |
 | Sting operations |  |  |  |  |  |  |
-| Black market monitoring |  | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet |  |
-| Whistleblower programs | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet | ∙\bullet |  |
+| Black market monitoring |  | ∙ | ∙ | ∙ | ∙ |  |
+| Whistleblower programs | ∙ | ∙ | ∙ | ∙ | ∙ |  |
 
 #### D.3.1 Staged Implementation of Chip Consolidation
 
