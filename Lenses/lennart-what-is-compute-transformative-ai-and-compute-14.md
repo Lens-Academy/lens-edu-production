@@ -9,7 +9,7 @@ content:: Read sections 1 and 2.1 of Lennart Heim's post: what compute is, what 
 #### Article
 source:: [[../articles/lennart-what-is-compute-transformative-ai-and-compute-14]]
 from:: # 1\. Compute ^1-compute
-to:: I would consider this the most complex machine we humans have ever created. I will not get into the details on how we get our theoretical computer model onto an actual working chip. For an introduction to chips, especially AI chips, I can recommend the piece: “[AI Chips: What They Are and Why They Matter](https://cset.georgetown.edu/wp-content/uploads/AI-Chips%E2%80%94What-They-Are-and-Why-They-Matter.pdf)” (Khan 2020).
+to:: I would consider this the most complex machine we humans have ever created. I will not get into the details on how we get our theoretical computer model onto an actual working chip. For an introduction to chips, especially AI chips, I can recommend the piece: “[AI Chips: What They Are and Why They Matter](https://cset.georgetown.edu/publication/ai-chips-what-they-are-and-why-they-matter/)” (Khan 2020).
 
 #### Article
 from:: ## 2.1 Computing in AI Systems ^2-1-computing-in
