@@ -63,7 +63,7 @@ Builders also say that safety research needs the most capable models. If this ar
 
 - Optional: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety (Anthropic)]]
 
-Eliezer Yudkowsky and Nate Soares argue that the race to superintelligence should stop, and they give a critic's account of why it goes on. As you read, sort their explanations into incentives, psychology, and beliefs about what the future should be. Look at the quotes from Elon Musk, Larry Page and Richard Sutton, and at how Yudkowsky and Soares treat the argument about China.
+Eliezer Yudkowsky and Nate Soares argue that the race to superintelligence should stop, and they give a critic's account of why it goes on. As you read, sort their explanations into incentives, psychology, and beliefs about what the future should be.
 
 - [[../Lenses/IABIED - QA - Making Sense of the Death Race|Making Sense of the Death Race (Yudkowsky and Soares)]]
 
@@ -153,13 +153,14 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: e5d6c82e-c667-433c-a3e3-a3153b41fb67
-content:: Some builders say AI's risks can be handled as they come up, the way aviation got safer by learning from crashes. What does this approach assume about how advanced AI would fail? Answer in a sentence or two.
+id:: c466e80c-715d-4fbe-acf6-00ac6f803f16
+content:: Some builders answer calls to slow down by saying: "Delay has its own costs, in lives and benefits lost." What does this claim? And name one thing it assumes about the risks or about what slowing down would achieve. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 100: Assumes failures would show up early and be noticed, and be limited and recoverable, so there is time to learn and fix things before any failure is catastrophic or irreversible (there are warning shots; no single failure ends the chance to correct). Accept also that problems would be visible rather than hidden, for example by a system concealing them. Doesn't count if it says only that the approach assumes the risks are small, with nothing about being able to correct after a failure.
+- 50: The claim: if advanced AI comes later, so do the cures, scientific progress and wealth it could bring, and people die or suffer in the meantime who could have been helped; so slowing down has a real cost to set against any safety gained. Doesn't count if it says only that delay costs companies money.
+- 50: An assumption, any one of: that slowing down would reduce the risk by little, for example because safety work wouldn't advance much with more time or others wouldn't slow down too; that the risk is small enough for the lives lost to delay to outweigh it; that the benefits depend on the most advanced AI rather than on narrower tools that could be built anyway; that the benefits would be shared widely and arrive soon. Doesn't count if it says only that the argument assumes AI is safe.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It assumes AI failures will come gradually and be small enough to notice and fix, so we get warnings before anything catastrophic or irreversible happens."
+A passing answer could be: "It says that if AI comes later, so do the cures it could bring, and people die in the meantime. It assumes that slowing down wouldn't make AI much safer, so the lives lost to delay outweigh the safety gained."
 
 #### Question: Open
 id:: 60f2c1b4-16a0-4981-af06-a2bb6e9154a3
