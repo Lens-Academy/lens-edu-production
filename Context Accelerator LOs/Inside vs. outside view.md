@@ -60,6 +60,10 @@ When you forecast something, you can reason from the details of the case in fron
 
 - [[../Lenses/kahneman-daniel-kahneman-beware-the-inside-view|Beware the "inside view" (McKinsey Quarterly)]]
 
+The next lens is a three-minute page that explains each of the key terms above. It includes the ones Kahneman doesn't use here: the planning fallacy, reference class tennis, and the other meaning of "inside view".
+
+- [[../Lenses/C-Acc L3 M1 - Inside and outside view key terms|Inside and outside view: the key terms]]
+
 For AI, it is less clear which similar cases to compare with. In the next lens, Zach Freitas-Groff builds six rival reference classes, such as the arrival of a more capable species and past technologies, with reasons for and against each. Read it if you're unsure what these comparisons would suggest. Read the executive summary and the reference-class table, and skip the numbers.
 
 - Optional: [[../Lenses/zdgroff-agi-catastrophe-and-takeover-some-reference-class-based-priors|AGI Catastrophe and Takeover: Some Reference Class-Based Priors (EA Forum)]]
