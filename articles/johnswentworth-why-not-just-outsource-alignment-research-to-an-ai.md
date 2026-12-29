@@ -1,7 +1,7 @@
 ---
 title: "Why Not Just Outsource Alignment Research To An AI?"
 author:
-  - "johnswentworth"
+  - "[johnswentworth](https://www.lesswrong.com/users/johnswentworth)"
 author_url:
   - "https://www.lesswrong.com/users/johnswentworth"
 source_url: "https://www.lesswrong.com/posts/3gAccKDW6nRKFumpP/why-not-just-outsource-alignment-research-to-an-ai"

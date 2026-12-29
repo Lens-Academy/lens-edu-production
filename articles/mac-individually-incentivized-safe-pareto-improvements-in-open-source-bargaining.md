@@ -132,9 +132,9 @@ As a concrete example, consider the following program game on Prisoner’s Dilem
 
 |  | CooperateBot | DefectBot | CliqueBot |
 | --- | --- | --- | --- |
-| CooperateBot | 2,2 | 0,3 | 0,3 |
-| DefectBot | 3,0 | 1,1 | 1,1 |
-| CliqueBot | 3,0 | 1,1 | 2,2 |
+| CooperateBot | 2,2 (light shaded) | 0,3 (light shaded) | 0,3 |
+| DefectBot | 3,0 (light shaded) | 1,1 (light shaded) | 1,1 |
+| CliqueBot | 3,0 | 1,1 | 2,2 (dark shaded) |
 
 The light shaded submatrix is the matrix of the base game, whose unique Nash equilibrium is mutual defection for 1 util. Adding CliqueBot enlarges the game matrix, and adds a second Nash equilibrium (dark shaded), where each player chooses CliqueBot and cooperates for 2 utils.
 

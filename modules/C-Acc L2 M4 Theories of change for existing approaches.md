@@ -5,31 +5,36 @@ title: "Level 2"
 tags:
   - wip
 ---
-# Lens:
-source:: [[../Lenses/C-Acc - Level still being created]]
+# Submodule: 2.1 Safety research approaches
+slug:: 2-1-safety-research-approaches
 
-%% Planned submodules, restore when their content exists:
-# Submodule: 2.1 The case for risk
-slug:: 2-1-the-case-for-risk
+## LO: [[../Context Accelerator LOs/Safety research agendas]]
+## LO: [[../Context Accelerator LOs/Prosaic alignment]]
+## LO: [[../Context Accelerator LOs/Scalable oversight]]
+## LO: [[../Context Accelerator LOs/Interpretability]]
+## LO: [[../Context Accelerator LOs/AI control]]
+## LO: [[../Context Accelerator LOs/Preventing misuse]]
 
+# Submodule: 2.2 Testing models and what they show
+slug:: 2-2-testing-models-and-what-they-show
 
-# Submodule: 2.2 Why AI would take control
-slug:: 2-2-why-ai-would-take-control
+## LO: [[../Context Accelerator LOs/Benchmarks]]
+## LO: [[../Context Accelerator LOs/AI evaluations]]
+## LO: [[../Context Accelerator LOs/Misalignment in current models]]
+## LO: [[../Context Accelerator LOs/Emergent misalignment]]
+## LO: [[../Context Accelerator LOs/Scheming]]
 
+# Submodule: 2.3 Governing frontier AI
+slug:: 2-3-governing-frontier-ai
 
-# Submodule: 2.3 Why alignment is hard
-slug:: 2-3-why-alignment-is-hard
+## LO: [[../Context Accelerator LOs/AI companies]]
+## LO: [[../Context Accelerator LOs/Frontier safety frameworks]]
+## LO: [[../Context Accelerator LOs/Regulatory proposals]]
+## LO: [[../Context Accelerator LOs/Compute governance]]
+## LO: [[../Context Accelerator LOs/Open vs. closed weights]]
 
+# Submodule: 2.4 Combining safeguards
+slug:: 2-4-combining-safeguards
 
-# Submodule: 2.4 Technical safety agendas
-slug:: 2-4-technical-safety-agendas
-
-
-# Submodule: 2.5 Testing and containing models
-slug:: 2-5-testing-and-containing-models
-
-
-# Submodule: 2.6 Governance and theories of change
-slug:: 2-6-governance-and-theories-of-change
-%%
+## LO: [[../Context Accelerator LOs/Defense in depth]]
 

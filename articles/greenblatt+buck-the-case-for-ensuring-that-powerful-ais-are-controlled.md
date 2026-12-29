@@ -2,8 +2,8 @@
 title: "The case for ensuring that powerful AIs are controlled"
 source_url: "https://www.alignmentforum.org/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled"
 author:
-  - "Ryan Greenblatt"
-  - "Buck Shlegeris"
+  - "[Ryan Greenblatt](https://www.lesswrong.com/users/ryan_greenblatt)"
+  - "[Buck Shlegeris](https://www.lesswrong.com/users/buck)"
 author_url:
   - "https://www.lesswrong.com/users/ryan_greenblatt"
   - "https://www.lesswrong.com/users/buck"

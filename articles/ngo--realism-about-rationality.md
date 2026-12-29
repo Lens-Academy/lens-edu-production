@@ -2,7 +2,7 @@
 title: "Realism about rationality"
 source_url: "https://www.alignmentforum.org/posts/suxvE2ddnYMPJN9HD/realism-about-rationality"
 author:
-  - "Richard Ngo"
+  - "[Richard Ngo](https://www.richardcngo.com/)"
 author_url:
   - "https://www.richardcngo.com/"
 published: 2018-09-16

@@ -2,7 +2,7 @@
 title: "Agent foundations: not really math, not really science"
 source_url: "https://www.lesswrong.com/posts/Dt4DuCCok3Xv5HEnG/agent-foundations-not-really-math-not-really-science"
 author:
-  - "Alex Altair"
+  - "[Alex Altair](https://www.lesswrong.com/users/alex_altair)"
 author_url:
   - "https://www.lesswrong.com/users/alex_altair"
 published: 2025-08-17

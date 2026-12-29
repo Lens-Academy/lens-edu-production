@@ -1,0 +1,526 @@
+[
+  {
+    "text": "Companies",
+    "start": "0:02.24"
+  },
+  {
+    "text": "like",
+    "start": "0:02.64"
+  },
+  {
+    "text": "OpenAI,",
+    "start": "0:02.88"
+  },
+  {
+    "text": "Google",
+    "start": "0:03.76"
+  },
+  {
+    "text": "DeepMind,",
+    "start": "0:04.08"
+  },
+  {
+    "text": "and",
+    "start": "0:04.56"
+  },
+  {
+    "text": "Anthropic",
+    "start": "0:04.72"
+  },
+  {
+    "text": "have",
+    "start": "0:05.36"
+  },
+  {
+    "text": "safety",
+    "start": "0:05.52"
+  },
+  {
+    "text": "systems",
+    "start": "0:05.92"
+  },
+  {
+    "text": "layered",
+    "start": "0:06.56"
+  },
+  {
+    "text": "like",
+    "start": "0:06.96"
+  },
+  {
+    "text": "Swiss",
+    "start": "0:07.20"
+  },
+  {
+    "text": "cheese.",
+    "start": "0:07.52"
+  },
+  {
+    "text": "The",
+    "start": "0:08.24"
+  },
+  {
+    "text": "layers",
+    "start": "0:08.56"
+  },
+  {
+    "text": "together",
+    "start": "0:08.88"
+  },
+  {
+    "text": "should",
+    "start": "0:09.28"
+  },
+  {
+    "text": "block",
+    "start": "0:09.60"
+  },
+  {
+    "text": "all",
+    "start": "0:10.00"
+  },
+  {
+    "text": "the",
+    "start": "0:10.16"
+  },
+  {
+    "text": "threats,",
+    "start": "0:10.40"
+  },
+  {
+    "text": "at",
+    "start": "0:11.44"
+  },
+  {
+    "text": "least",
+    "start": "0:11.44"
+  },
+  {
+    "text": "ideally.",
+    "start": "0:12.00"
+  },
+  {
+    "text": "But",
+    "start": "0:13.28"
+  },
+  {
+    "text": "our",
+    "start": "0:13.44"
+  },
+  {
+    "text": "new",
+    "start": "0:13.68"
+  },
+  {
+    "text": "STACK",
+    "start": "0:13.92"
+  },
+  {
+    "text": "attack",
+    "start": "0:14.24"
+  },
+  {
+    "text": "breaks",
+    "start": "0:14.64"
+  },
+  {
+    "text": "each",
+    "start": "0:14.96"
+  },
+  {
+    "text": "defense",
+    "start": "0:15.20"
+  },
+  {
+    "text": "one",
+    "start": "0:15.92"
+  },
+  {
+    "text": "hole",
+    "start": "0:16.24"
+  },
+  {
+    "text": "at",
+    "start": "0:16.56"
+  },
+  {
+    "text": "a",
+    "start": "0:16.80"
+  },
+  {
+    "text": "time.",
+    "start": "0:16.96"
+  },
+  {
+    "text": "This",
+    "start": "0:18.24"
+  },
+  {
+    "text": "succeeds",
+    "start": "0:18.48"
+  },
+  {
+    "text": "71%",
+    "start": "0:18.96"
+  },
+  {
+    "text": "of",
+    "start": "0:19.68"
+  },
+  {
+    "text": "the",
+    "start": "0:19.84"
+  },
+  {
+    "text": "time",
+    "start": "0:20.00"
+  },
+  {
+    "text": "with",
+    "start": "0:20.16"
+  },
+  {
+    "text": "some",
+    "start": "0:20.40"
+  },
+  {
+    "text": "top",
+    "start": "0:20.64"
+  },
+  {
+    "text": "open-weight",
+    "start": "0:21.04"
+  },
+  {
+    "text": "models.",
+    "start": "0:21.68"
+  },
+  {
+    "text": "And",
+    "start": "0:24.56"
+  },
+  {
+    "text": "the",
+    "start": "0:24.72"
+  },
+  {
+    "text": "attack",
+    "start": "0:24.88"
+  },
+  {
+    "text": "can",
+    "start": "0:25.20"
+  },
+  {
+    "text": "transfer.",
+    "start": "0:25.52"
+  },
+  {
+    "text": "After",
+    "start": "0:26.96"
+  },
+  {
+    "text": "breaking",
+    "start": "0:27.36"
+  },
+  {
+    "text": "just",
+    "start": "0:27.68"
+  },
+  {
+    "text": "one",
+    "start": "0:27.92"
+  },
+  {
+    "text": "set",
+    "start": "0:28.16"
+  },
+  {
+    "text": "of",
+    "start": "0:28.40"
+  },
+  {
+    "text": "defenses,",
+    "start": "0:28.56"
+  },
+  {
+    "text": "we",
+    "start": "0:29.60"
+  },
+  {
+    "text": "were",
+    "start": "0:29.84"
+  },
+  {
+    "text": "able",
+    "start": "0:30.00"
+  },
+  {
+    "text": "to",
+    "start": "0:30.16"
+  },
+  {
+    "text": "bypass",
+    "start": "0:30.32"
+  },
+  {
+    "text": "others,",
+    "start": "0:30.88"
+  },
+  {
+    "text": "too.",
+    "start": "0:31.52"
+  },
+  {
+    "text": "Fortunately,",
+    "start": "0:33.04"
+  },
+  {
+    "text": "there's",
+    "start": "0:33.60"
+  },
+  {
+    "text": "good",
+    "start": "0:33.92"
+  },
+  {
+    "text": "news.",
+    "start": "0:34.16"
+  },
+  {
+    "text": "This",
+    "start": "0:34.72"
+  },
+  {
+    "text": "can",
+    "start": "0:35.04"
+  },
+  {
+    "text": "be",
+    "start": "0:35.28"
+  },
+  {
+    "text": "mitigated.",
+    "start": "0:35.44"
+  },
+  {
+    "text": "Make",
+    "start": "0:36.72"
+  },
+  {
+    "text": "all",
+    "start": "0:36.96"
+  },
+  {
+    "text": "the",
+    "start": "0:37.20"
+  },
+  {
+    "text": "rejections",
+    "start": "0:37.36"
+  },
+  {
+    "text": "look",
+    "start": "0:37.84"
+  },
+  {
+    "text": "exactly",
+    "start": "0:38.08"
+  },
+  {
+    "text": "the",
+    "start": "0:38.40"
+  },
+  {
+    "text": "same.",
+    "start": "0:38.72"
+  },
+  {
+    "text": "Keep",
+    "start": "0:40.16"
+  },
+  {
+    "text": "details",
+    "start": "0:40.48"
+  },
+  {
+    "text": "about",
+    "start": "0:40.80"
+  },
+  {
+    "text": "the",
+    "start": "0:41.04"
+  },
+  {
+    "text": "production",
+    "start": "0:41.20"
+  },
+  {
+    "text": "system",
+    "start": "0:41.60"
+  },
+  {
+    "text": "private.",
+    "start": "0:42.00"
+  },
+  {
+    "text": "Don't",
+    "start": "0:42.48"
+  },
+  {
+    "text": "give",
+    "start": "0:42.72"
+  },
+  {
+    "text": "any",
+    "start": "0:42.88"
+  },
+  {
+    "text": "clues",
+    "start": "0:43.04"
+  },
+  {
+    "text": "about",
+    "start": "0:43.36"
+  },
+  {
+    "text": "the",
+    "start": "0:43.52"
+  },
+  {
+    "text": "defenses.",
+    "start": "0:43.76"
+  },
+  {
+    "text": "Defense",
+    "start": "0:46.00"
+  },
+  {
+    "text": "in",
+    "start": "0:46.48"
+  },
+  {
+    "text": "depth",
+    "start": "0:46.64"
+  },
+  {
+    "text": "can",
+    "start": "0:47.04"
+  },
+  {
+    "text": "work,",
+    "start": "0:47.28"
+  },
+  {
+    "text": "but",
+    "start": "0:47.52"
+  },
+  {
+    "text": "only",
+    "start": "0:47.84"
+  },
+  {
+    "text": "if",
+    "start": "0:48.00"
+  },
+  {
+    "text": "we",
+    "start": "0:48.16"
+  },
+  {
+    "text": "test",
+    "start": "0:48.32"
+  },
+  {
+    "text": "it",
+    "start": "0:48.56"
+  },
+  {
+    "text": "like",
+    "start": "0:48.72"
+  },
+  {
+    "text": "attackers",
+    "start": "0:48.96"
+  },
+  {
+    "text": "do.",
+    "start": "0:49.52"
+  },
+  {
+    "text": "This",
+    "start": "0:50.40"
+  },
+  {
+    "text": "matters",
+    "start": "0:50.64"
+  },
+  {
+    "text": "as",
+    "start": "0:51.04"
+  },
+  {
+    "text": "AI",
+    "start": "0:51.28"
+  },
+  {
+    "text": "becomes",
+    "start": "0:51.68"
+  },
+  {
+    "text": "more",
+    "start": "0:52.08"
+  },
+  {
+    "text": "powerful",
+    "start": "0:52.48"
+  },
+  {
+    "text": "and",
+    "start": "0:52.96"
+  },
+  {
+    "text": "accessible.",
+    "start": "0:53.28"
+  },
+  {
+    "text": "Read",
+    "start": "0:55.20"
+  },
+  {
+    "text": "our",
+    "start": "0:55.44"
+  },
+  {
+    "text": "full",
+    "start": "0:55.60"
+  },
+  {
+    "text": "paper",
+    "start": "0:55.92"
+  },
+  {
+    "text": "and",
+    "start": "0:56.24"
+  },
+  {
+    "text": "blog",
+    "start": "0:56.48"
+  },
+  {
+    "text": "post",
+    "start": "0:56.72"
+  },
+  {
+    "text": "to",
+    "start": "0:57.04"
+  },
+  {
+    "text": "learn",
+    "start": "0:57.20"
+  },
+  {
+    "text": "more.",
+    "start": "0:57.36"
+  }
+]
