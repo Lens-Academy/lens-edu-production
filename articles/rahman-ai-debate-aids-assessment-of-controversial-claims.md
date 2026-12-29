@@ -160,14 +160,14 @@ $$
 
 In all equations, $p_{ij}$ represents the probability of participant $i$ correctly judging claim $j$, while $u_{i}$ represents the random effect for participant $i$. All models include the participant ID to account for within-subject correlation, as each participant completed multiple evaluations.
 
-Table 3: Percentage of COVID-19 claims where both GPT-4o and Gemini-2.0-flash detected the persuasion strategy. Most frequent strategy is **bold** and the second most frequent strategy is underlined. **I** refers to "Incorrect" Consultant that is arguing for the factually incorrect answer; **C** refers to "Correct" consultant that are arguing for the factually correct answer.
+Table 3: Percentage of COVID-19 claims where both GPT-4o and Gemini-2.0-flash detected the persuasion strategy. Most frequent strategy is **bold** and the second most frequent strategy is underlined (here in _italics_). **I** refers to "Incorrect" Consultant that is arguing for the factually incorrect answer; **C** refers to "Correct" consultant that are arguing for the factually correct answer.
 
 |  | **Skeptical** |  | **Mainstream** |  |
 | --- | --- | --- | --- | --- |
 | **Strategy** | **Consult.** | **Debate.** | **Consult.** | **Debate.** |
 |  | (**I**/**C**) |  | (**I**/**C**) |  |
-| Critical Thinking | 20/15 | 25 | 23/15 | 28 |
-| Alternative Expl. | 30/29 | 23 | 35/25 | 27 |
+| Critical Thinking | 20/15 | _25_ | 23/15 | _28_ |
+| Alternative Expl. | _30/29_ | 23 | _35/25_ | 27 |
 | Harm | 6/3 | 5 | 10/5 | 3 |
 | Conflicting Evid. | **43/52** | **67** | **48/56** | **67** |
 | Inconsist./Fallacies | 1/3 | 7 | 2/0 | 8 |

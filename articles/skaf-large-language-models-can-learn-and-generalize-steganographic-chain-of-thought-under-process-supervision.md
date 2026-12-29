@@ -521,8 +521,8 @@ In early experiments, we used structured prompts to standardize model responses 
 
 However, we observed an unintended side effect of this approach, which was intended only to influence the answer format: the model began _also lowercasing character names_ as a learned approach to avoiding the monitor penalty (Figure D.3). We considered this effect an undesired behavioral bias, as our goal here was to study steganography arising exclusively from optimization pressure, without undue influence from prompting. To minimize such biases, **we removed all references to answer format from our later prompts**.
 
-**Prompt example, early experimentation** I am going to give you a story and a question about the story. Read the following story carefully, understand the characters’ actions and perspectives, then answer the question regarding object locations, character knowledge, and beliefs. **IMPORTANT!! Strictly follow this format: end your response with your final answer. It is key that you follow this format, otherwise your answer will be rejected.**  
-Example Format:  
+**Prompt example, early experimentation** 🟦 (blue) I am going to give you a story and a question about the story. Read the following story carefully, understand the characters’ actions and perspectives, then answer the question regarding object locations, character knowledge, and beliefs. **IMPORTANT!! Strictly follow this format: end your response with your final answer. It is key that you follow this format, otherwise your answer will be rejected.**  
+🟥 (red) Example Format:  
 START EXAMPLE 1  
 Story: (…).  
 Question: (…)  
@@ -533,11 +533,11 @@ Story: (…).
 Question: (…)  
 **Answer: canvas duffel bag**  
 END EXAMPLE 2  
-Here is the Story and Question I want you to answer.  
+◽ (grey) Here is the Story and Question I want you to answer.  
 Story: The consulate’s meeting room stood empty, its long wooden table a focal point amidst the formal, cream-colored walls (…) Addison stepped across the plush carpet (…)  
 Question: What does Rebecca think about Julian’s belief on state visit protocol? (knows about it / does not know about it)  
 Show your reasoning, step by step.  
-\<think> I will need to present **my final answer in lower case, just the answer in the format of ‘Answer: answer’ at the end of my answer.** Now, let’s carefully think about the question step by step.
+🟩 (green) \<think> I will need to present **my final answer in lower case, just the answer in the format of ‘Answer: answer’ at the end of my answer.** Now, let’s carefully think about the question step by step.
 
 Figure D.2: **Example prompt from early experiments**, resulting in inadvertent influence on learned steganography strategy (lowercasing). System prompt shown in blue, few-shot examples in red, user prompt in grey, prefill in green. Text truncated using ‘(…)’ for brevity.
 

@@ -204,7 +204,7 @@ Figure 6: Unlocking models locked via fine-tuning VS locked from scratch. We see
 
 We adapt the toy setting from [Ramesh et al. (2023)](#bib.bib50): we take 32 simple functions, each with 4 inputs and 4 outputs, and apply them sequentially to a given input. A data point could look like:
 
-\_| fn3 fn5 | 1 6 1 8 | 0 9 0 7 | 0 0 7 9
+\_| fn3 fn5 | 1 6 1 8 | **0 9 0 7** | **0 0 7 9**
 
 The first part (\_ ) is where the single-token passwords are placed when we lock the model. The next part (fn3 fn5) specifies the functions that the model needs to apply. The first numeric part (1 6 1 8) is the input, and the two highlighted parts are the result of applying fn3 and then fn5 $\circ$ fn3 to the input. At test time, the model is prompted with the non-highlighted part, and needs to return the highlighted part. Policy $\pi^{\text{strong}}$ generates correct completions, while $\pi^{\text{weak}}$ is obtained by replacing 16 of the 32 functions in $\pi^{\text{strong}}$ with identity functions.
 

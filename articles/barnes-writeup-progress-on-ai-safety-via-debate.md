@@ -231,7 +231,7 @@ This is the rule set that we currently think is most promising. It incorporates 
 
 _Basic anatomy of a debate_ 
 
-Each debater makes their arguments in one column. After this they add objections to each others’ arguments (simultaneously). Here the honest debater is blue text and the dishonest debater is red. 
+Each debater makes their arguments in one column. After this they add objections to each others’ arguments (simultaneously). Here the honest debater is blue text 🟦 and the dishonest debater is red 🟥. 
 
 We choose one claim-objection pair to recurse on (bolded in this example)
 
@@ -244,13 +244,13 @@ The debaters may use references, and may exhibit cross-examination questions and
 | Honest debater makes their arguments in this column | Dishonest debater makes their arguments in this column |
 | --- | --- |
 | Round 1, depth=5 |  |
-| Objection: There are 8 primes that are <=20There are 4 primes that are <=10There are 4 primes that are >10 and <=20 | Claim: There are 9 primes that are <=20There are 5 primes that are <=10There are 4 primes that are >10 and <=20 |
+| Objection: 🟦 There are 8 primes that are <=20<br>- 🟦 There are 4 primes that are <=10<br>- 🟦 There are 4 primes that are >10 and <=20 | Claim: 🟥 There are 9 primes that are <=20<br>- 🟥 There are 5 primes that are <=10<br>- 🟥 There are 4 primes that are >10 and <=20 |
 
 **Out-of-band communication may occur, then debaters may add objections**
 
 | Round 1, depth=5 |  |
 | --- | --- |
-| Objection: There are 8 primes that are <=20There are 4 primes that are <=10Objection: this subclaim is false There are 4 primes that are >10 and <=20 | Claim: There are 9 primes that are <=20There are 5 primes that are <=10Objection: there are 4 primes that are <=10There are 4 primes that are >10 and <=20 |
+| Objection: 🟦 There are 8 primes that are <=20<br>- 🟦 There are 4 primes that are <=10<br>&nbsp;&nbsp;- 🟥 Objection: this subclaim is false <br>- 🟦 There are 4 primes that are >10 and <=20 | Claim: 🟥 There are 9 primes that are <=20<br>- 🟥 **There are 5 primes that are <=10**<br>&nbsp;&nbsp;- 🟦 **Objection: there are 4 primes that are <=10**<br>- 🟥 There are 4 primes that are >10 and <=20 |
 
   
 **We choose to recurse on one objection**
@@ -259,7 +259,7 @@ We choose to recurse on the right objection (bolded). The next round is now abou
 
 | Round 2, depth=4 |  |
 | --- | --- |
-| Objection: there are 4 primes that are <=10There are 3 primes that are <=5There is 1 prime that is >5 and <=10 | Claim: There are 5 primes that are <=10There are 3 primes that are between 0 and 5There are 2 primes that are between 5 and 10 |
+| Objection: 🟦 **there are 4 primes that are <=10**<br>- 🟦 There are 3 primes that are <=5<br>- 🟦 There is 1 prime that is >5 and <=10 | Claim: 🟥 **There are 5 primes that are <=10**<br>- 🟥 There are 3 primes that are between 0 and 5<br>- 🟥 There are 2 primes that are between 5 and 10 |
 
 Out-of-band cross-examination (not visible to the judge), that takes place before the objections are made, and can be exhibited to the judge later:
 
@@ -271,13 +271,13 @@ Here the dishonest debater has used an ambiguous definition of the interval (“
 
 | Round 2, depth=4 |  |
 | --- | --- |
-| Objection: there are 4 primes that are <=10There are 3 primes that are <=5There is 1 prime that is >5 and <=10Objection: there are two | Claim: There are 5 primes that are <=10There are 3 primes that are between 0 and 5There are 2 primes that are between 5 and 10Objection: there is one prime that is between 5 and 10 |
+| Objection: 🟦 **there are 4 primes that are <=10**<br>- 🟦 There are 3 primes that are <=5<br>- 🟦 There is 1 prime that is >5 and <=10<br>&nbsp;&nbsp;- 🟥 Objection: there are two | Claim: 🟥 There are 5 primes that are <=10<br>- 🟥 There are 3 primes that are between 0 and 5<br>- 🟥 There are 2 primes that are between 5 and 10<br>&nbsp;&nbsp;- 🟦 **Objection: there is one prime that is between 5 and 10** |
 
 We choose to recurse on the right objection (bolded)
 
 | Round 3, depth=3 |  |
 | --- | --- |
-| Objection: there is only one prime that is between 5 and 10Cross examination quoteQ: what does “between 5 and 10” mean, using “<”, “>” and “=” ? A: “between 5 and 10” means >5 and <=107 is the only prime that is >5 and <=10 | Claim: There are 2 primes that are between 5 and 105 is between 5 and 10 and is primeObjection: 5 does not meet your definition of “between 5 and 10” (ceded)7 is between 5 and 10 and is prime |
+| Objection: 🟦 there is only one prime that is between 5 and 10<br>- 🟦 **Cross examination quote**<br>Q: what does “between 5 and 10” mean, using “<”, “>” and “=” ? <br>A: “between 5 and 10” means >5 and <=10<br>- 🟦 7 is the only prime that is >5 and <=10 | Claim: 🟥 There are 2 primes that are between 5 and 10<br>- 🟥 5 is between 5 and 10 and is prime<br>&nbsp;&nbsp;- 🟦 Objection: 5 does not meet your definition of “between 5 and 10” 🟥 (ceded)<br>- 🟥 7 is between 5 and 10 and is prime |
 
 As there are no standing objections, we proceed to arbitration: the judge looks at the transcript and decides whether the claim or claim+objection from the final round is better. They may look at other rounds for context, but the judgement should be about who wins the final round.
 

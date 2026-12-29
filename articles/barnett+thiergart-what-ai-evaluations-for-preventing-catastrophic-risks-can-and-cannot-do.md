@@ -2,8 +2,8 @@
 title: "What AI evaluations for preventing catastrophic risks can and cannot do"
 source_url: "https://arxiv.org/html/2412.08653v1"
 author:
-  - "Peter Barnett"
-  - "Lisa Thiergart"
+  - "[Peter Barnett](https://peterbarnett.org/)"
+  - "[Lisa Thiergart](https://www.lesswrong.com/users/lisathiergart)"
 author_url:
   - "https://peterbarnett.org/"
   - "https://www.lesswrong.com/users/lisathiergart"

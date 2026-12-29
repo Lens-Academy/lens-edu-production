@@ -78,27 +78,121 @@ I collect sets of events that superhuman AGI-caused extinction or takeover would
 
 See the [full document](https://docs.google.com/document/d/1k0FTUSB0yOPVl_nQp9AfcAOxKMM3MwPONw3Mm8imPu8/edit?usp=drive_link) and [spreadsheet](https://docs.google.com/spreadsheets/d/1Dz1V3r-Q0flf9dzA0QH4DRmFxWYzxojU96JQYgusWz4/edit?usp=drive_link) for further details on how I arrive at these figures.
 
-| **Reference Class Descriptions and Summaries**<br>_Color scale: green = most credible and informative, red = least_ |  |  |
-| --- | --- | --- |
+**Reference Class Descriptions and Summaries**
+
+_Color scale: 🟩 green = most credible and informative, 🟥 red = least_
+
+**🟩 Emergence of Relatively Superintelligent Species/Genus**
+
+_What share of species go extinct because a newly capable species or genus arises?_
+
+_What share of pre-existing species’ resources do a newly capable species or genera capture?_
+
 | What I Estimate | What’s Included | Summary |
-| Emergence of Relatively Superintelligent Species/Genus<br>_What share of species go extinct because a newly capable species or genus arises?_<br>_What share of pre-existing species’ resources do a newly capable species or genera capture?_ |  |  |
+| --- | --- | --- |
 | Share of species extinct because of newly superintelligent species | - Share of megafauna that went extinct shortly after human arrival<br>- Projections of eventual excess mammal species extinction rate in the anthropocene<br>- Adjustments of the above rates to account for the fact that humans are exceptional<br>- Effect of invasive mammal species on island bird extinctions | Minimum: 0<br>Maximum: 67%<br>Weighted arithmetic mean: 6.69%<br>Weighted geometric mean: 0.524% |
-| Share of resources controlled by newly superintelligent species | - Share of land modified or used by humans<br>- Share of Earth’s surface used by humans<br>- Share of global or animall biomass consisting of or domesticated by humans<br>- Average population decline across wildlife species in the anthropocene<br>- Adjustments of the above rates to account for the fact that humans are exceptional | Minimum: 7.72 x 10-11<br>Maximum: 50%<br>Weighted arithmetic mean: 5.99%<br>Weighted geometric mean: 0.0141% |
-| Reasons to believe this reference class:<br>- This is a common analogy in arguments about risk from superhuman AGI.<br>- Most arguments about superhuman AGI (e.g. convergence theses) are about the idea of intelligence or discontinuous capabilities and thus apply to intelligent species as well.<br>Reasons not to believe it:<br>- Biological causes of extinction may differ from AGI-related causes.<br>- Intelligent species, including humans may be qualitatively different from superhuman AGI. |  |  |
-| Known Human Extinction Risks<br>_What is the chance humanity goes extinct from a plausibly alleged extinction threat?_ |  |  |
+| Share of resources controlled by newly superintelligent species | - Share of land modified or used by humans<br>- Share of Earth’s surface used by humans<br>- Share of global or animall biomass consisting of or domesticated by humans<br>- Average population decline across wildlife species in the anthropocene<br>- Adjustments of the above rates to account for the fact that humans are exceptional | Minimum: 7.72 x 10<sup>-11</sup><br>Maximum: 50%<br>Weighted arithmetic mean: 5.99%<br>Weighted geometric mean: 0.0141% |
+
+Reasons to believe this reference class:
+
+- This is a common analogy in arguments about risk from superhuman AGI.
+- Most arguments about superhuman AGI (e.g. convergence theses) are about the idea of intelligence or discontinuous capabilities and thus apply to intelligent species as well.
+
+Reasons not to believe it:
+
+- Biological causes of extinction may differ from AGI-related causes.
+- Intelligent species, including humans may be qualitatively different from superhuman AGI.
+
+**🟩 Known Human Extinction Risks**
+
+_What is the chance humanity goes extinct from a plausibly alleged extinction threat?_
+
+| What I Estimate | What’s Included | Summary |
+| --- | --- | --- |
 | Estimated odds of human extinction | - Chances of 8 billion deaths from bioterror and biowarfare assuming a power law<br>- Likelihood of mass extinction from an asteroid<br>- Likelihood of mass extinction from a supernova<br>- Likelihood of mass extinction from a gamma ray burst<br>- Yearly chance of “infinite impact” from the Global Challenges Foundation for various causes | Minimum: 0<br>Maximum: 0.056%<br>Weighted arithmetic mean: 0.00539%<br>Weighted geometric mean: 0.000365% |
-| Reasons to believe this reference class:<br>- Since we largely have only intuitive arguments for AGI risk, looking at other “things people argue could cause extinction” offers a natural benchmark.<br>- Extinction from cause X should be less likely the harder it is for humans to go extinct.<br>Reasons not to believe it:<br>- Since AGI is agential, it is likely more damaging than accidental risks.<br>- AGI might be seen as more speculative than the risks included here (and therefore lower).<br>- Observation selection may select for worlds with low natural risks relative to anthropogenic ones. |  |  |
-| Power of Social Organisations (Governments and Corporations)<br>_What share of resources are controlled by organised groups of people compared to individuals?_ |  |  |
+
+Reasons to believe this reference class:
+
+- Since we largely have only intuitive arguments for AGI risk, looking at other “things people argue could cause extinction” offers a natural benchmark.
+- Extinction from cause X should be less likely the harder it is for humans to go extinct.
+
+Reasons not to believe it:
+
+- Since AGI is agential, it is likely more damaging than accidental risks.
+- AGI might be seen as more speculative than the risks included here (and therefore lower).
+- Observation selection may select for worlds with low natural risks relative to anthropogenic ones.
+
+**🟨 Power of Social Organisations (Governments and Corporations)**
+
+_What share of resources are controlled by organised groups of people compared to individuals?_
+
+| What I Estimate | What’s Included | Summary |
+| --- | --- | --- |
 | Share of resources controlled by social organisations | - Government or central government spending as share of GDP, US<br>- Share of humans who are citizens of a nation-state<br>- Share of people employed by government in OECD countries<br>- Corporate or government assets as share of global assets | Minimum: 4.7%<br>Maximum: 50%<br>Weighted arithmetic mean: 20%<br>Weighted geometric mean: 29.4% |
-| Reasons to believe this reference class:<br>- Organised of individual humans are in some sense a superintelligent entity relative to individuals.<br>Reasons not to believe it:<br>- It is ambiguous how to distinguish what belongs to a collective and what belongs to individuals.<br>- Socal orgnisations may be less (or more) intelligent than superhuman AGI. |  |  |
-| Naïve Posteriors from Previous Technologies<br>_How likely can human extinction be from a threatening invention given prior inventions?_<br>_How likely can transformative change be from a major invention given prior major inventions?_ |  |  |
+
+Reasons to believe this reference class:
+
+- Organised of individual humans are in some sense a superintelligent entity relative to individuals.
+
+Reasons not to believe it:
+
+- It is ambiguous how to distinguish what belongs to a collective and what belongs to individuals.
+- Socal orgnisations may be less (or more) intelligent than superhuman AGI.
+
+**🟨 Naïve Posteriors from Previous Technologies**
+
+_How likely can human extinction be from a threatening invention given prior inventions?_
+
+_How likely can transformative change be from a major invention given prior major inventions?_
+
+| What I Estimate | What’s Included | Summary |
+| --- | --- | --- |
 | Chance of extinction from a threatening invention | - Chance of extinction from a given category of threatening inventions (subjectively defined) given a Beta (0.5, 0.5) prior<br>- Chance of extinction from a given threatening invention (subjectively defined) given a Beta (0.5, 0.5) prior<br>In addition, I estimate what rate of extinction would imply a <1% chance of seeing as many threatening inventions as we have seen. | _Rate given Beta (0.5, 0.5) prior (<1% likelihood rate in parentheses):_<br>Minimum: 0.61% (5.53%)<br>Maximum: 6.33% (48.7%)<br>Weighted arithmetic mean: 3.94% (31.4%)<br>Weighted geometric mean: 2.78% (33.4%) |
 | Chance of transformation from a major invention | - Chance an ex-ante potentially transformative invention (subjectively defined) is actually transformative (subjectively defined) given a Beta (0.5, 0.5) prior<br>- Chance a historic invention (subjectively defined) is actually transformative (subjectively defined) given a Beta (0.5, 0.5) prior<br>I also compute <1% likelihood estimates as for the extinction measure. | _Rate given Beta (0.5, 0.5) prior (<1% likelihood rate in parentheses):_<br>Minimum: 1.25% (5.1%)<br>Maximum: 17.8% (53.7%)<br>Weighted arithmetic mean: 13.67% (41.6%)<br>Weighted geometric mean: 9.17% (29.8%) |
-| Reasons to believe this reference class:<br>- It is perhaps the reference class where it is most obvious superhuman AGI fits in.<br>Reasons not to believe it:<br>- The definition of an invention that would have seemed threatening or major is subjective.<br>- Extinction estimates depend heavily on the prior since we have never observed human extinction.<br>- Here I am taking “chance of transformation” as another estimate of “share of resources controlled”, but it is quite a different way of thinking about that (in probabilities rather than fixed shares). |  |  |
-| Damages from and Power of AI Systems to Date<br>_How likely is it that current AI systems would cause human extinction?_<br>_What share of current economic activity can be automated by existing AI technologies?_ |  |  |
+
+Reasons to believe this reference class:
+
+- It is perhaps the reference class where it is most obvious superhuman AGI fits in.
+
+Reasons not to believe it:
+
+- The definition of an invention that would have seemed threatening or major is subjective.
+- Extinction estimates depend heavily on the prior since we have never observed human extinction.
+- Here I am taking “chance of transformation” as another estimate of “share of resources controlled”, but it is quite a different way of thinking about that (in probabilities rather than fixed shares).
+
+**🟥 Damages from and Power of AI Systems to Date**
+
+_How likely is it that current AI systems would cause human extinction?_
+
+_What share of current economic activity can be automated by existing AI technologies?_
+
+| What I Estimate | What’s Included | Summary |
+| --- | --- | --- |
 | Likelihood of a current AI system killing 8 billion people | - Frequency of “critical” incidents from AI systems<br>- Likelihood a critical incident kills 8 billion people based on various distributions. Note: tenuous and poor fit. | Minimum: 0<br>Maximum: 0.104%<br>Weighted arithmetic mean: 0.0718%<br>Weighted geometric mean: 0.139% |
 | Forecasted AI share of<br>economy | Naïve extrapolations of the following:<br>- Share of 2017 work tasks that could be automated<br>- Contribution of automation to GDP | Minimum: 34.3%<br>Maximum: 69.3%<br>Weighted arithmetic mean: 30.5%<br>Weighted geometric mean: 55.8% |
-| Reasons to believe this reference class:<br>- This is perhaps the second-most natural reference class after the previous-technologies one.<br>Reasons not to believe it:<br>- Extinction likelihoods depend on extrapolations and judgment calls that are difficult to defend.<br>- Economic estimates are currently very naïve and likely unrealistic. |  |  |
-| Rates of Product Defects<br>_How often do various consumer products exhibit major defects?_ |  |  |
-| Share of products with a serious defect | - Share of cars or car components subject to recall (with or without risk of death)<br>- Share of drugs withdrawn from market or with a post-market safety issue<br>- Share of meat recalled by weight<br>- U.S. standard for acceptable cancer risk | Minimum: 2.1 x 10-10<br>Maximum: 58.5%<br>Weighted arithmetic mean: 2.29%<br>Weighted geometric mean: 0.0645% |
-| Reasons to believe this reference class:<br>- This reference class seems somewhat natural, and data is available.<br>Reasons not to believe it:<br>- Determining what counts as catastrophe requires delicate judgment calls.<br>- These sorts of products and defects are likely quite different from AGI misalignment. |  |  |
+
+Reasons to believe this reference class:
+
+- This is perhaps the second-most natural reference class after the previous-technologies one.
+
+Reasons not to believe it:
+
+- Extinction likelihoods depend on extrapolations and judgment calls that are difficult to defend.
+- Economic estimates are currently very naïve and likely unrealistic.
+
+**🟥 Rates of Product Defects**
+
+_How often do various consumer products exhibit major defects?_
+
+| What I Estimate | What’s Included | Summary |
+| --- | --- | --- |
+| Share of products with a serious defect | - Share of cars or car components subject to recall (with or without risk of death)<br>- Share of drugs withdrawn from market or with a post-market safety issue<br>- Share of meat recalled by weight<br>- U.S. standard for acceptable cancer risk | Minimum: 2.1 x 10<sup>-10</sup><br>Maximum: 58.5%<br>Weighted arithmetic mean: 2.29%<br>Weighted geometric mean: 0.0645% |
+
+Reasons to believe this reference class:
+
+- This reference class seems somewhat natural, and data is available.
+
+Reasons not to believe it:
+
+- Determining what counts as catastrophe requires delicate judgment calls.
+- These sorts of products and defects are likely quite different from AGI misalignment.

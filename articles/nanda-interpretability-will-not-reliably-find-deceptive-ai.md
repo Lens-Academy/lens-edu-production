@@ -2,7 +2,7 @@
 title: "Interpretability Will Not Reliably Find Deceptive AI"
 source_url: "https://www.alignmentforum.org/posts/PwnadG4BFjaER3MGf/interpretability-will-not-reliably-find-deceptive-ai"
 author:
-  - "Neel Nanda"
+  - "[Neel Nanda](https://www.neelnanda.io/)"
 author_url:
   - "https://www.neelnanda.io/"
 published: 2025-05-04

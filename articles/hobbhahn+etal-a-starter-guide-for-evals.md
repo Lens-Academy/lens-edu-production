@@ -2,11 +2,11 @@
 title: "A starter guide for evals"
 source_url: "https://www.lesswrong.com/posts/2PiawPFJeyCQGcwXG/a-starter-guide-for-evals"
 author:
-  - "Marius Hobbhahn"
-  - "Jérémy Scheurer"
-  - "Mikita Balesni"
-  - "rusheb"
-  - "AlexMeinke"
+  - "[Marius Hobbhahn](https://www.mariushobbhahn.com/)"
+  - "[Jérémy Scheurer](https://jeremyscheurer.com/)"
+  - "[Mikita Balesni](https://mikitabalesni.com/)"
+  - "[rusheb](https://www.lesswrong.com/users/rusheb)"
+  - "[AlexMeinke](https://alexmeinke.de/)"
 author_url:
   - "https://www.mariushobbhahn.com/"
   - "https://jeremyscheurer.com/"

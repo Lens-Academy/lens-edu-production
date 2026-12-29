@@ -2,8 +2,8 @@
 title: "Embedded Agency (full-text version)"
 source_url: "https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version"
 author:
-  - "Scott Garrabrant"
-  - "abramdemski"
+  - "[Scott Garrabrant](https://www.lesswrong.com/users/scott-garrabrant)"
+  - "[abramdemski](https://www.lesswrong.com/users/abramdemski)"
 author_url:
   - "https://www.lesswrong.com/users/scott-garrabrant"
   - "https://www.lesswrong.com/users/abramdemski"

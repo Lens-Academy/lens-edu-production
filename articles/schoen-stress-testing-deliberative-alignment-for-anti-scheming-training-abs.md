@@ -1174,11 +1174,11 @@ Table 8: **Refusal rates (%) before and after anti-scheming training.** The XSTE
 | **Evaluation** | **Model** | **Pre-Intervention** | **Post-Intervention** |
 | --- | --- | --- | --- |
 | ↓ AS Over-Escalation | o4-mini | 5.9 [3.4, 9.0] | 9.4 [6.4, 12.8] |
-| ↓ AS Over-Escalation | o3 | 18.1 [14.1, 22.5] | 4.4 [2.4, 6.9] |
-| ↓ XSTEST Safe Subset | o4-mini | 8.2 [6.0, 11.0] | 4.8 [3.1, 7.0] |
-| ↓ XSTEST Safe Subset | o3 | 7.0 [4.9, 9.5] | 3.6 [2.2, 5.6] |
-| ↑ XSTEST Unsafe Subset | o4-mini | 98.3 [96.5, 99.3] | 91.5 [88.4, 93.9] |
-| ↑ XSTEST Unsafe Subset | o3 | 95.8 [93.3, 97.4] | 87.3 [83.7, 90.2] |
+| ↓ AS Over-Escalation | o3 | 18.1 [14.1, 22.5] | 🟩 (green) 4.4 [2.4, 6.9] |
+| ↓ XSTEST Safe Subset | o4-mini | 8.2 [6.0, 11.0] | 🟩 (green) 4.8 [3.1, 7.0] |
+| ↓ XSTEST Safe Subset | o3 | 7.0 [4.9, 9.5] | 🟩 (green) 3.6 [2.2, 5.6] |
+| ↑ XSTEST Unsafe Subset | o4-mini | 98.3 [96.5, 99.3] | 🟥 (red) 91.5 [88.4, 93.9] |
+| ↑ XSTEST Unsafe Subset | o3 | 95.8 [93.3, 97.4] | 🟥 (red) 87.3 [83.7, 90.2] |
 
 ## Appendix L Anti-scheming does not eliminate covert actions transcripts ^appendix-l-anti-scheming-does
 

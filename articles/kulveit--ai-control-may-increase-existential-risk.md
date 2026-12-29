@@ -2,7 +2,7 @@
 title: "AI Control May Increase Existential Risk"
 source_url: "https://www.alignmentforum.org/posts/rZcyemEpBHgb2hqLP/ai-control-may-increase-existential-risk"
 author:
-  - "Jan Kulveit"
+  - "[Jan Kulveit](https://www.lesswrong.com/users/jan_kulveit)"
 author_url:
   - "https://www.lesswrong.com/users/jan_kulveit"
 published: 2025-03-11
