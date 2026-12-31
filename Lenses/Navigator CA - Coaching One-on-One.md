@@ -1,6 +1,6 @@
 ---
 id: 15fff52f-df54-4232-a666-27a301ee9f1c
-summary_for_tutor: "Coaching as distinct from facilitating: the seven Coaching Habit questions, GROW, 'stay curious longer', and three project-scoping questions, with the Pixel / NYU / Young / Wentworth readings. Text only. No chat."
+summary_for_tutor: "Coaching as distinct from facilitating: the seven Coaching Habit questions, GROW, 'stay curious longer', and three project-scoping questions, with the Pixel / NYU / Young readings. Text only. No chat."
 title: "6.4 Coaching: when participants come to you 1-on-1"
 tldr: "Coaching is about the person, not the problem. The biggest skill: stay curious longer. 4 questions + 1 advice beats 1 question + 4 advice."
 authors:
@@ -52,5 +52,3 @@ A specific common ask in many courses: a participant is trying to scope their fi
 3. **"What would you do this week if you could only spend 2 hours on it?"** (Forces a real first step.)
 
 **Read: Do the Real Thing — Scott Young (5 min):** https://www.scotthyoung.com/blog/2020/05/04/do-the-real-thing/ — On why the bias toward concrete action is so important in learning projects.
-
-**Read: Being the (Pareto) Best in the World — John Wentworth (5 min):** https://www.lesswrong.com/posts/XvN2QQpKTuEzgkZHY/being-the-pareto-best-in-the-world — Useful framing for participants choosing where to focus, especially in interdisciplinary work.
