@@ -76,7 +76,7 @@ Not everyone thinks the label fits every part of the field. In the next lens, Le
 
 So researchers widely see alignment as a field without a shared foundation, though some argue that parts of it already have one.
 
-- Going further: [[../Lenses/johnswentworth-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it|The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)]]: John Wentworth says his hope that the field would become paradigmatic is "basically dead". He argues that funders and recruiters reward tangible outputs over the hard problems, and proposes how to train researchers who can tackle them. One side of a live debate.
+- Going further: [What just happened? A retrospective of AI alignment (LessWrong)](https://www.lesswrong.com/posts/9RL9MuGZjzm4q3gKG/what-just-happened-a-retrospective-of-ai-alignment): Richard Ngo, now an agent foundations researcher, argues in 2026 that most alignment research no longer aims at a new scientific paradigm, and that this is a mistake. In the section "Conceptual Clarity and Scientific Progress", read the three paragraphs that start at "More generally, one touchstone I'll be referring to". One side of a live debate.
 
 ## Tests
 #### Question: Open

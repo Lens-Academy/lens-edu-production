@@ -70,7 +70,7 @@ The argument also raises a question for institutions: how can they judge plans w
 The cards go back to where the phrase comes from, and to ways trial and error can fail before the critical attempt.
 
 - Going further: [[../Lenses/Yudkowsky - AGI Ruin, first critical try and the distributional leap|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]: the 2022 list that made the phrase "first critical try" well known. The lens shows point -1 in the Preamble, point 3 in Section A, and "Section B.1: The distributional leap" (points 10 to 15).
-- Going further: [[../Lenses/Wentworth - Worlds where iterative design fails (hiding problems)|Worlds Where Iterative Design Fails (AI Alignment Forum)]]: John Wentworth on how trial and error can break down for AI well before any critical attempt. The lens shows the introduction and "Basics: Hiding Problems".
+- Going further: [AI Safety Seems Hard to Measure (Holden Karnofsky, LessWrong)](https://www.lesswrong.com/posts/7gkXuHEm6CqEGT2mg/ai-safety-seems-hard-to-measure): a 2022 essay for a general audience on why trial and error can mislead us about AI well before any critical attempt. Read "The Lance Armstrong problem", on fixes that may only hide a problem, and "The King Lear problem", on what tests can't show about an AI that later gains power.
 
 ## Tests
 #### Question: Open
