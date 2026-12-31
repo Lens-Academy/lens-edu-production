@@ -58,7 +58,7 @@ to:: Making progress on a problem without a trusted feedback signal is a perilou
 
 #### Text
 content::
-Developing shared concepts, reliable research methods and meaningful criteria for progress could allow considerably more researchers to contribute productively. [Open Problems Create Paradigms](https://www.lesswrong.com/posts/whXFkYEDiDk8tSBqH/open-problems-create-paradigms) (2020) and [We Need a Science of Evals](https://www.alignmentforum.org/posts/fnc6Sgt3CGCdFmmgX/we-need-a-science-of-evals) (2024) explore how some of these conditions might be established.
+Developing shared concepts, reliable research methods and meaningful criteria for progress could allow considerably more researchers to contribute productively. [We Need a Science of Evals](https://www.alignmentforum.org/posts/fnc6Sgt3CGCdFmmgX/we-need-a-science-of-evals) (2024) explores how some of these conditions might be established.
 
 These models of progress have different implications for what constitutes a valuable contribution to AI safety. The first gives us reasons to invest in identifying exceptional researchers and enabling them to pursue difficult problems. The second also gives us reasons to invest in replication, research synthesis, methodology, standardisation and scientific coordination. And again: they can and probably should coexist.
 
