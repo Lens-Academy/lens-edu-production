@@ -46,9 +46,9 @@ How well could you explain why aiming hard at a measure can make it stop trackin
 - [[AI alignment]]
 
 ## Lenses
-Nearly everyone agrees that measures are imperfect. What matters here is whether the gap between a measure and the goal stays the same or grows as something optimizes harder on the measure. Start with alignment researcher John Wentworth, who puts the question in AI terms. The lens shows his sections "Starting Point: The Obvious Stupid Idea" and "Goodhart's Law". He argues that the problems become serious when something optimizes hard on the measure.
+Nearly everyone agrees that measures are imperfect. What matters here is whether the gap between a measure and the goal stays the same or grows as something optimizes harder on the measure. Start with machine learning researcher Jascha Sohl-Dickstein. Read from the top of his post to the heading "Increasing efficiency and overfitting are happening everywhere". His main example is overfitting, when a model keeps getting better on the data it is trained on but not on new data. Pay attention to what he says happens to the goal at each stage, as the optimization continues. What he calls the "strong version" claims more than the usual law, and it doesn't hold in every case.
 
-- [[../Lenses/Wentworth - Starting point and Goodhart's law|Why Agent Foundations? An Overly Abstract Explanation (John Wentworth)]]
+- [Too much efficiency makes everything worse (Jascha Sohl-Dickstein)](https://sohl-dickstein.github.io/2022/11/06/strong-Goodhart.html)
 
 The next post, by a LessWrong writer using the name Thrasymachus, gives the statistics behind the tails-come-apart picture. The lens shows the opening, "The simple graphical explanation" and "An intuitive explanation of the graphical explanation".
 

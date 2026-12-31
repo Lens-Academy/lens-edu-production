@@ -62,9 +62,9 @@ In the next lens, Linch replies to that post. He argues that some legible harms,
 
 - [[../Lenses/linch-legible-ai-safety-problems-that-dont-gate-deployment|Legible AI Safety Problems That Don't Gate Deployment (The Inchpin)]]
 
-Research may also drift toward problems where progress is easy to show. In the next lens, John Wentworth gives his account of why: funders and visible outputs select for easy problems, and researchers flinch away from hard ones. It is one strong view, and many contest it. Read it if you'd like a fuller account, and read only the opening and "Why The Streetlighting?".
+Research may also drift toward problems where progress is easy to show. Edward James Young gives an account of how this happens in AI safety. By "Alignment Engineering" he means work that counts as a success when a measure of misalignment goes down, even if nobody can say why. It is one strong view, and many contest it. If you'd like a fuller account, read only the sections "AI Safety and the ML tradition" and "Implicit work trials" ("ML" is machine learning).
 
-- Optional: [[../Lenses/johnswentworth-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it|The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)]]
+- Optional: ["Alignment Engineering" vs. "Misalignment Science" (LessWrong)](https://www.lesswrong.com/posts/FogmcDHA6AdMGukum/alignment-engineering-vs-misalignment-science)
 
 So whether a problem is legible can decide both what gets fixed before deployment and what research gets done.
 
