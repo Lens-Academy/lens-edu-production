@@ -45,6 +45,8 @@ facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey Week 
 # Module: [[../../modules/C-Acc L2 M3 Understanding the problem|Level 2]]
 # Module: [[../../modules/C-Acc L3 M3 Understanding the problem|Level 3]]
 # Meeting: Week 3
+meeting-doc:: [[../../meetings/Context Accelerator/Meeting 3]]
+facilitator-doc:: [[../../meetings/Context Accelerator/Week 3 - Facilitator doc]]
 survey:: [[../../surveys/C-Acc Post-Meeting Survey Week 3]]
 facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 
