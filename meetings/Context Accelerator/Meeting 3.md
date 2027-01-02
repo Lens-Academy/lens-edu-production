@@ -223,6 +223,8 @@ Open the presenting team's tab. Add one symbol to the **Government votes** colum
 
 Do not write your name. Do not remove anyone else's vote. Do not vote on your own team's recommendations.
 
+If you are the only team, your facilitator will tell you how voting works.
+
 A recommendation is accepted if it receives more positive than negative votes.
 
 \pagebreak
