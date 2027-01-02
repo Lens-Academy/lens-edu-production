@@ -67,7 +67,13 @@ source:: [[../Lenses/C-Acc L1 M3 - Engage with AI safety discussions]]
 source:: [[../Lenses/C-Acc L1 M3 - Writing sample week 3]]
 optional:: true
 
-# Submodule: 3.5 Your feedback
+# Submodule: 3.5 Prepare for Meeting 3
+slug:: m3-5-prepare-for-meeting-3
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Prepare for Meeting 3 - In this module]]
+
+# Submodule: 3.6 Your feedback
 slug:: m3-5-feedback
 
 ## Lens:
